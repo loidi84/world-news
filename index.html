@@ -269,13 +269,54 @@ function updateSelectors(curY, curM){
   mS.value=curM;
 }
 
-updateSelectors(1998, 0); // January 1998 default
+const STATE_KEY="world_news_state";
+function loadReadingState(){
+  try{
+    const s=localStorage.getItem(STATE_KEY);
+    if(s){
+      const p=JSON.parse(s);
+      if(p&&typeof p==="object"){
+        const y=Number.isInteger(p.y)&&p.y>=1970&&p.y<=2010?p.y:1998;
+        const m=Number.isInteger(p.m)&&p.m>=0&&p.m<=11?p.m:0;
+        const t=["n","g","c","s"].includes(p.tab)?p.tab:"n";
+        const page=Number.isInteger(p.page)&&p.page>=1?p.page:1;
+        const w=!!p.wrestlingOnly;
+        const scrollY=typeof p.scrollY==="number"&&p.scrollY>=0?p.scrollY:0;
+        return {y,m,tab:t,page,wrestlingOnly:w,scrollY};
+      }
+    }
+  }catch(e){}
+  return {y:1998,m:0,tab:"n",page:1,wrestlingOnly:false,scrollY:0};
+}
 
-let tab="n";
+const initState=loadReadingState();
+updateSelectors(initState.y, initState.m);
+
+let tab=initState.tab;
 let currentData=null;
-let currentPage=1;
-let wrestlingOnly=false;
+let currentPage=initState.page;
+let wrestlingOnly=initState.wrestlingOnly;
 const PAGE_SIZE=4;
+
+function saveReadingState(customScroll){
+  try{
+    const y=+yS.value, m=+mS.value;
+    if(!Number.isFinite(y)||!Number.isFinite(m)) return;
+    const prev=loadReadingState();
+    const scrollY=typeof customScroll==="number"?Math.max(0,Math.round(customScroll)):prev.scrollY;
+    localStorage.setItem(STATE_KEY,JSON.stringify({
+      y,m,tab,page:currentPage,wrestlingOnly,scrollY
+    }));
+  }catch(e){}
+}
+
+function syncTabButtons(){
+  $("tn").classList.toggle("on",tab==="n");
+  $("tg").classList.toggle("on",tab==="g");
+  $("tc").classList.toggle("on",tab==="c");
+  $("ts").classList.toggle("on",tab==="s");
+}
+syncTabButtons();
 
 function loadUserTopics(){
   try{
@@ -544,20 +585,23 @@ async function loadData(y,m){
   }
 }
 
-async function show(){
+async function show(preservePage=false){
   $("msg").textContent="";
-  if(tab==="s"){
-    scrapbook();
-    return;
-  }
-
   const y=+yS.value, m=+mS.value;
   currentData=await loadData(y,m);
-  currentPage=1;
+  if(!preservePage) currentPage=1;
+  syncTabButtons();
+
+  if(tab==="s"){
+    scrapbook();
+    saveReadingState(preservePage?undefined:0);
+    return;
+  }
 
   if(!currentData){
     box.className="box";
     box.innerHTML='<div class="headbar"><div class="head">'+MONTHS[m]+'<br>'+(tab==="c"?"Charts":"World News")+'</div></div><p class="f">No data for '+MONTHS[m]+' '+y+' in this archive.</p>';
+    saveReadingState(preservePage?undefined:0);
     return;
   }
 
@@ -566,6 +610,7 @@ async function show(){
   }else{
     tab==="g"?gaming():charts();
   }
+  saveReadingState(preservePage?undefined:0);
 }
 
 function step(d){
@@ -579,10 +624,11 @@ function step(d){
 
 function setTab(t){
   tab=t;
-  $("tn").classList.toggle("on",t==="n");
-  $("tg").classList.toggle("on",t==="g");
-  $("tc").classList.toggle("on",t==="c");
-  $("ts").classList.toggle("on",t==="s");
+  syncTabButtons();
+  if(!currentData&&t!=="s"){
+    show(true);
+    return;
+  }
   if(t==="n"){
     news();
   }else if(t==="s"){
@@ -590,6 +636,7 @@ function setTab(t){
   }else{
     t==="g"?gaming():charts();
   }
+  saveReadingState(0);
 }
 
 window.flipPage=function(delta){
@@ -601,6 +648,7 @@ window.flipPage=function(delta){
     currentPage=(currentPage<=1)?totalPages:currentPage-1;
   }
   news();
+  saveReadingState(0);
   window.scrollTo({top:0,behavior:"smooth"});
 };
 
@@ -608,6 +656,7 @@ window.toggleWrestlingFilter=function(){
   wrestlingOnly=!wrestlingOnly;
   currentPage=1;
   news();
+  saveReadingState(0);
 };
 
 window.jumpToMonth=function(y,m){
@@ -683,7 +732,8 @@ window.clearScrapbook=function(){
 window.jumpToItem=function(monthKey, type){
   const parts=monthKey.split("-").map(Number);
   if(parts.length===2){
-    setTab(type==="game"?"g":"n");
+    tab=type==="game"?"g":"n";
+    syncTabButtons();
     window.jumpToMonth(parts[0], parts[1]-1);
   }
 };
@@ -871,5 +921,19 @@ if('serviceWorker' in navigator){
   });
 }
 
-show();
+let scrollTimer=null;
+window.addEventListener("scroll",()=>{
+  clearTimeout(scrollTimer);
+  scrollTimer=setTimeout(()=>saveReadingState(window.scrollY),150);
+},{passive:true});
+document.addEventListener("visibilitychange",()=>{
+  if(document.visibilityState==="hidden") saveReadingState(window.scrollY);
+});
+window.addEventListener("pagehide",()=>saveReadingState(window.scrollY));
+
+show(true).then(()=>{
+  if(initState.scrollY>0){
+    requestAnimationFrame(()=>window.scrollTo(0,initState.scrollY));
+  }
+});
 </script></body></html>
