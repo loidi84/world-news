@@ -211,9 +211,14 @@ select{flex:1;min-width:0}button{cursor:pointer;white-space:nowrap}
 <div class="row" style="margin-top:8px"><span>Text size</span><div style="display:flex;align-items:center;gap:6px"><button id="font_dec" class="font-btn" aria-label="Smaller text" title="Smaller text">A&minus;</button><select id="font_sel" style="padding:6px 8px;font-weight:700"><option value="85">Small (85%)</option><option value="100">Normal (100%)</option><option value="115">Large (115%)</option><option value="130">Larger (130%)</option><option value="150">Largest (150%)</option></select><button id="font_inc" class="font-btn" aria-label="Larger text" title="Larger text">A&#43;</button></div></div>
 <div id="font_preview" style="font-size:var(--story-font-size, 15.5px);line-height:var(--story-line-height, 1.4);margin-top:8px;padding:8px 10px;background:var(--foot-bg);border:1px solid var(--foot-border);border-radius:4px;color:var(--paper-ink);font-style:italic">Preview: 15 January saw international news headlines...</div>
 <h3>News topics</h3><div id="tl"></div>
+<h3>App Info</h3>
+<div class="row"><span>Version</span><b id="app_ver"></b></div>
+<div class="row"><span>Saved place</span><b id="saved_pos_lbl" style="font-weight:600;opacity:.85;font-size:13px;text-align:right"></b></div>
+<div class="row" style="margin-top:8px"><button id="check_upd" class="go" style="width:100%">Check for Updates &amp; Reload</button></div>
 </div></div>
 <script src="bundle.js"></script>
 <script>
+const APP_VERSION="2.7 (2026-12-10)";
 const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const TOPICS=[
   {key:"business",name:"Business and economy"},
@@ -276,10 +281,11 @@ function loadReadingState(){
     if(s){
       const p=JSON.parse(s);
       if(p&&typeof p==="object"){
-        const y=Number.isInteger(p.y)&&p.y>=1970&&p.y<=2010?p.y:1998;
-        const m=Number.isInteger(p.m)&&p.m>=0&&p.m<=11?p.m:0;
+        const yRaw=Number(p.y), mRaw=Number(p.m), pageRaw=Number(p.page);
+        const y=Number.isInteger(yRaw)&&yRaw>=1970&&yRaw<=2010?yRaw:1998;
+        const m=Number.isInteger(mRaw)&&mRaw>=0&&mRaw<=11?mRaw:0;
         const t=["n","g","c","s"].includes(p.tab)?p.tab:"n";
-        const page=Number.isInteger(p.page)&&p.page>=1?p.page:1;
+        const page=Number.isInteger(pageRaw)&&pageRaw>=1?pageRaw:1;
         const w=!!p.wrestlingOnly;
         const scrollY=typeof p.scrollY==="number"&&p.scrollY>=0?p.scrollY:0;
         return {y,m,tab:t,page,wrestlingOnly:w,scrollY};
@@ -301,7 +307,7 @@ const PAGE_SIZE=4;
 function saveReadingState(customScroll){
   try{
     const y=+yS.value, m=+mS.value;
-    if(!Number.isFinite(y)||!Number.isFinite(m)) return;
+    if(!Number.isInteger(y)||y<1970||y>2010||!Number.isInteger(m)||m<0||m>11) return;
     const prev=loadReadingState();
     const scrollY=typeof customScroll==="number"?Math.max(0,Math.round(customScroll)):prev.scrollY;
     localStorage.setItem(STATE_KEY,JSON.stringify({
@@ -588,20 +594,19 @@ async function loadData(y,m){
 async function show(preservePage=false){
   $("msg").textContent="";
   const y=+yS.value, m=+mS.value;
-  currentData=await loadData(y,m);
   if(!preservePage) currentPage=1;
   syncTabButtons();
+  saveReadingState(preservePage?undefined:0);
+  currentData=await loadData(y,m);
 
   if(tab==="s"){
     scrapbook();
-    saveReadingState(preservePage?undefined:0);
     return;
   }
 
   if(!currentData){
     box.className="box";
     box.innerHTML='<div class="headbar"><div class="head">'+MONTHS[m]+'<br>'+(tab==="c"?"Charts":"World News")+'</div></div><p class="f">No data for '+MONTHS[m]+' '+y+' in this archive.</p>';
-    saveReadingState(preservePage?undefined:0);
     return;
   }
 
@@ -610,7 +615,6 @@ async function show(preservePage=false){
   }else{
     tab==="g"?gaming():charts();
   }
-  saveReadingState(preservePage?undefined:0);
 }
 
 function step(d){
@@ -806,8 +810,47 @@ $("tg").onclick=()=>setTab("g");
 $("tc").onclick=()=>setTab("c");
 $("ts").onclick=()=>setTab("s");
 
-$("gear").onclick=()=>{$("sp").style.display="block"};
+function refreshAppInfo(){
+  if($("app_ver")) $("app_ver").textContent="v"+APP_VERSION;
+  const lbl=$("saved_pos_lbl");
+  if(!lbl) return;
+  try{
+    const raw=localStorage.getItem(STATE_KEY);
+    if(!raw){
+      lbl.textContent="Not saved yet";
+      return;
+    }
+    const p=JSON.parse(raw);
+    const tNames={n:"News",g:"Gaming",c:"Charts",s:"Saved"};
+    const mName=MONTHS[Number(p.m)]||"?";
+    const tName=tNames[p.tab]||"News";
+    const pg=p.tab==="n"&&p.page>1?" (Page "+p.page+")":"";
+    lbl.textContent=mName+" "+p.y+" · "+tName+pg;
+  }catch(e){
+    lbl.textContent="Unavailable (storage blocked)";
+  }
+}
+
+$("gear").onclick=()=>{refreshAppInfo();$("sp").style.display="block"};
 $("spx").onclick=()=>{$("sp").style.display="none"; if(currentData&&tab==="n") news();};
+if($("check_upd")){
+  $("check_upd").onclick=async()=>{
+    const btn=$("check_upd");
+    btn.disabled=true;
+    btn.textContent="Updating...";
+    try{
+      if("caches" in window){
+        const keys=await caches.keys();
+        await Promise.all(keys.map(k=>caches.delete(k)));
+      }
+      if("serviceWorker" in navigator){
+        const regs=await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map(r=>r.unregister()));
+      }
+    }catch(e){}
+    location.reload();
+  };
+}
 
 $("tl").innerHTML=TOPICS.map(t=>{
   const on=userTopics[t.key]!==false;
@@ -917,7 +960,9 @@ applyFontSize(localStorage.getItem("world_news_font_size")||100);
 // Register Offline Service Worker
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('./sw.js').catch(()=>{});
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(reg=>{
+      if(reg && typeof reg.update==='function') reg.update().catch(()=>{});
+    }).catch(()=>{});
   });
 }
 
