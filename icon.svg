@@ -1,21 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#111111"/>
-  <rect x="24" y="24" width="464" height="464" fill="#ffffff" stroke="#111111" stroke-width="12"/>
-  <rect x="52" y="60" width="408" height="150" fill="#c8202f"/>
-  <text x="256" y="130" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="64" fill="#ffffff" text-anchor="middle" letter-spacing="2">WORLD</text>
-  <text x="256" y="185" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="52" fill="#ffffff" text-anchor="middle" letter-spacing="4">NEWS</text>
-  <rect x="52" y="240" width="408" height="22" fill="#111111"/>
-  <rect x="52" y="278" width="260" height="14" fill="#666666"/>
-  <rect x="52" y="304" width="230" height="14" fill="#666666"/>
-  <rect x="52" y="330" width="250" height="14" fill="#666666"/>
-  <rect x="52" y="356" width="210" height="14" fill="#666666"/>
-  <!-- mini charts block -->
-  <rect x="330" y="278" width="130" height="168" fill="#cfe6f5" stroke="#111111" stroke-width="6"/>
-  <text x="395" y="318" font-family="'Impact', 'Arial Black', sans-serif" font-style="italic" font-weight="900" font-size="28" fill="#c8202f" text-anchor="middle" transform="rotate(-6 395 318)">TOP 5</text>
-  <rect x="344" y="336" width="102" height="14" fill="#0072bc"/>
-  <rect x="344" y="360" width="102" height="10" fill="#333333"/>
-  <rect x="344" y="380" width="102" height="10" fill="#333333"/>
-  <rect x="344" y="400" width="102" height="10" fill="#333333"/>
-  <rect x="344" y="420" width="102" height="10" fill="#333333"/>
-  <text x="256" y="475" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="26" fill="#111111" text-anchor="middle" letter-spacing="5">1970 — 2010</text>
+  <!-- Full-bleed background; artwork kept inside the central 80% safe circle so round launcher masks never clip it -->
+  <rect width="512" height="512" fill="#1a1a1a"/>
+  <g transform="translate(256 256) scale(1.05) translate(-256 -256)">
+  <!-- newspaper sheet: corners at ~191px from centre -->
+  <rect x="131" y="121" width="260" height="280" rx="6" fill="#000000" opacity="0.35"/>
+  <rect x="126" y="116" width="260" height="280" rx="6" fill="#ffffff"/>
+  <!-- masthead -->
+  <rect x="140" y="130" width="232" height="104" fill="#c8202f"/>
+  <text x="256" y="183" font-family="Anton, Impact, 'Arial Black', sans-serif" font-size="50" fill="#ffffff" text-anchor="middle" letter-spacing="3">WORLD</text>
+  <text x="256" y="226" font-family="Anton, Impact, 'Arial Black', sans-serif" font-size="40" fill="#ffffff" text-anchor="middle" letter-spacing="8">NEWS</text>
+  <rect x="140" y="244" width="232" height="10" fill="#111111"/>
+  <!-- columns -->
+  <rect x="140" y="266" width="136" height="9" fill="#777777"/>
+  <rect x="140" y="284" width="120" height="9" fill="#777777"/>
+  <rect x="140" y="302" width="130" height="9" fill="#777777"/>
+  <rect x="140" y="320" width="110" height="9" fill="#777777"/>
+  <!-- mini charts box -->
+  <rect x="290" y="264" width="82" height="76" fill="#cfe6f5" stroke="#111111" stroke-width="4"/>
+  <text x="331" y="290" font-family="Anton, Impact, sans-serif" font-style="italic" font-size="20" fill="#c8202f" text-anchor="middle" transform="rotate(-6 331 290)">TOP 5</text>
+  <rect x="299" y="300" width="64" height="8" fill="#0072bc"/>
+  <rect x="299" y="314" width="64" height="6" fill="#333333"/>
+  <rect x="299" y="325" width="64" height="6" fill="#333333"/>
+  <!-- date bar -->
+  <rect x="140" y="350" width="232" height="34" fill="#111111"/>
+  <text x="256" y="376" font-family="Anton, Impact, sans-serif" font-size="24" fill="#ffffff" text-anchor="middle" letter-spacing="4">1970 – 2010</text>
+</g>
 </svg>
