@@ -188,7 +188,7 @@ select{flex:1;min-width:0}button{cursor:pointer;white-space:nowrap}
 }
 </style></head><body>
 <div class="wrap">
-<div class="ctl"><button id="prev" aria-label="Previous month">&larr;</button><select id="m" aria-label="Month"></select><select id="y" aria-label="Year"></select><button id="next" aria-label="Next month">&rarr;</button></div>
+<div class="ctl"><button id="prev" aria-label="Previous month">&larr;</button><select id="m" aria-label="Month"></select><select id="y" aria-label="Year"></select><button id="next" aria-label="Next month">&rarr;</button><button id="rand" class="icon-btn" aria-label="Random month" title="Jump to a random month">&#127922;</button></div>
 <div class="nav-bar">
   <div class="nav-tabs">
     <button class="tab on" id="tn">News</button>
@@ -218,7 +218,7 @@ select{flex:1;min-width:0}button{cursor:pointer;white-space:nowrap}
 </div></div>
 <script src="bundle.js"></script>
 <script>
-const APP_VERSION="2.9 (2026-12-11)";
+const APP_VERSION="3.0 (2026-12-20)";
 const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const TOPICS=[
   {key:"business",name:"Business and economy"},
@@ -790,6 +790,22 @@ box.addEventListener("touchend", (e)=>{
 
 $("prev").onclick=()=>step(-1);
 $("next").onclick=()=>step(1);
+function randomMonth(){
+  const cur=yS.value+"-"+String(+mS.value+1).padStart(2,"0");
+  const keys=Object.keys(window.ALL_DATA||{}).filter(k=>/^\d{4}-\d{2}$/.test(k));
+  const pool=keys.length>1?keys.filter(k=>k!==cur):keys;
+  if(!pool.length) return;
+  const pick=pool[Math.floor(Math.random()*pool.length)];
+  const [y,m]=pick.split("-").map(Number);
+  if(tab==="s") tab="n";
+  updateSelectors(y, m-1);
+  currentPage=1;
+  show().then(()=>{
+    $("msg").textContent="\u{1F3B2} Random jump: "+MONTHS[m-1]+" "+y;
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+}
+$("rand").onclick=randomMonth;
 mS.onchange=()=>{
   currentPage=1;
   show();
