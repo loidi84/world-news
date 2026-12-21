@@ -9804,98 +9804,66 @@ window.ALL_DATA['1996-10'] = {
       ]
     },
     {
-      "section": "PlayStation",
+      "section": "UK CD Top 5, All Formats (19 October, ELSPA / Chart-Track via Digitiser)",
       "kind": "games",
-      "source": "https://www.outofprintarchive.com/catalogue/cvg/CVG179.html (C&VG Issue 179 / ELSPA UK Chart, October 1996)",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-10-19.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Formula 1",
-          "by": "Psygnosis"
-        },
-        {
-          "pos": 2,
           "title": "Tekken 2",
-          "by": "Namco"
-        },
-        {
-          "pos": 3,
-          "title": "Resident Evil",
-          "by": "Virgin Interactive"
-        },
-        {
-          "pos": 4,
-          "title": "WipEout 2097",
-          "by": "Psygnosis"
-        },
-        {
-          "pos": 5,
-          "title": "Alien Trilogy",
-          "by": "Acclaim"
-        }
-      ]
-    },
-    {
-      "section": "PC",
-      "kind": "games",
-      "source": "https://www.outofprintarchive.com/catalogue/cvg/CVG179.html (C&VG Issue 179 / ELSPA UK Chart, October 1996)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Quake",
-          "by": "GT Interactive"
+          "by": "PlayStation"
         },
         {
           "pos": 2,
-          "title": "Grand Prix II",
-          "by": "MicroProse"
+          "title": "Formula 1",
+          "by": "PlayStation"
         },
         {
           "pos": 3,
-          "title": "Z",
-          "by": "Virgin Interactive"
-        },
-        {
-          "pos": 4,
           "title": "Championship Manager 2",
-          "by": "Domark"
+          "by": "PC"
+        },
+        {
+          "pos": 4,
+          "title": "Final Doom",
+          "by": "PlayStation"
         },
         {
           "pos": 5,
-          "title": "Civilization II",
-          "by": "MicroProse"
+          "title": "Network Rally Championship",
+          "by": "PC"
         }
       ]
     },
     {
-      "section": "Sega Saturn",
+      "section": "UK Cartridge Top 5 (19 October, ELSPA / Chart-Track via Digitiser)",
       "kind": "games",
-      "source": "https://www.outofprintarchive.com/catalogue/cvg/CVG179.html (C&VG Issue 179 / ELSPA UK Chart, October 1996)",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-10-19.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Tomb Raider",
-          "by": "Eidos Interactive"
+          "title": "Road Rash II",
+          "by": "Mega Drive"
         },
         {
           "pos": 2,
-          "title": "Nights into Dreams...",
-          "by": "Sega"
+          "title": "Mario & Yoshi",
+          "by": "Game Boy"
         },
         {
           "pos": 3,
-          "title": "Virtua Fighter 2",
-          "by": "Sega"
+          "title": "Desert Strike",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Sega Rally Championship",
-          "by": "Sega"
+          "title": "Toy Story",
+          "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Resident Evil",
-          "by": "Virgin Interactive"
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -9993,95 +9961,66 @@ window.ALL_DATA['1996-11'] = {
   ],
   "charts": [
     {
-      "section": "PlayStation",
+      "section": "UK CD Top 5, All Formats (23 November, ELSPA / Chart-Track via Digitiser)",
       "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-11-23.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Resident Evil",
-          "by": "Virgin Interactive"
+          "title": "Soviet Strike",
+          "by": "PlayStation"
         },
         {
           "pos": 2,
-          "title": "Bust-A-Move 2: Arcade Edition",
-          "by": "Acclaim"
+          "title": "Crash Bandicoot",
+          "by": "PlayStation"
         },
         {
           "pos": 3,
-          "title": "Alien Trilogy",
-          "by": "Acclaim"
+          "title": "Formula 1",
+          "by": "PlayStation"
         },
         {
           "pos": 4,
-          "title": "Ridge Racer Evolution",
-          "by": "Namco"
+          "title": "Flight Simulator 6.0",
+          "by": "PC"
         },
         {
           "pos": 5,
-          "title": "Fade To Black",
-          "by": "Electronic Arts"
+          "title": "Tekken 2",
+          "by": "PlayStation"
         }
       ]
     },
     {
-      "section": "PC",
+      "section": "UK Cartridge Top 5 (23 November, ELSPA / Chart-Track via Digitiser)",
       "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-11-23.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Quake",
-          "by": "GT Interactive"
+          "title": "Premier Manager 97",
+          "by": "Mega Drive"
         },
         {
           "pos": 2,
-          "title": "Z",
-          "by": "Virgin Interactive"
+          "title": "Toy Story",
+          "by": "Mega Drive"
         },
         {
           "pos": 3,
-          "title": "Grand Prix II",
-          "by": "MicroProse"
+          "title": "Sonic 3D",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Championship Manager 2",
-          "by": "Domark"
+          "title": "Mario & Yoshi",
+          "by": "Game Boy"
         },
         {
           "pos": 5,
-          "title": "Theme Park Classics",
-          "by": "Electronic Arts"
-        }
-      ]
-    },
-    {
-      "section": "Mega Drive",
-      "kind": "games",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Brian Lara Cricket '96",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 2,
-          "title": "Micro Machines 2",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 3,
           "title": "Worms",
-          "by": "Sega"
-        },
-        {
-          "pos": 4,
-          "title": "FIFA '96",
-          "by": "Electronic Arts"
-        },
-        {
-          "pos": 5,
-          "title": "Sonic And Knuckles",
-          "by": "Sega"
+          "by": "Mega Drive"
         }
       ]
     },
@@ -15524,39 +15463,34 @@ window.ALL_DATA['1993-01'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (January, Babbage's)",
+      "section": "UK Console Top 5 (20 January, Virgin Games Centre via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-01-20.htm",
       "entries": [
-        {
-          "pos": 1,
-          "title": "Tecmo Super Bowl",
-          "by": "NES"
-        },
-        {
-          "pos": 1,
-          "title": "Street Fighter II",
-          "by": "SNES"
-        },
-        {
-          "pos": 1,
-          "title": "Sonic the Hedgehog 2",
-          "by": "Mega Drive / Genesis"
-        },
-        {
-          "pos": 1,
-          "title": "Cobra Command",
-          "by": "Mega-CD / Sega CD"
-        },
         {
           "pos": 1,
           "title": "Super Mario Land 2",
           "by": "Game Boy"
         },
         {
-          "pos": 1,
+          "pos": 2,
           "title": "Sonic the Hedgehog 2",
-          "by": "Game Gear"
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Ecco the Dolphin",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "World of Illusion",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "John Madden Football '93",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -15742,39 +15676,34 @@ window.ALL_DATA['1993-02'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (February, Babbage's)",
+      "section": "UK Console Top 5 (17 February, Virgin Games Centre via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-02-17.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Tecmo Super Bowl",
-          "by": "NES"
+          "title": "Streets of Rage 2",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "John Madden Football '93",
+          "pos": 2,
+          "title": "Super Mario Kart",
           "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Sonic the Hedgehog 2",
-          "by": "Mega Drive / Genesis"
+          "pos": 3,
+          "title": "Road Rash II",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Cobra Command",
-          "by": "Mega-CD / Sega CD"
-        },
-        {
-          "pos": 1,
+          "pos": 4,
           "title": "Super Mario Land 2",
           "by": "Game Boy"
         },
         {
-          "pos": 1,
-          "title": "Columns",
-          "by": "Game Gear"
+          "pos": 5,
+          "title": "Desert Strike",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -15951,39 +15880,34 @@ window.ALL_DATA['1993-03'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (March, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (18 March, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-03-18.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Tecmo NBA Basketball",
-          "by": "NES"
+          "title": "PGA Tour Golf II",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Star Fox",
-          "by": "SNES"
-        },
-        {
-          "pos": 1,
-          "title": "Street Fighter II': Special Champion Edition",
-          "by": "Mega Drive / Genesis"
-        },
-        {
-          "pos": 1,
-          "title": "Jaguar XJ220",
-          "by": "Mega-CD / Sega CD"
-        },
-        {
-          "pos": 1,
-          "title": "Super Mario Land 2",
+          "pos": 2,
+          "title": "Lemmings",
           "by": "Game Boy"
         },
         {
-          "pos": 1,
-          "title": "Columns",
-          "by": "Game Gear"
+          "pos": 3,
+          "title": "Streets of Rage 2",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Super Mario Kart",
+          "by": "SNES"
+        },
+        {
+          "pos": 5,
+          "title": "Road Rash II",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -16175,39 +16099,34 @@ window.ALL_DATA['1993-04'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (April, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (21 April, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-04-21.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Tecmo NBA Basketball",
-          "by": "NES"
+          "title": "PGA Tour Golf II",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Star Fox",
+          "pos": 2,
+          "title": "Desert Strike",
           "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Street Fighter II': Special Champion Edition",
-          "by": "Mega Drive / Genesis"
+          "pos": 3,
+          "title": "Super Mario Kart",
+          "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Jaguar XJ220",
-          "by": "Mega-CD / Sega CD"
+          "pos": 4,
+          "title": "Ecco the Dolphin",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Super Mario Land 2",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 1,
-          "title": "Streets of Rage",
-          "by": "Game Gear"
+          "pos": 5,
+          "title": "Road Rash II",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -16371,39 +16290,34 @@ window.ALL_DATA['1993-05'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (May, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (20 May, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-05-20.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Tecmo NBA Basketball",
-          "by": "NES"
+          "title": "Super Kick Off",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Star Fox",
+          "pos": 2,
+          "title": "Super Star Wars",
           "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Street Fighter II': Special Champion Edition",
-          "by": "Mega Drive / Genesis"
+          "pos": 3,
+          "title": "PGA Tour Golf II",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "X-Men",
-          "by": "Mega-CD / Sega CD"
+          "pos": 4,
+          "title": "Tiny Toon Adventures",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Super Mario Land 2",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 1,
-          "title": "Streets of Rage",
-          "by": "Game Gear"
+          "pos": 5,
+          "title": "Super Mario Kart",
+          "by": "SNES"
         }
       ]
     },
@@ -16607,39 +16521,34 @@ window.ALL_DATA['1993-06'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (June, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (15 June, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-06-15.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Kirby's Adventure",
-          "by": "NES"
-        },
-        {
-          "pos": 1,
-          "title": "Star Fox",
+          "title": "Starwing",
           "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Street Fighter II': Special Champion Edition",
-          "by": "Mega Drive / Genesis"
+          "pos": 2,
+          "title": "Flashback",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "X-Men",
-          "by": "Mega-CD / Sega CD"
+          "pos": 3,
+          "title": "Super Kick Off",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Yoshi's Cookie",
-          "by": "Game Boy"
+          "pos": 4,
+          "title": "Fatal Fury",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Batman Returns",
-          "by": "Game Gear"
+          "pos": 5,
+          "title": "Ecco the Dolphin",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -16819,39 +16728,34 @@ window.ALL_DATA['1993-07'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (July, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (20 July, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-07-20.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Kirby's Adventure",
-          "by": "NES"
+          "title": "Micro Machines",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Star Fox",
+          "pos": 2,
+          "title": "Cool Spot",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Starwing",
           "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Street Fighter II': Special Champion Edition",
-          "by": "Mega Drive / Genesis"
+          "pos": 4,
+          "title": "Alien 3",
+          "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "X-Men",
-          "by": "Mega-CD / Sega CD"
-        },
-        {
-          "pos": 1,
-          "title": "Yoshi's Cookie",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 1,
-          "title": "Batman Returns",
-          "by": "Game Gear"
+          "pos": 5,
+          "title": "Flashback",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -17001,39 +16905,34 @@ window.ALL_DATA['1993-08'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (August, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (28 August, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-08-28.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Jurassic Park",
-          "by": "NES"
-        },
-        {
-          "pos": 1,
-          "title": "Star Fox",
+          "title": "Striker",
           "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Jurassic Park",
-          "by": "Mega Drive / Genesis"
+          "pos": 2,
+          "title": "Jungle Strike",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Ecco the Dolphin",
-          "by": "Mega-CD / Sega CD"
+          "pos": 3,
+          "title": "Micro Machines",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Yoshi's Cookie",
-          "by": "Game Boy"
+          "pos": 4,
+          "title": "Bubsy the Bobcat",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Batman Returns",
-          "by": "Game Gear"
+          "pos": 5,
+          "title": "Cool Spot",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -17214,39 +17113,34 @@ window.ALL_DATA['1993-09'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (September, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (18 September, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-09-18.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Jurassic Park",
-          "by": "NES"
-        },
-        {
-          "pos": 1,
-          "title": "Star Fox",
+          "title": "Striker",
           "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Mortal Kombat",
-          "by": "Mega Drive / Genesis"
+          "pos": 2,
+          "title": "Jungle Strike",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Ecco the Dolphin",
-          "by": "Mega-CD / Sega CD"
+          "pos": 3,
+          "title": "Jurassic Park",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Yoshi's Cookie",
-          "by": "Game Boy"
+          "pos": 4,
+          "title": "Micro Machines",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Mortal Kombat",
-          "by": "Game Gear"
+          "pos": 5,
+          "title": "Bubsy the Bobcat",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -17425,39 +17319,34 @@ window.ALL_DATA['1993-10'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (October, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (16 October, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-10-16.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Tetris 2",
-          "by": "NES"
+          "title": "Mortal Kombat",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Jurassic Park",
+          "pos": 2,
+          "title": "Super Mario All-Stars",
           "by": "SNES"
         },
         {
-          "pos": 1,
+          "pos": 3,
+          "title": "Street Fighter II Turbo",
+          "by": "SNES"
+        },
+        {
+          "pos": 4,
           "title": "Mortal Kombat",
-          "by": "Mega Drive / Genesis"
+          "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Ecco the Dolphin",
-          "by": "Mega-CD / Sega CD"
-        },
-        {
-          "pos": 1,
-          "title": "Wave Race",
+          "pos": 5,
+          "title": "Mortal Kombat",
           "by": "Game Boy"
-        },
-        {
-          "pos": 1,
-          "title": "Mortal Kombat",
-          "by": "Game Gear"
         }
       ]
     },
@@ -17628,39 +17517,34 @@ window.ALL_DATA['1993-11'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (November, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (13 November, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-11-13.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Tetris 2",
-          "by": "NES"
+          "title": "Street Fighter II",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "The Lost Vikings",
+          "pos": 2,
+          "title": "F1",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Mortal Kombat",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Super Mario All-Stars",
           "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Sonic Spinball",
-          "by": "Mega Drive / Genesis"
-        },
-        {
-          "pos": 1,
-          "title": "Lethal Enforcers",
-          "by": "Mega-CD / Sega CD"
-        },
-        {
-          "pos": 1,
-          "title": "Kirby's Pinball Land",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 1,
-          "title": "Mortal Kombat",
-          "by": "Game Gear"
+          "pos": 5,
+          "title": "Aladdin",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -17846,39 +17730,34 @@ window.ALL_DATA['1993-12'] = {
       ]
     },
     {
-      "section": "US Best-Sellers by Format (December, Babbage's)",
+      "section": "UK All-Formats Console Top 5 (18 December, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-12-18.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Tetris 2",
-          "by": "NES"
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Super Bomberman",
+          "pos": 2,
+          "title": "Aladdin",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic Spinball",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Super Mario All-Stars",
           "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Sonic Spinball",
-          "by": "Mega Drive / Genesis"
-        },
-        {
-          "pos": 1,
-          "title": "Sonic CD",
-          "by": "Mega-CD / Sega CD"
-        },
-        {
-          "pos": 1,
-          "title": "The Legend of Zelda: Link's Awakening",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 1,
-          "title": "Mortal Kombat",
-          "by": "Game Gear"
+          "pos": 5,
+          "title": "Street Fighter II",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -21086,6 +20965,38 @@ window.ALL_DATA['1995-05'] = {
       ]
     },
     {
+      "section": "UK All-Formats Top 5 (May, CVG / HMV)",
+      "kind": "games",
+      "source": "https://archive.org/details/computer_and_video_games-162-may-1995-uk-preliminary-version",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Discworld",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 2,
+          "title": "Dark Forces",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 3,
+          "title": "International Superstar Soccer",
+          "by": "SNES"
+        },
+        {
+          "pos": 4,
+          "title": "NBA Jam Tournament Edition",
+          "by": "SNES / Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Sensible World of Soccer",
+          "by": "Amiga"
+        }
+      ]
+    },
+    {
       "section": "UK Cinema Box Office No. 1s",
       "kind": "film",
       "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
@@ -22858,6 +22769,70 @@ window.ALL_DATA['1996-02'] = {
       ]
     },
     {
+      "section": "UK CD Console Top 5 (10 February, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-02-10.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sega Rally",
+          "by": "Saturn"
+        },
+        {
+          "pos": 2,
+          "title": "Krazy Ivan",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Doom",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "FIFA Soccer 96",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Destruction Derby",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (10 February, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-02-10.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Donkey Kong Country 2",
+          "by": "SNES"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic & Knuckles",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Yoshi's Island",
+          "by": "SNES"
+        },
+        {
+          "pos": 5,
+          "title": "Premier Manager",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
       "section": "UK Cinema Box Office No. 1s",
       "kind": "film",
       "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
@@ -23000,6 +22975,70 @@ window.ALL_DATA['1996-03'] = {
           "pos": 5,
           "title": "Give Me a Little More Time",
           "by": "Gabrielle"
+        }
+      ]
+    },
+    {
+      "section": "UK CD Console Top 5 (23 March, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-03-23.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Actua Soccer",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Total NBA '96",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "D",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Road Rash",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Doom",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (23 March, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-03-23.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Sonic & Knuckles",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Donkey Kong Country 2",
+          "by": "SNES"
+        },
+        {
+          "pos": 4,
+          "title": "Killer Instinct",
+          "by": "SNES"
+        },
+        {
+          "pos": 5,
+          "title": "Yoshi's Island",
+          "by": "SNES"
         }
       ]
     },
@@ -23172,6 +23211,70 @@ window.ALL_DATA['1996-04'] = {
       ]
     },
     {
+      "section": "UK CD Console Top 5 (20 April, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-04-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Alien Trilogy",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "The Need for Speed",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Total NBA '96",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Actua Soccer",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Magic Carpet",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (20 April, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-04-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Toy Story",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Killer Instinct",
+          "by": "SNES"
+        },
+        {
+          "pos": 4,
+          "title": "Donkey Kong Country 2",
+          "by": "SNES"
+        },
+        {
+          "pos": 5,
+          "title": "Sonic & Knuckles",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
       "section": "UK Cinema Box Office No. 1s",
       "kind": "film",
       "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
@@ -23318,6 +23421,70 @@ window.ALL_DATA['1996-05'] = {
       ]
     },
     {
+      "section": "UK CD Console Top 5 (18 May, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-05-18.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Alien Trilogy",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Panzer Dragoon II Zwei",
+          "by": "Saturn"
+        },
+        {
+          "pos": 3,
+          "title": "Descent",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "True Pinball",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "The Need for Speed",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (18 May, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-05-18.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Toy Story",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic & Knuckles",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Donkey Kong Country 2",
+          "by": "SNES"
+        },
+        {
+          "pos": 5,
+          "title": "Killer Instinct",
+          "by": "SNES"
+        }
+      ]
+    },
+    {
       "section": "UK Cinema Box Office No. 1s",
       "kind": "film",
       "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
@@ -23339,7 +23506,27 @@ window.ALL_DATA['1996-05'] = {
         }
       ]
     }
-  ]
+  ],
+  "gaming": {
+    "title": "UEFA Euro 96 England",
+    "developer": "Gremlin Interactive",
+    "publisher": "Sega (Saturn) / Gremlin Interactive (MS-DOS)",
+    "platforms": [
+      "Sega Saturn",
+      "MS-DOS"
+    ],
+    "genre": "Football",
+    "reviewScore": "94%",
+    "reviewQuote": "The tidiest graphics and most dynamic animation of any footy game on the Saturn",
+    "reviewSource": "Sega Saturn Magazine",
+    "headline": "Football Comes Home, on Disc",
+    "gameplay": "Released on **30 May**, just in time for the real thing, the official Euro 96 game lets you play the **full tournament** or friendlies with all sixteen qualified nations at all eight host stadiums. **Barry Davies** commentates from a script of some 30,000 words, and PC owners could play online, up to 20 at a time, over **BT's Wireplay** network.",
+    "reception": "*Sega Saturn Magazine* gave it 94%, and *Sega Power* awarded 90%, declaring that it left *FIFA* well behind. It was a **big hit in the UK**, and helped to sell the Saturn itself.",
+    "impact": "Built on the *Actua Soccer* engine with nearly twice as many motion-capture frames, it was the **first PC game to use Wireplay**, which went on to support more than 100 others.",
+    "wiki": "UEFA Euro 96 England",
+    "youtube": "UEFA Euro 96 England Saturn gameplay",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_96_England"
+  }
 };
 window.ALL_DATA['1996-06'] = {
   "month": "1996-06",
@@ -23460,6 +23647,70 @@ window.ALL_DATA['1996-06'] = {
           "pos": 5,
           "title": "Because You Loved Me",
           "by": "Celine Dion"
+        }
+      ]
+    },
+    {
+      "section": "UK CD Console Top 5 (15 June, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-06-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Adidas Power Soccer",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "UEFA Euro 96 England",
+          "by": "Saturn"
+        },
+        {
+          "pos": 3,
+          "title": "Ridge Racer Revolution",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Street Fighter Alpha",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Alien Trilogy",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (15 June, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-06-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Brian Lara Cricket 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Toy Story",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Sonic & Knuckles",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Donkey Kong Country 2",
+          "by": "SNES"
         }
       ]
     },
@@ -23627,6 +23878,70 @@ window.ALL_DATA['1996-07'] = {
       ]
     },
     {
+      "section": "UK CD Console Top 5 (20 July, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-07-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Fade to Black",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Track & Field",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Space Hulk: Vengeance of the Blood Angels",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Adidas Power Soccer",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Ridge Racer Revolution",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (20 July, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-07-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Brian Lara Cricket 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Olympic Summer Games",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Toy Story",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Donkey Kong Land",
+          "by": "Game Boy"
+        }
+      ]
+    },
+    {
       "section": "UK Cinema Box Office No. 1s",
       "kind": "film",
       "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
@@ -23769,6 +24084,70 @@ window.ALL_DATA['1996-08'] = {
           "pos": 5,
           "title": "How Bizarre",
           "by": "OMC"
+        }
+      ]
+    },
+    {
+      "section": "UK CD Console Top 5 (17 August, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-08-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Fade to Black",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Track & Field",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Olympic Games",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Loaded",
+          "by": "Saturn"
+        },
+        {
+          "pos": 5,
+          "title": "Worms: Reinforcements",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (17 August, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-08-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Olympic Summer Games",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Micro Machines 2",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Mario & Yoshi",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 4,
+          "title": "Brian Lara Cricket 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Worms",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -23931,6 +24310,70 @@ window.ALL_DATA['1996-09'] = {
       ]
     },
     {
+      "section": "UK CD Top 5, All Formats (21 September, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-09-21.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Formula 1",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Quake",
+          "by": "PC"
+        },
+        {
+          "pos": 3,
+          "title": "Grand Prix 2",
+          "by": "PC"
+        },
+        {
+          "pos": 4,
+          "title": "Resident Evil",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Z",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (21 September, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-09-21.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mario & Yoshi",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Brian Lara Cricket 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Micro Machines 2",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Worms",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
       "section": "UK Cinema Box Office No. 1s",
       "kind": "film",
       "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
@@ -24085,6 +24528,70 @@ window.ALL_DATA['1996-12'] = {
           "pos": 5,
           "title": "Horny",
           "by": "Mark Morrison"
+        }
+      ]
+    },
+    {
+      "section": "UK CD Top 5, All Formats (14 December, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-12-14.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 97",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Command & Conquer: Red Alert",
+          "by": "PC"
+        },
+        {
+          "pos": 3,
+          "title": "Tomb Raider",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Die Hard Trilogy",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Formula 1",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (14 December, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-12-14.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 97",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Sonic 3D",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Toy Story",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Premier Manager 97",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Mario & Yoshi",
+          "by": "Game Boy"
         }
       ]
     },
@@ -26643,7 +27150,7 @@ window.ALL_DATA['1997-12'] = {
     {
       "section": "UK Cinema Box Office No. 1s",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom ; weekend of 19–21 Dec: https://www.25thframe.co.uk/box-office/box-office.php?chart=19971219&full=true",
       "entries": [
         {
           "pos": 1,
@@ -26653,7 +27160,7 @@ window.ALL_DATA['1997-12'] = {
         {
           "pos": 1,
           "title": "Tomorrow Never Dies",
-          "by": "weekend ending 14 Dec"
+          "by": "weekends ending 14 and 21 Dec"
         },
         {
           "pos": 1,

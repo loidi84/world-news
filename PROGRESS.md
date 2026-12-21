@@ -133,7 +133,7 @@
 | 1995-02 | Done | 9 | 3 | *Star Wars: Dark Forces* | barings collapse, richey edwards disappears, fred perry dies, think twice number one, star trek generations |
 | 1995-03 | Done | 6 | 3 | *Chrono Trigger* | cantona sentenced, queen northern ireland south africa, uncensored 1995, love can build a bridge, disclosure number one |
 | 1995-04 | Done | 5 | 3 | *Mortal Kombat 3* | wrestlemania xi, back for good number one, phoneday, dumb and dumber, daewoo uk launch |
-| 1995-05 | Done | 8 | 2 | *Light Crusader* | harold wilson dies, local elections 1995, oasis some might say, blackburn champions, robson jerome unchained melody |
+| 1995-05 | Done | 8 | 3 | *Light Crusader* | harold wilson dies, local elections 1995, oasis some might say, blackburn champions, robson jerome unchained melody |
 | 1995-06 | Done | 7 | 3 | *Star Trek: The Next Generation – A Final Unity* | major resigns leader, bergkamp arsenal, common people u2, great american bash 1995, heatwave 1995 |
 | 1995-07 | Done | 6 | 3 | *Castlevania: Dracula X* | major wins leadership, batman forever, collymore liverpool, boom boom boom, bash at the beach 1995 |
 | 1995-08 | Done | 5 | 3 | *Tekken 2* | blur oasis country house, waterworld die hard, summerslam 1995, sunday pub hours, riverside stadium |
@@ -142,17 +142,17 @@
 | 1995-11 | Done | 8 | 3 | *Worms* | diana panorama, survivor series 1995, rose west guilty, goldeneye, robson jerome i believe |
 | 1995-12 | Done | 8 | 4 | *Donkey Kong Country 2: Diddy's Kong Quest* | leeson jailed, earth song christmas, queen urges divorce, philip lawrence, rotblat nobel |
 | 1996-01 | Done | 7 | 3 | *Duke Nukem 3D* | venables to quit england, scargill socialist labour, jesus to a child number one, maxwell brothers cleared, seven record opening |
-| 1996-02 | Done | 7 | 2 | *Pocket Monsters Red and Green* | docklands bombing, jarvis cocker brits, diana agrees divorce, rail franchises begin, spaceman number one |
-| 1996-03 | Done | 6 | 2 | *Civilization II* | dunblane massacre, bse cjd link, wrestlemania xii, how deep is your love, toy story record |
-| 1996-04 | Done | 7 | 2 | *Resident Evil* | return of the mack, south east staffordshire, yorks divorce, new unitary authorities, john squire leaves roses |
-| 1996-05 | Done | 6 | 2 | — | man united double, local elections hoddle, gina g number one, jon pertwee dies, slamboree 1996 |
-| 1996-06 | Done | 7 | 2 | *Super Mario 64* | manchester bombing, euro 96 opens, england out on penalties, killing me softly, sex pistols reform |
-| 1996-07 | Done | 7 | 2 | *Nights into Dreams* | dolly the sheep, bash at the beach 1996, shearer world record, forever love number one, olympic gold redgrave |
-| 1996-08 | Done | 6 | 2 | *Quake* | oasis knebworth, wannabe number one, charles diana divorce, frank whittle dies, independence day record |
-| 1996-09 | Done | 7 | 2 | *Crash Bandicoot* | oasis mtv awards, ready or not number one, fall brawl 1996, changing rooms begins, harding labour donation |
+| 1996-02 | Done | 7 | 4 | *Pocket Monsters Red and Green* | docklands bombing, jarvis cocker brits, diana agrees divorce, rail franchises begin, spaceman number one |
+| 1996-03 | Done | 6 | 4 | *Civilization II* | dunblane massacre, bse cjd link, wrestlemania xii, how deep is your love, toy story record |
+| 1996-04 | Done | 7 | 4 | *Resident Evil* | return of the mack, south east staffordshire, yorks divorce, new unitary authorities, john squire leaves roses |
+| 1996-05 | Done | 6 | 4 | *UEFA Euro 96 England* | man united double, local elections hoddle, gina g number one, jon pertwee dies, slamboree 1996 |
+| 1996-06 | Done | 7 | 4 | *Super Mario 64* | manchester bombing, euro 96 opens, england out on penalties, killing me softly, sex pistols reform |
+| 1996-07 | Done | 7 | 4 | *Nights into Dreams* | dolly the sheep, bash at the beach 1996, shearer world record, forever love number one, olympic gold redgrave |
+| 1996-08 | Done | 6 | 4 | *Quake* | oasis knebworth, wannabe number one, charles diana divorce, frank whittle dies, independence day record |
+| 1996-09 | Done | 7 | 4 | *Crash Bandicoot* | oasis mtv awards, ready or not number one, fall brawl 1996, changing rooms begins, harding labour donation |
 | 1996-10 | Pilot | 8 | 4 | *Tomb Raider* | Buried Alive, Two Fat Ladies, Cullen Report, Newcastle 5-0, Spice Girls |
 | 1996-11 | Sample | 4 | 4 | *Command & Conquer: Red Alert* | Original C&VG November 1996 sample |
-| 1996-12 | Done | 7 | 2 | *Command & Conquer: Red Alert* | gorst resigns whip, british nobel winners, dunblane number one, unemployment below two million, starrcade 1996 |
+| 1996-12 | Done | 7 | 4 | *Command & Conquer: Red Alert* | gorst resigns whip, british nobel winners, dunblane number one, unemployment below two million, starrcade 1996 |
 | 1997-01 | Done | 9 | 3 | *Diablo* | keegan quits newcastle, bullimore rescued, diana landmines, monarchy phone vote, chris evans quits radio 1 |
 | 1997-02 | Done | 10 | 3 | *Mario Kart 64* | mail lawrence front page, dolly announced, stephen restorick, union jack dress, hindley whole life |
 | 1997-03 | Done | 10 | 3 | *Turok: Dinosaur Hunter* | channel 5 launches, n64 uk launch, sun backs blair, wrestlemania 13, teletubbies begins |
@@ -190,4 +190,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 ## 1997 sourcing note
 - Games charts are the official ELSPA / Chart-Track "Leisure Software All Formats" top 5, read from dated screenshots of Teletext's *Digitiser* page (superpage58.com). The date in each section heading is the date of the archived page, so sales are from about a week earlier.
 - 22 November 1997: Teletext printed *Final Fantasy VII* as PC. It is listed as PlayStation, the only version out at the time.
-- Cinema: no figure is listed for the weekend ending 21 December (blank in the source).
+- Cinema: the weekend of 19–21 December 1997 is blank in the Wikipedia list; *Tomorrow Never Dies* (£3,248,776, second week) comes from https://www.25thframe.co.uk/box-office/box-office.php?chart=19971219&full=true (added in v3.4).
+
+## v3.4 games chart update (21/12/2026; replaces the 1993, May 1995 and 1996 chart notes above)
+- 1993: the US Babbage's lists were replaced by the UK all-formats console top 5 from Teletext's *Digitiser* (official ELSPA / Gallup chart). January and February are from one retailer, Virgin Games Centre.
+- May 1995: top 5 of the CVG / HMV all-formats chart, issue 162 p. 113, read from the Internet Archive scan.
+- 1996 February to December: official ELSPA CD and cartridge top 5s from *Digitiser* (Gallup in February, Chart-Track after). The CD chart covers consoles only until August and includes PC from September. No single all-formats chart was found. January keeps the CVG 170 chart.
+- October and November 1996: these replaced the earlier pilot charts. October's listed *Resident Evil* on Saturn, a version not released until 1997, and November's had no source.
+- May 1996 now has a spotlight, *UEFA Euro 96 England*. August 1993 still has none.
+- The date in each section heading is the date of the archived Teletext page. Full source list, with fallbacks and rejected sources: games-chart-sources.md in the Claude project files.
