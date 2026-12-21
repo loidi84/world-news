@@ -24130,3 +24130,2556 @@ window.ALL_DATA['1996-12'] = {
     "source": "https://en.wikipedia.org/wiki/Command_&_Conquer:_Red_Alert"
   }
 };
+window.ALL_DATA['1997-01'] = {
+  "month": "1997-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-01-05-evita-number-one",
+      "date": "1997-01-05",
+      "topic": "film",
+      "text": "5 January saw *Evita* climb to **No. 1 at the UK box office** in its third week of release, taking **£2,068,488** over the weekend. It stayed there until early February.",
+      "wiki": "Evita (1996 film)",
+      "youtube": "Evita 1996 trailer Madonna",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1997-01-05-keegan-quits-newcastle",
+      "date": "1997-01-05",
+      "topic": "sport",
+      "text": "5 January saw **Kevin Keegan** resign as manager of **Newcastle United**, saying he had taken the club as far as he could. **Kenny Dalglish** was appointed in his place.",
+      "wiki": "Kevin Keegan",
+      "youtube": "Kevin Keegan resigns Newcastle 1997",
+      "source": "https://en.wikipedia.org/wiki/1996%E2%80%9397_in_English_football",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-01-07-monarchy-phone-vote",
+      "date": "1997-01-07",
+      "topic": "politics",
+      "text": "7 January saw ITV put the monarchy to a **live studio debate and phone vote**. Around **2.6 million** people rang in and 66 per cent chose to keep it, though Carlton had to extend the deadline because so many callers couldn't get through.",
+      "wiki": "Monarchy of the United Kingdom",
+      "youtube": "Monarchy The Nation Decides 1997 ITV debate",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-01-09-bullimore-rescued",
+      "date": "1997-01-09",
+      "topic": "sport",
+      "text": "9 January saw yachtsman **Tony Bullimore** rescued from the **Southern Ocean** by the Australian Navy. He had survived for days inside the upturned hull of his boat after it capsized during the **Vendée Globe** round-the-world race.",
+      "wiki": "Tony Bullimore",
+      "youtube": "Tony Bullimore rescue 1997",
+      "source": "https://en.wikipedia.org/wiki/Tony_Bullimore",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-01-15-diana-landmines",
+      "date": "1997-01-15",
+      "topic": "politics",
+      "text": "15 January saw **Diana, Princess of Wales**, call for an **international ban on landmines**. The same day's figures put unemployment at 1,884,700, its lowest since January 1991.",
+      "wiki": "Diana, Princess of Wales",
+      "youtube": "Princess Diana landmines Angola 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-01-16-chris-evans-quits-radio-1",
+      "date": "1997-01-16",
+      "topic": "music",
+      "text": "16 January saw **Chris Evans** resign from **BBC Radio 1** after being refused a **four-day week**. He had added 700,000 listeners to the breakfast show since joining in 1995.",
+      "wiki": "Chris Evans (presenter)",
+      "youtube": "Chris Evans leaves Radio 1 breakfast show 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-01-19-royal-rumble-1997",
+      "date": "1997-01-19",
+      "topic": "wrestling",
+      "text": "19 January saw **Shawn Michaels** beat **Sycho Sid** for the WWF Championship at the *Royal Rumble* in San Antonio, Texas. **Stone Cold Steve Austin** won the Rumble match itself.",
+      "wiki": "Royal Rumble (1997)",
+      "youtube": "WWF Royal Rumble 1997 Shawn Michaels Sycho Sid",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-01-19-your-woman-number-one",
+      "date": "1997-01-19",
+      "topic": "music",
+      "text": "19 January saw **White Town** go straight in at **No. 1** with *Your Woman*, knocking Tori Amos's *Professional Widow* off the top after a single week.",
+      "wiki": "Your Woman",
+      "youtube": "White Town Your Woman",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970119/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-01-30-swampy-emerges",
+      "date": "1997-01-30",
+      "topic": "politics",
+      "text": "30 January saw the road protester **Swampy**, otherwise Daniel Hooper, emerge from the tunnels beneath the **A30 extension** site in Devon. He was the last protester out, and came up famous.",
+      "wiki": "Swampy (environmentalist)",
+      "youtube": "Swampy A30 Fairmile tunnel protest",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970119/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Your Woman",
+          "by": "White Town"
+        },
+        {
+          "pos": 2,
+          "title": "Professional Widow (It's Got to Be Big)",
+          "by": "Tori Amos"
+        },
+        {
+          "pos": 3,
+          "title": "Say What You Want",
+          "by": "Texas"
+        },
+        {
+          "pos": 4,
+          "title": "Quit Playing Games (With My Heart)",
+          "by": "Backstreet Boys"
+        },
+        {
+          "pos": 5,
+          "title": "Where Do You Go",
+          "by": "No Mercy"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (18 January, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-01-18.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 97",
+          "by": "Multi-format"
+        },
+        {
+          "pos": 2,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        },
+        {
+          "pos": 3,
+          "title": "Command & Conquer: Red Alert",
+          "by": "PC"
+        },
+        {
+          "pos": 4,
+          "title": "Die Hard Trilogy",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Command & Conquer",
+          "by": "PlayStation / PC / Saturn"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Evita",
+          "by": "weekends ending 5, 12, 19 and 26 Jan"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Diablo",
+    "developer": "Blizzard North",
+    "publisher": "Blizzard Entertainment",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Action role-playing",
+    "reviewSource": "PC Data (US sales)",
+    "headline": "Something Nasty Under Tristram",
+    "gameplay": "A lone hero heads beneath the town of **Tristram** and fights down through **sixteen randomly generated dungeon levels**, ending in Hell with **Diablo**, the Lord of Terror. It reached North American shops around New Year; Europe's official release came later in the year.",
+    "reception": "It went straight in at No. 1 on PC Data's American computer games chart for January and stayed there for three more months. The studio had hoped to sell 100,000 copies; worldwide sales passed **a million** by late November.",
+    "impact": "It launched one of Blizzard's biggest series, with *Diablo II* following in 2000, and its random dungeons and online play are still cited among the reasons it is ranked with the greatest games.",
+    "wiki": "Diablo (video game)",
+    "youtube": "Diablo 1997 PC gameplay",
+    "source": "https://en.wikipedia.org/wiki/Diablo_(video_game)"
+  }
+};
+window.ALL_DATA['1997-02'] = {
+  "month": "1997-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-02-04-hindley-whole-life",
+      "date": "1997-02-04",
+      "topic": "politics",
+      "text": "4 February saw Moors murderer **Myra Hindley** told by Home Secretary **Michael Howard** that she will **never be released**. She has already served more than 30 years.",
+      "wiki": "Myra Hindley",
+      "youtube": "Myra Hindley whole life tariff 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-02-06-diane-blood-ruling",
+      "date": "1997-02-06",
+      "topic": "science",
+      "text": "6 February saw the **Court of Appeal** rule that **Diane Blood** can be inseminated with the sperm of her late husband Stephen, ending a legal fight that began just after his death two years ago.",
+      "wiki": "1997 in the United Kingdom",
+      "youtube": "Diane Blood court case 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-02-09-ransom-february-record",
+      "date": "1997-02-09",
+      "topic": "film",
+      "text": "9 February saw *Ransom* take over at **No. 1 at the UK box office** with **£3,283,302**, a record for a February weekend. It held on for three weekends.",
+      "wiki": "Ransom (1996 film)",
+      "youtube": "Ransom 1996 trailer Mel Gibson",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1997-02-12-stephen-restorick",
+      "date": "1997-02-12",
+      "topic": "deaths",
+      "text": "12 February saw **Lance Bombardier Stephen Restorick**, 23, shot dead by a sniper at a checkpoint in **Bessbrook, County Armagh**. He was the last British soldier killed by the Provisional IRA.",
+      "wiki": "1997 in the United Kingdom",
+      "youtube": "Stephen Restorick Bessbrook 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-02-14-mail-lawrence-front-page",
+      "date": "1997-02-14",
+      "topic": "politics",
+      "text": "14 February saw the *Daily Mail* name **five young men** on its front page and accuse them of murdering **Stephen Lawrence**. An inquest had found the day before that the teenager was unlawfully killed in an unprovoked **racist attack** in 1993.",
+      "wiki": "Murder of Stephen Lawrence",
+      "youtube": "Stephen Lawrence Daily Mail front page 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-02-16-final-four",
+      "date": "1997-02-16",
+      "topic": "wrestling",
+      "text": "16 February saw **Bret Hart** win the vacant **WWF Championship** at *In Your House 13: Final Four* in Chattanooga, outlasting **Steve Austin**, Vader and The Undertaker in a four-man elimination match.",
+      "wiki": "In Your House 13: Final Four",
+      "youtube": "WWF In Your House Final Four 1997 Bret Hart",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-02-16-dont-speak-number-one",
+      "date": "1997-02-16",
+      "topic": "music",
+      "text": "16 February saw **No Doubt** go to **No. 1** with *Don't Speak*. It sold 195,000 copies that week and stayed at the top for three.",
+      "wiki": "Don't Speak",
+      "youtube": "No Doubt Don't Speak",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-02-22-dolly-announced",
+      "date": "1997-02-22",
+      "topic": "science",
+      "text": "22 February saw the **Roslin Institute** reveal that it had cloned a sheep. **Dolly** was already seven months old by the time the world was told.",
+      "wiki": "Dolly (sheep)",
+      "youtube": "Dolly the sheep announcement 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-02-24-union-jack-dress",
+      "date": "1997-02-24",
+      "topic": "music",
+      "text": "24 February saw **Geri Halliwell** take the stage at the **Brit Awards** in a **Union Jack dress**, a black number improved by her sister with a tea towel. The Spice Girls won best single for *Wannabe* and best video.",
+      "wiki": "Brit Awards 1997",
+      "youtube": "Spice Girls Brit Awards 1997 Union Jack dress",
+      "source": "https://en.wikipedia.org/wiki/Brit_Awards_1997",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-02-27-wirral-south",
+      "date": "1997-02-27",
+      "topic": "politics",
+      "text": "27 February saw Labour win the **Wirral South by-election**, wiping out the government's **Commons majority** once again with a general election only months away.",
+      "wiki": "1997 Wirral South by-election",
+      "youtube": "Wirral South by-election 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970216/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't Speak",
+          "by": "No Doubt"
+        },
+        {
+          "pos": 2,
+          "title": "I Shot the Sheriff",
+          "by": "Warren G"
+        },
+        {
+          "pos": 3,
+          "title": "Where Do You Go",
+          "by": "No Mercy"
+        },
+        {
+          "pos": 4,
+          "title": "The Day We Find Love",
+          "by": "911"
+        },
+        {
+          "pos": 5,
+          "title": "Don't Let Go (Love)",
+          "by": "En Vogue"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (20 February, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-02-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA 97",
+          "by": "Multi-format"
+        },
+        {
+          "pos": 3,
+          "title": "Destruction Derby 2",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Cool Boarders",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Command & Conquer: Red Alert",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Evita",
+          "by": "weekend ending 2 Feb"
+        },
+        {
+          "pos": 1,
+          "title": "Ransom",
+          "by": "weekends ending 9, 16 and 23 Feb"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mario Kart 64",
+    "developer": "Nintendo EAD",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "Kart racing",
+    "reviewSource": "Computer and Video Games",
+    "headline": "Four on the Sofa",
+    "gameplay": "Mario and friends race karts around tracks drawn from the Super Mario games, picking up **item boxes** to hinder everyone else. There's a Grand Prix mode and a last-man-standing **battle mode**. America got it on **10 February**; Britain had to wait until **24 June**.",
+    "reception": "Reviews were favourable, especially for the multiplayer. *Computer and Video Games* grumbled that winning depended too much on getting the right power-up, a complaint every family has since repeated.",
+    "impact": "It sold **9.87 million** copies, second only to *Super Mario 64* on the console, and went straight in at No. 1 on the UK all-formats chart that June.",
+    "wiki": "Mario Kart 64",
+    "youtube": "Mario Kart 64 gameplay N64",
+    "source": "https://en.wikipedia.org/wiki/Mario_Kart_64"
+  }
+};
+window.ALL_DATA['1997-03'] = {
+  "month": "1997-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-03-01-n64-uk-launch",
+      "date": "1997-03-01",
+      "topic": "games",
+      "text": "1 March saw the **Nintendo 64** finally go on sale in **Europe**. By the middle of the month *Super Mario 64* was No. 1 on the UK all-formats chart, with *Turok: Dinosaur Hunter* new at No. 2.",
+      "wiki": "Nintendo 64",
+      "youtube": "Nintendo 64 UK launch 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_video_games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-03-09-mama-number-one",
+      "date": "1997-03-09",
+      "topic": "music",
+      "text": "9 March saw the **Spice Girls** go straight in at **No. 1** with *Mama / Who Do You Think You Are*, this year's **Comic Relief** single. They are the first act to top the chart with each of their **first four singles**.",
+      "wiki": "Mama (Spice Girls song)",
+      "youtube": "Spice Girls Who Do You Think You Are Comic Relief",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-03-11-sir-paul-mccartney",
+      "date": "1997-03-11",
+      "topic": "music",
+      "text": "11 March saw **Paul McCartney** receive his **knighthood** from the Queen.",
+      "wiki": "Paul McCartney",
+      "youtube": "Paul McCartney knighthood 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-03-18-sun-backs-blair",
+      "date": "1997-03-18",
+      "topic": "politics",
+      "text": "18 March saw *The Sun* switch sides and back **Tony Blair**, calling the Conservatives \"tired, divided and rudderless\". It came a day after **John Major** named **1 May** as election day.",
+      "wiki": "1997 United Kingdom general election",
+      "youtube": "The Sun Backs Blair 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-03-21-wilbert-awdry-dies",
+      "date": "1997-03-21",
+      "topic": "deaths",
+      "text": "21 March saw the **Rev. W. Awdry**, creator of *The Railway Series* and **Thomas the Tank Engine**, die at home in Stroud, Gloucestershire.",
+      "wiki": "Wilbert Awdry",
+      "youtube": "Rev W Awdry Thomas the Tank Engine",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-03-22-hale-bopp",
+      "date": "1997-03-22",
+      "topic": "science",
+      "text": "22 March saw **Comet Hale–Bopp** make its **closest approach to Earth**. It was one of the brightest comets in decades and could be seen without a telescope for a record 18 months.",
+      "wiki": "Comet Hale–Bopp",
+      "youtube": "Comet Hale-Bopp 1997",
+      "source": "https://en.wikipedia.org/wiki/1997",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-03-23-wrestlemania-13",
+      "date": "1997-03-23",
+      "topic": "wrestling",
+      "text": "23 March saw **The Undertaker** beat **Sycho Sid** for the WWF Championship at *WrestleMania 13* near Chicago. **Bret Hart** against **Steve Austin**, lower on the bill, was later voted match of the year by *Pro Wrestling Illustrated*.",
+      "wiki": "WrestleMania 13",
+      "youtube": "WrestleMania 13 Bret Hart Steve Austin",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-03-23-star-wars-returns",
+      "date": "1997-03-23",
+      "topic": "film",
+      "text": "23 March saw the *Star Wars* **Special Edition** open at **No. 1**, twenty years after the original film. Its **£3,702,720** weekend was a March record, beating *Toy Story*.",
+      "wiki": "Star Wars (film)",
+      "youtube": "Star Wars Special Edition 1997 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-03-30-channel-5-launches",
+      "date": "1997-03-30",
+      "topic": "film",
+      "text": "30 March saw **Channel 5**, Britain's fifth terrestrial channel, launch at 6pm. The **Spice Girls** opened proceedings with a rewritten *5-4-3-2-1*, followed by a new soap, *Family Affairs*.",
+      "wiki": "5 (British TV channel)",
+      "youtube": "Channel 5 launch 1997 Spice Girls",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-03-31-teletubbies-begins",
+      "date": "1997-03-31",
+      "topic": "film",
+      "text": "31 March saw *Teletubbies* arrive on **BBC2**. Parents objected at first because it had taken the slot of *Playdays*, but it was drawing **two million viewers** an episode by August.",
+      "wiki": "Teletubbies",
+      "youtube": "Teletubbies first episode 1997",
+      "source": "https://en.wikipedia.org/wiki/Teletubbies",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970309/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mama / Who Do You Think You Are",
+          "by": "Spice Girls"
+        },
+        {
+          "pos": 2,
+          "title": "Don't Speak",
+          "by": "No Doubt"
+        },
+        {
+          "pos": 3,
+          "title": "Rumble in the Jungle",
+          "by": "Fugees"
+        },
+        {
+          "pos": 4,
+          "title": "Encore Une Fois",
+          "by": "Sash!"
+        },
+        {
+          "pos": 5,
+          "title": "Alone",
+          "by": "Bee Gees"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 March, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-03-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Super Mario 64",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 2,
+          "title": "Turok: Dinosaur Hunter",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 3,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        },
+        {
+          "pos": 4,
+          "title": "FIFA 97",
+          "by": "Multi-format"
+        },
+        {
+          "pos": 5,
+          "title": "Destruction Derby",
+          "by": "PlayStation / Saturn"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mars Attacks!",
+          "by": "weekend ending 2 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Jerry Maguire",
+          "by": "weekends ending 9 and 16 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Star Wars (Special Edition)",
+          "by": "weekends ending 23 and 30 Mar"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Turok: Dinosaur Hunter",
+    "developer": "Iguana Entertainment",
+    "publisher": "Acclaim Entertainment",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "First-person shooter",
+    "reviewSource": "Edge",
+    "headline": "Dinosaurs in the Fog",
+    "gameplay": "**Tal'Set**, a Native American warrior from the Valiant comics, must stop the **Campaigner** from conquering the universe, with a good many dinosaurs in between. It came out in Europe and North America on **4 March**.",
+    "reception": "*Edge* said it disproved the idea that only Nintendo could make great games for the Nintendo 64. Others praised the graphics but noticed the slowdown when the screen got busy.",
+    "impact": "It sold **1.5 million** copies, helped to sell the console itself, and gave a struggling Acclaim a series: *Turok 2: Seeds of Evil* followed in 1998.",
+    "wiki": "Turok: Dinosaur Hunter",
+    "youtube": "Turok Dinosaur Hunter N64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Turok:_Dinosaur_Hunter"
+  }
+};
+window.ALL_DATA['1997-04'] = {
+  "month": "1997-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-04-01-last-british-rail-train",
+      "date": "1997-04-01",
+      "topic": "business",
+      "text": "1 April saw the **Caledonian Sleeper** reach **Fort William** as the final British Rail passenger service. ScotRail's handover to National Express completed the **privatisation** of passenger trains.",
+      "wiki": "Privatisation of British Rail",
+      "youtube": "last British Rail train 1997 ScotRail",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-04-06-i-believe-i-can-fly",
+      "date": "1997-04-06",
+      "topic": "music",
+      "text": "6 April saw **R. Kelly** climb from No. 5 to **No. 1** with *I Believe I Can Fly*. **Supergrass** entered at No. 2 with *Richard III*.",
+      "wiki": "I Believe I Can Fly",
+      "youtube": "I Believe I Can Fly 1997",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970406/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1997-04-07-monday-national",
+      "date": "1997-04-07",
+      "topic": "sport",
+      "text": "7 April saw **Lord Gyllene** win the **Grand National** by 25 lengths at 14/1. The race was run two days late after an **IRA bomb threat** forced Aintree to be evacuated on the Saturday.",
+      "wiki": "1997 Grand National",
+      "youtube": "1997 Grand National Lord Gyllene",
+      "source": "https://en.wikipedia.org/wiki/1997_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-04-08-martin-bell-tatton",
+      "date": "1997-04-08",
+      "topic": "politics",
+      "text": "8 April saw BBC journalist **Martin Bell** announce that he will stand as an independent against **Neil Hamilton** in **Tatton**, on an anti-corruption platform.",
+      "wiki": "Martin Bell",
+      "youtube": "Martin Bell Tatton 1997 Neil Hamilton",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-04-13-tiger-woods-masters",
+      "date": "1997-04-13",
+      "topic": "sport",
+      "text": "13 April saw **Tiger Woods** win the **Masters** at 21, the youngest winner there and the first who was not white. He finished **twelve strokes** clear of Tom Kite, the biggest margin in the tournament's history.",
+      "wiki": "1997 Masters Tournament",
+      "youtube": "Tiger Woods 1997 Masters final round",
+      "source": "https://en.wikipedia.org/wiki/1997_Masters_Tournament",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-04-13-ecw-barely-legal",
+      "date": "1997-04-13",
+      "topic": "wrestling",
+      "text": "13 April saw **Terry Funk** beat **Raven** for the ECW World Heavyweight Championship at *Barely Legal* in Philadelphia.",
+      "wiki": "ECW Barely Legal",
+      "youtube": "ECW Barely Legal 1997 Terry Funk Raven",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-04-13-empire-strikes-back-returns",
+      "date": "1997-04-13",
+      "topic": "film",
+      "text": "13 April saw *The Empire Strikes Back* **Special Edition** replace *Star Wars* at No. 1 with **£1,987,161**. *Return of the Jedi* took over from it on the last weekend of the month.",
+      "wiki": "The Empire Strikes Back",
+      "youtube": "Empire Strikes Back Special Edition 1997 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1997-04-23-denis-compton-dies",
+      "date": "1997-04-23",
+      "topic": "deaths",
+      "text": "23 April saw the death of **Denis Compton**, who had managed to play both **cricket and football** at the top level.",
+      "wiki": "Denis Compton",
+      "youtube": "Denis Compton cricket Arsenal",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-04-29-final-mori-poll",
+      "date": "1997-04-29",
+      "topic": "politics",
+      "text": "29 April saw the last **MORI poll** before the election put **Labour on 48 per cent**, 20 points ahead of the Conservatives, and tip Tony Blair for a landslide.",
+      "wiki": "1997 United Kingdom general election",
+      "youtube": "1997 general election campaign Blair Major",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970406/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Believe I Can Fly",
+          "by": "R. Kelly"
+        },
+        {
+          "pos": 2,
+          "title": "Richard III",
+          "by": "Supergrass"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Speak",
+          "by": "No Doubt"
+        },
+        {
+          "pos": 4,
+          "title": "Underwater Love",
+          "by": "Smoke City"
+        },
+        {
+          "pos": 5,
+          "title": "It's No Good",
+          "by": "Depeche Mode"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (19 April, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-04-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Command & Conquer: Red Alert – Counterstrike",
+          "by": "PC"
+        },
+        {
+          "pos": 2,
+          "title": "Theme Hospital",
+          "by": "PC"
+        },
+        {
+          "pos": 3,
+          "title": "Porsche Challenge",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA 97",
+          "by": "Multi-format"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars (Special Edition)",
+          "by": "weekend ending 6 Apr"
+        },
+        {
+          "pos": 1,
+          "title": "The Empire Strikes Back (Special Edition)",
+          "by": "weekends ending 13 and 20 Apr"
+        },
+        {
+          "pos": 1,
+          "title": "Return of the Jedi (Special Edition)",
+          "by": "weekend ending 27 Apr"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Theme Hospital",
+    "developer": "Bullfrog Productions",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "MS-DOS",
+      "Windows"
+    ],
+    "genre": "Business simulation",
+    "reviewSource": "PC Gamer",
+    "headline": "The Doctor Will See You Eventually",
+    "gameplay": "You design and run a **private hospital**, curing patients of thoroughly **fictitious ailments** at a price. It follows Bullfrog's *Theme Park* and went on sale on **28 March**.",
+    "reception": "*PC Gamer* liked the challenge and the graphics but not the interface, and *Computer and Video Games* found the jokes funny until they weren't. It had been the UK's No. 1 game the week before the mid-April chart.",
+    "impact": "It sold more than **four million** copies worldwide and reached the PlayStation in 1998.",
+    "wiki": "Theme Hospital",
+    "youtube": "Theme Hospital 1997 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Theme_Hospital"
+  }
+};
+window.ALL_DATA['1997-05'] = {
+  "month": "1997-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-05-01-labour-landslide",
+      "date": "1997-05-01",
+      "topic": "politics",
+      "text": "1 May saw **Tony Blair**'s Labour Party win the general election by a **landslide**, with **418 seats** and a majority of 177, ending 18 years of Conservative government. **Michael Portillo** was among the ministers who lost their seats, and a record 120 women were elected.",
+      "wiki": "1997 United Kingdom general election",
+      "youtube": "1997 election night Portillo Blair",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-05-03-katrina-eurovision",
+      "date": "1997-05-03",
+      "topic": "music",
+      "text": "3 May saw **Katrina and the Waves** win the **Eurovision Song Contest** in Dublin with *Love Shine a Light*, the United Kingdom's first victory since 1981.",
+      "wiki": "Love Shine a Light",
+      "youtube": "Katrina and the Waves Love Shine a Light Eurovision 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-05-06-bank-of-england-independence",
+      "date": "1997-05-06",
+      "topic": "business",
+      "text": "6 May saw the new Chancellor, **Gordon Brown**, hand the **Bank of England** independent control of **monetary policy**, less than a week after the election.",
+      "wiki": "Bank of England",
+      "youtube": "Gordon Brown Bank of England independence 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-05-11-deep-blue-beats-kasparov",
+      "date": "1997-05-11",
+      "topic": "tech",
+      "text": "11 May saw IBM's **Deep Blue** win the final game of its rematch with **Garry Kasparov**, taking it 3½–2½. It was the first time a computer had beaten a **world chess champion** in a match.",
+      "wiki": "Deep Blue versus Garry Kasparov",
+      "youtube": "Deep Blue Kasparov 1997 game 6",
+      "source": "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-05-11-cold-day-in-hell",
+      "date": "1997-05-11",
+      "topic": "wrestling",
+      "text": "11 May saw **The Undertaker** keep the WWF Championship against **Steve Austin** at *In Your House 15: A Cold Day in Hell* in Richmond, Virginia.",
+      "wiki": "In Your House 15: A Cold Day in Hell",
+      "youtube": "WWF A Cold Day in Hell 1997 Undertaker Austin",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1997-05-13-paxman-howard",
+      "date": "1997-05-13",
+      "topic": "politics",
+      "text": "13 May saw **Jeremy Paxman** put the same question to **Michael Howard** a dozen times on *Newsnight*: did he **threaten to overrule** the head of the Prison Service? He did not get a straight answer.",
+      "wiki": "Jeremy Paxman",
+      "youtube": "Paxman Michael Howard Did you threaten to overrule him",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-05-17-chelsea-fa-cup",
+      "date": "1997-05-17",
+      "topic": "sport",
+      "text": "17 May saw **Chelsea** beat Middlesbrough 2–0 in the **FA Cup final**, their first major trophy in 26 years. **Roberto Di Matteo** scored after **43 seconds**, then the quickest goal in a Wembley FA Cup final.",
+      "wiki": "1997 FA Cup final",
+      "youtube": "1997 FA Cup final Di Matteo goal",
+      "source": "https://en.wikipedia.org/wiki/1997_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-05-18-cantona-retires",
+      "date": "1997-05-18",
+      "topic": "sport",
+      "text": "18 May saw **Eric Cantona** announce his **retirement** from football, just before his 31st birthday and fresh from winning another title with **Manchester United**.",
+      "wiki": "Eric Cantona",
+      "youtube": "Eric Cantona retires 1997",
+      "source": "https://en.wikipedia.org/wiki/1996%E2%80%9397_in_English_football",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-05-25-eternal-number-one",
+      "date": "1997-05-25",
+      "topic": "music",
+      "text": "25 May saw **Eternal** go straight in at **No. 1** with *I Wanna Be the Only One*, featuring **BeBe Winans**. It sold 150,000 copies in the week.",
+      "wiki": "I Wanna Be the Only One",
+      "youtube": "Eternal BeBe Winans I Wanna Be the Only One",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970525/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Wanna Be the Only One",
+          "by": "Eternal featuring BeBe Winans"
+        },
+        {
+          "pos": 2,
+          "title": "Time to Say Goodbye (Con te partirò)",
+          "by": "Sarah Brightman and Andrea Bocelli"
+        },
+        {
+          "pos": 3,
+          "title": "You're Not Alone",
+          "by": "Olive"
+        },
+        {
+          "pos": 4,
+          "title": "Closer Than Close",
+          "by": "Rosie Gaines"
+        },
+        {
+          "pos": 5,
+          "title": "I'll Be There for You",
+          "by": "The Rembrandts"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (17 May, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-05-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars: X-Wing vs. TIE Fighter",
+          "by": "PC"
+        },
+        {
+          "pos": 2,
+          "title": "Soul Blade",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Super Mario 64",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars: Rebel Assault II",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Liar Liar",
+          "by": "weekends ending 4, 11, 18 and 25 May"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Wars: X-Wing vs. TIE Fighter",
+    "developer": "Totally Games",
+    "publisher": "LucasArts",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Space combat",
+    "reviewSource": "Edge",
+    "headline": "Bring Your Own Wingman",
+    "gameplay": "The third X-Wing game is built around **multiplayer**, with up to **eight pilots** flying for the Rebels or the Empire, together or against each other. A **joystick** is compulsory. It reached Europe on **9 May**.",
+    "reception": "*Edge* scored it 90 out of 100 but asked what was in it for anyone without a network. *Next Generation* gave it three stars and called it a good time with friends.",
+    "impact": "It entered the UK all-formats chart at **No. 1**. Fans who missed having a story got one in the *Balance of Power* expansion.",
+    "wiki": "Star Wars: X-Wing vs. TIE Fighter",
+    "youtube": "X-Wing vs TIE Fighter 1997 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Star_Wars:_X-Wing_vs._TIE_Fighter"
+  }
+};
+window.ALL_DATA['1997-06'] = {
+  "month": "1997-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-06-01-mmmbop-number-one",
+      "date": "1997-06-01",
+      "topic": "music",
+      "text": "1 June saw **Hanson** go straight in at **No. 1** with *MMMBop*, selling 260,000 copies in a week. **Radiohead**'s *Paranoid Android* had to settle for No. 3.",
+      "wiki": "MMMBop",
+      "youtube": "Hanson MMMBop",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-06-02-halifax-floats",
+      "date": "1997-06-02",
+      "topic": "business",
+      "text": "2 June saw the **Halifax** building society float on the **London Stock Exchange**. More than **7.5 million** customers became shareholders, the largest extension of share ownership in UK history.",
+      "wiki": "Halifax (bank)",
+      "youtube": "Halifax building society flotation 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-06-08-king-of-the-ring-1997",
+      "date": "1997-06-08",
+      "topic": "wrestling",
+      "text": "8 June saw **Hunter Hearst Helmsley** beat **Mankind** in the final of the *King of the Ring* tournament in Providence. **The Undertaker** retained the WWF Championship against Faarooq.",
+      "wiki": "King of the Ring (1997)",
+      "youtube": "WWF King of the Ring 1997 Triple H Mankind",
+      "source": "https://en.wikipedia.org/wiki/King_of_the_Ring_(1997)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-06-19-hague-tory-leader",
+      "date": "1997-06-19",
+      "topic": "politics",
+      "text": "19 June saw **William Hague** elected leader of the **Conservative Party**, succeeding John Major.",
+      "wiki": "William Hague",
+      "youtube": "William Hague elected Conservative leader 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-06-19-mclibel-verdict",
+      "date": "1997-06-19",
+      "topic": "business",
+      "text": "19 June saw the **McLibel** case end, largely in favour of **McDonald's**, after the longest trial in English legal history. The company had sued two environmental campaigners.",
+      "wiki": "McLibel case",
+      "youtube": "McLibel trial verdict 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-06-26-harry-potter-published",
+      "date": "1997-06-26",
+      "topic": "film",
+      "text": "26 June saw **Bloomsbury** publish *Harry Potter and the Philosopher's Stone*, the first novel by **J. K. Rowling**. The first edition ran to **500 copies**.",
+      "wiki": "Harry Potter and the Philosopher's Stone",
+      "youtube": "Harry Potter Philosopher's Stone first edition 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-06-28-tyson-bites-holyfield",
+      "date": "1997-06-28",
+      "topic": "sport",
+      "text": "28 June saw **Mike Tyson** disqualified in the third round of his world heavyweight title fight for **biting off a piece** of **Evander Holyfield**'s ear.",
+      "wiki": "Evander Holyfield vs. Mike Tyson II",
+      "youtube": "Tyson Holyfield ear bite 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_sports",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-06-28-hacienda-closes",
+      "date": "1997-06-28",
+      "topic": "music",
+      "text": "28 June saw **the Haçienda**, the **Manchester nightclub**, close. The building was later demolished and replaced by flats that kept the name.",
+      "wiki": "The Haçienda",
+      "youtube": "Hacienda Manchester closes 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-06-29-batman-and-robin-record",
+      "date": "1997-06-29",
+      "topic": "film",
+      "text": "29 June saw *Batman & Robin* open at **No. 1** with **£4,940,566**, a record for June and for Warner Bros. in Britain.",
+      "wiki": "Batman & Robin (film)",
+      "youtube": "Batman and Robin 1997 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970601/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "MMMBop",
+          "by": "Hanson"
+        },
+        {
+          "pos": 2,
+          "title": "I Wanna Be the Only One",
+          "by": "Eternal featuring BeBe Winans"
+        },
+        {
+          "pos": 3,
+          "title": "Paranoid Android",
+          "by": "Radiohead"
+        },
+        {
+          "pos": 4,
+          "title": "Time to Say Goodbye (Con te partirò)",
+          "by": "Sarah Brightman and Andrea Bocelli"
+        },
+        {
+          "pos": 5,
+          "title": "Closer Than Close",
+          "by": "Rosie Gaines"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (21 June, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-06-21.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mario Kart 64",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 2,
+          "title": "ISS Pro",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Rage Racer",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "VoiceType Speaking",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Absolute Power",
+          "by": "weekend ending 1 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "Con Air",
+          "by": "weekend ending 8 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "The Fifth Element",
+          "by": "weekends ending 15 and 22 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "Batman & Robin",
+          "by": "weekend ending 29 Jun"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Carmageddon",
+    "developer": "Stainless Games",
+    "publisher": "Sales Curve Interactive (SCi)",
+    "platforms": [
+      "MS-DOS"
+    ],
+    "genre": "Vehicular combat",
+    "reviewSource": "Next Generation",
+    "headline": "Mind the Pedestrians",
+    "gameplay": "A racing game in which **racing is optional**: rivals can be wrecked and pedestrians run down. You can win by finishing the course, or by leaving nobody else to finish it. It reached Europe on **20 June**.",
+    "reception": "*Next Generation* called it a blast for anyone willing to sweep their morals under the rug. *GamePro* found it intense but in questionable taste, and thought the keyboard controls sluggish.",
+    "impact": "The series sold about **two million** copies in all, with a sequel the following year.",
+    "wiki": "Carmageddon",
+    "youtube": "Carmageddon 1997 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Carmageddon"
+  }
+};
+window.ALL_DATA['1997-07'] = {
+  "month": "1997-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-07-01-hong-kong-handover",
+      "date": "1997-07-01",
+      "topic": "politics",
+      "text": "1 July saw Britain hand **Hong Kong** back to **China** as its 99-year lease ran out. Many historians regard it as the end of the **British Empire**.",
+      "wiki": "Handover of Hong Kong",
+      "youtube": "Hong Kong handover ceremony 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-07-04-pathfinder-lands",
+      "date": "1997-07-04",
+      "topic": "science",
+      "text": "4 July saw NASA's **Pathfinder** land on **Mars**, the first successful landing since 1976. Its small rover, **Sojourner**, was the first to work beyond the Earth and Moon.",
+      "wiki": "Mars Pathfinder",
+      "youtube": "Mars Pathfinder Sojourner landing 1997",
+      "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-07-06-canadian-stampede",
+      "date": "1997-07-06",
+      "topic": "wrestling",
+      "text": "6 July saw the **Hart Foundation**, with Bret and Owen Hart and the British Bulldog, beat **Steve Austin**'s team in a ten-man main event at *Canadian Stampede* in **Calgary**.",
+      "wiki": "In Your House 16: Canadian Stampede",
+      "youtube": "WWF Canadian Stampede 1997 Hart Foundation",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-07-13-oasis-number-one",
+      "date": "1997-07-13",
+      "topic": "music",
+      "text": "13 July saw **Oasis** go straight in at **No. 1** with *D'You Know What I Mean?*, selling 377,000 copies. *I'll Be Missing You* returned to the top a week later.",
+      "wiki": "D'You Know What I Mean?",
+      "youtube": "Oasis D'You Know What I Mean",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-07-15-versace-murdered",
+      "date": "1997-07-15",
+      "topic": "deaths",
+      "text": "15 July saw fashion designer **Gianni Versace** shot dead outside his **Miami Beach** mansion by the spree killer **Andrew Cunanan**.",
+      "wiki": "Gianni Versace",
+      "youtube": "Gianni Versace murder 1997 news",
+      "source": "https://en.wikipedia.org/wiki/Gianni_Versace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-07-19-ira-ceasefire",
+      "date": "1997-07-19",
+      "topic": "politics",
+      "text": "19 July saw the **IRA declare a ceasefire**, less than a fortnight after rioting in nationalist areas over the Orange Order parade at **Drumcree**.",
+      "wiki": "Provisional Irish Republican Army",
+      "youtube": "IRA ceasefire July 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-07-20-lost-world-record",
+      "date": "1997-07-20",
+      "topic": "film",
+      "text": "20 July saw *The Lost World: Jurassic Park* open at **No. 1** with **£5,666,917**, a July record that had belonged to the first *Jurassic Park*.",
+      "wiki": "The Lost World: Jurassic Park",
+      "youtube": "The Lost World Jurassic Park 1997 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-07-30-stadium-of-light-opens",
+      "date": "1997-07-30",
+      "topic": "sport",
+      "text": "30 July saw the Duke of York open **Sunderland**'s new **Stadium of Light**, the largest football ground built in England since the 1920s.",
+      "wiki": "Stadium of Light",
+      "youtube": "Stadium of Light opening 1997 Sunderland",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970713/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "D'You Know What I Mean?",
+          "by": "Oasis"
+        },
+        {
+          "pos": 2,
+          "title": "I'll Be Missing You",
+          "by": "Puff Daddy and Faith Evans featuring 112"
+        },
+        {
+          "pos": 3,
+          "title": "C U When U Get There",
+          "by": "Coolio featuring 40 Thevz"
+        },
+        {
+          "pos": 4,
+          "title": "Freed from Desire",
+          "by": "Gala"
+        },
+        {
+          "pos": 5,
+          "title": "HIStory / Ghosts",
+          "by": "Michael Jackson"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (19 July, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-07-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "V-Rally",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Dungeon Keeper",
+          "by": "PC"
+        },
+        {
+          "pos": 3,
+          "title": "Mario Kart 64",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 4,
+          "title": "Syndicate Wars",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Batman & Robin",
+          "by": "weekends ending 6 and 13 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "The Lost World: Jurassic Park",
+          "by": "weekends ending 20 and 27 Jul"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Dungeon Keeper",
+    "developer": "Bullfrog Productions",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "MS-DOS",
+      "Windows 95"
+    ],
+    "genre": "Strategy",
+    "reviewSource": "Edge",
+    "headline": "It's Good to Be Bad",
+    "gameplay": "You are the **villain**: dig out a dungeon, stock it with monsters and see off the tiresome **heroes** who come for your treasure. It reached Europe on **3 July** after more than two years in development.",
+    "reception": "*Edge* called it a masterpiece, and *PC Gamer* and *Computer and Video Games* were nearly as smitten. It was No. 2 on the UK all-formats chart for much of the summer.",
+    "impact": "It was **Peter Molyneux**'s last game for Bullfrog; he had decided to leave once it was finished. A sequel followed in 1999.",
+    "wiki": "Dungeon Keeper",
+    "youtube": "Dungeon Keeper 1997 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Dungeon_Keeper"
+  }
+};
+window.ALL_DATA['1997-08'] = {
+  "month": "1997-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-08-03-men-in-black-record",
+      "date": "1997-08-03",
+      "topic": "film",
+      "text": "3 August saw *Men in Black* take **£7,066,748** on its way to No. 1, the **biggest opening weekend** Britain had seen. It edged past *Independence Day* and stayed top for five weekends.",
+      "wiki": "Men in Black (1997 film)",
+      "youtube": "Men in Black 1997 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-08-03-summerslam-1997",
+      "date": "1997-08-03",
+      "topic": "wrestling",
+      "text": "3 August saw **Bret Hart** beat **The Undertaker** for the WWF Championship at *SummerSlam* in New Jersey, with **Shawn Michaels** as guest referee.",
+      "wiki": "SummerSlam (1997)",
+      "youtube": "SummerSlam 1997 Bret Hart Undertaker",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-08-09-hogan-regains-title",
+      "date": "1997-08-09",
+      "topic": "wrestling",
+      "text": "9 August saw **Hollywood Hogan** take the WCW World Heavyweight Championship back from **Lex Luger** at *Road Wild* in Sturgis, South Dakota. Luger had held it for **five days**.",
+      "wiki": "Road Wild (1997)",
+      "youtube": "WCW Road Wild 1997 Hogan Luger",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1997-08-10-will-smith-number-one",
+      "date": "1997-08-10",
+      "topic": "music",
+      "text": "10 August saw **Will Smith** go straight in at **No. 1** with *Men in Black*, putting the film and its theme song on top of their charts at the same time.",
+      "wiki": "Men in Black (song)",
+      "youtube": "Will Smith Men in Black video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970810/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-08-13-pride-park-floodlights",
+      "date": "1997-08-13",
+      "topic": "sport",
+      "text": "13 August saw **Derby County**'s first league match at **Pride Park** abandoned when the **floodlights failed** in the second half. Derby were leading Wimbledon 2–1.",
+      "wiki": "Pride Park Stadium",
+      "youtube": "Pride Park 1997 Derby Wimbledon floodlight failure",
+      "source": "https://en.wikipedia.org/wiki/Pride_Park_Stadium",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1997-08-21-be-here-now",
+      "date": "1997-08-21",
+      "topic": "music",
+      "text": "21 August saw **Oasis** release *Be Here Now*, which sold more than **350,000 copies on its first day**. It became the **fastest-selling album** in British chart history.",
+      "wiki": "Be Here Now (album)",
+      "youtube": "Oasis Be Here Now release day 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-08-31-diana-dies",
+      "date": "1997-08-31",
+      "topic": "deaths",
+      "text": "31 August saw **Diana, Princess of Wales**, die in hospital after a car crash in the **Pont de l'Alma tunnel in Paris**. **Dodi Fayed** and the driver, Henri Paul, were also killed. The BBC stayed on air through the night to bring the news.",
+      "wiki": "Death of Diana, Princess of Wales",
+      "youtube": "Princess Diana death BBC news 31 August 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970810/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Men in Black",
+          "by": "Will Smith"
+        },
+        {
+          "pos": 2,
+          "title": "I'll Be Missing You",
+          "by": "Puff Daddy and Faith Evans featuring 112"
+        },
+        {
+          "pos": 3,
+          "title": "Freed from Desire",
+          "by": "Gala"
+        },
+        {
+          "pos": 4,
+          "title": "Yesterday",
+          "by": "Wet Wet Wet"
+        },
+        {
+          "pos": 5,
+          "title": "Everybody (Backstreet's Back)",
+          "by": "Backstreet Boys"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (9 August, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-08-09.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "V-Rally",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Dungeon Keeper",
+          "by": "PC"
+        },
+        {
+          "pos": 3,
+          "title": "Worms",
+          "by": "PlayStation / Game Boy / Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        },
+        {
+          "pos": 5,
+          "title": "Mario Kart 64",
+          "by": "Nintendo 64"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Men in Black",
+          "by": "weekends ending 3, 10, 17, 24 and 31 Aug"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "V-Rally",
+    "developer": "Infogrames Multimedia",
+    "publisher": "Infogrames Multimedia",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Racing",
+    "reviewSource": "Official UK PlayStation Magazine",
+    "headline": "Sideways Through Sweden",
+    "gameplay": "Licensed rally cars slide through stages in **eight locations**, from England and Sweden to Indonesia and New Zealand. It leans towards **simulation**, with former world champion **Ari Vatanen** advising on the handling. It came out on **4 July**.",
+    "reception": "*Official UK PlayStation Magazine* thought it the most comprehensive racer on the machine since *F1*. *Computer and Video Games* liked the depth but found the steering twitchy.",
+    "impact": "It was **No. 1** on the UK all-formats chart in both July and August, and had sold more than two million copies by November 1998.",
+    "wiki": "V-Rally (video game)",
+    "youtube": "V-Rally PlayStation gameplay",
+    "source": "https://en.wikipedia.org/wiki/V-Rally_(video_game)"
+  }
+};
+window.ALL_DATA['1997-09'] = {
+  "month": "1997-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-09-05-mother-teresa-dies",
+      "date": "1997-09-05",
+      "topic": "deaths",
+      "text": "5 September saw the death of **Mother Teresa**, 87, founder of the **Missionaries of Charity**. The news broke on the evening the Queen broadcast her tribute to Diana.",
+      "wiki": "Mother Teresa",
+      "youtube": "Mother Teresa dies 1997 news",
+      "source": "https://en.wikipedia.org/wiki/Mother_Teresa",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-09-06-diana-funeral",
+      "date": "1997-09-06",
+      "topic": "deaths",
+      "text": "6 September saw the **funeral of Diana, Princess of Wales**, at **Westminster Abbey**, watched by about **32 million** people in Britain. Elton John sang, and **Earl Spencer** used his eulogy to criticise the Royal Family and the press.",
+      "wiki": "Funeral of Diana, Princess of Wales",
+      "youtube": "Diana funeral Westminster Abbey 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-09-07-full-monty-number-one",
+      "date": "1997-09-07",
+      "topic": "film",
+      "text": "7 September saw *The Full Monty*, about unemployed **Sheffield** steelworkers who take up stripping, reach **No. 1** in its second week. It ended the year as the UK's biggest film.",
+      "wiki": "The Full Monty",
+      "youtube": "The Full Monty 1997 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-09-11-scotland-votes-yes",
+      "date": "1997-09-11",
+      "topic": "politics",
+      "text": "11 September saw **Scotland** vote for its own **Parliament**, with a majority for tax-varying powers as well. Turnout was 60.4 per cent.",
+      "wiki": "1997 Scottish devolution referendum",
+      "youtube": "Scottish devolution referendum 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_Scottish_devolution_referendum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-09-14-candle-in-the-wind-number-one",
+      "date": "1997-09-14",
+      "topic": "music",
+      "text": "14 September saw **Elton John** enter at **No. 1** with *Candle in the Wind 1997*, on just **one day's sales**. Rewritten for Diana, it went on to become the best-selling single in UK chart history.",
+      "wiki": "Candle in the Wind 1997",
+      "youtube": "Elton John Candle in the Wind 1997",
+      "source": "https://en.wikipedia.org/wiki/Candle_in_the_Wind_1997",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-09-18-wales-votes-yes",
+      "date": "1997-09-18",
+      "topic": "politics",
+      "text": "18 September saw **Wales** vote narrowly for a **National Assembly**, a week after Scotland. In 1979 Welsh voters had thrown the idea out.",
+      "wiki": "1997 Welsh devolution referendum",
+      "youtube": "Welsh devolution referendum 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_Welsh_devolution_referendum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-09-19-southall-rail-crash",
+      "date": "1997-09-19",
+      "topic": "politics",
+      "text": "19 September saw **seven people killed** and 139 injured at **Southall** when a passenger train passed a danger signal and hit a freight train.",
+      "wiki": "Southall rail crash",
+      "youtube": "Southall rail crash 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-09-20-one-night-only",
+      "date": "1997-09-20",
+      "topic": "wrestling",
+      "text": "20 September saw the WWF come to the **NEC in Birmingham** for *One Night Only*. **Shawn Michaels** beat the **British Bulldog** for the European Championship in front of his home country, and Bret Hart kept the WWF title against The Undertaker.",
+      "wiki": "WWF One Night Only",
+      "youtube": "WWF One Night Only 1997 Birmingham British Bulldog",
+      "source": "https://en.wikipedia.org/wiki/WWF_One_Night_Only",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19970914/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Something About the Way You Look Tonight / Candle in the Wind 1997",
+          "by": "Elton John"
+        },
+        {
+          "pos": 2,
+          "title": "You Have Been Loved (EP)",
+          "by": "George Michael"
+        },
+        {
+          "pos": 3,
+          "title": "The Drugs Don't Work",
+          "by": "The Verve"
+        },
+        {
+          "pos": 4,
+          "title": "Men in Black",
+          "by": "Will Smith"
+        },
+        {
+          "pos": 5,
+          "title": "Tubthumping",
+          "by": "Chumbawamba"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (20 September, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-09-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Lost World: Jurassic Park",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "V-Rally",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Blast Corps",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 4,
+          "title": "Constructor",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Resident Evil",
+          "by": "Saturn / PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Full Monty",
+          "by": "weekends ending 7, 14, 21 and 28 Sep"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Oddworld: Abe's Oddysee",
+    "developer": "Oddworld Inhabitants",
+    "publisher": "GT Interactive",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Cinematic platformer",
+    "reviewSource": "Edge",
+    "headline": "Meat Is Mudokon",
+    "gameplay": "**Abe**, a meek slave at the **RuptureFarms** meat plant, finds out that he and his fellow Mudokons are next on the menu. He has to escape and free as many of them as he can. The PlayStation version arrived on **18 September**.",
+    "reception": "*Edge* praised its new ideas and character design, and *GameSpot* its balance of action and puzzles. Most reviewers agreed that it was **extremely difficult**.",
+    "impact": "It had sold **3.5 million** copies by 2012, led to *Abe's Exoddus* in 1998, and was remade in 2014 as *New 'n' Tasty!*",
+    "wiki": "Oddworld: Abe's Oddysee",
+    "youtube": "Oddworld Abe's Oddysee PlayStation gameplay",
+    "source": "https://en.wikipedia.org/wiki/Oddworld:_Abe%27s_Oddysee"
+  }
+};
+window.ALL_DATA['1997-10'] = {
+  "month": "1997-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-10-04-bbc-new-logo",
+      "date": "1997-10-04",
+      "topic": "film",
+      "text": "4 October saw the BBC introduce a **new corporate logo**. BBC One's globe became a **hot-air balloon**, filmed drifting over various landmarks, which at least got it out more.",
+      "wiki": "BBC One \"Balloon\" idents",
+      "youtube": "BBC One balloon ident 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1997-10-05-hell-in-a-cell",
+      "date": "1997-10-05",
+      "topic": "wrestling",
+      "text": "5 October saw **Shawn Michaels** beat **The Undertaker** at *Badd Blood* in St. Louis in a **Hell in a Cell** match, earning a shot at the WWF Championship at *Survivor Series*.",
+      "wiki": "Badd Blood: In Your House",
+      "youtube": "Hell in a Cell 1997 Shawn Michaels Undertaker",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-10-11-england-qualify-in-rome",
+      "date": "1997-10-11",
+      "topic": "sport",
+      "text": "11 October saw **England** draw 0–0 with **Italy** in **Rome**, enough to send them to next summer's **World Cup** in France.",
+      "wiki": "1998 FIFA World Cup qualification – UEFA Group 2",
+      "youtube": "Italy v England Rome 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-10-15-thrustssc-sound-barrier",
+      "date": "1997-10-15",
+      "topic": "tech",
+      "text": "15 October saw RAF pilot **Andy Green** drive the British jet car **ThrustSSC** at **763 mph** in Nevada, the first land speed record to break the **sound barrier**.",
+      "wiki": "ThrustSSC",
+      "youtube": "ThrustSSC sound barrier 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-10-15-cassini-launch",
+      "date": "1997-10-15",
+      "topic": "science",
+      "text": "15 October saw NASA launch the **Cassini–Huygens** probe on its long journey to **Saturn**.",
+      "wiki": "Cassini–Huygens",
+      "youtube": "Cassini Huygens launch 1997",
+      "source": "https://en.wikipedia.org/wiki/1997",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-10-19-spice-up-your-life",
+      "date": "1997-10-19",
+      "topic": "music",
+      "text": "19 October saw the **Spice Girls** go straight in at **No. 1** with *Spice Up Your Life*, ending Elton John's five weeks at the top. **Aqua**'s *Barbie Girl* was right behind them.",
+      "wiki": "Spice Up Your Life",
+      "youtube": "Spice Girls Spice Up Your Life",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19971019/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-10-26-villeneuve-champion",
+      "date": "1997-10-26",
+      "topic": "sport",
+      "text": "26 October saw **Jacques Villeneuve** win the **Formula One** title at Jerez, despite **Michael Schumacher** driving into him. Schumacher was later stripped of second place in the championship, and **Mika Häkkinen** won his first Grand Prix.",
+      "wiki": "1997 European Grand Prix",
+      "youtube": "Schumacher Villeneuve Jerez 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_European_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-10-30-bee-gees-walk-out",
+      "date": "1997-10-30",
+      "topic": "film",
+      "text": "30 October saw the **Bee Gees** walk out of an interview with **Clive Anderson** on BBC One after one joke too many at their expense.",
+      "wiki": "Clive Anderson",
+      "youtube": "Bee Gees walk out Clive Anderson All Talk",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19971019/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Spice Up Your Life",
+          "by": "Spice Girls"
+        },
+        {
+          "pos": 2,
+          "title": "Barbie Girl",
+          "by": "Aqua"
+        },
+        {
+          "pos": 3,
+          "title": "Something About the Way You Look Tonight / Candle in the Wind 1997",
+          "by": "Elton John"
+        },
+        {
+          "pos": 4,
+          "title": "Stay",
+          "by": "Sash! featuring La Trec"
+        },
+        {
+          "pos": 5,
+          "title": "Sunchyme",
+          "by": "Dario G"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (18 October, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-10-18.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Lylat Wars",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 2,
+          "title": "Formula 1 97",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Command & Conquer: Red Alert – The Aftermath",
+          "by": "PC"
+        },
+        {
+          "pos": 4,
+          "title": "Microsoft Flight Simulator 98",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Nuclear Strike",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Full Monty",
+          "by": "weekends ending 5, 12, 19 and 26 Oct"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Lylat Wars (Star Fox 64)",
+    "developer": "Nintendo EAD",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "Rail shooter",
+    "reviewSource": "Electronic Gaming Monthly",
+    "headline": "Do a Barrel Roll",
+    "gameplay": "**Fox McCloud** and his squadron return in a rail shooter with **branching routes**, a great deal of recorded speech and the first use of the **Rumble Pak**. Star Fox 64 elsewhere, it was called **Lylat Wars** here and has an official European date of 20 October.",
+    "reception": "*Electronic Gaming Monthly* made it Game of the Month, and critics admired the controls and boss fights. The main grumble was that it was still on rails.",
+    "impact": "It sold more than **four million** copies, the most of any Star Fox game, and was a new entry at No. 1 on the UK all-formats chart.",
+    "wiki": "Star Fox 64",
+    "youtube": "Lylat Wars N64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Star_Fox_64"
+  }
+};
+window.ALL_DATA['1997-11'] = {
+  "month": "1997-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-11-02-full-monty-nine-weeks",
+      "date": "1997-11-02",
+      "topic": "film",
+      "text": "2 November saw *The Full Monty* become the first film to top the UK box office for **nine weekends in a row**. *Face/Off* interrupted a week later, whereupon it simply came back for **two more**.",
+      "wiki": "The Full Monty",
+      "youtube": "The Full Monty 1997 clip",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-11-04-bbc-news-online",
+      "date": "1997-11-04",
+      "topic": "tech",
+      "text": "4 November saw the BBC launch a **full-time online news service**, after trial sites for the election and the death of Diana. Its rolling television channel, **BBC News 24**, followed on the 9th.",
+      "wiki": "BBC News Online",
+      "youtube": "BBC News 24 launch 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-11-09-montreal-screwjob",
+      "date": "1997-11-09",
+      "topic": "wrestling",
+      "text": "9 November saw **Bret Hart** lose the WWF Championship to **Shawn Michaels** at *Survivor Series* in **Montreal** without having submitted. **Vince McMahon** had secretly changed the ending and ordered the bell, because Hart was leaving for WCW. Hart spat in his face.",
+      "wiki": "Montreal Screwjob",
+      "youtube": "Montreal Screwjob Survivor Series 1997",
+      "source": "https://en.wikipedia.org/wiki/Montreal_Screwjob",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1997-11-12-biggs-stays-in-brazil",
+      "date": "1997-11-12",
+      "topic": "politics",
+      "text": "12 November saw Brazil's Supreme Court refuse to **extradite** the Great Train Robber **Ronnie Biggs** to Britain.",
+      "wiki": "Ronnie Biggs",
+      "youtube": "Ronnie Biggs Brazil extradition 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1997-11-17-luxor-massacre",
+      "date": "1997-11-17",
+      "topic": "politics",
+      "text": "17 November saw gunmen attack tourists at the **Temple of Hatshepsut** near **Luxor**, Egypt. **Six Britons** were among about 60 people killed.",
+      "wiki": "Luxor massacre",
+      "youtube": "Luxor massacre 1997 news",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-11-17-final-fantasy-vii-uk",
+      "date": "1997-11-17",
+      "topic": "games",
+      "text": "17 November saw *Final Fantasy VII* released in **Europe**, the first main game in the series to come out here. It went straight in at **No. 1** on the UK all-formats chart ahead of *GoldenEye 007*.",
+      "wiki": "Final Fantasy VII",
+      "youtube": "Final Fantasy VII 1997 UK advert",
+      "source": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-11-20-royal-golden-wedding",
+      "date": "1997-11-20",
+      "topic": "politics",
+      "text": "20 November saw the **Queen and the Duke of Edinburgh** celebrate their **golden wedding anniversary**. The Liberal Democrats held Winchester in a by-election the same day.",
+      "wiki": "Elizabeth II",
+      "youtube": "Queen golden wedding anniversary 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-11-23-perfect-day-number-one",
+      "date": "1997-11-23",
+      "topic": "music",
+      "text": "23 November saw *Perfect Day* go straight in at **No. 1**. The all-star version of **Lou Reed**'s song started out as a **BBC trailer** in September and was released in aid of **Children in Need**.",
+      "wiki": "Perfect Day (Lou Reed song)",
+      "youtube": "BBC Perfect Day 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-11-24-british-library-opens",
+      "date": "1997-11-24",
+      "topic": "business",
+      "text": "24 November saw the **British Library** open the first public reading room at its new building on **Euston Road**.",
+      "wiki": "British Library",
+      "youtube": "British Library St Pancras opening 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19971123/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Perfect Day",
+          "by": "Various Artists"
+        },
+        {
+          "pos": 2,
+          "title": "Barbie Girl",
+          "by": "Aqua"
+        },
+        {
+          "pos": 3,
+          "title": "Wind Beneath My Wings",
+          "by": "Steven Houghton"
+        },
+        {
+          "pos": 4,
+          "title": "Torn",
+          "by": "Natalie Imbruglia"
+        },
+        {
+          "pos": 5,
+          "title": "Never Ever",
+          "by": "All Saints"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (22 November, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-11-22.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Final Fantasy VII",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "GoldenEye 007",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 3,
+          "title": "Championship Manager 97/98",
+          "by": "PC"
+        },
+        {
+          "pos": 4,
+          "title": "Croc: Legend of the Gobbos",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Lylat Wars",
+          "by": "Nintendo 64"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Full Monty",
+          "by": "weekends ending 2, 16 and 23 Nov"
+        },
+        {
+          "pos": 1,
+          "title": "Face/Off",
+          "by": "weekend ending 9 Nov"
+        },
+        {
+          "pos": 1,
+          "title": "Alien: Resurrection",
+          "by": "weekend ending 30 Nov"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "GoldenEye 007",
+    "developer": "Rare",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "First-person shooter",
+    "reviewSource": "Edge",
+    "headline": "Licence to Share a Television",
+    "gameplay": "**James Bond** works through levels based on the 1995 film, with objectives to complete and stealth often wiser than shooting. Up to **four players** can then turn on each other in split-screen. Made in Britain by **Rare**, it went on sale here on **7 November**.",
+    "reception": "Little was expected of it, but reviews were glowing. *Edge* praised the sniper rifle and called the multiplayer addictive.",
+    "impact": "It sold more than **eight million** copies, won a **BAFTA** in 1998, and showed that first-person shooters could work on a console.",
+    "wiki": "GoldenEye 007",
+    "youtube": "GoldenEye 007 N64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/GoldenEye_007"
+  }
+};
+window.ALL_DATA['1997-12'] = {
+  "month": "1997-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1997-12-03-landmine-treaty",
+      "date": "1997-12-03",
+      "topic": "politics",
+      "text": "3 December saw representatives of **121 countries** sign a treaty in Ottawa banning **anti-personnel landmines**, the cause Diana had taken up in January. The United States, Russia and China stayed out.",
+      "wiki": "Ottawa Treaty",
+      "youtube": "Ottawa landmine treaty 1997",
+      "source": "https://en.wikipedia.org/wiki/1997",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-12-07-teletubbies-number-one",
+      "date": "1997-12-07",
+      "topic": "music",
+      "text": "7 December saw the **Teletubbies** arrive at **No. 1** with *Teletubbies Say \"Eh-oh!\"*, which sold 317,000 copies in its first week. Bookmakers made it favourite for Christmas.",
+      "wiki": "Teletubbies say \"Eh-oh!\"",
+      "youtube": "Teletubbies Say Eh-oh single 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-12-11-britannia-decommissioned",
+      "date": "1997-12-11",
+      "topic": "politics",
+      "text": "11 December saw the **Royal Yacht Britannia** decommissioned after **44 years** in service.",
+      "wiki": "HMY Britannia",
+      "youtube": "Royal Yacht Britannia decommissioned 1997 Queen",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-12-11-kyoto-protocol",
+      "date": "1997-12-11",
+      "topic": "science",
+      "text": "11 December saw the **Kyoto Protocol** on climate change adopted by a **United Nations** committee.",
+      "wiki": "Kyoto Protocol",
+      "youtube": "Kyoto Protocol 1997",
+      "source": "https://en.wikipedia.org/wiki/1997",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-12-14-tomorrow-never-dies",
+      "date": "1997-12-14",
+      "topic": "film",
+      "text": "14 December saw the new Bond film, *Tomorrow Never Dies*, open at **No. 1** with **£3,656,746**, a record for December.",
+      "wiki": "Tomorrow Never Dies",
+      "youtube": "Tomorrow Never Dies 1997 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-12-16-beef-on-the-bone",
+      "date": "1997-12-16",
+      "topic": "politics",
+      "text": "16 December saw new regulations restrict the sale of **beef on the bone** because of the **BSE** crisis. An independent inquiry into the whole affair was announced six days later.",
+      "wiki": "United Kingdom BSE outbreak",
+      "youtube": "beef on the bone ban 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-12-21-too-much-christmas-number-one",
+      "date": "1997-12-21",
+      "topic": "music",
+      "text": "21 December saw the **Spice Girls** take the **Christmas No. 1** for the second year running with *Too Much*, holding off the Teletubbies. They are the first act to reach the top with their **first six singles**.",
+      "wiki": "Too Much (Spice Girls song)",
+      "youtube": "Spice Girls Too Much",
+      "source": "https://en.wikipedia.org/wiki/1997_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1997-12-27-billy-wright-killed",
+      "date": "1997-12-27",
+      "topic": "politics",
+      "text": "27 December saw loyalist leader **Billy Wright** shot dead inside the **Maze Prison**. Prisoners from the Irish National Liberation Army were believed to be responsible.",
+      "wiki": "Billy Wright (loyalist)",
+      "youtube": "Billy Wright Maze Prison 1997",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-12-28-starrcade-1997",
+      "date": "1997-12-28",
+      "topic": "wrestling",
+      "text": "28 December saw **Sting** beat **Hollywood Hogan** by submission for the WCW World Heavyweight Championship at *Starrcade* in Washington, D.C.",
+      "wiki": "Starrcade (1997)",
+      "youtube": "WCW Starrcade 1997 Sting Hogan",
+      "source": "https://en.wikipedia.org/wiki/1997_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1997-12-31-new-year-knighthoods",
+      "date": "1997-12-31",
+      "topic": "music",
+      "text": "31 December saw **Elton John** and the footballer **Tom Finney** named among the new **knights** in the New Year's Honours.",
+      "wiki": "Elton John",
+      "youtube": "Elton John knighthood 1998",
+      "source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19971221/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Too Much",
+          "by": "Spice Girls"
+        },
+        {
+          "pos": 2,
+          "title": "Teletubbies Say \"Eh-oh!\"",
+          "by": "Teletubbies"
+        },
+        {
+          "pos": 3,
+          "title": "Perfect Day",
+          "by": "Various Artists"
+        },
+        {
+          "pos": 4,
+          "title": "Never Ever",
+          "by": "All Saints"
+        },
+        {
+          "pos": 5,
+          "title": "Together Again",
+          "by": "Janet Jackson"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (20 December, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1997-12-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tomb Raider II",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA: Road to World Cup 98",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "TOCA Touring Car",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Diddy Kong Racing",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 5,
+          "title": "Quake II",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Alien: Resurrection",
+          "by": "weekend ending 7 Dec"
+        },
+        {
+          "pos": 1,
+          "title": "Tomorrow Never Dies",
+          "by": "weekend ending 14 Dec"
+        },
+        {
+          "pos": 1,
+          "title": "Spiceworld",
+          "by": "weekend ending 28 Dec"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Grand Theft Auto",
+    "developer": "DMA Design",
+    "publisher": "BMG Interactive",
+    "platforms": [
+      "MS-DOS",
+      "Windows",
+      "PlayStation"
+    ],
+    "genre": "Action-adventure",
+    "reviewSource": "Next Generation",
+    "headline": "Crime Does Pay, in Points",
+    "gameplay": "Seen from **directly above**, a small-time crook works up through the underworld of **three fictional cities** modelled on real ones, taking on missions or simply causing trouble. The PC version came out on 28 November and the PlayStation one on **12 December**.",
+    "reception": "Reviews were mixed: *IGN* thought the graphics shoddy, while *Next Generation* gave it four out of five. The outcry over its violence was encouraged by the game's own publicist, **Max Clifford**.",
+    "impact": "It started life as *Race 'n' Chase*, in which you played the police. The series that followed is among the **best-selling** in video games.",
+    "wiki": "Grand Theft Auto (video game)",
+    "youtube": "Grand Theft Auto 1997 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)"
+  }
+};

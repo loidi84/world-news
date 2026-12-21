@@ -12,10 +12,11 @@
   - **1994:** January to December (all 12 months complete, added 20/12/2026)
   - **1995:** January to December (all 12 months complete, added 20/12/2026)
   - **1996:** January to December (all 12 months complete; Jan–Sep and Dec added 20/12/2026 alongside the Oct/Nov pilots)
+  - **1997:** January to December (all 12 months complete, added 21/12/2026)
   - **1998:** January to December (all 12 months complete)
   - **Pilots & Samples:** 1996-10, 1996-11
-- **Total Archive Size:** 127 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** `data/bundle.js` dynamically compiled and up to date with all 127 months.
+- **Total Archive Size:** 139 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** `data/bundle.js` dynamically compiled and up to date with all 139 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version (`v2.7`), your current saved place, and a `Check for Updates & Reload` button.
@@ -31,10 +32,10 @@
   - Cleaned Settings: Removed obsolete "Edition" dropdown and dummy "Export EPUB" placeholder.
   - Editorial Topic Badges: Replaced generic "RESEARCHED" tag with actual newspaper section slugs (`POLITICS`, `FILM & TV`, `MUSIC`, `GAMES`, `WRESTLING`, etc.).
   - Topic Controls: Simple On / Off toggles in Settings for each topic with `localStorage` persistence.
-  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1998`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
+  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (127 total)
+## Completed Months (139 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
 | 1987-06 | Done | 7 | 2 | *Barbarian: The Ultimate Warrior* | Honky Tonk Man IC title, Thatcher 3rd win, Predator, Reagan Berlin wall, Star Trekkin' |
@@ -152,6 +153,18 @@
 | 1996-10 | Pilot | 8 | 4 | *Tomb Raider* | Buried Alive, Two Fat Ladies, Cullen Report, Newcastle 5-0, Spice Girls |
 | 1996-11 | Sample | 4 | 4 | *Command & Conquer: Red Alert* | Original C&VG November 1996 sample |
 | 1996-12 | Done | 7 | 2 | *Command & Conquer: Red Alert* | gorst resigns whip, british nobel winners, dunblane number one, unemployment below two million, starrcade 1996 |
+| 1997-01 | Done | 9 | 3 | *Diablo* | keegan quits newcastle, bullimore rescued, diana landmines, monarchy phone vote, chris evans quits radio 1 |
+| 1997-02 | Done | 10 | 3 | *Mario Kart 64* | mail lawrence front page, dolly announced, stephen restorick, union jack dress, hindley whole life |
+| 1997-03 | Done | 10 | 3 | *Turok: Dinosaur Hunter* | channel 5 launches, n64 uk launch, sun backs blair, wrestlemania 13, teletubbies begins |
+| 1997-04 | Done | 9 | 3 | *Theme Hospital* | tiger woods masters, monday national, martin bell tatton, last british rail train, ecw barely legal |
+| 1997-05 | Done | 9 | 3 | *Star Wars: X-Wing vs. TIE Fighter* | labour landslide, deep blue beats kasparov, cantona retires, katrina eurovision, bank of england independence |
+| 1997-06 | Done | 9 | 3 | *Carmageddon* | harry potter published, tyson bites holyfield, hague tory leader, mmmbop number one, halifax floats |
+| 1997-07 | Done | 8 | 3 | *Dungeon Keeper* | hong kong handover, ira ceasefire, pathfinder lands, versace murdered, canadian stampede |
+| 1997-08 | Done | 7 | 3 | *V-Rally* | diana dies, men in black record, summerslam 1997, be here now, will smith number one |
+| 1997-09 | Done | 8 | 3 | *Oddworld: Abe's Oddysee* | diana funeral, scotland votes yes, candle in the wind number one, mother teresa dies, full monty number one |
+| 1997-10 | Done | 8 | 3 | *Lylat Wars (Star Fox 64)* | hell in a cell, thrustssc sound barrier, england qualify in rome, villeneuve champion, cassini launch |
+| 1997-11 | Done | 9 | 3 | *GoldenEye 007* | montreal screwjob, bbc news online, luxor massacre, final fantasy vii uk, perfect day number one |
+| 1997-12 | Done | 10 | 3 | *Grand Theft Auto* | landmine treaty, kyoto protocol, billy wright killed, starrcade 1997, teletubbies number one |
 | 1998-01 | Done | 8 | 4 | *Resident Evil 2* | Lunar Prospector, Royal Rumble, Titanic UK, Oasis longest #1, Clinton denial |
 | 1998-02 | Done | 7 | 3 | *Xenogears* | Nagano Olympics, Chumbawamba/Prescott, No Way Out, Celine Dion #1 |
 | 1998-03 | Done | 6 | 4 | *StarCraft* | WrestleMania XIV, Titanic Oscars, Run-DMC vs Jason Nevins |
@@ -173,3 +186,8 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - 1994: games section is the single HMV all-formats UK No. 1 per month (via CVG), plus UK arcade No. 1s (dedicated cabinet and PCB, via Edge/CVG) for February–October.
 - 1995: games charts are the top 5 of CVG's "Chart Attack with HMV" all-formats chart, read from the retrocdn.net scans (April is the Gallup/ELSPA cartridge top 10, the only chart printed that issue). Month = the issue's cover month, following Wikipedia's 1994 table. May 1995 has none (scan blocked by a bot check) and December carries the uncited Wikipedia UK best-sellers of 1995 top 10s. August 1993 also has no spotlight.
 - 1996 (Jan–Sep, Dec): only January has a games chart (CVG issue 170, p. 7, uncredited top 5); no chart pages were found in issues 171–181. May 1996 has no spotlight.
+
+## 1997 sourcing note
+- Games charts are the official ELSPA / Chart-Track "Leisure Software All Formats" top 5, read from dated screenshots of Teletext's *Digitiser* page (superpage58.com). The date in each section heading is the date of the archived page, so sales are from about a week earlier.
+- 22 November 1997: Teletext printed *Final Fantasy VII* as PC. It is listed as PlayStation, the only version out at the time.
+- Cinema: no figure is listed for the weekend ending 21 December (blank in the source).
