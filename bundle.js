@@ -12912,3 +12912,11221 @@ window.ALL_DATA['1998-12'] = {
     "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time"
   }
 };
+window.ALL_DATA['1992-01'] = {
+  "month": "1992-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-01-04-wrexham-beat-arsenal",
+      "date": "1992-01-04",
+      "topic": "sport",
+      "text": "4 January saw Fourth Division **Wrexham** dump reigning league champions **Arsenal** out of the FA Cup third round with a 2–1 win at the Racecourse Ground. Alan Smith had put the Gunners ahead just before half-time, but veteran **Mickey Thomas** curled in an 82nd-minute free kick and Steve Watkin bundled in the winner two minutes later. George Graham's side, who had lost only one league game the previous season, were left to explain how a club from the bottom reaches of the Football League had out-fought them.",
+      "wiki": "Wrexham A.F.C. 2–1 Arsenal F.C.",
+      "youtube": "Wrexham 2-1 Arsenal 1992 FA Cup Mickey Thomas free kick",
+      "source": "https://www.thefa.com/news/2016/Jan/06/cup-classics-wrexham-arsenal-060115",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-01-09-first-exoplanets",
+      "date": "1992-01-09",
+      "topic": "science",
+      "text": "9 January saw the journal *Nature* publish **Aleksander Wolszczan** and **Dale Frail**'s report of planets orbiting the pulsar **PSR B1257+12**, some 2,300 light-years away in Virgo. Measured from tiny wobbles in the pulsar's radio signal at Arecibo, the two bodies were reckoned at roughly three Earth masses each. They became the first confirmed planets found beyond the Solar System, albeit circling the burnt-out core of a dead star rather than anything resembling a sun.",
+      "wiki": "PSR B1257+12",
+      "youtube": "PSR B1257+12 pulsar planets Wolszczan discovery",
+      "source": "https://en.wikipedia.org/wiki/Aleksander_Wolszczan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-01-17-teebane-bombing",
+      "date": "1992-01-17",
+      "topic": "politics",
+      "text": "17 January saw an IRA roadside bomb destroy a van carrying 14 construction workers at **Teebane** crossroads, between Omagh and Cookstown in County Tyrone. Eight of the men, who had been repairing the Lisanelly British Army base in Omagh, were killed and the other six were injured. The IRA said the workers were targeted for \"collaborating\" with the security forces; as all of the dead were Protestants, many saw it as a **sectarian attack**.",
+      "wiki": "Teebane bombing",
+      "youtube": "Teebane bombing 1992 news report",
+      "source": "https://en.wikipedia.org/wiki/Teebane_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-01-19-flair-wins-royal-rumble",
+      "date": "1992-01-19",
+      "topic": "wrestling",
+      "text": "19 January saw **Ric Flair** win the *Royal Rumble* at the Knickerbocker Arena in Albany, New York, and with it the vacant **WWF Championship**, the first time the Rumble had carried a prize. Entering at number three, Flair outlasted the field, and the decisive moment came when an eliminated Hulk Hogan grabbed **Sid Justice**'s arm from ringside, letting Flair toss him out. Flair later admitted he had not known he was winning until he arrived at the arena that day.",
+      "wiki": "Royal Rumble (1992)",
+      "youtube": "Royal Rumble 1992 Ric Flair wins WWF Championship",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(1992)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-01-19-goodnight-girl-number-one",
+      "date": "1992-01-19",
+      "topic": "music",
+      "text": "19 January saw **Wet Wet Wet** knock Queen's *Bohemian Rhapsody* off the top of the UK singles chart with the ballad *Goodnight Girl*. Taken from the album *High on the Happy Side*, it held No. 1 for four weeks and remained the Clydebank band's only self-penned chart-topper. The Prodigy's *Everybody in the Place* EP and Kiss's *God Gave Rock and Roll to You II* gave the same top five an unusually rowdy back row.",
+      "wiki": "Goodnight Girl",
+      "youtube": "Wet Wet Wet Goodnight Girl official video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920119/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-01-26-super-bowl-xxvi",
+      "date": "1992-01-26",
+      "topic": "sport",
+      "text": "26 January saw the **Washington Redskins** beat the **Buffalo Bills** 37–24 in *Super Bowl XXVI* at the Hubert H. Humphrey Metrodome in Minneapolis. Quarterback **Mark Rypien** completed 18 of 33 passes for 292 yards and two touchdowns to take the MVP award. It was a third Super Bowl for coach Joe Gibbs, each with a different starting quarterback, while Buffalo became only the third team to lose the big game in successive years.",
+      "wiki": "Super Bowl XXVI",
+      "youtube": "Super Bowl XXVI highlights Redskins Bills 1992",
+      "source": "https://en.wikipedia.org/wiki/Super_Bowl_XXVI",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-01-30-jfk-tops-uk-box-office",
+      "date": "1992-01-30",
+      "topic": "film",
+      "text": "30 January saw Oliver Stone's *JFK* take over at the top of the UK box office, ending the week with **£1,245,488** and holding No. 1 the following week too. Starring **Kevin Costner** as New Orleans district attorney Jim Garrison, the conspiracy thriller had drawn fierce criticism in the US press before it was even released. British audiences seemed happy enough to sit through it, displacing *Freddy's Dead: The Final Nightmare* along the way.",
+      "wiki": "JFK (film)",
+      "youtube": "JFK 1991 trailer Oliver Stone Kevin Costner",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-01-30-major-yeltsin-downing-street",
+      "date": "1992-01-30",
+      "topic": "politics",
+      "text": "30 January saw **John Major** host Russian leader **Boris Yeltsin** at 10 Downing Street, barely a month after the Soviet Union had ceased to exist. The two agreed a **weapons control** deal as Britain moved to build relations with the new Russian state and its inherited nuclear arsenal. With a general election looming, Major was no doubt glad of a photo opportunity that had nothing to do with the recession.",
+      "wiki": "Boris Yeltsin",
+      "youtube": "Yeltsin visits Downing Street John Major January 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920119/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Goodnight Girl",
+          "by": "Wet Wet Wet"
+        },
+        {
+          "pos": 2,
+          "title": "Bohemian Rhapsody / These Are the Days of Our Lives",
+          "by": "Queen"
+        },
+        {
+          "pos": 3,
+          "title": "Everybody in the Place (EP)",
+          "by": "The Prodigy"
+        },
+        {
+          "pos": 4,
+          "title": "God Gave Rock and Roll to You II",
+          "by": "Kiss"
+        },
+        {
+          "pos": 5,
+          "title": "Give Me Just a Little More Time",
+          "by": "Kylie Minogue"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Computer Game (January)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "WWF WrestleMania",
+          "by": "Ocean Software, home computers"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Addams Family",
+          "by": "weeks ending 2, 9 and 16 Jan"
+        },
+        {
+          "pos": 1,
+          "title": "Freddy's Dead: The Final Nightmare",
+          "by": "week ending 23 Jan"
+        },
+        {
+          "pos": 1,
+          "title": "JFK",
+          "by": "week ending 30 Jan"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "WWF WrestleMania",
+    "developer": "Twilight",
+    "publisher": "Ocean Software",
+    "platforms": [
+      "Amiga",
+      "Atari ST",
+      "Commodore 64",
+      "ZX Spectrum",
+      "Amstrad CPC",
+      "MS-DOS"
+    ],
+    "genre": "Wrestling",
+    "reviewQuote": "The graphics in WWF are really slick.",
+    "reviewSource": "Your Sinclair (quoted on Wikipedia)",
+    "headline": "Hulkamania Hits the Home Computers",
+    "gameplay": "The first WWF-licensed game for Europe's home computers lets you pick **Hulk Hogan**, the **Ultimate Warrior** or the **British Bulldog** and fight through five opponents (Mr. Perfect, The Warlord, Ted DiBiase, The Mountie and Sgt. Slaughter) for the WWF title. Each match has a five-minute limit, and a draw or count-out counts as a loss. Signature grapples are pulled off by furious joystick waggling, and there is a chair at ringside for anyone who fancies bending the rules.",
+    "reception": "Ocean's licence was well received. *Crash* said it captured the atmosphere of the sport, *Sinclair User* liked it but wanted more difficulty settings, and *Your Sinclair* praised its two-player mode as the best seen in any Spectrum fighting game. It was the UK's top-selling home computer game for January 1992.",
+    "impact": "Its success led Ocean to follow up with *WWF European Rampage Tour* later in 1992, and the Spectrum and Amstrad versions were re-released on the *Super Fighter* compilation in 1993.",
+    "wiki": "WWF WrestleMania (1991 video game)",
+    "youtube": "WWF WrestleMania Ocean Amiga gameplay",
+    "source": "https://en.wikipedia.org/wiki/WWF_WrestleMania_(1991_video_game)"
+  }
+};
+window.ALL_DATA['1992-02'] = {
+  "month": "1992-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-02-06-queen-ruby-jubilee",
+      "date": "1992-02-06",
+      "topic": "politics",
+      "text": "6 February saw **Queen Elizabeth II** mark 40 years on the throne, her **Ruby Jubilee**. She became the first British monarch to reach the milestone since Queen Victoria in 1877. It came as the country waited for signs that the recession was ending, with the Prime Minister telling voters three days later that he hoped recovery was near.",
+      "wiki": "Elizabeth II",
+      "youtube": "Queen Elizabeth II 40 years on the throne 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-02-07-maastricht-treaty-signed",
+      "date": "1992-02-07",
+      "topic": "politics",
+      "text": "7 February saw the twelve members of the European Communities sign the **Maastricht Treaty** in the Dutch city of Maastricht, with Foreign Secretary **Douglas Hurd** and Francis Maude signing for Britain. The **Treaty on European Union** created a shared European citizenship, set the path to a **single currency** and promised common foreign and security policies. The treaty also strengthened the European Parliament and extended majority voting among ministers, announcing what it called \"a new stage in the process of European integration\".",
+      "wiki": "Maastricht Treaty",
+      "youtube": "Maastricht Treaty signing 7 February 1992",
+      "source": "https://en.wikipedia.org/wiki/Maastricht_Treaty",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-02-08-albertville-olympics",
+      "date": "1992-02-08",
+      "topic": "sport",
+      "text": "8 February saw the **Winter Olympics** open in **Albertville**, France, the last Winter Games held in the same year as the Summer Olympics. Norway's **Bjørn Dæhlie** and **Vegard Ulvang** took three cross-country gold medals each, and 16-year-old Finnish ski jumper Toni Nieminen became the youngest male Winter Olympic champion. Great Britain went home on 23 February without a single medal.",
+      "wiki": "1992 Winter Olympics",
+      "youtube": "Albertville 1992 Winter Olympics highlights",
+      "source": "https://en.wikipedia.org/wiki/1992_Winter_Olympics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-02-10-tyson-convicted",
+      "date": "1992-02-10",
+      "topic": "sport",
+      "text": "10 February saw former undisputed heavyweight champion **Mike Tyson** convicted of **rape** by a jury in Indianapolis, after a trial at the Marion County Superior Court that began on 26 January. The charge related to 18-year-old **Desiree Washington**, whom Tyson had assaulted at an Indianapolis hotel in July 1991. He was sentenced to six years in prison and was released in 1995.",
+      "wiki": "Mike Tyson",
+      "youtube": "Mike Tyson convicted February 1992 news",
+      "source": "https://en.wikipedia.org/wiki/Mike_Tyson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-02-12-klf-brit-awards",
+      "date": "1992-02-12",
+      "topic": "music",
+      "text": "12 February saw **The KLF** turn the *Brit Awards* at the Hammersmith Apollo into chaos, performing *3 a.m. Eternal* alongside grindcore band **Extreme Noise Terror**. As the noise died away, their promoter Scott Piering told the stunned audience that \"The KLF have now left the music business\". It was no stunt: within months the duo had deleted their entire back catalogue and quit the industry.",
+      "wiki": "Brit Awards 1992",
+      "youtube": "KLF Extreme Noise Terror Brit Awards 1992 3 a.m. Eternal",
+      "source": "https://en.wikipedia.org/wiki/Brit_Awards_1992",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-02-16-stay-number-one",
+      "date": "1992-02-16",
+      "topic": "music",
+      "text": "16 February saw **Shakespears Sister** reach No. 1 on the UK singles chart with *Stay*, ending Wet Wet Wet's run. Siobhan Fahey and Marcella Detroit's gothic ballad, with a video inspired by *Cat-Women of the Moon* in which the pair fight over a comatose man, stayed at the top for **eight consecutive weeks**. It finished the year as the UK's fourth-biggest seller.",
+      "wiki": "Stay (Shakespears Sister song)",
+      "youtube": "Shakespears Sister Stay official video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920216/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-02-16-angela-carter-dies",
+      "date": "1992-02-16",
+      "topic": "deaths",
+      "text": "16 February saw the death of novelist **Angela Carter** at her home in London, aged 51, from lung cancer. Best known for *The Bloody Chamber*, her subversive retelling of fairy tales, and *Nights at the Circus*, she was later ranked tenth in *The Times*'s list of the 50 greatest British writers since 1945.",
+      "wiki": "Angela Carter",
+      "youtube": "Angela Carter interview",
+      "source": "https://en.wikipedia.org/wiki/Angela_Carter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-02-13-my-girl-box-office",
+      "date": "1992-02-13",
+      "topic": "film",
+      "text": "13 February saw *My Girl* go top of the UK box office with **£1,652,035** for the week, unseating *JFK*. The coming-of-age comedy-drama starred **Anna Chlumsky** in her first major role as an 11-year-old raised in a funeral home, alongside Dan Aykroyd, Jamie Lee Curtis and **Macaulay Culkin**. It held No. 1 for a second week before *Father of the Bride* took over.",
+      "wiki": "My Girl (film)",
+      "youtube": "My Girl 1991 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
+      "id": "1992-02-28-contra-iii-japan",
+      "date": "1992-02-28",
+      "topic": "games",
+      "text": "28 February saw Konami release *Contra III: The Alien Wars* on the Super Famicom in Japan. Critics hailed its use of **Mode 7** on the top-down stages and its boss design, with *Mean Machines* calling it \"ultra-addictive\". European players would have to wait until September for *Super Probotector: Alien Rebels*, in which the heroes were redrawn as robots.",
+      "wiki": "Contra III: The Alien Wars",
+      "youtube": "Contra III The Alien Wars SNES gameplay",
+      "source": "https://en.wikipedia.org/wiki/Contra_III:_The_Alien_Wars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-02-29-superbrawl-ii",
+      "date": "1992-02-29",
+      "topic": "wrestling",
+      "text": "29 February saw **Sting** pin **Lex Luger** at WCW *SuperBrawl II* in the Milwaukee Auditorium to win the **WCW World Heavyweight Championship**. Luger had been the one to reinjure Sting's knee months earlier, so revenge was sweet. It was Luger's last WCW match until 1995, as he left for Vince McMahon's World Bodybuilding Federation. The undercard featured Rick Rude against Ricky Steamboat and Jushin Liger against Brian Pillman.",
+      "wiki": "SuperBrawl II",
+      "youtube": "WCW SuperBrawl II 1992 Sting vs Lex Luger",
+      "source": "https://en.wikipedia.org/wiki/SuperBrawl_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920216/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Stay",
+          "by": "Shakespears Sister"
+        },
+        {
+          "pos": 2,
+          "title": "Goodnight Girl",
+          "by": "Wet Wet Wet"
+        },
+        {
+          "pos": 3,
+          "title": "Remember the Time",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 4,
+          "title": "I'm Doing Fine Now",
+          "by": "The Pasadenas"
+        },
+        {
+          "pos": 5,
+          "title": "My Girl",
+          "by": "The Temptations"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (February)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Robocod",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 1,
+          "title": "Sonic the Hedgehog",
+          "by": "Master System"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Bros. 3",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Formula One Grand Prix",
+          "by": "Amiga"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "JFK",
+          "by": "week ending 6 Feb"
+        },
+        {
+          "pos": 1,
+          "title": "My Girl",
+          "by": "weeks ending 13 and 20 Feb"
+        },
+        {
+          "pos": 1,
+          "title": "Father of the Bride",
+          "by": "week ending 27 Feb"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "James Pond 2: Codename: RoboCod",
+    "developer": "Vectordean",
+    "publisher": "Millennium Interactive (Electronic Arts on Mega Drive)",
+    "platforms": [
+      "Mega Drive",
+      "Amiga",
+      "Atari ST"
+    ],
+    "genre": "Platformer",
+    "director": "Chris Sorrell",
+    "reviewScore": "92%",
+    "reviewQuote": "Better than the original and a massive playing to boot.",
+    "reviewSource": "Mega Action (Mega Drive version)",
+    "headline": "The Fish Who Stretched",
+    "gameplay": "Secret agent fish **James Pond** is sent to the North Pole, where Dr. Maybe has seized Santa's toy factory and taken the workers hostage. Fitted with a robotic suit and the codename *RoboCod*, Pond can **stretch his body** to grab ceilings and drop on enemies from above. There are 50 levels behind the factory's doors, plus cars, planes and flying bathtubs to drive, all set to Richard Joseph's marimba take on the *RoboCop* theme.",
+    "reception": "Created almost single-handedly by **Chris Sorrell**, who designed, programmed and drew it, the game was a hit with British magazines: *ACE* gave the Amiga version 934 out of 1000 and *Mega Action* gave the Mega Drive version 92%. It was the UK's top-selling Mega Drive game in February 1992. The original UK release also featured McVitie's **Penguin** biscuits as product placement.",
+    "impact": "*RoboCod* became one of the best-known British platformers of the era. It was ported to almost every format going, from the Game Gear to the CD32, and remade for consoles as late as the Nintendo Switch in 2019.",
+    "wiki": "James Pond 2",
+    "youtube": "James Pond 2 RoboCod Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/James_Pond_2"
+  }
+};
+window.ALL_DATA['1992-03'] = {
+  "month": "1992-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-03-06-michelangelo-virus",
+      "date": "1992-03-06",
+      "topic": "tech",
+      "text": "6 March saw the much-hyped **Michelangelo virus** reach its trigger date, the Renaissance artist's birthday. The boot-sector virus, first found in Australia in 1991, was set to overwrite the first hundred sectors of an infected PC's hard disk with nulls. It had shot to fame in January when manufacturers admitted shipping a few infected products, and although the number of stricken machines was modest, the resulting **media panic** dwarfed the actual damage.",
+      "wiki": "Michelangelo (computer virus)",
+      "youtube": "Michelangelo virus 1992 news report",
+      "source": "https://en.wikipedia.org/wiki/Michelangelo_(computer_virus)",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-03-11-election-called",
+      "date": "1992-03-11",
+      "topic": "politics",
+      "text": "11 March saw **John Major** name 9 April as the date of the **general election**, his first as Prime Minister. Shadow Chancellor **John Smith** promptly dismissed the Budget as a \"missed opportunity\" that did nothing for jobs or recovery. With unemployment heading towards 2.65 million, the polls suggested the closest contest in years.",
+      "wiki": "1992 United Kingdom general election",
+      "youtube": "1992 general election campaign BBC",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-03-19-yorks-separate",
+      "date": "1992-03-19",
+      "topic": "politics",
+      "text": "19 March saw Buckingham Palace announce that the **Duke and Duchess of York** were to separate after six years of marriage. It was the first of several royal marriages to come apart in public during 1992. On the same day, figures showed unemployment had reached **2,647,300**, or 9.4% of the workforce.",
+      "wiki": "Sarah, Duchess of York",
+      "youtube": "Duke and Duchess of York separation announced 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-03-19-cape-fear-box-office",
+      "date": "1992-03-19",
+      "topic": "film",
+      "text": "19 March saw Martin Scorsese's *Cape Fear* go top of the UK box office with a week's takings of **£2,758,920**, ending *Father of the Bride*'s three-week run. **Robert De Niro**'s tattooed avenger Max Cady stayed at No. 1 for four weeks, until Spielberg's *Hook* arrived in April.",
+      "wiki": "Cape Fear (1991 film)",
+      "youtube": "Cape Fear 1991 trailer De Niro",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
+      "id": "1992-03-25-aldershot-resign",
+      "date": "1992-03-25",
+      "topic": "sport",
+      "text": "25 March saw **Aldershot**, bottom of the Fourth Division, declared bankrupt. They became the first club in 30 years to resign from the **Football League**, a grim end to a season spent propping up the entire league.",
+      "wiki": "Aldershot F.C.",
+      "youtube": "Aldershot FC 1992 bankrupt",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-03-25-cricket-world-cup-final",
+      "date": "1992-03-25",
+      "topic": "sport",
+      "text": "25 March saw **Pakistan** beat **England** by 22 runs in the Cricket World Cup final in front of 87,182 at the **Melbourne Cricket Ground**. Captain **Imran Khan** made 72 and shared a 139-run stand with Javed Miandad, before Inzamam-ul-Haq and Wasim Akram lifted the total to 249 for six. Graham Gooch's much-fancied side fell short as Pakistan lifted the trophy for the first time.",
+      "wiki": "1992 Cricket World Cup final",
+      "youtube": "1992 Cricket World Cup final Pakistan England highlights",
+      "source": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-03-29-earl-spencer-dies",
+      "date": "1992-03-29",
+      "topic": "deaths",
+      "text": "29 March saw the sudden death of **John Spencer, 8th Earl Spencer**, father of **Diana, Princess of Wales**, from pneumonia at the age of 68.",
+      "wiki": "John Spencer, 8th Earl Spencer",
+      "youtube": "Earl Spencer death 1992 Princess Diana",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-03-30-silence-of-the-lambs-oscars",
+      "date": "1992-03-30",
+      "topic": "film",
+      "text": "30 March saw *The Silence of the Lambs* sweep the **Academy Awards** in Los Angeles, winning five Oscars including Best Picture. It became the first horror film to take the top prize and only the third film to win the **\"Big Five\"** of picture, director, actor, actress and screenplay. *Terminator 2: Judgment Day* took four awards.",
+      "wiki": "64th Academy Awards",
+      "youtube": "Silence of the Lambs Best Picture Oscar 1992",
+      "source": "https://en.wikipedia.org/wiki/64th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920315/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Stay",
+          "by": "Shakespears Sister"
+        },
+        {
+          "pos": 2,
+          "title": "I Love Your Smile",
+          "by": "Shanice"
+        },
+        {
+          "pos": 3,
+          "title": "My Girl",
+          "by": "The Temptations"
+        },
+        {
+          "pos": 4,
+          "title": "America: What Time Is Love?",
+          "by": "The KLF"
+        },
+        {
+          "pos": 5,
+          "title": "Tears in Heaven",
+          "by": "Eric Clapton"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (March)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "QuackShot",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 1,
+          "title": "Asterix",
+          "by": "Master System"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Bros. 3",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "1st Division Manager",
+          "by": "Amiga"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Father of the Bride",
+          "by": "weeks ending 5 and 12 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Cape Fear",
+          "by": "weeks ending 19 and 26 Mar"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "QuackShot Starring Donald Duck",
+    "developer": "Sega",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive"
+    ],
+    "genre": "Platformer",
+    "reviewScore": "95%",
+    "reviewQuote": "Nothing short of breath-taking.",
+    "reviewSource": "Sega Pro (Damian Butt)",
+    "headline": "Donald Duck Goes Treasure Hunting",
+    "gameplay": "Donald Duck and his nephews **Huey, Dewey and Louie** chase a lost treasure of King Garuzia from Duckburg to India and Egypt, in an adventure that borrows liberally from *Indiana Jones*. Donald's weapon is a **plunger gun**, which stuns enemies and later doubles as a climbing aid, with popcorn and bubblegum as extra ammunition. Chilli peppers wind up his temper until he flies into an invincible **\"quack attack\"**, and the nephews' biplane ferries him between the overland stages and the dungeons.",
+    "reception": "Magazines were united on the graphics, with *Sega Pro* calling them some of the best around and giving it 95%. The music and puzzles were praised too, though some reviewers felt it was slower-paced and easier than they would like. It was the top-selling Mega Drive game in the UK on release, and still topped the Mega Drive chart in March 1992.",
+    "impact": "*QuackShot* was later paired with *Castle of Illusion* on *The Disney Collection* for the Genesis in 1996, and ported to the Sega Saturn in Japan.",
+    "wiki": "QuackShot",
+    "youtube": "QuackShot Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/QuackShot"
+  }
+};
+window.ALL_DATA['1992-04'] = {
+  "month": "1992-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-04-04-party-politics-grand-national",
+      "date": "1992-04-04",
+      "topic": "sport",
+      "text": "4 April saw **Party Politics** win the *Grand National* at Aintree, five days before the country went to the polls. Bookmakers and headline writers could hardly believe their luck with the name, and the gelding also went into the record books as the **tallest horse** ever to win the race.",
+      "wiki": "Party Politics (horse)",
+      "youtube": "1992 Grand National Party Politics",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
+      "id": "1992-04-05-wrestlemania-viii",
+      "date": "1992-04-05",
+      "topic": "wrestling",
+      "text": "5 April saw *WrestleMania VIII* fill the **Hoosier Dome** in Indianapolis. **Randy Savage** rolled up Ric Flair to win the **WWF Championship**, despite Flair being caught blading on camera under the company's no-blood policy, while **Bret Hart** reversed Roddy Piper's sleeper hold to take the Intercontinental title. Hulk Hogan beat Sid Justice by disqualification in the main event after a run-in arrived late and left the finish in a muddle.",
+      "wiki": "WrestleMania VIII",
+      "youtube": "WrestleMania VIII Savage vs Flair Bret Hart vs Piper",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_VIII",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-04-09-major-wins-election",
+      "date": "1992-04-09",
+      "topic": "politics",
+      "text": "9 April saw **John Major** lead the Conservatives to a fourth successive general election victory, defying final polls that had Labour narrowly ahead. The majority fell to **21 seats**, but the party took more than **14 million votes**, the most ever won by a party at a British election. Margaret Thatcher and Michael Foot both left the Commons, and on 11 April *The Sun* claimed \"It's The Sun Wot Won It\".",
+      "wiki": "1992 United Kingdom general election",
+      "youtube": "1992 general election result John Major victory",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-04-10-baltic-exchange-bombing",
+      "date": "1992-04-10",
+      "topic": "politics",
+      "text": "10 April saw an IRA van bomb explode outside the **Baltic Exchange** in the City of London, killing three people. It struck only hours after the election result was confirmed, as John Major promised to lead the country out of a recession that had lasted nearly two years.",
+      "wiki": "Baltic Exchange bombing",
+      "youtube": "Baltic Exchange bombing 1992 news",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-04-11-snes-uk-launch",
+      "date": "1992-04-11",
+      "topic": "games",
+      "text": "11 April saw the **Super Nintendo** go on sale in the UK and Ireland at **£150**, almost a year and a half after its Japanese debut. Nintendo's 16-bit machine arrived to face a Sega Mega Drive with a long head start and a much bigger library of games. The rest of Europe got the console in June.",
+      "wiki": "Super Nintendo Entertainment System",
+      "youtube": "Super Nintendo UK launch advert 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-04-12-deeply-dippy-number-one",
+      "date": "1992-04-12",
+      "topic": "music",
+      "text": "12 April saw **Right Said Fred** finally end Shakespears Sister's eight-week reign with *Deeply Dippy*. Brothers **Fred and Richard Fairbrass**, best known for 1991's *I'm Too Sexy*, named the group after Bernard Cribbins's 1962 novelty hit, and stayed at the top for three weeks. Vanessa Williams's *Save the Best for Last* and Mr. Big's *To Be with You* sat just behind.",
+      "wiki": "Deeply Dippy",
+      "youtube": "Right Said Fred Deeply Dippy video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920412/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-04-12-man-utd-league-cup",
+      "date": "1992-04-12",
+      "topic": "sport",
+      "text": "12 April saw **Manchester United** win the **League Cup** for the first time, beating Nottingham Forest 1–0 at Wembley. **Brian McClair** scored the only goal of the final.",
+      "wiki": "1992 Football League Cup final",
+      "youtube": "1992 League Cup final Manchester United Nottingham Forest",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-04-16-hook-box-office",
+      "date": "1992-04-16",
+      "topic": "film",
+      "text": "16 April saw Steven Spielberg's *Hook* take over the UK box office with **£3,236,314** in its first week, and it grew to £3,627,112 the week after. With **Robin Williams** as a grown-up Peter Pan and Dustin Hoffman as the Captain, it ended *Cape Fear*'s four-week run at No. 1.",
+      "wiki": "Hook (film)",
+      "youtube": "Hook 1991 trailer Spielberg",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-04-18-benny-hill-frankie-howerd",
+      "date": "1992-04-18",
+      "topic": "deaths",
+      "text": "18 April saw the death of comedian **Benny Hill** from a heart attack at his home in Teddington, aged 68, though he was not found for two days. The next day, 19 April, **Frankie Howerd** died of a heart attack in Fulham, aged 75. British comedy lost the man behind *The Benny Hill Show* and the \"titter ye not\" star of *Up Pompeii!* within a single weekend.",
+      "wiki": "Benny Hill",
+      "youtube": "Benny Hill Frankie Howerd tribute",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-04-20-freddie-mercury-tribute",
+      "date": "1992-04-20",
+      "topic": "music",
+      "text": "20 April saw Queen and a host of guests stage the **Freddie Mercury Tribute Concert** at **Wembley Stadium**, five months after the singer's death from an AIDS-related illness. Broadcast live around the world to an estimated one billion viewers, the show raised **£20 million**, which launched the Mercury Phoenix Trust. Brian May and Roger Taylor chose a parade of singers rather than one stand-in, feeling no single voice could match Mercury's range.",
+      "wiki": "The Freddie Mercury Tribute Concert",
+      "youtube": "Freddie Mercury Tribute Concert 1992 Wembley",
+      "source": "https://en.wikipedia.org/wiki/The_Freddie_Mercury_Tribute_Concert",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-04-27-betty-boothroyd-speaker",
+      "date": "1992-04-27",
+      "topic": "politics",
+      "text": "27 April saw **Betty Boothroyd**, Labour MP for West Bromwich West, elected **Speaker of the House of Commons**, the first woman to hold the post. Two weeks earlier, Neil Kinnock had resigned as Labour leader after eight and a half years, the longest-serving opposition leader in British history.",
+      "wiki": "Betty Boothroyd",
+      "youtube": "Betty Boothroyd elected Speaker 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-04-29-los-angeles-riots",
+      "date": "1992-04-29",
+      "topic": "politics",
+      "text": "29 April saw rioting erupt in South Central **Los Angeles** after a jury acquitted four LAPD officers charged over the videotaped beating of **Rodney King**. By the time order returned on 3 May, 55 people had been killed, more than 2,000 injured and over 12,000 arrested, with damage estimated at more than **$1 billion**. It was the most destructive local unrest in US history.",
+      "wiki": "1992 Los Angeles riots",
+      "youtube": "1992 Los Angeles riots news report",
+      "source": "https://en.wikipedia.org/wiki/1992_Los_Angeles_riots",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920412/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Deeply Dippy",
+          "by": "Right Said Fred"
+        },
+        {
+          "pos": 2,
+          "title": "Stay",
+          "by": "Shakespears Sister"
+        },
+        {
+          "pos": 3,
+          "title": "Save the Best for Last",
+          "by": "Vanessa Williams"
+        },
+        {
+          "pos": 4,
+          "title": "To Be with You",
+          "by": "Mr. Big"
+        },
+        {
+          "pos": 5,
+          "title": "Joy",
+          "by": "Soul II Soul"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (April)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Desert Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 1,
+          "title": "Asterix",
+          "by": "Master System"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Bros. 3",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Project-X",
+          "by": "Amiga"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Cape Fear",
+          "by": "weeks ending 2 and 9 Apr"
+        },
+        {
+          "pos": 1,
+          "title": "Hook",
+          "by": "weeks ending 16, 23 and 30 Apr"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Desert Strike: Return to the Gulf",
+    "developer": "Electronic Arts (lead designer Mike Posehn)",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "Mega Drive",
+      "Amiga",
+      "SNES"
+    ],
+    "genre": "Shoot 'em up",
+    "director": "Mike Posehn",
+    "reviewQuote": "Essential for Mega Drive owners.",
+    "reviewSource": "Computer and Video Games",
+    "headline": "Apache Down in the Desert",
+    "gameplay": "You fly an **Apache helicopter** against General Kilbaba, a thinly disguised Saddam Hussein, destroying weapons and installations, rescuing hostages and capturing enemy personnel. The isometric view and momentum-based handling make the chopper feel weighty, and **fuel and ammunition** have to be managed carefully across open-ended missions. Lead designer **Mike Posehn**, who had no previous game experience, took his inspiration from *Choplifter*.",
+    "reception": "It went straight to the top of the charts and stayed in the top ten for months, becoming EA's best-selling game to date. *Mean Machines* rated it one of the best shooters on the Mega Drive, and *CVG* called it essential while finding the subject matter in poor taste so soon after the Gulf War. It was the UK's top-selling Mega Drive game in April 1992.",
+    "impact": "Its mix of action and strategy spawned the *Strike* series, beginning with *Jungle Strike* in 1993, and *Retro Gamer* later ranked it among the ten best Mega Drive games.",
+    "wiki": "Desert Strike: Return to the Gulf",
+    "youtube": "Desert Strike Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/Desert_Strike:_Return_to_the_Gulf"
+  }
+};
+window.ALL_DATA['1992-05'] = {
+  "month": "1992-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-05-03-kws-please-dont-go",
+      "date": "1992-05-03",
+      "topic": "music",
+      "text": "3 May saw Nottingham group **KWS** reach No. 1 with their debut single, a sound-alike cover of Double You's dance version of KC and the Sunshine Band's *Please Don't Go*. It held the top spot for **five weeks**, though in Germany it vanished from the chart after a week amid legal wrangling with Double You's label. SL2's breakbeat anthem *On a Ragga Tip* sat at No. 2.",
+      "wiki": "Please Don't Go (KC and the Sunshine Band song)",
+      "youtube": "KWS Please Don't Go 1992",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920503/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-05-05-euro-96-to-england",
+      "date": "1992-05-05",
+      "topic": "sport",
+      "text": "5 May saw UEFA award the **1996 European Championship** to England. It would be the first major tournament on English soil since the **1966 World Cup**.",
+      "wiki": "UEFA Euro 1996",
+      "youtube": "Euro 96 England host announcement",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-05-05-wolfenstein-3d",
+      "date": "1992-05-05",
+      "topic": "games",
+      "text": "5 May saw id Software release *Wolfenstein 3D* for MS-DOS through **Apogee**, using the **shareware** model: the first episode was free, and players paid for the rest. Built on **John Carmack**'s fast 3D engine, it cast players as Allied spy B.J. Blazkowicz blasting his way out of a Nazi castle. The trademark had been bought for just $5,000 a few weeks earlier.",
+      "wiki": "Wolfenstein 3D",
+      "youtube": "Wolfenstein 3D 1992 DOS gameplay",
+      "source": "https://en.wikipedia.org/wiki/Wolfenstein_3D",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-05-07-endeavour-maiden-flight",
+      "date": "1992-05-07",
+      "topic": "science",
+      "text": "7 May saw the **Space Shuttle Endeavour** launch on its maiden flight, STS-49, to rescue the stranded **Intelsat 603** satellite. After two failed attempts to attach a capture bar, three astronauts went outside together and grabbed it by hand, in the first and only **three-person spacewalk** in history. The satellite was fitted with a new motor and sent on to its intended orbit.",
+      "wiki": "STS-49",
+      "youtube": "STS-49 Endeavour three person spacewalk Intelsat",
+      "source": "https://en.wikipedia.org/wiki/STS-49",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-05-06-marlene-dietrich-dies",
+      "date": "1992-05-06",
+      "topic": "deaths",
+      "text": "6 May saw the death of **Marlene Dietrich** at the age of 90. Her role as Lola Lola in *The Blue Angel* (1930) had made her an international star, and her career as an actress and singer spanned nearly seven decades.",
+      "wiki": "Marlene Dietrich",
+      "youtube": "Marlene Dietrich The Blue Angel Falling in Love Again",
+      "source": "https://en.wikipedia.org/wiki/Marlene_Dietrich",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-05-09-liverpool-fa-cup",
+      "date": "1992-05-09",
+      "topic": "sport",
+      "text": "9 May saw **Liverpool** win the FA Cup for the fifth time, beating Second Division **Sunderland** 2–0 at Wembley. The underdogs had the better of the first half, but **Michael Thomas** struck two minutes after the restart and **Ian Rush** added a second. It was the first final to feature a second-tier side since QPR in 1982.",
+      "wiki": "1992 FA Cup final",
+      "youtube": "1992 FA Cup final Liverpool Sunderland highlights",
+      "source": "https://en.wikipedia.org/wiki/1992_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-05-14-basic-instinct-box-office",
+      "date": "1992-05-14",
+      "topic": "film",
+      "text": "14 May saw Paul Verhoeven's *Basic Instinct* top the UK box office with **£3,624,440** in a week. Starring **Michael Douglas** as a San Francisco detective and **Sharon Stone** as the novelist who is his prime suspect, the erotic thriller drew protests over its violence and depiction of gay characters. It grossed $353 million worldwide anyway.",
+      "wiki": "Basic Instinct",
+      "youtube": "Basic Instinct 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-05-17-mansell-san-marino",
+      "date": "1992-05-17",
+      "topic": "sport",
+      "text": "17 May saw **Nigel Mansell** win the San Marino Grand Prix at Imola from pole, becoming the first driver to win the **first five races** of a season. It was the 26th win of his career, making him the most successful British Grand Prix driver. Williams teammate Riccardo Patrese finished second and Ayrton Senna third.",
+      "wiki": "1992 San Marino Grand Prix",
+      "youtube": "1992 San Marino Grand Prix Mansell highlights",
+      "source": "https://en.wikipedia.org/wiki/1992_San_Marino_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-05-17-wrestlewar-wargames",
+      "date": "1992-05-17",
+      "topic": "wrestling",
+      "text": "17 May saw **Sting's Squadron** (Sting, Barry Windham, Dustin Rhodes, Ricky Steamboat and Nikita Koloff) beat **The Dangerous Alliance** in the WarGames main event of WCW *WrestleWar '92* at the Jacksonville Memorial Coliseum. The Alliance line-up of Steve Austin, Rick Rude, Arn Anderson, Bobby Eaton and Larry Zbyszko had been building trouble since Rude threw a drink in Sting's face in March. It was the last WrestleWar, replaced by Slamboree in 1993.",
+      "wiki": "WrestleWar (1992)",
+      "youtube": "WCW WrestleWar 1992 WarGames",
+      "source": "https://en.wikipedia.org/wiki/WrestleWar_(1992)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-05-22-castlemorton-rave",
+      "date": "1992-05-22",
+      "topic": "music",
+      "text": "22 May saw thousands of ravers converge on **Castlemorton Common** in the Malvern Hills for a week-long free party, with an estimated 20,000 to 40,000 people there by the end. Sound systems including **Spiral Tribe** played day and night. The media outcry and the policing row helped shape what became the **Criminal Justice and Public Order Act 1994**.",
+      "wiki": "Castlemorton Common Festival",
+      "youtube": "Castlemorton rave 1992 news",
+      "source": "https://en.wikipedia.org/wiki/Castlemorton_Common_Festival",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920503/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Please Don't Go / Game Boy",
+          "by": "KWS"
+        },
+        {
+          "pos": 2,
+          "title": "On a Ragga Tip",
+          "by": "SL2"
+        },
+        {
+          "pos": 3,
+          "title": "Deeply Dippy",
+          "by": "Right Said Fred"
+        },
+        {
+          "pos": 4,
+          "title": "The Days of Pearly Spencer",
+          "by": "Marc Almond"
+        },
+        {
+          "pos": 5,
+          "title": "Temple of Love (1992)",
+          "by": "The Sisters of Mercy"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (May)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Desert Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 1,
+          "title": "Super Kick Off",
+          "by": "Master System"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Bros. 3",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "John Madden Football",
+          "by": "Amiga"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Hand That Rocks the Cradle",
+          "by": "week ending 7 May"
+        },
+        {
+          "pos": 1,
+          "title": "Basic Instinct",
+          "by": "weeks ending 14 and 21 May"
+        },
+        {
+          "pos": 1,
+          "title": "Wayne's World",
+          "by": "week ending 28 May"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Wolfenstein 3D",
+    "developer": "id Software",
+    "publisher": "Apogee Software (shareware) / FormGen",
+    "platforms": [
+      "MS-DOS"
+    ],
+    "genre": "First-person shooter",
+    "director": "John Romero and Tom Hall (design)",
+    "headline": "The Grandfather of 3D Shooters",
+    "gameplay": "As Allied spy **William \"B.J.\" Blazkowicz**, you escape from Castle Wolfenstein and fight through floor after floor of Nazi guards, soldiers and dogs, hunting for the lift to the next level or a final boss. Weapons run from a knife and pistol up to a submachine gun and beyond, with ammunition and health to manage. **John Carmack**'s engine kept everything on a single plane, which made it fast enough to feel like nothing else on a PC.",
+    "reception": "It was a critical and commercial success, picked up numerous awards and sold more than 250,000 copies by the end of 1995. Its shareware release, with the first episode given away, proved how well that model could work for a small studio.",
+    "impact": "Often called the **\"grandfather of 3D shooters\"**, it set the standard of fast action and technical prowess for the first-person shooters that followed. Apogee also released a pack of more than 800 fan-made levels.",
+    "wiki": "Wolfenstein 3D",
+    "youtube": "Wolfenstein 3D 1992 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Wolfenstein_3D"
+  }
+};
+window.ALL_DATA['1992-06'] = {
+  "month": "1992-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-06-03-earth-summit",
+      "date": "1992-06-03",
+      "topic": "science",
+      "text": "3 June saw the **Earth Summit** open in **Rio de Janeiro**, with 108 heads of state and government attending over the next 12 days. Its key achievement was the **UN Framework Convention on Climate Change**, aimed at stabilising greenhouse gas concentrations and avoiding \"dangerous human interference with the climate system\". The agreement would later lead to the Kyoto Protocol and the Paris Agreement.",
+      "wiki": "Earth Summit",
+      "youtube": "Earth Summit Rio 1992 news",
+      "source": "https://en.wikipedia.org/wiki/Earth_Summit",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-06-07-abba-esque-number-one",
+      "date": "1992-06-07",
+      "topic": "music",
+      "text": "7 June saw **Erasure** finally reach No. 1 with the *Abba-esque* EP, four ABBA covers including *Lay All Your Love on Me* and *S.O.S.*. After peaking at No. 2 twice before, Andy Bell and Vince Clarke stayed at the top for **five weeks**, and the EP helped spark an ABBA revival just as the *Gold* compilation arrived.",
+      "wiki": "Abba-esque",
+      "youtube": "Erasure Abba-esque Take a Chance on Me video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920607/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-06-16-diana-her-true-story",
+      "date": "1992-06-16",
+      "topic": "politics",
+      "text": "16 June saw the publication of Andrew Morton's *Diana: Her True Story*, which claimed the **Princess of Wales** had made five suicide attempts after learning that Prince Charles had resumed his affair with Camilla Parker Bowles. The book caused a sensation; only after Diana's death was it revealed that she had been extensively interviewed for it.",
+      "wiki": "Diana: Her True Story (book)",
+      "youtube": "Diana Her True Story Andrew Morton 1992 news",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-06-17-england-out-euro-92",
+      "date": "1992-06-17",
+      "topic": "sport",
+      "text": "17 June saw **England** knocked out of the European Championship in Sweden after a 2–1 defeat to the hosts in their final group game. The tournament was won on 26 June by **Denmark**, who had only been invited at the last minute after Yugoslavia was disqualified amid the country's break-up. The Danes beat newly reunified **Germany** 2–0 in the final.",
+      "wiki": "UEFA Euro 1992",
+      "youtube": "Euro 92 final Denmark Germany highlights",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1992",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-06-20-beach-blast-draw",
+      "date": "1992-06-20",
+      "topic": "wrestling",
+      "text": "20 June saw **The Steiner Brothers** and **Terry Gordy and Steve Williams** wrestle to a time-limit draw for the WCW World Tag Team Championship at *Beach Blast* in Mobile, Alabama. The two teams had already met in an NWA tag title tournament quarter-final at Clash of the Champions XIX, which Gordy and Williams had won.",
+      "wiki": "Beach Blast (1992)",
+      "youtube": "WCW Beach Blast 1992 Steiners vs Gordy Williams",
+      "source": "https://en.wikipedia.org/wiki/1992_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-06-24-ravenscraig-closes",
+      "date": "1992-06-24",
+      "topic": "business",
+      "text": "24 June saw the **Ravenscraig** steelworks close. It had been the largest hot strip steel mill in Western Europe, and its closure ended **steelmaking in Scotland**. A week earlier, figures had shown almost 2.7 million people out of work.",
+      "wiki": "Ravenscraig",
+      "youtube": "Ravenscraig steelworks closure 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-06-30-thatcher-lords",
+      "date": "1992-06-30",
+      "topic": "politics",
+      "text": "30 June saw **Margaret Thatcher** take her seat in the **House of Lords** as Baroness Thatcher, having stood down from the Commons at April's general election.",
+      "wiki": "Margaret Thatcher",
+      "youtube": "Baroness Thatcher introduced House of Lords 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
+      "id": "1992-06-04-waynes-world-box-office",
+      "date": "1992-06-04",
+      "topic": "film",
+      "text": "4 June saw *Wayne's World* hold on at the top of the UK box office for a second week, with £1,581,563. The headbanging comedy stayed No. 1 for most of June and into July, interrupted for a single week by *Basic Instinct*.",
+      "wiki": "Wayne's World (film)",
+      "youtube": "Wayne's World 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920607/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Abba-esque (EP)",
+          "by": "Erasure"
+        },
+        {
+          "pos": 2,
+          "title": "Please Don't Go / Game Boy",
+          "by": "KWS"
+        },
+        {
+          "pos": 3,
+          "title": "Jump",
+          "by": "Kris Kross"
+        },
+        {
+          "pos": 4,
+          "title": "Too Funky",
+          "by": "George Michael"
+        },
+        {
+          "pos": 5,
+          "title": "Hazard",
+          "by": "Richard Marx"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (June)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Desert Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 1,
+          "title": "Champions of Europe",
+          "by": "Master System"
+        },
+        {
+          "pos": 1,
+          "title": "Rescue Rangers",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Amiga"
+        },
+        {
+          "pos": 1,
+          "title": "Italia '90",
+          "by": "ZX Spectrum"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Wayne's World",
+          "by": "weeks ending 4, 11 and 25 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "Basic Instinct",
+          "by": "week ending 18 Jun"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Sensible Soccer",
+    "developer": "Sensible Software",
+    "platforms": [
+      "Amiga",
+      "Atari ST",
+      "MS-DOS"
+    ],
+    "genre": "Football",
+    "director": "Jon Hare and Chris Yates",
+    "headline": "Sensi Takes the Title",
+    "gameplay": "Viewed from high above the pitch with tiny, fast-moving players, *Sensible Soccer* traded realism for speed and control. Its defining trick was **aftertouch**, letting you bend shots and crosses after they left the boot in wildly unrealistic swerves. Its simple, user-friendly controls made it easy to pick up and very hard to put down.",
+    "reception": "Created by **Jon Hare and Chris Yates** as a successor to their *MicroProse Soccer*, it became a fixture at the top of *Amiga Power*'s All Time Top 100. It was the UK's top-selling Amiga game in June 1992 and stayed there through the summer.",
+    "impact": "*Sensi* grew into a series that peaked with *Sensible World of Soccer*, and its little-men graphic style carried over to Sensible's *Cannon Fodder* and *Mega-Lo-Mania*.",
+    "wiki": "Sensible Soccer",
+    "youtube": "Sensible Soccer Amiga 1992 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Sensible_Soccer"
+  }
+};
+window.ALL_DATA['1992-07'] = {
+  "month": "1992-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-07-12-aint-no-doubt-number-one",
+      "date": "1992-07-12",
+      "topic": "music",
+      "text": "12 July saw actor-singer **Jimmy Nail** sitting at No. 1 with *Ain't No Doubt*, a three-week run. Below him, Smart E's rave novelty *Sesame's Treet* and Snap!'s *Rhythm Is a Dancer* were lining up their own challenges.",
+      "wiki": "Ain't No Doubt",
+      "youtube": "Jimmy Nail Ain't No Doubt video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920712/7501/",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-07-12-vader-great-american-bash",
+      "date": "1992-07-12",
+      "topic": "wrestling",
+      "text": "12 July saw **Big Van Vader** beat **Sting** for the **WCW World Heavyweight Championship** at *The Great American Bash* in Albany, Georgia. The same night, **Terry Gordy and Steve Williams** beat Dustin Rhodes and Barry Windham in the tournament final to become the first champions of the newly created NWA World Tag Team title. It was the last Great American Bash until 1995.",
+      "wiki": "The Great American Bash (1992)",
+      "youtube": "Great American Bash 1992 Vader vs Sting",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1992)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-07-16-batman-returns-box-office",
+      "date": "1992-07-16",
+      "topic": "film",
+      "text": "16 July saw *Batman Returns* smash its way to the top of the UK box office with **£4,312,764** in a single week, the biggest figure of the year so far. Tim Burton's gothic Christmas sequel pitted **Michael Keaton** against Danny DeVito's Penguin and **Michelle Pfeiffer**'s Catwoman, with dozens of live penguins on set.",
+      "wiki": "Batman Returns",
+      "youtube": "Batman Returns 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-07-17-john-smith-labour-leader",
+      "date": "1992-07-17",
+      "topic": "politics",
+      "text": "17 July saw **John Smith** elected leader of the **Labour Party**, succeeding Neil Kinnock after April's election defeat. The former Shadow Chancellor promised to continue Kinnock's reforms of the party. The same day, **Manchester Metrolink** opened, the first modern light rail system in the British Isles to run on city streets.",
+      "wiki": "John Smith (Labour Party leader)",
+      "youtube": "John Smith elected Labour leader 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-07-25-barcelona-olympics-open",
+      "date": "1992-07-25",
+      "topic": "sport",
+      "text": "25 July saw the **Barcelona Olympics** open, the first Games since 1960 to include **South Africa** after its ban over apartheid, and the first since 1964 with a single German team. Most of the former Soviet republics competed as the **Unified Team** and topped the medal table with 45 golds. Great Britain came home with five golds, three silvers and twelve bronzes.",
+      "wiki": "1992 Summer Olympics",
+      "youtube": "Barcelona 1992 opening ceremony",
+      "source": "https://en.wikipedia.org/wiki/1992_Summer_Olympics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-07-27-shearer-blackburn",
+      "date": "1992-07-27",
+      "topic": "sport",
+      "text": "27 July saw **Alan Shearer** become England's most expensive footballer, joining Blackburn Rovers from Southampton for **£3.6 million**. Not yet 22, Shearer had scored on his England debut against France in February.",
+      "wiki": "Alan Shearer",
+      "youtube": "Alan Shearer signs for Blackburn 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920712/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ain't No Doubt",
+          "by": "Jimmy Nail"
+        },
+        {
+          "pos": 2,
+          "title": "Sesame's Treet",
+          "by": "Smart E's"
+        },
+        {
+          "pos": 3,
+          "title": "Rhythm Is a Dancer",
+          "by": "Snap!"
+        },
+        {
+          "pos": 4,
+          "title": "Abba-esque (EP)",
+          "by": "Erasure"
+        },
+        {
+          "pos": 5,
+          "title": "I'll Be There",
+          "by": "Mariah Carey"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (July)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Taz-Mania",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 1,
+          "title": "Wimbledon",
+          "by": "Master System"
+        },
+        {
+          "pos": 1,
+          "title": "Rescue Rangers",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Amiga"
+        },
+        {
+          "pos": 1,
+          "title": "Italia '90",
+          "by": "ZX Spectrum"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Wayne's World",
+          "by": "week ending 2 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "Sleepwalkers",
+          "by": "week ending 9 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "Batman Returns",
+          "by": "weeks ending 16, 23 and 30 Jul"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Taz-Mania",
+    "developer": "Recreational Brainware",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive"
+    ],
+    "genre": "Platformer",
+    "reviewScore": "81%",
+    "reviewSource": "Mean Machines",
+    "headline": "The Devil Wants an Omelette",
+    "gameplay": "After hearing his father's tale of giant seabirds whose eggs could feed a family for a year, **Taz** sets off across Tasmania to find the Lost Valley. He can jump, **spin into a tornado** to flatten enemies, and eat almost anything, from health-restoring food to fire-breathing chilli peppers, though swallowing bombs and weed killer is a bad idea.",
+    "reception": "The Mega Drive version was a UK best seller for two months and the top-selling Mega Drive game in July 1992. *Mega* later placed it 19th in its Top Mega Drive Games of All Time. Its San Francisco developers built a sprite tool that gave Taz an unusually wide range of facial expressions.",
+    "impact": "Sega followed it with *Taz in Escape from Mars*, a semi-sequel in the same style.",
+    "wiki": "Taz-Mania (video game)",
+    "youtube": "Taz-Mania Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/Taz-Mania_(video_game)"
+  }
+};
+window.ALL_DATA['1992-08'] = {
+  "month": "1992-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-08-01-christie-100m-gold",
+      "date": "1992-08-01",
+      "topic": "sport",
+      "text": "1 August saw **Linford Christie** win the Olympic **100 metres** in Barcelona in 9.96 seconds, ahead of Namibia's Frankie Fredericks. At 32 years and 121 days he became the oldest Olympic 100 m champion by more than four years, and only the third British man to win the title after Harold Abrahams and Allan Wells.",
+      "wiki": "Linford Christie",
+      "youtube": "Linford Christie 100m final Barcelona 1992",
+      "source": "https://en.wikipedia.org/wiki/Linford_Christie",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 5
+    },
+    {
+      "id": "1992-08-02-rhythm-is-a-dancer",
+      "date": "1992-08-02",
+      "topic": "music",
+      "text": "2 August saw **Snap!** at No. 1 with the Eurodance anthem *Rhythm Is a Dancer*, beginning a six-week run at the top. Madonna's *This Used to Be My Playground* and Freddie Mercury and Montserrat Caballé's Olympic-timed *Barcelona* were close behind.",
+      "wiki": "Rhythm Is a Dancer",
+      "youtube": "Snap Rhythm Is a Dancer video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920802/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-08-15-premier-league-kicks-off",
+      "date": "1992-08-15",
+      "topic": "sport",
+      "text": "15 August saw the new **FA Premier League** kick off, after the First Division clubs broke away from the Football League. **Brian Deane** of Sheffield United scored the first goal in a 2–1 win over Manchester United. BSkyB had won the live rights for £304 million over five years, with the BBC keeping highlights on *Match of the Day*.",
+      "wiki": "Premier League",
+      "youtube": "First Premier League goal Brian Deane 1992",
+      "source": "https://en.wikipedia.org/wiki/Premier_League",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-08-16-mansell-world-champion",
+      "date": "1992-08-16",
+      "topic": "sport",
+      "text": "16 August saw **Nigel Mansell** clinch the **Formula One World Championship** by finishing second in the Hungarian Grand Prix, with five races still to run. He became the first British champion since James Hunt in 1976, and went on to set a record of nine wins in a season for Williams-Renault.",
+      "wiki": "1992 Formula One World Championship",
+      "youtube": "Nigel Mansell wins 1992 world championship Hungary",
+      "source": "https://en.wikipedia.org/wiki/1992_Formula_One_World_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-08-20-lethal-weapon-3",
+      "date": "1992-08-20",
+      "topic": "film",
+      "text": "20 August saw *Lethal Weapon 3* storm to the top of the UK box office with **£4,171,402** in a week. **Mel Gibson** and **Danny Glover** were back as Riggs and Murtaugh, alongside Joe Pesci and Rene Russo. *Alien 3* knocked it off for one week before it returned to No. 1.",
+      "wiki": "Lethal Weapon 3",
+      "youtube": "Lethal Weapon 3 trailer 1992",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-08-20-fergie-photos",
+      "date": "1992-08-20",
+      "topic": "politics",
+      "text": "20 August saw the *Daily Mirror* publish intimate photographs of **Sarah, Duchess of York** with Texan businessman John Bryan, five months after her separation from Prince Andrew was announced. It was another miserable episode in a dreadful year for the Royal Family.",
+      "wiki": "Sarah, Duchess of York",
+      "youtube": "Duchess of York photos Daily Mirror 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-08-24-hurricane-andrew",
+      "date": "1992-08-24",
+      "topic": "science",
+      "text": "24 August saw **Hurricane Andrew** make landfall in South Florida as a **Category 5** storm, with gusts up to 177 mph. Passing directly through Homestead, it destroyed more than 63,500 houses, caused $27.3 billion of damage and left 65 people dead. It became the costliest hurricane in US history until Katrina in 2005.",
+      "wiki": "Hurricane Andrew",
+      "youtube": "Hurricane Andrew 1992 news footage",
+      "source": "https://en.wikipedia.org/wiki/Hurricane_Andrew",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-08-27-super-mario-kart",
+      "date": "1992-08-27",
+      "topic": "games",
+      "text": "27 August saw Nintendo release *Super Mario Kart* for the Super Famicom in Japan. Using **Mode 7** graphics to create its tracks, it went on to sell 8.76 million copies and is credited with inventing the kart-racing genre. European players had to wait until January 1993.",
+      "wiki": "Super Mario Kart",
+      "youtube": "Super Mario Kart SNES gameplay",
+      "source": "https://en.wikipedia.org/wiki/Super_Mario_Kart",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-08-29-summerslam-wembley",
+      "date": "1992-08-29",
+      "topic": "wrestling",
+      "text": "29 August saw the WWF bring *SummerSlam* to **Wembley Stadium**, its first pay-per-view outside North America, before a crowd of 78,927. Local hero **The British Bulldog** pinned his brother-in-law **Bret Hart** to win the **Intercontinental Championship** in what is now regarded as the main event. The Ultimate Warrior beat Randy Savage by count-out, so the WWF title stayed put. It remains the best-attended wrestling event ever held in Europe.",
+      "wiki": "SummerSlam (1992)",
+      "youtube": "SummerSlam 1992 Wembley British Bulldog vs Bret Hart",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(1992)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920802/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rhythm Is a Dancer",
+          "by": "Snap!"
+        },
+        {
+          "pos": 2,
+          "title": "Ain't No Doubt",
+          "by": "Jimmy Nail"
+        },
+        {
+          "pos": 3,
+          "title": "This Used to Be My Playground",
+          "by": "Madonna"
+        },
+        {
+          "pos": 4,
+          "title": "Shake Your Head",
+          "by": "Was (Not Was)"
+        },
+        {
+          "pos": 5,
+          "title": "Barcelona",
+          "by": "Freddie Mercury and Montserrat Caballé"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (August)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Olympic Gold",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Amiga"
+        },
+        {
+          "pos": 1,
+          "title": "Rainbow Islands",
+          "by": "ZX Spectrum"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Universal Soldier",
+          "by": "week ending 6 Aug"
+        },
+        {
+          "pos": 1,
+          "title": "Beethoven",
+          "by": "week ending 13 Aug"
+        },
+        {
+          "pos": 1,
+          "title": "Lethal Weapon 3",
+          "by": "week ending 20 Aug"
+        },
+        {
+          "pos": 1,
+          "title": "Alien 3",
+          "by": "week ending 27 Aug"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Super Mario Kart",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "SNES"
+    ],
+    "genre": "Kart racing",
+    "headline": "Mario Gets Behind the Wheel",
+    "gameplay": "Mario and friends race go-karts around tracks built with the Super Nintendo's **Mode 7** scaling and rotation effects, in the first game of what became the *Mario Kart* series. It was released in Japan on 27 August, North America on 1 September and Europe in January 1993.",
+    "reception": "It was praised for its presentation, innovation and use of Mode 7, and has been ranked among the greatest video games of all time. It sold 8.76 million copies, making it the fourth best-selling SNES game.",
+    "impact": "Often credited with creating the kart-racing genre, it launched the *Mario Kart* series and helped take Mario well beyond platform games.",
+    "wiki": "Super Mario Kart",
+    "youtube": "Super Mario Kart SNES 1992 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_Kart"
+  }
+};
+window.ALL_DATA['1992-09'] = {
+  "month": "1992-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-09-01-flair-regains-wwf-title",
+      "date": "1992-09-01",
+      "topic": "wrestling",
+      "text": "1 September saw **Ric Flair** win the **WWF Championship** back from Randy Savage, ending a reign that had begun at WrestleMania VIII in April. Flair's second WWF title run would prove brief: Bret Hart took it from him six weeks later.",
+      "wiki": "Ric Flair",
+      "youtube": "Ric Flair vs Randy Savage WWF title 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-09-01-championship-manager",
+      "date": "1992-09-01",
+      "topic": "games",
+      "text": "1 September saw the release of *Championship Manager* on the Amiga and Atari ST, written by brothers **Paul and Oliver Collyer**. The game covered the four English divisions, each squeezed to 20 teams, and the brand-new Premier League would not appear until a later edition. It was the start of the series that became *Football Manager*.",
+      "wiki": "Championship Manager (video game)",
+      "youtube": "Championship Manager 1992 Amiga gameplay",
+      "source": "https://en.wikipedia.org/wiki/Championship_Manager_(video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-09-07-classic-fm-launches",
+      "date": "1992-09-07",
+      "topic": "music",
+      "text": "7 September saw **Classic FM** begin broadcasting, Britain's first national commercial radio station, playing classical music. Two days later, **Primal Scream** won the first **Mercury Music Prize** for *Screamadelica*.",
+      "wiki": "Classic FM (UK)",
+      "youtube": "Classic FM launch 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-09-12-mae-jemison-endeavour",
+      "date": "1992-09-12",
+      "topic": "science",
+      "text": "12 September saw Space Shuttle **Endeavour** launch on STS-47 carrying **Mae Jemison**, the first African-American woman to travel into space, and Mamoru Mohri, the first Japanese astronaut to fly on the shuttle. Crew members Mark Lee and Jan Davis also became the only married couple to fly together on the shuttle. The mission, NASA's 50th shuttle flight, carried the joint US-Japanese Spacelab-J laboratory.",
+      "wiki": "STS-47",
+      "youtube": "STS-47 Mae Jemison launch 1992",
+      "source": "https://en.wikipedia.org/wiki/STS-47",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-09-13-ebeneezer-goode-number-one",
+      "date": "1992-09-13",
+      "topic": "music",
+      "text": "13 September saw **The Shamen** at No. 1 with *Ebeneezer Goode*, whose chorus of \"'Eezer Goode\" sounded suspiciously like \"Es are good\". Initially banned by the **BBC** for its apparent nod to **ecstasy**, it topped the chart for four weeks and became one of the most controversial No. 1s of the decade. The same day, Nigel Mansell announced his retirement from Formula One.",
+      "wiki": "Ebeneezer Goode",
+      "youtube": "The Shamen Ebeneezer Goode video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920913/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-09-16-black-wednesday",
+      "date": "1992-09-16",
+      "topic": "business",
+      "text": "16 September saw **Black Wednesday**, as the government was forced to pull the pound out of the **European Exchange Rate Mechanism** after failing to keep sterling above its required floor. The next day unemployment was reported at a five-year high of 2,845,508. Within two days Labour led the polls by four points, and the Conservatives' reputation for economic competence was badly damaged.",
+      "wiki": "Black Wednesday",
+      "youtube": "Black Wednesday 1992 Norman Lamont statement",
+      "source": "https://en.wikipedia.org/wiki/Black_Wednesday",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-09-24-david-mellor-resigns",
+      "date": "1992-09-24",
+      "topic": "politics",
+      "text": "24 September saw **David Mellor** resign as Heritage Secretary amid tabloid stories of an affair with actress Antonia de Sancha.",
+      "wiki": "David Mellor",
+      "youtube": "David Mellor resignation 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-09-24-unforgiven-box-office",
+      "date": "1992-09-24",
+      "topic": "film",
+      "text": "24 September saw Clint Eastwood's western *Unforgiven* go top of the UK box office with £1,434,711, before *Patriot Games* took over the following week.",
+      "wiki": "Unforgiven",
+      "youtube": "Unforgiven 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920913/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ebeneezer Goode",
+          "by": "The Shamen"
+        },
+        {
+          "pos": 2,
+          "title": "Baker Street",
+          "by": "Undercover"
+        },
+        {
+          "pos": 3,
+          "title": "Rhythm Is a Dancer",
+          "by": "Snap!"
+        },
+        {
+          "pos": 4,
+          "title": "It's My Life",
+          "by": "Dr. Alban"
+        },
+        {
+          "pos": 5,
+          "title": "Too Much Love Will Kill You",
+          "by": "Brian May"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (September)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Alien 3",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 1,
+          "title": "WWF Super WrestleMania",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Amiga"
+        },
+        {
+          "pos": 1,
+          "title": "Rainbow Islands",
+          "by": "ZX Spectrum"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Lethal Weapon 3",
+          "by": "weeks ending 3 and 10 Sep"
+        },
+        {
+          "pos": 1,
+          "title": "Housesitter",
+          "by": "week ending 17 Sep"
+        },
+        {
+          "pos": 1,
+          "title": "Unforgiven",
+          "by": "week ending 24 Sep"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Championship Manager",
+    "developer": "Paul and Oliver Collyer",
+    "platforms": [
+      "Amiga",
+      "Atari ST",
+      "MS-DOS"
+    ],
+    "genre": "Football management",
+    "director": "Paul and Oliver Collyer",
+    "headline": "The Birth of a Management Dynasty",
+    "gameplay": "You take charge of a club in one of the four English divisions, picking teams, setting tactics and wheeling and dealing in the transfer market. This first edition had **no real player names** and only 20 teams per division, fewer than the real leagues of the day, and it predated the arrival of the Premier League in the game.",
+    "reception": "Released in September 1992 on the Amiga and Atari ST and soon ported to MS-DOS, it built a loyal following. Versions for other countries followed, including Italian and Norwegian editions with real player names and a French version, *Guy Roux Manager*.",
+    "impact": "The Collyer brothers went on to found **Sports Interactive**, and the series they started continues today as *Football Manager*.",
+    "wiki": "Championship Manager (video game)",
+    "youtube": "Championship Manager 1992 Amiga",
+    "source": "https://en.wikipedia.org/wiki/Championship_Manager_(video_game)"
+  }
+};
+window.ALL_DATA['1992-10'] = {
+  "month": "1992-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-10-08-mortal-kombat-arcades",
+      "date": "1992-10-08",
+      "topic": "games",
+      "text": "8 October saw Midway's *Mortal Kombat* arrive in North American arcades. Its **digitised sprites** of real actors and gory **Fatality** finishing moves made it an instant sensation and an instant scandal. Along with *Night Trap* and *Lethal Enforcers*, it prompted the creation of the US Entertainment Software Rating Board.",
+      "wiki": "Mortal Kombat (1992 video game)",
+      "youtube": "Mortal Kombat 1992 arcade gameplay",
+      "source": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-10-11-sleeping-satellite",
+      "date": "1992-10-11",
+      "topic": "music",
+      "text": "11 October saw **Tasmin Archer** at No. 1 with *Sleeping Satellite*, a two-week stay at the top. Boyz II Men's *End of the Road*, waiting at No. 2, replaced her later in the month.",
+      "wiki": "Sleeping Satellite",
+      "youtube": "Tasmin Archer Sleeping Satellite video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921011/7501/",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-10-12-bret-hart-wwf-champion",
+      "date": "1992-10-12",
+      "topic": "wrestling",
+      "text": "12 October saw **Bret Hart** beat **Ric Flair** for the **WWF Championship** at a *Superstars* taping at Saskatchewan Place in **Saskatoon**, dislocating a finger along the way. The match was not shown on WWF television at the time and was released on home video instead. Hart went on to defend the title against Shawn Michaels at Survivor Series.",
+      "wiki": "Bret Hart",
+      "youtube": "Bret Hart vs Ric Flair Saskatoon 1992 WWF title",
+      "source": "https://en.wikipedia.org/wiki/Bret_Hart",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-10-13-pit-closures",
+      "date": "1992-10-13",
+      "topic": "politics",
+      "text": "13 October saw the government announce the closure of a third of Britain's deep **coal mines**, with the loss of **31,000 jobs**. Six days later John Major retreated, saying only ten pits would close immediately, but on 25 October around **100,000 people** marched in London against the plans.",
+      "wiki": "Coal mining in the United Kingdom",
+      "youtube": "1992 pit closures protest London",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-10-21-amiga-1200",
+      "date": "1992-10-21",
+      "topic": "tech",
+      "text": "21 October saw Commodore launch the **Amiga 1200** in the UK at **£399**. Built around a 32-bit Motorola 68EC020 with 2 MB of RAM, its **AGA chipset** raised the colour palette from 4,096 to 16.8 million colours. It replaced the Amiga 500 and 500 Plus as the home Amiga.",
+      "wiki": "Amiga 1200",
+      "youtube": "Amiga 1200 launch advert 1992",
+      "source": "https://en.wikipedia.org/wiki/Amiga_1200",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-10-25-halloween-havoc",
+      "date": "1992-10-25",
+      "topic": "wrestling",
+      "text": "25 October saw **Sting** beat **Jake Roberts** in a **Coal Miner's Glove** match to headline WCW *Halloween Havoc* at the Philadelphia Civic Center. Ron Simmons retained the WCW World Heavyweight Championship against The Barbarian on the undercard.",
+      "wiki": "Halloween Havoc (1992)",
+      "youtube": "Halloween Havoc 1992 Sting vs Jake Roberts",
+      "source": "https://en.wikipedia.org/wiki/Halloween_Havoc_(1992)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-10-29-beauty-and-the-beast",
+      "date": "1992-10-29",
+      "topic": "film",
+      "text": "29 October saw Disney's *Beauty and the Beast* take **£3,612,762** at the UK box office in its second week at No. 1. The film had already made history as the first animated feature nominated for the Best Picture Oscar.",
+      "wiki": "Beauty and the Beast (1991 film)",
+      "youtube": "Beauty and the Beast 1991 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921011/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sleeping Satellite",
+          "by": "Tasmin Archer"
+        },
+        {
+          "pos": 2,
+          "title": "End of the Road",
+          "by": "Boyz II Men"
+        },
+        {
+          "pos": 3,
+          "title": "Ebeneezer Goode",
+          "by": "The Shamen"
+        },
+        {
+          "pos": 4,
+          "title": "I'm Gonna Get You",
+          "by": "Bizarre Inc featuring Angie Brown"
+        },
+        {
+          "pos": 5,
+          "title": "It's My Life",
+          "by": "Dr. Alban"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (October)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Street Fighter II",
+          "by": "SNES (all formats)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Patriot Games",
+          "by": "weeks ending 1, 8 and 15 Oct"
+        },
+        {
+          "pos": 1,
+          "title": "Beauty and the Beast",
+          "by": "weeks ending 22 and 29 Oct"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mortal Kombat",
+    "developer": "Midway",
+    "publisher": "Midway (arcade); Acclaim (home versions)",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Fighting",
+    "headline": "Finish Him!",
+    "gameplay": "Seven fighters, each played by a real actor captured as **digitised sprites**, enter a martial arts tournament. Juggle combos let you keep hitting an airborne opponent, and each character has a gruesome **Fatality** to execute a beaten rival.",
+    "reception": "Its juggle combos caught on so quickly that the idea spread to many other games, and it spawned numerous sequels and spin-offs. Its realistic gore also caused an uproar.",
+    "impact": "Its controversy, alongside *Night Trap* and *Lethal Enforcers*, led to the formation of the **ESRB**. *Mortal Kombat II* followed in 1993 and a film adaptation in 1995.",
+    "wiki": "Mortal Kombat (1992 video game)",
+    "youtube": "Mortal Kombat 1992 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)"
+  }
+};
+window.ALL_DATA['1992-11'] = {
+  "month": "1992-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-11-03-clinton-elected",
+      "date": "1992-11-03",
+      "topic": "politics",
+      "text": "3 November saw Arkansas governor **Bill Clinton** elected President of the United States, with Al Gore as his running mate. He defeated the incumbent **George H. W. Bush**, whose post-Gulf War popularity had faded, and the billionaire independent **Ross Perot**.",
+      "wiki": "1992 United States presidential election",
+      "youtube": "Bill Clinton wins 1992 election",
+      "source": "https://en.wikipedia.org/wiki/1992_United_States_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-11-11-women-priests-vote",
+      "date": "1992-11-11",
+      "topic": "politics",
+      "text": "11 November saw the **General Synod** of the **Church of England** vote to allow women to become priests.",
+      "wiki": "Ordination of women in the Anglican Communion",
+      "youtube": "Church of England women priests vote 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-11-15-would-i-lie-to-you",
+      "date": "1992-11-15",
+      "topic": "music",
+      "text": "15 November saw **Charles & Eddie** at No. 1 with *Would I Lie to You?*, a two-week reign. Lurking at No. 4 was Whitney Houston's *I Will Always Love You*, which was about to take over for the rest of the year and beyond.",
+      "wiki": "Would I Lie to You? (Charles & Eddie song)",
+      "youtube": "Charles and Eddie Would I Lie to You video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921115/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-11-16-hoxne-hoard",
+      "date": "1992-11-16",
+      "topic": "science",
+      "text": "16 November saw retired gardener **Eric Lawes** discover the **Hoxne Hoard** in a Suffolk field while using his metal detector to look for a farmer's lost hammer. The find of 14,865 Roman coins and about 200 items of silver tableware and gold jewellery is the largest late Roman hoard ever found in Britain. It is now in the **British Museum**.",
+      "wiki": "Hoxne Hoard",
+      "youtube": "Hoxne Hoard British Museum",
+      "source": "https://en.wikipedia.org/wiki/Hoxne_Hoard",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-11-20-windsor-castle-fire",
+      "date": "1992-11-20",
+      "topic": "politics",
+      "text": "20 November saw fire gut part of **Windsor Castle**, causing millions of pounds of damage. Four days later, at a Guildhall speech marking 40 years on the throne, the Queen called 1992 her **\"annus horribilis\"**. On 26 November it was announced that she would pay income tax from the following year.",
+      "wiki": "Windsor Castle",
+      "youtube": "Queen annus horribilis speech 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-11-21-sonic-2",
+      "date": "1992-11-21",
+      "topic": "games",
+      "text": "21 November saw Sega launch *Sonic the Hedgehog 2* on the Mega Drive, introducing sidekick **Miles \"Tails\" Prower** and the **spin dash**. Faster, with larger levels and a two-player mode, it sold six million copies by 2006 and was the UK's best-selling game of 1992.",
+      "wiki": "Sonic the Hedgehog 2",
+      "youtube": "Sonic the Hedgehog 2 Mega Drive gameplay",
+      "source": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-11-25-survivor-series",
+      "date": "1992-11-25",
+      "topic": "wrestling",
+      "text": "25 November saw **Bret Hart** retain the WWF Championship against **Shawn Michaels** at *Survivor Series* in Richfield, Ohio. Randy Savage and Mr. Perfect beat Ric Flair and Razor Ramon by disqualification in the other headline match, Perfect having replaced the Ultimate Warrior, who left the company shortly before.",
+      "wiki": "Survivor Series (1992)",
+      "youtube": "Survivor Series 1992 Bret Hart vs Shawn Michaels",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(1992)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921115/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Would I Lie to You?",
+          "by": "Charles & Eddie"
+        },
+        {
+          "pos": 2,
+          "title": "End of the Road",
+          "by": "Boyz II Men"
+        },
+        {
+          "pos": 3,
+          "title": "People Everyday",
+          "by": "Arrested Development"
+        },
+        {
+          "pos": 4,
+          "title": "I Will Always Love You",
+          "by": "Whitney Houston"
+        },
+        {
+          "pos": 5,
+          "title": "Never Let Her Slip Away",
+          "by": "Undercover"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (November)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Mega Drive (all formats)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Beauty and the Beast",
+          "by": "week ending 5 Nov"
+        },
+        {
+          "pos": 1,
+          "title": "The Last of the Mohicans",
+          "by": "weeks ending 12 and 19 Nov"
+        },
+        {
+          "pos": 1,
+          "title": "Single White Female",
+          "by": "week ending 26 Nov"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Sonic the Hedgehog 2",
+    "developer": "Sega Technical Institute",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive"
+    ],
+    "genre": "Platformer",
+    "headline": "Two Tails Are Better Than One",
+    "gameplay": "Sonic races to stop Doctor Robotnik stealing the Chaos Emeralds to power his space station, the **Death Egg**. New sidekick **Tails** follows him through the levels, and a second player can take control of the fox at any time. The **spin dash** gives Sonic a burst of speed from a standing start, and the special stages use pre-rendered 3D graphics.",
+    "reception": "Critics praised the visuals, level design, gameplay and music, though some found it too easy and too similar to the first game. It grossed more than $450 million and sold six million copies by 2006, second only to the original among Mega Drive games.",
+    "impact": "It was the best-selling game of 1992 in the UK and Europe, and topped the UK chart in November and December.",
+    "wiki": "Sonic the Hedgehog 2",
+    "youtube": "Sonic the Hedgehog 2 1992 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2"
+  }
+};
+window.ALL_DATA['1992-12'] = {
+  "month": "1992-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-12-03-first-text-message",
+      "date": "1992-12-03",
+      "topic": "tech",
+      "text": "3 December saw the world's first **SMS text message** sent over the **Vodafone** GSM network in the UK. Sema Group test engineer **Neil Papworth** typed \"Merry Christmas\" on a personal computer and sent it to the Orbitel 901 handset of Vodafone's Richard Jarvis.",
+      "wiki": "SMS",
+      "youtube": "First text message Merry Christmas 1992 Neil Papworth",
+      "source": "https://en.wikipedia.org/wiki/SMS",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-12-09-charles-diana-separate",
+      "date": "1992-12-09",
+      "topic": "politics",
+      "text": "9 December saw **John Major** announce the separation of the **Prince and Princess of Wales** after months of speculation. There were no plans for a divorce, he told MPs, and Diana could still become Queen. It capped the Queen's \"annus horribilis\".",
+      "wiki": "Diana, Princess of Wales",
+      "youtube": "Charles and Diana separation announced 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-12-13-whitney-number-one",
+      "date": "1992-12-13",
+      "topic": "music",
+      "text": "13 December saw **Whitney Houston**'s *I Will Always Love You*, from *The Bodyguard*, in the middle of its run at No. 1, which carried on into February 1993. Michael Jackson's *Heal the World* sat at No. 2, and Take That's *Could It Be Magic* at No. 5.",
+      "wiki": "I Will Always Love You",
+      "youtube": "Whitney Houston I Will Always Love You video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921213/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-12-13-wwf-slam-jam",
+      "date": "1992-12-13",
+      "topic": "wrestling",
+      "text": "13 December saw the **WWF Superstars** at No. 4 in the UK singles chart with *Slam Jam*, proof of how big the federation had become in Britain since SummerSlam at Wembley in August.",
+      "wiki": "WWF Superstars",
+      "youtube": "WWF Superstars Slam Jam video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921213/7501/",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1992-12-17-home-alone-2",
+      "date": "1992-12-17",
+      "topic": "film",
+      "text": "17 December saw *Home Alone 2: Lost in New York* go top of the UK box office with **£2,995,947**, holding on through Christmas. *The Bodyguard* took over at the very end of the year.",
+      "wiki": "Home Alone 2: Lost in New York",
+      "youtube": "Home Alone 2 trailer 1992",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-12-28-starrcade-battlebowl",
+      "date": "1992-12-28",
+      "topic": "wrestling",
+      "text": "28 December saw WCW's *Starrcade '92: Battlebowl – The Lethal Lottery II* at the Omni in Atlanta, where **The Great Muta** last eliminated Barry Windham to win Battlebowl. Sting faced Big Van Vader in the final of the King of Cable tournament, and two days later Vader regained the WCW World Heavyweight Championship.",
+      "wiki": "Starrcade (1992)",
+      "youtube": "Starrcade 1992 Battlebowl",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_(1992)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-12-31-thames-tv-ends",
+      "date": "1992-12-31",
+      "topic": "business",
+      "text": "31 December saw **Thames Television**, **TVS**, **TSW** and **TV-am** broadcast for the last time, as the new ITV franchise holders took over. Thames had served London since 1968, and it carried on as an independent production company. ITV's Oracle teletext service was also switched off.",
+      "wiki": "Thames Television",
+      "youtube": "Thames Television final closedown 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921213/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Will Always Love You",
+          "by": "Whitney Houston"
+        },
+        {
+          "pos": 2,
+          "title": "Heal the World",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 3,
+          "title": "Would I Lie to You?",
+          "by": "Charles & Eddie"
+        },
+        {
+          "pos": 4,
+          "title": "Slam Jam",
+          "by": "WWF Superstars"
+        },
+        {
+          "pos": 5,
+          "title": "Could It Be Magic",
+          "by": "Take That"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Games by Format (December)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Mega Drive (all formats)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sister Act",
+          "by": "week ending 3 Dec"
+        },
+        {
+          "pos": 1,
+          "title": "Death Becomes Her",
+          "by": "week ending 10 Dec"
+        },
+        {
+          "pos": 1,
+          "title": "Home Alone 2: Lost in New York",
+          "by": "weeks ending 17 and 24 Dec"
+        },
+        {
+          "pos": 1,
+          "title": "The Bodyguard",
+          "by": "week ending 31 Dec"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Dune II: The Building of a Dynasty",
+    "developer": "Westwood Studios",
+    "publisher": "Virgin Games",
+    "platforms": [
+      "MS-DOS"
+    ],
+    "genre": "Real-time strategy",
+    "headline": "He Who Controls the Spice",
+    "gameplay": "Emperor Frederick IV offers the governorship of Arrakis to whichever of three Houses, **Atreides, Harkonnen or Ordos**, harvests the most **spice**. You build a base, gather resources and churn out units, all in real time while rival houses do the same.",
+    "reception": "Striking a balance between complexity and innovation, it was a huge success and is seen as the archetypal real-time strategy game.",
+    "impact": "It established the template for the genre and laid the foundations for *Warcraft*, *Age of Empires* and Westwood's own *Command & Conquer*.",
+    "wiki": "Dune II",
+    "youtube": "Dune II 1992 DOS gameplay",
+    "source": "https://en.wikipedia.org/wiki/Dune_II"
+  }
+};
+window.ALL_DATA['1993-01'] = {
+  "month": "1993-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-01-01-velvet-divorce",
+      "date": "1993-01-01",
+      "topic": "politics",
+      "text": "1 January saw the **Czech Republic** and **Slovakia** begin life as separate countries, after Czechoslovakia was dissolved at midnight. Dubbed the **Velvet Divorce** in a nod to the bloodless revolution of 1989, the split passed without violence, a striking contrast with the break-up of Yugoslavia. It was not universally popular, with critics asking why no referendum had been held.",
+      "wiki": "Dissolution of Czechoslovakia",
+      "youtube": "Velvet Divorce Czechoslovakia split 1993",
+      "source": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-01-01-carlton-gmtv-launch",
+      "date": "1993-01-01",
+      "topic": "business",
+      "text": "1 January saw **Carlton Television**, Meridian, Westcountry and **GMTV** go on air as new ITV franchise holders, replacing Thames, TVS, TSW and TV-am. Teletext Ltd also took over from the 14-year-old ORACLE service on ITV and Channel 4.",
+      "wiki": "Carlton Television",
+      "youtube": "Carlton Television first night 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-01-05-braer-oil-spill",
+      "date": "1993-01-05",
+      "topic": "politics",
+      "text": "5 January saw the oil tanker **MV Braer** lose engine power in a storm and run aground at Garths Ness on **Shetland**, carrying 85,000 tonnes of Norwegian crude bound for Quebec. Some 84,800 tons of crude spilled into Quendale Bay, the worst marine oil spill in Scottish history. Storms then broke up the wreck.",
+      "wiki": "MV Braer",
+      "youtube": "MV Braer Shetland oil spill 1993 news",
+      "source": "https://en.wikipedia.org/wiki/MV_Braer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-01-11-raw-debuts",
+      "date": "1993-01-11",
+      "topic": "wrestling",
+      "text": "11 January saw *Monday Night Raw* debut on the USA Network, replacing *Prime Time Wrestling* after eight years. The original Raw was only sixty minutes long, but it broke new ground in televised wrestling and became one of the WWF's two flagship shows for decades to come.",
+      "wiki": "WWE Raw",
+      "youtube": "WWF Monday Night Raw first episode 1993",
+      "source": "https://en.wikipedia.org/wiki/WWE_Raw",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-01-10-whitney-still-number-one",
+      "date": "1993-01-10",
+      "topic": "music",
+      "text": "10 January saw **Whitney Houston**'s *I Will Always Love You* still at No. 1, on its way to ten weeks at the top that stretched into February. Snap!'s *Exterminate!* and Take That's *Could It Be Magic* were the closest challengers.",
+      "wiki": "I Will Always Love You",
+      "youtube": "Whitney Houston I Will Always Love You video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930110/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-01-20-clinton-inaugurated",
+      "date": "1993-01-20",
+      "topic": "politics",
+      "text": "20 January saw **Bill Clinton** inaugurated as the **42nd President** of the United States. He took office physically exhausted with an inexperienced staff, and his high public support slipped in the first few weeks after a series of early mistakes.",
+      "wiki": "Bill Clinton",
+      "youtube": "Bill Clinton inauguration 1993",
+      "source": "https://en.wikipedia.org/wiki/Bill_Clinton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-01-20-audrey-hepburn-dies",
+      "date": "1993-01-20",
+      "topic": "deaths",
+      "text": "20 January saw the death of **Audrey Hepburn**, aged 63, from appendix cancer at her home in Tolochenaz, Switzerland. A film and fashion icon, she had received the US Presidential Medal of Freedom only a month earlier for her work as a **UNICEF** Goodwill Ambassador.",
+      "wiki": "Audrey Hepburn",
+      "youtube": "Audrey Hepburn tribute",
+      "source": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-01-24-yokozuna-royal-rumble",
+      "date": "1993-01-24",
+      "topic": "wrestling",
+      "text": "24 January saw **Yokozuna** win the *Royal Rumble* at the ARCO Arena in Sacramento, last eliminating Randy Savage. For the first time the winner earned a **WWF Championship match at WrestleMania**, a prize that has been standard ever since.",
+      "wiki": "Royal Rumble (1993)",
+      "youtube": "Royal Rumble 1993 Yokozuna wins",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(1993)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-01-26-interest-rates-six-percent",
+      "date": "1993-01-26",
+      "topic": "business",
+      "text": "26 January saw the Bank of England cut interest rates to **6%**, the lowest since 1978, as unemployment edged towards three million for the first time in almost six years.",
+      "wiki": "Bank of England",
+      "youtube": "1993 interest rate cut UK",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-01-31-dracula-opening-record",
+      "date": "1993-01-31",
+      "topic": "film",
+      "text": "31 January saw Francis Ford Coppola's *Bram Stoker's Dracula* set a UK **opening weekend record** with **£2,640,584**, beating *Batman Returns*'s £2.5 million. It ended *The Bodyguard*'s four-week run at No. 1 and held the top spot for four weekends.",
+      "wiki": "Bram Stoker's Dracula",
+      "youtube": "Bram Stoker's Dracula 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930110/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Will Always Love You",
+          "by": "Whitney Houston"
+        },
+        {
+          "pos": 2,
+          "title": "Exterminate!",
+          "by": "Snap! featuring Niki Harris"
+        },
+        {
+          "pos": 3,
+          "title": "Could It Be Magic",
+          "by": "Take That"
+        },
+        {
+          "pos": 4,
+          "title": "Mr. Wendal / Revolution",
+          "by": "Arrested Development"
+        },
+        {
+          "pos": 5,
+          "title": "Heal the World",
+          "by": "Michael Jackson"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (January, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tecmo Super Bowl",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Street Fighter II",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "Cobra Command",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land 2",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Bodyguard",
+          "by": "weekends ending 3, 10, 17 and 24 Jan"
+        },
+        {
+          "pos": 1,
+          "title": "Bram Stoker's Dracula",
+          "by": "weekend ending 31 Jan"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Super Mario Land 2: 6 Golden Coins",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Game Boy"
+    ],
+    "genre": "Platformer",
+    "headline": "Wario Steals the Castle",
+    "gameplay": "Mario must win back his own island, **Mario Land**, from his greedy rival **Wario**, by collecting six golden coins. Coins no longer add up to extra lives; instead they are spent in a special area offering lives and power-ups, while hearts give extra lives as in the first Game Boy game. Defeating 100 enemies brings a star down for a burst of invincibility.",
+    "reception": "It was critically acclaimed, with reviewers agreeing it surpassed its predecessor in every way, and sold more than 11 million copies. It was the best-selling Game Boy game at US retailer Babbage's through the first half of 1993.",
+    "impact": "It marked the debut of **Wario**, who got his own series starting with *Wario Land: Super Mario Land 3*.",
+    "wiki": "Super Mario Land 2: 6 Golden Coins",
+    "youtube": "Super Mario Land 2 Game Boy gameplay",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_Land_2:_6_Golden_Coins"
+  }
+};
+window.ALL_DATA['1993-02'] = {
+  "month": "1993-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-02-06-arthur-ashe-dies",
+      "date": "1993-02-06",
+      "topic": "deaths",
+      "text": "6 February saw the death of tennis great **Arthur Ashe** from AIDS-related pneumonia at the age of 49. The 1975 **Wimbledon** champion is believed to have contracted HIV from a blood transfusion during heart surgery in 1983, and had spent his last months campaigning to educate people about the disease.",
+      "wiki": "Arthur Ashe",
+      "youtube": "Arthur Ashe Wimbledon 1975",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Ashe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-02-07-no-limit-number-one",
+      "date": "1993-02-07",
+      "topic": "music",
+      "text": "7 February saw Eurodance act **2 Unlimited** finally dislodge Whitney Houston with *No Limit*, beginning a five-week run at No. 1. Annie Lennox and East 17 made up the rest of the top five.",
+      "wiki": "No Limit (2 Unlimited song)",
+      "youtube": "2 Unlimited No Limit video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930207/7501/",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1993-02-12-james-bulger",
+      "date": "1993-02-12",
+      "topic": "politics",
+      "text": "12 February saw two-year-old **James Bulger** abducted from the New Strand Shopping Centre in **Bootle**, Merseyside, by two ten-year-old boys and murdered. The case horrified the country. In November the boys were convicted, becoming the youngest convicted murderers in modern British history.",
+      "wiki": "Murder of James Bulger",
+      "youtube": "James Bulger case 1993 news",
+      "source": "https://en.wikipedia.org/wiki/Murder_of_James_Bulger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-02-18-unemployment-three-million",
+      "date": "1993-02-18",
+      "topic": "business",
+      "text": "18 February saw UK unemployment reach **3,000,000**, a rate of 10.6%, for the first time in six years. A week later a MORI poll found 80% of Britons dissatisfied with the way John Major was running the country.",
+      "wiki": "Unemployment in the United Kingdom",
+      "youtube": "UK unemployment three million 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-02-21-star-fox",
+      "date": "1993-02-21",
+      "topic": "games",
+      "text": "21 February saw Nintendo release *Star Fox*, the first game to use the **Super FX chip** built into its cartridge to throw real 3D polygons around the SNES. Co-developed with British studio **Argonaut Software**, it became the fastest-selling launch in video game history at the time. European players knew it as *Starwing*.",
+      "wiki": "Star Fox (1993 video game)",
+      "youtube": "Star Fox SNES gameplay 1993",
+      "source": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-02-21-superbrawl-iii",
+      "date": "1993-02-21",
+      "topic": "wrestling",
+      "text": "21 February saw **Big Van Vader** beat **Sting** in a \"White Castle of Fear\" strap match at WCW *SuperBrawl III* in Asheville, North Carolina. The show also marked **Ric Flair**'s return to WCW and Davey Boy Smith's debut for the company.",
+      "wiki": "SuperBrawl III",
+      "youtube": "WCW SuperBrawl III Vader vs Sting strap match",
+      "source": "https://en.wikipedia.org/wiki/SuperBrawl_III",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-02-26-wtc-bombing",
+      "date": "1993-02-26",
+      "topic": "politics",
+      "text": "26 February saw a van bomb explode in the car park beneath the **World Trade Center**'s North Tower in New York. Planted by **Ramzi Yousef** and associates, it was meant to topple one tower into the other; it killed six people, injured more than a thousand and forced 50,000 to evacuate.",
+      "wiki": "1993 World Trade Center bombing",
+      "youtube": "1993 World Trade Center bombing news",
+      "source": "https://en.wikipedia.org/wiki/1993_World_Trade_Center_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-02-28-waco-siege-begins",
+      "date": "1993-02-28",
+      "topic": "politics",
+      "text": "28 February saw US agents raid the **Branch Davidian** compound near **Waco**, Texas, looking for illegal weapons. A tip-off had cost them the element of surprise, and the gunfight that followed killed four ATF agents and six Davidians, beginning a siege that would last 51 days.",
+      "wiki": "Waco siege",
+      "youtube": "Waco siege 1993 news",
+      "source": "https://en.wikipedia.org/wiki/Waco_siege",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-02-28-under-siege-box-office",
+      "date": "1993-02-28",
+      "topic": "film",
+      "text": "28 February saw Steven Seagal's *Under Siege* take over the UK box office with **£1,400,180**, ending *Bram Stoker's Dracula*'s four-week reign. It stayed at No. 1 for three weekends.",
+      "wiki": "Under Siege",
+      "youtube": "Under Siege 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930207/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "No Limit",
+          "by": "2 Unlimited"
+        },
+        {
+          "pos": 2,
+          "title": "I Will Always Love You",
+          "by": "Whitney Houston"
+        },
+        {
+          "pos": 3,
+          "title": "Little Bird / Love Song for a Vampire",
+          "by": "Annie Lennox"
+        },
+        {
+          "pos": 4,
+          "title": "The Love I Lost",
+          "by": "West End featuring Sybil"
+        },
+        {
+          "pos": 5,
+          "title": "Deep",
+          "by": "East 17"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (February, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tecmo Super Bowl",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "John Madden Football '93",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "Cobra Command",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land 2",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Columns",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bram Stoker's Dracula",
+          "by": "weekends ending 7, 14 and 21 Feb"
+        },
+        {
+          "pos": 1,
+          "title": "Under Siege",
+          "by": "weekend ending 28 Feb"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Fox (Starwing)",
+    "developer": "Nintendo EAD / Argonaut Software",
+    "publisher": "Nintendo",
+    "platforms": [
+      "SNES"
+    ],
+    "genre": "Rail shooter",
+    "reviewScore": "88% (GameRankings)",
+    "reviewQuote": "Moves so fast that it practically qualifies as virtual reality.",
+    "reviewSource": "Entertainment Weekly",
+    "headline": "Polygons in Space",
+    "gameplay": "Pilot **Fox McCloud** and his squadron of mercenaries fly Arwing fighters through space and planet surfaces in a 3D **rail shooter**. The **Super FX** chip in the cartridge let the SNES draw polygonal 3D models, something almost unheard of on consoles at the time.",
+    "reception": "Critics universally praised its 3D graphics. It topped the Japanese Famitsu chart from February to March 1993, and Nintendo sold more than 1.7 million copies in Japan and the US by the end of March, making it the fastest-selling launch to date. It went on to sell more than 4 million.",
+    "impact": "Its origins lay in an NES prototype by British developers **Argonaut**, inspired by their own *Starglider*. *Star Fox* became a flagship Nintendo series and popularised the Super FX chip.",
+    "wiki": "Star Fox (1993 video game)",
+    "youtube": "Starwing SNES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)"
+  }
+};
+window.ALL_DATA['1993-03'] = {
+  "month": "1993-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-03-04-nicholas-ridley-dies",
+      "date": "1993-03-04",
+      "topic": "deaths",
+      "text": "4 March saw former Cabinet minister **Nicholas Ridley** die of lung cancer at the age of 64, less than a year after retiring from the House of Commons.",
+      "wiki": "Nicholas Ridley",
+      "youtube": "Nicholas Ridley",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
+      "id": "1993-03-14-oh-carolina",
+      "date": "1993-03-14",
+      "topic": "music",
+      "text": "14 March saw **Shaggy** reach No. 1 with *Oh Carolina*, ending 2 Unlimited's run, with Shabba Ranks's *Mr. Loverman* close behind at No. 3. It stayed on top for two weeks.",
+      "wiki": "Oh Carolina",
+      "youtube": "Shaggy Oh Carolina video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930314/7501/",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1993-03-16-lamont-budget-vat-fuel",
+      "date": "1993-03-16",
+      "topic": "business",
+      "text": "16 March saw Chancellor **Norman Lamont** deliver a Budget centred on recovery, including the phased introduction of **VAT on domestic fuel** bills, at 8% from 1994. It was the last Spring Budget. Three days later unemployment fell for the first time since May 1990, to 2,970,000.",
+      "wiki": "1993 United Kingdom budget",
+      "youtube": "Norman Lamont Budget 1993 VAT on fuel",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-03-20-warrington-bombing",
+      "date": "1993-03-20",
+      "topic": "politics",
+      "text": "20 March saw IRA bombs explode in **Warrington** town centre, killing three-year-old **Jonathan Ball** and injuring more than 50 people. Twelve-year-old **Timothy Parry** died of his injuries on 25 March. The attack followed IRA bombings at gas holders in the town in February.",
+      "wiki": "Warrington bombings",
+      "youtube": "Warrington bombing 1993 news",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-03-22-mondeo-on-sale",
+      "date": "1993-03-22",
+      "topic": "business",
+      "text": "22 March saw the **Ford Mondeo** go on sale, replacing the long-running Sierra as Ford's large family car in hatchback, saloon and estate form.",
+      "wiki": "Ford Mondeo",
+      "youtube": "Ford Mondeo 1993 advert",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1993-03-23-kirbys-adventure",
+      "date": "1993-03-23",
+      "topic": "games",
+      "text": "23 March saw HAL Laboratory and Nintendo release *Kirby's Adventure* on the NES, introducing Kirby's **Copy Ability** to swallow enemies and take their powers. Director **Masahiro Sakurai** added it after the first Game Boy game was criticised for being too simple.",
+      "wiki": "Kirby's Adventure",
+      "youtube": "Kirby's Adventure NES gameplay",
+      "source": "https://en.wikipedia.org/wiki/Kirby%27s_Adventure",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-03-29-unforgiven-oscars",
+      "date": "1993-03-29",
+      "topic": "film",
+      "text": "29 March saw Clint Eastwood's *Unforgiven* win four **Academy Awards** including Best Picture. *Bram Stoker's Dracula* and *Howards End* took three each, and Disney's *Aladdin* two.",
+      "wiki": "65th Academy Awards",
+      "youtube": "Unforgiven Best Picture Oscar 1993",
+      "source": "https://en.wikipedia.org/wiki/65th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-03-28-forever-young-box-office",
+      "date": "1993-03-28",
+      "topic": "film",
+      "text": "28 March saw Mel Gibson's *Forever Young* top the UK box office with **£1,094,789**, a week after *Scent of a Woman* reached No. 1 in its second week of release.",
+      "wiki": "Forever Young (1992 film)",
+      "youtube": "Forever Young 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930314/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Oh Carolina",
+          "by": "Shaggy"
+        },
+        {
+          "pos": 2,
+          "title": "No Limit",
+          "by": "2 Unlimited"
+        },
+        {
+          "pos": 3,
+          "title": "Mr. Loverman",
+          "by": "Shabba Ranks"
+        },
+        {
+          "pos": 4,
+          "title": "Stick It Out",
+          "by": "Right Said Fred and Friends"
+        },
+        {
+          "pos": 5,
+          "title": "Give In to Me",
+          "by": "Michael Jackson"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (March, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tecmo NBA Basketball",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Star Fox",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Street Fighter II': Special Champion Edition",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "Jaguar XJ220",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land 2",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Columns",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Under Siege",
+          "by": "weekends ending 7 and 14 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Scent of a Woman",
+          "by": "weekend ending 21 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Forever Young",
+          "by": "weekend ending 28 Mar"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Kirby's Adventure",
+    "developer": "HAL Laboratory",
+    "publisher": "Nintendo",
+    "platforms": [
+      "NES"
+    ],
+    "genre": "Platformer",
+    "director": "Masahiro Sakurai",
+    "headline": "You Are What You Eat",
+    "gameplay": "The second Kirby game, and the first with the **Copy Ability**: swallow certain enemies and Kirby takes on their powers. The NES's greater graphical power compared with the Game Boy gave HAL room for more varied levels.",
+    "reception": "It was praised for its tight controls, level variety and the new copy ability, and journalists have since ranked it among the best NES games.",
+    "impact": "The copy ability became Kirby's trademark. The game was remade for the Game Boy Advance in 2002 as *Kirby: Nightmare in Dream Land*.",
+    "wiki": "Kirby's Adventure",
+    "youtube": "Kirby's Adventure NES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Kirby%27s_Adventure"
+  }
+};
+window.ALL_DATA['1993-04'] = {
+  "month": "1993-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-04-01-the-7th-guest",
+      "date": "1993-04-01",
+      "topic": "games",
+      "text": "1 April saw Virgin Interactive release Trilobyte's *The 7th Guest* for DOS, one of the first games sold only on **CD-ROM**. Built around live-action video and pre-rendered 3D, it had players solving 21 puzzles in Henry Stauf's haunted mansion. Bill Gates called it \"the new standard in interactive entertainment\".",
+      "wiki": "The 7th Guest",
+      "youtube": "The 7th Guest 1993 gameplay",
+      "source": "https://en.wikipedia.org/wiki/The_7th_Guest",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-04-03-grand-national-void",
+      "date": "1993-04-03",
+      "topic": "sport",
+      "text": "3 April saw the **Grand National** declared **void** for the first time in its history. After a second false start, the starter's recall flag failed to unfurl and 30 of the 39 runners set off anyway. **Esha Ness** crossed the line first in what would have been the second-fastest time ever, but the result did not count.",
+      "wiki": "1993 Grand National",
+      "youtube": "1993 Grand National void race",
+      "source": "https://en.wikipedia.org/wiki/1993_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-04-04-young-at-heart",
+      "date": "1993-04-04",
+      "topic": "music",
+      "text": "4 April saw **The Bluebells** at No. 1 with *Young at Heart*, which held the top spot for four weeks, ahead of Shaggy and Snow's *Informer*.",
+      "wiki": "The Bluebells",
+      "youtube": "The Bluebells Young at Heart",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930404/7501/",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1993-04-04-wrestlemania-ix",
+      "date": "1993-04-04",
+      "topic": "wrestling",
+      "text": "4 April saw *WrestleMania IX* held outdoors for the first time, in a purpose-built Roman-themed stadium at **Caesars Palace** in Las Vegas. **Yokozuna** beat Bret Hart for the WWF Championship, then accepted an impromptu challenge from **Hulk Hogan**, who won the title in 22 seconds. With the announcers in togas, it is often called one of the worst WrestleManias.",
+      "wiki": "WrestleMania IX",
+      "youtube": "WrestleMania IX Hogan Yokozuna",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_IX",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-04-19-waco-siege-ends",
+      "date": "1993-04-19",
+      "topic": "politics",
+      "text": "19 April saw the **Waco siege** end after 51 days, when the FBI launched a tear-gas assault on the Branch Davidian compound. Fire engulfed the buildings, killing 76 people including **David Koresh** and many children.",
+      "wiki": "Waco siege",
+      "youtube": "Waco siege end April 1993 news",
+      "source": "https://en.wikipedia.org/wiki/Waco_siege",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-04-22-stephen-lawrence",
+      "date": "1993-04-22",
+      "topic": "politics",
+      "text": "22 April saw black teenager **Stephen Lawrence** stabbed to death while waiting for a bus in **Eltham**, south London.",
+      "wiki": "Murder of Stephen Lawrence",
+      "youtube": "Stephen Lawrence 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 4
+    },
+    {
+      "id": "1993-04-24-bishopsgate-bombing",
+      "date": "1993-04-24",
+      "topic": "politics",
+      "text": "24 April saw an IRA truck bomb devastate **Bishopsgate** in the City of London. The one-tonne bomb destroyed St Ethelburga's church and wrecked Liverpool Street station and the NatWest Tower; a news photographer was killed. Repairs cost £350 million, and the City responded with a security **\"ring of steel\"**.",
+      "wiki": "1993 Bishopsgate bombing",
+      "youtube": "Bishopsgate bombing 1993 news",
+      "source": "https://en.wikipedia.org/wiki/1993_Bishopsgate_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-04-26-recession-over",
+      "date": "1993-04-26",
+      "topic": "business",
+      "text": "26 April saw the government declare the **recession officially over**, after figures showed the economy grew by 0.6% in the first three months of the year. It had lasted nearly three years, much longer than most economists expected.",
+      "wiki": "Early 1990s recession",
+      "youtube": "UK recession ends 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-04-11-jungle-book-reissue",
+      "date": "1993-04-11",
+      "topic": "film",
+      "text": "11 April saw a reissue of Disney's 1967 *The Jungle Book* take **£1,137,727** to stay top of the UK box office. It held No. 1 for three weekends.",
+      "wiki": "The Jungle Book (1967 film)",
+      "youtube": "The Jungle Book 1993 re-release trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930404/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Young at Heart",
+          "by": "The Bluebells"
+        },
+        {
+          "pos": 2,
+          "title": "Oh Carolina",
+          "by": "Shaggy"
+        },
+        {
+          "pos": 3,
+          "title": "Informer",
+          "by": "Snow"
+        },
+        {
+          "pos": 4,
+          "title": "Mr. Loverman",
+          "by": "Shabba Ranks"
+        },
+        {
+          "pos": 5,
+          "title": "When I'm Good and Ready",
+          "by": "Sybil"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (April, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tecmo NBA Basketball",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Star Fox",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Street Fighter II': Special Champion Edition",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "Jaguar XJ220",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land 2",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Streets of Rage",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Jungle Book (reissue)",
+          "by": "weekends ending 4, 11 and 18 Apr"
+        },
+        {
+          "pos": 1,
+          "title": "Sommersby",
+          "by": "weekend ending 25 Apr"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The 7th Guest",
+    "developer": "Trilobyte",
+    "publisher": "Virgin Interactive",
+    "platforms": [
+      "MS-DOS (CD-ROM)"
+    ],
+    "genre": "Interactive movie / puzzle",
+    "reviewQuote": "The new standard in interactive entertainment.",
+    "reviewSource": "Bill Gates",
+    "headline": "Who Is the Seventh Guest?",
+    "gameplay": "An amnesiac wanders the mansion of toymaker **Henry Stauf**, solving 21 logic puzzles, from a cake that must be divided evenly to chess problems and a fiendish game of Ataxx. Each solved puzzle unlocks **live-action video** of the guests, while Stauf taunts you (\"We'll all be dead by the time you solve this!\").",
+    "reception": "It drew press attention for its live-action video, unprecedented pre-rendered 3D graphics and adult content, and sold more than two million copies.",
+    "impact": "Alongside *Myst*, it is regarded as the killer app that drove sales of **CD-ROM drives**.",
+    "wiki": "The 7th Guest",
+    "youtube": "The 7th Guest 1993 gameplay",
+    "source": "https://en.wikipedia.org/wiki/The_7th_Guest"
+  }
+};
+window.ALL_DATA['1993-05'] = {
+  "month": "1993-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-05-02-man-utd-champions",
+      "date": "1993-05-02",
+      "topic": "sport",
+      "text": "2 May saw **Manchester United** crowned the first champions of the new **FA Premier League** without kicking a ball, when last remaining challengers Aston Villa lost 1–0 at home to Oldham Athletic. It was United's first top-flight title in **26 years**.",
+      "wiki": "1992–93 FA Premier League",
+      "youtube": "Manchester United champions 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-05-02-five-live-number-one",
+      "date": "1993-05-02",
+      "topic": "music",
+      "text": "2 May saw the *Five Live* EP by **George Michael and Queen with Lisa Stansfield** at No. 1, a three-week stay at the top. Janet Jackson's *That's the Way Love Goes* and Whitney Houston's *I Have Nothing* were just behind, with Ace of Base's *All That She Wants* climbing at No. 5.",
+      "wiki": "Five Live (George Michael and Queen EP)",
+      "youtube": "George Michael Queen Somebody to Love Five Live",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930502/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-05-06-newbury-by-election",
+      "date": "1993-05-06",
+      "topic": "politics",
+      "text": "6 May saw the **Liberal Democrats** seize **Newbury** from the Conservatives in a by-election caused by the death of MP Judith Chaplin. **David Rendel** won on a 28.4% swing with well over twice the Conservative vote, cutting the government's majority to 19.",
+      "wiki": "1993 Newbury by-election",
+      "youtube": "1993 Newbury by-election result",
+      "source": "https://en.wikipedia.org/wiki/1993_Newbury_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-05-16-indecent-proposal",
+      "date": "1993-05-16",
+      "topic": "film",
+      "text": "16 May saw *Indecent Proposal* top the UK box office with **£1,547,925** including previews. Adrian Lyne's drama, in which **Robert Redford** offers a married couple a million dollars for a night with **Demi Moore**, stayed No. 1 for three weekends and returned in June.",
+      "wiki": "Indecent Proposal",
+      "youtube": "Indecent Proposal 1993 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-05-22-inflation-29-year-low",
+      "date": "1993-05-22",
+      "topic": "business",
+      "text": "22 May saw UK inflation fall to **1.3%**, its lowest for 29 years, as the recovery continued. The government had little to show for it in the polls, trailing Labour by 16 points.",
+      "wiki": "Consumer price index in the United Kingdom",
+      "youtube": "UK inflation 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-05-23-slamboree-legends",
+      "date": "1993-05-23",
+      "topic": "wrestling",
+      "text": "23 May saw WCW stage the first *Slamboree*, subtitled *A Legends' Reunion*, at the Omni in Atlanta, honouring veterans including Stu Hart, Magnum T. A. and Dusty Rhodes. **Davey Boy Smith** beat Big Van Vader by disqualification in the title match, and the show saw the **Four Horsemen** re-formed with Ric Flair, Arn and Ole Anderson and Paul Roma.",
+      "wiki": "Slamboree '93: A Legends' Reunion",
+      "youtube": "WCW Slamboree 1993 Legends Reunion",
+      "source": "https://en.wikipedia.org/wiki/Slamboree_(1993)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-05-27-clarke-chancellor",
+      "date": "1993-05-27",
+      "topic": "politics",
+      "text": "27 May saw **Kenneth Clarke** replace **Norman Lamont** as Chancellor of the Exchequer, moving from the Home Office. Lamont had presided over Black Wednesday, and Clarke would stay at the Treasury until 1997.",
+      "wiki": "Kenneth Clarke",
+      "youtube": "Kenneth Clarke becomes Chancellor 1993",
+      "source": "https://en.wikipedia.org/wiki/Kenneth_Clarke",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930502/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Five Live (EP)",
+          "by": "George Michael and Queen with Lisa Stansfield"
+        },
+        {
+          "pos": 2,
+          "title": "That's the Way Love Goes",
+          "by": "Janet Jackson"
+        },
+        {
+          "pos": 3,
+          "title": "I Have Nothing",
+          "by": "Whitney Houston"
+        },
+        {
+          "pos": 4,
+          "title": "Tribal Dance",
+          "by": "2 Unlimited"
+        },
+        {
+          "pos": 5,
+          "title": "All That She Wants",
+          "by": "Ace of Base"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (May, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tecmo NBA Basketball",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Star Fox",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Street Fighter II': Special Champion Edition",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "X-Men",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Super Mario Land 2",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Streets of Rage",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sommersby",
+          "by": "weekend ending 2 May"
+        },
+        {
+          "pos": 1,
+          "title": "Groundhog Day",
+          "by": "weekend ending 9 May"
+        },
+        {
+          "pos": 1,
+          "title": "Indecent Proposal",
+          "by": "weekends ending 16, 23 and 30 May"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Wars: X-Wing",
+    "developer": "Totally Games",
+    "publisher": "LucasArts",
+    "platforms": [
+      "MS-DOS"
+    ],
+    "genre": "Space combat simulator",
+    "director": "Lawrence Holland",
+    "headline": "Red Five, Standing By",
+    "gameplay": "Fly X-wings and other Rebel starfighters through campaigns against the Empire in a fully **3D polygon** space combat simulator. Its dynamic music used LucasArts' **iMUSE** system, the first time it appeared outside an adventure game.",
+    "reception": "Released on floppy disk in February 1993, it was followed by the *Imperial Pursuit* and *B-Wing* expansion packs later that year.",
+    "impact": "Designer **Lawrence Holland**, who had made World War II air combat sims, used the newly returned Star Wars licence to start a series that ran through *TIE Fighter* and beyond.",
+    "wiki": "Star Wars: X-Wing (video game)",
+    "youtube": "Star Wars X-Wing 1993 DOS gameplay",
+    "source": "https://en.wikipedia.org/wiki/Star_Wars:_X-Wing_(video_game)"
+  }
+};
+window.ALL_DATA['1993-06'] = {
+  "month": "1993-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-06-05-holbeck-hall-collapse",
+      "date": "1993-06-05",
+      "topic": "science",
+      "text": "5 June saw parts of the **Holbeck Hall Hotel** in Scarborough collapse into the sea after a landslide on South Cliff that had begun the day before. Most of its clifftop garden had already gone, and the hotel's chimney stack fell live on television just as Yorkshire TV's *Calendar* went on air.",
+      "wiki": "Holbeck Hall Hotel",
+      "youtube": "Holbeck Hall Hotel collapse 1993",
+      "source": "https://en.wikipedia.org/wiki/Holbeck_Hall_Hotel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-06-06-ub40-number-one",
+      "date": "1993-06-06",
+      "topic": "music",
+      "text": "6 June saw **UB40** at No. 1 with *(I Can't Help) Falling in Love with You*, a two-week run. Ace of Base slipped to No. 2, while the Spin Doctors' *Two Princes* and Green Jelly's *Three Little Pigs* made the top five.",
+      "wiki": "Can't Help Falling in Love",
+      "youtube": "UB40 Can't Help Falling in Love video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930606/7501/",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1993-06-06-links-awakening",
+      "date": "1993-06-06",
+      "topic": "games",
+      "text": "6 June saw Nintendo release *The Legend of Zelda: Link's Awakening* for the Game Boy, the first handheld Zelda. Stranded on **Koholint Island**, with no Hyrule, Zelda or Triforce in sight, Link must collect eight instruments to wake the **Wind Fish**. It began as an after-hours attempt to port *A Link to the Past*.",
+      "wiki": "The Legend of Zelda: Link's Awakening",
+      "youtube": "Link's Awakening Game Boy gameplay",
+      "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Link%27s_Awakening",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-06-10-les-dawson-dies",
+      "date": "1993-06-10",
+      "topic": "deaths",
+      "text": "10 June saw comedian **Les Dawson** die suddenly of a heart attack during a medical check-up, aged 62. Famed for his deadpan style, mother-in-law jokes and deliberately wrong piano playing, he had found fame on *Opportunity Knocks* in 1967 and hosted *Blankety Blank*. Actor Bernard Bresslaw died the next day.",
+      "wiki": "Les Dawson",
+      "youtube": "Les Dawson piano",
+      "source": "https://en.wikipedia.org/wiki/Les_Dawson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-06-13-king-of-the-ring",
+      "date": "1993-06-13",
+      "topic": "wrestling",
+      "text": "13 June saw **Bret Hart** win the first *King of the Ring* pay-per-view at the Nutter Center in Ohio, beating Bam Bam Bigelow to become the only two-time King. His coronation was ruined by **Jerry Lawler**, starting a feud that lasted more than two years. On the same card **Yokozuna** beat Hulk Hogan for the WWF Championship.",
+      "wiki": "King of the Ring (1993)",
+      "youtube": "King of the Ring 1993 Bret Hart Lawler",
+      "source": "https://en.wikipedia.org/wiki/King_of_the_Ring_(1993)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-06-20-first-channel-tunnel-train",
+      "date": "1993-06-20",
+      "topic": "tech",
+      "text": "20 June saw a high-speed train make the first journey from France to England through the **Channel Tunnel**, a year before it was due to open to the public.",
+      "wiki": "Channel Tunnel",
+      "youtube": "Channel Tunnel first train 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-06-21-wiles-fermat",
+      "date": "1993-06-21",
+      "topic": "science",
+      "text": "21 June saw Cambridge-born mathematician **Andrew Wiles** announce a proof of **Fermat's Last Theorem** at the Isaac Newton Institute, ending a 358-year search. A flaw was soon found, but in September 1994 Wiles and his former student Richard Taylor found a way round it, publishing in 1995.",
+      "wiki": "Andrew Wiles",
+      "youtube": "Andrew Wiles Fermat's Last Theorem",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-06-24-michael-mates-resigns",
+      "date": "1993-06-24",
+      "topic": "politics",
+      "text": "24 June saw Northern Ireland Minister **Michael Mates** resign over his links with fugitive tycoon **Asil Nadir**. The latest MORI poll had Labour 18 points ahead.",
+      "wiki": "Michael Mates",
+      "youtube": "Michael Mates resigns 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-06-25-day-of-the-tentacle",
+      "date": "1993-06-25",
+      "topic": "games",
+      "text": "25 June saw LucasArts release *Day of the Tentacle*, the sequel to *Maniac Mansion*, co-led by **Tim Schafer** and **Dave Grossman**. Bernard, Hoagie and Laverne must stop Purple Tentacle conquering the world by passing objects between three different time periods. Inspired by Chuck Jones cartoons, it came out on floppy and CD-ROM to acclaim.",
+      "wiki": "Day of the Tentacle",
+      "youtube": "Day of the Tentacle gameplay",
+      "source": "https://en.wikipedia.org/wiki/Day_of_the_Tentacle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-06-27-cliffhanger",
+      "date": "1993-06-27",
+      "topic": "film",
+      "text": "27 June saw Sylvester Stallone's mountain thriller *Cliffhanger* go top of the UK box office with **£1,351,158**, holding No. 1 for three weekends until *Jurassic Park* arrived.",
+      "wiki": "Cliffhanger (1993 film)",
+      "youtube": "Cliffhanger 1993 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930606/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "(I Can't Help) Falling in Love with You",
+          "by": "UB40"
+        },
+        {
+          "pos": 2,
+          "title": "All That She Wants",
+          "by": "Ace of Base"
+        },
+        {
+          "pos": 3,
+          "title": "Two Princes",
+          "by": "Spin Doctors"
+        },
+        {
+          "pos": 4,
+          "title": "Sweat (A La La La La Long)",
+          "by": "Inner Circle"
+        },
+        {
+          "pos": 5,
+          "title": "Three Little Pigs",
+          "by": "Green Jelly"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (June, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Kirby's Adventure",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Star Fox",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Street Fighter II': Special Champion Edition",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "X-Men",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Yoshi's Cookie",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Batman Returns",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Falling Down",
+          "by": "weekends ending 6 and 13 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "Indecent Proposal",
+          "by": "weekend ending 20 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "Cliffhanger",
+          "by": "weekend ending 27 Jun"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Legend of Zelda: Link's Awakening",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Game Boy"
+    ],
+    "genre": "Action-adventure",
+    "director": "Takashi Tezuka",
+    "headline": "A Dream on Koholint",
+    "gameplay": "Shipwrecked on **Koholint Island**, Link fights monsters and solves dungeon puzzles in search of eight musical instruments that will wake the whale-like **Wind Fish** and let him leave. It is one of the few Zelda games set outside Hyrule, with no Princess Zelda or Triforce.",
+    "reception": "It began as an unofficial after-hours effort to port *A Link to the Past* and grew into an original game directed by **Takashi Tezuka**, with a story by Yoshiaki Koizumi and Kensuke Tanabe.",
+    "impact": "The first handheld Zelda, it proved the series could work on the Game Boy, and topped US Game Boy sales in December 1993.",
+    "wiki": "The Legend of Zelda: Link's Awakening",
+    "youtube": "Link's Awakening 1993 Game Boy",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Link%27s_Awakening"
+  }
+};
+window.ALL_DATA['1993-07'] = {
+  "month": "1993-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-07-11-pray-number-one",
+      "date": "1993-07-11",
+      "topic": "music",
+      "text": "11 July saw **Take That** at No. 1 with *Pray*, the first of the band's twelve UK chart-toppers. Written by **Gary Barlow**, it stayed on top for four weeks and later won British Single of the Year at the 1994 Brit Awards. Gabrielle's *Dreams* and Haddaway's *What Is Love* followed.",
+      "wiki": "Pray (Take That song)",
+      "youtube": "Take That Pray video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930711/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-07-12-dan-eldon-killed",
+      "date": "1993-07-12",
+      "topic": "deaths",
+      "text": "12 July saw British-Kenyan photojournalist **Dan Eldon**, 22, killed by a crowd in Somalia after the Abdi House raid during the Somali Civil War.",
+      "wiki": "Dan Eldon",
+      "youtube": "Dan Eldon photojournalist",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1993-07-14-super-mario-all-stars",
+      "date": "1993-07-14",
+      "topic": "games",
+      "text": "14 July saw Nintendo release *Super Mario All-Stars* for the SNES, gathering **16-bit remakes** of the first four Super Mario games on one cartridge, complete with a save feature. It gave Western players their first look at *The Lost Levels*, once judged too hard for them.",
+      "wiki": "Super Mario All-Stars",
+      "youtube": "Super Mario All-Stars SNES",
+      "source": "https://en.wikipedia.org/wiki/Super_Mario_All-Stars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-07-16-mi5-booklet",
+      "date": "1993-07-16",
+      "topic": "politics",
+      "text": "16 July saw **MI5** publish a booklet, *The Security Service*, describing its work in public for the first time. It even carried photographs of Director General **Stella Rimington**, the first woman to run the service.",
+      "wiki": "Stella Rimington",
+      "youtube": "Stella Rimington MI5 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-07-18-jurassic-park-opens",
+      "date": "1993-07-18",
+      "topic": "film",
+      "text": "18 July saw Steven Spielberg's *Jurassic Park* storm the UK box office with a record opening of **£4,875,137**. Its **computer-generated dinosaurs** by Industrial Light & Magic would keep it at No. 1 for eight weekends.",
+      "wiki": "Jurassic Park",
+      "youtube": "Jurassic Park 1993 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-07-18-beach-blast",
+      "date": "1993-07-18",
+      "topic": "wrestling",
+      "text": "18 July saw WCW hold its second and last *Beach Blast* at the Mississippi Coast Coliseum in Biloxi. The main event pitted **the Superpowers**, Sting and Davey Boy Smith, against the Masters of the Power Bomb, Big Van Vader and Sid Vicious.",
+      "wiki": "Beach Blast (1993)",
+      "youtube": "WCW Beach Blast 1993",
+      "source": "https://en.wikipedia.org/wiki/Beach_Blast_(1993)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1993-07-22-maastricht-confidence-vote",
+      "date": "1993-07-22",
+      "topic": "politics",
+      "text": "22 July saw John Major's government almost defeated by its own **Maastricht rebels**, though it survived the vote of confidence that followed.",
+      "wiki": "Maastricht Rebels",
+      "youtube": "Maastricht vote July 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-07-29-christchurch-by-election",
+      "date": "1993-07-29",
+      "topic": "politics",
+      "text": "29 July saw the Conservatives lose **Christchurch**, held since 1910, to the Liberal Democrats. **Diana Maddock** took more than 60% of the vote on a swing of 35.4%, the biggest against any government since 1918, and Major's majority fell to 17.",
+      "wiki": "1993 Christchurch by-election",
+      "youtube": "Christchurch by-election 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_Christchurch_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930711/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Pray",
+          "by": "Take That"
+        },
+        {
+          "pos": 2,
+          "title": "Dreams",
+          "by": "Gabrielle"
+        },
+        {
+          "pos": 3,
+          "title": "What Is Love",
+          "by": "Haddaway"
+        },
+        {
+          "pos": 4,
+          "title": "Tease Me",
+          "by": "Chaka Demus & Pliers"
+        },
+        {
+          "pos": 5,
+          "title": "What's Up",
+          "by": "4 Non Blondes"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (July, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Kirby's Adventure",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Star Fox",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Street Fighter II': Special Champion Edition",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "X-Men",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Yoshi's Cookie",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Batman Returns",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Cliffhanger",
+          "by": "weekends ending 4 and 11 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "Jurassic Park",
+          "by": "weekends ending 18 and 25 Jul"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Super Mario All-Stars",
+    "developer": "Nintendo EAD",
+    "publisher": "Nintendo",
+    "platforms": [
+      "SNES"
+    ],
+    "genre": "Platform compilation",
+    "headline": "Four Marios for the Price of One",
+    "gameplay": "Remakes of *Super Mario Bros.*, *The Lost Levels*, *Super Mario Bros. 2* and *Super Mario Bros. 3*, redrawn in the style of *Super Mario World* with **parallax scrolling**, new music, tweaked physics, bug fixes and a save feature.",
+    "reception": "Built after *Super Mario Kart* at **Shigeru Miyamoto**'s suggestion, it became one of the best-selling SNES games, with 877,000 sold in Japan alone in 1993.",
+    "impact": "It was the first release of *The Lost Levels* outside Japan, and Nintendo reissued it in 1994 with *Super Mario World* included.",
+    "wiki": "Super Mario All-Stars",
+    "youtube": "Super Mario All-Stars 1993 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_All-Stars"
+  }
+};
+window.ALL_DATA['1993-08'] = {
+  "month": "1993-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-08-04-new-den",
+      "date": "1993-08-04",
+      "topic": "sport",
+      "text": "4 August saw Labour leader **John Smith** open Millwall's **New Den** in Bermondsey. The £16 million ground was the largest new football stadium built in England since before the Second World War.",
+      "wiki": "The Den",
+      "youtube": "Millwall New Den 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1993-08-08-living-on-my-own",
+      "date": "1993-08-08",
+      "topic": "music",
+      "text": "8 August saw **Freddie Mercury** back at No. 1 with *Living on My Own*, a song that had stalled at No. 50 in 1985. Remixed by Belgian producers **No More Brothers**, it ended Take That's four-week run with *Pray*, which fell to No. 3.",
+      "wiki": "Living on My Own",
+      "youtube": "Freddie Mercury Living on My Own 1993",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930808/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-08-08-jurassic-park-record",
+      "date": "1993-08-08",
+      "topic": "film",
+      "text": "8 August saw *Jurassic Park* become the **highest-grossing film ever** at the UK box office, just three weeks after its record opening. It stayed No. 1 until early September.",
+      "wiki": "Jurassic Park",
+      "youtube": "Jurassic Park UK release",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-08-11-waiting-lists",
+      "date": "1993-08-11",
+      "topic": "politics",
+      "text": "11 August saw the Department of Health admit that **hospital waiting lists** had passed **one million** for the first time.",
+      "wiki": "Waiting list",
+      "youtube": "NHS waiting list 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-08-16-stewart-granger-dies",
+      "date": "1993-08-16",
+      "topic": "deaths",
+      "text": "16 August saw actor **Stewart Granger** die. Historian and peace campaigner **E. P. Thompson** followed on 28 August.",
+      "wiki": "Stewart Granger",
+      "youtube": "Stewart Granger",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1993-08-30-summerslam",
+      "date": "1993-08-30",
+      "topic": "wrestling",
+      "text": "30 August saw **Lex Luger** challenge **Yokozuna** for the WWF Championship in the main event of *SummerSlam* at the Palace of Auburn Hills, Michigan, held on a Monday night. Reviews were mixed: the Steiner Brothers' tag title defence was praised, but the Undertaker's Rest in Peace match with Giant Gonzalez was panned.",
+      "wiki": "SummerSlam (1993)",
+      "youtube": "SummerSlam 1993 Luger Yokozuna",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(1993)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930808/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Living on My Own",
+          "by": "Freddie Mercury"
+        },
+        {
+          "pos": 2,
+          "title": "The Key the Secret",
+          "by": "Urban Cookie Collective"
+        },
+        {
+          "pos": 3,
+          "title": "Pray",
+          "by": "Take That"
+        },
+        {
+          "pos": 4,
+          "title": "What's Up",
+          "by": "4 Non Blondes"
+        },
+        {
+          "pos": 5,
+          "title": "It Keeps Rainin' (Tears from My Eyes)",
+          "by": "Bitty McLean"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (August, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jurassic Park",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Star Fox",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Jurassic Park",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "Ecco the Dolphin",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Yoshi's Cookie",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Batman Returns",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jurassic Park",
+          "by": "weekends ending 1, 8, 15, 22 and 29 Aug"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Jurassic Park",
+    "developer": "BlueSky Software",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive / Genesis"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Clever Girl, Playable",
+    "gameplay": "A side-scrolling action game with a twist: play as **Dr. Alan Grant**, fighting through seven areas of Isla Nublar to reach the Visitors Center, or as a **Velociraptor** hunting park guards and cornering Grant. Its \"Artificial Dinosaur Intelligence\" made enemies behave differently on each attempt.",
+    "reception": "Released in the US on 10 August 1993, it sold about **250,000** copies in its first week and topped US Mega Drive sales in August. In the UK it was the eighth best-selling game of 1993.",
+    "impact": "It was the first film tie-in to let players choose between protagonist and antagonist, and Sega's first game built on **Silicon Graphics** machines, the same kind used for the film's dinosaurs. A sequel, *Rampage Edition*, followed in 1994.",
+    "wiki": "Jurassic Park (Genesis video game)",
+    "youtube": "Jurassic Park Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/Jurassic_Park_(Genesis_video_game)"
+  }
+};
+window.ALL_DATA['1993-09'] = {
+  "month": "1993-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-09-03-ukip-formed",
+      "date": "1993-09-03",
+      "topic": "politics",
+      "text": "3 September saw the **UK Independence Party** formed by members of the **Anti-Federalist League**, the anti-Maastricht group set up by Alan Sked two years earlier to campaign for leaving the European Union.",
+      "wiki": "UK Independence Party",
+      "youtube": "UKIP founded 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-09-05-mr-vain",
+      "date": "1993-09-05",
+      "topic": "music",
+      "text": "5 September saw German dance act **Culture Beat** at No. 1 with *Mr. Vain*, a four-week run. Bitty McLean, SWV, Billy Joel and Nirvana's *Heart-Shaped Box* made up the top five.",
+      "wiki": "Mr. Vain",
+      "youtube": "Culture Beat Mr Vain video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930905/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-09-16-unemployment-rises",
+      "date": "1993-09-16",
+      "topic": "business",
+      "text": "16 September saw unemployment rise for a second month to **2,922,100**, 10.4% of the workforce, stirring fears that the recovery might stall only months after the recession ended.",
+      "wiki": "Unemployment in the United Kingdom",
+      "youtube": "UK unemployment 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-09-17-bnp-council-seat",
+      "date": "1993-09-17",
+      "topic": "politics",
+      "text": "17 September saw the **British National Party** win its first council seat, in the London Borough of **Tower Hamlets**. A demonstration against the party in Welling followed on 16 October.",
+      "wiki": "British National Party",
+      "youtube": "BNP Tower Hamlets 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-09-19-fall-brawl",
+      "date": "1993-09-19",
+      "topic": "wrestling",
+      "text": "19 September saw WCW stage the first *Fall Brawl* in Houston, headlined by a **WarGames** match won by Sting, Davey Boy Smith, Dustin Rhodes and **the Shockmaster**. Rick Rude beat Ric Flair for the WCW International World Heavyweight Championship.",
+      "wiki": "Fall Brawl '93: War Games",
+      "youtube": "Fall Brawl 1993 Shockmaster",
+      "source": "https://en.wikipedia.org/wiki/Fall_Brawl_%2793:_War_Games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-09-23-sonic-cd",
+      "date": "1993-09-23",
+      "topic": "games",
+      "text": "23 September saw Sega release *Sonic CD* for the Mega-CD. **Time travel** lets Sonic visit past and future versions of each stage, and the game introduced **Amy Rose** and **Metal Sonic**. It sold over 1.5 million, the Mega-CD's best seller.",
+      "wiki": "Sonic CD",
+      "youtube": "Sonic CD gameplay",
+      "source": "https://en.wikipedia.org/wiki/Sonic_CD",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-09-24-myst",
+      "date": "1993-09-24",
+      "topic": "games",
+      "text": "24 September saw Cyan and Broderbund release *Myst* for the Mac, a puzzle adventure set on a mysterious island explored through **pre-rendered images**. It became the best-selling PC game for nearly a decade.",
+      "wiki": "Myst",
+      "youtube": "Myst 1993 gameplay",
+      "source": "https://en.wikipedia.org/wiki/Myst",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-09-26-the-fugitive",
+      "date": "1993-09-26",
+      "topic": "film",
+      "text": "26 September saw *The Fugitive* knock *The Firm* off the top of the UK box office. **Harrison Ford** plays a surgeon framed for his wife's murder and hunted by **Tommy Lee Jones**, who won an Oscar for the role. It held No. 1 into November.",
+      "wiki": "The Fugitive (1993 film)",
+      "youtube": "The Fugitive 1993 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-09-25-john-moores-dies",
+      "date": "1993-09-25",
+      "topic": "deaths",
+      "text": "25 September saw **Sir John Moores**, founder of **Littlewoods**, die. He chaired the firm from 1923 to 1977 and again from 1980 to 1982.",
+      "wiki": "John Moores (British businessman)",
+      "youtube": "Sir John Moores Littlewoods",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930905/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mr. Vain",
+          "by": "Culture Beat"
+        },
+        {
+          "pos": 2,
+          "title": "It Keeps Rainin' (Tears from My Eyes)",
+          "by": "Bitty McLean"
+        },
+        {
+          "pos": 3,
+          "title": "Right Here",
+          "by": "SWV"
+        },
+        {
+          "pos": 4,
+          "title": "The River of Dreams",
+          "by": "Billy Joel"
+        },
+        {
+          "pos": 5,
+          "title": "Heart-Shaped Box",
+          "by": "Nirvana"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (September, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jurassic Park",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Star Fox",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Mortal Kombat",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "Ecco the Dolphin",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Yoshi's Cookie",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Mortal Kombat",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jurassic Park",
+          "by": "weekend ending 5 Sep"
+        },
+        {
+          "pos": 1,
+          "title": "The Firm",
+          "by": "weekends ending 12 and 19 Sep"
+        },
+        {
+          "pos": 1,
+          "title": "The Fugitive",
+          "by": "weekend ending 26 Sep"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Myst",
+    "developer": "Cyan",
+    "publisher": "Broderbund",
+    "platforms": [
+      "Mac OS"
+    ],
+    "genre": "Adventure",
+    "headline": "An Island Built on CD-ROM",
+    "gameplay": "A special book carries the player to the island of Myst, explored by clicking on **pre-rendered images**. Solving its puzzles opens other worlds, or *Ages*, that reveal the story and lead to a choice of whom to help.",
+    "reception": "Brothers **Rand and Robyn Miller** aimed it at adults after years of children's titles. Critics praised how it drew players into its world, and it sold more than six million copies.",
+    "impact": "It was the best-selling PC game for nearly a decade, helped push sales of **CD-ROM drives**, and inspired clones, parodies and novels.",
+    "wiki": "Myst",
+    "youtube": "Myst 1993 Mac gameplay",
+    "source": "https://en.wikipedia.org/wiki/Myst"
+  }
+};
+window.ALL_DATA['1993-10'] = {
+  "month": "1993-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-10-01-qvc-launches",
+      "date": "1993-10-01",
+      "topic": "business",
+      "text": "1 October saw **QVC** launch the UK's first television shopping channel.",
+      "wiki": "QVC",
+      "youtube": "QVC UK launch 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1993-10-03-relight-my-fire",
+      "date": "1993-10-03",
+      "topic": "music",
+      "text": "3 October saw **Take That** back at No. 1 with *Relight My Fire*, their cover of Dan Hartman's disco song with **Lulu** guesting. It replaced DJ Jazzy Jeff & the Fresh Prince's *Boom! Shake the Room*, now No. 2.",
+      "wiki": "Relight My Fire",
+      "youtube": "Take That Lulu Relight My Fire",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19931003/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-10-03-rory-peck-killed",
+      "date": "1993-10-03",
+      "topic": "deaths",
+      "text": "3 October saw Northern Irish journalist **Rory Peck** shot dead outside Moscow's Ostankino TV centre while covering the Russian constitutional crisis.",
+      "wiki": "Rory Peck",
+      "youtube": "Rory Peck",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1993-10-08-back-to-basics",
+      "date": "1993-10-08",
+      "topic": "politics",
+      "text": "8 October saw **John Major** launch **Back to Basics** at the Conservative conference in Blackpool, an appeal to old values such as \"neighbourliness, decency, courtesy\". It soon became a source of ridicule as a string of Tory scandals broke.",
+      "wiki": "Back to Basics (campaign)",
+      "youtube": "John Major Back to Basics speech",
+      "source": "https://en.wikipedia.org/wiki/Back_to_Basics_(campaign)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-10-15-frontier-elite-ii",
+      "date": "1993-10-15",
+      "topic": "games",
+      "text": "October saw **David Braben**'s *Frontier: Elite II* published by GameTek and Konami for the Amiga, Atari ST and PC. The sequel to *Elite* added **realistic physics** and the first **procedurally generated** star systems.",
+      "wiki": "Frontier: Elite II",
+      "youtube": "Frontier Elite II gameplay",
+      "source": "https://en.wikipedia.org/wiki/Frontier:_Elite_II",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 4
+    },
+    {
+      "id": "1993-10-15-virtua-fighter",
+      "date": "1993-10-15",
+      "topic": "games",
+      "text": "October saw Sega's *Virtua Fighter* reach arcades, the **first fully polygonal fighting game**, alongside Namco's *Ridge Racer*.",
+      "wiki": "Virtua Fighter (video game)",
+      "youtube": "Virtua Fighter arcade 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 3
+    },
+    {
+      "id": "1993-10-24-jo-grimond-dies",
+      "date": "1993-10-24",
+      "topic": "deaths",
+      "text": "24 October saw **Jo Grimond**, Liberal Party leader from 1956 to 1967, die. Scottish entertainer **Andy Stewart** had died on 11 October.",
+      "wiki": "Jo Grimond",
+      "youtube": "Jo Grimond",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-10-24-halloween-havoc",
+      "date": "1993-10-24",
+      "topic": "wrestling",
+      "text": "24 October saw **Vader** beat **Cactus Jack** in a Texas Death match at WCW's *Halloween Havoc* in New Orleans. Rick Rude kept his International title against Ric Flair by disqualification.",
+      "wiki": "Halloween Havoc (1993)",
+      "youtube": "Halloween Havoc 1993 Vader Cactus Jack",
+      "source": "https://en.wikipedia.org/wiki/Halloween_Havoc_(1993)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19931003/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Relight My Fire",
+          "by": "Take That featuring Lulu"
+        },
+        {
+          "pos": 2,
+          "title": "Boom! Shake the Room",
+          "by": "DJ Jazzy Jeff & the Fresh Prince"
+        },
+        {
+          "pos": 3,
+          "title": "Moving On Up",
+          "by": "M People"
+        },
+        {
+          "pos": 4,
+          "title": "She Don't Let Nobody",
+          "by": "Chaka Demus & Pliers"
+        },
+        {
+          "pos": 5,
+          "title": "Relax",
+          "by": "Frankie Goes to Hollywood"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (October, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tetris 2",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Jurassic Park",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Mortal Kombat",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "Ecco the Dolphin",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Wave Race",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Mortal Kombat",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Fugitive",
+          "by": "weekends ending 3, 10, 17, 24 and 31 Oct"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Frontier: Elite II",
+    "developer": "David Braben",
+    "publisher": "GameTek / Konami",
+    "platforms": [
+      "Amiga",
+      "Atari ST",
+      "MS-DOS"
+    ],
+    "genre": "Space trading and combat",
+    "headline": "The Galaxy, Generated",
+    "gameplay": "Trade, fight and explore across an **accurately modelled galaxy** with the open-ended freedom of *Elite*, now flown with **realistic Newtonian physics**.",
+    "reception": "Written by **David Braben**, it was the first game to use **procedurally generated star systems**, built by aggregating material into planets and moons that obey the laws of physics.",
+    "impact": "The first sequel to 1984's *Elite*, it was followed by *Frontier: First Encounters* in 1995 and *Elite Dangerous* in 2014.",
+    "wiki": "Frontier: Elite II",
+    "youtube": "Frontier Elite II Amiga",
+    "source": "https://en.wikipedia.org/wiki/Frontier:_Elite_II"
+  }
+};
+window.ALL_DATA['1993-11'] = {
+  "month": "1993-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-11-07-meat-loaf-number-one",
+      "date": "1993-11-07",
+      "topic": "music",
+      "text": "7 November saw **Meat Loaf** in his fourth week at No. 1 with *I'd Do Anything for Love (But I Won't Do That)*, his first UK chart-topper. Jim Steinman's power ballad, with **Lorraine Crosby** credited only as \"Mrs. Loud\", stayed seven weeks and was the best-selling single of 1993.",
+      "wiki": "I'd Do Anything for Love (But I Won't Do That)",
+      "youtube": "Meat Loaf I'd Do Anything for Love video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19931107/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-11-11-disneys-aladdin",
+      "date": "1993-11-11",
+      "topic": "games",
+      "text": "11 November saw Virgin's *Disney's Aladdin* released for the Mega Drive. Made with Disney's direct involvement, it used **digitisation** techniques to turn hand-drawn frames into sprites that reviewers called unprecedented on cartridge.",
+      "wiki": "Disney's Aladdin (Genesis video game)",
+      "youtube": "Aladdin Mega Drive gameplay",
+      "source": "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_(Genesis_video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-11-14-demolition-man",
+      "date": "1993-11-14",
+      "topic": "film",
+      "text": "14 November saw *Demolition Man* end *The Fugitive*'s seven-weekend reign at the UK box office. **Sylvester Stallone** plays a frozen cop thawed out in 2032 to catch **Wesley Snipes**. It held No. 1 for the rest of November.",
+      "wiki": "Demolition Man (film)",
+      "youtube": "Demolition Man 1993 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-11-17-england-fail-to-qualify",
+      "date": "1993-11-17",
+      "topic": "sport",
+      "text": "17 November saw **England** miss the 1994 World Cup despite beating San Marino 7–1 in their final qualifier. **Wales** also went out when Paul Bodin missed a penalty in a 2–1 home defeat by Romania, a night marred by the death of a fan hit by a rocket flare. **Graham Taylor** resigned a week later.",
+      "wiki": "Graham Taylor",
+      "youtube": "England 7-1 San Marino 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-11-18-m40-minibus-crash",
+      "date": "1993-11-18",
+      "topic": "politics",
+      "text": "18 November saw **twelve children** and their teacher from Hagley RC High School in Worcestershire killed when their minibus hit a stationary maintenance lorry on the **M40** near Warwick, returning from a trip to the Royal Albert Hall. Two girls survived.",
+      "wiki": "M40 minibus crash",
+      "youtube": "M40 minibus crash 1993",
+      "source": "https://en.wikipedia.org/wiki/M40_minibus_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-11-22-anthony-burgess-dies",
+      "date": "1993-11-22",
+      "topic": "deaths",
+      "text": "22 November saw novelist and composer **Anthony Burgess** die. *Carry On* regular **Kenneth Connor** died on 28 November.",
+      "wiki": "Anthony Burgess",
+      "youtube": "Anthony Burgess interview",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-11-24-bulger-verdict",
+      "date": "1993-11-24",
+      "topic": "politics",
+      "text": "24 November saw **Robert Thompson** and **Jon Venables**, both now 11, convicted of the murder of two-year-old **James Bulger** in February. They became the youngest convicted murderers in modern British history, and the case sparked a long debate over young offenders.",
+      "wiki": "Murder of James Bulger",
+      "youtube": "James Bulger verdict 1993",
+      "source": "https://en.wikipedia.org/wiki/Murder_of_James_Bulger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-11-24-survivor-series",
+      "date": "1993-11-24",
+      "topic": "wrestling",
+      "text": "24 November saw the WWF's *Survivor Series* at the **Boston Garden**, where **Lex Luger** was sole survivor for the All-Americans against the Foreign Fanatics. The Hart family won too, but Bret and **Owen Hart** clashed after the match.",
+      "wiki": "Survivor Series (1993)",
+      "youtube": "Survivor Series 1993 Hart family",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(1993)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19931107/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I'd Do Anything for Love (But I Won't Do That)",
+          "by": "Meat Loaf"
+        },
+        {
+          "pos": 2,
+          "title": "Please Forgive Me",
+          "by": "Bryan Adams"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Be a Stranger",
+          "by": "Dina Carroll"
+        },
+        {
+          "pos": 4,
+          "title": "Got to Get It",
+          "by": "Culture Beat"
+        },
+        {
+          "pos": 5,
+          "title": "U Got 2 Let the Music",
+          "by": "Cappella"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (November, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tetris 2",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "The Lost Vikings",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Sonic Spinball",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "Lethal Enforcers",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "Kirby's Pinball Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Mortal Kombat",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Fugitive",
+          "by": "weekend ending 7 Nov"
+        },
+        {
+          "pos": 1,
+          "title": "Demolition Man",
+          "by": "weekends ending 14, 21 and 28 Nov"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Disney's Aladdin",
+    "developer": "Virgin Games",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive / Genesis"
+    ],
+    "genre": "Platform",
+    "headline": "A Whole New Sprite World",
+    "gameplay": "Aladdin runs, swings and slashes through **side-scrolling levels** built from the film's settings, animated with techniques that converted **Disney's hand-drawn animation** into sprites.",
+    "reception": "Disney, unhappy with earlier licences, worked directly on the game after dropping a first attempt by BlueSky. Reviewers acclaimed animation close to the film's fluidity, and it sold over four million copies.",
+    "impact": "Named Genesis game of the year at the Electronic Gaming Awards, its look prompted Nintendo to commission Rare's *Donkey Kong Country*.",
+    "wiki": "Disney's Aladdin (Genesis video game)",
+    "youtube": "Disney's Aladdin Mega Drive",
+    "source": "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_(Genesis_video_game)"
+  }
+};
+window.ALL_DATA['1993-12'] = {
+  "month": "1993-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-12-03-diana-withdraws",
+      "date": "1993-12-03",
+      "topic": "politics",
+      "text": "3 December saw **Diana, Princess of Wales** announce her withdrawal from public life, a month after suing the *Daily Mirror* over gym photographs.",
+      "wiki": "Diana, Princess of Wales",
+      "youtube": "Diana withdraws from public life 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-12-05-aladdin-box-office",
+      "date": "1993-12-05",
+      "topic": "film",
+      "text": "5 December saw Disney's *Aladdin* top the UK box office, a year after its US release, and hold No. 1 through Christmas. **Robin Williams** voices the Genie, with songs by **Alan Menken**, Howard Ashman and Tim Rice.",
+      "wiki": "Aladdin (1992 Disney film)",
+      "youtube": "Aladdin 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-12-09-danny-blanchflower-dies",
+      "date": "1993-12-09",
+      "topic": "deaths",
+      "text": "9 December saw **Danny Blanchflower**, footballer, manager and writer, die. Opera singer **Joan Cross** died on 12 December.",
+      "wiki": "Danny Blanchflower",
+      "youtube": "Danny Blanchflower",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1993-12-10-doom",
+      "date": "1993-12-10",
+      "topic": "games",
+      "text": "10 December saw id Software release *Doom* for MS-DOS as **shareware**, giving away its first episode free. A space marine fights demons from the moons of Mars down into hell, and it became one of the **most influential games ever made**.",
+      "wiki": "Doom (1993 video game)",
+      "youtube": "Doom 1993 gameplay",
+      "source": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-12-10-monkwearmouth-closes",
+      "date": "1993-12-10",
+      "topic": "business",
+      "text": "10 December saw the last shift leave **Monkwearmouth Colliery** in Sunderland, the last pit still working in the **Durham Coalfield**. Sunderland's Stadium of Light would later be built on the site.",
+      "wiki": "Monkwearmouth Colliery",
+      "youtube": "Monkwearmouth Colliery closure 1993",
+      "source": "https://en.wikipedia.org/wiki/Monkwearmouth_Colliery",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1993-12-15-downing-street-declaration",
+      "date": "1993-12-15",
+      "topic": "politics",
+      "text": "15 December saw **John Major** and Taoiseach **Albert Reynolds** sign the **Downing Street Declaration**. It said Northern Ireland would join the Republic only with majority consent, and that parties linked to paramilitaries could join talks if they gave up violence. The IRA vowed to fight on on 29 December.",
+      "wiki": "Downing Street Declaration",
+      "youtube": "Downing Street Declaration 1993",
+      "source": "https://en.wikipedia.org/wiki/Downing_Street_Declaration",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1993-12-19-mr-blobby-christmas",
+      "date": "1993-12-19",
+      "topic": "music",
+      "text": "19 December saw **Mr Blobby**, the pink and yellow-spotted menace from *Noel's House Party*, at No. 1 with *Mr Blobby*, the first eponymous chart-topper, having replaced Meat Loaf. Take That's *Babe*, at No. 2, knocked him off a week later, but Blobby climbed back for the **Christmas No. 1**, the first return to the top since 1969.",
+      "wiki": "Mr Blobby",
+      "youtube": "Mr Blobby single",
+      "source": "https://en.wikipedia.org/wiki/1993_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-12-27-starrcade",
+      "date": "1993-12-27",
+      "topic": "wrestling",
+      "text": "27 December saw **Ric Flair** beat **Vader** for the WCW World Heavyweight Championship at *Starrcade* in Charlotte, his first Starrcade since 1990, after stepping in for Sid Vicious.",
+      "wiki": "Starrcade '93: 10th Anniversary",
+      "youtube": "Starrcade 1993 Flair Vader",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_%2793:_10th_Anniversary",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1993-12-31-mortal-kombat-year",
+      "date": "1993-12-31",
+      "topic": "games",
+      "text": "December closed with *Mortal Kombat* named the UK's **best-selling game of 1993**, ahead of *Sonic the Hedgehog 2* and *Lemmings*.",
+      "wiki": "Mortal Kombat (1992 video game)",
+      "youtube": "Mortal Kombat Mega Drive",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19931219/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mr Blobby",
+          "by": "Mr Blobby"
+        },
+        {
+          "pos": 2,
+          "title": "Babe",
+          "by": "Take That"
+        },
+        {
+          "pos": 3,
+          "title": "Twist and Shout",
+          "by": "Chaka Demus & Pliers featuring Jack Radics and Taxi Gang"
+        },
+        {
+          "pos": 4,
+          "title": "For Whom the Bell Tolls",
+          "by": "Bee Gees"
+        },
+        {
+          "pos": 5,
+          "title": "It's Alright",
+          "by": "East 17"
+        }
+      ]
+    },
+    {
+      "section": "US Best-Sellers by Format (December, Babbage's)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1993_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tetris 2",
+          "by": "NES"
+        },
+        {
+          "pos": 1,
+          "title": "Super Bomberman",
+          "by": "SNES"
+        },
+        {
+          "pos": 1,
+          "title": "Sonic Spinball",
+          "by": "Mega Drive / Genesis"
+        },
+        {
+          "pos": 1,
+          "title": "Sonic CD",
+          "by": "Mega-CD / Sega CD"
+        },
+        {
+          "pos": 1,
+          "title": "The Legend of Zelda: Link's Awakening",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 1,
+          "title": "Mortal Kombat",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Aladdin",
+          "by": "weekends ending 5, 12, 19 and 26 Dec"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Doom",
+    "developer": "id Software",
+    "publisher": "id Software",
+    "platforms": [
+      "MS-DOS"
+    ],
+    "genre": "First-person shooter",
+    "headline": "Rip and Tear, Shareware Style",
+    "gameplay": "A lone space marine fights undead soldiers and demons from the moons of Mars down to hell, hunting each level's exit. Its **2.5D** engine by **John Carmack** drew enemies as 2D images in 3D spaces.",
+    "reception": "Designed by **John Romero** and Sandy Petersen, it was released as three episodes, the first free. It won Computer Gaming World's Premier Award and sold an estimated 3.5 million copies by 1999.",
+    "impact": "It is ranked among the best and most influential games ever made, and defined the first-person shooter.",
+    "wiki": "Doom (1993 video game)",
+    "youtube": "Doom 1993 E1M1",
+    "source": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+  }
+};
+window.ALL_DATA['1994-01'] = {
+  "month": "1994-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-01-04-sudan-ambassador-expelled",
+      "date": "1994-01-04",
+      "topic": "politics",
+      "text": "4 January saw the **Foreign Office** order Sudan's ambassador out of Britain, a tit-for-tat response after Khartoum expelled the **British ambassador** from Sudan.",
+      "wiki": "Sudan–United Kingdom relations",
+      "youtube": "Sudan expels British ambassador 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-01-06-aladdin-box-office",
+      "date": "1994-01-06",
+      "topic": "film",
+      "text": "6 January saw Disney's *Aladdin* top the UK box office with **£2,318,095** in its week, and it stayed there for three weeks before *Tombstone* took over at the end of the month.",
+      "wiki": "Aladdin (1992 Disney film)",
+      "youtube": "Aladdin 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-01-08-torvill-dean-british-title",
+      "date": "1994-01-08",
+      "topic": "sport",
+      "text": "8 January saw **Jayne Torvill and Christopher Dean** win the British ice-dancing championship at the **Sheffield Arena**.",
+      "wiki": "Torvill and Dean",
+      "youtube": "Torvill and Dean 1994 British Championships",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-01-10-yeo-caithness-resign",
+      "date": "1994-01-10",
+      "topic": "politics",
+      "text": "10 January saw two government ministers resign on the same day. **Lord Caithness** stood down following the suicide of his wife, and **Tim Yeo** went after it emerged he had fathered a child with a Conservative councillor.",
+      "wiki": "Tim Yeo",
+      "youtube": "Tim Yeo resignation 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-01-14-duchess-of-kent-catholic",
+      "date": "1994-01-14",
+      "topic": "politics",
+      "text": "14 January saw the **Duchess of Kent** received into the Catholic Church, the first member of the Royal Family to convert to Catholicism in **more than 300 years**.",
+      "wiki": "Katharine, Duchess of Kent",
+      "youtube": "Duchess of Kent converts to Catholicism 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-01-20-matt-busby-dies",
+      "date": "1994-01-20",
+      "topic": "deaths",
+      "text": "20 January saw the death of **Sir Matt Busby**, aged 84, the manager who built and then rebuilt Manchester United. The same day a MORI poll put the Conservatives **20 points behind Labour**, despite falling unemployment.",
+      "wiki": "Matt Busby",
+      "youtube": "Sir Matt Busby tribute 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-01-22-royal-rumble-co-winners",
+      "date": "1994-01-22",
+      "topic": "wrestling",
+      "text": "22 January saw the *Royal Rumble* in Providence, Rhode Island end in a dead heat: **Bret Hart** and **Lex Luger** eliminated each other at the same moment in the 30-man match, so both were named winners and both got a WWF title shot at *WrestleMania X*.",
+      "wiki": "Royal Rumble (1994)",
+      "youtube": "Royal Rumble 1994 ending Bret Hart Lex Luger",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-01-22-things-can-only-get-better",
+      "date": "1994-01-22",
+      "topic": "music",
+      "text": "22 January saw **D:Ream** reach No. 1 with *Things Can Only Get Better*, ending Chaka Demus & Pliers' two-week run with *Twist and Shout*. They would hold the top spot for **four weeks**.",
+      "wiki": "Things Can Only Get Better (D:Ream song)",
+      "youtube": "D:Ream Things Can Only Get Better video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-01-31-bae-sells-rover-bmw",
+      "date": "1994-01-31",
+      "topic": "business",
+      "text": "31 January saw **British Aerospace** sell its 80% stake in Rover to **BMW**, leaving Britain without an independent volume carmaker. Labour leader John Smith attacked the deal the next day as serving only BAe's need for cash, while John Major backed it.",
+      "wiki": "Rover Group",
+      "youtube": "BMW buys Rover 1994 news",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Things Can Only Get Better",
+          "by": "D:Ream"
+        },
+        {
+          "pos": 2,
+          "title": "Twist and Shout",
+          "by": "Chaka Demus & Pliers feat. Jack Radics & Taxi Gang"
+        },
+        {
+          "pos": 3,
+          "title": "Come Baby Come",
+          "by": "K7"
+        },
+        {
+          "pos": 4,
+          "title": "All for Love",
+          "by": "Bryan Adams, Rod Stewart & Sting"
+        },
+        {
+          "pos": 5,
+          "title": "Anything",
+          "by": "Culture Beat"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (January)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Aladdin",
+          "by": "weeks ending 6, 13 and 20 Jan"
+        },
+        {
+          "pos": 1,
+          "title": "Tombstone",
+          "by": "week ending 27 Jan"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Disney's Aladdin",
+    "developer": "Virgin Games",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive"
+    ],
+    "genre": "Platformer",
+    "reviewQuote": "the Mega Drive's new platform king",
+    "reviewSource": "Edge",
+    "headline": "A Whole New Sprite",
+    "gameplay": "Players guide **Aladdin** through side-scrolling levels built from the settings and scenes of Disney's 1992 film. It was the first Disney game made with **Disney's direct involvement**, and Virgin developed digitisation techniques to turn the studio's hand-drawn animation into sprites.",
+    "reception": "Released in October 1993 alongside the film's home video release, it drew acclaim for animation that reviewers said closely matched the film. *GamesMaster*'s Les Ellis said it neared perfection, and *Edge* crowned it the Mega Drive's new platform king, displacing Sonic.",
+    "impact": "It sold over **four million copies**, and Nintendo later commissioned *Donkey Kong Country* partly to compete with it.",
+    "wiki": "Disney's Aladdin (Genesis video game)",
+    "youtube": "Disney's Aladdin Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/Disney's_Aladdin_(Genesis_video_game)"
+  }
+};
+window.ALL_DATA['1994-02'] = {
+  "month": "1994-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-02-03-mrs-doubtfire-record",
+      "date": "1994-02-03",
+      "topic": "film",
+      "text": "3 February saw *Mrs. Doubtfire* go straight to No. 1 at the UK box office with **£4,308,602** in its first week, including a record opening weekend for 20th Century Fox of £2,633,285. It stayed on top for five weeks.",
+      "wiki": "Mrs. Doubtfire",
+      "youtube": "Mrs Doubtfire 1993 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-02-04-four-more-pits-close",
+      "date": "1994-02-04",
+      "topic": "business",
+      "text": "4 February saw **British Coal** confirm the closure of four more pits, a move that would cost some **3,000 jobs**.",
+      "wiki": "British Coal",
+      "youtube": "British Coal pit closures 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-02-07-stephen-milligan-death",
+      "date": "1994-02-07",
+      "topic": "politics",
+      "text": "7 February saw **Stephen Milligan**, Conservative MP for Eastleigh, found dead aged 45 at his home in Chiswick. Forensic tests later suggested an auto-erotic accident, and the resulting **by-election** would cost the government another seat.",
+      "wiki": "Stephen Milligan",
+      "youtube": "Stephen Milligan death 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-02-12-lillehammer-winter-olympics",
+      "date": "1994-02-12",
+      "topic": "sport",
+      "text": "12 February saw the **Lillehammer Winter Olympics** open in Norway. Great Britain and Northern Ireland came home on 27 February with **two bronze medals**.",
+      "wiki": "1994 Winter Olympics",
+      "youtube": "Lillehammer 1994 opening ceremony",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-02-19-mariah-without-you",
+      "date": "1994-02-19",
+      "topic": "music",
+      "text": "19 February saw **Mariah Carey** take *Without You* to No. 1, her cover of the Badfinger song. Its second week sold **109,000** copies and it held on for four weeks.",
+      "wiki": "Without You (Badfinger song)",
+      "youtube": "Mariah Carey Without You video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-02-20-superbrawl-iv-thundercage",
+      "date": "1994-02-20",
+      "topic": "wrestling",
+      "text": "20 February saw **Ric Flair** retain the WCW World Heavyweight Championship against **Vader** by submission in a *Thundercage* match at *SuperBrawl IV* in Albany, Georgia.",
+      "wiki": "SuperBrawl IV",
+      "youtube": "SuperBrawl IV Flair vs Vader Thundercage",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-02-21-honda-sells-rover-stake",
+      "date": "1994-02-21",
+      "topic": "business",
+      "text": "21 February saw **Honda** sell its 20% stake in the Rover Group, handing BMW full control and ending a **13-year partnership** between the two carmakers.",
+      "wiki": "Rover Group",
+      "youtube": "Honda Rover partnership ends 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-02-24-cromwell-street-excavation",
+      "date": "1994-02-24",
+      "topic": "politics",
+      "text": "24 February saw Gloucester police begin digging at **25 Cromwell Street**, home of builder **Fred West**, while investigating the disappearance of his daughter Heather. On 28 February he was charged with her murder and that of Shirley Robinson.",
+      "wiki": "Fred West",
+      "youtube": "Cromwell Street investigation 1994 news",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940213/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Without You",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 2,
+          "title": "Things Can Only Get Better",
+          "by": "D:Ream"
+        },
+        {
+          "pos": 3,
+          "title": "Breathe Again",
+          "by": "Toni Braxton"
+        },
+        {
+          "pos": 4,
+          "title": "Return to Innocence",
+          "by": "Enigma"
+        },
+        {
+          "pos": 5,
+          "title": "The Power of Love",
+          "by": "Celine Dion"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (February)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "SimCity 2000",
+          "by": "PC / Mac"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (February, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ridge Racer",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Ridge Racer",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mrs. Doubtfire",
+          "by": "weeks ending 3, 10, 17 and 24 Feb"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "SimCity 2000",
+    "developer": "Maxis",
+    "publisher": "Mindscape",
+    "platforms": [
+      "PC (DOS)",
+      "Mac"
+    ],
+    "genre": "City builder",
+    "reviewQuote": "watching the part in The Wizard of Oz where the color kicks in",
+    "reviewSource": "InfoWorld",
+    "headline": "Mayor in Three Dimensions",
+    "gameplay": "Will Wright and Fred Haslam's sequel switches the original's top-down map to an **isometric view**. Players zone residential and industrial land, lay on power and water, set taxes and try to raise living standards without running up a deficit, because **extreme deficit spending** ends the game.",
+    "reception": "Critics praised its vibrant, detailed graphics. *InfoWorld* compared the jump from the first SimCity to the moment colour arrives in *The Wizard of Oz*.",
+    "impact": "It sold **3.4 million copies** across all platforms by January 2002, with later versions on Saturn, SNES and PlayStation.",
+    "wiki": "SimCity 2000",
+    "youtube": "SimCity 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/SimCity_2000"
+  }
+};
+window.ALL_DATA['1994-03'] = {
+  "month": "1994-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-03-08-ira-heathrow-mortars",
+      "date": "1994-03-08",
+      "topic": "politics",
+      "text": "8 March saw the first of three **IRA mortar attacks** on Heathrow Airport, with further attacks on 10 and 13 March. The same day Gloucester police confirmed they had found the bodies of **eight people** at 25 Cromwell Street.",
+      "wiki": "1994 Heathrow mortar attacks",
+      "youtube": "IRA Heathrow mortar attack 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-03-10-philadelphia-schindlers-list",
+      "date": "1994-03-10",
+      "topic": "film",
+      "text": "10 March saw *Philadelphia* reach No. 1 at the UK box office in its second week, before *Schindler's List* took over on 17 March in its fourth week of release, holding on through to the end of the month.",
+      "wiki": "Schindler's List",
+      "youtube": "Schindler's List trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-03-12-first-women-priests",
+      "date": "1994-03-12",
+      "topic": "politics",
+      "text": "12 March saw the **Church of England** ordain its first women priests at **Bristol Cathedral**, with Angela Berners-Wilson the very first.",
+      "wiki": "Ordination of women in the Anglican Communion",
+      "youtube": "first women priests Bristol Cathedral 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-03-19-doop-number-one",
+      "date": "1994-03-19",
+      "topic": "music",
+      "text": "19 March saw **Doop** hit No. 1 with *Doop*. Its second week sold **118,000** copies.",
+      "wiki": "Doop (song)",
+      "youtube": "Doop Doop video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-03-19-nemesis-alton-towers",
+      "date": "1994-03-19",
+      "topic": "business",
+      "text": "19 March saw **Nemesis**, Europe's first inverted roller coaster, open at **Alton Towers**, its riders dangling beneath the track.",
+      "wiki": "Nemesis (roller coaster)",
+      "youtube": "Nemesis Alton Towers 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-03-20-wrestlemania-x",
+      "date": "1994-03-20",
+      "topic": "wrestling",
+      "text": "20 March saw **Bret Hart** beat **Yokozuna** for the WWF Championship at *WrestleMania X* in New York City, with **Roddy Piper** as special guest referee. It made good on the title shot Hart had earned by co-winning the Royal Rumble.",
+      "wiki": "WrestleMania X",
+      "youtube": "WrestleMania X Bret Hart vs Yokozuna",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940320/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Doop",
+          "by": "Doop"
+        },
+        {
+          "pos": 2,
+          "title": "The Sign",
+          "by": "Ace of Base"
+        },
+        {
+          "pos": 3,
+          "title": "Streets of Philadelphia",
+          "by": "Bruce Springsteen"
+        },
+        {
+          "pos": 4,
+          "title": "Without You",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 5,
+          "title": "U R the Best Thing",
+          "by": "D:Ream"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (March)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "NBA Jam",
+          "by": "Mega Drive / SNES / Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (March, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ridge Racer",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Super Street Fighter II Turbo",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mrs. Doubtfire",
+          "by": "week ending 3 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Philadelphia",
+          "by": "week ending 10 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Schindler's List",
+          "by": "weeks ending 17, 24 and 30 Mar"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "NBA Jam",
+    "developer": "Midway",
+    "publisher": "Acclaim",
+    "platforms": [
+      "Mega Drive",
+      "SNES",
+      "Game Gear"
+    ],
+    "genre": "Sports (basketball)",
+    "reviewSource": "RePlay",
+    "headline": "He's On Fire",
+    "gameplay": "Midway's arcade hit is built around **two-on-two basketball**, mixing digitised graphics with the play of its earlier *Arch Rivals*. It carried an official **NBA licence**, though the association was initially sceptical of Midway's arcade-first pitch.",
+    "reception": "*RePlay* named it America's top-grossing arcade game of summer 1993, and its US revenue that year beat the domestic box office of *Jurassic Park*. Individual machines earned up to $2,400 a week.",
+    "impact": "Acclaim's home ports followed, and in the UK it topped the HMV all-formats chart in March 1994.",
+    "wiki": "NBA Jam (1993 video game)",
+    "youtube": "NBA Jam Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)"
+  }
+};
+window.ALL_DATA['1994-04'] = {
+  "month": "1994-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-04-07-beethovens-2nd-schindler",
+      "date": "1994-04-07",
+      "topic": "film",
+      "text": "7 April saw *Beethoven's 2nd* snatch the UK box office top spot with **£1,915,722**, but *Schindler's List* returned to No. 1 the following week, in its eighth week of release, and stayed there for the rest of April.",
+      "wiki": "Beethoven's 2nd",
+      "youtube": "Beethoven's 2nd trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-04-09-grand-national-miinnehoma",
+      "date": "1994-04-09",
+      "topic": "sport",
+      "text": "9 April saw 16/1 shot **Miinnehoma** win the *Grand National* by a length and a quarter, ridden by **Richard Dunwoody** and trained by Martin Pipe. The horse was owned by comedian **Freddie Starr**, and every runner came back safely a year after the void 1993 race.",
+      "wiki": "1994 Grand National",
+      "youtube": "1994 Grand National Miinnehoma",
+      "source": "https://en.wikipedia.org/wiki/1994_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-04-09-take-that-everything-changes",
+      "date": "1994-04-09",
+      "topic": "music",
+      "text": "9 April saw **Take That** go to No. 1 with *Everything Changes*, selling **129,000** copies in its first week. Prince's *The Most Beautiful Girl in the World* replaced it a fortnight later.",
+      "wiki": "Everything Changes (Take That song)",
+      "youtube": "Take That Everything Changes video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-04-12-bob-cryer-killed",
+      "date": "1994-04-12",
+      "topic": "deaths",
+      "text": "12 April saw **Bob Cryer**, Labour MP for Bradford South, killed aged 59 when his car overturned on the **M1** near Watford.",
+      "wiki": "Bob Cryer",
+      "youtube": "Bob Cryer MP",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-04-17-spring-stampede",
+      "date": "1994-04-17",
+      "topic": "wrestling",
+      "text": "17 April saw **Ric Flair** and **Ricky Steamboat** fight to a double pin for the WCW World Heavyweight Championship at *Spring Stampede* in Chicago.",
+      "wiki": "Spring Stampede (1994)",
+      "youtube": "Spring Stampede 1994 Flair vs Steamboat",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-04-20-unemployment-falls",
+      "date": "1994-04-20",
+      "topic": "business",
+      "text": "20 April saw unemployment fall to just over **2.5 million**, its lowest level in two years. Growth in the first quarter had topped 1%, the highest for five years.",
+      "wiki": "Economy of the United Kingdom",
+      "youtube": "UK unemployment 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-04-28-rosemary-west-charged",
+      "date": "1994-04-28",
+      "topic": "politics",
+      "text": "28 April saw **Rosemary West**, 40, charged with three of the murders her husband Fred was accused of. A day later a poll put Conservative support at **26%**, their worst showing in a major poll since taking power 15 years earlier.",
+      "wiki": "Rose West",
+      "youtube": "Rose West charged 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940410/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Everything Changes",
+          "by": "Take That"
+        },
+        {
+          "pos": 2,
+          "title": "The Most Beautiful Girl in the World",
+          "by": "Prince"
+        },
+        {
+          "pos": 3,
+          "title": "Streets of Philadelphia",
+          "by": "Bruce Springsteen"
+        },
+        {
+          "pos": 4,
+          "title": "Doop",
+          "by": "Doop"
+        },
+        {
+          "pos": 5,
+          "title": "The Sign",
+          "by": "Ace of Base"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (April)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Doom",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (April, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ridge Racer",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Super Street Fighter II Turbo",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Beethoven's 2nd",
+          "by": "week ending 7 Apr"
+        },
+        {
+          "pos": 1,
+          "title": "Schindler's List",
+          "by": "weeks ending 14, 21 and 28 Apr"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Doom",
+    "developer": "id Software",
+    "publisher": "id Software",
+    "platforms": [
+      "PC (DOS)"
+    ],
+    "genre": "First-person shooter",
+    "headline": "Rip and Tear",
+    "gameplay": "A lone space marine fights through **hordes of demons** and undead, starting on the moons of Mars and finishing in hell. id's new engine, led by **John Carmack**, gave it 3D environments with enemies drawn as 2D sprites.",
+    "reception": "Released as **shareware** in December 1993, it was an overnight phenomenon, turning a profit within a day. Even with only around 1% of downloaders buying the full game, by May 1994 it had sold over 65,000 copies and been shared around a million times.",
+    "impact": "By late 1995 it was estimated to be on more computers than **Windows 95**.",
+    "wiki": "Doom (1993 video game)",
+    "youtube": "Doom 1993 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+  }
+};
+window.ALL_DATA['1994-05'] = {
+  "month": "1994-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-05-01-senna-killed-imola",
+      "date": "1994-05-01",
+      "topic": "sport",
+      "text": "1 May saw **Ayrton Senna** killed when his car hit a concrete barrier while leading the *San Marino Grand Prix* at Imola. A day earlier **Roland Ratzenberger** had died in qualifying, the first fatal accidents at a Formula One race since 1982, and the weekend triggered sweeping safety reforms.",
+      "wiki": "Death of Ayrton Senna",
+      "youtube": "Ayrton Senna tribute 1994",
+      "source": "https://en.wikipedia.org/wiki/Death_of_Ayrton_Senna",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1994-05-05-local-elections",
+      "date": "1994-05-05",
+      "topic": "politics",
+      "text": "5 May saw the Conservatives lose **429 seats** and control of 18 councils in the local elections. Labour's Denis MacShane held Rotherham in a by-election the same day.",
+      "wiki": "1994 United Kingdom local elections",
+      "youtube": "1994 local elections results",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-05-06-channel-tunnel-opens",
+      "date": "1994-05-06",
+      "topic": "tech",
+      "text": "6 May saw the **Queen** and French President **François Mitterrand** officially open the **Channel Tunnel**, a 51 km rail tunnel beneath the Strait of Dover.",
+      "wiki": "Channel Tunnel",
+      "youtube": "Channel Tunnel opening 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1994-05-12-john-smith-dies",
+      "date": "1994-05-12",
+      "topic": "deaths",
+      "text": "12 May saw Labour leader **John Smith** die suddenly of a heart attack in London, aged 55. On 31 May **Tony Blair** and **Gordon Brown** dined at Granita in Islington, where they allegedly agreed who would stand to succeed him.",
+      "wiki": "John Smith (Labour Party leader)",
+      "youtube": "John Smith death 1994 news",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1994-05-14-man-utd-double",
+      "date": "1994-05-14",
+      "topic": "sport",
+      "text": "14 May saw **Manchester United** beat Chelsea 4–0 in the *FA Cup Final* at Wembley, with two from **Eric Cantona** and one each from Mark Hughes and Brian McClair. Already Premier League champions by eight points, United completed the **first Double** in their history.",
+      "wiki": "1994 FA Cup final",
+      "youtube": "1994 FA Cup Final highlights",
+      "source": "https://en.wikipedia.org/wiki/1994_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-05-19-four-weddings-number-one",
+      "date": "1994-05-19",
+      "topic": "film",
+      "text": "19 May saw *Four Weddings and a Funeral* take over the UK box office, with a **£1.4 million** opening weekend that was a record for a UK production. The British comedy stayed at No. 1 for nine weeks and became the year's biggest film, grossing **£27.4 million**.",
+      "wiki": "Four Weddings and a Funeral",
+      "youtube": "Four Weddings and a Funeral trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-05-21-come-on-you-reds",
+      "date": "1994-05-21",
+      "topic": "music",
+      "text": "21 May saw the **Manchester United Football Squad** reach No. 1 with *Come On You Reds* for two weeks. Waiting in the wings was **Wet Wet Wet**'s *Love Is All Around*, released on 9 May from the *Four Weddings* soundtrack.",
+      "wiki": "Come On You Reds",
+      "youtube": "Come On You Reds Manchester United 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-05-22-slamboree-sting-vader",
+      "date": "1994-05-22",
+      "topic": "wrestling",
+      "text": "22 May saw **Sting** beat **Vader** for the vacant WCW International World Heavyweight Championship at *Slamboree* in Philadelphia. The title was vacant after **Rick Rude** suffered a career-ending back injury against Sting in Japan on 1 May.",
+      "wiki": "Slamboree (1994)",
+      "youtube": "Slamboree 1994 Sting vs Vader",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-05-25-camelot-lottery",
+      "date": "1994-05-25",
+      "topic": "business",
+      "text": "25 May saw the **Camelot Group** consortium win the contract to run the UK's first **National Lottery**.",
+      "wiki": "Camelot Group",
+      "youtube": "Camelot wins National Lottery 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940515/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Come On You Reds",
+          "by": "Manchester United Football Squad"
+        },
+        {
+          "pos": 2,
+          "title": "Inside",
+          "by": "Stiltskin"
+        },
+        {
+          "pos": 3,
+          "title": "Around the World",
+          "by": "East 17"
+        },
+        {
+          "pos": 4,
+          "title": "Love Is All Around",
+          "by": "Wet Wet Wet"
+        },
+        {
+          "pos": 5,
+          "title": "Sweets for My Sweet",
+          "by": "C.J. Lewis"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (May)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "World Cup Striker",
+          "by": "SNES"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (May, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Super Street Fighter II Turbo",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ace Ventura: Pet Detective",
+          "by": "weeks ending 5 and 12 May"
+        },
+        {
+          "pos": 1,
+          "title": "Four Weddings and a Funeral",
+          "by": "weeks ending 19 and 26 May"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Sonic the Hedgehog 3",
+    "developer": "Sega Technical Institute",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive"
+    ],
+    "genre": "Platformer",
+    "reviewQuote": "a serious contender for the Best Platform Game Ever award",
+    "reviewSource": "Sega Magazine",
+    "headline": "Enter the Echidna",
+    "gameplay": "**Sonic and Tails** chase the Chaos Emeralds to stop Doctor Robotnik relaunching the crashed **Death Egg** from a floating island. The island's guardian, **Knuckles the Echidna**, makes his debut laying traps for the pair.",
+    "reception": "Many critics called it the best Sonic game yet, and it was the top-selling Genesis game in the US in February 1994. It was built in California alongside *Sonic & Knuckles*, and **Michael Jackson** worked on parts of the soundtrack before leaving the project uncredited.",
+    "impact": "Together, *Sonic 3* and *Sonic & Knuckles* sold **4 million** cartridges worldwide.",
+    "wiki": "Sonic the Hedgehog 3",
+    "youtube": "Sonic the Hedgehog 3 Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3"
+  }
+};
+window.ALL_DATA['1994-06'] = {
+  "month": "1994-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-06-02-chinook-mull-of-kintyre",
+      "date": "1994-06-02",
+      "topic": "politics",
+      "text": "2 June saw an **RAF Chinook** helicopter crash on the **Mull of Kintyre**, killing everyone on board, including more than twenty leading intelligence experts.",
+      "wiki": "1994 Scotland RAF Chinook crash",
+      "youtube": "Mull of Kintyre Chinook crash 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-06-04-love-is-all-around-number-one",
+      "date": "1994-06-04",
+      "topic": "music",
+      "text": "4 June saw **Wet Wet Wet** reach No. 1 with *Love Is All Around*, their cover of the 1967 song, as featured in *Four Weddings and a Funeral*. It would stay there for **15 consecutive weeks**, the longest run ever by a British act.",
+      "wiki": "Love Is All Around",
+      "youtube": "Wet Wet Wet Love Is All Around video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-06-07-dennis-potter-dies",
+      "date": "1994-06-07",
+      "topic": "deaths",
+      "text": "7 June saw television playwright **Dennis Potter** die of cancer aged 59 in Ross-on-Wye, a week after his wife Margaret died of the same illness.",
+      "wiki": "Dennis Potter",
+      "youtube": "Dennis Potter interview 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-06-13-european-elections",
+      "date": "1994-06-13",
+      "topic": "politics",
+      "text": "13 June saw the Conservatives suffer their worst election result of the century, winning just **18 of 87** British seats in the European Parliament. Labour, still without a leader, took **62**. Four days earlier the Liberal Democrats had won the **Eastleigh** by-election caused by Stephen Milligan's death.",
+      "wiki": "1994 European Parliament election in the United Kingdom",
+      "youtube": "1994 European elections UK results",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-06-15-signal-workers-strike",
+      "date": "1994-06-15",
+      "topic": "business",
+      "text": "15 June saw Britain's railways grind to a virtual standstill as more than **4,000 signalling staff** went on strike.",
+      "wiki": "1994 British signal workers' strike",
+      "youtube": "1994 rail signal workers strike",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-06-17-world-cup-usa-begins",
+      "date": "1994-06-17",
+      "topic": "sport",
+      "text": "17 June saw the **FIFA World Cup** kick off in the United States, a country where football had relatively little following. It went on to break attendance records with **3,587,538** spectators across nine venues.",
+      "wiki": "1994 FIFA World Cup",
+      "youtube": "USA 94 World Cup opening ceremony",
+      "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-06-23-flair-unifies-titles",
+      "date": "1994-06-23",
+      "topic": "wrestling",
+      "text": "23 June saw **Ric Flair** beat **Sting** at *Clash of the Champions XXVII* in Charleston, unifying the WCW and WCW International World Heavyweight Championships. A fortnight earlier, on 10 June, **Hulk Hogan** had made his WCW debut on *WCW Saturday Night*.",
+      "wiki": "Clash of the Champions XXVII",
+      "youtube": "Clash of the Champions XXVII Flair vs Sting",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-06-29-dimbleby-charles-documentary",
+      "date": "1994-06-29",
+      "topic": "politics",
+      "text": "29 June saw ITV broadcast **Jonathan Dimbleby**'s 150-minute film *Charles: The Private Man, the Public Role*, in which the **Prince of Wales** admitted infidelity once his marriage had irretrievably broken down. Some 13 million watched, and that evening Diana wore what became known as the **revenge dress**.",
+      "wiki": "Charles: The Private Man, the Public Role",
+      "youtube": "Charles The Private Man The Public Role 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940612/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Love Is All Around",
+          "by": "Wet Wet Wet"
+        },
+        {
+          "pos": 2,
+          "title": "Baby I Love Your Way",
+          "by": "Big Mountain"
+        },
+        {
+          "pos": 3,
+          "title": "You Don't Love Me (No, No, No)",
+          "by": "Dawn Penn"
+        },
+        {
+          "pos": 4,
+          "title": "No Good (Start the Dance)",
+          "by": "The Prodigy"
+        },
+        {
+          "pos": 5,
+          "title": "Get-A-Way",
+          "by": "Maxx"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (June)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "World Cup USA '94",
+          "by": "Mega Drive / SNES / Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (June, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Super Street Fighter II Turbo",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Four Weddings and a Funeral",
+          "by": "weeks ending 2, 9, 16, 23 and 30 Jun"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "World Cup USA '94",
+    "developer": "Tiertex",
+    "publisher": "U.S. Gold",
+    "platforms": [
+      "Mega Drive",
+      "SNES",
+      "Master System",
+      "Game Gear",
+      "Game Boy",
+      "Amiga",
+      "PC (DOS)"
+    ],
+    "genre": "Sports (football)",
+    "reviewQuote": "completely outplayed by the likes of Sensi and FIFA",
+    "reviewSource": "Mean Machines Sega",
+    "headline": "Official, If Not Brilliant",
+    "gameplay": "The official game of the tournament, viewed from above, with the real groups, teams and fixture schedule. Halves can run from **one minute to the full 45**, and the Mega Drive version was the first console game to offer a **16:9 widescreen** mode.",
+    "reception": "*GamePro* liked the SNES version's controls and range of options but not its graphics. *Mean Machines Sega* was harsher, criticising minuscule sprites and minimal atmosphere, though it still topped the HMV chart in June.",
+    "impact": "It was the last official World Cup game before **Electronic Arts** took over the licence in 1996.",
+    "wiki": "World Cup USA '94",
+    "youtube": "World Cup USA 94 Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/World_Cup_USA_'94"
+  }
+};
+window.ALL_DATA['1994-07'] = {
+  "month": "1994-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-07-14-mi6-building-opens",
+      "date": "1994-07-14",
+      "topic": "politics",
+      "text": "14 July saw the **Queen** open the **SIS Building**, the new headquarters of MI6 on the banks of the Thames.",
+      "wiki": "SIS Building",
+      "youtube": "MI6 building Vauxhall Cross",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-07-16-wet-wet-wet-seven-weeks",
+      "date": "1994-07-16",
+      "topic": "music",
+      "text": "16 July saw **Wet Wet Wet**'s *Love Is All Around* clock up a seventh straight week at No. 1, still selling around **100,000** copies a week, with All-4-One's *I Swear* and the BC-52's *(Meet) The Flintstones* stuck behind it.",
+      "wiki": "Love Is All Around",
+      "youtube": "Wet Wet Wet Love Is All Around Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-07-17-brazil-win-world-cup",
+      "date": "1994-07-17",
+      "topic": "sport",
+      "text": "17 July saw **Brazil** win the World Cup, beating **Italy** 3–2 on penalties at the **Rose Bowl** in Pasadena after a goalless 120 minutes.",
+      "wiki": "1994 FIFA World Cup final",
+      "youtube": "1994 World Cup final penalties",
+      "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-07-17-hogan-beats-flair-bash",
+      "date": "1994-07-17",
+      "topic": "wrestling",
+      "text": "17 July saw **Hulk Hogan** beat **Ric Flair** for the WCW World Heavyweight Championship at *Bash at the Beach* in Orlando, the long-awaited dream match finally headlining a pay-per-view. Five days later a jury acquitted WWF owner **Vince McMahon** of distributing steroids to his wrestlers.",
+      "wiki": "Bash at the Beach (1994)",
+      "youtube": "Bash at the Beach 1994 Hogan vs Flair",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1994-07-21-blair-labour-leader",
+      "date": "1994-07-21",
+      "topic": "politics",
+      "text": "21 July saw **Tony Blair** elected leader of the Labour Party, beating **John Prescott** and **Margaret Beckett**, two months after John Smith's death.",
+      "wiki": "1994 Labour Party leadership election",
+      "youtube": "Tony Blair elected Labour leader 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1994-07-26-israeli-embassy-bombing",
+      "date": "1994-07-26",
+      "topic": "politics",
+      "text": "26 July saw the **Embassy of Israel** in London damaged in a bombing.",
+      "wiki": "1994 London Israeli Embassy bombing",
+      "youtube": "Israeli embassy London bomb 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-07-28-flintstones-box-office",
+      "date": "1994-07-28",
+      "topic": "film",
+      "text": "28 July saw *The Flintstones* storm the UK box office with **£5,699,403** in its first week, the biggest weekly figure of the year so far, ending the nine-week reign of *Four Weddings and a Funeral*.",
+      "wiki": "The Flintstones (film)",
+      "youtube": "The Flintstones 1994 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940717/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Love Is All Around",
+          "by": "Wet Wet Wet"
+        },
+        {
+          "pos": 2,
+          "title": "I Swear",
+          "by": "All-4-One"
+        },
+        {
+          "pos": 3,
+          "title": "(Meet) The Flintstones",
+          "by": "The BC-52's"
+        },
+        {
+          "pos": 4,
+          "title": "Swamp Thing",
+          "by": "The Grid"
+        },
+        {
+          "pos": 5,
+          "title": "Shine",
+          "by": "Aswad"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (July)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars: TIE Fighter",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (July, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Four Weddings and a Funeral",
+          "by": "weeks ending 7 and 14 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "Maverick",
+          "by": "week ending 21 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "The Flintstones",
+          "by": "week ending 28 Jul"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Wars: TIE Fighter",
+    "developer": "Totally Games",
+    "publisher": "Virgin Interactive",
+    "platforms": [
+      "PC (DOS)",
+      "Mac"
+    ],
+    "genre": "Space combat",
+    "reviewQuote": "very highest recommendation",
+    "reviewSource": "Gamebytes Magazine",
+    "headline": "For the Empire",
+    "gameplay": "The follow-up to *X-Wing* puts the player in the cockpit of an **Imperial starfighter pilot** between *The Empire Strikes Back* and *Return of the Jedi*. As well as Rebels, players take on pirates, civil war combatants and traitors inside the Empire, with **Gouraud shading** added to the X-Wing engine.",
+    "reception": "*Gamebytes Magazine* called the graphics astonishing and praised the improved AI, its one complaint being the ending. *Edge* liked the upgrades but found the missions repetitive and missed fighting for the underdog Rebellion.",
+    "impact": "Some critics rank it among the **greatest video games of all time**.",
+    "wiki": "Star Wars: TIE Fighter",
+    "youtube": "Star Wars TIE Fighter 1994 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+  }
+};
+window.ALL_DATA['1994-08'] = {
+  "month": "1994-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-08-01-norwich-library-fire",
+      "date": "1994-08-01",
+      "topic": "politics",
+      "text": "1 August saw fire destroy **Norwich Central Library**, taking with it most of its historical records.",
+      "wiki": "Norwich Central Library",
+      "youtube": "Norwich library fire 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-08-18-blair-mori-lead",
+      "date": "1994-08-18",
+      "topic": "politics",
+      "text": "18 August saw the first MORI poll since **Tony Blair** became leader put Labour on **56%**, a 33-point lead over the Conservatives, who were now only five points ahead of the Liberal Democrats.",
+      "wiki": "Tony Blair",
+      "youtube": "Tony Blair 1994 Labour leader",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-08-20-huddersfield-new-stadium",
+      "date": "1994-08-20",
+      "topic": "sport",
+      "text": "20 August saw **Huddersfield Town** move into their new all-seater **Alfred McAlpine Stadium**, with an initial capacity of 16,000 due to rise to 20,000 once a third stand was finished.",
+      "wiki": "Kirklees Stadium",
+      "youtube": "Huddersfield McAlpine Stadium 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-08-25-the-mask-box-office",
+      "date": "1994-08-25",
+      "topic": "film",
+      "text": "25 August saw *The Mask* knock *True Lies* off the top of the UK box office with **£3,894,225**. It held No. 1 for four weeks.",
+      "wiki": "The Mask (1994 film)",
+      "youtube": "The Mask 1994 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-08-26-sunday-trading",
+      "date": "1994-08-26",
+      "topic": "business",
+      "text": "26 August saw the **Sunday Trading Act** come fully into force, letting shops open on Sundays, though larger stores were limited to six hours between 10am and 6pm.",
+      "wiki": "Sunday Trading Act 1994",
+      "youtube": "Sunday trading begins 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-08-27-ecw-breaks-from-nwa",
+      "date": "1994-08-27",
+      "topic": "wrestling",
+      "text": "27 August saw **Shane Douglas** win the NWA World Heavyweight Championship in Philadelphia, then throw the belt down and proclaim the ECW title a world championship instead. The next day Eastern Championship Wrestling left the NWA and relaunched as **Extreme Championship Wrestling**.",
+      "wiki": "Extreme Championship Wrestling",
+      "youtube": "Shane Douglas throws down NWA title 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-08-29-summerslam-undertakers",
+      "date": "1994-08-29",
+      "topic": "wrestling",
+      "text": "29 August saw *SummerSlam* in Chicago headlined, improbably, by **The Undertaker** against **The Undertaker**.",
+      "wiki": "SummerSlam (1994)",
+      "youtube": "SummerSlam 1994 Undertaker vs Undertaker",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-08-31-ira-ceasefire",
+      "date": "1994-08-31",
+      "topic": "politics",
+      "text": "31 August saw the **Provisional IRA** declare a ceasefire, a major step in the Northern Ireland peace process.",
+      "wiki": "1994 IRA ceasefire",
+      "youtube": "IRA ceasefire announcement 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940814/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Love Is All Around",
+          "by": "Wet Wet Wet"
+        },
+        {
+          "pos": 2,
+          "title": "Crazy for You",
+          "by": "Let Loose"
+        },
+        {
+          "pos": 3,
+          "title": "I Swear",
+          "by": "All-4-One"
+        },
+        {
+          "pos": 4,
+          "title": "Searching",
+          "by": "China Black"
+        },
+        {
+          "pos": 5,
+          "title": "Compliments on Your Kiss",
+          "by": "Red Dragon with Brian & Tony Gold"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (August)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Super Street Fighter II",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (August, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Flintstones",
+          "by": "weeks ending 4 and 11 Aug"
+        },
+        {
+          "pos": 1,
+          "title": "True Lies",
+          "by": "week ending 18 Aug"
+        },
+        {
+          "pos": 1,
+          "title": "The Mask",
+          "by": "week ending 25 Aug"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Super Street Fighter II",
+    "developer": "Capcom",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive",
+      "SNES"
+    ],
+    "genre": "Fighting",
+    "reviewSource": "Game Machine",
+    "headline": "The New Challengers",
+    "gameplay": "The fourth version of *Street Fighter II* rebalances the roster and adds four new fighters: **Fei Long, Cammy, T. Hawk and Dee Jay**. It was the first game on Capcom's **CP System II** arcade board, with better graphics and sound than before.",
+    "reception": "*Game Machine* listed it as Japan's most popular table arcade game of October 1993. The Super Famicom version was Japan's third best-selling game of 1994, with 941,000 sales that year.",
+    "impact": "It was followed later in 1994 by *Super Street Fighter II Turbo*.",
+    "wiki": "Super Street Fighter II",
+    "youtube": "Super Street Fighter II Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II"
+  }
+};
+window.ALL_DATA['1994-09'] = {
+  "month": "1994-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-09-02-roy-castle-dies",
+      "date": "1994-09-02",
+      "topic": "deaths",
+      "text": "2 September saw entertainer **Roy Castle** die from lung cancer aged 62. He was best known to British viewers as the long-running presenter of the BBC's *Record Breakers*.",
+      "wiki": "Roy Castle",
+      "youtube": "Roy Castle Record Breakers",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-09-02-whitby-goth-weekend",
+      "date": "1994-09-02",
+      "topic": "music",
+      "text": "2 September saw the first **Whitby Goth Weekend** in North Yorkshire, featuring **Inkubus Sukkubus**, 13 Candles, Nightmoves and All Living Fear.",
+      "wiki": "Whitby Goth Weekend",
+      "youtube": "Whitby Goth Weekend history",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-09-17-whigfield-saturday-night",
+      "date": "1994-09-17",
+      "topic": "music",
+      "text": "17 September saw **Whigfield** finally end Wet Wet Wet's 15-week run, entering at No. 1 with *Saturday Night*. It sold **220,000** copies in its second week and held the top spot for four weeks.",
+      "wiki": "Saturday Night (Whigfield song)",
+      "youtube": "Whigfield Saturday Night video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-09-18-fall-brawl-austin-duggan",
+      "date": "1994-09-18",
+      "topic": "wrestling",
+      "text": "18 September saw an injured **Ricky Steamboat** forfeit the WCW United States title to **Steve Austin** at *Fall Brawl* in Roanoke, only for Austin to lose it to **Hacksaw Jim Duggan** in 35 seconds. The main event was a *WarGames* match won by the Rhodes family and the Nasty Boys.",
+      "wiki": "Fall Brawl (1994)",
+      "youtube": "Fall Brawl 1994 Steve Austin Jim Duggan",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-09-22-clear-and-present-danger",
+      "date": "1994-09-22",
+      "topic": "film",
+      "text": "22 September saw *Clear and Present Danger* end *The Mask*'s run at the top of the UK box office with **£1,908,206**.",
+      "wiki": "Clear and Present Danger (film)",
+      "youtube": "Clear and Present Danger trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-09-30-aldwych-station-closes",
+      "date": "1994-09-30",
+      "topic": "tech",
+      "text": "30 September saw **Aldwych**, North Weald and Ongar stations on the London Underground close permanently after their last trains ran.",
+      "wiki": "Aldwych tube station",
+      "youtube": "Aldwych station closure 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940918/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Saturday Night",
+          "by": "Whigfield"
+        },
+        {
+          "pos": 2,
+          "title": "The Rhythm of the Night",
+          "by": "Corona"
+        },
+        {
+          "pos": 3,
+          "title": "Endless Love",
+          "by": "Luther Vandross & Mariah Carey"
+        },
+        {
+          "pos": 4,
+          "title": "Love Is All Around",
+          "by": "Wet Wet Wet"
+        },
+        {
+          "pos": 5,
+          "title": "Always",
+          "by": "Bon Jovi"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (September)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mortal Kombat II",
+          "by": "SNES / Mega Drive / Master System / Game Gear / Game Boy"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (September, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Mask",
+          "by": "weeks ending 1, 8 and 15 Sep"
+        },
+        {
+          "pos": 1,
+          "title": "Clear and Present Danger",
+          "by": "weeks ending 22 and 29 Sep"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mortal Kombat II",
+    "developer": "Midway / Probe / Sculptured Software",
+    "publisher": "Acclaim",
+    "platforms": [
+      "SNES",
+      "Mega Drive",
+      "Master System",
+      "Game Gear",
+      "Game Boy"
+    ],
+    "genre": "Fighting",
+    "reviewSource": "AMOA",
+    "headline": "Babality",
+    "gameplay": "The sequel takes the tournament to the realm of **Outworld** and adds Kitana, Mileena, Kung Lao, hidden fighter Noob Saibot and the villain **Shao Kahn**. Alongside several Fatalities per character came new finishers, including the **Babality** and the Friendship.",
+    "reception": "It was a cultural phenomenon and America's highest-grossing arcade game of 1994, according to the AMOA. The arcade version sold 27,000 units at a time when 5,000 was considered strong.",
+    "impact": "Acclaim's home ports, by Probe and Sculptured Software, topped the UK HMV chart in September 1994.",
+    "wiki": "Mortal Kombat II",
+    "youtube": "Mortal Kombat II SNES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Mortal_Kombat_II"
+  }
+};
+window.ALL_DATA['1994-10'] = {
+  "month": "1994-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-10-06-speed-box-office",
+      "date": "1994-10-06",
+      "topic": "film",
+      "text": "6 October saw *Speed* race to No. 1 at the UK box office with **£3,439,858**. *Forrest Gump* replaced it a week later.",
+      "wiki": "Speed (1994 film)",
+      "youtube": "Speed 1994 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-10-15-take-that-sure",
+      "date": "1994-10-15",
+      "topic": "music",
+      "text": "15 October saw **Take That** score another No. 1 with *Sure*, ending Whigfield's run. Two weeks later **Pato Banton**'s *Baby Come Back* took over for four weeks.",
+      "wiki": "Sure (Take That song)",
+      "youtube": "Take That Sure video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-10-20-cash-for-questions",
+      "date": "1994-10-20",
+      "topic": "politics",
+      "text": "20 October saw *The Guardian* report that two Conservative MPs, **Neil Hamilton** and **Tim Smith**, took money from Harrods owner **Mohamed Al-Fayed** to ask questions in the Commons, the start of the **cash-for-questions** affair.",
+      "wiki": "Cash-for-questions affair",
+      "youtube": "cash for questions 1994 news",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-10-20-lion-king-record",
+      "date": "1994-10-20",
+      "topic": "film",
+      "text": "20 October saw *The Lion King* reach No. 1 in its second week with a record opening weekend for an animated film of **£2.5 million**. Its second week at the top took **£6,482,582**, the biggest week of 1994.",
+      "wiki": "The Lion King",
+      "youtube": "The Lion King 1994 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-10-23-halloween-havoc-cage",
+      "date": "1994-10-23",
+      "topic": "wrestling",
+      "text": "23 October saw **Hulk Hogan** beat **Ric Flair** in a steel cage retirement match at *Halloween Havoc* in Detroit, with **Mr. T** as special guest referee. On 31 October **Randy Savage** made his last appearance on WWF television.",
+      "wiki": "Halloween Havoc (1994)",
+      "youtube": "Halloween Havoc 1994 Hogan vs Flair cage",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-10-30-daewoo-uk-launch",
+      "date": "1994-10-30",
+      "topic": "business",
+      "text": "30 October saw Korean giant **Daewoo** announce it would sell cars in Britain from the following year, dealing directly with customers instead of through traditional dealers.",
+      "wiki": "Daewoo Motors",
+      "youtube": "Daewoo UK launch 1995",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-10-31-princess-alice-righteous",
+      "date": "1994-10-31",
+      "topic": "politics",
+      "text": "31 October saw the **Duke of Edinburgh** attend a ceremony in Israel honouring his late mother, **Princess Alice of Battenberg**, as *Righteous Among the Nations* for sheltering Jewish families from the Nazis in wartime Athens.",
+      "wiki": "Princess Alice of Battenberg",
+      "youtube": "Princess Alice Righteous Among the Nations",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19941016/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sure",
+          "by": "Take That"
+        },
+        {
+          "pos": 2,
+          "title": "Baby Come Back",
+          "by": "Pato Banton"
+        },
+        {
+          "pos": 3,
+          "title": "Saturday Night",
+          "by": "Whigfield"
+        },
+        {
+          "pos": 4,
+          "title": "Always",
+          "by": "Bon Jovi"
+        },
+        {
+          "pos": 5,
+          "title": "Hey Now (Girls Just Want to Have Fun)",
+          "by": "Cyndi Lauper"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (October)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Doom II",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (October, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Gunbird",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Speed",
+          "by": "week ending 6 Oct"
+        },
+        {
+          "pos": 1,
+          "title": "Forrest Gump",
+          "by": "week ending 13 Oct"
+        },
+        {
+          "pos": 1,
+          "title": "The Lion King",
+          "by": "weeks ending 20 and 27 Oct"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Doom II: Hell on Earth",
+    "developer": "id Software",
+    "publisher": "Virgin Interactive",
+    "platforms": [
+      "PC (DOS)"
+    ],
+    "genre": "First-person shooter",
+    "reviewSource": "Dragon",
+    "headline": "Hell Comes Home",
+    "gameplay": "The sequel brings **larger levels**, new enemies, a new power-up and the much-loved **Super Shotgun**. Unlike the original's shareware launch, it was the first Doom game sold first in shops.",
+    "reception": "Reviewers said it refined everything that made *Doom* good. *Dragon*'s David Cook said fans wanting more carnage would get their money's worth, and designer **Chris Crawford** used its level *Barrels O' Fun* as an example of sophisticated game design.",
+    "impact": "It sold more than **1.8 million** copies and earned over $74 million in the US.",
+    "wiki": "Doom II",
+    "youtube": "Doom II gameplay",
+    "source": "https://en.wikipedia.org/wiki/Doom_II"
+  }
+};
+window.ALL_DATA['1994-11'] = {
+  "month": "1994-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-11-03-criminal-justice-act",
+      "date": "1994-11-03",
+      "topic": "politics",
+      "text": "3 November saw the **Criminal Justice and Public Order Act** become law. It allowed inferences from an accused's silence, widened police stop-and-search powers, criminalised some collective trespass, and lowered the age of consent for gay men from **21 to 18**.",
+      "wiki": "Criminal Justice and Public Order Act 1994",
+      "youtube": "Criminal Justice Act 1994 protests",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-11-10-vicar-of-dibley-frankenstein",
+      "date": "1994-11-10",
+      "topic": "film",
+      "text": "10 November saw BBC One air the first episode of *The Vicar of Dibley*, Richard Curtis's sitcom starring **Dawn French**. In cinemas the same week, *Mary Shelley's Frankenstein* ended *The Lion King*'s run at No. 1 with **£2,003,901**.",
+      "wiki": "The Vicar of Dibley",
+      "youtube": "The Vicar of Dibley first episode 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-11-13-schumacher-hill-adelaide",
+      "date": "1994-11-13",
+      "topic": "sport",
+      "text": "13 November saw the Formula One title decided by a collision in Adelaide, as contenders **Damon Hill** and **Michael Schumacher** tangled and both retired, handing Schumacher the championship. **Nigel Mansell** won the race, the last driver over 40 to win a Grand Prix until 2026.",
+      "wiki": "1994 Australian Grand Prix",
+      "youtube": "1994 Australian Grand Prix Hill Schumacher crash",
+      "source": "https://en.wikipedia.org/wiki/1994_Australian_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-11-14-eurostar-begins",
+      "date": "1994-11-14",
+      "topic": "tech",
+      "text": "14 November saw **Eurostar** services begin from London to Paris and Brussels through the Channel Tunnel. A day later *The Daily Telegraph* launched the **Electronic Telegraph**, the first online edition of a British national paper, with around 600,000 people in Britain online at home.",
+      "wiki": "Eurostar",
+      "youtube": "Eurostar first service 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-11-19-first-lottery-draw",
+      "date": "1994-11-19",
+      "topic": "business",
+      "text": "19 November saw the first **National Lottery** draw. Three days earlier unemployment had dropped below **2.5 million** for the first time since the end of 1991.",
+      "wiki": "National Lottery (United Kingdom)",
+      "youtube": "first National Lottery draw 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-11-23-survivor-series-casket",
+      "date": "1994-11-23",
+      "topic": "wrestling",
+      "text": "23 November saw **The Undertaker** beat **Yokozuna** in a casket match at *Survivor Series* in San Antonio, with action star **Chuck Norris** as special guest referee.",
+      "wiki": "Survivor Series (1994)",
+      "youtube": "Survivor Series 1994 Undertaker Yokozuna Chuck Norris",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-11-26-baby-d-fantasy",
+      "date": "1994-11-26",
+      "topic": "music",
+      "text": "26 November saw **Baby D** reach No. 1 with *Let Me Be Your Fantasy*, ending **Pato Banton**'s four-week reign with *Baby Come Back*.",
+      "wiki": "Let Me Be Your Fantasy",
+      "youtube": "Baby D Let Me Be Your Fantasy video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19941113/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Baby Come Back",
+          "by": "Pato Banton"
+        },
+        {
+          "pos": 2,
+          "title": "Another Night",
+          "by": "(MC Sar &) The Real McCoy"
+        },
+        {
+          "pos": 3,
+          "title": "Let Me Be Your Fantasy",
+          "by": "Baby D"
+        },
+        {
+          "pos": 4,
+          "title": "Always",
+          "by": "Bon Jovi"
+        },
+        {
+          "pos": 5,
+          "title": "All I Wanna Do",
+          "by": "Sheryl Crow"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (November)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Lion King",
+          "by": "weeks ending 3 and 24 Nov"
+        },
+        {
+          "pos": 1,
+          "title": "Mary Shelley's Frankenstein",
+          "by": "weeks ending 10 and 17 Nov"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "FIFA Soccer 95",
+    "developer": "EA Sports",
+    "publisher": "EA Sports",
+    "platforms": [
+      "Mega Drive"
+    ],
+    "genre": "Sports (football)",
+    "reviewQuote": "the best soccer game yet",
+    "reviewSource": "GamePro",
+    "headline": "Club Class",
+    "gameplay": "The second FIFA game keeps the **isometric view** and four-player support, and adds **club sides** for the first time, from the Premier League, Ligue 1, the Bundesliga, Serie A, the Eredivisie and La Liga.",
+    "reception": "*Mean Machines Sega* said it fixed the first game's weak passing, set pieces and goalkeeping, calling it an excellent update and the best football game available. *GamePro* agreed, praising the removal of one-touch passing.",
+    "impact": "It topped the UK HMV all-formats chart in November 1994.",
+    "wiki": "FIFA Soccer 95",
+    "youtube": "FIFA Soccer 95 Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Soccer_95"
+  }
+};
+window.ALL_DATA['1994-12'] = {
+  "month": "1994-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-12-03-savage-wcw-debut",
+      "date": "1994-12-03",
+      "topic": "wrestling",
+      "text": "3 December saw **Randy Savage** make his WCW television debut on a live *WCW Saturday Night*, weeks after his WWF contract ended. On 27 December **Hulk Hogan** retained the WCW title against The Butcher at *Starrcade* in Nashville.",
+      "wiki": "Randy Savage",
+      "youtube": "Randy Savage WCW debut 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-12-08-miracle-on-34th-street",
+      "date": "1994-12-08",
+      "topic": "film",
+      "text": "8 December saw *Miracle on 34th Street* take the UK box office top spot, where it stayed for the rest of the year.",
+      "wiki": "Miracle on 34th Street (1994 film)",
+      "youtube": "Miracle on 34th Street 1994 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-12-09-sinn-fein-talks",
+      "date": "1994-12-09",
+      "topic": "politics",
+      "text": "9 December saw the **British government** meet **Sinn Féin** for the first time in more than 70 years, following the IRA ceasefire in August.",
+      "wiki": "Northern Ireland peace process",
+      "youtube": "British government Sinn Fein talks December 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-12-10-east-17-stay-another-day",
+      "date": "1994-12-10",
+      "topic": "music",
+      "text": "10 December saw **East 17** reach No. 1 with *Stay Another Day*, holding off **Mariah Carey**'s *All I Want for Christmas Is You* to claim the **Christmas No. 1**. Its fourth week sold **204,000** copies.",
+      "wiki": "Stay Another Day",
+      "youtube": "East 17 Stay Another Day video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-12-14-hindley-whole-life",
+      "date": "1994-12-14",
+      "topic": "politics",
+      "text": "14 December saw **Myra Hindley**, jailed since 1966, told by the Home Office that she would never be released. She was among about 15 life prisoners given a **whole life tariff**, a list that also included Ian Brady.",
+      "wiki": "Myra Hindley",
+      "youtube": "Myra Hindley whole life tariff 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-12-15-dudley-west-by-election",
+      "date": "1994-12-15",
+      "topic": "politics",
+      "text": "15 December saw Labour's **Ian Pearson** win the **Dudley West** by-election with nearly 70% of the vote, cutting the government's majority to 13. A MORI poll the same day put Labour on an unprecedented **61%**.",
+      "wiki": "1994 Dudley West by-election",
+      "youtube": "Dudley West by-election 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-12-21-air-algerie-coventry-crash",
+      "date": "1994-12-21",
+      "topic": "politics",
+      "text": "21 December saw an **Air Algérie** cargo flight crash near Binley, Coventry, killing all five people on board.",
+      "wiki": "Air Algérie Flight 702P",
+      "youtube": "Air Algerie Coventry crash 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19941211/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Stay Another Day",
+          "by": "East 17"
+        },
+        {
+          "pos": 2,
+          "title": "All I Want for Christmas Is You",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 3,
+          "title": "Power Rangers",
+          "by": "Mighty Morph'n Power Rangers"
+        },
+        {
+          "pos": 4,
+          "title": "Love Me for a Reason",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 5,
+          "title": "Crocodile Shoes",
+          "by": "Jimmy Nail"
+        }
+      ]
+    },
+    {
+      "section": "UK No. 1 Game, HMV All-Formats (December)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Highlander III: The Sorcerer",
+          "by": "week ending 1 Dec"
+        },
+        {
+          "pos": 1,
+          "title": "Miracle on 34th Street",
+          "by": "weeks ending 8, 15, 22 and 29 Dec"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Donkey Kong Country",
+    "developer": "Rare",
+    "publisher": "Nintendo",
+    "platforms": [
+      "SNES"
+    ],
+    "genre": "Platformer",
+    "reviewQuote": "one of the few games that is actually as good as the hype",
+    "reviewSource": "Electronic Gaming Monthly",
+    "headline": "Monkey Business",
+    "gameplay": "**Donkey Kong** and nephew **Diddy Kong** cross 40 side-scrolling levels to win back their banana hoard from **King K. Rool** and the Kremlings, riding minecarts and animals and hunting secret bonus stages.",
+    "reception": "It was hailed as a paradigm shift for 16-bit games, with perfect scores from several outlets and *Total!* naming it the best game of 1994. Its pre-rendered visuals, made on **Silicon Graphics** workstations, were seen as a major technical achievement.",
+    "impact": "British studio **Rare**, founded by Tim and Chris Stamper, built it in 18 months with 12 developers after Nintendo asked for an answer to Sega's *Aladdin*.",
+    "wiki": "Donkey Kong Country",
+    "youtube": "Donkey Kong Country SNES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Donkey_Kong_Country"
+  }
+};
+window.ALL_DATA['1995-01'] = {
+  "month": "1995-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-01-01-fred-west-found-dead",
+      "date": "1995-01-01",
+      "topic": "deaths",
+      "text": "1 January saw **Fred West**, the 53-year-old Gloucester builder charged with twelve murders, found hanged in his cell at Winson Green Prison in Birmingham. He had been due to stand trial this year alongside his wife **Rosemary**, who faces ten murder charges of her own.",
+      "wiki": "Fred West",
+      "youtube": "Fred West found dead 1995 news",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-01-10-andy-cole-record-fee",
+      "date": "1995-01-10",
+      "topic": "sport",
+      "text": "10 January saw **Manchester United** break the British transfer record, signing striker **Andy Cole** from Newcastle United in a deal valued at **£7 million**. It would not stay a record for long: two more were set before the summer was out.",
+      "wiki": "Andy Cole",
+      "youtube": "Andy Cole signs for Manchester United 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-01-15-cotton-eye-joe-number-one",
+      "date": "1995-01-15",
+      "topic": "music",
+      "text": "15 January saw Swedish hoedown-techno outfit **Rednex** at No. 1 with *Cotton Eye Joe*, a three-week run. Just behind sat **Celine Dion**'s *Think Twice*, which had been climbing since its October release and was about to take over.",
+      "wiki": "Cotton-Eyed Joe",
+      "youtube": "Rednex Cotton Eye Joe video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950115/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-01-15-stargate-interview-vampire",
+      "date": "1995-01-15",
+      "topic": "film",
+      "text": "15 January saw *Stargate* reach the top of the UK box office in its second week, taking **£2,143,495**. A week later it was knocked off by *Interview with the Vampire*, which opened with **£2,346,451** and held on for three weekends, ending the year as the sixth-biggest film in Britain.",
+      "wiki": "Interview with the Vampire (film)",
+      "youtube": "Interview with the Vampire 1994 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-01-22-royal-rumble-1995",
+      "date": "1995-01-22",
+      "topic": "wrestling",
+      "text": "22 January saw **Shawn Michaels** win the *Royal Rumble* in Tampa, Florida, last eliminating **The British Bulldog** in the 30-man match. The prize was a WWF Championship match at *WrestleMania XI*.",
+      "wiki": "Royal Rumble (1995)",
+      "youtube": "Royal Rumble 1995 Shawn Michaels British Bulldog",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-01-25-cantona-assaults-fan",
+      "date": "1995-01-25",
+      "topic": "sport",
+      "text": "25 January saw **Eric Cantona** assault a spectator after being sent off for Manchester United against **Crystal Palace**. Two days later United fined him **£20,000** and dropped him from the first team for the rest of the season, with a police investigation still pending.",
+      "wiki": "Eric Cantona",
+      "youtube": "Eric Cantona Crystal Palace 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950115/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Cotton-Eyed Joe",
+          "by": "Rednex"
+        },
+        {
+          "pos": 2,
+          "title": "Think Twice",
+          "by": "Celine Dion"
+        },
+        {
+          "pos": 3,
+          "title": "Set You Free",
+          "by": "N-Trance"
+        },
+        {
+          "pos": 4,
+          "title": "Here Comes the Hotstepper",
+          "by": "Ini Kamoze"
+        },
+        {
+          "pos": 5,
+          "title": "Love Me for a Reason",
+          "by": "Boyzone"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (January, CVG / HMV)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/8/84/CVG_UK_158.pdf#page=115",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Donkey Kong Country",
+          "by": "SNES"
+        },
+        {
+          "pos": 3,
+          "title": "PGA Tour Golf 3",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Secret of Mana",
+          "by": "SNES"
+        },
+        {
+          "pos": 5,
+          "title": "Micro Machines 2",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Timecop",
+          "by": "weekend ending 8 Jan"
+        },
+        {
+          "pos": 1,
+          "title": "Stargate",
+          "by": "weekend ending 15 Jan"
+        },
+        {
+          "pos": 1,
+          "title": "Interview with the Vampire",
+          "by": "weekends ending 22 and 29 Jan"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Puzzle Bobble (Bust-a-Move)",
+    "developer": "Taito",
+    "publisher": "Taito",
+    "platforms": [
+      "Arcade",
+      "Neo Geo",
+      "SNES"
+    ],
+    "genre": "Puzzle",
+    "reviewQuote": "addictive as hell",
+    "reviewSource": "Next Generation",
+    "headline": "Bubble Trouble",
+    "gameplay": "A spin-off of *Bubble Bobble*, it hands you a **pointer** at the foot of the screen to fire coloured bubbles up into a pre-arranged pattern. Match colours to burst them, bank shots off the side walls, and clear the arena before anything crosses the bottom line. Dither too long and it fires for you.",
+    "reception": "Japan's *Game Machine* listed the Neo Geo version as the second most popular arcade game of February 1995, and it became Japan's second highest-grossing arcade board of the year behind *Virtua Fighter 2*. *Electronic Gaming Monthly* found the SNES version incredibly addictive, though *GamePro* thought it lacked longevity.",
+    "impact": "Its cute look and simple rules spawned a long run of sequels and home ports.",
+    "wiki": "Puzzle Bobble",
+    "youtube": "Puzzle Bobble arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Puzzle_Bobble"
+  }
+};
+window.ALL_DATA['1995-02'] = {
+  "month": "1995-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-02-01-richey-edwards-disappears",
+      "date": "1995-02-01",
+      "topic": "music",
+      "text": "1 February saw **Richey Edwards**, guitarist with the **Manic Street Preachers**, disappear. He was soon listed as a missing person and was not legally presumed dead until 2008.",
+      "wiki": "Richey Edwards",
+      "youtube": "Richey Edwards disappearance 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-02-02-fred-perry-dies",
+      "date": "1995-02-02",
+      "topic": "deaths",
+      "text": "2 February saw the death of tennis legend **Fred Perry**, aged 85, in hospital in **Melbourne** following a fall.",
+      "wiki": "Fred Perry",
+      "youtube": "Fred Perry tennis",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-02-04-think-twice-number-one",
+      "date": "1995-02-04",
+      "topic": "music",
+      "text": "4 February saw **Celine Dion** finally reach No. 1 with *Think Twice*, released back in October 1994. It became the **first UK No. 1 not available on vinyl** in any form, and stayed on top for seven weeks.",
+      "wiki": "Think Twice",
+      "youtube": "Celine Dion Think Twice video",
+      "source": "https://en.wikipedia.org/wiki/1995_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-02-07-rumbelows-closes",
+      "date": "1995-02-07",
+      "topic": "business",
+      "text": "7 February saw electrical retailer **Rumbelows**, one-time sponsor of the Football League Cup, close all **311 stores** with the loss of more than 3,000 jobs.",
+      "wiki": "Rumbelows",
+      "youtube": "Rumbelows closure 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1995-02-12-star-trek-generations",
+      "date": "1995-02-12",
+      "topic": "film",
+      "text": "12 February saw *Star Trek Generations* take the UK box office with **£2,043,824**, the biggest opening weekend yet for a **Paramount** release. It held on for two weekends before *Natural Born Killers* moved in.",
+      "wiki": "Star Trek Generations",
+      "youtube": "Star Trek Generations trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-02-15-dublin-match-abandoned",
+      "date": "1995-02-15",
+      "topic": "sport",
+      "text": "15 February saw **England**'s friendly against the **Republic of Ireland** in Dublin abandoned because of the behaviour of a small number of English fans, believed to belong to far-right groups.",
+      "wiki": "Lansdowne Road football riot",
+      "youtube": "Lansdowne Road riot 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-02-19-superbrawl-v",
+      "date": "1995-02-19",
+      "topic": "wrestling",
+      "text": "19 February saw **Hulk Hogan** keep the **WCW World Heavyweight Championship** at *SuperBrawl V* in Baltimore, beating **Vader** by disqualification.",
+      "wiki": "SuperBrawl V",
+      "youtube": "SuperBrawl V Hogan vs Vader",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-02-21-george-graham-sacked",
+      "date": "1995-02-21",
+      "topic": "sport",
+      "text": "21 February saw **Arsenal** sack manager **George Graham**, winner of six major trophies since 1986, over allegations that he took illegal payments from an agent when signing two players. Three days later the FA banned **Eric Cantona** for eight months and fined him a further £10,000.",
+      "wiki": "George Graham",
+      "youtube": "George Graham sacked Arsenal 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-02-26-barings-collapse",
+      "date": "1995-02-26",
+      "topic": "business",
+      "text": "26 February saw **Barings Bank**, the UK's oldest merchant bank, collapse after **$1.4 billion** of losses run up by rogue trader **Nick Leeson**.",
+      "wiki": "Barings Bank",
+      "youtube": "Barings Bank collapse Nick Leeson 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950219/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Think Twice",
+          "by": "Celine Dion"
+        },
+        {
+          "pos": 2,
+          "title": "No More 'I Love You's'",
+          "by": "Annie Lennox"
+        },
+        {
+          "pos": 3,
+          "title": "I've Got a Little Something for You",
+          "by": "MN8"
+        },
+        {
+          "pos": 4,
+          "title": "Bedtime Story",
+          "by": "Madonna"
+        },
+        {
+          "pos": 5,
+          "title": "Set You Free",
+          "by": "N-Trance"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (February, CVG / HMV)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/7/79/CVG_UK_159.pdf#page=95",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Earthworm Jim",
+          "by": "Mega Drive / SNES"
+        },
+        {
+          "pos": 3,
+          "title": "Donkey Kong Country",
+          "by": "SNES"
+        },
+        {
+          "pos": 4,
+          "title": "Mortal Kombat II",
+          "by": "Amiga / SNES / Mega Drive / Game Boy / Game Gear"
+        },
+        {
+          "pos": 5,
+          "title": "Cannon Fodder 2",
+          "by": "Amiga"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Interview with the Vampire",
+          "by": "weekend ending 5 Feb"
+        },
+        {
+          "pos": 1,
+          "title": "Star Trek Generations",
+          "by": "weekends ending 12 and 19 Feb"
+        },
+        {
+          "pos": 1,
+          "title": "Natural Born Killers",
+          "by": "weekend ending 26 Feb"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Wars: Dark Forces",
+    "developer": "LucasArts",
+    "publisher": "LucasArts",
+    "platforms": [
+      "MS-DOS",
+      "Macintosh"
+    ],
+    "genre": "First-person shooter",
+    "reviewSource": "GameSpot",
+    "reviewQuote": "diverse and ingenious",
+    "headline": "Doom, But With Stormtroopers",
+    "gameplay": "You play **Kyle Katarn**, a mercenary working for the Rebel Alliance, who uncovers the Empire's **Dark Trooper Project** of battle droids and power-armoured stormtroopers. LucasArts' new **Jedi engine** allowed levels with multiple floors and the ability to look up and down, both rare in shooters of the day.",
+    "reception": "Critics compared it with *Doom* and generally felt it improved on it, praising the level design and puzzles, though some found it short and missed a multiplayer mode. It sold almost a million copies in the United States by 1999.",
+    "impact": "Its success launched a series that continued with the *Jedi Knight* games.",
+    "wiki": "Star Wars: Dark Forces",
+    "youtube": "Star Wars Dark Forces gameplay",
+    "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Forces"
+  }
+};
+window.ALL_DATA['1995-03'] = {
+  "month": "1995-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-03-09-queen-northern-ireland-south-africa",
+      "date": "1995-03-09",
+      "topic": "politics",
+      "text": "9 March saw **the Queen** and Prince Philip visit **Northern Ireland** for the first time since last year's IRA and loyalist ceasefires. On 20 March she arrived in **Cape Town** for the first royal visit to South Africa in nearly fifty years, following its first elections under universal suffrage.",
+      "wiki": "Elizabeth II",
+      "youtube": "Queen visit South Africa 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-03-12-disclosure-number-one",
+      "date": "1995-03-12",
+      "topic": "film",
+      "text": "12 March saw *Disclosure* top the UK box office with **£1,659,674**, the start of a four-weekend run. It held on into April.",
+      "wiki": "Disclosure (1994 film)",
+      "youtube": "Disclosure 1994 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1995-03-19-uncensored-1995",
+      "date": "1995-03-19",
+      "topic": "wrestling",
+      "text": "19 March saw **Hulk Hogan** beat **Vader** in a leather strap match at WCW's *Uncensored*, held in Tupelo, Mississippi.",
+      "wiki": "Uncensored (1995)",
+      "youtube": "WCW Uncensored 1995 Hogan Vader strap match",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-03-19-love-can-build-a-bridge",
+      "date": "1995-03-19",
+      "topic": "music",
+      "text": "19 March saw **Cher, Chrissie Hynde and Neneh Cherry**, with **Eric Clapton**, at No. 1 with *Love Can Build a Bridge*, selling 125,000 copies that week. It ended Celine Dion's seven-week run with *Think Twice*, now down at No. 3.",
+      "wiki": "Neneh Cherry",
+      "youtube": "Cher Chrissie Hynde Neneh Cherry Love Can Build a Bridge",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950319/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-03-23-cantona-sentenced",
+      "date": "1995-03-23",
+      "topic": "sport",
+      "text": "23 March saw **Eric Cantona** sentenced to **fourteen days in prison** at Croydon Crown Court for January's assault on a Crystal Palace fan. On 31 March he won his appeal and the sentence was cut to **120 hours of community service**.",
+      "wiki": "Eric Cantona",
+      "youtube": "Eric Cantona court 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-03-23-davie-cooper-dies",
+      "date": "1995-03-23",
+      "topic": "deaths",
+      "text": "23 March saw former **Scotland** winger **Davie Cooper** die aged 39 after a brain haemorrhage.",
+      "wiki": "Davie Cooper",
+      "youtube": "Davie Cooper Rangers",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950319/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Love Can Build a Bridge",
+          "by": "Cher, Chrissie Hynde & Neneh Cherry with Eric Clapton"
+        },
+        {
+          "pos": 2,
+          "title": "Don't Stop (Wiggle Wiggle)",
+          "by": "The Outhere Brothers"
+        },
+        {
+          "pos": 3,
+          "title": "Think Twice",
+          "by": "Celine Dion"
+        },
+        {
+          "pos": 4,
+          "title": "Turn On, Tune In, Cop Out",
+          "by": "Freak Power"
+        },
+        {
+          "pos": 5,
+          "title": "Don't Give Me Your Life",
+          "by": "Alex Party"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (March, CVG / HMV)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/5/53/CVG_UK_160.pdf#page=113",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sensible World of Soccer",
+          "by": "Amiga"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Donkey Kong Country",
+          "by": "SNES"
+        },
+        {
+          "pos": 4,
+          "title": "Cannon Fodder",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Earthworm Jim",
+          "by": "Mega Drive / SNES"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Natural Born Killers",
+          "by": "weekend ending 5 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Disclosure",
+          "by": "weekends ending 12, 19 and 26 Mar"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Chrono Trigger",
+    "developer": "Square",
+    "publisher": "Square",
+    "platforms": [
+      "SNES"
+    ],
+    "genre": "Role-playing",
+    "reviewSource": "Nintendo Power",
+    "headline": "The Dream Team Bends Time",
+    "gameplay": "A band of adventurers travel through time to head off a **global catastrophe**. Square's so-called **Dream Team** of Hironobu Sakaguchi, Yuji Horii and Dragon Ball artist **Akira Toriyama** shaped it, with enemies visible on the map, combo attacks between party members and **multiple endings**.",
+    "reception": "*Nintendo Power* called aspects of it revolutionary, and *Super Play* liked the visible enemies and combos, though it compared the character arcs unfavourably with *Final Fantasy VI*. It is now regarded as one of the greatest video games ever made.",
+    "impact": "It became the first instalment of the *Chrono* series.",
+    "wiki": "Chrono Trigger",
+    "youtube": "Chrono Trigger SNES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Chrono_Trigger"
+  }
+};
+window.ALL_DATA['1995-04'] = {
+  "month": "1995-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-04-01-daewoo-uk-launch",
+      "date": "1995-04-01",
+      "topic": "business",
+      "text": "1 April saw South Korean carmaker **Daewoo** start selling cars in Britain with a two-model range, the **Nexia** and **Espero**. Both were reworked versions of the previous-generation Vauxhall Astra and Cavalier.",
+      "wiki": "Daewoo Motors",
+      "youtube": "Daewoo UK launch 1995 advert",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1995-04-02-wrestlemania-xi",
+      "date": "1995-04-02",
+      "topic": "wrestling",
+      "text": "2 April saw American football star **Lawrence Taylor** beat **Bam Bam Bigelow** in the main event of *WrestleMania XI* in Hartford, Connecticut, with Pat Patterson as special guest referee.",
+      "wiki": "WrestleMania XI",
+      "youtube": "WrestleMania XI Lawrence Taylor Bam Bam Bigelow",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-04-08-back-for-good-number-one",
+      "date": "1995-04-08",
+      "topic": "music",
+      "text": "8 April saw **Take That** go straight in at No. 1 with *Back for Good*, selling **346,000 copies** in its first week. It stayed there for four weeks, keeping the Outhere Brothers' *Don't Stop (Wiggle Wiggle)* at No. 2.",
+      "wiki": "Back for Good",
+      "youtube": "Take That Back for Good video",
+      "source": "https://en.wikipedia.org/wiki/1995_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-04-09-dumb-and-dumber",
+      "date": "1995-04-09",
+      "topic": "film",
+      "text": "9 April saw *Dumb and Dumber* take the UK box office with **£1,500,892**, staying on top for three weekends. The comedy finished the year as Britain's tenth-biggest film.",
+      "wiki": "Dumb and Dumber",
+      "youtube": "Dumb and Dumber trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-04-16-phoneday",
+      "date": "1995-04-16",
+      "topic": "tech",
+      "text": "16 April saw **PhONEday**, when telephone area codes changed across the whole UK.",
+      "wiki": "PhONEday",
+      "youtube": "PhONEday 1995 advert",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950409/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Back for Good",
+          "by": "Take That"
+        },
+        {
+          "pos": 2,
+          "title": "Don't Stop (Wiggle Wiggle)",
+          "by": "The Outhere Brothers"
+        },
+        {
+          "pos": 3,
+          "title": "Two Can Play That Game",
+          "by": "Bobby Brown"
+        },
+        {
+          "pos": 4,
+          "title": "U Sure Do",
+          "by": "Strike"
+        },
+        {
+          "pos": 5,
+          "title": "Baby Baby",
+          "by": "Corona"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (April, Gallup / ELSPA via CVG)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/5/5b/CVG_UK_161.pdf#page=113",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "The Lion King",
+          "by": "Mega Drive / Game Gear / Master System / SNES"
+        },
+        {
+          "pos": 3,
+          "title": "Cannon Fodder",
+          "by": "Mega Drive / SNES"
+        },
+        {
+          "pos": 4,
+          "title": "Donkey Kong Country",
+          "by": "SNES"
+        },
+        {
+          "pos": 5,
+          "title": "Micro Machines 2",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Disclosure",
+          "by": "weekend ending 2 Apr"
+        },
+        {
+          "pos": 1,
+          "title": "Dumb and Dumber",
+          "by": "weekends ending 9, 16 and 23 Apr"
+        },
+        {
+          "pos": 1,
+          "title": "Legends of the Fall",
+          "by": "weekend ending 30 Apr"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mortal Kombat 3",
+    "developer": "Midway",
+    "publisher": "Midway",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Fighting",
+    "headline": "Run, Combo, Animality",
+    "gameplay": "The tournament is gone: **Shao Kahn** has resurrected his bride Sindel and invaded Earthrealm. The blood stays, joined by new **Animality** finishers, pre-set **combos**, a **Run** button for dashing in, and *Kombat Kodes* that unlock extras in two-player games.",
+    "reception": "RePlay named it America's most popular arcade game of May 1995. Critics missed favourites such as **Scorpion** and **Kitana**, and the newcomer Stryker took much of the blame. The SNES version later sold over a million copies and was America's best-selling home game of 1995.",
+    "impact": "Home versions followed on Mega Drive, SNES, Game Boy and PlayStation.",
+    "wiki": "Mortal Kombat 3",
+    "youtube": "Mortal Kombat 3 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Mortal_Kombat_3"
+  }
+};
+window.ALL_DATA['1995-05'] = {
+  "month": "1995-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-05-04-local-elections-1995",
+      "date": "1995-05-04",
+      "topic": "politics",
+      "text": "4 May saw the **Conservatives** left in control of just eight councils after the local elections, against **Labour**'s 155 and the Liberal Democrats' 45. They no longer ran a single council in Wales or Scotland. On 25 May the SNP's **Roseanna Cunningham** won the Perth by-election, cutting the government's majority to 11.",
+      "wiki": "1995 United Kingdom local elections",
+      "youtube": "1995 local elections results",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-05-06-oasis-some-might-say",
+      "date": "1995-05-06",
+      "topic": "music",
+      "text": "6 May saw **Oasis** score their first No. 1 single with *Some Might Say*. It lasted a week before Livin' Joy's *Dreamer* took over.",
+      "wiki": "Some Might Say",
+      "youtube": "Oasis Some Might Say video",
+      "source": "https://en.wikipedia.org/wiki/1995_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-05-08-ve-day-50",
+      "date": "1995-05-08",
+      "topic": "politics",
+      "text": "8 May saw Britain celebrate the **fiftieth anniversary of VE Day**.",
+      "wiki": "Victory in Europe Day",
+      "youtube": "VE Day 50th anniversary 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-05-14-blackburn-champions",
+      "date": "1995-05-14",
+      "topic": "sport",
+      "text": "14 May saw **Blackburn Rovers** crowned **Premier League** champions, their first top-flight title since 1914. Six days later **Everton** beat Manchester United 1–0 at Wembley to win the FA Cup.",
+      "wiki": "1994–95 FA Premier League",
+      "youtube": "Blackburn Rovers champions 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-05-14-in-your-house-1",
+      "date": "1995-05-14",
+      "topic": "wrestling",
+      "text": "14 May saw **Diesel** keep the **WWF Championship** against **Sycho Sid** by disqualification at the first *In Your House* in Syracuse, New York. A week later at WCW's *Slamboree*, **Hulk Hogan and Randy Savage** beat Ric Flair and Vader.",
+      "wiki": "In Your House 1",
+      "youtube": "WWF In Your House 1 Diesel Sid",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-05-20-robson-jerome-unchained-melody",
+      "date": "1995-05-20",
+      "topic": "music",
+      "text": "20 May saw *Soldier Soldier* actors **Robson & Jerome** at No. 1 with *Unchained Melody* / *White Cliffs of Dover*, after singing it on the ITV drama. It sold **460,000** in its second week, held the top spot for seven weeks and became the year's best-selling single.",
+      "wiki": "Unchained Melody",
+      "youtube": "Robson and Jerome Unchained Melody",
+      "source": "https://en.wikipedia.org/wiki/1995_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-05-21-first-vcjd-death",
+      "date": "1995-05-21",
+      "topic": "science",
+      "text": "21 May saw the first known death from **variant Creutzfeldt–Jakob disease**, a 19-year-old man. It was not until March 1996 that the Health Secretary linked vCJD to eating beef infected with **BSE**.",
+      "wiki": "Variant Creutzfeldt–Jakob disease",
+      "youtube": "vCJD BSE 1996 announcement",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-05-24-harold-wilson-dies",
+      "date": "1995-05-24",
+      "topic": "deaths",
+      "text": "24 May saw former Prime Minister **Harold Wilson** die of cancer in London, aged 79. He was buried on the **Isles of Scilly** after a funeral there on 6 June.",
+      "wiki": "Harold Wilson",
+      "youtube": "Harold Wilson death 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950521/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Unchained Melody / White Cliffs of Dover",
+          "by": "Robson & Jerome"
+        },
+        {
+          "pos": 2,
+          "title": "Guaglione",
+          "by": "Perez 'Prez' Prado & His Orchestra"
+        },
+        {
+          "pos": 3,
+          "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+          "by": "Scatman John"
+        },
+        {
+          "pos": 4,
+          "title": "Dreamer",
+          "by": "Livin' Joy"
+        },
+        {
+          "pos": 5,
+          "title": "That Look in Your Eye",
+          "by": "Ali Campbell"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Legends of the Fall",
+          "by": "weekend ending 7 May"
+        },
+        {
+          "pos": 1,
+          "title": "Muriel's Wedding",
+          "by": "weekend ending 14 May"
+        },
+        {
+          "pos": 1,
+          "title": "Street Fighter",
+          "by": "weekend ending 21 May"
+        },
+        {
+          "pos": 1,
+          "title": "Rob Roy",
+          "by": "weekend ending 28 May"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Light Crusader",
+    "developer": "Treasure",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive"
+    ],
+    "genre": "Action-adventure",
+    "reviewQuote": "A superlative arcade adventure with great playability",
+    "reviewSource": "Mean Machines Sega",
+    "headline": "Down the Dungeon, Isometrically",
+    "gameplay": "Knight **Sir David** descends a vast dungeon to rescue the missing townsfolk of **Greenrow**, fighting, solving puzzles and hopping around an **isometric** world. The angle caused so many programming headaches that the game was delayed by more than a year.",
+    "reception": "*Mean Machines Sega* loved the graphics and blend of ideas, though it found the game too easy and compared it unfavourably with *The Story of Thor* for longevity. *Next Generation* felt the puzzles and story were shallow.",
+    "impact": "It was Treasure's last Mega Drive game, later included on the Sega Genesis Mini.",
+    "wiki": "Light Crusader",
+    "youtube": "Light Crusader Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/Light_Crusader"
+  }
+};
+window.ALL_DATA['1995-06'] = {
+  "month": "1995-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-06-11-common-people-u2",
+      "date": "1995-06-11",
+      "topic": "music",
+      "text": "11 June saw **Robson & Jerome** still at No. 1, in their fourth week, with **U2**'s *Hold Me, Thrill Me, Kiss Me, Kill Me* at No. 2 and **Pulp**'s *Common People* at No. 3. Michael and Janet Jackson's *Scream* came in at No. 5.",
+      "wiki": "Common People",
+      "youtube": "Pulp Common People video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950611/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-06-14-pauline-clare-chief-constable",
+      "date": "1995-06-14",
+      "topic": "politics",
+      "text": "14 June saw **Pauline Clare** appointed Chief Constable of **Lancashire**, the first woman to hold the rank in Britain.",
+      "wiki": "Pauline Clare",
+      "youtube": "Pauline Clare chief constable",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1995-06-18-bad-boys",
+      "date": "1995-06-18",
+      "topic": "film",
+      "text": "18 June saw *Bad Boys* take the UK box office with **£866,215**, holding on for two weekends. It followed short stays at the top for *Richie Rich* and *The Brady Bunch Movie*.",
+      "wiki": "Bad Boys (1995 film)",
+      "youtube": "Bad Boys 1995 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1995-06-18-great-american-bash-1995",
+      "date": "1995-06-18",
+      "topic": "wrestling",
+      "text": "18 June saw **Ric Flair** beat **Randy Savage** at WCW's *The Great American Bash* in Dayton, Ohio. A week later WWF's *King of the Ring* in Philadelphia closed with **Bam Bam Bigelow and Diesel** beating Sycho Sid and Tatanka.",
+      "wiki": "The Great American Bash (1995)",
+      "youtube": "Great American Bash 1995 Flair Savage",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-06-20-bergkamp-arsenal",
+      "date": "1995-06-20",
+      "topic": "sport",
+      "text": "20 June saw **Arsenal** pay a British record **£7.5 million** for Inter Milan's Dutch striker **Dennis Bergkamp**.",
+      "wiki": "Dennis Bergkamp",
+      "youtube": "Dennis Bergkamp signs for Arsenal 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-06-22-major-resigns-leader",
+      "date": "1995-06-22",
+      "topic": "politics",
+      "text": "22 June saw **John Major** resign as leader of the **Conservative Party**, though not as Prime Minister, to force a leadership election and reassert his authority. A MORI poll the next day put the Tories on 32%, an 18-month high, but still 22 points behind Labour.",
+      "wiki": "1995 Conservative Party leadership election",
+      "youtube": "John Major put up or shut up 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1995-06-28-heatwave-1995",
+      "date": "1995-06-28",
+      "topic": "science",
+      "text": "28 June saw the start of the **1995 heatwave**, which ran until 22 August. It produced the driest summer in English records, with just **66.9 mm** of rain, and the third-hottest.",
+      "wiki": "1995 British Isles heatwave",
+      "youtube": "1995 UK heatwave news",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950611/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Unchained Melody / White Cliffs of Dover",
+          "by": "Robson & Jerome"
+        },
+        {
+          "pos": 2,
+          "title": "Hold Me, Thrill Me, Kiss Me, Kill Me",
+          "by": "U2"
+        },
+        {
+          "pos": 3,
+          "title": "Common People",
+          "by": "Pulp"
+        },
+        {
+          "pos": 4,
+          "title": "I Need Your Loving (Everybody's Got to Learn Sometime)",
+          "by": "Baby D"
+        },
+        {
+          "pos": 5,
+          "title": "Scream",
+          "by": "Michael Jackson & Janet Jackson"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (June, CVG / HMV)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/7/7c/CVG_UK_163.pdf#page=113",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Super Karts",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 2,
+          "title": "Discworld",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 3,
+          "title": "BioForge",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars: Dark Forces",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 5,
+          "title": "Sensible World of Soccer",
+          "by": "Amiga"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Richie Rich",
+          "by": "weekend ending 4 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "The Brady Bunch Movie",
+          "by": "weekend ending 11 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "Bad Boys",
+          "by": "weekends ending 18 and 25 Jun"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Trek: The Next Generation – A Final Unity",
+    "developer": "Spectrum HoloByte",
+    "publisher": "Spectrum HoloByte",
+    "platforms": [
+      "MS-DOS",
+      "Mac OS"
+    ],
+    "genre": "Adventure",
+    "headline": "Make It So, Mouse in Hand",
+    "gameplay": "Command **Captain Picard** and the Enterprise-D in search of the Garidians' legendary Fifth Scroll, mixing **point-and-click away missions** with free space exploration, diplomacy and ship-to-ship combat. Two endings depend on the player's choices.",
+    "reception": "Originally planned for 1993, it slipped by two years. The show's cast **reprised their roles** to voice their characters.",
+    "impact": "It went straight to No. 1 in CVG's HMV all-formats chart in the September 1995 issue and finished 1995 as the UK's fifth best-selling CD-ROM game.",
+    "wiki": "Star Trek: The Next Generation – A Final Unity",
+    "youtube": "Star Trek A Final Unity gameplay",
+    "source": "https://en.wikipedia.org/wiki/Star_Trek:_The_Next_Generation_%E2%80%93_A_Final_Unity"
+  }
+};
+window.ALL_DATA['1995-07'] = {
+  "month": "1995-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-07-03-collymore-liverpool",
+      "date": "1995-07-03",
+      "topic": "sport",
+      "text": "3 July saw the British transfer record broken for the **third time this year**, as **Liverpool** signed striker **Stan Collymore** from Nottingham Forest for **£8.5 million**.",
+      "wiki": "Stan Collymore",
+      "youtube": "Stan Collymore signs for Liverpool 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-07-03-mondex-swindon",
+      "date": "1995-07-03",
+      "topic": "tech",
+      "text": "3 July saw an experimental launch of the **Mondex** stored-value card in **Swindon**.",
+      "wiki": "Mondex",
+      "youtube": "Mondex Swindon 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
+      "id": "1995-07-04-major-wins-leadership",
+      "date": "1995-07-04",
+      "topic": "politics",
+      "text": "4 July saw **John Major** win the Conservative leadership election, taking 218 votes to **John Redwood**'s 89. On 27 July the Liberal Democrats won the **Littleborough and Saddleworth** by-election, cutting the government's majority to nine.",
+      "wiki": "1995 Conservative Party leadership election",
+      "youtube": "John Major wins leadership 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1995-07-09-boom-boom-boom",
+      "date": "1995-07-09",
+      "topic": "music",
+      "text": "9 July saw the **Outhere Brothers** at No. 1 with *Boom Boom Boom*, their second chart-topper of the year, which ran for four weeks. Below them came **Supergrass**'s *Alright/Time*, and EMF with Reeves and Mortimer's *I'm a Believer* at No. 5.",
+      "wiki": "Boom Boom Boom",
+      "youtube": "Outhere Brothers Boom Boom Boom",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950709/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-07-16-batman-forever",
+      "date": "1995-07-16",
+      "topic": "film",
+      "text": "16 July saw *Batman Forever* open with **£4,714,153**, a Warner Bros. opening-weekend record. It finished as the year's biggest film in Britain on **£20 million**.",
+      "wiki": "Batman Forever",
+      "youtube": "Batman Forever trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-07-16-bash-at-the-beach-1995",
+      "date": "1995-07-16",
+      "topic": "wrestling",
+      "text": "16 July saw **Hulk Hogan** keep the **WCW World Heavyweight Championship** by escaping a steel cage against **Vader** at *Bash at the Beach* in Huntington Beach, California. A week later **Diesel** beat Sycho Sid in a lumberjack match at *In Your House 2* in Nashville.",
+      "wiki": "Bash at the Beach (1995)",
+      "youtube": "Bash at the Beach 1995 Hogan Vader cage",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950709/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Boom Boom Boom",
+          "by": "The Outhere Brothers"
+        },
+        {
+          "pos": 2,
+          "title": "Alright / Time",
+          "by": "Supergrass"
+        },
+        {
+          "pos": 3,
+          "title": "Shy Guy",
+          "by": "Diana King"
+        },
+        {
+          "pos": 4,
+          "title": "Unchained Melody / White Cliffs of Dover",
+          "by": "Robson & Jerome"
+        },
+        {
+          "pos": 5,
+          "title": "I'm a Believer",
+          "by": "EMF / Reeves and Mortimer"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (July, CVG / HMV)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/9/90/CVG_UK_164.pdf#page=113",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Full Throttle",
+          "by": "PC"
+        },
+        {
+          "pos": 2,
+          "title": "Flight of the Amazon Queen",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 3,
+          "title": "Brian Lara Cricket",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars: Dark Forces",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 5,
+          "title": "Discworld",
+          "by": "PC CD-ROM"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Congo",
+          "by": "weekend ending 2 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "First Knight",
+          "by": "weekend ending 9 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "Batman Forever",
+          "by": "weekends ending 16 and 23 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "Casper",
+          "by": "weekend ending 30 Jul"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Castlevania: Dracula X",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "platforms": [
+      "SNES"
+    ],
+    "genre": "Platformer",
+    "headline": "Rondo, Squeezed",
+    "gameplay": "A cartridge remake of the PC Engine CD game *Rondo of Blood*, reusing much of its art but with **new levels** and changed mechanics. It came out in Japan on 21 July 1995 and would not reach Europe, as *Castlevania: Vampire's Kiss*, until February 1996.",
+    "reception": "Reviews were mixed. Most critics judged it inferior to *Rondo of Blood* and punishingly hard, and *Next Generation* panned it, though IGN later called it one of the best traditional Castlevania games.",
+    "impact": "It was the second Castlevania on the Super NES.",
+    "wiki": "Castlevania: Dracula X",
+    "youtube": "Castlevania Dracula X SNES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Castlevania:_Dracula_X"
+  }
+};
+window.ALL_DATA['1995-08'] = {
+  "month": "1995-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-08-06-sunday-pub-hours",
+      "date": "1995-08-06",
+      "topic": "business",
+      "text": "6 August saw pubs in **England** allowed to stay open through **Sunday afternoon** for the first time.",
+      "wiki": "Alcohol licensing laws of the United Kingdom",
+      "youtube": "Sunday pub opening 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
+      "id": "1995-08-13-waterworld-die-hard",
+      "date": "1995-08-13",
+      "topic": "film",
+      "text": "13 August saw *Waterworld* top the UK box office with **£1,636,857**. A week later *Die Hard with a Vengeance* opened with **£1,743,680** and held on for two weekends.",
+      "wiki": "Die Hard with a Vengeance",
+      "youtube": "Die Hard with a Vengeance trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-08-20-blur-oasis-country-house",
+      "date": "1995-08-20",
+      "topic": "music",
+      "text": "20 August saw the **Britpop** chart battle settled: **Blur**'s *Country House* went in at No. 1 with **274,000 sales**, beating **Oasis**'s *Roll with It*, released the same day, into second. It ended Take That's three-week run with *Never Forget*.",
+      "wiki": "Britpop",
+      "youtube": "Blur Oasis chart battle 1995",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950820/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1995-08-26-riverside-stadium",
+      "date": "1995-08-26",
+      "topic": "sport",
+      "text": "26 August saw **Middlesbrough** move into their new 30,000-seat **Riverside Stadium**, replacing Ayresome Park, their home since 1903. It was the largest club stadium built in England since the 1920s.",
+      "wiki": "Riverside Stadium",
+      "youtube": "Riverside Stadium opening 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1995-08-27-summerslam-1995",
+      "date": "1995-08-27",
+      "topic": "wrestling",
+      "text": "27 August saw **Diesel** keep the **WWF Championship** against **King Mabel** at *SummerSlam* in Pittsburgh.",
+      "wiki": "SummerSlam (1995)",
+      "youtube": "SummerSlam 1995 Diesel King Mabel",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950820/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Country House",
+          "by": "Blur"
+        },
+        {
+          "pos": 2,
+          "title": "Roll with It",
+          "by": "Oasis"
+        },
+        {
+          "pos": 3,
+          "title": "I Luv U Baby",
+          "by": "The Original"
+        },
+        {
+          "pos": 4,
+          "title": "Never Forget",
+          "by": "Take That"
+        },
+        {
+          "pos": 5,
+          "title": "Waterfalls",
+          "by": "TLC"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (August, CVG / HMV)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/6/69/CVG_UK_165.pdf#page=97",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Virtual Pool",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 2,
+          "title": "Theme Park",
+          "by": "Amiga / Jaguar / 3DO / PC / Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Full Throttle",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 4,
+          "title": "Super International Cricket",
+          "by": "SNES"
+        },
+        {
+          "pos": 5,
+          "title": "Rugby World Cup",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Casper",
+          "by": "weekend ending 6 Aug"
+        },
+        {
+          "pos": 1,
+          "title": "Waterworld",
+          "by": "weekend ending 13 Aug"
+        },
+        {
+          "pos": 1,
+          "title": "Die Hard with a Vengeance",
+          "by": "weekends ending 20 and 27 Aug"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Tekken 2",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Fighting",
+    "headline": "Heihachi Wants His Company Back",
+    "gameplay": "Released in arcades in August 1995, it brings back 17 fighters from the first game and adds eight newcomers, including **Jun Kazama** and **Lei Wulong**. Former boss **Heihachi Mishima** is playable and out for revenge, with **Kazuya** now the villain.",
+    "reception": "Japan's *Game Machine* named it the month's most successful arcade game in September 1995, and it became a worldwide arcade hit of about 40,000 units. Critics praised its lighting, deep move lists and soundtrack.",
+    "impact": "The 1996 PlayStation port sold 5.7 million copies and earned more than £15 million in the UK.",
+    "wiki": "Tekken 2",
+    "youtube": "Tekken 2 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Tekken_2"
+  }
+};
+window.ALL_DATA['1995-09'] = {
+  "month": "1995-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-09-02-bruno-world-champion",
+      "date": "1995-09-02",
+      "topic": "sport",
+      "text": "2 September saw **Frank Bruno** finally win a world title, taking the **WBC heavyweight championship**.",
+      "wiki": "Frank Bruno",
+      "youtube": "Frank Bruno wins world title 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-09-17-boombastic-number-one",
+      "date": "1995-09-17",
+      "topic": "music",
+      "text": "17 September saw **Shaggy** go straight in at No. 1 with *Boombastic*, ending Michael Jackson's two-week run with *You Are Not Alone*. **Mariah Carey**'s *Fantasy* also arrived, at No. 4.",
+      "wiki": "Boombastic (song)",
+      "youtube": "Shaggy Boombastic video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950917/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-09-17-fall-brawl-in-your-house-3",
+      "date": "1995-09-17",
+      "topic": "wrestling",
+      "text": "17 September saw **Hulk Hogan, Randy Savage, Lex Luger and Sting** beat the Dungeon of Doom in a *WarGames* match at WCW's *Fall Brawl* in Asheville. A week later at *In Your House 3*, **Diesel and Shawn Michaels** beat the British Bulldog and Yokozuna with three WWF titles at stake.",
+      "wiki": "Fall Brawl '95: War Games",
+      "youtube": "Fall Brawl 1995 WarGames",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-09-24-apollo-13",
+      "date": "1995-09-24",
+      "topic": "film",
+      "text": "24 September saw *Apollo 13* blast off at the UK box office with **£2,358,966**, a record opening for September. It stayed on top for three weekends, after *Braveheart* had led for two.",
+      "wiki": "Apollo 13 (film)",
+      "youtube": "Apollo 13 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-09-27-bbc-dab",
+      "date": "1995-09-27",
+      "topic": "tech",
+      "text": "27 September saw the **BBC** start regular **Digital Audio Broadcasting** from the Crystal Palace transmitter.",
+      "wiki": "Digital Audio Broadcasting",
+      "youtube": "BBC DAB launch 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-09-29-playstation-europe",
+      "date": "1995-09-29",
+      "topic": "games",
+      "text": "29 September saw **Sony** release the **PlayStation** in Europe. Launch titles included Psygnosis's futuristic racer *Wipeout*.",
+      "wiki": "PlayStation (console)",
+      "youtube": "PlayStation launch Europe 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_video_games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950917/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Boombastic",
+          "by": "Shaggy"
+        },
+        {
+          "pos": 2,
+          "title": "You Are Not Alone",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 3,
+          "title": "Stayin' Alive",
+          "by": "N-Trance featuring Ricardo da Force"
+        },
+        {
+          "pos": 4,
+          "title": "Fantasy",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 5,
+          "title": "I'll Be There for You",
+          "by": "The Rembrandts"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (September, CVG / HMV)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/0/0f/CVG_UK_166.pdf#page=97",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Trek: The Next Generation – A Final Unity",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 2,
+          "title": "Wing Commander III",
+          "by": "3DO"
+        },
+        {
+          "pos": 3,
+          "title": "Fever Pitch",
+          "by": "SNES / Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Street Racer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "FX Fighter",
+          "by": "PC CD-ROM"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "While You Were Sleeping",
+          "by": "weekend ending 3 Sep"
+        },
+        {
+          "pos": 1,
+          "title": "Braveheart",
+          "by": "weekends ending 10 and 17 Sep"
+        },
+        {
+          "pos": 1,
+          "title": "Apollo 13",
+          "by": "weekend ending 24 Sep"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Wipeout",
+    "developer": "Psygnosis",
+    "publisher": "Psygnosis",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Racing",
+    "reviewSource": "GamePro",
+    "headline": "Anti-Gravity, Pro-Techno",
+    "gameplay": "It is **2052**, and you pilot anti-gravity craft in the **F3600 league** on tracks around the world, using weapons to slow your rivals. The look came from **The Designers Republic**, and the soundtrack featured CoLD SToRAGE alongside **Leftfield**, **the Chemical Brothers** and **Orbital** on some versions.",
+    "reception": "Critics loved its originality and techno soundtrack. *Edge* praised how well it used the PlayStation's power but wondered about its longevity, and *GamePro* gave it a rave review, though some found the handling hard to master.",
+    "impact": "A European PlayStation launch title, it was followed by *Wipeout 2097* in 1996.",
+    "wiki": "Wipeout (video game)",
+    "youtube": "Wipeout PlayStation 1995 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Wipeout_(video_game)"
+  }
+};
+window.ALL_DATA['1995-10'] = {
+  "month": "1995-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-10-02-morning-glory-released",
+      "date": "1995-10-02",
+      "topic": "music",
+      "text": "2 October saw **Oasis** release their second album, *(What's the Story) Morning Glory?*. It went on to greatly outsell Blur's rival album and would become the **second biggest album** in UK history.",
+      "wiki": "(What's the Story) Morning Glory?",
+      "youtube": "Oasis Morning Glory 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1995-10-07-howarth-defects",
+      "date": "1995-10-07",
+      "topic": "politics",
+      "text": "7 October saw Conservative MP **Alan Howarth** defect to Labour, cutting the government's majority to seven.",
+      "wiki": "Alan Howarth",
+      "youtube": "Alan Howarth defects 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-10-09-douglas-home-dies",
+      "date": "1995-10-09",
+      "topic": "deaths",
+      "text": "9 October saw former Prime Minister **Sir Alec Douglas-Home** die aged 92 at his home in Coldstream in the Scottish Borders.",
+      "wiki": "Alec Douglas-Home",
+      "youtube": "Alec Douglas-Home",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-10-15-pocahontas",
+      "date": "1995-10-15",
+      "topic": "film",
+      "text": "15 October saw Disney's *Pocahontas* reach No. 1 at the UK box office in its second week, with **£1,307,369**. It held the top spot for three weekends, taking over from *Apollo 13*.",
+      "wiki": "Pocahontas (1995 film)",
+      "youtube": "Pocahontas 1995 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-10-20-vauxhall-vectra",
+      "date": "1995-10-20",
+      "topic": "business",
+      "text": "20 October saw **Vauxhall** unveil the **Vectra**, replacing the long-running Cavalier. It would be built in **Luton**, with an estate to follow next year.",
+      "wiki": "Opel Vectra",
+      "youtube": "Vauxhall Vectra 1995 advert",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1995-10-22-gangstas-paradise",
+      "date": "1995-10-22",
+      "topic": "music",
+      "text": "22 October saw **Coolio** featuring L.V. at No. 1 with *Gangsta's Paradise*, ending Simply Red's four weeks with *Fairground*. It became the **first rap single to sell a million** in the UK. Three days later **Cliff Richard** was knighted.",
+      "wiki": "Gangsta's Paradise",
+      "youtube": "Coolio Gangsta's Paradise video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19951022/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-10-29-halloween-havoc-1995",
+      "date": "1995-10-29",
+      "topic": "wrestling",
+      "text": "29 October saw **The Giant** beat **Hulk Hogan** by disqualification for the **WCW World Heavyweight Championship** at *Halloween Havoc* in Detroit. A week earlier at *In Your House 4* in Winnipeg, **The British Bulldog** beat WWF champion Diesel, also by disqualification.",
+      "wiki": "Halloween Havoc (1995)",
+      "youtube": "Halloween Havoc 1995 Giant Hogan",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19951022/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gangsta's Paradise",
+          "by": "Coolio featuring L.V."
+        },
+        {
+          "pos": 2,
+          "title": "I'd Lie for You (And That's the Truth)",
+          "by": "Meat Loaf"
+        },
+        {
+          "pos": 3,
+          "title": "Fairground",
+          "by": "Simply Red"
+        },
+        {
+          "pos": 4,
+          "title": "When Love & Hate Collide",
+          "by": "Def Leppard"
+        },
+        {
+          "pos": 5,
+          "title": "Living Next Door to Alice (Who the F**k Is Alice?)",
+          "by": "Smokie featuring Roy Chubby Brown"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (October, CVG / HMV)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/a/ab/CVG_UK_167.pdf#page=113",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Player Manager 2",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 2,
+          "title": "Sensible Golf",
+          "by": "Amiga"
+        },
+        {
+          "pos": 3,
+          "title": "Star Trek: The Next Generation – A Final Unity",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 4,
+          "title": "Across the Rhine",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 5,
+          "title": "Terminal Velocity",
+          "by": "PC / PC CD-ROM"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Apollo 13",
+          "by": "weekends ending 1 and 8 Oct"
+        },
+        {
+          "pos": 1,
+          "title": "Pocahontas",
+          "by": "weekends ending 15, 22 and 29 Oct"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Command & Conquer",
+    "developer": "Westwood Studios",
+    "publisher": "Westwood Studios",
+    "platforms": [
+      "MS-DOS"
+    ],
+    "genre": "Real-time strategy",
+    "reviewSource": "PC Gamer US",
+    "headline": "Kane Lives",
+    "gameplay": "An alternate-history world war between the UN's **Global Defense Initiative** and the **Brotherhood of Nod**, led by the mysterious **Kane**. Westwood built on its own *Dune II*, took a modern-warfare setting inspired by the Gulf War, and told the story in **live-action video** starring mostly its own staff.",
+    "reception": "PC Data ranked it America's fourth-best-selling CD-ROM product of October 1995. *PC Gamer US* named it the best strategy game of 1995, and it sold more than three million copies.",
+    "impact": "It defined and popularised real-time strategy, and the series had sold 30 million copies by 2009.",
+    "wiki": "Command & Conquer (1995 video game)",
+    "youtube": "Command and Conquer 1995 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Command_%26_Conquer_(1995_video_game)"
+  }
+};
+window.ALL_DATA['1995-11'] = {
+  "month": "1995-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-11-12-robson-jerome-i-believe",
+      "date": "1995-11-12",
+      "topic": "music",
+      "text": "12 November saw **Robson & Jerome** at No. 1 for a second week with *I Believe* / *Up on the Roof*, their second million-seller of the year. Coolio's *Gangsta's Paradise* sat at No. 2 and **Oasis**'s *Wonderwall* at No. 3.",
+      "wiki": "I Believe (Frankie Laine song)",
+      "youtube": "Robson and Jerome I Believe",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19951112/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-11-16-leah-betts",
+      "date": "1995-11-16",
+      "topic": "deaths",
+      "text": "16 November saw Essex teenager **Leah Betts** die in hospital, four days after falling into a coma from taking an **ecstasy** tablet and drinking large amounts of water. Her death sparked a media campaign against the drug, backed by her father and stepmother.",
+      "wiki": "Death of Leah Betts",
+      "youtube": "Leah Betts 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-11-17-today-newspaper-closes",
+      "date": "1995-11-17",
+      "topic": "business",
+      "text": "17 November saw the ***Today*** newspaper close after nine years in circulation.",
+      "wiki": "Today (UK newspaper)",
+      "youtube": "Today newspaper closes 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1995-11-19-survivor-series-1995",
+      "date": "1995-11-19",
+      "topic": "wrestling",
+      "text": "19 November saw **Bret Hart** beat **Diesel** in a no-disqualification match to win the **WWF Championship** at *Survivor Series* in Landover, Maryland. A week later **Randy Savage** won WCW's 60-man *World War 3* match for the vacant world title.",
+      "wiki": "Survivor Series (1995)",
+      "youtube": "Survivor Series 1995 Bret Hart Diesel",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-11-20-diana-panorama",
+      "date": "1995-11-20",
+      "topic": "politics",
+      "text": "20 November saw *Panorama* broadcast **Martin Bashir**'s interview with **Diana, Princess of Wales**, in which she talked candidly about adultery, depression, bulimia and the future of the monarchy. An estimated **22.78 million** watched, a record for a UK current affairs programme.",
+      "wiki": "Diana, Princess of Wales",
+      "youtube": "Panorama Diana interview 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1995-11-22-rose-west-guilty",
+      "date": "1995-11-22",
+      "topic": "politics",
+      "text": "22 November saw **Rose West** found guilty at Winchester Crown Court of murdering ten women and children, including her daughter Heather and stepdaughter Charmaine. She was given life with a recommendation that she never be released.",
+      "wiki": "Rose West",
+      "youtube": "Rose West verdict 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-11-24-goldeneye",
+      "date": "1995-11-24",
+      "topic": "film",
+      "text": "24 November saw **James Bond** return after six years in *GoldenEye*, with **Pierce Brosnan** in the role for the first time, filmed at the new **Leavesden Studios**. Its opening weekend of **£3,589,215** was a record for a non-holiday release, and it led the box office for three weekends.",
+      "wiki": "GoldenEye",
+      "youtube": "GoldenEye 1995 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-11-28-budget-1995",
+      "date": "1995-11-28",
+      "topic": "politics",
+      "text": "28 November saw Chancellor **Kenneth Clarke**'s Budget cut the basic rate of income tax to **24p** in the pound. Two days later **Bill Clinton** visited Northern Ireland.",
+      "wiki": "Kenneth Clarke",
+      "youtube": "Budget 1995 Kenneth Clarke",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19951112/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Believe / Up on the Roof",
+          "by": "Robson & Jerome"
+        },
+        {
+          "pos": 2,
+          "title": "Gangsta's Paradise",
+          "by": "Coolio featuring L.V."
+        },
+        {
+          "pos": 3,
+          "title": "Wonderwall",
+          "by": "Oasis"
+        },
+        {
+          "pos": 4,
+          "title": "Missing",
+          "by": "Everything but the Girl"
+        },
+        {
+          "pos": 5,
+          "title": "You'll See",
+          "by": "Madonna"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (November, CVG / HMV)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/e/e8/CVG_UK_168.pdf#page=97",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The 7th Guest",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 2,
+          "title": "Bug!",
+          "by": "Saturn"
+        },
+        {
+          "pos": 3,
+          "title": "Player Manager 2",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars: Dark Forces",
+          "by": "PC CD-ROM"
+        },
+        {
+          "pos": 5,
+          "title": "Street Fighter: The Movie",
+          "by": "Saturn"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "French Kiss",
+          "by": "weekend ending 5 Nov"
+        },
+        {
+          "pos": 1,
+          "title": "Crimson Tide",
+          "by": "weekends ending 12 and 19 Nov"
+        },
+        {
+          "pos": 1,
+          "title": "GoldenEye",
+          "by": "weekend ending 26 Nov"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Worms",
+    "developer": "Team17",
+    "publisher": "Team17",
+    "platforms": [
+      "Amiga"
+    ],
+    "genre": "Artillery",
+    "reviewQuote": "quite simply the most playable game to hit the Saturn so far",
+    "reviewSource": "Sega Saturn Magazine",
+    "headline": "Lemmings With Bazookas",
+    "gameplay": "Turn-based warfare between teams of **worms**, using an arsenal of weapons until only one side's worms are left. Landscapes are generated from seeds, with more than 55,000 possible levels. Creator **Andy Davidson** started it in 1990 as *Artillery* and met Team17 at the 1994 ECTS show.",
+    "reception": "It first came out in Europe on the Amiga on 17 November 1995 and sold almost 250,000 copies by March 1996. Critics were split: *Next Generation* loved its endless replay value, while *Maximum* found it dull.",
+    "impact": "Ports followed for years, selling more than five million copies by 2006 and starting a long series.",
+    "wiki": "Worms (1995 video game)",
+    "youtube": "Worms Amiga 1995 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Worms_(1995_video_game)"
+  }
+};
+window.ALL_DATA['1995-12'] = {
+  "month": "1995-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-12-02-leeson-jailed",
+      "date": "1995-12-02",
+      "topic": "business",
+      "text": "2 December saw rogue trader **Nick Leeson** jailed for **six and a half years** in Singapore on two fraud charges linked to the collapse of **Barings Bank**.",
+      "wiki": "Nick Leeson",
+      "youtube": "Nick Leeson jailed 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-12-08-philip-lawrence",
+      "date": "1995-12-08",
+      "topic": "deaths",
+      "text": "8 December saw head teacher **Philip Lawrence** die after being stabbed at the gate of his school in **Maida Vale**, north London, while defending a pupil from a teenage gang.",
+      "wiki": "Murder of Philip Lawrence",
+      "youtube": "Philip Lawrence 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-12-10-rotblat-nobel",
+      "date": "1995-12-10",
+      "topic": "science",
+      "text": "10 December saw **Joseph Rotblat** receive the **Nobel Peace Prize**.",
+      "wiki": "Joseph Rotblat",
+      "youtube": "Joseph Rotblat Nobel Peace Prize",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-12-17-earth-song-christmas",
+      "date": "1995-12-17",
+      "topic": "music",
+      "text": "17 December saw **Michael Jackson** at No. 1 with *Earth Song*, which stayed there through Christmas and sold over a million. **Boyzone**'s *Father and Son* was at No. 2 and **the Beatles**' new single *Free as a Bird* at No. 3.",
+      "wiki": "Earth Song",
+      "youtube": "Michael Jackson Earth Song video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19951217/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-12-17-in-your-house-5-starrcade",
+      "date": "1995-12-17",
+      "topic": "wrestling",
+      "text": "17 December saw **Bret Hart** keep the **WWF Championship** against **The British Bulldog** at *In Your House 5* in Hershey, Pennsylvania. Ten days later Ric Flair beat **Randy Savage** for the WCW World Heavyweight Championship at *Starrcade* in Nashville.",
+      "wiki": "Starrcade '95: World Cup of Wrestling",
+      "youtube": "Starrcade 1995 Flair Savage",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-12-17-babe-christmas",
+      "date": "1995-12-17",
+      "topic": "film",
+      "text": "17 December saw *Babe* top the **UK box office**, and it stayed there through Christmas and New Year. It finally ended *GoldenEye*'s three-weekend run.",
+      "wiki": "Babe (film)",
+      "youtube": "Babe 1995 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-12-20-queen-urges-divorce",
+      "date": "1995-12-20",
+      "topic": "politics",
+      "text": "20 December saw **the Queen** write to **Charles and Diana**, three years after their separation, urging them to divorce as soon as possible. On 29 December **Emma Nicholson** defected to the Liberal Democrats, cutting the government's majority to five.",
+      "wiki": "Diana, Princess of Wales",
+      "youtube": "Queen urges Charles and Diana to divorce 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-12-30-altnaharra-record-cold",
+      "date": "1995-12-30",
+      "topic": "science",
+      "text": "30 December saw **Altnaharra** in the Scottish Highlands equal the UK's lowest recorded temperature, **−27.2 °C**.",
+      "wiki": "Altnaharra",
+      "youtube": "Altnaharra record cold",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19951217/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Earth Song",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 2,
+          "title": "Father and Son",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 3,
+          "title": "Free as a Bird",
+          "by": "The Beatles"
+        },
+        {
+          "pos": 4,
+          "title": "It's Oh So Quiet",
+          "by": "Björk"
+        },
+        {
+          "pos": 5,
+          "title": "Missing",
+          "by": "Everything but the Girl"
+        }
+      ]
+    },
+    {
+      "section": "UK Best-Sellers of 1995 (CD-ROM)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1995_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA Soccer 96",
+          "by": "CD-ROM"
+        },
+        {
+          "pos": 2,
+          "title": "Destruction Derby",
+          "by": "CD-ROM"
+        },
+        {
+          "pos": 3,
+          "title": "Command & Conquer",
+          "by": "CD-ROM"
+        },
+        {
+          "pos": 4,
+          "title": "Discworld",
+          "by": "CD-ROM"
+        },
+        {
+          "pos": 5,
+          "title": "Star Trek: The Next Generation – A Final Unity",
+          "by": "CD-ROM"
+        },
+        {
+          "pos": 6,
+          "title": "Star Wars: Dark Forces",
+          "by": "CD-ROM"
+        },
+        {
+          "pos": 7,
+          "title": "Wipeout",
+          "by": "CD-ROM"
+        },
+        {
+          "pos": 8,
+          "title": "Tekken",
+          "by": "CD-ROM"
+        },
+        {
+          "pos": 9,
+          "title": "Star Wars: Rebel Assault",
+          "by": "CD-ROM"
+        },
+        {
+          "pos": 10,
+          "title": "Theme Park",
+          "by": "CD-ROM"
+        }
+      ]
+    },
+    {
+      "section": "UK Best-Sellers of 1995 (Cartridge)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1995_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA Soccer 96",
+          "by": "Cartridge"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Soccer 95",
+          "by": "Cartridge"
+        },
+        {
+          "pos": 3,
+          "title": "The Lion King",
+          "by": "Cartridge"
+        },
+        {
+          "pos": 4,
+          "title": "Theme Park",
+          "by": "Cartridge"
+        },
+        {
+          "pos": 5,
+          "title": "Mortal Kombat 3",
+          "by": "Cartridge"
+        },
+        {
+          "pos": 6,
+          "title": "Killer Instinct",
+          "by": "Cartridge"
+        },
+        {
+          "pos": 7,
+          "title": "Mickey Mania",
+          "by": "Cartridge"
+        },
+        {
+          "pos": 8,
+          "title": "Brian Lara Cricket",
+          "by": "Cartridge"
+        },
+        {
+          "pos": 9,
+          "title": "Micro Machines Turbo Tournament '96",
+          "by": "Cartridge"
+        },
+        {
+          "pos": 10,
+          "title": "Premier Manager",
+          "by": "Cartridge"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "GoldenEye",
+          "by": "weekends ending 3 and 10 Dec"
+        },
+        {
+          "pos": 1,
+          "title": "Babe",
+          "by": "weekends ending 17, 24 and 31 Dec"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Donkey Kong Country 2: Diddy's Kong Quest",
+    "developer": "Rare",
+    "publisher": "Nintendo",
+    "platforms": [
+      "SNES"
+    ],
+    "genre": "Platformer",
+    "reviewScore": "5/5",
+    "reviewSource": "GamePro",
+    "headline": "Diddy and Dixie to the Rescue",
+    "gameplay": "**King K. Rool** has kidnapped Donkey Kong, so **Diddy** and his girlfriend **Dixie Kong** head for **Crocodile Isle** across eight worlds and 52 levels. Rare used the same Silicon Graphics pre-rendered 3D technique as the first game. It reached Europe on 14 December 1995.",
+    "reception": "*GamePro* gave it a perfect 5/5 in every category, calling it longer and more fun than the original, and retailers struggled to meet demand. It sold 4.37 million copies in the US and Japan.",
+    "impact": "Its soundtrack is regarded as one of the greatest of all time, and *Donkey Kong Country 3* followed.",
+    "wiki": "Donkey Kong Country 2: Diddy's Kong Quest",
+    "youtube": "Donkey Kong Country 2 SNES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_2:_Diddy%27s_Kong_Quest"
+  }
+};
+window.ALL_DATA['1996-01'] = {
+  "month": "1996-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-01-07-seven-record-opening",
+      "date": "1996-01-07",
+      "topic": "film",
+      "text": "7 January saw *Seven* top the UK box office with **£2,628,821**, a record opening weekend for an independent release. It stayed at No. 1 for **four weekends**.",
+      "wiki": "Seven (1995 film)",
+      "youtube": "Seven 1995 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-01-10-venables-to-quit-england",
+      "date": "1996-01-10",
+      "topic": "sport",
+      "text": "10 January saw **Terry Venables** announce that he will step down as **England manager** after this summer's European Championships, which England is hosting.",
+      "wiki": "Terry Venables",
+      "youtube": "Terry Venables England manager 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-01-13-scargill-socialist-labour",
+      "date": "1996-01-13",
+      "topic": "politics",
+      "text": "13 January saw miners' leader **Arthur Scargill** announce that he is leaving the Labour Party to set up his own **Socialist Labour Party**.",
+      "wiki": "Socialist Labour Party (UK)",
+      "youtube": "Arthur Scargill Socialist Labour Party 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-01-14-jesus-to-a-child-number-one",
+      "date": "1996-01-14",
+      "topic": "music",
+      "text": "14 January saw **George Michael** go straight in at No. 1 with *Jesus to a Child*, his first solo chart-topper for **ten years**. Michael Jackson's *Earth Song* slipped to No. 2.",
+      "wiki": "Jesus to a Child",
+      "youtube": "George Michael Jesus to a Child",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960114/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-01-19-maxwell-brothers-cleared",
+      "date": "1996-01-19",
+      "topic": "politics",
+      "text": "19 January saw **Ian and Kevin Maxwell**, sons of the late Robert Maxwell, **cleared of fraud** at the Old Bailey.",
+      "wiki": "Robert Maxwell",
+      "youtube": "Maxwell brothers cleared 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-01-21-royal-rumble-1996",
+      "date": "1996-01-21",
+      "topic": "wrestling",
+      "text": "21 January saw **The Undertaker** beat **Bret Hart** by disqualification in the WWF Championship match at the *Royal Rumble* in Fresno, so Hart kept the title.",
+      "wiki": "Royal Rumble (1996)",
+      "youtube": "WWF Royal Rumble 1996 Undertaker Bret Hart",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-01-23-big-freeze",
+      "date": "1996-01-23",
+      "topic": "science",
+      "text": "23 January saw much of Britain hit by **sub-zero temperatures and snowstorms** lasting until the 26th, disrupting **schools and transport**.",
+      "wiki": "1996 in the United Kingdom",
+      "youtube": "UK snow January 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960114/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jesus to a Child",
+          "by": "George Michael"
+        },
+        {
+          "pos": 2,
+          "title": "Earth Song",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 3,
+          "title": "Father and Son",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 4,
+          "title": "So Pure",
+          "by": "Baby D"
+        },
+        {
+          "pos": 5,
+          "title": "Missing",
+          "by": "Everything but the Girl"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (January, CVG)",
+      "kind": "games",
+      "source": "https://retrocdn.net/images/5/50/CVG_UK_170.pdf#page=7",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Striker '96",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Tekken",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Worms",
+          "by": "Amiga"
+        },
+        {
+          "pos": 5,
+          "title": "Destruction Derby",
+          "by": "PC CD-ROM"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Seven",
+          "by": "weekends ending 7, 14, 21 and 28 Jan"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Duke Nukem 3D",
+    "developer": "3D Realms",
+    "publisher": "FormGen",
+    "platforms": [
+      "MS-DOS"
+    ],
+    "genre": "First-person shooter",
+    "reviewSource": "Maximum",
+    "headline": "Hail to the King, Baby",
+    "gameplay": "Duke Nukem fights off an **alien invasion of Earth**, voiced by Jon St. John. Its levels are packed with **interactive scenery**, and its jokes lampoon over-the-top Hollywood action heroes. The shareware episode arrived on **29 January**.",
+    "reception": "*Maximum* gave it five stars, calling it \"absolutely perfect in every respect\", and *Next Generation* said it had everything *Doom* didn't. Its violence and portrayal of women also caused **controversy**.",
+    "impact": "Alongside *Doom* and *Quake* it is credited with popularising the first-person shooter, and is often listed among the greatest games ever made.",
+    "wiki": "Duke Nukem 3D",
+    "youtube": "Duke Nukem 3D gameplay",
+    "source": "https://en.wikipedia.org/wiki/Duke_Nukem_3D"
+  }
+};
+window.ALL_DATA['1996-02'] = {
+  "month": "1996-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-02-04-rail-franchises-begin",
+      "date": "1996-02-04",
+      "topic": "business",
+      "text": "4 February saw **South West Trains** and **Great Western Trains** become the first privatised passenger franchises to start running services, as British Rail is broken up.",
+      "wiki": "Privatisation of British Rail",
+      "youtube": "South West Trains 1996 privatisation",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-02-09-docklands-bombing",
+      "date": "1996-02-09",
+      "topic": "politics",
+      "text": "9 February saw the **IRA** end its 17-month ceasefire with the **Docklands bombing** in London. The lorry bomb killed two men and injured 39 people.",
+      "wiki": "1996 Docklands bombing",
+      "youtube": "Docklands bombing 1996 news",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1996-02-18-spaceman-number-one",
+      "date": "1996-02-18",
+      "topic": "music",
+      "text": "18 February saw **Babylon Zoo**'s *Spaceman*, from a Levi's advert, still at No. 1 on its way to a **five-week run** and over **a million sales**. Jas Mann became the first solo male to debut at No. 1.",
+      "wiki": "Spaceman (Babylon Zoo song)",
+      "youtube": "Babylon Zoo Spaceman",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-02-18-in-your-house-6",
+      "date": "1996-02-18",
+      "topic": "wrestling",
+      "text": "18 February saw **Bret Hart** keep the WWF title by **escaping the steel cage** against **Diesel** at *In Your House 6* in Louisville.",
+      "wiki": "In Your House 6",
+      "youtube": "WWF In Your House 6 Bret Hart Diesel cage",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-02-19-jarvis-cocker-brits",
+      "date": "1996-02-19",
+      "topic": "music",
+      "text": "19 February saw **Jarvis Cocker** invade the stage during **Michael Jackson**'s *Earth Song* at the BRIT Awards. He was questioned by police, with **Bob Mortimer** acting as his solicitor, and released without charge.",
+      "wiki": "Jarvis Cocker",
+      "youtube": "Jarvis Cocker Michael Jackson Brit Awards 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-02-25-jumanji-number-one",
+      "date": "1996-02-25",
+      "topic": "film",
+      "text": "25 February saw *Jumanji* top the UK box office for a second weekend with **£2,420,940**. It led for three weekends in all.",
+      "wiki": "Jumanji (film)",
+      "youtube": "Jumanji 1995 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-02-28-diana-agrees-divorce",
+      "date": "1996-02-28",
+      "topic": "politics",
+      "text": "28 February saw **Diana, Princess of Wales** agree to give the **Prince of Wales** a divorce, more than three years after they separated.",
+      "wiki": "Diana, Princess of Wales",
+      "youtube": "Diana agrees divorce 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960218/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Spaceman",
+          "by": "Babylon Zoo"
+        },
+        {
+          "pos": 2,
+          "title": "Anything",
+          "by": "3T"
+        },
+        {
+          "pos": 3,
+          "title": "Children",
+          "by": "Robert Miles"
+        },
+        {
+          "pos": 4,
+          "title": "I Got 5 on It",
+          "by": "Luniz"
+        },
+        {
+          "pos": 5,
+          "title": "Lifted",
+          "by": "Lighthouse Family"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Heat",
+          "by": "weekends ending 4 and 11 Feb"
+        },
+        {
+          "pos": 1,
+          "title": "Jumanji",
+          "by": "weekends ending 18 and 25 Feb"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Pocket Monsters Red and Green",
+    "developer": "Game Freak",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Game Boy"
+    ],
+    "genre": "Role-playing",
+    "reviewSource": "IGN",
+    "headline": "Gotta Catch 'Em All",
+    "gameplay": "Released in Japan on **27 February**, it sends the player across the **Kanto** region to beat eight Gym Leaders and become **Pokémon League Champion**, catching and training creatures along the way.",
+    "reception": "When it reached the West as *Pokémon Red and Blue*, IGN gave it a \"masterful\" 10 out of 10 and singled out the challenge to **catch 'em all**. Trading and battling between players drew particular praise.",
+    "impact": "It was the first instalment of the *Pokémon* series.",
+    "wiki": "Pokémon Red, Blue, and Yellow",
+    "youtube": "Pokemon Red Green Game Boy gameplay",
+    "source": "https://en.wikipedia.org/wiki/Pokémon_Red,_Blue,_and_Yellow"
+  }
+};
+window.ALL_DATA['1996-03'] = {
+  "month": "1996-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-03-13-dunblane-massacre",
+      "date": "1996-03-13",
+      "topic": "politics",
+      "text": "13 March saw a gunman kill **sixteen children and a teacher** at a primary school in **Dunblane**, Scotland, before killing himself. It was Britain's worst killing spree since Hungerford in 1987.",
+      "wiki": "Dunblane massacre",
+      "youtube": "Dunblane 1996 news report",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1996-03-17-how-deep-is-your-love",
+      "date": "1996-03-17",
+      "topic": "music",
+      "text": "17 March saw **Take That** at No. 1 with their Bee Gees cover *How Deep Is Your Love*, their final chart-topper after announcing their **split**. Oasis's *Don't Look Back in Anger* sat at No. 3.",
+      "wiki": "How Deep Is Your Love (Bee Gees song)",
+      "youtube": "Take That How Deep Is Your Love",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-03-17-legoland-windsor-opens",
+      "date": "1996-03-17",
+      "topic": "business",
+      "text": "17 March saw **Legoland Windsor** open to the public, the second Legoland in Europe.",
+      "wiki": "Legoland Windsor Resort",
+      "youtube": "Legoland Windsor 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-03-20-bse-cjd-link",
+      "date": "1996-03-20",
+      "topic": "science",
+      "text": "20 March saw Health Secretary **Stephen Dorrell** announce a link between **BSE-infected beef** and the fatal **variant CJD**. On 22 March the European Union banned exports of British beef.",
+      "wiki": "Bovine spongiform encephalopathy",
+      "youtube": "BSE CJD announcement 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1996-03-24-toy-story-record",
+      "date": "1996-03-24",
+      "topic": "film",
+      "text": "24 March saw *Toy Story* open at No. 1 with **£3,387,160**, a record for an animated film that beat *The Lion King*'s £2.5 million. It held top spot for **four weekends**.",
+      "wiki": "Toy Story",
+      "youtube": "Toy Story 1995 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-03-31-wrestlemania-xii",
+      "date": "1996-03-31",
+      "topic": "wrestling",
+      "text": "31 March saw **Shawn Michaels** win the WWF Championship from **Bret Hart** in sudden-death overtime of a **60-minute Iron Man match** at *WrestleMania XII* in Anaheim.",
+      "wiki": "WrestleMania XII",
+      "youtube": "WrestleMania XII Iron Man match",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960317/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "How Deep Is Your Love",
+          "by": "Take That"
+        },
+        {
+          "pos": 2,
+          "title": "Children",
+          "by": "Robert Miles"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Look Back in Anger",
+          "by": "Oasis"
+        },
+        {
+          "pos": 4,
+          "title": "Stupid Girl",
+          "by": "Garbage"
+        },
+        {
+          "pos": 5,
+          "title": "Give Me a Little More Time",
+          "by": "Gabrielle"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jumanji",
+          "by": "weekend ending 3 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Trainspotting",
+          "by": "weekend ending 10 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Get Shorty",
+          "by": "weekend ending 17 Mar"
+        },
+        {
+          "pos": 1,
+          "title": "Toy Story",
+          "by": "weekends ending 24 and 31 Mar"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Civilization II",
+    "developer": "MicroProse",
+    "publisher": "MicroProse",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Turn-based strategy",
+    "reviewSource": "PC Data (sales chart)",
+    "headline": "From Mud Huts to Alpha Centauri",
+    "gameplay": "Players guide a civilisation from a **primitive tribe** to dominance, either by **conquering every rival** or by building the technology to reach space. It came out in North America in **March**.",
+    "reception": "It was a **commercial hit**, reaching No. 2 on PC Data's US computer game chart for April 1996 and staying in the top 10 for most of the year. It has since appeared on many \"best games of all time\" lists.",
+    "impact": "It sold around **three million** copies by 2001 and was followed by *Civilization III*.",
+    "wiki": "Civilization II",
+    "youtube": "Civilization II 1996 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Civilization_II"
+  }
+};
+window.ALL_DATA['1996-04'] = {
+  "month": "1996-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-04-01-new-unitary-authorities",
+      "date": "1996-04-01",
+      "topic": "politics",
+      "text": "1 April saw new **unitary councils** take over across **Scotland and Wales**, as the 1994 local government acts came into force.",
+      "wiki": "Local Government etc. (Scotland) Act 1994",
+      "youtube": "Scotland local government reorganisation 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-04-01-john-squire-leaves-roses",
+      "date": "1996-04-01",
+      "topic": "music",
+      "text": "1 April saw **John Squire** announce he is leaving **the Stone Roses**. He was replaced by **Aziz Ibrahim**, formerly of Simply Red.",
+      "wiki": "John Squire",
+      "youtube": "John Squire Stone Roses 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-04-14-return-of-the-mack",
+      "date": "1996-04-14",
+      "topic": "music",
+      "text": "14 April saw **Mark Morrison** climb to No. 1 with *Return of the Mack*. Gina G's Eurovision entry *Ooh Aah... Just a Little Bit* was right behind at No. 2.",
+      "wiki": "Return of the Mack",
+      "youtube": "Mark Morrison Return of the Mack",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960414/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-04-16-south-east-staffordshire",
+      "date": "1996-04-16",
+      "topic": "politics",
+      "text": "16 April saw **Labour** take South East Staffordshire from the Conservatives on a **22-point swing**, cutting the Government's majority to just **three seats**.",
+      "wiki": "1996 South East Staffordshire by-election",
+      "youtube": "South East Staffordshire by-election 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-04-17-yorks-divorce",
+      "date": "1996-04-17",
+      "topic": "politics",
+      "text": "17 April saw the **Duke and Duchess of York** divorced after ten years of marriage.",
+      "wiki": "Sarah Ferguson",
+      "youtube": "Duke and Duchess of York divorce 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-04-21-twelve-monkeys-number-one",
+      "date": "1996-04-21",
+      "topic": "film",
+      "text": "21 April saw *12 Monkeys* end *Toy Story*'s run at the top of the UK box office with **£1,363,967**.",
+      "wiki": "12 Monkeys",
+      "youtube": "12 Monkeys trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-04-28-in-your-house-7",
+      "date": "1996-04-28",
+      "topic": "wrestling",
+      "text": "28 April saw **Shawn Michaels** keep the WWF Championship against **Diesel** in a **no-holds-barred** match at *In Your House 7* in Omaha.",
+      "wiki": "In Your House 7: Good Friends, Better Enemies",
+      "youtube": "WWF In Your House 7 Shawn Michaels Diesel",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960414/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Return of the Mack",
+          "by": "Mark Morrison"
+        },
+        {
+          "pos": 2,
+          "title": "Ooh Aah... Just a Little Bit",
+          "by": "Gina G"
+        },
+        {
+          "pos": 3,
+          "title": "Firestarter",
+          "by": "The Prodigy"
+        },
+        {
+          "pos": 4,
+          "title": "They Don't Care About Us",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 5,
+          "title": "The X-Files",
+          "by": "Mark Snow"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Toy Story",
+          "by": "weekends ending 7 and 14 Apr"
+        },
+        {
+          "pos": 1,
+          "title": "12 Monkeys",
+          "by": "weekends ending 21 and 28 Apr"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Resident Evil",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Survival horror",
+    "reviewSource": "Famitsu",
+    "headline": "Welcome to Survival Horror",
+    "gameplay": "**S.T.A.R.S.** members Chris Redfield and Jill Valentine must escape a **mansion full of zombies**, balancing combat, puzzles and a tight inventory. Directed by **Shinji Mikami**, it reached North America on **1 April** after a March debut in Japan.",
+    "reception": "*Famitsu* scored it **38 out of 40**, one of its three highest-rated games of 1996, and GameSpot called it almost as entertaining to watch as to play. GamePro found the story laughable but the pace gripping.",
+    "impact": "It launched Capcom's long-running *Resident Evil* series; the PAL release followed in August.",
+    "wiki": "Resident Evil (1996 video game)",
+    "youtube": "Resident Evil 1996 PlayStation gameplay",
+    "source": "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  }
+};
+window.ALL_DATA['1996-05'] = {
+  "month": "1996-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-05-02-local-elections-hoddle",
+      "date": "1996-05-02",
+      "topic": "politics",
+      "text": "2 May saw the **Conservatives lose 578 seats** in the local elections. The same day the FA named Chelsea manager **Glenn Hoddle** as England's next boss after Euro '96.",
+      "wiki": "Glenn Hoddle",
+      "youtube": "Glenn Hoddle England manager appointed 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-05-11-man-united-double",
+      "date": "1996-05-11",
+      "topic": "sport",
+      "text": "11 May saw **Manchester United** beat Liverpool 1–0 in the **FA Cup final**, six days after clinching the league. They became the first club to win **the Double twice**.",
+      "wiki": "1996 FA Cup final",
+      "youtube": "1996 FA Cup Final Man United Liverpool",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-05-19-gina-g-number-one",
+      "date": "1996-05-19",
+      "topic": "music",
+      "text": "19 May saw **Gina G** reach No. 1 with *Ooh Aah... Just a Little Bit*, the UK's Eurovision entry. It didn't win the contest but was the first Eurovision song to top the chart since 1982.",
+      "wiki": "Ooh Aah... Just a Little Bit",
+      "youtube": "Gina G Ooh Aah Just a Little Bit",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-05-19-slamboree-1996",
+      "date": "1996-05-19",
+      "topic": "wrestling",
+      "text": "19 May saw **The Giant** keep the WCW World Heavyweight Championship against **Sting** at *Slamboree* in Baton Rouge.",
+      "wiki": "Slamboree (1996)",
+      "youtube": "WCW Slamboree 1996 Giant Sting",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-05-20-jon-pertwee-dies",
+      "date": "1996-05-20",
+      "topic": "deaths",
+      "text": "20 May saw **Jon Pertwee**, the third Doctor in *Doctor Who* and TV's *Worzel Gummidge*, die aged 76 of a heart attack, shortly after the *Doctor Who* TV film came out.",
+      "wiki": "Jon Pertwee",
+      "youtube": "Jon Pertwee Doctor Who",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-05-30-duchess-of-york-title",
+      "date": "1996-05-30",
+      "topic": "politics",
+      "text": "30 May saw the **Yorks' divorce** completed. The former Duchess lost the style **HRH** and became Sarah, Duchess of York.",
+      "wiki": "Sarah Ferguson",
+      "youtube": "Sarah Duchess of York 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960519/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ooh Aah... Just a Little Bit",
+          "by": "Gina G"
+        },
+        {
+          "pos": 2,
+          "title": "Fastlove",
+          "by": "George Michael"
+        },
+        {
+          "pos": 3,
+          "title": "Return of the Mack",
+          "by": "Mark Morrison"
+        },
+        {
+          "pos": 4,
+          "title": "There's Nothing I Won't Do",
+          "by": "JX"
+        },
+        {
+          "pos": 5,
+          "title": "Nobody Knows",
+          "by": "The Tony Rich Project"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Birdcage",
+          "by": "weekend ending 5 May"
+        },
+        {
+          "pos": 1,
+          "title": "Executive Decision",
+          "by": "weekends ending 12 and 19 May"
+        },
+        {
+          "pos": 1,
+          "title": "Spy Hard",
+          "by": "weekend ending 26 May"
+        }
+      ]
+    }
+  ]
+};
+window.ALL_DATA['1996-06'] = {
+  "month": "1996-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-06-08-euro-96-opens",
+      "date": "1996-06-08",
+      "topic": "sport",
+      "text": "8 June saw **Euro '96** kick off in England, with the hosts held **1–1 by Switzerland** at Wembley.",
+      "wiki": "UEFA Euro 1996",
+      "youtube": "Euro 96 England Switzerland",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-06-15-manchester-bombing",
+      "date": "1996-06-15",
+      "topic": "politics",
+      "text": "15 June saw the **IRA** detonate a huge **lorry bomb** in Manchester city centre, causing massive damage but no deaths. The same day England beat **Scotland 2–0** at Wembley.",
+      "wiki": "1996 Manchester bombing",
+      "youtube": "Manchester bombing 1996 news",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1996-06-16-killing-me-softly",
+      "date": "1996-06-16",
+      "topic": "music",
+      "text": "16 June saw **the Fugees** in a third week at No. 1 with *Killing Me Softly*, their Roberta Flack cover. It became the **biggest-selling single of the year**. *Three Lions* sat at No. 4.",
+      "wiki": "Killing Me Softly with His Song",
+      "youtube": "Fugees Killing Me Softly",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-06-21-sex-pistols-reform",
+      "date": "1996-06-21",
+      "topic": "music",
+      "text": "21 June saw **the Sex Pistols** reunite to start their **78-date Filthy Lucre Tour**, their first shows since 1978.",
+      "wiki": "Filthy Lucre Tour",
+      "youtube": "Sex Pistols Filthy Lucre 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-06-23-king-of-the-ring-1996",
+      "date": "1996-06-23",
+      "topic": "wrestling",
+      "text": "23 June saw **Shawn Michaels** keep the WWF Championship against **the British Bulldog** at *King of the Ring* in Milwaukee, with Mr. Perfect as outside enforcer.",
+      "wiki": "King of the Ring (1996)",
+      "youtube": "WWF King of the Ring 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-06-23-the-rock-number-one",
+      "date": "1996-06-23",
+      "topic": "film",
+      "text": "23 June saw *The Rock* open at No. 1 at the UK box office with **£1,422,041**.",
+      "wiki": "The Rock (film)",
+      "youtube": "The Rock 1996 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-06-26-england-out-on-penalties",
+      "date": "1996-06-26",
+      "topic": "sport",
+      "text": "26 June saw **England** go out of Euro '96 in the semi-final, losing to **Germany on penalties** after a 1–1 draw. Germany beat the Czech Republic 2–1 in the final on 30 June.",
+      "wiki": "UEFA Euro 1996",
+      "youtube": "England Germany Euro 96 semi final penalties",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960616/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Killing Me Softly",
+          "by": "Fugees"
+        },
+        {
+          "pos": 2,
+          "title": "Mysterious Girl",
+          "by": "Peter Andre featuring Bubbler Ranx"
+        },
+        {
+          "pos": 3,
+          "title": "Always Be My Baby",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 4,
+          "title": "Three Lions",
+          "by": "Baddiel, Skinner & the Lightning Seeds"
+        },
+        {
+          "pos": 5,
+          "title": "Because You Loved Me",
+          "by": "Celine Dion"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "From Dusk till Dawn",
+          "by": "weekend ending 2 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "Up Close & Personal",
+          "by": "weekends ending 9 and 16 Jun"
+        },
+        {
+          "pos": 1,
+          "title": "The Rock",
+          "by": "weekends ending 23 and 30 Jun"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Super Mario 64",
+    "developer": "Nintendo EAD",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "Platform",
+    "reviewSource": "Maximum",
+    "headline": "Mario Goes 3D",
+    "gameplay": "Bowser has hidden the Power Stars of **Princess Peach's castle** inside magical paintings, and Mario roams large **open 3D worlds** to win them back. It launched with the Nintendo 64 in Japan on **23 June**.",
+    "reception": "It holds **94 out of 100** on Metacritic. *Maximum* picked out its sense of **freedom** and replayability, and it was the most anticipated game at E3 1996.",
+    "impact": "It was the first *Super Mario* game in 3D and the year's best-selling home video game worldwide. UK players waited until March 1997.",
+    "wiki": "Super Mario 64",
+    "youtube": "Super Mario 64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_64"
+  }
+};
+window.ALL_DATA['1996-07'] = {
+  "month": "1996-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-07-05-dolly-the-sheep",
+      "date": "1996-07-05",
+      "topic": "science",
+      "text": "5 July saw **Dolly the sheep**, the first mammal cloned from an **adult cell**, born at the **Roslin Institute** in Scotland.",
+      "wiki": "Dolly (sheep)",
+      "youtube": "Dolly the sheep cloning",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-07-07-mission-impossible-number-one",
+      "date": "1996-07-07",
+      "topic": "film",
+      "text": "7 July saw *Mission: Impossible* open at No. 1 at the UK box office with **£4,161,780**. It stayed top for three weekends.",
+      "wiki": "Mission: Impossible (film)",
+      "youtube": "Mission Impossible 1996 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-07-07-bash-at-the-beach-1996",
+      "date": "1996-07-07",
+      "topic": "wrestling",
+      "text": "7 July saw **Hulk Hogan** side with **the Outsiders**, Kevin Nash and Scott Hall, against Randy Savage, Sting and Lex Luger at WCW's *Bash at the Beach*. The match ended in a **no contest**.",
+      "wiki": "Bash at the Beach (1996)",
+      "youtube": "Bash at the Beach 1996 Hogan heel turn",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-07-14-forever-love-number-one",
+      "date": "1996-07-14",
+      "topic": "music",
+      "text": "14 July saw **Gary Barlow** go straight in at No. 1 with *Forever Love*, the first solo chart-topper by a former Take That member. **Spice Girls**' debut *Wannabe*, out on 8 July, entered at No. 3.",
+      "wiki": "Forever Love (Gary Barlow song)",
+      "youtube": "Gary Barlow Forever Love",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-07-19-olympic-gold-redgrave",
+      "date": "1996-07-19",
+      "topic": "sport",
+      "text": "19 July saw the **Atlanta Olympics** open. Britain's only gold came in the coxless pair from **Steve Redgrave and Matthew Pinsent**, among 15 medals in all.",
+      "wiki": "Great Britain at the 1996 Summer Olympics",
+      "youtube": "Redgrave Pinsent Atlanta 1996 gold",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-07-22-rob-collins-dies",
+      "date": "1996-07-22",
+      "topic": "deaths",
+      "text": "22 July saw **Rob Collins**, keyboardist with **the Charlatans**, killed in a car crash near Monmouth.",
+      "wiki": "Rob Collins (musician)",
+      "youtube": "The Charlatans Rob Collins",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-07-30-shearer-world-record",
+      "date": "1996-07-30",
+      "topic": "sport",
+      "text": "30 July saw **Alan Shearer** become the world's most expensive footballer in a **£15 million** move from Blackburn Rovers to **Newcastle United**.",
+      "wiki": "Alan Shearer",
+      "youtube": "Alan Shearer signs for Newcastle 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960714/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Forever Love",
+          "by": "Gary Barlow"
+        },
+        {
+          "pos": 2,
+          "title": "Killing Me Softly",
+          "by": "Fugees"
+        },
+        {
+          "pos": 3,
+          "title": "Wannabe",
+          "by": "Spice Girls"
+        },
+        {
+          "pos": 4,
+          "title": "Born Slippy",
+          "by": "Underworld"
+        },
+        {
+          "pos": 5,
+          "title": "Mysterious Girl",
+          "by": "Peter Andre featuring Bubbler Ranx"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mission: Impossible",
+          "by": "weekends ending 7, 14 and 21 Jul"
+        },
+        {
+          "pos": 1,
+          "title": "Twister",
+          "by": "weekend ending 28 Jul"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Nights into Dreams",
+    "developer": "Sonic Team",
+    "publisher": "Sega",
+    "platforms": [
+      "Sega Saturn"
+    ],
+    "genre": "Action",
+    "reviewSource": "Computer and Video Games",
+    "headline": "Flying Through Nightopia",
+    "gameplay": "Teenagers Elliot and Claris enter the dream world of **Nightopia**, where the exiled Nightmaren **NiGHTS** flies through their dreams against the clock to stop the evil **Wizeman**. It came out in Japan on **5 July**.",
+    "reception": "*Computer and Video Games* called it \"one of the most sensational video games EVER made\", and Tom Guise called it the perfect evolution of a Sonic game. It topped the Japanese all-format chart.",
+    "impact": "It was the best-selling Saturn game in Japan in 1996 and one of the Saturn's top sellers in the UK; Europe got it on 5 September.",
+    "wiki": "Nights into Dreams",
+    "youtube": "NiGHTS into Dreams Saturn gameplay",
+    "source": "https://en.wikipedia.org/wiki/Nights_into_Dreams"
+  }
+};
+window.ALL_DATA['1996-08'] = {
+  "month": "1996-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-08-09-frank-whittle-dies",
+      "date": "1996-08-09",
+      "topic": "deaths",
+      "text": "9 August saw **Sir Frank Whittle**, inventor of the **turbojet engine**, die aged 89 at his home in Maryland.",
+      "wiki": "Frank Whittle",
+      "youtube": "Frank Whittle jet engine",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-08-10-oasis-knebworth",
+      "date": "1996-08-10",
+      "topic": "music",
+      "text": "10 August saw **Oasis** play the first of two nights at **Knebworth** to 125,000 people a night. More than **2.5 million** applied for tickets, a British record.",
+      "wiki": "Knebworth 1996",
+      "youtube": "Oasis Knebworth 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-08-11-independence-day-record",
+      "date": "1996-08-11",
+      "topic": "film",
+      "text": "11 August saw *Independence Day* open with **£7,005,905**, smashing *Jurassic Park*'s UK opening record. It stayed at No. 1 for **seven weekends** and was the year's top film.",
+      "wiki": "Independence Day (1996 film)",
+      "youtube": "Independence Day 1996 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-08-18-wannabe-number-one",
+      "date": "1996-08-18",
+      "topic": "music",
+      "text": "18 August saw **Spice Girls** hold No. 1 with *Wannabe* on its way to **seven weeks** at the top. It remains the biggest-selling single by a girl group.",
+      "wiki": "Wannabe",
+      "youtube": "Spice Girls Wannabe",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-08-18-summerslam-1996",
+      "date": "1996-08-18",
+      "topic": "wrestling",
+      "text": "18 August saw **Shawn Michaels** keep the WWF title against **Vader** at *SummerSlam* in Cleveland. A week earlier, **Hollywood Hogan** had won the WCW title from the Giant at *Hog Wild*.",
+      "wiki": "SummerSlam (1996)",
+      "youtube": "SummerSlam 1996 Shawn Michaels Vader",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-08-28-charles-diana-divorce",
+      "date": "1996-08-28",
+      "topic": "politics",
+      "text": "28 August saw the **Prince and Princess of Wales** divorced after fifteen years of marriage. Diana lost the style **Royal Highness**.",
+      "wiki": "Diana, Princess of Wales",
+      "youtube": "Charles and Diana divorce 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960818/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Wannabe",
+          "by": "Spice Girls"
+        },
+        {
+          "pos": 2,
+          "title": "Why",
+          "by": "3T featuring Michael Jackson"
+        },
+        {
+          "pos": 3,
+          "title": "We've Got It Goin' On",
+          "by": "Backstreet Boys"
+        },
+        {
+          "pos": 4,
+          "title": "Macarena",
+          "by": "Los del Río"
+        },
+        {
+          "pos": 5,
+          "title": "How Bizarre",
+          "by": "OMC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Twister",
+          "by": "weekend ending 4 Aug"
+        },
+        {
+          "pos": 1,
+          "title": "Independence Day",
+          "by": "weekends ending 11, 18 and 25 Aug"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Quake",
+    "developer": "id Software",
+    "publisher": "GT Interactive",
+    "platforms": [
+      "MS-DOS"
+    ],
+    "genre": "First-person shooter",
+    "reviewSource": "GameSpot",
+    "headline": "Gothic Horror in Full 3D",
+    "gameplay": "Teleport experiments called **Slipgates** let a hostile force invade Earth, and a lone soldier goes through them to destroy it, across military bases and **gothic, Lovecraftian** realms. The European release followed on **25 August**.",
+    "reception": "GameSpot scored it **9.3 out of 10** and praised its **fully 3D environments** and skill-based deathmatch maps. *PC Gamer* gave it 90%, and *Computer and Video Games* gave it 5 out of 5.",
+    "impact": "It was the first game in the *Quake* series and the successor to id's *Doom*.",
+    "wiki": "Quake (video game)",
+    "youtube": "Quake 1996 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Quake_(video_game)"
+  }
+};
+window.ALL_DATA['1996-09'] = {
+  "month": "1996-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-09-04-changing-rooms-begins",
+      "date": "1996-09-04",
+      "topic": "business",
+      "text": "4 September saw BBC2 show the first episode of the DIY makeover show *Changing Rooms*.",
+      "wiki": "Changing Rooms",
+      "youtube": "Changing Rooms BBC 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-09-04-oasis-mtv-awards",
+      "date": "1996-09-04",
+      "topic": "music",
+      "text": "4 September saw **Liam Gallagher** make obscene gestures at brother Noel, spit beer and walk off during **Oasis**'s *Champagne Supernova* at the **MTV Video Music Awards** in New York.",
+      "wiki": "Oasis (band)",
+      "youtube": "Oasis MTV VMA 1996 Champagne Supernova",
+      "source": "https://en.wikipedia.org/wiki/1996_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-09-05-harding-labour-donation",
+      "date": "1996-09-05",
+      "topic": "politics",
+      "text": "5 September saw Chelsea vice-chairman **Matthew Harding** give **£1 million** to Labour, the largest donation the party had ever had from an individual.",
+      "wiki": "Matthew Harding",
+      "youtube": "Matthew Harding Chelsea",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-09-15-ready-or-not-number-one",
+      "date": "1996-09-15",
+      "topic": "music",
+      "text": "15 September saw **the Fugees** back at No. 1 with *Ready or Not*, swapping places with Peter Andre's *Flava*. *Wannabe* was still at No. 4 after ten weeks.",
+      "wiki": "Ready or Not (Fugees song)",
+      "youtube": "Fugees Ready or Not",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960915/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-09-15-fall-brawl-1996",
+      "date": "1996-09-15",
+      "topic": "wrestling",
+      "text": "15 September saw the **nWo**, Hollywood Hogan, Scott Hall, Kevin Nash and a fake Sting, beat Team WCW in **WarGames** at *Fall Brawl* in Winston-Salem.",
+      "wiki": "Fall Brawl '96: War Games",
+      "youtube": "WCW Fall Brawl 1996 War Games nWo",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-09-24-cadbury-fuse",
+      "date": "1996-09-24",
+      "topic": "business",
+      "text": "24 September saw **Cadbury** launch the **Fuse** bar. It sold **40 million** in its first week and was the UK's favourite chocolate bar by December.",
+      "wiki": "Fuse (chocolate bar)",
+      "youtube": "Cadbury Fuse advert 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-09-29-last-man-standing",
+      "date": "1996-09-29",
+      "topic": "film",
+      "text": "29 September saw *Last Man Standing* end *Independence Day*'s seven-weekend run at the UK box office.",
+      "wiki": "Last Man Standing (1996 film)",
+      "youtube": "Last Man Standing 1996 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19960915/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ready or Not",
+          "by": "Fugees"
+        },
+        {
+          "pos": 2,
+          "title": "Flava",
+          "by": "Peter Andre"
+        },
+        {
+          "pos": 3,
+          "title": "Breakfast at Tiffany's",
+          "by": "Deep Blue Something"
+        },
+        {
+          "pos": 4,
+          "title": "Wannabe",
+          "by": "Spice Girls"
+        },
+        {
+          "pos": 5,
+          "title": "I've Got a Little Puppy",
+          "by": "The Smurfs"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Independence Day",
+          "by": "weekends ending 1, 8, 15 and 22 Sep"
+        },
+        {
+          "pos": 1,
+          "title": "Last Man Standing",
+          "by": "weekend ending 29 Sep"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Crash Bandicoot",
+    "developer": "Naughty Dog",
+    "publisher": "Sony Computer Entertainment",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Platform",
+    "reviewSource": "GameFan",
+    "headline": "Sony Gets a Mascot",
+    "gameplay": "Genetically enhanced bandicoot **Crash** sets out to foil **Doctor Neo Cortex**'s plans for world domination and rescue Tawna. The camera mostly trails **behind** Crash, with some side-scrolling stages. It reached North America on **9 September**.",
+    "reception": "*GameFan* gave it a perfect score and *Electronic Gaming Monthly* made it Game of the Month, though GameSpot called the gameplay \"flat as roadkill\". The **shifting perspectives** were widely liked.",
+    "impact": "It launched the *Crash Bandicoot* series; Europe got it on 8 November.",
+    "wiki": "Crash Bandicoot (video game)",
+    "youtube": "Crash Bandicoot 1996 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)"
+  }
+};
+window.ALL_DATA['1996-12'] = {
+  "month": "1996-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-12-07-gorst-resigns-whip",
+      "date": "1996-12-07",
+      "topic": "politics",
+      "text": "7 December saw Conservative MP **Sir John Gorst** resign the party whip, leaving **John Major**'s government **without a Commons majority**.",
+      "wiki": "John Gorst",
+      "youtube": "John Major government majority 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-12-10-british-nobel-winners",
+      "date": "1996-12-10",
+      "topic": "science",
+      "text": "10 December saw **Harold Kroto** share the Nobel Prize in Chemistry for discovering **fullerenes**, and **James Mirrlees** share the economics prize.",
+      "wiki": "Harry Kroto",
+      "youtube": "Harold Kroto fullerenes",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-12-11-willie-rushton-dies",
+      "date": "1996-12-11",
+      "topic": "deaths",
+      "text": "11 December saw comedian **Willie Rushton** die aged 59 of a heart attack, ten years after **jokingly predicting** it.",
+      "wiki": "Willie Rushton",
+      "youtube": "Willie Rushton",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-12-15-dunblane-number-one",
+      "date": "1996-12-15",
+      "topic": "music",
+      "text": "15 December saw **Dunblane**'s charity cover of *Knockin' on Heaven's Door* go straight in at No. 1. Spice Girls' *2 Become 1*, the fastest-selling single of 1996, then took the **Christmas No. 1**.",
+      "wiki": "Dunblane massacre",
+      "youtube": "Knockin on Heavens Door Dunblane 1996",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19961215/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-12-15-101-dalmatians-record",
+      "date": "1996-12-15",
+      "topic": "film",
+      "text": "15 December saw *101 Dalmatians* open at No. 1 with **£2,360,762**, a record for a December opening. It stayed top through Christmas.",
+      "wiki": "101 Dalmatians (1996 film)",
+      "youtube": "101 Dalmatians 1996 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1996-12-18-unemployment-below-two-million",
+      "date": "1996-12-18",
+      "topic": "business",
+      "text": "18 December saw **unemployment fall below two million** for the first time in almost six years, yet the Conservatives still trailed Labour in the polls.",
+      "wiki": "1996 in the United Kingdom",
+      "youtube": "UK unemployment 1996",
+      "source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1996-12-29-starrcade-1996",
+      "date": "1996-12-29",
+      "topic": "wrestling",
+      "text": "29 December saw **Roddy Piper** beat **Hollywood Hogan** by submission at WCW's *Starrcade* in Nashville, two weeks after **Sycho Sid** beat Bret Hart at the WWF's *In Your House 12*.",
+      "wiki": "Starrcade (1996)",
+      "youtube": "Starrcade 1996 Piper Hogan",
+      "source": "https://en.wikipedia.org/wiki/1996_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19961215/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Knockin' on Heaven's Door / Throw These Guns Away",
+          "by": "Dunblane"
+        },
+        {
+          "pos": 2,
+          "title": "Un-Break My Heart",
+          "by": "Toni Braxton"
+        },
+        {
+          "pos": 3,
+          "title": "One & One",
+          "by": "Robert Miles featuring Maria Nayler"
+        },
+        {
+          "pos": 4,
+          "title": "A Different Beat",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 5,
+          "title": "Horny",
+          "by": "Mark Morrison"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office No. 1s",
+      "kind": "film",
+      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Long Kiss Goodnight",
+          "by": "weekend ending 1 Dec"
+        },
+        {
+          "pos": 1,
+          "title": "Jingle All the Way",
+          "by": "weekend ending 8 Dec"
+        },
+        {
+          "pos": 1,
+          "title": "101 Dalmatians",
+          "by": "weekends ending 15, 22 and 29 Dec"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Command & Conquer: Red Alert",
+    "developer": "Westwood Studios",
+    "publisher": "Westwood Studios",
+    "platforms": [
+      "MS-DOS",
+      "Windows"
+    ],
+    "genre": "Real-time strategy",
+    "reviewSource": "PC Data (sales chart)",
+    "headline": "Cold War Goes Hot",
+    "gameplay": "A prequel to *Command & Conquer* set in an **alternate history** where the **Allies** battle an aggressive **Soviet Union** for Europe. It reached Europe on **4 December**.",
+    "reception": "It debuted at **No. 2** on PC Data's US chart for November 1996 and was the year's seventh-best-selling computer game in the US. It is widely considered one of the greatest games ever made.",
+    "impact": "EA made it **freeware** in 2008; a PlayStation version followed in 1997.",
+    "wiki": "Command & Conquer: Red Alert",
+    "youtube": "Command and Conquer Red Alert 1996 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Command_&_Conquer:_Red_Alert"
+  }
+};
