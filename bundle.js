@@ -31230,3 +31230,2871 @@ window.ALL_DATA['1999-12'] = {
     "source": "https://en.wikipedia.org/wiki/Quake_III_Arena"
   }
 };
+window.ALL_DATA['2000-01'] = {
+  "month": "2000-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-01-01-millennium-bug-fizzles",
+      "date": "2000-01-01",
+      "topic": "tech",
+      "text": "1 January saw the **millennium bug** arrive and achieve very little. Years of warnings about computers mistaking 2000 for 1900 ended with most of them **carrying on as normal**.",
+      "wiki": "Year 2000 problem",
+      "youtube": "Y2K millennium bug news January 2000",
+      "source": "https://en.wikipedia.org/wiki/2000",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-10-aol-time-warner",
+      "date": "2000-01-10",
+      "topic": "business",
+      "text": "10 January saw **America Online** announce a merger with **Time Warner**, with the internet company as the buyer. It went on to become one of the most infamous deals in corporate history.",
+      "wiki": "Merger of AOL and Time Warner",
+      "youtube": "AOL Time Warner merger announced January 2000",
+      "source": "https://en.wikipedia.org/wiki/Merger_of_AOL_and_Time_Warner",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-12-pinochet-unfit",
+      "date": "2000-01-12",
+      "topic": "politics",
+      "text": "12 January saw Home Secretary **Jack Straw** accept medical evidence that **Augusto Pinochet** was unfit to stand trial in Spain. The former Chilean dictator had been under house arrest in Surrey since 1998.",
+      "wiki": "Indictment and arrest of Augusto Pinochet",
+      "youtube": "Pinochet Jack Straw January 2000 news",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-14-trigger-happy-tv",
+      "date": "2000-01-14",
+      "topic": "film",
+      "text": "14 January saw *Trigger Happy TV* begin on **Channel 4**. **Dom Joly** spent it playing deadpan practical jokes on the public in front of a hidden camera.",
+      "wiki": "Trigger Happy TV",
+      "youtube": "Trigger Happy TV Dom Joly series 1",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-01-22-manics-number-one",
+      "date": "2000-01-22",
+      "topic": "music",
+      "text": "22 January saw the **Manic Street Preachers** at No. 1 with *The Masses Against the Classes*. It opens with **Noam Chomsky**, ends with **Albert Camus**, and was deleted on the day it came out.",
+      "wiki": "The Masses Against the Classes",
+      "youtube": "Manic Street Preachers The Masses Against the Classes",
+      "source": "https://en.wikipedia.org/wiki/The_Masses_Against_the_Classes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-23-royal-rumble-2000",
+      "date": "2000-01-23",
+      "topic": "wrestling",
+      "text": "23 January saw **The Rock** win the *Royal Rumble* at Madison Square Garden, throwing out **Big Show** last. Earlier **Triple H** kept the WWF Championship in a street fight with **Cactus Jack**.",
+      "wiki": "Royal Rumble (2000)",
+      "youtube": "Royal Rumble 2000 Triple H Cactus Jack",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-27-dinnerladies-ends",
+      "date": "2000-01-27",
+      "topic": "film",
+      "text": "27 January saw the last *Dinnerladies* on **BBC One**. Victoria Wood's canteen comedy closed with Bren and Tony making plans to move to **Scotland**.",
+      "wiki": "Dinnerladies (TV series)",
+      "youtube": "Dinnerladies final episode Victoria Wood",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-01-28-nigel-jones-attack",
+      "date": "2000-01-28",
+      "topic": "politics",
+      "text": "28 January saw Liberal Democrat MP **Nigel Jones** attacked with a sword at his office in **Cheltenham**. His assistant, councillor **Andrew Pennington**, was killed defending him and was later awarded the **George Medal**.",
+      "wiki": "Nigel Jones, Baron Jones of Cheltenham",
+      "youtube": "Andrew Pennington Cheltenham George Medal",
+      "source": "https://en.wikipedia.org/wiki/Nigel_Jones,_Baron_Jones_of_Cheltenham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-31-harold-shipman-convicted",
+      "date": "2000-01-31",
+      "topic": "politics",
+      "text": "31 January saw GP **Harold Shipman** convicted of murdering **15 patients** and jailed for life. A public inquiry later concluded that the true number was far higher.",
+      "wiki": "Harold Shipman",
+      "youtube": "Harold Shipman guilty verdict January 2000 news",
+      "source": "https://en.wikipedia.org/wiki/Harold_Shipman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Masses Against the Classes",
+          "by": "Manic Street Preachers"
+        },
+        {
+          "pos": 2,
+          "title": "U Know What's Up",
+          "by": "Donell Jones"
+        },
+        {
+          "pos": 3,
+          "title": "Re-Rewind (The Crowd Say Bo Selecta)",
+          "by": "Artful Dodger ft. Craig David"
+        },
+        {
+          "pos": 4,
+          "title": "I Have a Dream / Seasons in the Sun",
+          "by": "Westlife"
+        },
+        {
+          "pos": 5,
+          "title": "More Than I Needed to Know",
+          "by": "Scooch"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (17 January, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-01-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 2000",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Tomorrow Never Dies",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Tomb Raider: The Last Revelation",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Championship Manager 99/00",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Medal of Honor",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 January 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 January 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000107&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sleepy Hollow",
+          "by": "£2,848,933, new"
+        },
+        {
+          "pos": 2,
+          "title": "The World Is Not Enough",
+          "by": "£981,999, week 7"
+        },
+        {
+          "pos": 3,
+          "title": "Inspector Gadget",
+          "by": "£626,564, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Sixth Sense",
+          "by": "£556,488, week 10"
+        },
+        {
+          "pos": 5,
+          "title": "Blue Streak",
+          "by": "£526,125, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gran Turismo 2",
+    "developer": "Polyphony Digital",
+    "publisher": "Sony Computer Entertainment",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Racing simulation",
+    "headline": "Six Hundred and Fifty Cars and Nowhere to Park",
+    "gameplay": "Nearly **650 cars** and **27 tracks**, now including rally stages. You start with something modest and win your way up to something unwise. It came out in Europe on **28 January**.",
+    "reception": "Critics admired it, though *NextGen* complained of a **rushed** production and it looked much like the first game.",
+    "impact": "It sold **130,000** copies in its first UK weekend, beating *Ocarina of Time* to become Britain's fastest-selling game at that point.",
+    "wiki": "Gran Turismo 2",
+    "youtube": "Gran Turismo 2 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Gran_Turismo_2"
+  }
+};
+window.ALL_DATA['2000-02'] = {
+  "month": "2000-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-02-10-stansted-hijack-ends",
+      "date": "2000-02-10",
+      "topic": "politics",
+      "text": "10 February saw a four-day hijack end peacefully at **Stansted**. The Ariana Boeing 727 had been seized in **Afghanistan** by men fleeing the Taliban, and everyone still aboard was freed.",
+      "wiki": "2006 Afghan hijackers case",
+      "youtube": "Stansted hijack Afghan plane February 2000",
+      "source": "https://www.rte.ie/news/2000/0210/5515-hijack/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-02-11-rbs-wins-natwest",
+      "date": "2000-02-11",
+      "topic": "business",
+      "text": "11 February saw **Royal Bank of Scotland** win its hostile bid for the much larger **NatWest**, beating Bank of Scotland. It was the biggest takeover in British history up to then. In **2008** the government had to rescue the enlarged group.",
+      "wiki": "NatWest",
+      "youtube": "Royal Bank of Scotland NatWest takeover 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-02-11-stormont-suspended",
+      "date": "2000-02-11",
+      "topic": "politics",
+      "text": "11 February saw the **Northern Ireland Assembly** suspended, only weeks after it had taken power. Direct rule lasted until **30 May**.",
+      "wiki": "Northern Ireland Assembly",
+      "youtube": "Northern Ireland Assembly suspended February 2000",
+      "source": "https://en.wikipedia.org/wiki/Northern_Ireland_Assembly",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-02-12-charles-schulz-dies",
+      "date": "2000-02-12",
+      "topic": "deaths",
+      "text": "12 February saw **Charles M. Schulz** die at 77. His last original *Peanuts* strip was printed the next day, almost **50 years** after the first.",
+      "wiki": "Charles M. Schulz",
+      "youtube": "Charles Schulz last Peanuts strip 2000",
+      "source": "https://en.wikipedia.org/wiki/2000",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-02-13-toy-story-2-record",
+      "date": "2000-02-13",
+      "topic": "film",
+      "text": "13 February saw *Toy Story 2* finish a record British weekend, taking **£7.76 million** in three days. It beat *The Phantom Menace* and stayed at No. 1 for **seven weeks**.",
+      "wiki": "Toy Story 2",
+      "youtube": "Toy Story 2 trailer 1999",
+      "source": "https://en.wikipedia.org/wiki/List_of_2000_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-02-17-windows-2000",
+      "date": "2000-02-17",
+      "topic": "tech",
+      "text": "17 February saw **Microsoft** put *Windows 2000* on sale. Despite the party-ready name, it was the successor to **Windows NT** and meant for offices and servers.",
+      "wiki": "Windows 2000",
+      "youtube": "Windows 2000 launch February 2000",
+      "source": "https://en.wikipedia.org/wiki/Windows_2000",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-02-19-oasis-go-let-it-out",
+      "date": "2000-02-19",
+      "topic": "music",
+      "text": "19 February saw **Oasis** at No. 1 with *Go Let It Out*. It was their first single since **Bonehead** and **Guigsy** left.",
+      "wiki": "Go Let It Out",
+      "youtube": "Oasis Go Let It Out video",
+      "source": "https://en.wikipedia.org/wiki/Go_Let_It_Out",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-02-23-stanley-matthews-dies",
+      "date": "2000-02-23",
+      "topic": "deaths",
+      "text": "23 February saw **Sir Stanley Matthews** die at 85. The Wizard of Dribble played top-flight football until he was **50**, and was knighted while still a player.",
+      "wiki": "Stanley Matthews",
+      "youtube": "Stanley Matthews Wizard of Dribble tribute",
+      "source": "https://en.wikipedia.org/wiki/Stanley_Matthews",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-02-27-leicester-league-cup",
+      "date": "2000-02-27",
+      "topic": "sport",
+      "text": "27 February saw **Leicester City** beat Tranmere Rovers **2–1** in the last League Cup final at the old Wembley. Matt Elliott scored first for Leicester, and David Kelly equalised for a Tranmere side down to **ten men**.",
+      "wiki": "2000 Football League Cup final",
+      "youtube": "Leicester Tranmere 2000 League Cup final",
+      "source": "https://en.wikipedia.org/wiki/2000_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-02-27-no-way-out-2000",
+      "date": "2000-02-27",
+      "topic": "wrestling",
+      "text": "27 February saw **Triple H** beat **Cactus Jack** in Hell in a Cell at *No Way Out*. Jack had agreed to retire if he lost, a promise that held for **five weeks**.",
+      "wiki": "No Way Out (2000)",
+      "youtube": "No Way Out 2000 Triple H Cactus Jack Hell in a Cell",
+      "source": "https://en.wikipedia.org/wiki/No_Way_Out_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000213/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Go Let It Out",
+          "by": "Oasis"
+        },
+        {
+          "pos": 2,
+          "title": "Rise",
+          "by": "Gabrielle"
+        },
+        {
+          "pos": 3,
+          "title": "Move Your Body",
+          "by": "Eiffel 65"
+        },
+        {
+          "pos": 4,
+          "title": "Adelante",
+          "by": "Sash!"
+        },
+        {
+          "pos": 5,
+          "title": "Dolphins Were Monkeys",
+          "by": "Ian Brown"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (17 February, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-02-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gran Turismo 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Toy Story 2",
+          "by": "PlayStation / PC / Nintendo 64"
+        },
+        {
+          "pos": 3,
+          "title": "Pokémon Blue",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 4,
+          "title": "Pokémon Red",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "The Sims",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 February 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 February 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000204&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "American Beauty",
+          "by": "£2,836,678, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "House on Haunted Hill",
+          "by": "£1,068,862, new"
+        },
+        {
+          "pos": 3,
+          "title": "Double Jeopardy",
+          "by": "£876,773, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Angela's Ashes",
+          "by": "£554,655, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Sleepy Hollow",
+          "by": "£463,992, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Sims",
+    "developer": "Maxis",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Life simulation",
+    "headline": "At Last, a Game About Doing the Washing-Up",
+    "gameplay": "Build a house, fill it with little people and see to their jobs, friendships and **bladders**. There is no way to win. They speak **Simlish**, which means nothing and is perfectly clear. It reached Europe on **11 February**.",
+    "reception": "Reviews were superb, with an average of **92** on Metacritic.",
+    "impact": "By 2002 it had passed *Myst* as the **best-selling PC game** up to that time, with more than 6.3 million sold.",
+    "wiki": "The Sims (video game)",
+    "youtube": "The Sims 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/The_Sims_(video_game)"
+  }
+};
+window.ALL_DATA['2000-03'] = {
+  "month": "2000-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-03-02-pinochet-leaves",
+      "date": "2000-03-02",
+      "topic": "politics",
+      "text": "2 March saw **Augusto Pinochet** leave Britain, let off extradition on health grounds. On landing in Santiago he rose from his **wheelchair** to greet his supporters.",
+      "wiki": "Augusto Pinochet",
+      "youtube": "Pinochet returns to Chile wheelchair March 2000",
+      "source": "https://en.wikipedia.org/wiki/Augusto_Pinochet",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-03-03-brit-awards-2000",
+      "date": "2000-03-03",
+      "topic": "music",
+      "text": "3 March saw **Travis** win Best Group and Best Album at the **Brit Awards** in Earls Court. The **Spice Girls** collected the outstanding contribution prize without Geri Halliwell, but thanked her.",
+      "wiki": "Brit Awards 2000",
+      "youtube": "Brit Awards 2000 Spice Girls outstanding contribution",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-03-04-playstation-2-japan",
+      "date": "2000-03-04",
+      "topic": "games",
+      "text": "4 March saw Sony launch the **PlayStation 2** in Japan. More than **10,000** people queued across Tokyo, some of them for four days. Britain had to wait until November.",
+      "wiki": "PlayStation 2",
+      "youtube": "PlayStation 2 Japan launch March 2000",
+      "source": "https://en.wikipedia.org/wiki/PlayStation_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-03-10-dotcom-peak",
+      "date": "2000-03-10",
+      "topic": "business",
+      "text": "10 March saw the **dot-com bubble** reach its peak, with the American Nasdaq index above **5,000**. By October 2002 it had lost **78%** of that.",
+      "wiki": "Dot-com bubble",
+      "youtube": "dot-com bubble Nasdaq peak March 2000",
+      "source": "https://en.wikipedia.org/wiki/Dot-com_bubble",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-03-15-bmw-sells-rover",
+      "date": "2000-03-15",
+      "topic": "business",
+      "text": "15 March saw **BMW** announce plans to sell the **Rover Group**. A London firm called **Alchemy** was the favourite to buy it, though it did not turn out that way.",
+      "wiki": "Rover Group",
+      "youtube": "BMW sells Rover March 2000 Longbridge news",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-03-17-clockwork-orange-returns",
+      "date": "2000-03-17",
+      "topic": "film",
+      "text": "17 March saw *A Clockwork Orange* back in British cinemas after **27 years**. **Stanley Kubrick** had withdrawn it himself in 1973, and it returned only after his death.",
+      "wiki": "A Clockwork Orange (film)",
+      "youtube": "A Clockwork Orange 2000 UK re-release",
+      "source": "https://en.wikipedia.org/wiki/A_Clockwork_Orange_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-03-19-uncensored-2000",
+      "date": "2000-03-19",
+      "topic": "wrestling",
+      "text": "19 March saw **Hulk Hogan** beat **Ric Flair** in a strap match at WCW's *Uncensored* in Miami. It was a main event that would have been enormous in **1990**.",
+      "wiki": "Uncensored (2000)",
+      "youtube": "WCW Uncensored 2000 Hogan Flair strap match",
+      "source": "https://en.wikipedia.org/wiki/2000_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2000-03-26-putin-elected",
+      "date": "2000-03-26",
+      "topic": "politics",
+      "text": "26 March saw **Vladimir Putin** elected president of Russia, winning in the **first round**. He had been acting president since **Boris Yeltsin** resigned on New Year's Eve.",
+      "wiki": "2000 Russian presidential election",
+      "youtube": "Putin elected president March 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_Russian_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-03-26-american-beauty-oscars",
+      "date": "2000-03-26",
+      "topic": "film",
+      "text": "26 March saw *American Beauty* win **five Oscars**, including Best Picture. Its British director, **Sam Mendes**, had never made a film before.",
+      "wiki": "72nd Academy Awards",
+      "youtube": "American Beauty Best Picture Oscars 2000",
+      "source": "https://en.wikipedia.org/wiki/72nd_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-03-27-ian-dury-dies",
+      "date": "2000-03-27",
+      "topic": "deaths",
+      "text": "27 March saw **Ian Dury** die at 57. With the **Blockheads** he took music hall and punk to No. 1 in *Hit Me with Your Rhythm Stick*.",
+      "wiki": "Ian Dury",
+      "youtube": "Ian Dury Hit Me With Your Rhythm Stick",
+      "source": "https://en.wikipedia.org/wiki/Ian_Dury",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-03-30-da-ali-g-show",
+      "date": "2000-03-30",
+      "topic": "film",
+      "text": "30 March saw *Da Ali G Show* begin on **Channel 4**. **Sacha Baron Cohen** interviewed eminent people who did not know he was joking, and also introduced a Kazakh reporter named **Borat**.",
+      "wiki": "Da Ali G Show",
+      "youtube": "Da Ali G Show 2000 Channel 4",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000312/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't Give Up",
+          "by": "Chicane ft. Bryan Adams"
+        },
+        {
+          "pos": 2,
+          "title": "American Pie",
+          "by": "Madonna"
+        },
+        {
+          "pos": 3,
+          "title": "Pure Shores",
+          "by": "All Saints"
+        },
+        {
+          "pos": 4,
+          "title": "Mama Told Me Not to Come",
+          "by": "Tom Jones & Stereophonics"
+        },
+        {
+          "pos": 5,
+          "title": "Sitting Down Here",
+          "by": "Lene Marlin"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (13 March, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-03-13.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Resident Evil 3: Nemesis",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Gran Turismo 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Toy Story 2",
+          "by": "PlayStation / PC / Nintendo 64"
+        },
+        {
+          "pos": 4,
+          "title": "Pokémon Red",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "Pokémon Blue",
+          "by": "Game Boy"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 March 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 March 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000303&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Toy Story 2",
+          "by": "£2,755,664, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Three Kings",
+          "by": "£1,438,818, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Green Mile",
+          "by": "£1,149,935, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Talented Mr. Ripley",
+          "by": "£999,350, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Beach",
+          "by": "£937,987, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Thief II",
+    "developer": "Looking Glass Studios",
+    "publisher": "Eidos Interactive",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Stealth",
+    "headline": "A Quiet Night In, Someone Else's",
+    "gameplay": "You are **Garrett**, a master burglar in a city of gaslight and machinery. The trick is to stay in the **shadows** and keep the noise down. It came out in Europe on **31 March**.",
+    "reception": "It was well reviewed and sold better at first than the original. *PC Zone* found the levels larger but **easier**.",
+    "impact": "It could not save **Looking Glass**, which closed in May. The game went on to sell at least 100,000 copies in the UK.",
+    "wiki": "Thief II",
+    "youtube": "Thief II 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Thief_II"
+  }
+};
+window.ALL_DATA['2000-04'] = {
+  "month": "2000-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-04-01-enigma-stolen",
+      "date": "2000-04-01",
+      "topic": "science",
+      "text": "1 April saw a rare **Enigma machine** stolen from the museum at **Bletchley Park**. It was no April Fool: a ransom demand followed, and an antiques dealer was arrested in November.",
+      "wiki": "Enigma machine",
+      "youtube": "Enigma machine stolen Bletchley Park 2000",
+      "source": "https://en.wikipedia.org/wiki/Enigma_machine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-04-02-wrestlemania-2000",
+      "date": "2000-04-02",
+      "topic": "wrestling",
+      "text": "2 April saw **Triple H** keep the WWF Championship in a four-way match at *WrestleMania 2000* in Anaheim. It was the first time a **villain** had won the main event.",
+      "wiki": "WrestleMania 2000",
+      "youtube": "WrestleMania 2000 main event Triple H Rock",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_2000",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-04-05-leeds-fans-killed-istanbul",
+      "date": "2000-04-05",
+      "topic": "sport",
+      "text": "5 April saw two **Leeds United** supporters, **Kevin Speight** and **Christopher Loftus**, stabbed to death in **Istanbul**. It was the night before the club's UEFA Cup semi-final against Galatasaray.",
+      "wiki": "2000 UEFA Cup semi-final violence",
+      "youtube": "Leeds United Istanbul 2000 Speight Loftus remembered",
+      "source": "https://en.wikipedia.org/wiki/2000_UEFA_Cup_semi-final_violence",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-04-08-papillon-grand-national",
+      "date": "2000-04-08",
+      "topic": "sport",
+      "text": "8 April saw **Papillon** win the **Grand National** by a length and a quarter. He was ridden by **Ruby Walsh**, aged 20 and trying the race for the first time, and trained by Walsh's father Ted.",
+      "wiki": "2000 Grand National",
+      "youtube": "Papillon 2000 Grand National Ruby Walsh",
+      "source": "https://en.wikipedia.org/wiki/2000_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-04-15-craig-david-fill-me-in",
+      "date": "2000-04-15",
+      "topic": "music",
+      "text": "15 April saw **Craig David** go straight to No. 1 with his first solo single, *Fill Me In*. He had come to notice on *Re-Rewind* by the **Artful Dodger**.",
+      "wiki": "Fill Me In",
+      "youtube": "Craig David Fill Me In video",
+      "source": "https://en.wikipedia.org/wiki/Fill_Me_In",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-04-16-pokemon-first-movie",
+      "date": "2000-04-16",
+      "topic": "film",
+      "text": "16 April saw *Pokémon: The First Movie* top the UK box office with **£2.8 million**. Children were delighted. The **adults** sitting beside them were less often consulted.",
+      "wiki": "Pokémon: The First Movie",
+      "youtube": "Pokemon The First Movie trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_2000_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-04-19-tony-martin-jailed",
+      "date": "2000-04-19",
+      "topic": "politics",
+      "text": "19 April saw Norfolk farmer **Tony Martin** jailed for life for murdering **Fred Barras**, 16, who had broken into his farmhouse. The conviction was later cut to **manslaughter**.",
+      "wiki": "Tony Martin (farmer)",
+      "youtube": "Tony Martin farmer trial April 2000 news",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-04-23-kevin-and-perry",
+      "date": "2000-04-23",
+      "topic": "film",
+      "text": "23 April saw *Kevin & Perry Go Large* open at No. 1 with **£2.4 million**. **Harry Enfield** and **Kathy Burke** took their sulking teenagers to Ibiza.",
+      "wiki": "Kevin & Perry Go Large",
+      "youtube": "Kevin and Perry Go Large trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_2000_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-04-30-backlash-2000",
+      "date": "2000-04-30",
+      "topic": "wrestling",
+      "text": "30 April saw **The Rock** win the WWF Championship from **Triple H** at *Backlash* in Washington. **Stone Cold Steve Austin** made a brief return to help.",
+      "wiki": "WWF Backlash (2000)",
+      "youtube": "Backlash 2000 Rock Triple H Austin returns",
+      "source": "https://en.wikipedia.org/wiki/WWF_Backlash_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000416/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Toca's Miracle",
+          "by": "Coco vs Fragma"
+        },
+        {
+          "pos": 2,
+          "title": "Fill Me In",
+          "by": "Craig David"
+        },
+        {
+          "pos": 3,
+          "title": "Thong Song",
+          "by": "Sisqo"
+        },
+        {
+          "pos": 4,
+          "title": "Flowers",
+          "by": "Sweet Female Attitude"
+        },
+        {
+          "pos": 5,
+          "title": "The Bad Touch",
+          "by": "Bloodhound Gang"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (17 April, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-04-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Pokémon Stadium",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 2,
+          "title": "Formula One 2000",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Pokémon Red",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 4,
+          "title": "Pokémon Blue",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "Resident Evil Survivor",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 April 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 April 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000407&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Erin Brockovich",
+          "by": "£1,609,930, new"
+        },
+        {
+          "pos": 2,
+          "title": "Lake Placid",
+          "by": "£652,124, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "American Beauty",
+          "by": "£526,403, week 11"
+        },
+        {
+          "pos": 4,
+          "title": "Love, Honour and Obey",
+          "by": "£316,667, new"
+        },
+        {
+          "pos": 5,
+          "title": "Toy Story 2",
+          "by": "£249,128, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "WWF SmackDown!",
+    "developer": "Yuke's",
+    "publisher": "THQ",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Wrestling",
+    "headline": "Can You Smell What the PlayStation Is Cooking?",
+    "gameplay": "Fast, simple wrestling, with a story mode that can run for **years** and a tool for building your own wrestler. The cast talk backstage in **silence**, with captions. It came out in Europe on **14 April**.",
+    "reception": "It was a UK bestseller on release and **again** three months later.",
+    "impact": "It sold at least **300,000** copies in Britain. The sequel was out by December, and the series carried on for decades.",
+    "wiki": "WWF SmackDown! (video game)",
+    "youtube": "WWF SmackDown! 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/WWF_SmackDown!_(video_game)"
+  }
+};
+window.ALL_DATA['2000-05'] = {
+  "month": "2000-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-05-01-may-day-churchill-mohican",
+      "date": "2000-05-01",
+      "topic": "politics",
+      "text": "1 May saw an anti-capitalist protest in London turn into a **riot**. **Winston Churchill**'s statue in Parliament Square was given a green **mohican** made of turf.",
+      "wiki": "Statue of Winston Churchill, Parliament Square",
+      "youtube": "May Day riot London 2000 Churchill statue",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-05-04-livingstone-elected-mayor",
+      "date": "2000-05-04",
+      "topic": "politics",
+      "text": "4 May saw **Ken Livingstone** elected as London's first **mayor**, standing as an independent. He began his speech: \"As I was saying before I was so rudely interrupted **14 years ago**...\"",
+      "wiki": "2000 London mayoral election",
+      "youtube": "Ken Livingstone wins London mayor 2000 speech",
+      "source": "https://en.wikipedia.org/wiki/2000_London_mayoral_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-05-04-iloveyou-worm",
+      "date": "2000-05-04",
+      "topic": "tech",
+      "text": "4 May saw the **ILOVEYOU** worm loose in the world's inboxes. Tens of millions of **Windows** computers caught it, because it is hard not to open a love letter.",
+      "wiki": "ILOVEYOU",
+      "youtube": "ILOVEYOU virus May 2000 news",
+      "source": "https://en.wikipedia.org/wiki/ILOVEYOU",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-05-06-insurrextion-2000",
+      "date": "2000-05-06",
+      "topic": "wrestling",
+      "text": "6 May saw the WWF bring *Insurrextion* to **Earls Court** in London. **The Rock** kept his title against Triple H and Shane McMahon, and the **British Bulldog** won the Hardcore Championship.",
+      "wiki": "Insurrextion (2000)",
+      "youtube": "WWF Insurrextion 2000 Earls Court",
+      "source": "https://en.wikipedia.org/wiki/Insurrextion_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-05-09-rover-sold-for-ten-pounds",
+      "date": "2000-05-09",
+      "topic": "business",
+      "text": "9 May saw **BMW** hand Rover and MG to the **Phoenix Consortium**, led by former Rover boss John Towers. The price was **£10**. Ford bought Land Rover, and BMW kept the Mini.",
+      "wiki": "MG Rover Group",
+      "youtube": "Phoenix Consortium buys Rover ten pounds May 2000",
+      "source": "https://en.wikipedia.org/wiki/MG_Rover_Group",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-05-12-tate-modern-opens",
+      "date": "2000-05-12",
+      "topic": "science",
+      "text": "12 May saw **Tate Modern** open to the public in the old **Bankside Power Station**. It had 5.25 million visitors in its first year, twice what the three existing Tates had managed between them.",
+      "wiki": "Tate Modern",
+      "youtube": "Tate Modern opening May 2000",
+      "source": "https://en.wikipedia.org/wiki/Tate_Modern",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-05-12-gladiator-uk-release",
+      "date": "2000-05-12",
+      "topic": "film",
+      "text": "12 May saw *Gladiator* open in British cinemas, taking **£3.5 million** in its first weekend. **Russell Crowe** plays a Roman general with a grievance. It was **Oliver Reed**'s last film.",
+      "wiki": "Gladiator (2000 film)",
+      "youtube": "Gladiator 2000 trailer",
+      "source": "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-05-17-arsenal-lose-uefa-cup-final",
+      "date": "2000-05-17",
+      "topic": "sport",
+      "text": "17 May saw **Arsenal** lose the UEFA Cup final to **Galatasaray** in Copenhagen, 4–1 on penalties. It was the first European trophy for a **Turkish** club.",
+      "wiki": "2000 UEFA Cup final",
+      "youtube": "Galatasaray Arsenal 2000 UEFA Cup final penalties",
+      "source": "https://en.wikipedia.org/wiki/2000_UEFA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-05-20-chelsea-win-last-wembley-cup-final",
+      "date": "2000-05-20",
+      "topic": "sport",
+      "text": "20 May saw **Chelsea** beat Aston Villa **1–0** in the last FA Cup final at the old Wembley. Villa keeper David James fumbled a free kick and **Roberto Di Matteo** did the rest.",
+      "wiki": "2000 FA Cup final",
+      "youtube": "Chelsea Aston Villa 2000 FA Cup final Di Matteo",
+      "source": "https://en.wikipedia.org/wiki/2000_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-05-21-john-gielgud-dies",
+      "date": "2000-05-21",
+      "topic": "deaths",
+      "text": "21 May saw **Sir John Gielgud** die at 96. With Olivier and Richardson he had ruled the English **stage** for most of the century.",
+      "wiki": "John Gielgud",
+      "youtube": "John Gielgud obituary 2000",
+      "source": "https://en.wikipedia.org/wiki/John_Gielgud",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-05-21-barbara-cartland-dies",
+      "date": "2000-05-21",
+      "topic": "deaths",
+      "text": "21 May saw **Dame Barbara Cartland** die at 98, having written some **723 novels**. Virtue was generally rewarded in them.",
+      "wiki": "Barbara Cartland",
+      "youtube": "Barbara Cartland interview pink",
+      "source": "https://en.wikipedia.org/wiki/Barbara_Cartland",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-05-21-judgment-day-2000",
+      "date": "2000-05-21",
+      "topic": "wrestling",
+      "text": "21 May saw **Triple H** regain the WWF Championship from **The Rock** in an hour-long Iron Man match at *Judgment Day*. He won it **6–5** in the last seconds, after the Undertaker came back and interfered.",
+      "wiki": "WWF Judgment Day (2000)",
+      "youtube": "Judgment Day 2000 Iron Man match Undertaker returns",
+      "source": "https://en.wikipedia.org/wiki/WWF_Judgment_Day_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000514/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't Call Me Baby",
+          "by": "Madison Avenue"
+        },
+        {
+          "pos": 2,
+          "title": "Oops!... I Did It Again",
+          "by": "Britney Spears"
+        },
+        {
+          "pos": 3,
+          "title": "Sex Bomb",
+          "by": "Tom Jones & Mousse T"
+        },
+        {
+          "pos": 4,
+          "title": "Koochy",
+          "by": "Armand Van Helden"
+        },
+        {
+          "pos": 5,
+          "title": "Bound 4 da Reload (Casualty)",
+          "by": "Oxide & Neutrino"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (16 May, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-05-16.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "WWF SmackDown!",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Pokémon Red",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 3,
+          "title": "Pokémon Blue",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars Episode I: Jedi Power Battles",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Syphon Filter 2",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 May 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 May 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000505&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Kevin & Perry Go Large",
+          "by": "£923,483, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Scream 3",
+          "by": "£889,543, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Galaxy Quest",
+          "by": "£481,444, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Erin Brockovich",
+          "by": "£451,565, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "American Psycho",
+          "by": "£327,232, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Resident Evil – Code: Veronica",
+    "developer": "Capcom",
+    "publisher": "Eidos Interactive",
+    "platforms": [
+      "Dreamcast"
+    ],
+    "genre": "Survival horror",
+    "headline": "Out of Raccoon City, Into Something Worse",
+    "gameplay": "**Claire Redfield** looks for a way off a prison island full of the undead, and her brother **Chris** comes looking for her. It was the first in the series with real-time **3D** backgrounds. It reached Europe on **26 May**.",
+    "reception": "It was widely praised, and is still ranked among the best *Resident Evil* games.",
+    "impact": "It sold 1.14 million on **Dreamcast**: weak for the series, but strong for the console.",
+    "wiki": "Resident Evil – Code: Veronica",
+    "youtube": "Resident Evil – Code: Veronica 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Resident_Evil_–_Code:_Veronica"
+  }
+};
+window.ALL_DATA['2000-06'] = {
+  "month": "2000-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-06-04-sarah-platt-baby",
+      "date": "2000-06-04",
+      "topic": "film",
+      "text": "4 June saw **Sarah Platt**, aged 13, give birth to Bethany in *Coronation Street*. The story set off a national argument about **teenage pregnancy**.",
+      "wiki": "Sarah Platt",
+      "youtube": "Coronation Street Sarah Platt baby Bethany 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-06-07-blair-womens-institute",
+      "date": "2000-06-07",
+      "topic": "politics",
+      "text": "7 June saw **Tony Blair** heckled and slow-handclapped by the **Women's Institute** at Wembley Arena. About **10,000** members had come for a conference and felt they were getting a party broadcast.",
+      "wiki": "Women's Institute",
+      "youtube": "Tony Blair Women's Institute slow handclap 2000",
+      "source": "https://www.irishtimes.com/news/blair-s-attempt-to-get-serious-meets-with-cold-shoulder-from-wi-members-1.279709",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-06-10-millennium-bridge-wobbles",
+      "date": "2000-06-10",
+      "topic": "science",
+      "text": "10 June saw London's **Millennium Bridge** open and begin to **sway** alarmingly. It was shut for almost two years to be steadied, and is still known as the **Wobbly Bridge**.",
+      "wiki": "Millennium Bridge, London",
+      "youtube": "Millennium Bridge wobble opening day 2000",
+      "source": "https://en.wikipedia.org/wiki/Millennium_Bridge,_London",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-06-17-england-beat-germany-euro-2000",
+      "date": "2000-06-17",
+      "topic": "sport",
+      "text": "17 June saw **England** beat Germany **1–0** at Euro 2000 in Charleroi, with a goal from **Alan Shearer**. For three days it seemed to matter a great deal.",
+      "wiki": "UEFA Euro 2000 Group A",
+      "youtube": "England Germany Euro 2000 Shearer goal",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2000_Group_A",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-06-20-england-out-euro-2000",
+      "date": "2000-06-20",
+      "topic": "sport",
+      "text": "20 June saw **England** knocked out of Euro 2000 in the group stage, losing **3–2** to Romania. **Ioan Ganea** scored the winning penalty in the 89th minute.",
+      "wiki": "UEFA Euro 2000 Group A",
+      "youtube": "England Romania Euro 2000 penalty",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2000_Group_A",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-06-21-scotland-repeals-section-28",
+      "date": "2000-06-21",
+      "topic": "politics",
+      "text": "21 June saw **Scotland** repeal **Section 28**, the law that stopped councils \"promoting homosexuality\". England and Wales took until **2003**.",
+      "wiki": "Section 28",
+      "youtube": "Section 28 repeal Scotland 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-06-25-king-of-the-ring-2000",
+      "date": "2000-06-25",
+      "topic": "wrestling",
+      "text": "25 June saw **The Rock** become WWF Champion by pinning **Vince McMahon**, who was not the champion. The rules of the six-man main event at *King of the Ring* allowed it. **Kurt Angle** won the tournament.",
+      "wiki": "King of the Ring (2000)",
+      "youtube": "King of the Ring 2000 Rock pins Vince",
+      "source": "https://en.wikipedia.org/wiki/King_of_the_Ring_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-06-26-human-genome-draft",
+      "date": "2000-06-26",
+      "topic": "science",
+      "text": "26 June saw the first draft of the **human genome** announced by **Bill Clinton** in Washington and **Tony Blair** in London. The finished version followed in 2003.",
+      "wiki": "Human Genome Project",
+      "youtube": "human genome draft announcement June 2000 Clinton Blair",
+      "source": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-06-30-david-copeland-jailed",
+      "date": "2000-06-30",
+      "topic": "politics",
+      "text": "30 June saw **David Copeland** jailed for life for the three **London nail bombings** of April 1999, which killed three people. The judge recommended at least **30 years**.",
+      "wiki": "1999 London nail bombings",
+      "youtube": "David Copeland nail bomber sentenced June 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-06-30-diablo-ii-released",
+      "date": "2000-06-30",
+      "topic": "games",
+      "text": "30 June saw *Diablo II* go on sale in **Europe**. Within weeks it was third in the UK all-formats chart, and a good many **mice** were wearing out.",
+      "wiki": "Diablo II",
+      "youtube": "Diablo II trailer 2000",
+      "source": "https://en.wikipedia.org/wiki/Diablo_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000611/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "It Feels So Good",
+          "by": "Sonique"
+        },
+        {
+          "pos": 2,
+          "title": "Reach",
+          "by": "S Club 7"
+        },
+        {
+          "pos": 3,
+          "title": "Mama Who Da Man",
+          "by": "Richard Blackwood"
+        },
+        {
+          "pos": 4,
+          "title": "On the Beach",
+          "by": "York"
+        },
+        {
+          "pos": 5,
+          "title": "Coming Around",
+          "by": "Travis"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 June, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-06-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Colin McRae Rally 2.0",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Pokémon Red",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 3,
+          "title": "WWF SmackDown!",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Pokémon Blue",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "UEFA Euro 2000",
+          "by": "PlayStation / PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 June 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 June 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000602&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gladiator",
+          "by": "£2,073,765, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Final Destination",
+          "by": "£828,461, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Maybe Baby",
+          "by": "£801,542, new"
+        },
+        {
+          "pos": 4,
+          "title": "U-571",
+          "by": "£765,313, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Whole Nine Yards",
+          "by": "£277,825, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Colin McRae Rally 2.0",
+    "developer": "Codemasters",
+    "publisher": "Codemasters",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Rally driving",
+    "headline": "Opposite Lock, Warwickshire Style",
+    "gameplay": "The cars and rallies of the **2000 World Rally Championship**, including the Ford Focus and Subaru Impreza. An **arcade mode** lets you race others side by side. It came out in the UK on **9 June**.",
+    "reception": "Critics were delighted with the PlayStation version. *Edge* gave it **eight out of ten**.",
+    "impact": "It went straight in at **No. 1** on the UK all-formats chart. A PC version followed in December.",
+    "wiki": "Colin McRae Rally 2.0",
+    "youtube": "Colin McRae Rally 2.0 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Colin_McRae_Rally_2.0"
+  }
+};
+window.ALL_DATA['2000-07'] = {
+  "month": "2000-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-07-01-kylie-spinning-around",
+      "date": "2000-07-01",
+      "topic": "music",
+      "text": "1 July saw **Kylie Minogue** at No. 1 for the first time since **1990**, with *Spinning Around*. The gold **hotpants** in the video had a good deal to do with it.",
+      "wiki": "Spinning Around",
+      "youtube": "Kylie Minogue Spinning Around video",
+      "source": "https://en.wikipedia.org/wiki/Spinning_Around",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-07-02-france-win-euro-2000",
+      "date": "2000-07-02",
+      "topic": "sport",
+      "text": "2 July saw **France** beat Italy **2–1** in the Euro 2000 final. Italy led until the fourth minute of stoppage time, and **David Trezeguet** won it with a **golden goal**.",
+      "wiki": "UEFA Euro 2000 final",
+      "youtube": "France Italy Euro 2000 final Trezeguet golden goal",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2000_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-07-08-goblet-of-fire-published",
+      "date": "2000-07-08",
+      "topic": "film",
+      "text": "8 July saw *Harry Potter and the Goblet of Fire* published in Britain and America on the same day. **J.K. Rowling** left King's Cross on a train named the **Hogwarts Express**.",
+      "wiki": "Harry Potter and the Goblet of Fire",
+      "youtube": "Harry Potter Goblet of Fire book launch King's Cross 2000",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-07-09-sampras-seventh-wimbledon",
+      "date": "2000-07-09",
+      "topic": "sport",
+      "text": "9 July saw **Pete Sampras** win his seventh **Wimbledon** title, beating Pat Rafter in four sets. It was also a record **13th** major. Venus Williams won the women's singles.",
+      "wiki": "2000 Wimbledon Championships – Men's singles",
+      "youtube": "Sampras Rafter Wimbledon 2000 final",
+      "source": "https://en.wikipedia.org/wiki/2000_Wimbledon_Championships_–_Men's_singles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-07-09-bash-at-the-beach-2000",
+      "date": "2000-07-09",
+      "topic": "wrestling",
+      "text": "9 July saw **Jeff Jarrett** lie down and let **Hulk Hogan** pin him at *Bash at the Beach*. Backstage arguments had spilled into the show, and Hogan left WCW. **Booker T** ended the night as champion.",
+      "wiki": "Bash at the Beach (2000)",
+      "youtube": "Bash at the Beach 2000 Hogan Jarrett Russo",
+      "source": "https://en.wikipedia.org/wiki/Bash_at_the_Beach_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-07-17-sarah-payne-found",
+      "date": "2000-07-17",
+      "topic": "politics",
+      "text": "17 July saw the body of **Sarah Payne**, aged eight, found in **West Sussex**, 16 days after she disappeared. The case led to the campaign for **Sarah's Law**.",
+      "wiki": "Murder of Sarah Payne",
+      "youtube": "Sarah Payne Sarah's Law campaign",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-07-18-big-brother-begins",
+      "date": "2000-07-18",
+      "topic": "film",
+      "text": "18 July saw *Big Brother* begin on **Channel 4**, presented by **Davina McCall**. Ten strangers were shut in a house and filmed. It was described as an experiment, and people went on repeating it for years.",
+      "wiki": "Big Brother (British TV series) series 1",
+      "youtube": "Big Brother UK 2000 series 1 launch",
+      "source": "https://en.wikipedia.org/wiki/Big_Brother_(British_TV_series)_series_1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-07-23-tiger-woods-open",
+      "date": "2000-07-23",
+      "topic": "sport",
+      "text": "23 July saw **Tiger Woods** win the **Open** at St Andrews by **eight strokes**. At 24 he was the youngest man to have won all four majors.",
+      "wiki": "2000 Open Championship",
+      "youtube": "Tiger Woods 2000 Open St Andrews",
+      "source": "https://en.wikipedia.org/wiki/2000_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-07-25-concorde-crash",
+      "date": "2000-07-25",
+      "topic": "politics",
+      "text": "25 July saw an Air France **Concorde** crash just after leaving **Paris**, killing all 109 on board and four people on the ground. It had hit debris on the runway. The whole fleet was **grounded**.",
+      "wiki": "Air France Flight 4590",
+      "youtube": "Concorde crash Paris July 2000 news",
+      "source": "https://en.wikipedia.org/wiki/Air_France_Flight_4590",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-07-28-maze-prisoners-released",
+      "date": "2000-07-28",
+      "topic": "politics",
+      "text": "28 July saw the last group of prisoners freed early from the **Maze** under the **Good Friday Agreement**. The prison itself closed in September.",
+      "wiki": "HM Prison Maze",
+      "youtube": "Maze prison last prisoners released July 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000716/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Life Is a Rollercoaster",
+          "by": "Ronan Keating"
+        },
+        {
+          "pos": 2,
+          "title": "Breathless",
+          "by": "The Corrs"
+        },
+        {
+          "pos": 3,
+          "title": "The Real Slim Shady",
+          "by": "Eminem"
+        },
+        {
+          "pos": 4,
+          "title": "Take a Look Around (Theme from MI 2)",
+          "by": "Limp Bizkit"
+        },
+        {
+          "pos": 5,
+          "title": "Try Again",
+          "by": "Aaliyah"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (17 July, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-07-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Pokémon Yellow",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 2,
+          "title": "Perfect Dark",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 3,
+          "title": "Diablo II",
+          "by": "PC"
+        },
+        {
+          "pos": 4,
+          "title": "Colin McRae Rally 2.0",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "WWF SmackDown!",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 July 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 July 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000707&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mission: Impossible 2",
+          "by": "£4,621,948, new"
+        },
+        {
+          "pos": 2,
+          "title": "Chicken Run",
+          "by": "£3,566,196, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Gladiator",
+          "by": "£644,276, week 9"
+        },
+        {
+          "pos": 4,
+          "title": "Big Momma's House",
+          "by": "£383,687, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Three to Tango",
+          "by": "£314,092, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Perfect Dark",
+    "developer": "Rare",
+    "publisher": "Rare",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "First-person shooter",
+    "headline": "GoldenEye Without the Licence",
+    "gameplay": "**Joanna Dark** takes on a sinister corporation and some aliens, on an improved *GoldenEye 007* engine. Most of it needs the **Expansion Pak**. It came out in Europe on **30 June**.",
+    "reception": "It was highly acclaimed. *Edge* thought it less revolutionary than *GoldenEye* but praised its **multiplayer**.",
+    "impact": "It won a **BAFTA** interactive award, and was second in the UK chart by mid-July.",
+    "wiki": "Perfect Dark",
+    "youtube": "Perfect Dark 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Perfect_Dark"
+  }
+};
+window.ALL_DATA['2000-08'] = {
+  "month": "2000-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-08-04-queen-mother-100",
+      "date": "2000-08-04",
+      "topic": "politics",
+      "text": "4 August saw **the Queen Mother** turn **100**. At one lunch in her honour, the Archbishop of Canterbury nearly drank **her wine** by mistake.",
+      "wiki": "Queen Elizabeth the Queen Mother",
+      "youtube": "Queen Mother 100th birthday August 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-08-05-alec-guinness-dies",
+      "date": "2000-08-05",
+      "topic": "deaths",
+      "text": "5 August saw **Sir Alec Guinness** die at 86. He won an Oscar for **David Lean** and played eight parts in one Ealing comedy, but was mostly asked about **Obi-Wan Kenobi**.",
+      "wiki": "Alec Guinness",
+      "youtube": "Alec Guinness obituary 2000",
+      "source": "https://en.wikipedia.org/wiki/Alec_Guinness",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-08-06-robin-day-dies",
+      "date": "2000-08-06",
+      "topic": "deaths",
+      "text": "6 August saw **Sir Robin Day** die at 76. The first chairman of *Question Time*, he was known for his **bow ties** and for expecting politicians to answer.",
+      "wiki": "Robin Day",
+      "youtube": "Robin Day interview John Nott",
+      "source": "https://en.wikipedia.org/wiki/Robin_Day",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-08-12-kursk-sinks",
+      "date": "2000-08-12",
+      "topic": "politics",
+      "text": "12 August saw the Russian submarine **Kursk** sink in the **Barents Sea** with all 118 men aboard. Moscow took five days to accept help, and **President Putin** stayed on holiday.",
+      "wiki": "Kursk submarine disaster",
+      "youtube": "Kursk submarine disaster August 2000 news",
+      "source": "https://en.wikipedia.org/wiki/Kursk_submarine_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-08-14-weakest-link-begins",
+      "date": "2000-08-14",
+      "topic": "film",
+      "text": "14 August saw *The Weakest Link* begin on BBC Two. **Anne Robinson** dismissed contestants with a curt **\"Goodbye!\"**, and the nation started doing the same to one another.",
+      "wiki": "The Weakest Link (British game show)",
+      "youtube": "The Weakest Link 2000 Anne Robinson first episode",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-08-17-nasty-nick-evicted",
+      "date": "2000-08-17",
+      "topic": "film",
+      "text": "17 August saw **Nick Bateman** thrown out of the *Big Brother* house for trying to influence the votes. For a day or so **\"Nasty Nick\"** was the most discussed man in Britain.",
+      "wiki": "Big Brother (British TV series) series 1",
+      "youtube": "Nasty Nick Big Brother confrontation 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-08-26-groovejet-beats-posh",
+      "date": "2000-08-26",
+      "topic": "music",
+      "text": "26 August saw **Spiller**'s *Groovejet* at No. 1, sung by **Sophie Ellis-Bextor**. It had overtaken **Victoria Beckham**'s first solo venture, *Out of Your Mind*, on the last day.",
+      "wiki": "Groovejet (If This Ain't Love)",
+      "youtube": "Spiller Groovejet Sophie Ellis-Bextor video",
+      "source": "https://en.wikipedia.org/wiki/Groovejet_(If_This_Ain't_Love)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-08-26-reggie-kray-released",
+      "date": "2000-08-26",
+      "topic": "politics",
+      "text": "26 August saw gangster **Reggie Kray** freed on compassionate grounds after **32 years** in custody. He had cancer, and died on 1 October.",
+      "wiki": "Kray twins",
+      "youtube": "Reggie Kray released August 2000 news",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-08-27-summerslam-2000",
+      "date": "2000-08-27",
+      "topic": "wrestling",
+      "text": "27 August saw **The Rock** keep the WWF Championship against Triple H and Kurt Angle at *SummerSlam*. The same show had the first **Tables, Ladders and Chairs** match, which was as advertised.",
+      "wiki": "SummerSlam (2000)",
+      "youtube": "SummerSlam 2000 TLC match",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000813/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Turn to You",
+          "by": "Melanie C"
+        },
+        {
+          "pos": 2,
+          "title": "Rock DJ",
+          "by": "Robbie Williams"
+        },
+        {
+          "pos": 3,
+          "title": "7 Days",
+          "by": "Craig David"
+        },
+        {
+          "pos": 4,
+          "title": "Freestyler",
+          "by": "Bomfunk MC's"
+        },
+        {
+          "pos": 5,
+          "title": "Doesn't Really Matter",
+          "by": "Janet Jackson"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (17 August, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-08-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Pokémon Yellow",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 2,
+          "title": "Driver",
+          "by": "PlayStation / PC / Game Boy Color"
+        },
+        {
+          "pos": 3,
+          "title": "Deus Ex",
+          "by": "PC"
+        },
+        {
+          "pos": 4,
+          "title": "Tony Hawk's Skateboarding",
+          "by": "PlayStation / Dreamcast / Game Boy Color"
+        },
+        {
+          "pos": 5,
+          "title": "Grand Prix 3",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 August 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 August 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000804&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gone in 60 Seconds",
+          "by": "£1,715,147, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Perfect Storm",
+          "by": "£1,124,363, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Stuart Little",
+          "by": "£1,045,603, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Chicken Run",
+          "by": "£898,249, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Mission: Impossible 2",
+          "by": "£564,522, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Deus Ex",
+    "developer": "Ion Storm",
+    "publisher": "Eidos Interactive",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Action role-playing",
+    "headline": "Everything You Suspected Is True",
+    "gameplay": "It is 2052 and **JC Denton**, an agent with mechanical improvements, finds that most conspiracy theories are correct. Shoot, sneak or **talk** your way through. It reached the UK on **4 August**.",
+    "reception": "Critics praised how much **freedom** it gave you. It was third in the UK all-formats chart by 17 August.",
+    "impact": "It sold a million copies, collected over thirty **\"best of\"** awards and started a series.",
+    "wiki": "Deus Ex (video game)",
+    "youtube": "Deus Ex 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Deus_Ex_(video_game)"
+  }
+};
+window.ALL_DATA['2000-09'] = {
+  "month": "2000-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-09-08-fuel-protests",
+      "date": "2000-09-08",
+      "topic": "politics",
+      "text": "8 September saw protesters blockade **Stanlow** oil refinery in Cheshire over the price of petrol. Within a week most of Britain's **filling stations** had run dry.",
+      "wiki": "Fuel protests in the United Kingdom",
+      "youtube": "fuel protests September 2000 petrol queues news",
+      "source": "https://en.wikipedia.org/wiki/Fuel_protests_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-09-10-operation-barras",
+      "date": "2000-09-10",
+      "topic": "politics",
+      "text": "10 September saw British special forces and **paratroopers** rescue soldiers held hostage in **Sierra Leone** by a gang called the West Side Boys. One British soldier was killed.",
+      "wiki": "Operation Barras",
+      "youtube": "Operation Barras Sierra Leone 2000",
+      "source": "https://en.wikipedia.org/wiki/Operation_Barras",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-09-15-craig-wins-big-brother",
+      "date": "2000-09-15",
+      "topic": "film",
+      "text": "15 September saw builder **Craig Phillips** win the first *Big Brother*. He gave the **£70,000** to a friend who needed a heart and lung transplant.",
+      "wiki": "Big Brother (British TV series) series 1",
+      "youtube": "Craig Phillips wins Big Brother 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-09-17-paula-yates-dies",
+      "date": "2000-09-17",
+      "topic": "deaths",
+      "text": "17 September saw **Paula Yates** die at 41. She had made her name on *The Tube* and *The Big Breakfast*, in days when **Channel 4** was still new.",
+      "wiki": "Paula Yates",
+      "youtube": "Paula Yates The Tube Channel 4",
+      "source": "https://en.wikipedia.org/wiki/Paula_Yates",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-09-20-mi6-rocket-attack",
+      "date": "2000-09-20",
+      "topic": "politics",
+      "text": "20 September saw a rocket fired at the **MI6** building in London. It hit the **eighth floor** and did only superficial damage. The **Real IRA** was suspected.",
+      "wiki": "SIS Building",
+      "youtube": "MI6 building rocket attack September 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-09-23-redgrave-fifth-gold",
+      "date": "2000-09-23",
+      "topic": "sport",
+      "text": "23 September saw **Steve Redgrave** win a fifth Olympic gold in a row, in the coxless four in **Sydney**. After his fourth he had given anyone who saw him in a boat permission to **shoot him**.",
+      "wiki": "Steve Redgrave",
+      "youtube": "Steve Redgrave fifth gold Sydney 2000",
+      "source": "https://en.wikipedia.org/wiki/Steve_Redgrave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-09-24-unforgiven-2000",
+      "date": "2000-09-24",
+      "topic": "wrestling",
+      "text": "24 September saw **The Rock** retain the WWF Championship in a four-way match at *Unforgiven*. **Chris Benoit** briefly thought he had won, until the match was restarted.",
+      "wiki": "Unforgiven (2000)",
+      "youtube": "Unforgiven 2000 Rock Benoit Undertaker Kane",
+      "source": "https://en.wikipedia.org/wiki/Unforgiven_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-09-29-black-books-begins",
+      "date": "2000-09-29",
+      "topic": "film",
+      "text": "29 September saw *Black Books* open on **Channel 4**. **Dylan Moran** plays a London bookseller who would rather not sell any, with **Bill Bailey** as his assistant.",
+      "wiki": "Black Books",
+      "youtube": "Black Books series 1 Dylan Moran Bill Bailey",
+      "source": "https://en.wikipedia.org/wiki/Black_Books",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-09-30-mariah-westlife-against-all-odds",
+      "date": "2000-09-30",
+      "topic": "music",
+      "text": "30 September saw **Mariah Carey** and **Westlife** at No. 1 with *Against All Odds*, a **Phil Collins** song. It stayed there for two weeks.",
+      "wiki": "Against All Odds (Take a Look at Me Now)",
+      "youtube": "Mariah Carey Westlife Against All Odds video",
+      "source": "https://en.wikipedia.org/wiki/List_of_UK_singles_chart_number_ones_of_the_2000s",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000917/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Lady (Hear Me Tonight)",
+          "by": "Modjo"
+        },
+        {
+          "pos": 2,
+          "title": "On a Night Like This",
+          "by": "Kylie Minogue"
+        },
+        {
+          "pos": 3,
+          "title": "Natural",
+          "by": "S Club 7"
+        },
+        {
+          "pos": 4,
+          "title": "Sky",
+          "by": "Sonique"
+        },
+        {
+          "pos": 5,
+          "title": "Ordinary World",
+          "by": "Aurora ft. Naimee Coleman"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (18 September, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-09-18.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Virtua Tennis",
+          "by": "Dreamcast"
+        },
+        {
+          "pos": 2,
+          "title": "Pokémon Yellow",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 3,
+          "title": "TOCA World Touring Cars",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Sydney 2000",
+          "by": "PlayStation / PC / Dreamcast"
+        },
+        {
+          "pos": 5,
+          "title": "Tenchu 2",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 September 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 September 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000901&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Snatch",
+          "by": "£3,180,002, new"
+        },
+        {
+          "pos": 2,
+          "title": "X-Men",
+          "by": "£1,196,233, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Stuart Little",
+          "by": "£498,389, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "Chicken Run",
+          "by": "£486,327, week 10"
+        },
+        {
+          "pos": 5,
+          "title": "Shanghai Noon",
+          "by": "£414,934, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Tony Hawk's Pro Skater 2",
+    "developer": "Neversoft",
+    "publisher": "Activision",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Skateboarding",
+    "headline": "No Knees Were Harmed",
+    "gameplay": "More of the same trick-chaining, with one important addition: the **manual**, which joins tricks together. There is also a **level editor**. It came out in Europe on **29 September**.",
+    "reception": "It was met with universal acclaim, and is still the **best-reviewed** PlayStation game of all.",
+    "impact": "It was near the top of the UK chart within a fortnight, and is regularly listed among the **greatest** games made.",
+    "wiki": "Tony Hawk's Pro Skater 2",
+    "youtube": "Tony Hawk's Pro Skater 2 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Tony_Hawk's_Pro_Skater_2"
+  }
+};
+window.ALL_DATA['2000-10'] = {
+  "month": "2000-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-10-02-radiohead-kid-a",
+      "date": "2000-10-02",
+      "topic": "music",
+      "text": "2 October saw **Radiohead** release *Kid A*, with no singles and very few **guitars**. It went to No. 1 in Britain and America regardless.",
+      "wiki": "Kid A",
+      "youtube": "Radiohead Kid A Idioteque live 2000",
+      "source": "https://en.wikipedia.org/wiki/Kid_A",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-10-04-last-mini",
+      "date": "2000-10-04",
+      "topic": "business",
+      "text": "4 October saw the last original **Mini**, a red Cooper Sport, built at Longbridge. It was number **5,387,862**, after 41 years.",
+      "wiki": "Mini",
+      "youtube": "last Mini built Longbridge October 2000",
+      "source": "https://en.wikipedia.org/wiki/Mini",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-10-05-milosevic-overthrown",
+      "date": "2000-10-05",
+      "topic": "politics",
+      "text": "5 October saw crowds in **Belgrade** bring down **Slobodan Milošević**. It became known as the Bulldozer Revolution, after the machine driven at the state **television** building.",
+      "wiki": "Overthrow of Slobodan Milošević",
+      "youtube": "Milosevic overthrown Belgrade October 2000 news",
+      "source": "https://en.wikipedia.org/wiki/Overthrow_of_Slobodan_Milošević",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-10-07-last-match-old-wembley",
+      "date": "2000-10-07",
+      "topic": "sport",
+      "text": "7 October saw **England** lose 1–0 to **Germany** in the last match at the old Wembley. **Dietmar Hamann** scored, and **Kevin Keegan** resigned as manager straight afterwards.",
+      "wiki": "2000 England v Germany football match",
+      "youtube": "England Germany 2000 last match Wembley Keegan resigns",
+      "source": "https://en.wikipedia.org/wiki/2000_England_v_Germany_football_match",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-10-08-schumacher-ferrari-title",
+      "date": "2000-10-08",
+      "topic": "sport",
+      "text": "8 October saw **Michael Schumacher** take the Formula One title in Japan. He was **Ferrari**'s first world champion driver for **21 years**.",
+      "wiki": "2000 Formula One World Championship",
+      "youtube": "Schumacher Suzuka 2000 Ferrari champion",
+      "source": "https://en.wikipedia.org/wiki/2000_Formula_One_World_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-10-11-donald-dewar-dies",
+      "date": "2000-10-11",
+      "topic": "deaths",
+      "text": "11 October saw **Donald Dewar**, Scotland's first **First Minister**, die at 63, a day after a fall. He is often called the Father of the Nation.",
+      "wiki": "Donald Dewar",
+      "youtube": "Donald Dewar tribute October 2000",
+      "source": "https://en.wikipedia.org/wiki/Donald_Dewar",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-10-16-bbc-ten-oclock-news",
+      "date": "2000-10-16",
+      "topic": "film",
+      "text": "16 October saw the **BBC** move its main news from nine to **ten o'clock**, ending 30 years at the old time. ITV had just agreed to bring back *News at Ten*, so viewers would soon have two.",
+      "wiki": "BBC News at Ten",
+      "youtube": "BBC Ten O'Clock News first edition October 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-10-17-hatfield-rail-crash",
+      "date": "2000-10-17",
+      "topic": "politics",
+      "text": "17 October saw a London to Leeds express derail at **Hatfield**, killing four people. The cause was a cracked **rail**. Speed limits across the network followed, and in time the end of **Railtrack**.",
+      "wiki": "Hatfield rail crash",
+      "youtube": "Hatfield rail crash October 2000 news",
+      "source": "https://en.wikipedia.org/wiki/Hatfield_rail_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-10-22-kurt-angle-wwf-champion",
+      "date": "2000-10-22",
+      "topic": "wrestling",
+      "text": "22 October saw **Kurt Angle** win the WWF Championship from **The Rock** at *No Mercy*. He was already an Olympic gold medallist, and rarely let anyone forget it.",
+      "wiki": "No Mercy (2000)",
+      "youtube": "No Mercy 2000 Kurt Angle Rock",
+      "source": "https://en.wikipedia.org/wiki/No_Mercy_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-10-30-eriksson-england-manager",
+      "date": "2000-10-30",
+      "topic": "sport",
+      "text": "30 October saw **Sven-Göran Eriksson** accept the job of **England** manager. He was the first foreigner to be given it, which was discussed calmly in some places.",
+      "wiki": "Sven-Göran Eriksson",
+      "youtube": "Sven Goran Eriksson appointed England manager 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20001015/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Beautiful Day",
+          "by": "U2"
+        },
+        {
+          "pos": 2,
+          "title": "Kids",
+          "by": "Robbie Williams / Kylie Minogue"
+        },
+        {
+          "pos": 3,
+          "title": "Black Coffee",
+          "by": "All Saints"
+        },
+        {
+          "pos": 4,
+          "title": "Silence",
+          "by": "Delerium ft. Sarah McLachlan"
+        },
+        {
+          "pos": 5,
+          "title": "Against All Odds",
+          "by": "Mariah Carey ft. Westlife"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (16 October, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-10-16.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Who Wants to Be a Millionaire?",
+          "by": "PlayStation / PC / Dreamcast"
+        },
+        {
+          "pos": 2,
+          "title": "Tony Hawk's Pro Skater 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Spider-Man",
+          "by": "PlayStation / Game Boy Color"
+        },
+        {
+          "pos": 4,
+          "title": "Pokémon Yellow",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "Sydney 2000",
+          "by": "PlayStation / PC / Dreamcast"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 October 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 October 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20001006&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Nutty Professor II: The Klumps",
+          "by": "£1,780,521, new"
+        },
+        {
+          "pos": 2,
+          "title": "Billy Elliot",
+          "by": "£1,743,201, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Hollow Man",
+          "by": "£1,168,546, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Me, Myself & Irene",
+          "by": "£476,392, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Scary Movie",
+          "by": "£456,228, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Command & Conquer: Red Alert 2",
+    "developer": "Westwood Pacific",
+    "publisher": "EA Games",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Real-time strategy",
+    "headline": "The Cold War, Only Sillier",
+    "gameplay": "The **Soviets** invade America, and you command either side. One mission turns the **Eiffel Tower** into an enormous electric weapon. Actors such as **Udo Kier** deliver the briefings. It came out in Europe on **27 October**.",
+    "reception": "It was a critical and commercial hit, averaging **86%** on GameRankings.",
+    "impact": "It sold at least **300,000** copies in the UK, and had an expansion, *Yuri's Revenge*, a year later.",
+    "wiki": "Command & Conquer: Red Alert 2",
+    "youtube": "Command & Conquer: Red Alert 2 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Command_&_Conquer:_Red_Alert_2"
+  }
+};
+window.ALL_DATA['2000-11'] = {
+  "month": "2000-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-11-02-first-crew-iss",
+      "date": "2000-11-02",
+      "topic": "science",
+      "text": "2 November saw the first resident crew reach the **International Space Station**: Bill Shepherd, Yuri Gidzenko and Sergei Krikalev. There has been **somebody** up there ever since.",
+      "wiki": "Expedition 1",
+      "youtube": "Expedition 1 ISS first crew November 2000",
+      "source": "https://en.wikipedia.org/wiki/Expedition_1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-11-07-millennium-dome-raid",
+      "date": "2000-11-07",
+      "topic": "politics",
+      "text": "7 November saw a gang try to steal the **De Beers** diamonds from the **Millennium Dome**, meaning to escape by speedboat. The **Flying Squad** had been expecting them.",
+      "wiki": "Millennium Dome raid",
+      "youtube": "Millennium Dome diamond raid 2000 news",
+      "source": "https://en.wikipedia.org/wiki/Millennium_Dome_raid",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-11-07-bush-gore-undecided",
+      "date": "2000-11-07",
+      "topic": "politics",
+      "text": "7 November saw America vote for **George W. Bush** or **Al Gore** and fail to find out which. Everything came down to **Florida**, where Bush was eventually ahead by **537 votes**.",
+      "wiki": "2000 United States presidential election",
+      "youtube": "Bush Gore election night 2000 Florida",
+      "source": "https://en.wikipedia.org/wiki/2000_United_States_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-11-15-last-inspector-morse",
+      "date": "2000-11-15",
+      "topic": "film",
+      "text": "15 November saw *Inspector Morse* end with *The Remorseful Day*, after 33 episodes. **John Thaw**'s detective died of a bad heart, not improved by **real ale**.",
+      "wiki": "Inspector Morse (TV series)",
+      "youtube": "Inspector Morse The Remorseful Day final scene",
+      "source": "https://en.wikipedia.org/wiki/Inspector_Morse_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-11-19-survivor-series-2000",
+      "date": "2000-11-19",
+      "topic": "wrestling",
+      "text": "19 November saw **Steve Austin** pick up a car with **Triple H** inside and drop it from a **forklift** at *Survivor Series*. The match was ruled a no contest.",
+      "wiki": "Survivor Series (2000)",
+      "youtube": "Survivor Series 2000 Austin forklift Triple H car",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-11-20-judith-keppel-millionaire",
+      "date": "2000-11-20",
+      "topic": "film",
+      "text": "20 November saw **Judith Keppel** become the first winner of **£1 million** on *Who Wants to Be a Millionaire?*. The last question was about Henry II, who happens to be her **ancestor**.",
+      "wiki": "Judith Keppel",
+      "youtube": "Judith Keppel million pound question",
+      "source": "https://en.wikipedia.org/wiki/Judith_Keppel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-11-20-victor-meldrew-dies",
+      "date": "2000-11-20",
+      "topic": "film",
+      "text": "20 November saw **Victor Meldrew** killed by a hit-and-run driver in the last *One Foot in the Grave*. ITV was accused of arranging its first millionaire to spoil the evening, and was later **cleared**.",
+      "wiki": "One Foot in the Grave",
+      "youtube": "One Foot in the Grave final episode Victor Meldrew",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-11-24-playstation-2-uk",
+      "date": "2000-11-24",
+      "topic": "games",
+      "text": "24 November saw the **PlayStation 2** reach Britain at **£299**. There were not nearly enough of them, and online sellers asked up to £1,500.",
+      "wiki": "PlayStation 2",
+      "youtube": "PlayStation 2 UK launch November 2000",
+      "source": "https://en.wikipedia.org/wiki/PlayStation_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-11-26-rio-ferdinand-leeds",
+      "date": "2000-11-26",
+      "topic": "sport",
+      "text": "26 November saw **Rio Ferdinand** become Britain's most expensive footballer. He was 22, and moved from West Ham to **Leeds United** for **£18 million**.",
+      "wiki": "Rio Ferdinand",
+      "youtube": "Rio Ferdinand signs Leeds 18 million 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-11-27-damilola-taylor",
+      "date": "2000-11-27",
+      "topic": "politics",
+      "text": "27 November saw **Damilola Taylor**, aged ten, fatally stabbed on his way home from school in **Peckham**. Two brothers were convicted of manslaughter in **2006**.",
+      "wiki": "Killing of Damilola Taylor",
+      "youtube": "Damilola Taylor Peckham news 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20001112/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Same Old Brand New You",
+          "by": "A1"
+        },
+        {
+          "pos": 2,
+          "title": "My Love",
+          "by": "Westlife"
+        },
+        {
+          "pos": 3,
+          "title": "Who Let the Dogs Out",
+          "by": "Baha Men"
+        },
+        {
+          "pos": 4,
+          "title": "Shape of My Heart",
+          "by": "Backstreet Boys"
+        },
+        {
+          "pos": 5,
+          "title": "Number 1",
+          "by": "Tweenies"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 November, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-11-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Who Wants to Be a Millionaire?",
+          "by": "PlayStation / PC / Dreamcast"
+        },
+        {
+          "pos": 2,
+          "title": "Championship Manager 00/01",
+          "by": "PC"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA 2001",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Command & Conquer: Red Alert 2",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Metropolis Street Racer",
+          "by": "Dreamcast"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 November 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 November 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20001103&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "What Lies Beneath",
+          "by": "£1,341,518, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Dinosaur",
+          "by": "£820,419, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Billy Elliot",
+          "by": "£751,293, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Road Trip",
+          "by": "£544,431, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Book of Shadows: Blair Witch 2",
+          "by": "£423,877, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Legend of Zelda: Majora's Mask",
+    "developer": "Nintendo EAD",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Three Days to Save the World, Repeatedly",
+    "gameplay": "The **moon** will hit the town in three days. **Link** keeps going back to the start, using masks to change shape and helping townsfolk with their troubles. It needs the **Expansion Pak**, and came out in Europe on **17 November**.",
+    "reception": "It was much admired. *Edge* called the way its characters' stories interlock a **\"remarkable achievement\"**.",
+    "impact": "It was made in **under two years**, reusing parts of *Ocarina of Time*, and sold 3.36 million.",
+    "wiki": "The Legend of Zelda: Majora's Mask",
+    "youtube": "The Legend of Zelda: Majora's Mask 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Majora's_Mask"
+  }
+};
+window.ALL_DATA['2000-12'] = {
+  "month": "2000-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-12-02-rebellion-2000-sheffield",
+      "date": "2000-12-02",
+      "topic": "wrestling",
+      "text": "2 December saw the WWF hold *Rebellion* in **Sheffield**. **Kurt Angle** kept his title against Rikishi, The Rock and Steve Austin. **William Regal**, from Blackpool, lost his European belt to Crash Holly.",
+      "wiki": "Rebellion (2000)",
+      "youtube": "WWF Rebellion 2000 Sheffield Kurt Angle",
+      "source": "https://en.wikipedia.org/wiki/Rebellion_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-12-08-equitable-life-closes",
+      "date": "2000-12-08",
+      "topic": "business",
+      "text": "8 December saw **Equitable Life** close to new business. It had lost a case in the **House of Lords** that July, and had then failed to find anyone to buy it.",
+      "wiki": "The Equitable Life Assurance Society",
+      "youtube": "Equitable Life closes December 2000 news",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-12-08-coronation-street-40-live",
+      "date": "2000-12-08",
+      "topic": "film",
+      "text": "8 December saw *Coronation Street* mark its 40th birthday with a **live** hour-long episode. **Prince Charles** appeared as himself.",
+      "wiki": "Coronation Street",
+      "youtube": "Coronation Street live episode December 2000",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-12-10-armageddon-2000",
+      "date": "2000-12-10",
+      "topic": "wrestling",
+      "text": "10 December saw **Kurt Angle** survive a six-man **Hell in a Cell** at *Armageddon* with the WWF Championship. The other five were The Rock, Austin, Triple H, the Undertaker and Rikishi.",
+      "wiki": "Armageddon (2000)",
+      "youtube": "Armageddon 2000 six man Hell in a Cell",
+      "source": "https://en.wikipedia.org/wiki/Armageddon_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-12-12-bush-v-gore",
+      "date": "2000-12-12",
+      "topic": "politics",
+      "text": "12 December saw the US **Supreme Court** end the Florida recount by **five votes to four**. That made **George W. Bush** president, five weeks after polling day.",
+      "wiki": "Bush v. Gore",
+      "youtube": "Bush v Gore Supreme Court December 2000 news",
+      "source": "https://en.wikipedia.org/wiki/Bush_v._Gore",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-12-15-chernobyl-shut-down",
+      "date": "2000-12-15",
+      "topic": "science",
+      "text": "15 December saw the last working reactor at **Chernobyl** shut down. The plant had carried on making electricity for more than **14 years** after the explosion.",
+      "wiki": "Chernobyl Nuclear Power Plant",
+      "youtube": "Chernobyl reactor 3 shut down December 2000",
+      "source": "https://en.wikipedia.org/wiki/Chernobyl_Nuclear_Power_Plant",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-12-17-bob-the-builder-christmas-number-one",
+      "date": "2000-12-17",
+      "topic": "music",
+      "text": "17 December saw **Bob the Builder** at No. 1 for Christmas with *Can We Fix It?*. Sung by **Neil Morrissey**, it held off **Westlife** and was the year's biggest-selling single.",
+      "wiki": "Can We Fix It?",
+      "youtube": "Bob the Builder Can We Fix It video",
+      "source": "https://en.wikipedia.org/wiki/Can_We_Fix_It?",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2000-12-18-kirsty-maccoll-dies",
+      "date": "2000-12-18",
+      "topic": "deaths",
+      "text": "18 December saw **Kirsty MacColl** killed by a powerboat while diving in **Mexico**. She was 41, and was heard that week, as every Christmas, on *Fairytale of New York*.",
+      "wiki": "Kirsty MacColl",
+      "youtube": "Kirsty MacColl Fairytale of New York",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-12-22-madonna-marries-guy-ritchie",
+      "date": "2000-12-22",
+      "topic": "music",
+      "text": "22 December saw **Madonna** marry film director **Guy Ritchie** at **Skibo Castle** in the Highlands. Their son Rocco had been christened at Dornoch Cathedral the day before.",
+      "wiki": "Madonna",
+      "youtube": "Madonna Guy Ritchie wedding Skibo Castle 2000",
+      "source": "https://en.wikipedia.org/wiki/Madonna",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-12-31-millennium-dome-closes",
+      "date": "2000-12-31",
+      "topic": "politics",
+      "text": "31 December saw the **Millennium Dome** close after its single year. It drew barely half of the **12 million** visitors forecast, and later did much better as the **O2**.",
+      "wiki": "Millennium Dome",
+      "youtube": "Millennium Dome closing December 2000",
+      "source": "https://en.wikipedia.org/wiki/Millennium_Dome",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20001217/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Can We Fix It?",
+          "by": "Bob the Builder"
+        },
+        {
+          "pos": 2,
+          "title": "Stan",
+          "by": "Eminem"
+        },
+        {
+          "pos": 3,
+          "title": "Never Had a Dream Come True",
+          "by": "S Club 7"
+        },
+        {
+          "pos": 4,
+          "title": "Supreme",
+          "by": "Robbie Williams"
+        },
+        {
+          "pos": 5,
+          "title": "Who Let the Dogs Out",
+          "by": "Baha Men"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (19 December, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-12-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "WWF SmackDown! 2: Know Your Role",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Who Wants to Be a Millionaire?",
+          "by": "PlayStation / PC / Dreamcast"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA 2001",
+          "by": "PlayStation / PC / PlayStation 2"
+        },
+        {
+          "pos": 4,
+          "title": "The World Is Not Enough",
+          "by": "PlayStation / Nintendo 64"
+        },
+        {
+          "pos": 5,
+          "title": "Driver 2",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 December 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 December 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20001201&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "How the Grinch Stole Christmas",
+          "by": "£3,063,799, new"
+        },
+        {
+          "pos": 2,
+          "title": "Charlie's Angels",
+          "by": "£2,250,016, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "What Lies Beneath",
+          "by": "£412,013, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "Red Planet",
+          "by": "£330,391, new"
+        },
+        {
+          "pos": 5,
+          "title": "Urban Legends: Final Cut",
+          "by": "£265,282, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Shenmue",
+    "developer": "Sega AM2",
+    "publisher": "Sega",
+    "platforms": [
+      "Dreamcast"
+    ],
+    "genre": "Adventure",
+    "headline": "Have You Seen Any Sailors?",
+    "gameplay": "**Ryo Hazuki** hunts his father's killer in 1980s Japan, in between buying **capsule toys** and driving a **forklift**. The weather changes and everyone has a daily routine. It reached Europe on **1 December**.",
+    "reception": "*Eurogamer* called it one of the most **compelling and unusual** games ever made. *Edge* admired it with reservations.",
+    "impact": "It was the most **expensive** game yet made. It sold 1.2 million and still lost money.",
+    "wiki": "Shenmue (video game)",
+    "youtube": "Shenmue 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Shenmue_(video_game)"
+  }
+};
