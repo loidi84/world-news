@@ -199,3 +199,10 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - October and November 1996: these replaced the earlier pilot charts. October's listed *Resident Evil* on Saturn, a version not released until 1997, and November's had no source.
 - May 1996 now has a spotlight, *UEFA Euro 96 England*. August 1993 still has none.
 - The date in each section heading is the date of the archived Teletext page. Full source list, with fallbacks and rejected sources: games-chart-sources.md in the Claude project files.
+
+## v3.5 cinema update (22/12/2026; replaces the cinema notes above)
+- All 139 months now show the UK top 5 for the first weekend of the month, replacing the unlinked top 3s (69 months) and the Wikipedia weekly No. 1s (70 months).
+- The figures come from a supplied file that credits 25thframe.co.uk. The 25thframe pages themselves were not opened for this update, so the entries are not verified line by line. 25thframe's terms forbid automated access; do not bulk-collect from it.
+- The file's links pointed to the 1st of each month. They were rebuilt to the weekend's Friday, following the site's URL pattern, and not opened.
+- Checks: dates, ranking order, week counts and running totals agree across months; 119 of 139 No. 1s match Wikipedia's weekly lists. The other 20 carry a note in their source line: 07/1987, 09/1987, 11/1987, 12/1987, 03/1988, 05/1989, 09/1989, 07/1990, 02/1992, 03/1994, 04/1994, 01/1995, 03/1995, 05/1995, 06/1995, 06/1996, 01/1997, 02/1997, 04/1997, 10/1998.
+- Titles were tidied (missing apostrophes, capitals) and reissues marked. Figures before 1997 are approximate, according to the file.

@@ -155,24 +155,34 @@ window.ALL_DATA['1987-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 June 1987)",
       "kind": "film",
-      "source": "Screen International / BFI (June 1987)",
+      "source": "25thframe.co.uk, weekend of 5–7 June 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870605&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Living Daylights",
-          "by": "UIP / United Artists"
+          "title": "Platoon",
+          "by": "£349,532, week 7"
         },
         {
           "pos": 2,
-          "title": "Platoon",
-          "by": "UIP / Orion"
+          "title": "Mannequin",
+          "by": "£271,008, week 4"
         },
         {
           "pos": 3,
-          "title": "The Secret of My Success",
-          "by": "UIP / Universal"
+          "title": "Personal Services",
+          "by": "£256,614, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "The Whistle Blower",
+          "by": "£250,006, new"
+        },
+        {
+          "pos": 5,
+          "title": "House II: The Second Story",
+          "by": "£43,292, week 4"
         }
       ]
     }
@@ -355,24 +365,34 @@ window.ALL_DATA['1987-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 July 1987)",
       "kind": "film",
-      "source": "Screen International / BFI (July 1987)",
+      "source": "25thframe.co.uk, weekend of 3–5 July 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870703&full=true ; Wikipedia has The Secret of My Success at No. 1 for the weekend ending 5 Jul",
       "entries": [
         {
           "pos": 1,
-          "title": "Police Academy 4: Citizens on Patrol",
-          "by": "Warner Bros."
+          "title": "The Living Daylights",
+          "by": "£1,088,345, new"
         },
         {
           "pos": 2,
-          "title": "The Living Daylights",
-          "by": "UIP / United Artists"
+          "title": "Police Academy 4: Citizens on Patrol",
+          "by": "£538,454, week 2"
         },
         {
           "pos": 3,
-          "title": "Superman IV: The Quest for Peace",
-          "by": "Warner Bros."
+          "title": "The Secret of My Success",
+          "by": "£423,548, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Mannequin",
+          "by": "£324,128, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Personal Services",
+          "by": "£311,788, week 9"
         }
       ]
     }
@@ -553,24 +573,34 @@ window.ALL_DATA['1987-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 August 1987)",
       "kind": "film",
-      "source": "Screen International / BFI (August 1987)",
+      "source": "25thframe.co.uk, weekend of 7–9 August 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870807&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Living Daylights",
-          "by": "UIP / United Artists"
+          "by": "£649,612, week 6"
         },
         {
           "pos": 2,
-          "title": "Lethal Weapon",
-          "by": "Warner Bros."
+          "title": "Superman IV: The Quest for Peace",
+          "by": "£647,610, week 3"
         },
         {
           "pos": 3,
-          "title": "Superman IV: The Quest for Peace",
-          "by": "Warner Bros."
+          "title": "Dragnet",
+          "by": "£620,353, new"
+        },
+        {
+          "pos": 4,
+          "title": "Wish You Were Here",
+          "by": "£316,695, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "An American Tail",
+          "by": "£212,760, week 3"
         }
       ]
     }
@@ -727,24 +757,34 @@ window.ALL_DATA['1987-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 September 1987)",
       "kind": "film",
-      "source": "Screen International / BFI (September 1987)",
+      "source": "25thframe.co.uk, weekend of 4–6 September 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870904&full=true ; Wikipedia has Lethal Weapon at No. 1 for the weekend ending 6 Sep",
       "entries": [
         {
           "pos": 1,
-          "title": "Full Metal Jacket",
-          "by": "Warner Bros."
+          "title": "Blind Date",
+          "by": "£633,472, week 4"
         },
         {
           "pos": 2,
-          "title": "The Untouchables",
-          "by": "UIP / Paramount"
+          "title": "Lethal Weapon",
+          "by": "£589,225, week 2"
         },
         {
           "pos": 3,
-          "title": "Lethal Weapon",
-          "by": "Warner Bros."
+          "title": "Hope and Glory",
+          "by": "£380,667, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Living Daylights",
+          "by": "£196,384, week 10"
+        },
+        {
+          "pos": 5,
+          "title": "Dragnet",
+          "by": "£156,278, week 5"
         }
       ]
     }
@@ -913,24 +953,34 @@ window.ALL_DATA['1987-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 October 1987)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1987)",
+      "source": "25thframe.co.uk, weekend of 2–4 October 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19871002&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Beverly Hills Cop II",
-          "by": "UIP / Paramount"
+          "title": "The Untouchables",
+          "by": "£362,434, week 3"
         },
         {
           "pos": 2,
-          "title": "The Untouchables",
-          "by": "UIP / Paramount"
+          "title": "Full Metal Jacket",
+          "by": "£212,040, week 4"
         },
         {
           "pos": 3,
-          "title": "Full Metal Jacket",
-          "by": "Warner Bros."
+          "title": "Outrageous Fortune",
+          "by": "£110,135, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Hellraiser",
+          "by": "£98,053, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Lethal Weapon",
+          "by": "£40,668, week 6"
         }
       ]
     }
@@ -1101,24 +1151,34 @@ window.ALL_DATA['1987-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 November 1987)",
       "kind": "film",
-      "source": "Screen International / BFI (November 1987)",
+      "source": "25thframe.co.uk, weekend of 6–8 November 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19871106&full=true ; Wikipedia has A Nightmare on Elm Street 3: Dream Warriors at No. 1 for the weekend ending 8 Nov",
       "entries": [
         {
           "pos": 1,
-          "title": "A Nightmare on Elm Street 3: Dream Warriors",
-          "by": "Palace Pictures"
+          "title": "Beverly Hills Cop II",
+          "by": "£687,177, week 4"
         },
         {
           "pos": 2,
-          "title": "Beverly Hills Cop II",
-          "by": "UIP / Paramount"
+          "title": "The Witches of Eastwick",
+          "by": "£591,659, week 3"
         },
         {
           "pos": 3,
-          "title": "The Witches of Eastwick",
-          "by": "Warner Bros."
+          "title": "The Lost Boys",
+          "by": "£431,552, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Dirty Dancing",
+          "by": "£126,763, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Maximum Overdrive",
+          "by": "£92,500, week 2"
         }
       ]
     }
@@ -1301,24 +1361,34 @@ window.ALL_DATA['1987-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 December 1987)",
       "kind": "film",
-      "source": "Screen International / BFI (December 1987)",
+      "source": "25thframe.co.uk, weekend of 4–6 December 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19871204&full=true ; Wikipedia has Innerspace at No. 1 for the weekend ending 6 Dec",
       "entries": [
         {
           "pos": 1,
-          "title": "Innerspace",
-          "by": "Warner Bros."
+          "title": "Snow White and the Seven Dwarfs",
+          "by": "£455,763, week 4"
         },
         {
           "pos": 2,
-          "title": "Bigfoot and the Hendersons",
-          "by": "UIP / Universal"
+          "title": "Innerspace",
+          "by": "£451,200, week 2"
         },
         {
           "pos": 3,
-          "title": "Masters of the Universe",
-          "by": "Cannon Films"
+          "title": "Cry Freedom",
+          "by": "£364,941, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Beverly Hills Cop II",
+          "by": "£266,796, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "White Mischief",
+          "by": "£123,180, week 4"
         }
       ]
     }
@@ -1487,24 +1557,34 @@ window.ALL_DATA['1988-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 January 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (January 1988)",
+      "source": "25thframe.co.uk, weekend of 1–3 January 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880101&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Fatal Attraction",
-          "by": "UIP / Paramount"
+          "title": "Masters of the Universe",
+          "by": "£342,680, week 2"
         },
         {
           "pos": 2,
           "title": "Predator",
-          "by": "20th Century Fox"
+          "by": "£300,892, new"
         },
         {
           "pos": 3,
-          "title": "Masters of the Universe",
-          "by": "Cannon Films"
+          "title": "Beverly Hills Cop II",
+          "by": "£121,224, week 12"
+        },
+        {
+          "pos": 4,
+          "title": "Spaceballs",
+          "by": "£91,248, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Bigfoot and the Hendersons",
+          "by": "£74,712, week 4"
         }
       ]
     }
@@ -1731,24 +1811,34 @@ window.ALL_DATA['1988-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 February 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (February 1988)",
+      "source": "25thframe.co.uk, weekend of 5–7 February 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880205&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Fatal Attraction",
-          "by": "UIP / Paramount"
+          "by": "£1,018,556, week 4"
         },
         {
           "pos": 2,
-          "title": "Broadcast News",
-          "by": "20th Century Fox"
+          "title": "RoboCop",
+          "by": "£1,002,269, new"
         },
         {
           "pos": 3,
-          "title": "Wall Street",
-          "by": "20th Century Fox"
+          "title": "No Way Out",
+          "by": "£186,154, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Predator",
+          "by": "£123,079, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Soul Man",
+          "by": "£107,000, week 4"
         }
       ]
     }
@@ -1918,24 +2008,34 @@ window.ALL_DATA['1988-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 March 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (March 1988)",
+      "source": "25thframe.co.uk, weekend of 4–6 March 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880304&full=true ; Wikipedia has Fatal Attraction at No. 1 for the weekend ending 6 Mar",
       "entries": [
         {
           "pos": 1,
-          "title": "Empire of the Sun",
-          "by": "Warner Bros."
+          "title": "The Last Emperor",
+          "by": "£271,332, week 2"
         },
         {
           "pos": 2,
           "title": "Stakeout",
-          "by": "Touchstone / Warner Bros."
+          "by": "£263,914, week 2"
         },
         {
           "pos": 3,
           "title": "Fatal Attraction",
-          "by": "UIP / Paramount"
+          "by": "£241,267, week 8"
+        },
+        {
+          "pos": 4,
+          "title": "Switching Channels",
+          "by": "£167,383, new"
+        },
+        {
+          "pos": 5,
+          "title": "Planes, Trains & Automobiles",
+          "by": "£127,393, week 4"
         }
       ]
     }
@@ -2094,24 +2194,34 @@ window.ALL_DATA['1988-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 April 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (April 1988)",
+      "source": "25thframe.co.uk, weekend of 1–3 April 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880401&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Moonstruck",
-          "by": "UIP / MGM"
+          "title": "The Fox and the Hound",
+          "by": "£203,544, new"
         },
         {
           "pos": 2,
-          "title": "The Fox and the Hound",
-          "by": "Walt Disney"
+          "title": "Fatal Attraction",
+          "by": "£200,662, week 12"
         },
         {
           "pos": 3,
           "title": "Empire of the Sun",
-          "by": "Warner Bros."
+          "by": "£200,086, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "*Batteries Not Included",
+          "by": "£199,830, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Biloxi Blues",
+          "by": "£172,283, week 2"
         }
       ]
     }
@@ -2271,24 +2381,34 @@ window.ALL_DATA['1988-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 May 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (May 1988)",
+      "source": "25thframe.co.uk, weekend of 6–8 May 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880506&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Three Men and a Baby",
-          "by": "Touchstone / Warner Bros."
+          "by": "£890,632, week 5"
         },
         {
           "pos": 2,
-          "title": "The Last Emperor",
-          "by": "Columbia Pictures"
+          "title": "Wall Street",
+          "by": "£386,222, week 2"
         },
         {
           "pos": 3,
           "title": "Moonstruck",
-          "by": "UIP / MGM"
+          "by": "£148,100, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Broadcast News",
+          "by": "£108,473, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Fatal Attraction",
+          "by": "£80,202, week 17"
         }
       ]
     }
@@ -2447,24 +2567,34 @@ window.ALL_DATA['1988-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 June 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (June 1988)",
+      "source": "25thframe.co.uk, weekend of 3–5 June 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880603&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Crocodile Dundee II",
-          "by": "UIP / Paramount"
+          "title": "Three Men and a Baby",
+          "by": "£327,343, week 9"
         },
         {
           "pos": 2,
-          "title": "Three Men and a Baby",
-          "by": "Touchstone / Warner Bros."
+          "title": "Broadcast News",
+          "by": "£31,330, week 9"
         },
         {
           "pos": 3,
-          "title": "Good Morning, Vietnam",
-          "by": "Touchstone / Warner Bros."
+          "title": "Prince of Darkness",
+          "by": "£29,547, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Moonstruck",
+          "by": "£27,817, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Ironweed",
+          "by": "£25,806, week 3"
         }
       ]
     }
@@ -2623,24 +2753,34 @@ window.ALL_DATA['1988-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 July 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (July 1988)",
+      "source": "25thframe.co.uk, weekend of 1–3 July 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880701&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Crocodile Dundee II",
-          "by": "UIP / Paramount"
+          "by": "£1,289,810, week 2"
         },
         {
           "pos": 2,
-          "title": "The Jungle Book",
-          "by": "Walt Disney"
+          "title": "Deadly Pursuit",
+          "by": "£586,002, new"
         },
         {
           "pos": 3,
-          "title": "Coming to America",
-          "by": "UIP / Paramount"
+          "title": "Throw Momma from the Train",
+          "by": "£491,647, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "A Handful of Dust",
+          "by": "£248,807, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Three Men and a Baby",
+          "by": "£125,755, week 13"
         }
       ]
     }
@@ -2800,24 +2940,34 @@ window.ALL_DATA['1988-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 August 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (August 1988)",
+      "source": "25thframe.co.uk, weekend of 5–7 August 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880805&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Coming to America",
-          "by": "UIP / Paramount"
+          "by": "£521,566, new"
         },
         {
           "pos": 2,
-          "title": "Beetlejuice",
-          "by": "Warner Bros."
+          "title": "Police Academy 5: Assignment Miami Beach",
+          "by": "£250,050, week 4"
         },
         {
           "pos": 3,
-          "title": "Rambo III",
-          "by": "Guild Film Distribution"
+          "title": "Crocodile Dundee II",
+          "by": "£215,988, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "The Jungle Book",
+          "by": "£157,779, reissue"
+        },
+        {
+          "pos": 5,
+          "title": "The Couch Trip",
+          "by": "£64,484, week 3"
         }
       ]
     }
@@ -2975,24 +3125,34 @@ window.ALL_DATA['1988-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 September 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (September 1988)",
+      "source": "25thframe.co.uk, weekend of 2–4 September 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880902&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Beetlejuice",
-          "by": "Warner Bros."
+          "title": "Rambo III",
+          "by": "£318,227, week 2"
         },
         {
           "pos": 2,
-          "title": "The Running Man",
-          "by": "Braveworld"
+          "title": "Big Business",
+          "by": "£305,199, new"
         },
         {
           "pos": 3,
-          "title": "Frantic",
-          "by": "Warner Bros."
+          "title": "Beetlejuice",
+          "by": "£300,595, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Coming to America",
+          "by": "£260,373, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "The Presidio",
+          "by": "£140,651, week 3"
         }
       ]
     }
@@ -3150,24 +3310,34 @@ window.ALL_DATA['1988-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 October 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1988)",
+      "source": "25thframe.co.uk, weekend of 7–9 October 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19881007&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "A Fish Called Wanda",
-          "by": "UIP / MGM"
+          "title": "Good Morning, Vietnam",
+          "by": "£742,164, week 2"
         },
         {
           "pos": 2,
-          "title": "Buster",
-          "by": "Vestron Pictures"
+          "title": "Midnight Run",
+          "by": "£705,274, new"
         },
         {
           "pos": 3,
-          "title": "Good Morning, Vietnam",
-          "by": "Touchstone / Warner Bros."
+          "title": "The Running Man",
+          "by": "£165,442, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Distant Voices, Still Lives",
+          "by": "£154,509, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Poltergeist III",
+          "by": "£73,258, week 3"
         }
       ]
     }
@@ -3324,24 +3494,34 @@ window.ALL_DATA['1988-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 November 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (November 1988)",
+      "source": "25thframe.co.uk, weekend of 4–6 November 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19881104&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "A Fish Called Wanda",
-          "by": "UIP / MGM"
+          "by": "£670,486, week 4"
         },
         {
           "pos": 2,
-          "title": "Scrooged",
-          "by": "UIP / Paramount"
+          "title": "Big",
+          "by": "£420,135, week 3"
         },
         {
           "pos": 3,
-          "title": "Die Hard",
-          "by": "20th Century Fox"
+          "title": "Buster",
+          "by": "£229,495, week 8"
+        },
+        {
+          "pos": 4,
+          "title": "Good Morning, Vietnam",
+          "by": "£70,998, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Midnight Run",
+          "by": "£44,080, week 5"
         }
       ]
     }
@@ -3501,24 +3681,34 @@ window.ALL_DATA['1988-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 December 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (December 1988)",
+      "source": "25thframe.co.uk, weekend of 2–4 December 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19881202&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Who Framed Roger Rabbit",
-          "by": "Touchstone / Warner Bros."
+          "by": "£1,506,863, new"
         },
         {
           "pos": 2,
           "title": "Scrooged",
-          "by": "UIP / Paramount"
+          "by": "£614,458, week 2"
         },
         {
           "pos": 3,
-          "title": "A Fish Called Wanda",
-          "by": "UIP / MGM"
+          "title": "The Bedroom Window",
+          "by": "£189,606, new"
+        },
+        {
+          "pos": 4,
+          "title": "Cocoon: The Return",
+          "by": "£88,324, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Tucker: The Man and His Dream",
+          "by": "£85,288, week 3"
         }
       ]
     }
@@ -3681,24 +3871,34 @@ window.ALL_DATA['1989-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 January 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (January 1989)",
+      "source": "25thframe.co.uk, weekend of 6–8 January 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890106&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Who Framed Roger Rabbit",
-          "by": "Touchstone / Warner Bros."
+          "by": "£390,084, week 6"
         },
         {
           "pos": 2,
-          "title": "Cocktail",
-          "by": "Touchstone / Warner Bros."
+          "title": "Young Guns",
+          "by": "£350,750, new"
         },
         {
           "pos": 3,
-          "title": "The Tall Guy",
-          "by": "Virgin / LWT"
+          "title": "Short Circuit 2",
+          "by": "£350,552, new"
+        },
+        {
+          "pos": 4,
+          "title": "Moonwalker",
+          "by": "£272,234, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "A World Apart",
+          "by": "£220,000, week 2"
         }
       ]
     }
@@ -3849,24 +4049,34 @@ window.ALL_DATA['1989-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 February 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (February 1989)",
+      "source": "25thframe.co.uk, weekend of 3–5 February 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890203&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Naked Gun: From the Files of Police Squad!",
-          "by": "UIP / Paramount"
+          "title": "Die Hard",
+          "by": "£523,488, new"
         },
         {
           "pos": 2,
-          "title": "Die Hard",
-          "by": "20th Century Fox"
+          "title": "Cocktail",
+          "by": "£314,073, week 3"
         },
         {
           "pos": 3,
-          "title": "Dangerous Liaisons",
-          "by": "Warner Bros."
+          "title": "Red Heat",
+          "by": "£218,535, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Gorillas in the Mist",
+          "by": "£215,160, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Phantasm II",
+          "by": "£121,106, week 2"
         }
       ]
     }
@@ -4015,24 +4225,34 @@ window.ALL_DATA['1989-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 March 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (March 1989)",
+      "source": "25thframe.co.uk, weekend of 3–5 March 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890303&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Rain Man",
-          "by": "UIP / United Artists"
+          "title": "The Naked Gun: From the Files of Police Squad!",
+          "by": "£654,055, week 4"
         },
         {
           "pos": 2,
-          "title": "Twins",
-          "by": "UIP / Universal"
+          "title": "Rain Man",
+          "by": "£565,036, new"
         },
         {
           "pos": 3,
-          "title": "The Naked Gun: From the Files of Police Squad!",
-          "by": "UIP / Paramount"
+          "title": "Scandal",
+          "by": "£437,786, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Accidental Tourist",
+          "by": "£274,796, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "D.O.A.",
+          "by": "£232,952, new"
         }
       ]
     }
@@ -4182,24 +4402,34 @@ window.ALL_DATA['1989-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 April 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (April 1989)",
+      "source": "25thframe.co.uk, weekend of 7–9 April 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890407&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Rain Man",
-          "by": "UIP / United Artists"
+          "by": "£381,618, week 6"
         },
         {
           "pos": 2,
           "title": "Working Girl",
-          "by": "20th Century Fox"
+          "by": "£378,772, week 2"
         },
         {
           "pos": 3,
           "title": "Twins",
-          "by": "UIP / Universal"
+          "by": "£327,669, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Alien Nation",
+          "by": "£320,271, new"
+        },
+        {
+          "pos": 5,
+          "title": "Tequila Sunrise",
+          "by": "£304,829, week 2"
         }
       ]
     }
@@ -4346,24 +4576,34 @@ window.ALL_DATA['1989-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 May 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (May 1989)",
+      "source": "25thframe.co.uk, weekend of 5–7 May 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890505&full=true ; Wikipedia has A Nightmare on Elm Street 4: The Dream Master at No. 1 for the week ending 11 May",
       "entries": [
         {
           "pos": 1,
-          "title": "A Nightmare on Elm Street 4: The Dream Master",
-          "by": "Palace Pictures"
+          "title": "My Stepmother Is an Alien",
+          "by": "£269,327, week 2"
         },
         {
           "pos": 2,
-          "title": "Mississippi Burning",
-          "by": "Orion Pictures"
+          "title": "A Nightmare on Elm Street 4: The Dream Master",
+          "by": "£255,115, new"
         },
         {
           "pos": 3,
-          "title": "My Stepmother Is an Alien",
-          "by": "Columbia Pictures"
+          "title": "Rain Man",
+          "by": "£220,422, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "Mississippi Burning",
+          "by": "£175,136, new"
+        },
+        {
+          "pos": 5,
+          "title": "Betrayed",
+          "by": "£136,648, week 2"
         }
       ]
     }
@@ -4512,24 +4752,34 @@ window.ALL_DATA['1989-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 June 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (June 1989)",
+      "source": "25thframe.co.uk, weekend of 2–4 June 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890602&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Licence to Kill",
-          "by": "UIP / United Artists"
+          "title": "Mississippi Burning",
+          "by": "£302,436, week 5"
         },
         {
           "pos": 2,
           "title": "Beaches",
-          "by": "Touchstone / Warner Bros."
+          "by": "£300,045, week 3"
         },
         {
           "pos": 3,
-          "title": "Hellbound: Hellraiser II",
-          "by": "Premier Releasing"
+          "title": "Child's Play",
+          "by": "£292,005, new"
+        },
+        {
+          "pos": 4,
+          "title": "Warlock",
+          "by": "£243,904, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Blob",
+          "by": "£105,125, week 2"
         }
       ]
     }
@@ -4679,24 +4929,34 @@ window.ALL_DATA['1989-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 July 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (July 1989)",
+      "source": "25thframe.co.uk, weekend of 7–9 July 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890707&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Indiana Jones and the Last Crusade",
-          "by": "UIP / Paramount"
+          "by": "£1,059,026, week 2"
         },
         {
           "pos": 2,
-          "title": "Licence to Kill",
-          "by": "UIP / United Artists"
+          "title": "Dirty Rotten Scoundrels",
+          "by": "£354,013, week 2"
         },
         {
           "pos": 3,
-          "title": "Batman",
-          "by": "Warner Bros."
+          "title": "Skin Deep",
+          "by": "£327,914, new"
+        },
+        {
+          "pos": 4,
+          "title": "Farewell to the King",
+          "by": "£290,349, new"
+        },
+        {
+          "pos": 5,
+          "title": "Hellbound: Hellraiser II",
+          "by": "£134,414, week 4"
         }
       ]
     }
@@ -4843,24 +5103,34 @@ window.ALL_DATA['1989-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 August 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (August 1989)",
+      "source": "25thframe.co.uk, weekend of 4–6 August 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890804&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Batman",
-          "by": "Warner Bros."
+          "title": "Indiana Jones and the Last Crusade",
+          "by": "£762,042, week 6"
         },
         {
           "pos": 2,
-          "title": "Indiana Jones and the Last Crusade",
-          "by": "UIP / Paramount"
+          "title": "The Karate Kid Part III",
+          "by": "£649,272, new"
         },
         {
           "pos": 3,
-          "title": "Lethal Weapon 2",
-          "by": "Warner Bros."
+          "title": "Licence to Kill",
+          "by": "£612,512, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Land Before Time",
+          "by": "£400,774, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Police Academy 6: City Under Siege",
+          "by": "£210,423, week 3"
         }
       ]
     }
@@ -5007,24 +5277,34 @@ window.ALL_DATA['1989-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 September 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (September 1989)",
+      "source": "25thframe.co.uk, weekend of 1–3 September 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890901&full=true ; Wikipedia has Batman at No. 1 for the week ending 7 Sep",
       "entries": [
         {
           "pos": 1,
           "title": "Lethal Weapon 2",
-          "by": "Warner Bros."
+          "by": "£1,674,827, week 2"
         },
         {
           "pos": 2,
-          "title": "See No Evil, Hear No Evil",
-          "by": "Columbia Pictures"
+          "title": "Batman",
+          "by": "£1,260,492, week 4"
         },
         {
           "pos": 3,
-          "title": "Batman",
-          "by": "Warner Bros."
+          "title": "See No Evil, Hear No Evil",
+          "by": "£651,514, new"
+        },
+        {
+          "pos": 4,
+          "title": "Cousins",
+          "by": "£355,922, new"
+        },
+        {
+          "pos": 5,
+          "title": "Bill & Ted's Excellent Adventure",
+          "by": "£312,384, week 2"
         }
       ]
     }
@@ -5174,24 +5454,34 @@ window.ALL_DATA['1989-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 October 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1989)",
+      "source": "25thframe.co.uk, weekend of 6–8 October 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19891006&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Dead Poets Society",
-          "by": "Touchstone / Warner Bros."
+          "by": "£862,990, week 3"
         },
         {
           "pos": 2,
-          "title": "Young Einstein",
-          "by": "Warner Bros."
+          "title": "K-9",
+          "by": "£478,180, new"
         },
         {
           "pos": 3,
-          "title": "Pet Sematary",
-          "by": "UIP / Paramount"
+          "title": "Henry V",
+          "by": "£326,278, new"
+        },
+        {
+          "pos": 4,
+          "title": "Erik the Viking",
+          "by": "£268,423, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Batman",
+          "by": "£128,176, week 9"
         }
       ]
     }
@@ -5342,24 +5632,34 @@ window.ALL_DATA['1989-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 November 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (November 1989)",
+      "source": "25thframe.co.uk, weekend of 3–5 November 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19891103&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Back to the Future Part II",
-          "by": "UIP / Universal"
+          "title": "Shirley Valentine",
+          "by": "£1,844,467, week 2"
         },
         {
           "pos": 2,
-          "title": "Shirley Valentine",
-          "by": "UIP / Paramount"
+          "title": "Oliver & Company",
+          "by": "£199,487, week 4"
         },
         {
           "pos": 3,
-          "title": "Wilt",
-          "by": "Rank Film Distributors"
+          "title": "The Abyss",
+          "by": "£185,696, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Star Trek V: The Final Frontier",
+          "by": "£171,024, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Shag",
+          "by": "£153,809, week 2"
         }
       ]
     }
@@ -5510,24 +5810,34 @@ window.ALL_DATA['1989-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 December 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (December 1989)",
+      "source": "25thframe.co.uk, weekend of 1–3 December 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19891201&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Back to the Future Part II",
-          "by": "UIP / Universal"
+          "by": "£1,529,600, week 2"
         },
         {
           "pos": 2,
-          "title": "Ghostbusters II",
-          "by": "Columbia Pictures"
+          "title": "When Harry Met Sally...",
+          "by": "£1,249,970, new"
         },
         {
           "pos": 3,
-          "title": "When Harry Met Sally...",
-          "by": "Palace Pictures"
+          "title": "Ghostbusters II",
+          "by": "£1,145,150, new"
+        },
+        {
+          "pos": 4,
+          "title": "Wilt",
+          "by": "£448,490, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Field of Dreams",
+          "by": "£351,799, week 2"
         }
       ]
     }
@@ -5676,24 +5986,34 @@ window.ALL_DATA['1990-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 January 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (January 1990)",
+      "source": "25thframe.co.uk, weekend of 5–7 January 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900105&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Parenthood",
-          "by": "UIP / Universal"
+          "title": "When Harry Met Sally...",
+          "by": "£940,111, week 6"
         },
         {
           "pos": 2,
-          "title": "When Harry Met Sally...",
-          "by": "Palace Pictures"
+          "title": "Back to the Future Part II",
+          "by": "£870,957, week 7"
         },
         {
           "pos": 3,
-          "title": "Back to the Future Part II",
-          "by": "UIP / Universal"
+          "title": "The Delinquents",
+          "by": "£411,055, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Mystic Pizza",
+          "by": "£226,976, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Dream Team",
+          "by": "£107,806, week 4"
         }
       ]
     }
@@ -5840,24 +6160,34 @@ window.ALL_DATA['1990-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 February 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (February 1990)",
+      "source": "25thframe.co.uk, weekend of 2–4 February 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900202&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Honey, I Shrunk the Kids",
-          "by": "Walt Disney"
+          "title": "Black Rain",
+          "by": "£801,322, week 2"
         },
         {
           "pos": 2,
-          "title": "Black Rain",
-          "by": "UIP / Paramount"
+          "title": "Parenthood",
+          "by": "£455,002, week 4"
         },
         {
           "pos": 3,
-          "title": "Dead Poets Society",
-          "by": "Touchstone / Warner Bros."
+          "title": "Lock Up",
+          "by": "£355,371, new"
+        },
+        {
+          "pos": 4,
+          "title": "Turner & Hooch",
+          "by": "£229,663, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Casualties of War",
+          "by": "£165,633, week 2"
         }
       ]
     }
@@ -6004,24 +6334,34 @@ window.ALL_DATA['1990-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 March 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (March 1990)",
+      "source": "25thframe.co.uk, weekend of 2–4 March 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900302&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Born on the Fourth of July",
-          "by": "UIP / Universal"
+          "by": "£1,153,894, new"
         },
         {
           "pos": 2,
-          "title": "The War of the Roses",
-          "by": "20th Century Fox"
+          "title": "Honey, I Shrunk the Kids",
+          "by": "£700,544, week 4"
         },
         {
           "pos": 3,
-          "title": "Honey, I Shrunk the Kids",
-          "by": "Walt Disney"
+          "title": "Glory",
+          "by": "£662,835, new"
+        },
+        {
+          "pos": 4,
+          "title": "Driving Miss Daisy",
+          "by": "£402,839, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Sea of Love",
+          "by": "£275,133, week 3"
         }
       ]
     }
@@ -6170,24 +6510,34 @@ window.ALL_DATA['1990-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 April 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (April 1990)",
+      "source": "25thframe.co.uk, weekend of 6–8 April 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900406&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Look Who's Talking",
-          "by": "Tri-Star Pictures"
+          "by": "£1,886,779, new"
         },
         {
           "pos": 2,
-          "title": "The War of the Roses",
-          "by": "20th Century Fox"
+          "title": "National Lampoon's Christmas Vacation",
+          "by": "£807,835, new"
         },
         {
           "pos": 3,
-          "title": "The Krays",
-          "by": "Rank Film Distributors"
+          "title": "Tango & Cash",
+          "by": "£328,513, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The War of the Roses",
+          "by": "£190,779, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Born on the Fourth of July",
+          "by": "£117,826, week 6"
         }
       ]
     }
@@ -6334,24 +6684,34 @@ window.ALL_DATA['1990-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 May 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (May 1990)",
+      "source": "25thframe.co.uk, weekend of 4–6 May 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900504&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Pretty Woman",
-          "by": "Touchstone / Warner Bros."
+          "title": "The Krays",
+          "by": "£691,771, week 2"
         },
         {
           "pos": 2,
-          "title": "The Krays",
-          "by": "Rank Film Distributors"
+          "title": "Nuns on the Run",
+          "by": "£599,500, new"
         },
         {
           "pos": 3,
+          "title": "The Hunt for Red October",
+          "by": "£529,569, week 3"
+        },
+        {
+          "pos": 4,
           "title": "Look Who's Talking",
-          "by": "Tri-Star Pictures"
+          "by": "£423,208, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Next of Kin",
+          "by": "£115,526, week 2"
         }
       ]
     }
@@ -6499,24 +6859,34 @@ window.ALL_DATA['1990-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 June 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (June 1990)",
+      "source": "25thframe.co.uk, weekend of 1–3 June 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900601&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Pretty Woman",
-          "by": "Touchstone / Warner Bros."
+          "by": "£1,351,836, new"
         },
         {
           "pos": 2,
-          "title": "Teenage Mutant Ninja Turtles",
-          "by": "Virgin / 20th Century Fox"
+          "title": "The Witches",
+          "by": "£446,736, week 2"
         },
         {
           "pos": 3,
-          "title": "Dick Tracy",
-          "by": "Warner Bros."
+          "title": "Harlem Nights",
+          "by": "£395,192, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Hard to Kill",
+          "by": "£316,072, new"
+        },
+        {
+          "pos": 5,
+          "title": "Nuns on the Run",
+          "by": "£140,008, week 5"
         }
       ]
     }
@@ -6675,24 +7045,34 @@ window.ALL_DATA['1990-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 July 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (July 1990)",
+      "source": "25thframe.co.uk, weekend of 6–8 July 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900706&full=true ; Wikipedia has Pretty Woman at No. 1 for the week ending 12 Jul",
       "entries": [
         {
           "pos": 1,
-          "title": "Total Recall",
-          "by": "Guild Film Distribution"
+          "title": "Dick Tracy",
+          "by": "£1,254,774, new"
         },
         {
           "pos": 2,
-          "title": "Back to the Future Part III",
-          "by": "UIP / Universal"
+          "title": "Pretty Woman",
+          "by": "£671,228, week 6"
         },
         {
           "pos": 3,
-          "title": "Dick Tracy",
-          "by": "Warner Bros."
+          "title": "Joe Versus the Volcano",
+          "by": "£509,276, new"
+        },
+        {
+          "pos": 4,
+          "title": "Lord of the Flies",
+          "by": "£466,174, new"
+        },
+        {
+          "pos": 5,
+          "title": "Tremors",
+          "by": "£306,683, week 2"
         }
       ]
     }
@@ -6851,24 +7231,34 @@ window.ALL_DATA['1990-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 August 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (August 1990)",
+      "source": "25thframe.co.uk, weekend of 3–5 August 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900803&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Die Hard 2",
-          "by": "20th Century Fox"
+          "title": "Gremlins 2: The New Batch",
+          "by": "£1,521,568, week 2"
         },
         {
           "pos": 2,
-          "title": "Gremlins 2: The New Batch",
-          "by": "Warner Bros."
+          "title": "Total Recall",
+          "by": "£1,471,670, week 2"
         },
         {
           "pos": 3,
-          "title": "Total Recall",
-          "by": "Guild Film Distribution"
+          "title": "Back to the Future Part III",
+          "by": "£705,156, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Wild Orchid",
+          "by": "£617,923, new"
+        },
+        {
+          "pos": 5,
+          "title": "Dick Tracy",
+          "by": "£231,451, week 5"
         }
       ]
     }
@@ -7016,24 +7406,34 @@ window.ALL_DATA['1990-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 September 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (September 1990)",
+      "source": "25thframe.co.uk, weekend of 7–9 September 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900907&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Memphis Belle",
-          "by": "Warner Bros."
+          "by": "£1,174,250, new"
         },
         {
           "pos": 2,
           "title": "Die Hard 2",
-          "by": "20th Century Fox"
+          "by": "£435,337, week 4"
         },
         {
           "pos": 3,
-          "title": "Another 48 Hrs.",
-          "by": "UIP / Paramount"
+          "title": "Stella",
+          "by": "£362,144, new"
+        },
+        {
+          "pos": 4,
+          "title": "Days of Thunder",
+          "by": "£355,624, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "White Hunter Black Heart",
+          "by": "£298,909, week 2"
         }
       ]
     }
@@ -7181,24 +7581,34 @@ window.ALL_DATA['1990-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 October 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1990)",
+      "source": "25thframe.co.uk, weekend of 5–7 October 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19901005&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Ghost",
-          "by": "UIP / Paramount"
+          "by": "£2,677,450, new"
         },
         {
           "pos": 2,
-          "title": "Days of Thunder",
-          "by": "UIP / Paramount"
+          "title": "Presumed Innocent",
+          "by": "£1,020,403, week 2"
         },
         {
           "pos": 3,
-          "title": "Memphis Belle",
-          "by": "Warner Bros."
+          "title": "Cadillac Man",
+          "by": "£652,083, new"
+        },
+        {
+          "pos": 4,
+          "title": "Heart Condition",
+          "by": "£223,513, new"
+        },
+        {
+          "pos": 5,
+          "title": "Hardware",
+          "by": "£156,519, new"
         }
       ]
     }
@@ -7359,24 +7769,34 @@ window.ALL_DATA['1990-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 November 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (November 1990)",
+      "source": "25thframe.co.uk, weekend of 2–4 November 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19901102&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Ghost",
-          "by": "UIP / Paramount"
+          "by": "£2,197,639, week 5"
         },
         {
           "pos": 2,
-          "title": "Presumed Innocent",
-          "by": "Warner Bros."
+          "title": "The Little Mermaid",
+          "by": "£1,245,300, week 4"
         },
         {
           "pos": 3,
+          "title": "Young Guns II: Blaze of Glory",
+          "by": "£474,475, new"
+        },
+        {
+          "pos": 4,
+          "title": "Bird on a Wire",
+          "by": "£423,708, week 3"
+        },
+        {
+          "pos": 5,
           "title": "Goodfellas",
-          "by": "Warner Bros."
+          "by": "£422,162, week 2"
         }
       ]
     }
@@ -7535,24 +7955,34 @@ window.ALL_DATA['1990-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 December 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (December 1990)",
+      "source": "25thframe.co.uk, weekend of 7–9 December 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19901207&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Home Alone",
-          "by": "20th Century Fox"
+          "title": "Teenage Mutant Ninja Turtles",
+          "by": "£1,131,231, week 3"
         },
         {
           "pos": 2,
           "title": "Ghost",
-          "by": "UIP / Paramount"
+          "by": "£417,886, week 10"
         },
         {
           "pos": 3,
-          "title": "Teenage Mutant Ninja Turtles",
-          "by": "Virgin / 20th Century Fox"
+          "title": "The Sheltering Sky",
+          "by": "£170,870, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Staying Together",
+          "by": "£163,051, new"
+        },
+        {
+          "pos": 5,
+          "title": "Repossessed",
+          "by": "£122,978, week 2"
         }
       ]
     }
@@ -7699,24 +8129,34 @@ window.ALL_DATA['1991-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 January 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (January 1991)",
+      "source": "25thframe.co.uk, weekend of 4–6 January 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910104&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Look Who's Talking Too",
-          "by": "Tri-Star Pictures"
+          "title": "Arachnophobia",
+          "by": "£1,305,699, new"
         },
         {
           "pos": 2,
-          "title": "Ghost",
-          "by": "UIP / Paramount"
+          "title": "Home Alone",
+          "by": "£1,239,898, week 5"
         },
         {
           "pos": 3,
-          "title": "Home Alone",
-          "by": "20th Century Fox"
+          "title": "Almost an Angel",
+          "by": "£109,753, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Ghost",
+          "by": "£71,128, week 14"
+        },
+        {
+          "pos": 5,
+          "title": "Teenage Mutant Ninja Turtles",
+          "by": "£50,500, week 7"
         }
       ]
     }
@@ -7865,24 +8305,34 @@ window.ALL_DATA['1991-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 February 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (February 1991)",
+      "source": "25thframe.co.uk, weekend of 1–3 February 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910201&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Godfather Part III",
-          "by": "UIP / Paramount"
+          "title": "Kindergarten Cop",
+          "by": "£1,995,320, new"
         },
         {
           "pos": 2,
-          "title": "Dances with Wolves",
-          "by": "Guild Film Distribution"
+          "title": "Rocky V",
+          "by": "£973,430, week 2"
         },
         {
           "pos": 3,
-          "title": "Look Who's Talking Too",
-          "by": "Tri-Star Pictures"
+          "title": "Home Alone",
+          "by": "£664,625, week 9"
+        },
+        {
+          "pos": 4,
+          "title": "Arachnophobia",
+          "by": "£250,605, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Akira",
+          "by": "£219,673, week 2"
         }
       ]
     }
@@ -8141,24 +8591,34 @@ window.ALL_DATA['1991-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 March 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (March 1991)",
+      "source": "25thframe.co.uk, weekend of 1–3 March 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910301&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Three Men and a Little Lady",
-          "by": "Touchstone / Warner Bros."
+          "by": "£1,425,722, week 4"
         },
         {
           "pos": 2,
           "title": "Green Card",
-          "by": "Touchstone / Warner Bros."
+          "by": "£1,148,556, new"
         },
         {
           "pos": 3,
-          "title": "Look Who's Talking Too",
-          "by": "Tri-Star Pictures"
+          "title": "The Russia House",
+          "by": "£401,767, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Dances with Wolves",
+          "by": "£330,703, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Field",
+          "by": "£247,207, week 2"
         }
       ]
     }
@@ -8306,24 +8766,34 @@ window.ALL_DATA['1991-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 April 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (April 1991)",
+      "source": "25thframe.co.uk, weekend of 5–7 April 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910405&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Silence of the Lambs",
-          "by": "Rank Film Distributors / Orion"
+          "title": "Dances with Wolves",
+          "by": "£1,201,344, week 9"
         },
         {
           "pos": 2,
-          "title": "Sleeping with the Enemy",
-          "by": "20th Century Fox"
+          "title": "King Ralph",
+          "by": "£592,468, week 2"
         },
         {
           "pos": 3,
-          "title": "Highlander II: The Quickening",
-          "by": "Entertainment Film Distributors"
+          "title": "Look Who's Talking Too",
+          "by": "£502,394, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Quigley Down Under",
+          "by": "£326,297, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Miracle",
+          "by": "£319,117, new"
         }
       ]
     }
@@ -8471,24 +8941,34 @@ window.ALL_DATA['1991-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 May 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (May 1991)",
+      "source": "25thframe.co.uk, weekend of 3–5 May 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910503&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Silence of the Lambs",
-          "by": "Rank Film Distributors / Orion"
+          "title": "Sleeping with the Enemy",
+          "by": "£1,466,686, week 4"
         },
         {
           "pos": 2,
           "title": "Predator 2",
-          "by": "20th Century Fox"
+          "by": "£1,403,505, new"
         },
         {
           "pos": 3,
-          "title": "Edward Scissorhands",
-          "by": "20th Century Fox"
+          "title": "The Doors",
+          "by": "£876,505, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Hard Way",
+          "by": "£367,731, new"
+        },
+        {
+          "pos": 5,
+          "title": "Dances with Wolves",
+          "by": "£193,820, week 13"
         }
       ]
     }
@@ -8637,24 +9117,34 @@ window.ALL_DATA['1991-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 June 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (June 1991)",
+      "source": "25thframe.co.uk, weekend of 7–9 June 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910607&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Silence of the Lambs",
-          "by": "Rank Film Distributors / Orion"
+          "by": "£4,260,472, week 2"
         },
         {
           "pos": 2,
-          "title": "The Naked Gun 2½: The Smell of Fear",
-          "by": "UIP / Paramount"
+          "title": "The Hairdresser's Husband",
+          "by": "£288,257, new"
         },
         {
           "pos": 3,
-          "title": "Robin Hood: Prince of Thieves",
-          "by": "Warner Bros."
+          "title": "Marked for Death",
+          "by": "£273,598, new"
+        },
+        {
+          "pos": 4,
+          "title": "L.A. Story",
+          "by": "£225,090, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Mermaids",
+          "by": "£177,231, week 3"
         }
       ]
     }
@@ -8801,24 +9291,34 @@ window.ALL_DATA['1991-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 July 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (July 1991)",
+      "source": "25thframe.co.uk, weekend of 5–7 July 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910705&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Robin Hood: Prince of Thieves",
-          "by": "Warner Bros."
+          "title": "The Naked Gun 2½: The Smell of Fear",
+          "by": "£1,621,072, week 2"
         },
         {
           "pos": 2,
-          "title": "The Naked Gun 2½: The Smell of Fear",
-          "by": "UIP / Paramount"
+          "title": "The Silence of the Lambs",
+          "by": "£262,010, week 6"
         },
         {
           "pos": 3,
-          "title": "The Silence of the Lambs",
-          "by": "Rank Film Distributors / Orion"
+          "title": "Not Without My Daughter",
+          "by": "£225,455, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Too Hot to Handle",
+          "by": "£185,530, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Pope Must Die",
+          "by": "£159,300, week 3"
         }
       ]
     }
@@ -8965,24 +9465,34 @@ window.ALL_DATA['1991-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 August 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (August 1991)",
+      "source": "25thframe.co.uk, weekend of 2–4 August 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910802&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Robin Hood: Prince of Thieves",
-          "by": "Warner Bros."
+          "by": "£1,991,986, week 3"
         },
         {
           "pos": 2,
-          "title": "Terminator 2: Judgment Day",
-          "by": "Guild Film Distribution"
+          "title": "The Rocketeer",
+          "by": "£1,556,802, new"
         },
         {
           "pos": 3,
+          "title": "Edward Scissorhands",
+          "by": "£1,137,375, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Backdraft",
+          "by": "£1,003,854, new"
+        },
+        {
+          "pos": 5,
           "title": "The Naked Gun 2½: The Smell of Fear",
-          "by": "UIP / Paramount"
+          "by": "£293,000, week 6"
         }
       ]
     }
@@ -9129,24 +9639,34 @@ window.ALL_DATA['1991-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 September 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (September 1991)",
+      "source": "25thframe.co.uk, weekend of 6–8 September 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910906&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Terminator 2: Judgment Day",
-          "by": "Guild Film Distribution"
+          "by": "£1,807,188, week 4"
         },
         {
           "pos": 2,
           "title": "Robin Hood: Prince of Thieves",
-          "by": "Warner Bros."
+          "by": "£1,017,618, week 8"
         },
         {
           "pos": 3,
-          "title": "City Slickers",
-          "by": "Columbia Pictures"
+          "title": "Jungle Fever",
+          "by": "£401,479, new"
+        },
+        {
+          "pos": 4,
+          "title": "Oscar",
+          "by": "£328,027, new"
+        },
+        {
+          "pos": 5,
+          "title": "Dying Young",
+          "by": "£323,055, week 2"
         }
       ]
     }
@@ -9295,24 +9815,34 @@ window.ALL_DATA['1991-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 October 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1991)",
+      "source": "25thframe.co.uk, weekend of 4–6 October 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19911004&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Terminator 2: Judgment Day",
-          "by": "Guild Film Distribution"
+          "title": "Robin Hood: Prince of Thieves",
+          "by": "£723,922, week 12"
         },
         {
           "pos": 2,
-          "title": "City Slickers",
-          "by": "Columbia Pictures"
+          "title": "Terminator 2: Judgment Day",
+          "by": "£606,384, week 8"
         },
         {
           "pos": 3,
-          "title": "Drop Dead Fred",
-          "by": "PolyGram Filmed Entertainment"
+          "title": "The Commitments",
+          "by": "£557,136, new"
+        },
+        {
+          "pos": 4,
+          "title": "Out for Justice",
+          "by": "£548,146, new"
+        },
+        {
+          "pos": 5,
+          "title": "Stepping Out",
+          "by": "£346,093, week 3"
         }
       ]
     }
@@ -9461,24 +9991,34 @@ window.ALL_DATA['1991-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 November 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (November 1991)",
+      "source": "25thframe.co.uk, weekend of 1–3 November 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19911101&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Terminator 2: Judgment Day",
-          "by": "Guild Film Distribution"
+          "title": "City Slickers",
+          "by": "£1,055,965, week 3"
         },
         {
           "pos": 2,
           "title": "Dead Again",
-          "by": "UIP / Paramount"
+          "by": "£751,734, week 2"
         },
         {
           "pos": 3,
-          "title": "Doc Hollywood",
-          "by": "Warner Bros."
+          "title": "The Commitments",
+          "by": "£629,641, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Rambling Rose",
+          "by": "£622,770, new"
+        },
+        {
+          "pos": 5,
+          "title": "Homicide",
+          "by": "£449,539, week 2"
         }
       ]
     }
@@ -9625,24 +10165,34 @@ window.ALL_DATA['1991-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 December 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (December 1991)",
+      "source": "25thframe.co.uk, weekend of 6–8 December 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19911206&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Addams Family",
-          "by": "UIP / Paramount"
+          "title": "Hot Shots!",
+          "by": "£1,852,988, week 2"
         },
         {
           "pos": 2,
-          "title": "Hot Shots!",
-          "by": "20th Century Fox"
+          "title": "An American Tail: Fievel Goes West",
+          "by": "£1,708,903, new"
         },
         {
           "pos": 3,
+          "title": "All I Want for Christmas",
+          "by": "£680,261, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "What About Bob?",
+          "by": "£587,308, week 4"
+        },
+        {
+          "pos": 5,
           "title": "Point Break",
-          "by": "20th Century Fox"
+          "by": "£239,570, week 3"
         }
       ]
     }
@@ -9868,24 +10418,34 @@ window.ALL_DATA['1996-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 October 1996)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1996)",
+      "source": "25thframe.co.uk, weekend of 4–6 October 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19961004&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Nutty Professor",
-          "by": "UIP / Universal"
+          "by": "£2,278,236, new"
         },
         {
           "pos": 2,
-          "title": "Dragonheart",
-          "by": "UIP / Universal"
+          "title": "Courage Under Fire",
+          "by": "£718,347, new"
         },
         {
           "pos": 3,
-          "title": "Independence Day",
-          "by": "20th Century Fox"
+          "title": "Last Man Standing",
+          "by": "£462,056, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "A Time to Kill",
+          "by": "£420,349, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Emma",
+          "by": "£310,795, week 4"
         }
       ]
     }
@@ -10056,24 +10616,34 @@ window.ALL_DATA['1996-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 November 1996)",
       "kind": "film",
-      "source": "Screen International / BFI (November 1996)",
+      "source": "25thframe.co.uk, weekend of 1–3 November 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19961101&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The First Wives Club",
-          "by": "UIP / Paramount"
+          "title": "Dragonheart",
+          "by": "£722,106, week 3"
         },
         {
           "pos": 2,
-          "title": "Michael Collins",
-          "by": "Warner Bros."
+          "title": "Brassed Off",
+          "by": "£708,790, new"
         },
         {
           "pos": 3,
-          "title": "Dragonheart",
-          "by": "UIP / Universal"
+          "title": "The Nutty Professor",
+          "by": "£309,645, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Jack",
+          "by": "£293,223, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Fan",
+          "by": "£229,727, new"
         }
       ]
     }
@@ -10332,24 +10902,34 @@ window.ALL_DATA['1998-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 January 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (January 1998)",
+      "source": "25thframe.co.uk, weekend of 2–4 January 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980102&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Titanic",
-          "by": "20th Century Fox"
+          "title": "Starship Troopers",
+          "by": "£2,221,631, new"
         },
         {
           "pos": 2,
-          "title": "Tomorrow Never Dies",
-          "by": "UIP / MGM"
+          "title": "Spiceworld",
+          "by": "£1,932,812, week 2"
         },
         {
           "pos": 3,
-          "title": "The Full Monty",
-          "by": "20th Century Fox"
+          "title": "Tomorrow Never Dies",
+          "by": "£1,784,417, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "George of the Jungle",
+          "by": "£898,522, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Borrowers",
+          "by": "£750,565, week 5"
         }
       ]
     }
@@ -10563,24 +11143,34 @@ window.ALL_DATA['1998-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 February 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (February 1998)",
+      "source": "25thframe.co.uk, weekend of 6–8 February 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980206&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Titanic",
-          "by": "20th Century Fox"
+          "by": "£4,274,375, week 3"
         },
         {
           "pos": 2,
-          "title": "The Wings of the Dove",
-          "by": "Buena Vista"
+          "title": "Flubber",
+          "by": "£1,420,911, new"
         },
         {
           "pos": 3,
-          "title": "Amistad",
-          "by": "UIP / DreamWorks"
+          "title": "Up 'n' Under",
+          "by": "£436,299, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Devil's Advocate",
+          "by": "£415,773, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Boogie Nights",
+          "by": "£335,106, week 4"
         }
       ]
     }
@@ -10814,24 +11404,34 @@ window.ALL_DATA['1998-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 March 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (March 1998)",
+      "source": "25thframe.co.uk, weekend of 6–8 March 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980306&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Titanic",
-          "by": "20th Century Fox"
+          "by": "£3,010,921, week 7"
         },
         {
           "pos": 2,
           "title": "Good Will Hunting",
-          "by": "Buena Vista / Miramax"
+          "by": "£1,232,624, new"
         },
         {
           "pos": 3,
-          "title": "As Good as It Gets",
-          "by": "Columbia TriStar"
+          "title": "Kiss the Girls",
+          "by": "£832,646, new"
+        },
+        {
+          "pos": 4,
+          "title": "Flubber",
+          "by": "£507,922, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Amistad",
+          "by": "£349,872, week 2"
         }
       ]
     }
@@ -11022,24 +11622,34 @@ window.ALL_DATA['1998-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 April 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (April 1998)",
+      "source": "25thframe.co.uk, weekend of 3–5 April 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980403&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Titanic",
-          "by": "20th Century Fox"
+          "by": "£1,504,551, week 11"
         },
         {
           "pos": 2,
-          "title": "U.S. Marshals",
-          "by": "Warner Bros."
+          "title": "Mousehunt",
+          "by": "£975,360, new"
         },
         {
           "pos": 3,
-          "title": "Scream 2",
-          "by": "Buena Vista / Dimension"
+          "title": "As Good as It Gets",
+          "by": "£804,673, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Anastasia",
+          "by": "£645,939, new"
+        },
+        {
+          "pos": 5,
+          "title": "Hard Rain",
+          "by": "£472,553, new"
         }
       ]
     }
@@ -11253,24 +11863,34 @@ window.ALL_DATA['1998-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 May 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (May 1998)",
+      "source": "25thframe.co.uk, weekend of 1–3 May 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980501&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Deep Impact",
-          "by": "UIP / DreamWorks"
+          "title": "Scream 2",
+          "by": "£2,493,950, new"
         },
         {
           "pos": 2,
-          "title": "Scream 2",
-          "by": "Buena Vista / Dimension"
+          "title": "Sliding Doors",
+          "by": "£1,134,641, new"
         },
         {
           "pos": 3,
+          "title": "Breakdown",
+          "by": "£589,478, new"
+        },
+        {
+          "pos": 4,
           "title": "Titanic",
-          "by": "20th Century Fox"
+          "by": "£526,477, week 15"
+        },
+        {
+          "pos": 5,
+          "title": "U.S. Marshals",
+          "by": "£386,810, week 2"
         }
       ]
     }
@@ -11504,24 +12124,34 @@ window.ALL_DATA['1998-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 June 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (June 1998)",
+      "source": "25thframe.co.uk, weekend of 5–7 June 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980605&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Godzilla",
-          "by": "Columbia TriStar"
+          "title": "The Wedding Singer",
+          "by": "£1,031,660, new"
         },
         {
           "pos": 2,
-          "title": "The Truman Show",
-          "by": "UIP / Paramount"
+          "title": "Deep Impact",
+          "by": "£733,302, week 4"
         },
         {
           "pos": 3,
-          "title": "Deep Impact",
-          "by": "UIP / DreamWorks"
+          "title": "Sliding Doors",
+          "by": "£677,963, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Red Corner",
+          "by": "£200,350, new"
+        },
+        {
+          "pos": 5,
+          "title": "Wishmaster",
+          "by": "£197,485, week 2"
         }
       ]
     }
@@ -11723,24 +12353,34 @@ window.ALL_DATA['1998-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 July 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (July 1998)",
+      "source": "25thframe.co.uk, weekend of 3–5 July 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980703&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Godzilla",
-          "by": "Columbia TriStar"
+          "title": "Six Days Seven Nights",
+          "by": "£908,713, new"
         },
         {
           "pos": 2,
-          "title": "Six Days Seven Nights",
-          "by": "Buena Vista"
+          "title": "City of Angels",
+          "by": "£441,543, week 3"
         },
         {
           "pos": 3,
-          "title": "City of Angels",
-          "by": "Warner Bros."
+          "title": "The Wedding Singer",
+          "by": "£422,055, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Mimic",
+          "by": "£288,023, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Sliding Doors",
+          "by": "£251,629, week 10"
         }
       ]
     }
@@ -11942,24 +12582,34 @@ window.ALL_DATA['1998-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 August 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (August 1998)",
+      "source": "25thframe.co.uk, weekend of 7–9 August 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980807&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Armageddon",
-          "by": "Buena Vista / Touchstone"
+          "by": "£2,732,785, new"
         },
         {
           "pos": 2,
-          "title": "The X-Files: Fight the Future",
-          "by": "20th Century Fox"
+          "title": "Doctor Dolittle",
+          "by": "£1,511,007, week 2"
         },
         {
           "pos": 3,
           "title": "Lost in Space",
-          "by": "Entertainment Film Distributors"
+          "by": "£1,028,940, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Godzilla",
+          "by": "£419,138, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Wedding Singer",
+          "by": "£120,873, week 10"
         }
       ]
     }
@@ -12161,24 +12811,34 @@ window.ALL_DATA['1998-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 September 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (September 1998)",
+      "source": "25thframe.co.uk, weekend of 4–6 September 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980904&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Saving Private Ryan",
-          "by": "UIP / DreamWorks"
+          "title": "Lock, Stock and Two Smoking Barrels",
+          "by": "£1,147,448, week 2"
         },
         {
           "pos": 2,
-          "title": "Lock, Stock and Two Smoking Barrels",
-          "by": "PolyGram Filmed Entertainment"
+          "title": "The Horse Whisperer",
+          "by": "£815,302, week 2"
         },
         {
           "pos": 3,
-          "title": "There's Something About Mary",
-          "by": "20th Century Fox"
+          "title": "Armageddon",
+          "by": "£796,753, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "The X-Files",
+          "by": "£772,807, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Doctor Dolittle",
+          "by": "£763,425, week 6"
         }
       ]
     }
@@ -12380,24 +13040,34 @@ window.ALL_DATA['1998-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 October 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1998)",
+      "source": "25thframe.co.uk, weekend of 2–4 October 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19981002&full=true ; Wikipedia has There's Something About Mary at No. 1 for the weekend ending 4 Oct",
       "entries": [
         {
           "pos": 1,
-          "title": "The Truman Show",
-          "by": "UIP / Paramount"
+          "title": "Elizabeth",
+          "by": "£2,778,432, new"
         },
         {
           "pos": 2,
-          "title": "Saving Private Ryan",
-          "by": "UIP / DreamWorks"
+          "title": "There's Something About Mary",
+          "by": "£2,026,662, week 2"
         },
         {
           "pos": 3,
-          "title": "Small Soldiers",
-          "by": "UIP / DreamWorks"
+          "title": "Saving Private Ryan",
+          "by": "£1,367,408, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Lethal Weapon 4",
+          "by": "£804,147, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Lock, Stock and Two Smoking Barrels",
+          "by": "£624,942, week 6"
         }
       ]
     }
@@ -12588,24 +13258,34 @@ window.ALL_DATA['1998-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 November 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (November 1998)",
+      "source": "25thframe.co.uk, weekend of 6–8 November 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19981106&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Antz",
-          "by": "UIP / DreamWorks"
+          "by": "£1,650,562, new"
         },
         {
           "pos": 2,
-          "title": "The Truman Show",
-          "by": "UIP / Paramount"
+          "title": "The Exorcist",
+          "by": "£1,179,724, reissue"
         },
         {
           "pos": 3,
-          "title": "Mulan",
-          "by": "Walt Disney"
+          "title": "Snake Eyes",
+          "by": "£743,909, new"
+        },
+        {
+          "pos": 4,
+          "title": "Small Soldiers",
+          "by": "£505,483, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "There's Something About Mary",
+          "by": "£472,924, week 7"
         }
       ]
     }
@@ -12807,24 +13487,34 @@ window.ALL_DATA['1998-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 December 1998)",
       "kind": "film",
-      "source": "Screen International / BFI (December 1998)",
+      "source": "25thframe.co.uk, weekend of 4–6 December 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19981204&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Rugrats Movie",
-          "by": "UIP / Paramount"
+          "title": "Rush Hour",
+          "by": "£1,809,093, new"
         },
         {
           "pos": 2,
-          "title": "Enemy of the State",
-          "by": "Buena Vista"
+          "title": "Babe: Pig in the City",
+          "by": "£612,971, new"
         },
         {
           "pos": 3,
-          "title": "The Truman Show",
-          "by": "UIP / Paramount"
+          "title": "Antz",
+          "by": "£527,426, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Out of Sight",
+          "by": "£497,920, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Blade",
+          "by": "£328,447, week 4"
         }
       ]
     }
@@ -12998,24 +13688,34 @@ window.ALL_DATA['1992-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 January 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 January 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920103&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Addams Family",
-          "by": "weeks ending 2, 9 and 16 Jan"
+          "by": "£1,565,622, week 4"
         },
         {
-          "pos": 1,
-          "title": "Freddy's Dead: The Final Nightmare",
-          "by": "week ending 23 Jan"
+          "pos": 2,
+          "title": "Bill & Ted's Bogus Journey",
+          "by": "£1,011,412, new"
         },
         {
-          "pos": 1,
-          "title": "JFK",
-          "by": "week ending 30 Jan"
+          "pos": 3,
+          "title": "The People Under the Stairs",
+          "by": "£587,560, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Delicatessen",
+          "by": "£475,859, new"
+        },
+        {
+          "pos": 5,
+          "title": "Curly Sue",
+          "by": "£276,052, week 2"
         }
       ]
     }
@@ -13235,24 +13935,34 @@ window.ALL_DATA['1992-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 February 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 February 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920207&full=true ; Wikipedia has My Girl at No. 1 for the week ending 13 Feb",
       "entries": [
         {
           "pos": 1,
-          "title": "JFK",
-          "by": "week ending 6 Feb"
-        },
-        {
-          "pos": 1,
-          "title": "My Girl",
-          "by": "weeks ending 13 and 20 Feb"
-        },
-        {
-          "pos": 1,
           "title": "Father of the Bride",
-          "by": "week ending 27 Feb"
+          "by": "£1,903,985, new"
+        },
+        {
+          "pos": 2,
+          "title": "Double Impact",
+          "by": "£1,026,229, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "My Girl",
+          "by": "£965,278, new"
+        },
+        {
+          "pos": 4,
+          "title": "JFK",
+          "by": "£877,125, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Freddy's Dead: The Final Nightmare",
+          "by": "£359,023, week 4"
         }
       ]
     }
@@ -13447,19 +14157,34 @@ window.ALL_DATA['1992-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (6–8 March 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 6–8 March 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920306&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Father of the Bride",
-          "by": "weeks ending 5 and 12 Mar"
+          "by": "£1,129,947, week 5"
         },
         {
-          "pos": 1,
+          "pos": 2,
+          "title": "Star Trek VI: The Undiscovered Country",
+          "by": "£1,116,417, week 4"
+        },
+        {
+          "pos": 3,
           "title": "Cape Fear",
-          "by": "weeks ending 19 and 26 Mar"
+          "by": "£500,560, new"
+        },
+        {
+          "pos": 4,
+          "title": "My Girl",
+          "by": "£460,330, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "The Last Boy Scout",
+          "by": "£375,789, week 2"
         }
       ]
     }
@@ -13699,19 +14424,34 @@ window.ALL_DATA['1992-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 April 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 April 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920403&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Cape Fear",
-          "by": "weeks ending 2 and 9 Apr"
+          "by": "£1,058,411, week 5"
         },
         {
-          "pos": 1,
-          "title": "Hook",
-          "by": "weeks ending 16, 23 and 30 Apr"
+          "pos": 2,
+          "title": "Deceived",
+          "by": "£1,007,679, new"
+        },
+        {
+          "pos": 3,
+          "title": "Bugsy",
+          "by": "£485,077, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Necessary Roughness",
+          "by": "£481,352, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Kuffs",
+          "by": "£428,000, new"
         }
       ]
     }
@@ -13929,24 +14669,34 @@ window.ALL_DATA['1992-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (1–3 May 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 1–3 May 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920501&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Hand That Rocks the Cradle",
-          "by": "week ending 7 May"
+          "by": "£1,539,548, week 2"
         },
         {
-          "pos": 1,
-          "title": "Basic Instinct",
-          "by": "weeks ending 14 and 21 May"
+          "pos": 2,
+          "title": "Howards End",
+          "by": "£1,096,523, new"
         },
         {
-          "pos": 1,
-          "title": "Wayne's World",
-          "by": "week ending 28 May"
+          "pos": 3,
+          "title": "Grand Canyon",
+          "by": "£589,795, new"
+        },
+        {
+          "pos": 4,
+          "title": "Hook",
+          "by": "£508,262, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Mobsters",
+          "by": "£266,405, new"
         }
       ]
     }
@@ -14141,19 +14891,34 @@ window.ALL_DATA['1992-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 June 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 June 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920605&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Wayne's World",
-          "by": "weeks ending 4, 11 and 25 Jun"
+          "by": "£1,186,599, week 3"
         },
         {
-          "pos": 1,
+          "pos": 2,
+          "title": "The Lawnmower Man",
+          "by": "£1,084,000, new"
+        },
+        {
+          "pos": 3,
           "title": "Basic Instinct",
-          "by": "week ending 18 Jun"
+          "by": "£1,063,580, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Medicine Man",
+          "by": "£379,173, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Rush",
+          "by": "£285,843, new"
         }
       ]
     }
@@ -14325,24 +15090,34 @@ window.ALL_DATA['1992-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 July 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 July 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920703&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Wayne's World",
-          "by": "week ending 2 Jul"
-        },
-        {
-          "pos": 1,
           "title": "Sleepwalkers",
-          "by": "week ending 9 Jul"
+          "by": "£691,617, new"
         },
         {
-          "pos": 1,
-          "title": "Batman Returns",
-          "by": "weeks ending 16, 23 and 30 Jul"
+          "pos": 2,
+          "title": "The Player",
+          "by": "£632,697, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Ladybugs",
+          "by": "£411,014, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Lawnmower Man",
+          "by": "£168,890, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Basic Instinct",
+          "by": "£163,213, week 9"
         }
       ]
     }
@@ -14535,29 +15310,34 @@ window.ALL_DATA['1992-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 August 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 August 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920807&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Universal Soldier",
-          "by": "week ending 6 Aug"
-        },
-        {
-          "pos": 1,
           "title": "Beethoven",
-          "by": "week ending 13 Aug"
+          "by": "£1,185,719, week 3"
         },
         {
-          "pos": 1,
-          "title": "Lethal Weapon 3",
-          "by": "week ending 20 Aug"
+          "pos": 2,
+          "title": "Universal Soldier",
+          "by": "£915,453, week 3"
         },
         {
-          "pos": 1,
-          "title": "Alien 3",
-          "by": "week ending 27 Aug"
+          "pos": 3,
+          "title": "Far and Away",
+          "by": "£692,768, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Batman Returns",
+          "by": "£515,236, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Peter Pan",
+          "by": "£232,484, week 9"
         }
       ]
     }
@@ -14741,24 +15521,34 @@ window.ALL_DATA['1992-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (4–6 September 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 4–6 September 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920904&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Lethal Weapon 3",
-          "by": "weeks ending 3 and 10 Sep"
+          "by": "£1,144,846, week 4"
         },
         {
-          "pos": 1,
-          "title": "Housesitter",
-          "by": "week ending 17 Sep"
+          "pos": 2,
+          "title": "Alien 3",
+          "by": "£858,475, week 3"
         },
         {
-          "pos": 1,
-          "title": "Unforgiven",
-          "by": "week ending 24 Sep"
+          "pos": 3,
+          "title": "Knight Moves",
+          "by": "£312,031, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Cutting Edge",
+          "by": "£215,683, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Power of One",
+          "by": "£124,845, new"
         }
       ]
     }
@@ -14917,19 +15707,34 @@ window.ALL_DATA['1992-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (2–4 October 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 2–4 October 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19921002&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Patriot Games",
-          "by": "weeks ending 1, 8 and 15 Oct"
+          "by": "£1,297,691, week 2"
         },
         {
-          "pos": 1,
-          "title": "Beauty and the Beast",
-          "by": "weeks ending 22 and 29 Oct"
+          "pos": 2,
+          "title": "City of Joy",
+          "by": "£1,052,348, new"
+        },
+        {
+          "pos": 3,
+          "title": "Carry On Columbus",
+          "by": "£663,000, new"
+        },
+        {
+          "pos": 4,
+          "title": "Unforgiven",
+          "by": "£586,125, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "A League of Their Own",
+          "by": "£381,362, week 3"
         }
       ]
     }
@@ -15086,24 +15891,34 @@ window.ALL_DATA['1992-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (6–8 November 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 6–8 November 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19921106&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Beauty and the Beast",
-          "by": "week ending 5 Nov"
-        },
-        {
-          "pos": 1,
           "title": "The Last of the Mohicans",
-          "by": "weeks ending 12 and 19 Nov"
+          "by": "£1,289,427, new"
         },
         {
-          "pos": 1,
-          "title": "Single White Female",
-          "by": "week ending 26 Nov"
+          "pos": 2,
+          "title": "The Crying Game",
+          "by": "£1,160,180, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Beauty and the Beast",
+          "by": "£1,010,764, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Boomerang",
+          "by": "£732,654, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Unlawful Entry",
+          "by": "£427,155, week 2"
         }
       ]
     }
@@ -15260,29 +16075,34 @@ window.ALL_DATA['1992-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (4–6 December 1992)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 4–6 December 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19921204&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Sister Act",
-          "by": "week ending 3 Dec"
-        },
-        {
-          "pos": 1,
           "title": "Death Becomes Her",
-          "by": "week ending 10 Dec"
+          "by": "£1,643,994, new"
         },
         {
-          "pos": 1,
-          "title": "Home Alone 2: Lost in New York",
-          "by": "weeks ending 17 and 24 Dec"
+          "pos": 2,
+          "title": "Sister Act",
+          "by": "£1,089,230, week 3"
         },
         {
-          "pos": 1,
-          "title": "The Bodyguard",
-          "by": "week ending 31 Dec"
+          "pos": 3,
+          "title": "Single White Female",
+          "by": "£477,277, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Of Mice and Men",
+          "by": "£351,027, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Crying Game",
+          "by": "£260,767, week 6"
         }
       ]
     }
@@ -15495,19 +16315,34 @@ window.ALL_DATA['1993-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (1–3 January 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 1–3 January 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930101&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Bodyguard",
-          "by": "weekends ending 3, 10, 17 and 24 Jan"
+          "by": "£2,461,822, week 2"
         },
         {
-          "pos": 1,
-          "title": "Bram Stoker's Dracula",
-          "by": "weekend ending 31 Jan"
+          "pos": 2,
+          "title": "A Few Good Men",
+          "by": "£2,379,319, new"
+        },
+        {
+          "pos": 3,
+          "title": "Home Alone 2: Lost in New York",
+          "by": "£1,108,588, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Muppet Christmas Carol",
+          "by": "£290,396, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Chaplin",
+          "by": "£243,468, week 3"
         }
       ]
     }
@@ -15708,19 +16543,34 @@ window.ALL_DATA['1993-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 February 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 February 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930205&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Bram Stoker's Dracula",
-          "by": "weekends ending 7, 14 and 21 Feb"
+          "by": "£2,773,126, week 2"
         },
         {
-          "pos": 1,
-          "title": "Under Siege",
-          "by": "weekend ending 28 Feb"
+          "pos": 2,
+          "title": "Honey, I Blew Up the Kid",
+          "by": "£2,067,942, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Bodyguard",
+          "by": "£634,019, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "Reservoir Dogs",
+          "by": "£520,513, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "A Few Good Men",
+          "by": "£281,610, week 6"
         }
       ]
     }
@@ -15912,24 +16762,34 @@ window.ALL_DATA['1993-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 March 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 March 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930305&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Under Siege",
-          "by": "weekends ending 7 and 14 Mar"
+          "by": "£1,280,636, week 2"
         },
         {
-          "pos": 1,
-          "title": "Scent of a Woman",
-          "by": "weekend ending 21 Mar"
+          "pos": 2,
+          "title": "Malcolm X",
+          "by": "£899,172, new"
         },
         {
-          "pos": 1,
-          "title": "Forever Young",
-          "by": "weekend ending 28 Mar"
+          "pos": 3,
+          "title": "Bram Stoker's Dracula",
+          "by": "£523,870, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Toys",
+          "by": "£403,501, new"
+        },
+        {
+          "pos": 5,
+          "title": "Hellraiser III: Hell on Earth",
+          "by": "£350,455, week 3"
         }
       ]
     }
@@ -16131,19 +16991,34 @@ window.ALL_DATA['1993-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (2–4 April 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 2–4 April 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930402&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Jungle Book (reissue)",
-          "by": "weekends ending 4, 11 and 18 Apr"
+          "title": "The Jungle Book",
+          "by": "£870,600, reissue"
         },
         {
-          "pos": 1,
-          "title": "Sommersby",
-          "by": "weekend ending 25 Apr"
+          "pos": 2,
+          "title": "Forever Young",
+          "by": "£715,150, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Loaded Weapon 1",
+          "by": "£637,315, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Distinguished Gentleman",
+          "by": "£570,368, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Used People",
+          "by": "£317,245, new"
         }
       ]
     }
@@ -16322,24 +17197,34 @@ window.ALL_DATA['1993-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 May 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 May 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930507&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Sommersby",
-          "by": "weekend ending 2 May"
-        },
-        {
-          "pos": 1,
           "title": "Groundhog Day",
-          "by": "weekend ending 9 May"
+          "by": "£1,091,460, new"
         },
         {
-          "pos": 1,
-          "title": "Indecent Proposal",
-          "by": "weekends ending 16, 23 and 30 May"
+          "pos": 2,
+          "title": "Alive",
+          "by": "£762,193, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Sommersby",
+          "by": "£319,142, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Jungle Book",
+          "by": "£300,192, reissue"
+        },
+        {
+          "pos": 5,
+          "title": "Trespass",
+          "by": "£145,745, new"
         }
       ]
     }
@@ -16553,24 +17438,34 @@ window.ALL_DATA['1993-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (4–6 June 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 4–6 June 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930604&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Falling Down",
-          "by": "weekends ending 6 and 13 Jun"
+          "by": "£1,141,437, new"
         },
         {
-          "pos": 1,
+          "pos": 2,
           "title": "Indecent Proposal",
-          "by": "weekend ending 20 Jun"
+          "by": "£976,737, week 4"
         },
         {
-          "pos": 1,
-          "title": "Cliffhanger",
-          "by": "weekend ending 27 Jun"
+          "pos": 3,
+          "title": "3 Ninja Kids",
+          "by": "£448,083, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Passenger 57",
+          "by": "£403,935, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Cop and a Half",
+          "by": "£270,579, week 2"
         }
       ]
     }
@@ -16760,19 +17655,34 @@ window.ALL_DATA['1993-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (2–4 July 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 2–4 July 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930702&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Cliffhanger",
-          "by": "weekends ending 4 and 11 Jul"
+          "by": "£1,575,891, week 2"
         },
         {
-          "pos": 1,
-          "title": "Jurassic Park",
-          "by": "weekends ending 18 and 25 Jul"
+          "pos": 2,
+          "title": "The Mighty Ducks",
+          "by": "£1,458,749, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Assassin",
+          "by": "£1,225,312, new"
+        },
+        {
+          "pos": 4,
+          "title": "Indecent Proposal",
+          "by": "£199,983, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Mad Dog and Glory",
+          "by": "£184,693, new"
         }
       ]
     }
@@ -16937,14 +17847,34 @@ window.ALL_DATA['1993-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (6–8 August 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 6–8 August 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930806&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Jurassic Park",
-          "by": "weekends ending 1, 8, 15, 22 and 29 Aug"
+          "by": "£5,502,909, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Teenage Mutant Ninja Turtles III",
+          "by": "£2,325,048, new"
+        },
+        {
+          "pos": 3,
+          "title": "Last Action Hero",
+          "by": "£1,037,866, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Dennis",
+          "by": "£594,099, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Super Mario Bros.",
+          "by": "£65,760, week 5"
         }
       ]
     }
@@ -17145,24 +18075,34 @@ window.ALL_DATA['1993-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 September 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 September 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930903&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Jurassic Park",
-          "by": "weekend ending 5 Sep"
+          "by": "£1,579,212, week 8"
         },
         {
-          "pos": 1,
-          "title": "The Firm",
-          "by": "weekends ending 12 and 19 Sep"
+          "pos": 2,
+          "title": "In the Line of Fire",
+          "by": "£1,294,408, week 2"
         },
         {
-          "pos": 1,
-          "title": "The Fugitive",
-          "by": "weekend ending 26 Sep"
+          "pos": 3,
+          "title": "Sliver",
+          "by": "£988,009, new"
+        },
+        {
+          "pos": 4,
+          "title": "Much Ado About Nothing",
+          "by": "£554,275, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Hot Shots! Part Deux",
+          "by": "£525,260, week 3"
         }
       ]
     }
@@ -17351,14 +18291,34 @@ window.ALL_DATA['1993-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (1–3 October 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 1–3 October 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19931001&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Fugitive",
-          "by": "weekends ending 3, 10, 17, 24 and 31 Oct"
+          "by": "£2,436,192, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Sleepless in Seattle",
+          "by": "£1,409,392, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Jurassic Park",
+          "by": "£1,060,818, week 12"
+        },
+        {
+          "pos": 4,
+          "title": "The Firm",
+          "by": "£625,007, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "What's Love Got to Do with It",
+          "by": "£502,710, week 3"
         }
       ]
     }
@@ -17549,19 +18509,34 @@ window.ALL_DATA['1993-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 November 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 November 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19931105&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Fugitive",
-          "by": "weekend ending 7 Nov"
+          "by": "£820,289, week 7"
         },
         {
-          "pos": 1,
-          "title": "Demolition Man",
-          "by": "weekends ending 14, 21 and 28 Nov"
+          "pos": 2,
+          "title": "Hocus Pocus",
+          "by": "£808,105, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Dave",
+          "by": "£802,584, new"
+        },
+        {
+          "pos": 4,
+          "title": "Naked",
+          "by": "£627,818, new"
+        },
+        {
+          "pos": 5,
+          "title": "Jurassic Park",
+          "by": "£588,528, week 17"
         }
       ]
     }
@@ -17762,14 +18737,34 @@ window.ALL_DATA['1993-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 December 1993)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 December 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19931203&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Aladdin",
-          "by": "weekends ending 5, 12, 19 and 26 Dec"
+          "by": "£2,335,972, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Hard Target",
+          "by": "£1,099,106, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Jurassic Park",
+          "by": "£513,084, week 21"
+        },
+        {
+          "pos": 4,
+          "title": "Demolition Man",
+          "by": "£411,786, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Man Without a Face",
+          "by": "£363,909, week 3"
         }
       ]
     }
@@ -17950,19 +18945,34 @@ window.ALL_DATA['1994-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 January 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 January 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940107&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Aladdin",
-          "by": "weeks ending 6, 13 and 20 Jan"
+          "by": "£2,318,095, week 8"
         },
         {
-          "pos": 1,
-          "title": "Tombstone",
-          "by": "week ending 27 Jan"
+          "pos": 2,
+          "title": "Carlito's Way",
+          "by": "£2,192,576, new"
+        },
+        {
+          "pos": 3,
+          "title": "Malice",
+          "by": "£1,552,888, new"
+        },
+        {
+          "pos": 4,
+          "title": "Another Stakeout",
+          "by": "£616,418, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "A Perfect World",
+          "by": "£555,564, week 3"
         }
       ]
     }
@@ -18150,14 +19160,34 @@ window.ALL_DATA['1994-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (4–6 February 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 4–6 February 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940204&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Mrs. Doubtfire",
-          "by": "weeks ending 3, 10, 17 and 24 Feb"
+          "by": "£3,820,614, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Wayne's World 2",
+          "by": "£3,265,269, new"
+        },
+        {
+          "pos": 3,
+          "title": "Les Visiteurs",
+          "by": "£724,533, new"
+        },
+        {
+          "pos": 4,
+          "title": "Aladdin",
+          "by": "£607,829, week 12"
+        },
+        {
+          "pos": 5,
+          "title": "The Age of Innocence",
+          "by": "£537,591, week 2"
         }
       ]
     }
@@ -18322,24 +19352,34 @@ window.ALL_DATA['1994-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (4–6 March 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 4–6 March 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940304&full=true ; Wikipedia has Philadelphia at No. 1 for the week ending 10 Mar",
       "entries": [
         {
           "pos": 1,
           "title": "Mrs. Doubtfire",
-          "by": "week ending 3 Mar"
+          "by": "£1,694,123, week 6"
         },
         {
-          "pos": 1,
-          "title": "Philadelphia",
-          "by": "week ending 10 Mar"
-        },
-        {
-          "pos": 1,
+          "pos": 2,
           "title": "Schindler's List",
-          "by": "weeks ending 17, 24 and 30 Mar"
+          "by": "£1,632,113, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Philadelphia",
+          "by": "£1,533,479, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Shadowlands",
+          "by": "£1,500,410, new"
+        },
+        {
+          "pos": 5,
+          "title": "Cool Runnings",
+          "by": "£1,030,740, week 2"
         }
       ]
     }
@@ -18516,19 +19556,34 @@ window.ALL_DATA['1994-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (1–3 April 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 1–3 April 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940401&full=true ; Wikipedia has Beethoven's 2nd at No. 1 for the week ending 7 Apr",
       "entries": [
         {
           "pos": 1,
-          "title": "Beethoven's 2nd",
-          "by": "week ending 7 Apr"
+          "title": "Schindler's List",
+          "by": "£1,371,165, week 7"
         },
         {
-          "pos": 1,
-          "title": "Schindler's List",
-          "by": "weeks ending 14, 21 and 28 Apr"
+          "pos": 2,
+          "title": "Beethoven's 2nd",
+          "by": "£1,215,722, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Sister Act 2: Back in the Habit",
+          "by": "£1,075,363, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Mrs. Doubtfire",
+          "by": "£665,495, week 10"
+        },
+        {
+          "pos": 5,
+          "title": "Philadelphia",
+          "by": "£372,139, week 6"
         }
       ]
     }
@@ -18726,19 +19781,34 @@ window.ALL_DATA['1994-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (6–8 May 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 6–8 May 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940506&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Ace Ventura: Pet Detective",
-          "by": "weeks ending 5 and 12 May"
+          "by": "£1,198,977, week 2"
         },
         {
-          "pos": 1,
-          "title": "Four Weddings and a Funeral",
-          "by": "weeks ending 19 and 26 May"
+          "pos": 2,
+          "title": "My Father the Hero",
+          "by": "£636,989, new"
+        },
+        {
+          "pos": 3,
+          "title": "M. Butterfly",
+          "by": "£549,558, new"
+        },
+        {
+          "pos": 4,
+          "title": "Schindler's List",
+          "by": "£508,920, week 12"
+        },
+        {
+          "pos": 5,
+          "title": "The Paper",
+          "by": "£318,425, new"
         }
       ]
     }
@@ -18926,14 +19996,34 @@ window.ALL_DATA['1994-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 June 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 June 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940603&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Four Weddings and a Funeral",
-          "by": "weeks ending 2, 9, 16, 23 and 30 Jun"
+          "by": "£2,432,374, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Rookie of the Year",
+          "by": "£1,340,377, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Dangerous Game",
+          "by": "£622,523, new"
+        },
+        {
+          "pos": 4,
+          "title": "Ace Ventura: Pet Detective",
+          "by": "£618,938, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Intersection",
+          "by": "£540,535, new"
         }
       ]
     }
@@ -19115,24 +20205,34 @@ window.ALL_DATA['1994-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (1–3 July 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 1–3 July 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940701&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Four Weddings and a Funeral",
-          "by": "weeks ending 7 and 14 Jul"
+          "by": "£1,377,387, week 8"
         },
         {
-          "pos": 1,
-          "title": "Maverick",
-          "by": "week ending 21 Jul"
+          "pos": 2,
+          "title": "Beverly Hills Cop III",
+          "by": "£1,079,198, new"
         },
         {
-          "pos": 1,
-          "title": "The Flintstones",
-          "by": "week ending 28 Jul"
+          "pos": 3,
+          "title": "Shopping",
+          "by": "£656,429, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Lightning Jack",
+          "by": "£385,407, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Getaway",
+          "by": "£342,053, new"
         }
       ]
     }
@@ -19321,24 +20421,34 @@ window.ALL_DATA['1994-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 August 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 August 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940805&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Flintstones",
-          "by": "weeks ending 4 and 11 Aug"
+          "by": "£3,476,401, week 3"
         },
         {
-          "pos": 1,
-          "title": "True Lies",
-          "by": "week ending 18 Aug"
+          "pos": 2,
+          "title": "Blank Cheque",
+          "by": "£560,596, new"
         },
         {
-          "pos": 1,
-          "title": "The Mask",
-          "by": "week ending 25 Aug"
+          "pos": 3,
+          "title": "Maverick",
+          "by": "£470,742, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Getting Even with Dad",
+          "by": "£314,493, new"
+        },
+        {
+          "pos": 5,
+          "title": "Four Weddings and a Funeral",
+          "by": "£300,891, week 13"
         }
       ]
     }
@@ -19502,19 +20612,34 @@ window.ALL_DATA['1994-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (2–4 September 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 2–4 September 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940902&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Mask",
-          "by": "weeks ending 1, 8 and 15 Sep"
+          "by": "£2,236,809, week 3"
         },
         {
-          "pos": 1,
-          "title": "Clear and Present Danger",
-          "by": "weeks ending 22 and 29 Sep"
+          "pos": 2,
+          "title": "The Flintstones",
+          "by": "£1,096,580, week 7"
+        },
+        {
+          "pos": 3,
+          "title": "True Lies",
+          "by": "£1,002,005, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Wolf",
+          "by": "£946,248, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "When a Man Loves a Woman",
+          "by": "£817,125, new"
         }
       ]
     }
@@ -19693,24 +20818,34 @@ window.ALL_DATA['1994-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 October 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 October 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19941007&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Speed",
-          "by": "week ending 6 Oct"
-        },
-        {
-          "pos": 1,
           "title": "Forrest Gump",
-          "by": "week ending 13 Oct"
+          "by": "£2,972,674, new"
         },
         {
-          "pos": 1,
+          "pos": 2,
           "title": "The Lion King",
-          "by": "weeks ending 20 and 27 Oct"
+          "by": "£2,257,800, new"
+        },
+        {
+          "pos": 3,
+          "title": "Speed",
+          "by": "£1,688,228, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Flintstones",
+          "by": "£624,150, week 12"
+        },
+        {
+          "pos": 5,
+          "title": "Clear and Present Danger",
+          "by": "£460,175, week 4"
         }
       ]
     }
@@ -19868,19 +21003,34 @@ window.ALL_DATA['1994-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (4–6 November 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 4–6 November 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19941104&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Lion King",
-          "by": "weeks ending 3 and 24 Nov"
+          "title": "Mary Shelley's Frankenstein",
+          "by": "£2,003,901, new"
         },
         {
-          "pos": 1,
-          "title": "Mary Shelley's Frankenstein",
-          "by": "weeks ending 10 and 17 Nov"
+          "pos": 2,
+          "title": "Pulp Fiction",
+          "by": "£1,603,693, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "The Lion King",
+          "by": "£1,204,622, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Forrest Gump",
+          "by": "£719,408, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Major League II",
+          "by": "£453,721, week 2"
         }
       ]
     }
@@ -20039,19 +21189,34 @@ window.ALL_DATA['1994-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (2–4 December 1994)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 2–4 December 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19941202&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Highlander III: The Sorcerer",
-          "by": "week ending 1 Dec"
+          "title": "Miracle on 34th Street",
+          "by": "£1,333,461, new"
         },
         {
-          "pos": 1,
-          "title": "Miracle on 34th Street",
-          "by": "weeks ending 8, 15, 22 and 29 Dec"
+          "pos": 2,
+          "title": "The Nightmare Before Christmas",
+          "by": "£1,303,199, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Pulp Fiction",
+          "by": "£237,233, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "Mary Shelley's Frankenstein",
+          "by": "£178,846, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "The Lion King",
+          "by": "£156,745, week 9"
         }
       ]
     }
@@ -20218,24 +21383,34 @@ window.ALL_DATA['1995-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (6–8 January 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 6–8 January 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950106&full=true ; Wikipedia has Timecop at No. 1 for the weekend ending 8 Jan",
       "entries": [
         {
           "pos": 1,
-          "title": "Timecop",
-          "by": "weekend ending 8 Jan"
-        },
-        {
-          "pos": 1,
           "title": "Stargate",
-          "by": "weekend ending 15 Jan"
+          "by": "£3,056,586, new"
         },
         {
-          "pos": 1,
-          "title": "Interview with the Vampire",
-          "by": "weekends ending 22 and 29 Jan"
+          "pos": 2,
+          "title": "Timecop",
+          "by": "£1,549,564, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Specialist",
+          "by": "£1,505,182, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Wes Craven's New Nightmare",
+          "by": "£1,077,151, new"
+        },
+        {
+          "pos": 5,
+          "title": "Shallow Grave",
+          "by": "£1,071,587, new"
         }
       ]
     }
@@ -20440,24 +21615,34 @@ window.ALL_DATA['1995-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 February 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 February 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950203&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Interview with the Vampire",
-          "by": "weekend ending 5 Feb"
+          "by": "£1,643,651, week 3"
         },
         {
-          "pos": 1,
-          "title": "Star Trek Generations",
-          "by": "weekends ending 12 and 19 Feb"
+          "pos": 2,
+          "title": "Léon",
+          "by": "£1,608,766, new"
         },
         {
-          "pos": 1,
-          "title": "Natural Born Killers",
-          "by": "weekend ending 26 Feb"
+          "pos": 3,
+          "title": "The Road to Wellville",
+          "by": "£405,333, new"
+        },
+        {
+          "pos": 4,
+          "title": "Only You",
+          "by": "£310,323, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Shallow Grave",
+          "by": "£267,588, week 5"
         }
       ]
     }
@@ -20625,19 +21810,34 @@ window.ALL_DATA['1995-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 March 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 March 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950303&full=true ; Wikipedia has Natural Born Killers at No. 1 for the weekend ending 5 Mar",
       "entries": [
         {
           "pos": 1,
-          "title": "Natural Born Killers",
-          "by": "weekend ending 5 Mar"
+          "title": "Disclosure",
+          "by": "£2,639,354, new"
         },
         {
-          "pos": 1,
-          "title": "Disclosure",
-          "by": "weekends ending 12, 19 and 26 Mar"
+          "pos": 2,
+          "title": "Star Trek Generations",
+          "by": "£1,258,080, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Natural Born Killers",
+          "by": "£1,198,567, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Rudyard Kipling's The Jungle Book",
+          "by": "£1,052,838, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The River Wild",
+          "by": "£903,780, week 2"
         }
       ]
     }
@@ -20791,24 +21991,34 @@ window.ALL_DATA['1995-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 April 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 April 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950407&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Disclosure",
-          "by": "weekend ending 2 Apr"
-        },
-        {
-          "pos": 1,
           "title": "Dumb and Dumber",
-          "by": "weekends ending 9, 16 and 23 Apr"
+          "by": "£2,416,012, new"
         },
         {
-          "pos": 1,
-          "title": "Legends of the Fall",
-          "by": "weekend ending 30 Apr"
+          "pos": 2,
+          "title": "Just Cause",
+          "by": "£850,817, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Little Rascals",
+          "by": "£769,292, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Madness of King George",
+          "by": "£592,061, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "One Hundred and One Dalmatians",
+          "by": "£378,828, week 6"
         }
       ]
     }
@@ -20997,29 +22207,34 @@ window.ALL_DATA['1995-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 May 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 May 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950505&full=true ; Wikipedia has Legends of the Fall at No. 1 for the weekend ending 7 May",
       "entries": [
         {
           "pos": 1,
-          "title": "Legends of the Fall",
-          "by": "weekend ending 7 May"
-        },
-        {
-          "pos": 1,
           "title": "Muriel's Wedding",
-          "by": "weekend ending 14 May"
+          "by": "£804,534, week 4"
         },
         {
-          "pos": 1,
-          "title": "Street Fighter",
-          "by": "weekend ending 21 May"
+          "pos": 2,
+          "title": "Outbreak",
+          "by": "£760,185, week 2"
         },
         {
-          "pos": 1,
-          "title": "Rob Roy",
-          "by": "weekend ending 28 May"
+          "pos": 3,
+          "title": "Legends of the Fall",
+          "by": "£550,454, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Milk Money",
+          "by": "£503,824, new"
+        },
+        {
+          "pos": 5,
+          "title": "Dumb and Dumber",
+          "by": "£485,084, week 5"
         }
       ]
     }
@@ -21198,24 +22413,34 @@ window.ALL_DATA['1995-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (2–4 June 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 2–4 June 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950602&full=true ; Wikipedia has Richie Rich at No. 1 for the weekend ending 4 Jun",
       "entries": [
         {
           "pos": 1,
+          "title": "Rob Roy",
+          "by": "£898,208, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Jack & Sarah",
+          "by": "£711,393, new"
+        },
+        {
+          "pos": 3,
+          "title": "Tales from the Crypt: Demon Knight",
+          "by": "£626,913, new"
+        },
+        {
+          "pos": 4,
           "title": "Richie Rich",
-          "by": "weekend ending 4 Jun"
+          "by": "£540,729, week 2"
         },
         {
-          "pos": 1,
-          "title": "The Brady Bunch Movie",
-          "by": "weekend ending 11 Jun"
-        },
-        {
-          "pos": 1,
-          "title": "Bad Boys",
-          "by": "weekends ending 18 and 25 Jun"
+          "pos": 5,
+          "title": "Street Fighter",
+          "by": "£359,043, week 3"
         }
       ]
     }
@@ -21381,29 +22606,34 @@ window.ALL_DATA['1995-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 July 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 July 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950707&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Congo",
-          "by": "weekend ending 2 Jul"
-        },
-        {
-          "pos": 1,
           "title": "First Knight",
-          "by": "weekend ending 9 Jul"
+          "by": "£1,541,894, new"
         },
         {
-          "pos": 1,
-          "title": "Batman Forever",
-          "by": "weekends ending 16 and 23 Jul"
+          "pos": 2,
+          "title": "Congo",
+          "by": "£909,359, week 2"
         },
         {
-          "pos": 1,
-          "title": "Casper",
-          "by": "weekend ending 30 Jul"
+          "pos": 3,
+          "title": "Beyond Rangoon",
+          "by": "£511,790, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Bad Boys",
+          "by": "£367,520, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Jason's Lyric",
+          "by": "£347,525, new"
         }
       ]
     }
@@ -21556,24 +22786,34 @@ window.ALL_DATA['1995-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (4–6 August 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 4–6 August 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950804&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Casper",
-          "by": "weekend ending 6 Aug"
+          "by": "£2,896,093, week 2"
         },
         {
-          "pos": 1,
-          "title": "Waterworld",
-          "by": "weekend ending 13 Aug"
+          "pos": 2,
+          "title": "Batman Forever",
+          "by": "£2,280,769, week 4"
         },
         {
-          "pos": 1,
-          "title": "Die Hard with a Vengeance",
-          "by": "weekends ending 20 and 27 Aug"
+          "pos": 3,
+          "title": "Free Willy 2: The Adventure Home",
+          "by": "£1,322,838, new"
+        },
+        {
+          "pos": 4,
+          "title": "Judge Dredd",
+          "by": "£771,263, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Mighty Morphin Power Rangers: The Movie",
+          "by": "£528,903, week 3"
         }
       ]
     }
@@ -21738,24 +22978,34 @@ window.ALL_DATA['1995-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (1–3 September 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 1–3 September 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950901&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "While You Were Sleeping",
-          "by": "weekend ending 3 Sep"
+          "by": "£1,333,729, week 2"
         },
         {
-          "pos": 1,
-          "title": "Braveheart",
-          "by": "weekends ending 10 and 17 Sep"
+          "pos": 2,
+          "title": "Die Hard with a Vengeance",
+          "by": "£1,115,040, week 3"
         },
         {
-          "pos": 1,
-          "title": "Apollo 13",
-          "by": "weekend ending 24 Sep"
+          "pos": 3,
+          "title": "Waterworld",
+          "by": "£951,714, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Usual Suspects",
+          "by": "£932,918, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Casper",
+          "by": "£850,507, week 6"
         }
       ]
     }
@@ -21933,19 +23183,34 @@ window.ALL_DATA['1995-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (6–8 October 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 6–8 October 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19951006&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Apollo 13",
-          "by": "weekends ending 1 and 8 Oct"
+          "by": "£1,767,980, week 3"
         },
         {
-          "pos": 1,
+          "pos": 2,
+          "title": "The Net",
+          "by": "£1,500,000, new"
+        },
+        {
+          "pos": 3,
+          "title": "Under Siege 2: Dark Territory",
+          "by": "£1,081,147, new"
+        },
+        {
+          "pos": 4,
+          "title": "Assassins",
+          "by": "£1,033,330, new"
+        },
+        {
+          "pos": 5,
           "title": "Pocahontas",
-          "by": "weekends ending 15, 22 and 29 Oct"
+          "by": "£1,033,220, new"
         }
       ]
     }
@@ -22135,24 +23400,34 @@ window.ALL_DATA['1995-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 November 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 November 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19951103&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "French Kiss",
-          "by": "weekend ending 5 Nov"
+          "by": "£1,110,781, new"
         },
         {
-          "pos": 1,
+          "pos": 2,
           "title": "Crimson Tide",
-          "by": "weekends ending 12 and 19 Nov"
+          "by": "£1,026,627, new"
         },
         {
-          "pos": 1,
-          "title": "GoldenEye",
-          "by": "weekend ending 26 Nov"
+          "pos": 3,
+          "title": "Pocahontas",
+          "by": "£471,722, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Jade",
+          "by": "£458,598, new"
+        },
+        {
+          "pos": 5,
+          "title": "Clueless",
+          "by": "£457,764, week 3"
         }
       ]
     }
@@ -22425,19 +23700,34 @@ window.ALL_DATA['1995-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (1–3 December 1995)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 1–3 December 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19951201&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "GoldenEye",
-          "by": "weekends ending 3 and 10 Dec"
+          "by": "£3,623,747, week 2"
         },
         {
-          "pos": 1,
-          "title": "Babe",
-          "by": "weekends ending 17, 24 and 31 Dec"
+          "pos": 2,
+          "title": "Murder in the First",
+          "by": "£402,467, new"
+        },
+        {
+          "pos": 3,
+          "title": "Crimson Tide",
+          "by": "£207,629, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "French Kiss",
+          "by": "£200,050, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "In the Bleak Midwinter",
+          "by": "£173,420, new"
         }
       ]
     }
@@ -22616,14 +23906,34 @@ window.ALL_DATA['1996-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 January 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 January 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960105&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Seven",
-          "by": "weekends ending 7, 14, 21 and 28 Jan"
+          "by": "£2,628,821, new"
+        },
+        {
+          "pos": 2,
+          "title": "Ace Ventura: When Nature Calls",
+          "by": "£2,126,301, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Babe",
+          "by": "£1,451,528, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Something to Talk About",
+          "by": "£1,412,933, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Santa Clause",
+          "by": "£469,272, week 5"
         }
       ]
     }
@@ -22833,19 +24143,34 @@ window.ALL_DATA['1996-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (2–4 February 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 2–4 February 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960202&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Heat",
-          "by": "weekends ending 4 and 11 Feb"
+          "by": "£1,624,316, new"
         },
         {
-          "pos": 1,
-          "title": "Jumanji",
-          "by": "weekends ending 18 and 25 Feb"
+          "pos": 2,
+          "title": "Father of the Bride Part II",
+          "by": "£1,605,655, new"
+        },
+        {
+          "pos": 3,
+          "title": "Seven",
+          "by": "£1,010,566, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Dangerous Minds",
+          "by": "£850,686, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Babe",
+          "by": "£521,041, week 8"
         }
       ]
     }
@@ -23043,29 +24368,34 @@ window.ALL_DATA['1996-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (1–3 March 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 1–3 March 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960301&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Jumanji",
-          "by": "weekend ending 3 Mar"
+          "by": "£1,352,947, week 3"
         },
         {
-          "pos": 1,
+          "pos": 2,
           "title": "Trainspotting",
-          "by": "weekend ending 10 Mar"
+          "by": "£1,083,333, week 2"
         },
         {
-          "pos": 1,
-          "title": "Get Shorty",
-          "by": "weekend ending 17 Mar"
+          "pos": 3,
+          "title": "Sense and Sensibility",
+          "by": "£1,079,497, week 2"
         },
         {
-          "pos": 1,
-          "title": "Toy Story",
-          "by": "weekends ending 24 and 31 Mar"
+          "pos": 4,
+          "title": "Seven",
+          "by": "£1,055,343, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "Casino",
+          "by": "£1,008,952, week 2"
         }
       ]
     }
@@ -23275,19 +24605,34 @@ window.ALL_DATA['1996-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 April 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 April 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960405&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Toy Story",
-          "by": "weekends ending 7 and 14 Apr"
+          "by": "£2,073,045, week 3"
         },
         {
-          "pos": 1,
-          "title": "12 Monkeys",
-          "by": "weekends ending 21 and 28 Apr"
+          "pos": 2,
+          "title": "Billy Madison",
+          "by": "£1,079,231, new"
+        },
+        {
+          "pos": 3,
+          "title": "Dead Man Walking",
+          "by": "£500,108, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Get Shorty",
+          "by": "£421,893, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Stolen Hearts",
+          "by": "£380,241, new"
         }
       ]
     }
@@ -23485,24 +24830,34 @@ window.ALL_DATA['1996-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 May 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 May 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960503&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Birdcage",
-          "by": "weekend ending 5 May"
+          "by": "£746,965, week 2"
         },
         {
-          "pos": 1,
-          "title": "Executive Decision",
-          "by": "weekends ending 12 and 19 May"
+          "pos": 2,
+          "title": "12 Monkeys",
+          "by": "£705,761, week 3"
         },
         {
-          "pos": 1,
-          "title": "Spy Hard",
-          "by": "weekend ending 26 May"
+          "pos": 3,
+          "title": "Toy Story",
+          "by": "£672,725, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "Copycat",
+          "by": "£552,939, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Things to Do in Denver When You're Dead",
+          "by": "£435,079, new"
         }
       ]
     }
@@ -23715,24 +25070,34 @@ window.ALL_DATA['1996-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 June 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 June 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960607&full=true ; Wikipedia has Up Close & Personal at No. 1 for the weekend ending 9 Jun",
       "entries": [
         {
           "pos": 1,
           "title": "From Dusk till Dawn",
-          "by": "weekend ending 2 Jun"
+          "by": "£830,839, week 2"
         },
         {
-          "pos": 1,
-          "title": "Up Close & Personal",
-          "by": "weekends ending 9 and 16 Jun"
+          "pos": 2,
+          "title": "Toy Story",
+          "by": "£770,900, week 12"
         },
         {
-          "pos": 1,
-          "title": "The Rock",
-          "by": "weekends ending 23 and 30 Jun"
+          "pos": 3,
+          "title": "Now and Then",
+          "by": "£601,398, new"
+        },
+        {
+          "pos": 4,
+          "title": "12 Monkeys",
+          "by": "£481,083, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Muppet Treasure Island",
+          "by": "£420,788, week 3"
         }
       ]
     }
@@ -23942,19 +25307,34 @@ window.ALL_DATA['1996-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 July 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 July 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960705&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Mission: Impossible",
-          "by": "weekends ending 7, 14 and 21 Jul"
+          "by": "£4,161,780, new"
         },
         {
-          "pos": 1,
-          "title": "Twister",
-          "by": "weekend ending 28 Jul"
+          "pos": 2,
+          "title": "Toy Story",
+          "by": "£1,070,900, week 16"
+        },
+        {
+          "pos": 3,
+          "title": "The Rock",
+          "by": "£850,756, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Up Close and Personal",
+          "by": "£350,979, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Spy Hard",
+          "by": "£329,383, week 2"
         }
       ]
     }
@@ -24152,19 +25532,34 @@ window.ALL_DATA['1996-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (2–4 August 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 2–4 August 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960802&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Twister",
-          "by": "weekend ending 4 Aug"
+          "by": "£1,790,501, week 2"
         },
         {
-          "pos": 1,
-          "title": "Independence Day",
-          "by": "weekends ending 11, 18 and 25 Aug"
+          "pos": 2,
+          "title": "James and the Giant Peach",
+          "by": "£1,767,485, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Hunchback of Notre Dame",
+          "by": "£1,025,691, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Flipper",
+          "by": "£908,445, new"
+        },
+        {
+          "pos": 5,
+          "title": "Toy Story",
+          "by": "£841,499, week 20"
         }
       ]
     }
@@ -24374,19 +25769,34 @@ window.ALL_DATA['1996-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (6–8 September 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 6–8 September 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960906&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Independence Day",
-          "by": "weekends ending 1, 8, 15 and 22 Sep"
+          "by": "£1,373,550, week 5"
         },
         {
-          "pos": 1,
-          "title": "Last Man Standing",
-          "by": "weekend ending 29 Sep"
+          "pos": 2,
+          "title": "Phenomenon",
+          "by": "£858,460, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Eraser",
+          "by": "£575,128, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Chain Reaction",
+          "by": "£493,109, new"
+        },
+        {
+          "pos": 5,
+          "title": "Mission: Impossible",
+          "by": "£410,385, week 10"
         }
       ]
     }
@@ -24596,24 +26006,34 @@ window.ALL_DATA['1996-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (6–8 December 1996)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1996_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 6–8 December 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19961206&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Long Kiss Goodnight",
-          "by": "weekend ending 1 Dec"
-        },
-        {
-          "pos": 1,
           "title": "Jingle All the Way",
-          "by": "weekend ending 8 Dec"
+          "by": "£943,769, new"
         },
         {
-          "pos": 1,
-          "title": "101 Dalmatians",
-          "by": "weekends ending 15, 22 and 29 Dec"
+          "pos": 2,
+          "title": "The Long Kiss Goodnight",
+          "by": "£768,687, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Michael Collins",
+          "by": "£675,446, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Home for the Holidays",
+          "by": "£301,766, new"
+        },
+        {
+          "pos": 5,
+          "title": "The First Wives Club",
+          "by": "£273,069, week 4"
         }
       ]
     }
@@ -24816,14 +26236,34 @@ window.ALL_DATA['1997-01'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 January 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 January 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970103&full=true ; Wikipedia has Evita at No. 1 for the weekend ending 5 Jan",
       "entries": [
         {
           "pos": 1,
+          "title": "101 Dalmatians",
+          "by": "£2,200,000, week 4"
+        },
+        {
+          "pos": 2,
           "title": "Evita",
-          "by": "weekends ending 5, 12, 19 and 26 Jan"
+          "by": "£2,008,920, new"
+        },
+        {
+          "pos": 3,
+          "title": "Matilda",
+          "by": "£1,372,283, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Daylight",
+          "by": "£1,025,418, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Star Trek: First Contact",
+          "by": "£855,090, week 4"
         }
       ]
     }
@@ -25037,19 +26477,34 @@ window.ALL_DATA['1997-02'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 February 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 February 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970207&full=true ; Wikipedia has Ransom at No. 1 for the weekend ending 9 Feb",
       "entries": [
         {
           "pos": 1,
-          "title": "Evita",
-          "by": "weekend ending 2 Feb"
+          "title": "Fly Away Home",
+          "by": "£880,340, new"
         },
         {
-          "pos": 1,
+          "pos": 2,
+          "title": "Evita",
+          "by": "£838,500, week 6"
+        },
+        {
+          "pos": 3,
           "title": "Ransom",
-          "by": "weekends ending 9, 16 and 23 Feb"
+          "by": "£816,725, new"
+        },
+        {
+          "pos": 4,
+          "title": "Michael Collins",
+          "by": "£465,940, week 14"
+        },
+        {
+          "pos": 5,
+          "title": "Extreme Measures",
+          "by": "£342,191, week 2"
         }
       ]
     }
@@ -25263,24 +26718,34 @@ window.ALL_DATA['1997-03'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 March 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 March 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970307&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Mars Attacks!",
-          "by": "weekend ending 2 Mar"
-        },
-        {
-          "pos": 1,
           "title": "Jerry Maguire",
-          "by": "weekends ending 9 and 16 Mar"
+          "by": "£1,529,748, new"
         },
         {
-          "pos": 1,
-          "title": "Star Wars (Special Edition)",
-          "by": "weekends ending 23 and 30 Mar"
+          "pos": 2,
+          "title": "Mars Attacks!",
+          "by": "£1,278,300, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Ransom",
+          "by": "£1,016,725, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "The Crucible",
+          "by": "£776,267, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Michael",
+          "by": "£421,941, week 3"
         }
       ]
     }
@@ -25482,24 +26947,34 @@ window.ALL_DATA['1997-04'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (4–6 April 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 4–6 April 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970404&full=true ; Wikipedia has Star Wars (Special Edition) at No. 1 for the weekend ending 6 Apr",
       "entries": [
         {
           "pos": 1,
-          "title": "Star Wars (Special Edition)",
-          "by": "weekend ending 6 Apr"
+          "title": "Space Jam",
+          "by": "£1,617,254, week 3"
         },
         {
-          "pos": 1,
-          "title": "The Empire Strikes Back (Special Edition)",
-          "by": "weekends ending 13 and 20 Apr"
+          "pos": 2,
+          "title": "Star Wars",
+          "by": "£1,480,940, reissue"
         },
         {
-          "pos": 1,
-          "title": "Return of the Jedi (Special Edition)",
-          "by": "weekend ending 27 Apr"
+          "pos": 3,
+          "title": "Dante's Peak",
+          "by": "£1,043,852, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The English Patient",
+          "by": "£794,217, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Mars Attacks!",
+          "by": "£778,300, week 6"
         }
       ]
     }
@@ -25702,14 +27177,34 @@ window.ALL_DATA['1997-05'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (2–4 May 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 2–4 May 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970502&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Liar Liar",
-          "by": "weekends ending 4, 11, 18 and 25 May"
+          "by": "£1,969,204, new"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars: Return of the Jedi",
+          "by": "£1,703,333, reissue"
+        },
+        {
+          "pos": 3,
+          "title": "Scream",
+          "by": "£1,126,010, new"
+        },
+        {
+          "pos": 4,
+          "title": "Donnie Brasco",
+          "by": "£1,085,835, new"
+        },
+        {
+          "pos": 5,
+          "title": "William Shakespeare's Romeo + Juliet",
+          "by": "£327,771, week 6"
         }
       ]
     }
@@ -25911,29 +27406,34 @@ window.ALL_DATA['1997-06'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (6–8 June 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 6–8 June 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970606&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Absolute Power",
-          "by": "weekend ending 1 Jun"
-        },
-        {
-          "pos": 1,
           "title": "Con Air",
-          "by": "weekend ending 8 Jun"
+          "by": "£1,339,155, new"
         },
         {
-          "pos": 1,
+          "pos": 2,
           "title": "The Fifth Element",
-          "by": "weekends ending 15 and 22 Jun"
+          "by": "£1,182,983, new"
         },
         {
-          "pos": 1,
-          "title": "Batman & Robin",
-          "by": "weekend ending 29 Jun"
+          "pos": 3,
+          "title": "Beavis and Butt-Head Do America",
+          "by": "£1,095,823, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Liar Liar",
+          "by": "£503,072, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Absolute Power",
+          "by": "£450,000, week 2"
         }
       ]
     }
@@ -26123,19 +27623,34 @@ window.ALL_DATA['1997-07'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (4–6 July 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 4–6 July 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970704&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Batman & Robin",
-          "by": "weekends ending 6 and 13 Jul"
+          "by": "£2,214,719, week 2"
         },
         {
-          "pos": 1,
-          "title": "The Lost World: Jurassic Park",
-          "by": "weekends ending 20 and 27 Jul"
+          "pos": 2,
+          "title": "One Fine Day",
+          "by": "£2,040,000, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Devil's Own",
+          "by": "£376,975, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Rumble in the Bronx",
+          "by": "£365,690, new"
+        },
+        {
+          "pos": 5,
+          "title": "Liar Liar",
+          "by": "£278,336, week 10"
         }
       ]
     }
@@ -26314,14 +27829,34 @@ window.ALL_DATA['1997-08'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (1–3 August 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 1–3 August 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970801&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Men in Black",
-          "by": "weekends ending 3, 10, 17, 24 and 31 Aug"
+          "by": "£7,066,748, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Lost World: Jurassic Park",
+          "by": "£4,388,822, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Bean",
+          "by": "£3,089,025, new"
+        },
+        {
+          "pos": 4,
+          "title": "Batman & Robin",
+          "by": "£891,623, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Addicted to Love",
+          "by": "£294,000, new"
         }
       ]
     }
@@ -26511,14 +28046,34 @@ window.ALL_DATA['1997-09'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 September 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 5–7 September 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970905&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Full Monty",
-          "by": "weekends ending 7, 14, 21 and 28 Sep"
+          "by": "£1,569,956, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Austin Powers: International Man of Mystery",
+          "by": "£1,463,000, new"
+        },
+        {
+          "pos": 3,
+          "title": "Mrs. Brown",
+          "by": "£1,274,815, new"
+        },
+        {
+          "pos": 4,
+          "title": "Men in Black",
+          "by": "£1,184,037, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Conspiracy Theory",
+          "by": "£692,326, week 2"
         }
       ]
     }
@@ -26708,14 +28263,34 @@ window.ALL_DATA['1997-10'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (3–5 October 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 3–5 October 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19971003&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Full Monty",
-          "by": "weekends ending 5, 12, 19 and 26 Oct"
+          "by": "£2,123,319, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "Volcano",
+          "by": "£1,650,018, new"
+        },
+        {
+          "pos": 3,
+          "title": "Contact",
+          "by": "£1,589,074, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "My Best Friend's Wedding",
+          "by": "£1,103,606, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Air Force One",
+          "by": "£342,914, week 4"
         }
       ]
     }
@@ -26917,24 +28492,34 @@ window.ALL_DATA['1997-11'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (7–9 November 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
+      "source": "25thframe.co.uk, weekend of 7–9 November 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19971107&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Full Monty",
-          "by": "weekends ending 2, 16 and 23 Nov"
-        },
-        {
-          "pos": 1,
           "title": "Face/Off",
-          "by": "weekend ending 9 Nov"
+          "by": "£1,601,342, new"
         },
         {
-          "pos": 1,
-          "title": "Alien: Resurrection",
-          "by": "weekend ending 30 Nov"
+          "pos": 2,
+          "title": "The Full Monty",
+          "by": "£1,413,996, week 11"
+        },
+        {
+          "pos": 3,
+          "title": "Hercules",
+          "by": "£853,723, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "L.A. Confidential",
+          "by": "£801,645, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Peacemaker",
+          "by": "£319,119, week 3"
         }
       ]
     }
@@ -27148,24 +28733,34 @@ window.ALL_DATA['1997-12'] = {
       ]
     },
     {
-      "section": "UK Cinema Box Office No. 1s",
+      "section": "UK Cinema Box Office Top 5 (5–7 December 1997)",
       "kind": "film",
-      "source": "https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom ; weekend of 19–21 Dec: https://www.25thframe.co.uk/box-office/box-office.php?chart=19971219&full=true",
+      "source": "25thframe.co.uk, weekend of 5–7 December 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19971205&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Alien: Resurrection",
-          "by": "weekend ending 7 Dec"
+          "title": "Alien Resurrection",
+          "by": "£1,095,607, week 2"
         },
         {
-          "pos": 1,
-          "title": "Tomorrow Never Dies",
-          "by": "weekends ending 14 and 21 Dec"
+          "pos": 2,
+          "title": "The Borrowers",
+          "by": "£1,083,856, new"
         },
         {
-          "pos": 1,
-          "title": "Spiceworld",
-          "by": "weekend ending 28 Dec"
+          "pos": 3,
+          "title": "Cop Land",
+          "by": "£893,303, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Full Monty",
+          "by": "£681,904, week 15"
+        },
+        {
+          "pos": 5,
+          "title": "Face/Off",
+          "by": "£467,122, week 5"
         }
       ]
     }
