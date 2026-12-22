@@ -15,8 +15,9 @@
   - **1997:** January to December (all 12 months complete, added 21/12/2026)
   - **1998:** January to December (all 12 months complete)
   - **1999:** January to December (all 12 months complete, added 22/12/2026)
-- **Total Archive Size:** 151 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** `data/bundle.js` dynamically compiled and up to date with all 151 months.
+  - **2000:** January to December (all 12 months complete, added 22/12/2026)
+- **Total Archive Size:** 163 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 163 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version (`v2.7`), your current saved place, and a `Check for Updates & Reload` button.
@@ -32,10 +33,10 @@
   - Cleaned Settings: Removed obsolete "Edition" dropdown and dummy "Export EPUB" placeholder.
   - Editorial Topic Badges: Replaced generic "RESEARCHED" tag with actual newspaper section slugs (`POLITICS`, `FILM & TV`, `MUSIC`, `GAMES`, `WRESTLING`, etc.).
   - Topic Controls: Simple On / Off toggles in Settings for each topic with `localStorage` persistence.
-  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
+  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (151 total)
+## Completed Months (163 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
 | 1987-06 | Done | 7 | 3 | *Barbarian: The Ultimate Warrior* | thatcher third election, reagan tear down this wall, honky tonk man title, predator release, barbarian c64 top |
@@ -189,6 +190,18 @@
 | 1999-10 | Done | 9 | 3 | *Final Fantasy VIII* | ladbroke grove crash, dreamcast uk launch, rugby world cup, walking with dinosaurs, pakistan coup |
 | 1999-11 | Done | 8 | 3 | *Soulcalibur* | house of lords act, lennox lewis undisputed, gary glitter jailed, survivor series, england scotland play off |
 | 1999-12 | Done | 11 | 3 | *Quake III Arena* | yeltsin resigns, tomb raider last revelation, millennium prayer number one, ali sports personality century, armageddon |
+| 2000-01 | Done | 9 | 3 | *Gran Turismo 2* | millennium bug, shipman convicted, aol time warner, manics number one, royal rumble |
+| 2000-02 | Done | 10 | 3 | *The Sims* | stansted hijack, natwest takeover, charles schulz dies, stanley matthews dies, no way out |
+| 2000-03 | Done | 11 | 3 | *Thief II* | pinochet leaves, playstation 2 japan, dotcom peak, putin elected, american beauty oscars |
+| 2000-04 | Done | 9 | 3 | *WWF SmackDown!* | enigma stolen, wrestlemania 2000, papillon grand national, craig david, tony martin jailed |
+| 2000-05 | Done | 12 | 3 | *Resident Evil – Code: Veronica* | livingstone elected mayor, iloveyou, rover sold, tate modern, gladiator, insurrextion earls court |
+| 2000-06 | Done | 10 | 3 | *Colin McRae Rally 2.0* | blair women's institute, wobbly bridge, euro 2000, human genome draft, king of the ring |
+| 2000-07 | Done | 10 | 3 | *Perfect Dark* | concorde crash, big brother begins, tiger woods open, goblet of fire, bash at the beach |
+| 2000-08 | Done | 9 | 3 | *Deus Ex* | kursk, weakest link, nasty nick, groovejet, alec guinness dies, summerslam |
+| 2000-09 | Done | 9 | 3 | *Tony Hawk's Pro Skater 2* | fuel protests, redgrave fifth gold, operation barras, mi6 rocket, unforgiven |
+| 2000-10 | Done | 10 | 3 | *Command & Conquer: Red Alert 2* | hatfield crash, last mini, old wembley closes, milosevic overthrown, kurt angle champion |
+| 2000-11 | Done | 10 | 3 | *The Legend of Zelda: Majora's Mask* | dome raid, bush v gore vote, playstation 2 uk, judith keppel, victor meldrew, damilola taylor |
+| 2000-12 | Done | 10 | 3 | *Shenmue* | bush v gore, bob the builder number one, equitable life, rebellion sheffield, dome closes |
 
 ## 1992 sourcing note
 From 1992 onward, games and cinema chart sections list only sourced No. 1s (games by format from the Wikipedia *1992 in video games* table, which cites CVG, Mean Machines and Amiga Power; cinema by week from *List of 1992 box office number-one films in the United Kingdom*). Music keeps the Official Charts top 5.
@@ -231,3 +244,11 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **June 1995:** *A Final Unity* keeps its place, with both dates given (North America 30 June, UK 7 July 1995). Uncited sales claims were removed.
 - **November 1996:** the music chart, which had no source, is now the Official Charts top 5 for 17 to 23 November. Its four news stories still come from the supplied magazine page.
 - August 1993 does have a spotlight, *Jurassic Park*; earlier notes saying otherwise were out of date.
+
+## v3.7: 2000 added (22/12/2026)
+- **2000:** 119 stories, 12 spotlights and 36 charts. The older 151 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week. April's No. 1 is credited to Coco vs Fragma, as Official Charts has it.
+- **Games:** ELSPA / Chart-Track "Leisure Software All Formats" top 5 from dated *Digitiser* Teletext pages at superpage58.com. In 2000 the chart is on page 486 on weekdays, not on Saturdays.
+- **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s and grosses match Wikipedia's weekly list.
+- **News:** details were checked against opened source pages. Three points where sources differ: *Big Brother* began on 18 July (Wikipedia's British television list says 14 July), John Gielgud was 96 (its UK list says 94), and the AOL and Time Warner price is left out because figures vary.
+- **For human review:** no low-confidence items. 15 wrestling stories, at least one a month: Royal Rumble, No Way Out, Uncensored, WrestleMania 2000, Backlash, Insurrextion, Judgment Day, King of the Ring, Bash at the Beach, SummerSlam, Unforgiven, No Mercy, Survivor Series, Rebellion and Armageddon.
