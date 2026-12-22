@@ -53,6 +53,18 @@ window.ALL_DATA['1987-06'] = {
       "importance": 5
     },
     {
+      "id": "1987-06-13-barbarian-c64-top",
+      "date": "1987-06-13",
+      "topic": "games",
+      "text": "13 June saw Palace Software's brutal sword-fighting combat title *Barbarian: The Ultimate Warrior* claim the top spot on the UK Gallup software charts across the **Commodore 64** and **ZX Spectrum**. Delivering visceral one-on-one gladiator duels and a notorious spinning decapitation manoeuvre, the game generated massive tabloid controversy thanks to promotional posters featuring model **Maria Whittaker**. Moral guardians complained furiously about the marketing campaign, ensuring teenage microcomputer enthusiasts sprinted to software shops in droves.",
+      "wiki": "Barbarian: The Ultimate Warrior",
+      "youtube": "Barbarian The Ultimate Warrior C64 gameplay Palace Software",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-06-26_all%20formats/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1987-06-14-star-trekkin-number-one",
       "date": "1987-06-14",
       "topic": "music",
@@ -60,18 +72,6 @@ window.ALL_DATA['1987-06'] = {
       "wiki": "Star Trekkin'",
       "youtube": "The Firm Star Trekkin official video 1987",
       "source": "https://www.officialcharts.com/charts/singles-chart/19870614/7501/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1987-06-19-barbarian-c64-top",
-      "date": "1987-06-19",
-      "topic": "games",
-      "text": "19 June saw Palace Software's brutal sword-fighting combat title *Barbarian: The Ultimate Warrior* claim the top spot on the UK Gallup software charts across the **Commodore 64** and **ZX Spectrum**. Delivering visceral one-on-one gladiator duels and a notorious spinning decapitation manoeuvre, the game generated massive tabloid controversy thanks to promotional posters featuring model **Maria Whittaker**. Moral guardians complained furiously about the marketing campaign, ensuring teenage microcomputer enthusiasts sprinted to software shops in droves.",
-      "wiki": "Barbarian: The Ultimate Warrior",
-      "youtube": "Barbarian The Ultimate Warrior C64 gameplay Palace Software",
-      "source": "https://en.wikipedia.org/wiki/Barbarian:_The_Ultimate_Warrior",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -107,25 +107,25 @@ window.ALL_DATA['1987-06'] = {
         },
         {
           "pos": 3,
-          "title": "Hold Me Now",
-          "by": "Johnny Logan"
-        },
-        {
-          "pos": 4,
           "title": "I Want Your Sex",
           "by": "George Michael"
         },
         {
+          "pos": 4,
+          "title": "Hold Me Now",
+          "by": "Johnny Logan"
+        },
+        {
           "pos": 5,
-          "title": "Under the Boardwalk",
-          "by": "Bruce Willis"
+          "title": "Nothing's Gonna Stop Us Now",
+          "by": "Starship"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 13 June, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-06-19",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-06-26_all%20formats/",
       "entries": [
         {
           "pos": 1,
@@ -134,18 +134,18 @@ window.ALL_DATA['1987-06'] = {
         },
         {
           "pos": 2,
-          "title": "Milk Race",
-          "by": "Mastertronic"
-        },
-        {
-          "pos": 3,
           "title": "BMX Simulator",
           "by": "Codemasters"
         },
         {
+          "pos": 3,
+          "title": "Milk Race",
+          "by": "Mastertronic"
+        },
+        {
           "pos": 4,
-          "title": "Four Great Games Volume 1",
-          "by": "Tynesoft"
+          "title": "Football Manager",
+          "by": "Prism Leisure / Addictive"
         },
         {
           "pos": 5,
@@ -198,12 +198,9 @@ window.ALL_DATA['1987-06'] = {
     ],
     "genre": "One-on-One Fighting / Hack and Slash",
     "director": "Steve Brown",
-    "reviewScore": "89%",
-    "reviewQuote": "Fluid animation, savage combat, and that unforgettable decapitation move make this an instant classic.",
-    "reviewSource": "Crash (Issue 42)",
     "headline": "Swordplay, Decapitations, and Tabloid Outrage",
     "gameplay": "Designed and animated by Steve Brown—who practised with wooden broadswords in his back garden—*Barbarian: The Ultimate Warrior* pitted two muscular swordsmen in bloody arena combat to rescue Princess Mariana from the evil sorcerer Drax. The game introduced a devastating **flying neck chop**: land the strike cleanly, and your opponent was instantly beheaded while a grinning green goblin jogged into the arena to boot the severed head off-screen like a football.",
-    "reception": "The game became an overnight sensation in June 1987, propelled in part by an audacious publicity campaign featuring page-three glamour model Maria Whittaker and gladiator bodybuilder Michael Van Wijk. Moral campaigner Mary Whitehouse and religious groups called for outright bans, which only fuelled sales. Gaming critics were genuinely impressed by the combat engine: *Zzap!64* awarded it 87% (Sizzler), praising its fluid multi-frame animation, while *Crash* awarded it 89%.",
+    "reception": "The game became an overnight sensation in June 1987, propelled in part by an audacious publicity campaign featuring page-three glamour model Maria Whittaker and gladiator bodybuilder Michael Van Wijk. Moral campaigner Mary Whitehouse and religious groups called for outright bans, which only fuelled sales.",
     "impact": "*Barbarian* was Palace Software's biggest commercial hit, shifting over 500,000 copies across Europe and proving that controversial marketing paired with tight mechanics could create a cultural lightning rod. Its fluid martial arts animations and instant-kill move helped pave the way for visceral fighting games like *Mortal Kombat* years later.",
     "wiki": "Barbarian: The Ultimate Warrior",
     "youtube": "Barbarian The Ultimate Warrior C64 gameplay",
@@ -281,7 +278,7 @@ window.ALL_DATA['1987-07'] = {
       "text": "24 July saw Elite Systems' celebrated arcade conversion *Paperboy* secure the number one spot on the UK Gallup software charts, buoyed by strong home micro sales across the **Commodore 64** and **ZX Spectrum**. Dodging rogue lawnmowers, wayward dogs and unhinged breakdancers, players pedalled frantically through American suburbia while delivering newspapers to daily subscribers and smashing windows of non-subscribers. The port proved that cycling around a paper round on an 8-bit home micro was infinitely more lethal than doing the real job.",
       "wiki": "Paperboy (video game)",
       "youtube": "Paperboy ZX Spectrum Elite gameplay 1987",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-07-24",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-07-31_all%20formats/",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -312,30 +309,30 @@ window.ALL_DATA['1987-07'] = {
         },
         {
           "pos": 2,
+          "title": "Under the Boardwalk",
+          "by": "Bruce Willis"
+        },
+        {
+          "pos": 3,
           "title": "Who's That Girl",
           "by": "Madonna"
         },
         {
-          "pos": 3,
+          "pos": 4,
           "title": "Wishing Well",
           "by": "Terence Trent D'Arby"
         },
         {
-          "pos": 4,
+          "pos": 5,
           "title": "Always",
           "by": "Atlantic Starr"
-        },
-        {
-          "pos": 5,
-          "title": "Under the Boardwalk",
-          "by": "Bruce Willis"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 18 July, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-07-24",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-07-31_all%20formats/",
       "entries": [
         {
           "pos": 1,
@@ -344,30 +341,30 @@ window.ALL_DATA['1987-07'] = {
         },
         {
           "pos": 2,
-          "title": "The Last Ninja",
-          "by": "Activision / System 3"
-        },
-        {
-          "pos": 3,
-          "title": "Milk Race",
-          "by": "Mastertronic"
-        },
-        {
-          "pos": 4,
           "title": "Barbarian: The Ultimate Warrior",
           "by": "Palace Software"
         },
         {
-          "pos": 5,
+          "pos": 3,
           "title": "BMX Simulator",
           "by": "Codemasters"
+        },
+        {
+          "pos": 4,
+          "title": "The Last Ninja",
+          "by": "System 3 / Activision"
+        },
+        {
+          "pos": 5,
+          "title": "Milk Race",
+          "by": "Mastertronic"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (3–5 July 1987)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 3–5 July 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870703&full=true ; Wikipedia has The Secret of My Success at No. 1 for the weekend ending 5 Jul",
+      "source": "25thframe.co.uk, weekend of 3–5 July 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870703&full=true ; Screen International's own chart had The Secret of My Success at No. 1; figures this early are approximate",
       "entries": [
         {
           "pos": 1,
@@ -406,9 +403,6 @@ window.ALL_DATA['1987-07'] = {
     ],
     "genre": "Stealth Action",
     "director": "Hideo Kojima",
-    "reviewScore": "88%",
-    "reviewQuote": "An utterly gripping espionage thriller where hiding in cardboard boxes is deadlier than pulling the trigger.",
-    "reviewSource": "MSX Magazine",
     "headline": "The Birth of the Tactical Stealth Genre",
     "gameplay": "Conceived by 23-year-old rookie designer Hideo Kojima, *Metal Gear* cast players as **Solid Snake**, a rookie operative of the elite FOXHOUND unit sent deep into South Africa to infiltrate the fortress state of Outer Heaven. Faced with the technical limitations of the MSX2 hardware—which flickered and slowed down when more than a few bullets appeared on screen—Kojima ingeniously inverted military action conventions: instead of massacring endless waves of enemies, players had to slip past sentries undetected, track enemy vision cones, and hide in discarded cardboard boxes.",
     "reception": "Released in Japan on 13 July 1987, *Metal Gear* was immediately hailed by MSX enthusiasts as a revelation in game design. Critics praised its cinematic tone, intricate radio communications with commanding officer Big Boss, and the heart-pounding tension of its alarm system, which required players to scramble into shadows to wait out roving search patrols.",
@@ -465,7 +459,7 @@ window.ALL_DATA['1987-08'] = {
       "text": "21 August saw Mastertronic's budget cycling simulation *Milk Race* retain the number one position on the UK Gallup software charts, fending off Codemasters' *BMX Simulator* and Hewson's *Exolon*. Created in partnership with the Milk Marketing Board to celebrate the historic British cycling race, the £1.99 tape tasked players with navigating winding road stages while managing physical fatigue and energy-restoring dairy sips. Micro owners happily endured blatant corporate branding in exchange for one of the most addictive budget titles ever coded for the **ZX Spectrum**.",
       "wiki": "Milk Race (video game)",
       "youtube": "Milk Race ZX Spectrum Mastertronic gameplay 1987",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-08-21",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-08-28_all%20formats/",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -520,30 +514,30 @@ window.ALL_DATA['1987-08'] = {
         },
         {
           "pos": 2,
+          "title": "Call Me",
+          "by": "Spagna"
+        },
+        {
+          "pos": 3,
           "title": "Never Gonna Give You Up",
           "by": "Rick Astley"
         },
         {
-          "pos": 3,
+          "pos": 4,
           "title": "Toy Boy",
           "by": "Sinitta"
         },
         {
-          "pos": 4,
+          "pos": 5,
           "title": "True Faith",
           "by": "New Order"
-        },
-        {
-          "pos": 5,
-          "title": "La Bamba",
-          "by": "Los Lobos"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 15 August, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-08-21",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-08-28_all%20formats/",
       "entries": [
         {
           "pos": 1,
@@ -557,13 +551,13 @@ window.ALL_DATA['1987-08'] = {
         },
         {
           "pos": 3,
-          "title": "Paperboy",
-          "by": "Elite Systems"
+          "title": "Road Runner",
+          "by": "US Gold"
         },
         {
           "pos": 4,
-          "title": "Road Runner",
-          "by": "US Gold / Atari"
+          "title": "Run for Gold",
+          "by": "Alternative"
         },
         {
           "pos": 5,
@@ -614,9 +608,6 @@ window.ALL_DATA['1987-08'] = {
     ],
     "genre": "One-on-One Fighting",
     "director": "Takashi Nishiyama / Hiroshi Matsumoto",
-    "reviewScore": "85%",
-    "reviewQuote": "Pneumatic smash pads and secret special moves turn street brawling into an arcade spectator sport.",
-    "reviewSource": "Computer & Video Games (Arcade Action)",
     "headline": "The Secret Moves That Ignited Competitive Fighting",
     "gameplay": "Directed by Takashi Nishiyama, Capcom's original *Street Fighter* arcade cabinet introduced wandering martial artist **Ryu** (and player two rival **Ken**) battling across five nations to defeat Muay Thai champion Sagat. The original deluxe cabinet featured revolutionary pneumatic rubber strike pads that detected the physical strength of the player's fist—punching harder delivered heavy damage—before being replaced by the standard six-button layout. Crucially, the game pioneered secret motion-input special moves: the **Hadoken**, **Shoryuken**, and **Tatsumaki Senpukyaku**.",
     "reception": "Arriving in arcades in August 1987, the game drew boisterous crowds around cabinets. Players swapped hushed playground rumours about how to reliably trigger Ryu's devastating Dragon Punch, which could wipe out two-thirds of an opponent's life bar in a single blow. While critics noted the stiff timing required for inputs, the kinetic spectacle and digitized voice shouts captivated arcade-goers worldwide.",
@@ -667,18 +658,6 @@ window.ALL_DATA['1987-09'] = {
       "importance": 5
     },
     {
-      "id": "1987-09-18-renegade-ocean-chart",
-      "date": "1987-09-18",
-      "topic": "games",
-      "text": "18 September saw Ocean Software's gritty arcade conversion *Renegade* conquer the UK Gallup software charts, establishing itself as an essential smash hit across the **ZX Spectrum** and **Commodore 64**. Programmed under Ocean's Imagine label, the relentless side-scrolling beat-'em-up let players kick, punch and headbutt street thugs off train platforms and across grim subway alleys to rescue their girlfriend. The title effectively defined the urban street-brawler genre for home micro owners, offering satisfyingly crunchy eight-bit vigilante violence.",
-      "wiki": "Renegade (video game)",
-      "youtube": "Renegade ZX Spectrum Ocean gameplay 1987",
-      "source": "https://en.wikipedia.org/wiki/Renegade_(video_game)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1987-09-28-star-trek-tng-premiere",
       "date": "1987-09-28",
       "topic": "film",
@@ -704,62 +683,62 @@ window.ALL_DATA['1987-09'] = {
         },
         {
           "pos": 2,
-          "title": "What Have I Done to Deserve This?",
-          "by": "Pet Shop Boys with Dusty Springfield"
+          "title": "Pump Up the Volume / Anitina (The First Time I See She Dance)",
+          "by": "M/A/R/R/S"
         },
         {
           "pos": 3,
           "title": "Wipeout",
-          "by": "Fat Boys and The Beach Boys"
+          "by": "The Fat Boys and The Beach Boys"
         },
         {
           "pos": 4,
-          "title": "Pump Up the Volume",
-          "by": "M/A/R/R/S"
+          "title": "Heart and Soul",
+          "by": "T'Pau"
         },
         {
           "pos": 5,
-          "title": "Some People",
-          "by": "Cliff Richard"
+          "title": "Where the Streets Have No Name",
+          "by": "U2"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 12 September, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-09-18",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-09-25_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Run for Gold",
+          "by": "Alternative"
         },
         {
           "pos": 2,
-          "title": "California Games",
-          "by": "Epyx / US Gold"
-        },
-        {
-          "pos": 3,
-          "title": "Milk Race",
-          "by": "Mastertronic"
-        },
-        {
-          "pos": 4,
           "title": "BMX Simulator",
           "by": "Codemasters"
         },
         {
+          "pos": 3,
+          "title": "Paperboy",
+          "by": "Elite Systems"
+        },
+        {
+          "pos": 4,
+          "title": "Super Robin Hood",
+          "by": "Codemasters"
+        },
+        {
           "pos": 5,
-          "title": "Exolon",
-          "by": "Hewson"
+          "title": "Cricket International",
+          "by": "Alternative"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (4–6 September 1987)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 4–6 September 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870904&full=true ; Wikipedia has Lethal Weapon at No. 1 for the weekend ending 6 Sep",
+      "source": "25thframe.co.uk, weekend of 4–6 September 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870904&full=true ; Screen International's own chart had Lethal Weapon at No. 1; figures this early are approximate",
       "entries": [
         {
           "pos": 1,
@@ -798,9 +777,6 @@ window.ALL_DATA['1987-09'] = {
     ],
     "genre": "Action-Adventure",
     "director": "Shigeru Miyamoto / Takashi Tezuka",
-    "reviewScore": "95%",
-    "reviewQuote": "A breathtaking golden cartridge holding an entire living world of secrets and adventure.",
-    "reviewSource": "Computer and Video Games (Issue 74)",
     "headline": "Gold Cartridges and the Open Wilderness of Hyrule",
     "gameplay": "Inspired by Shigeru Miyamoto's childhood explorations of the Kyoto countryside and hillside caves, *The Legend of Zelda* unleashed young hero **Link** into the sprawling, non-linear fantasy wilderness of **Hyrule**. Unlike straightforward linear platformers, the game placed an emphasis on boundless curiosity, cryptic dungeon riddles, burning bushes with candles, bombing suspicious rock faces, and assembling the eight fragments of the **Triforce of Wisdom** to vanquish Ganon.",
     "reception": "When the gold-plated cartridge launched in North America in late August and September 1987, it triggered absolute delirium among NES owners. Crucially, it was the first home console cartridge to incorporate an internal battery-backed lithium RAM chip, allowing players to save their quest directly instead of memorising punishing 24-character alphanumeric passwords. Reviewers praised its unparalleled scale and atmospheric mystery, making it an instant multi-million seller.",
@@ -839,6 +815,18 @@ window.ALL_DATA['1987-10'] = {
       "importance": 5
     },
     {
+      "id": "1987-10-17-renegade-ocean-chart",
+      "date": "1987-10-17",
+      "topic": "games",
+      "text": "17 October saw Ocean Software's gritty arcade conversion *Renegade* conquer the UK Gallup software charts, establishing itself as an essential smash hit across the **ZX Spectrum** and **Commodore 64**. Programmed under Ocean's Imagine label, the relentless side-scrolling beat-'em-up let players kick, punch and headbutt street thugs off train platforms and across grim subway alleys to rescue their girlfriend. The title effectively defined the urban street-brawler genre for home micro owners, offering satisfyingly crunchy eight-bit vigilante violence.",
+      "wiki": "Renegade (video game)",
+      "youtube": "Renegade ZX Spectrum Ocean gameplay 1987",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-10-30_all%20formats/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1987-10-18-bee-gees-you-win-again",
       "date": "1987-10-18",
       "topic": "music",
@@ -861,18 +849,6 @@ window.ALL_DATA['1987-10'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
-    },
-    {
-      "id": "1987-10-23-grand-prix-simulator-top",
-      "date": "1987-10-23",
-      "topic": "games",
-      "text": "23 October saw Codemasters' budget motorsport title *Grand Prix Simulator* claim the number one spot on the UK Gallup software charts, beating out full-price competition like Ocean's *Renegade*. Developed by the teenage Darling brothers, the £1.99 cassette delivered frenetic top-down Formula One racing across twisting tracks on the **Commodore 64** and **ZX Spectrum**. The game proved that microcomputer gamers were overwhelmingly happy to trade lavish packaging for ultra-responsive joystick handling and unbeatable pocket-money value.",
-      "wiki": "Grand Prix Simulator",
-      "youtube": "Grand Prix Simulator C64 gameplay Codemasters 1987",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-10-23",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     },
     {
       "id": "1987-10-30-pc-engine-launch",
@@ -915,35 +891,35 @@ window.ALL_DATA['1987-10'] = {
         },
         {
           "pos": 5,
-          "title": "Love In The First Degree",
+          "title": "Love in the First Degree",
           "by": "Bananarama"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 17 October, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-10-23",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-10-30_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Grand Prix Simulator",
-          "by": "Codemasters"
+          "title": "Renegade",
+          "by": "Imagine / Ocean"
         },
         {
           "pos": 2,
-          "title": "Renegade",
-          "by": "Ocean / Imagine"
+          "title": "Indiana Jones and the Temple of Doom",
+          "by": "US Gold"
         },
         {
           "pos": 3,
-          "title": "Indiana Jones and the Temple of Doom",
-          "by": "US Gold / Atari"
+          "title": "Joe Blade",
+          "by": "Players"
         },
         {
           "pos": 4,
-          "title": "Joe Blade",
-          "by": "Interceptor / Players"
+          "title": "Grand Prix Simulator",
+          "by": "Codemasters"
         },
         {
           "pos": 5,
@@ -996,12 +972,9 @@ window.ALL_DATA['1987-10'] = {
     ],
     "genre": "Real-Time Dungeon Crawler RPG",
     "director": "Doug Bell / Dennis Walker",
-    "reviewScore": "96%",
-    "reviewQuote": "Not just a game; it is an incredible sensory shock that makes every other role-playing game look completely primitive.",
-    "reviewSource": "Computer & Video Games (Issue 75)",
     "headline": "Real-Time Terror in the 16-Bit Deep",
     "gameplay": "Programmed by Doug Bell and Dennis Walker for the 16-bit Atari ST, *Dungeon Master* dragged fantasy role-playing out of sluggish turn-based menus and thrust it into heart-racing **real-time 3D first-person survival**. Guiding a party of four champions down through the 14-level dungeon of Mount Anaias to retrieve the Firestaff, players had to cast spells on the fly by combining mystical rune symbols, manage physical torches as darkness closed in, and physically dodge charging giant mummies and screeching screamers before their characters starved to death.",
-    "reception": "Released in October 1987, *Dungeon Master* took the computer gaming world by storm. It made stunning use of the Atari ST's Yamaha sound chip, featuring revolutionary directional 3D audio where the skittering claws of giant scorpions could be heard creeping up behind the player's left shoulder. *Computer & Video Games* awarded it 96%, declaring it the single greatest reason to buy a 16-bit computer.",
+    "reception": "Released in October 1987, *Dungeon Master* took the computer gaming world by storm. It made stunning use of the Atari ST's Yamaha sound chip, featuring revolutionary directional 3D audio where the skittering claws of giant scorpions could be heard creeping up behind the player's left shoulder.",
     "impact": "*Dungeon Master* became the best-selling Atari ST game of all time, shifting an estimated 40,000 copies in its first year alone and practically driving hardware sales across Europe. Its real-time rune magic system, hunger/thirst survival mechanics, and fluid 3D dungeon movement directly inspired classics from *Eye of the Beholder* to *Ultima Underworld* and *Legend of Grimrock*.",
     "wiki": "Dungeon Master (video game)",
     "youtube": "Dungeon Master Atari ST 1987 intro gameplay",
@@ -1035,6 +1008,18 @@ window.ALL_DATA['1987-11'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1987-11-14-grand-prix-simulator-top",
+      "date": "1987-11-14",
+      "topic": "games",
+      "text": "14 November saw Codemasters' budget motorsport title *Grand Prix Simulator* claim the number one spot on the UK Gallup software charts, a budget game beating full-price competition. Developed by the teenage Darling brothers, the £1.99 cassette delivered frenetic top-down Formula One racing across twisting tracks on the **Commodore 64** and **ZX Spectrum**. The game proved that microcomputer gamers were overwhelmingly happy to trade lavish packaging for ultra-responsive joystick handling and unbeatable pocket-money value.",
+      "wiki": "Grand Prix Simulator",
+      "youtube": "Grand Prix Simulator C64 gameplay Codemasters 1987",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-11-19_all%20formats/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1987-11-15-tpau-china-in-your-hand",
@@ -1119,41 +1104,41 @@ window.ALL_DATA['1987-11'] = {
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 14 November, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-11-06",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-11-19_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Joe Blade",
-          "by": "Interceptor / Players"
-        },
-        {
-          "pos": 2,
           "title": "Grand Prix Simulator",
           "by": "Codemasters"
         },
         {
-          "pos": 3,
-          "title": "Renegade",
-          "by": "Ocean / Imagine"
+          "pos": 2,
+          "title": "Joe Blade",
+          "by": "Players"
         },
         {
-          "pos": 4,
+          "pos": 3,
           "title": "Soccer Boss",
           "by": "Alternative"
         },
         {
+          "pos": 4,
+          "title": "Game, Set and Match",
+          "by": "Ocean"
+        },
+        {
           "pos": 5,
-          "title": "Indiana Jones and the Temple of Doom",
-          "by": "US Gold / Atari"
+          "title": "Renegade",
+          "by": "Imagine / Ocean"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (6–8 November 1987)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 6–8 November 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19871106&full=true ; Wikipedia has A Nightmare on Elm Street 3: Dream Warriors at No. 1 for the weekend ending 8 Nov",
+      "source": "25thframe.co.uk, weekend of 6–8 November 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19871106&full=true ; Screen International's own chart had A Nightmare on Elm Street 3: Dream Warriors at No. 1; figures this early are approximate",
       "entries": [
         {
           "pos": 1,
@@ -1194,12 +1179,9 @@ window.ALL_DATA['1987-11'] = {
     ],
     "genre": "3D Puzzle Adventure / Exploration",
     "director": "Major Developments (Ian Andrew / Chris Valentyne)",
-    "reviewScore": "96% Gold Award",
-    "reviewQuote": "A breathtaking technical milestone. True solid 3D worlds running on an 8-bit computer seemed impossible until today.",
-    "reviewSource": "Zzap!64 (Issue 33)",
     "headline": "The Solid 3D Freescape Miracle on 8-Bit Tape",
     "gameplay": "Set on the abandoned gas-logged moon of **Mitral**, *Driller* tasked players with navigating a heavy exploration rig across 18 dangerous sectors to deploy drilling rigs and avert a cataclysmic volcanic eruption. The game was built upon the revolutionary **Freescape engine**, developed by Chris Valentyne and Ian Andrew. While contemporary 3D was limited to transparent wireframes (like *Elite*), Freescape rendered solid, flat-shaded polygon buildings, ramps, and observation towers in real time, granting players full freedom to look up, down, roll, and explore.",
-    "reception": "When *Driller* arrived in UK shops in November 1987, British games magazines lost their collective minds over its technical wizardry. *Crash* stamped it with a 96% \"Crash Smash\", *Zzap!64* gave it a 96% \"Gold Award\", and *Sinclair User* awarded it 95%. Critics marvelled that humble home micros with just 48K or 64K of RAM could render solid, shaded geometric architecture with such mathematical elegance.",
+    "reception": "When *Driller* arrived in UK shops in November 1987, British games magazines lost their collective minds over its technical wizardry. Critics marvelled that humble home micros with just 48K or 64K of RAM could render solid, shaded geometric architecture with such mathematical elegance.",
     "impact": "*Driller* established Incentive Software as pioneers of first-person perspective environments, spawning a line of Freescape titles including *Dark Side* and *Castle Master*. It stands in gaming history as the direct technological grandfather of first-person shooters and 3D virtual worlds, proving that full 360-degree polygonal exploration was achievable years before *Wolfenstein 3D*.",
     "wiki": "Driller (video game)",
     "youtube": "Driller ZX Spectrum Freescape 1987",
@@ -1314,7 +1296,7 @@ window.ALL_DATA['1987-12'] = {
         {
           "pos": 3,
           "title": "Rockin' Around the Christmas Tree",
-          "by": "Mel and Kim"
+          "by": "Mel Smith and Kim Wilde"
         },
         {
           "pos": 4,
@@ -1323,20 +1305,20 @@ window.ALL_DATA['1987-12'] = {
         },
         {
           "pos": 5,
-          "title": "When I Fall in Love",
-          "by": "Nat 'King' Cole"
+          "title": "Love Letters",
+          "by": "Alison Moyet"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 12 December, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Out_Run",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-12-17_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Out Run",
-          "by": "U.S. Gold"
+          "title": "Combat School",
+          "by": "Ocean"
         },
         {
           "pos": 2,
@@ -1346,24 +1328,24 @@ window.ALL_DATA['1987-12'] = {
         {
           "pos": 3,
           "title": "Live Ammo",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Platoon",
-          "by": "Ocean Software"
+          "title": "Out Run",
+          "by": "US Gold"
         },
         {
           "pos": 5,
-          "title": "Renegade",
-          "by": "Ocean / Imagine"
+          "title": "Solid Gold",
+          "by": "US Gold"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (4–6 December 1987)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 4–6 December 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19871204&full=true ; Wikipedia has Innerspace at No. 1 for the weekend ending 6 Dec",
+      "source": "25thframe.co.uk, weekend of 4–6 December 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19871204&full=true ; Screen International's own chart had Innerspace at No. 1; figures this early are approximate",
       "entries": [
         {
           "pos": 1,
@@ -1402,9 +1384,6 @@ window.ALL_DATA['1987-12'] = {
     ],
     "genre": "Action Platformer",
     "director": "Akira Kitamura / Keiji Inafune",
-    "reviewScore": "90%",
-    "reviewQuote": "Brilliant non-linear level choice and punishing, pixel-perfect platforming perfection.",
-    "reviewSource": "Famitsu / Electronic Gaming Monthly",
     "headline": "The Blue Bomber and the Robot Master Revolution",
     "gameplay": "Created by a small six-person team led by Akira Kitamura with character art by young artist Keiji Inafune, *Rockman* (released internationally as *Mega Man*) broke radical ground on the Famicom in December 1987. Abandoning strictly linear side-scrolling progression, the game allowed players to tackle its six themed stages in any order: **Cut Man, Guts Man, Ice Man, Bomb Man, Fire Man, and Elec Man**. Defeating a boss granted Mega Man their unique weapon, creating an intricate tactical rock-paper-scissors weakness cycle.",
     "reception": "Debuting in Japan on 17 December 1987, the game earned glowing praise for its surgical, pixel-perfect jump-and-shoot mechanics and Manami Matsumae's hyper-infectious chiptune soundtrack. While initial commercial sales were modest—hobbled in the West by famously grotesque box art of a middle-aged man in a yellow-and-blue jumpsuit—word of mouth among schoolyards swiftly turned the Blue Bomber into a cult phenomenon.",
@@ -1438,18 +1417,6 @@ window.ALL_DATA['1988-01'] = {
       "wiki": "Chiang Ching-kuo",
       "youtube": "Chiang Ching-kuo death 1988 news report Taiwan",
       "source": "https://en.wikipedia.org/wiki/Chiang_Ching-kuo",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1988-01-16-platoon-gallup-lead",
-      "date": "1988-01-16",
-      "topic": "games",
-      "text": "16 January saw Ocean Software's celebrated war film conversion *Platoon* claim the number one spot on the UK Gallup software charts across the **Commodore 64** and **ZX Spectrum**. Adapting Oliver Stone's Oscar-winning Vietnam movie, the game challenged home computer owners to lead a platoon of infantrymen through perilous jungle paths, claustrophobic tunnel mazes and tense trench firefights. Gamers happily endured gruelling tripwire booby-traps and sniper ambushes, making the title one of Manchester-based Ocean's greatest commercial triumphs.",
-      "wiki": "Platoon (video game)",
-      "youtube": "Platoon ZX Spectrum Ocean gameplay 1988",
-      "source": "https://en.wikipedia.org/wiki/Platoon_(video_game)",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -1489,6 +1456,18 @@ window.ALL_DATA['1988-01'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1988-01-30-platoon-gallup-lead",
+      "date": "1988-01-30",
+      "topic": "games",
+      "text": "30 January saw Ocean Software's celebrated war film conversion *Platoon* claim the number one spot on the UK Gallup software charts across the **Commodore 64** and **ZX Spectrum**. Adapting Oliver Stone's Oscar-winning Vietnam movie, the game challenged home computer owners to lead a platoon of infantrymen through perilous jungle paths, claustrophobic tunnel mazes and tense trench firefights. Gamers happily endured gruelling tripwire booby-traps and sniper ambushes, making the title one of Manchester-based Ocean's greatest commercial triumphs.",
+      "wiki": "Platoon (video game)",
+      "youtube": "Platoon ZX Spectrum Ocean gameplay 1988",
+      "source": "https://computerhits.org/archive/the%20guardian_1988-02-24_all%20formats/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     }
   ],
   "charts": [
@@ -1504,55 +1483,55 @@ window.ALL_DATA['1988-01'] = {
         },
         {
           "pos": 2,
-          "title": "I Think We're Alone Now",
-          "by": "Tiffany"
-        },
-        {
-          "pos": 3,
-          "title": "When Will I Be Famous?",
-          "by": "Bros"
-        },
-        {
-          "pos": 4,
           "title": "Sign Your Name",
           "by": "Terence Trent D'Arby"
         },
         {
-          "pos": 5,
+          "pos": 3,
+          "title": "I Think We're Alone Now",
+          "by": "Tiffany"
+        },
+        {
+          "pos": 4,
           "title": "House Arrest",
           "by": "Krush"
+        },
+        {
+          "pos": 5,
+          "title": "Stutter Rap (No Sleep til Bedtime)",
+          "by": "Morris Minor and the Majors"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 30 January, Gallup via The Guardian)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Platoon_(video_game)",
+      "source": "https://computerhits.org/archive/the%20guardian_1988-02-24_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "Platoon",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
           "title": "Out Run",
-          "by": "U.S. Gold"
+          "by": "US Gold"
         },
         {
           "pos": 3,
-          "title": "Match Day II",
-          "by": "Ocean Software"
+          "title": "The Way of the Exploding Fist",
+          "by": "Ricochet"
         },
         {
           "pos": 4,
-          "title": "Grand Prix Simulator",
+          "title": "BMX Simulator",
           "by": "Codemasters"
         },
         {
           "pos": 5,
-          "title": "Renegade",
-          "by": "Ocean / Imagine"
+          "title": "Soccer Boss",
+          "by": "Alternative"
         }
       ]
     },
@@ -1600,12 +1579,9 @@ window.ALL_DATA['1988-01'] = {
     ],
     "genre": "Multi-Genre Action / Movie Adaptation",
     "director": "Zach Townsend",
-    "reviewScore": "91% Sizzler",
-    "reviewQuote": "A stunning, atmospheric triumph that captures the claustrophobia and raw tension of Oliver Stone's cinematic masterpiece.",
-    "reviewSource": "Zzap!64 (Issue 34)",
     "headline": "Jungle Traps, Underground Tunnels, and Ocean's Hollywood Triumph",
     "gameplay": "Programmed by Zach Townsend and based on Oliver Stone's Oscar-winning Vietnam war film, *Platoon* translated cinematic drama into a multi-stage tour de force across four distinct gameplay styles: navigating deadly jungle mazes while dodging tripwires and camouflaged snipers, exploring pitch-black underground tunnel complexes in a revolutionary first-person pseudo-3D perspective, defending a night-time perimeter village, and fighting through a storm-lashed bunker complex to settle the score with the treacherous Sergeant Barnes.",
-    "reception": "Hitting UK high streets in January 1988, *Platoon* became an immediate critical and commercial juggernaut. *Zzap!64* stamped it with a 91% \"Sizzler\", praising its haunting musical score and intense atmospheric dread, while *Crash* awarded it 88% and *Computer & Video Games* praised its cinematic variety with 89%. It shot directly to the top of the UK sales charts across Spectrum, Commodore 64, and Amstrad formats.",
+    "reception": "Hitting UK high streets in January 1988, *Platoon* became an immediate critical and commercial juggernaut. It shot directly to the top of the UK sales charts across Spectrum, Commodore 64, and Amstrad formats.",
     "impact": "*Platoon* established Manchester-based Ocean Software as the undisputed global kings of the Hollywood movie tie-in, demonstrating that licensed games could deliver exceptional, multi-genre design rather than cheap cash-ins. It paved the way for Ocean's subsequent blockbuster adaptations including *RoboCop* and *Batman*.",
     "wiki": "Platoon (video game)",
     "youtube": "Platoon C64 game 1988",
@@ -1726,62 +1702,30 @@ window.ALL_DATA['1988-02'] = {
         },
         {
           "pos": 2,
-          "title": "I Think We're Alone Now",
-          "by": "Tiffany"
+          "title": "Beat Dis",
+          "by": "Bomb the Bass"
         },
         {
           "pos": 3,
+          "title": "Get Outta My Dreams, Get into My Car",
+          "by": "Billy Ocean"
+        },
+        {
+          "pos": 4,
           "title": "Tell It to My Heart",
           "by": "Taylor Dayne"
         },
         {
-          "pos": 4,
-          "title": "Get Outta My Dreams, Get Into My Car",
-          "by": "Billy Ocean"
-        },
-        {
           "pos": 5,
-          "title": "Beat Dis",
-          "by": "Bomb The Bass"
+          "title": "I Think We're Alone Now",
+          "by": "Tiffany"
         }
       ]
     },
     {
-      "section": "ZX Spectrum",
+      "section": "UK Computer Games Top 5 (week to about 13 February, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://computerhits.org/ (Gallup UK Chart, Sinclair User #71, February 1988)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Platoon",
-          "by": "Ocean"
-        },
-        {
-          "pos": 2,
-          "title": "Grand Prix Simulator",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 3,
-          "title": "Renegade",
-          "by": "Imagine"
-        },
-        {
-          "pos": 4,
-          "title": "Out Run",
-          "by": "US Gold"
-        },
-        {
-          "pos": 5,
-          "title": "Super Hang-On",
-          "by": "Electric Dreams"
-        }
-      ]
-    },
-    {
-      "section": "Commodore 64",
-      "kind": "games",
-      "source": "https://computerhits.org/ (Gallup UK Chart, February 1988)",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1988-03-03_all%20formats/",
       "entries": [
         {
           "pos": 1,
@@ -1795,17 +1739,17 @@ window.ALL_DATA['1988-02'] = {
         },
         {
           "pos": 3,
-          "title": "Combat School",
-          "by": "Ocean"
+          "title": "The Way of the Exploding Fist",
+          "by": "Ricochet"
         },
         {
           "pos": 4,
-          "title": "Henry's House",
-          "by": "Mastertronic"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 5,
-          "title": "180",
+          "title": "Kikstart 2",
           "by": "Mastertronic"
         }
       ]
@@ -1843,7 +1787,6 @@ window.ALL_DATA['1988-02'] = {
       ]
     }
   ],
-  "chartSource": "Official Charts Company / Gallup UK charts, February 1988",
   "gaming": {
     "title": "Dragon Quest III: The Seeds of Salvation",
     "developer": "Chunsoft",
@@ -1853,9 +1796,6 @@ window.ALL_DATA['1988-02'] = {
     ],
     "genre": "Turn-Based Role-Playing Game (JRPG)",
     "director": "Yuji Horii",
-    "reviewScore": "38/40",
-    "reviewQuote": "An epic masterpiece of mythic proportions that practically caused a nationwide standstill across Japan.",
-    "reviewSource": "Famitsu",
     "headline": "Akihabara Queues, Police Interventions, and a National Phenomenon",
     "gameplay": "Created by writer Yuji Horii with character designs by *Dragon Ball* manga artist Akira Toriyama and a symphonic score by Koichi Sugiyama, *Dragon Quest III* expanded the 8-bit RPG horizon. Casting players as the son of the legendary hero Ortega, it introduced party customization at Patty's Party Planning Place, a full **vocation class system** (Warrior, Mage, Priest, Martial Artist, Merchant, Gadabout, and Sage), day/night cycles where monster behavior shifted after sunset, and a shocking late-game twist that linked its map directly to the kingdom of Alefgard from the first game.",
     "reception": "The game's release on Wednesday, 10 February 1988 triggered unprecedented scenes across Japan. Over 300,000 school students, teenagers, and office workers skipped their obligations to join massive queues stretching blocks around major electronics stores in Akihabara. Japanese police arrested or cautioned over 300 youths for truancy, and widespread muggings for cartridges prompted Japanese authorities to formally ask Enix to only release subsequent franchise entries on weekends.",
@@ -1918,18 +1858,6 @@ window.ALL_DATA['1988-03'] = {
       "importance": 4
     },
     {
-      "id": "1988-03-25-target-renegade-software",
-      "date": "1988-03-25",
-      "topic": "games",
-      "text": "25 March saw Imagine Software's street-brawling sequel *Target: Renegade* make an explosive impact on UK retail sales, swiftly climbing into the upper reaches of the Gallup software charts across the **ZX Spectrum** and **Commodore 64**. Featuring gritty multi-level combat, weapon pick-ups like lead pipes, and a revolutionary two-player simultaneous cooperative mode, the title improved upon its predecessor in every mechanical respect. Micro gamers rejoiced at the ability to team up with a friend to kick leather-clad bikers and crooked cops off car park rooftops.",
-      "wiki": "Target: Renegade",
-      "youtube": "Target Renegade ZX Spectrum gameplay Imagine 1988",
-      "source": "https://en.wikipedia.org/wiki/Target:_Renegade",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1988-03-27-wrestlemania-iv-savage-champion",
       "date": "1988-03-27",
       "topic": "wrestling",
@@ -1960,57 +1888,57 @@ window.ALL_DATA['1988-03'] = {
         },
         {
           "pos": 3,
+          "title": "I Should Be So Lucky",
+          "by": "Kylie Minogue"
+        },
+        {
+          "pos": 4,
           "title": "Can I Play with Madness",
           "by": "Iron Maiden"
         },
         {
-          "pos": 4,
+          "pos": 5,
           "title": "Could've Been",
           "by": "Tiffany"
-        },
-        {
-          "pos": 5,
-          "title": "I Should Be So Lucky",
-          "by": "Kylie Minogue"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to 19 March, Gallup via Oracle teletext)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Target:_Renegade",
+      "source": "https://computerhits.org/archive/oracle_all_19880401/",
       "entries": [
         {
           "pos": 1,
-          "title": "Platoon",
-          "by": "Ocean Software"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 2,
-          "title": "Match Day II",
-          "by": "Ocean Software"
+          "title": "Predator",
+          "by": "Activision"
         },
         {
           "pos": 3,
-          "title": "Target: Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Steve Davis Snooker",
+          "by": "Blue Ribbon"
         },
         {
           "pos": 4,
-          "title": "Grand Prix Simulator",
-          "by": "Codemasters"
+          "title": "Kikstart 2",
+          "by": "Mastertronic"
         },
         {
           "pos": 5,
-          "title": "Out Run",
-          "by": "U.S. Gold"
+          "title": "The Way of the Exploding Fist",
+          "by": "Ricochet"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (4–6 March 1988)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 4–6 March 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880304&full=true ; Wikipedia has Fatal Attraction at No. 1 for the weekend ending 6 Mar",
+      "source": "25thframe.co.uk, weekend of 4–6 March 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880304&full=true ; Screen International's own chart had Fatal Attraction at No. 1; figures this early are approximate",
       "entries": [
         {
           "pos": 1,
@@ -2041,7 +1969,7 @@ window.ALL_DATA['1988-03'] = {
     }
   ],
   "gaming": {
-    "title": "Target; Renegade",
+    "title": "Target: Renegade",
     "developer": "Imagine Software",
     "publisher": "Ocean Software",
     "platforms": [
@@ -2051,16 +1979,13 @@ window.ALL_DATA['1988-03'] = {
     ],
     "genre": "Side-Scrolling Beat 'em Up",
     "director": "Mike Lamb",
-    "reviewScore": "95% Crash Smash",
-    "reviewQuote": "The best beat 'em up ever created on an 8-bit micro. Two-player simultaneous brawling perfection.",
-    "reviewSource": "Crash (Issue 51)",
     "headline": "Two-Player Street Justice and Follin Chip Mastery",
-    "gameplay": "Following the roaring success of Taito's *Renegade*, Ocean Software bypassed the official Japanese coin-op sequel to craft their own ground-up sequel, *Target; Renegade*. Programmed by Mike Lamb with graphics by Ronnie Fowles, the game introduced simultaneous **two-player cooperative brawling** on home micros. Players battled through Scumbagville's multi-tier crime syndicate—from multi-storey car parks and greasy alleyways to seedy pool halls—wielding clubs, executing devastating flying jump-kicks, and pounding downed thugs to confront mob boss Mr. Big.",
-    "reception": "Released in March 1988, *Target; Renegade* took the UK by storm. *Crash* stamped it with a blistering 95% \"Crash Smash\", *Sinclair User* awarded it 93%, and *Your Sinclair* gave it 9/10. Reviewers singled out Tim Follin's astonishing title music on the 128K Spectrum—which squeezed rich progressive rock arpeggios out of the AY-3-8912 sound chip—and hailed its crunchy, responsive fist-fights as vastly superior to the arcade games it drew inspiration from.",
-    "impact": "*Target; Renegade* spent months at #1 across UK software charts and remains widely celebrated as the definitive 8-bit European beat 'em up. It proved that British home computer programmers could out-design major Japanese arcade studios on a fraction of the hardware budget.",
-    "wiki": "Target; Renegade",
+    "gameplay": "Following the roaring success of Taito's *Renegade*, Ocean Software bypassed the official Japanese coin-op sequel to craft their own ground-up sequel, *Target: Renegade*. Programmed by Mike Lamb with graphics by Ronnie Fowles, the game introduced simultaneous **two-player cooperative brawling** on home micros. Players battled through Scumbagville's multi-tier crime syndicate—from multi-storey car parks and greasy alleyways to seedy pool halls—wielding clubs, executing devastating flying jump-kicks, and pounding downed thugs to confront mob boss Mr. Big.",
+    "reception": "Released in March 1988, *Target: Renegade* followed Ocean's hit *Renegade* onto home computers. Reviewers singled out Tim Follin's astonishing title music on the 128K Spectrum—which squeezed rich progressive rock arpeggios out of the AY-3-8912 sound chip—and hailed its crunchy, responsive fist-fights as vastly superior to the arcade games it drew inspiration from.",
+    "impact": "It remains one of the best-remembered 8-bit beat 'em ups made in Britain.",
+    "wiki": "Target: Renegade",
     "youtube": "Target Renegade ZX Spectrum 1988 gameplay",
-    "source": "https://en.wikipedia.org/wiki/Target;_Renegade"
+    "source": "https://en.wikipedia.org/wiki/Target:_Renegade"
   }
 };
 window.ALL_DATA['1988-04'] = {
@@ -2141,55 +2066,55 @@ window.ALL_DATA['1988-04'] = {
         },
         {
           "pos": 2,
-          "title": "Theme from S-Express",
-          "by": "S'Express"
+          "title": "Love Changes (Everything)",
+          "by": "Climie Fisher"
         },
         {
           "pos": 3,
-          "title": "One More Try",
-          "by": "George Michael"
+          "title": "Theme from S-Express",
+          "by": "S-Express"
         },
         {
           "pos": 4,
-          "title": "Don't Turn Around",
-          "by": "Aswad"
+          "title": "Everywhere",
+          "by": "Fleetwood Mac"
         },
         {
           "pos": 5,
-          "title": "Could've Been",
-          "by": "Tiffany"
+          "title": "Pink Cadillac",
+          "by": "Natalie Cole"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 16 April, Gallup via The Guardian)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Target:_Renegade",
+      "source": "https://computerhits.org/archive/the%20guardian_1988-04-27_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Target: Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 2,
-          "title": "Platoon",
-          "by": "Ocean Software"
+          "title": "Steve Davis Snooker",
+          "by": "Blue Ribbon"
         },
         {
           "pos": 3,
-          "title": "Match Day II",
-          "by": "Ocean Software"
+          "title": "BMX Simulator",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "Predator",
-          "by": "Activision"
+          "title": "The Way of the Exploding Fist",
+          "by": "Ricochet"
         },
         {
           "pos": 5,
-          "title": "Grand Prix Simulator",
-          "by": "Codemasters"
+          "title": "The Trap Door",
+          "by": "Alternative"
         }
       ]
     },
@@ -2238,12 +2163,9 @@ window.ALL_DATA['1988-04'] = {
     ],
     "genre": "Horizontal Shoot 'em Up",
     "director": "Kazuma Kujo",
-    "reviewScore": "94%",
-    "reviewQuote": "The pinnacle of arcade shoot 'em ups. The Force pod mechanic and grotesque Bydo bosses are unmatched.",
-    "reviewSource": "Computer & Video Games (Issue 78)",
     "headline": "Giger-Esque Nightmares and the Revolutionary Force Pod",
     "gameplay": "Piloting the sleek experimental **R-9 Arrowhead** starfighter deep into the heart of the mutant biomechanical Bydo Empire, *R-Type* redefined horizontal shoot 'em ups. The game broke away from bullet-hell chaos by introducing surgical, puzzle-like memorization and two revolutionary mechanics: the **Wave Cannon** (holding fire to charge up a searing beam) and the **Force Pod**—an invulnerable glowing sphere that could be docked to the nose or tail of the ship, or launched independently into boss weak points to lay down protective crossfire.",
-    "reception": "Throughout April 1988, *R-Type* was the premier arcade attraction in arcades worldwide, before stunning conversions arrived on Sega's Master System and home computers. Critics gasped at its HR Giger-inspired organic aesthetics—most famously the terrifying giant stage 1 boss Dobkeratops, an alien fetus coiling inside a monstrous chest cavity. *Computer & Video Games* awarded it 94%, praising its tactical depth and immaculate level architecture.",
+    "reception": "Throughout April 1988, *R-Type* was the premier arcade attraction in arcades worldwide, before stunning conversions arrived on Sega's Master System and home computers. Critics gasped at its HR Giger-inspired organic aesthetics—most famously the terrifying giant stage 1 boss Dobkeratops, an alien fetus coiling inside a monstrous chest cavity.",
     "impact": "*R-Type* is universally recognized as one of the most influential shoot 'em ups ever produced. Its tactical Force pod, charged weaponry, and biological-industrial horror art style influenced decades of horizontal shooters, directly shaping titles like *Gradius*, *Einhander*, and *Ikaruga*.",
     "wiki": "R-Type",
     "youtube": "R-Type original arcade 1988 gameplay",
@@ -2291,10 +2213,10 @@ window.ALL_DATA['1988-05'] = {
       "importance": 4
     },
     {
-      "id": "1988-05-27-section-28-passed",
-      "date": "1988-05-27",
+      "id": "1988-05-24-section-28-passed",
+      "date": "1988-05-24",
       "topic": "politics",
-      "text": "27 May saw the British Parliament enact the controversial **Section 28** of the Local Government Act 1988, barring local authorities from \"intentionally promoting homosexuality\" or teaching the \"acceptability of homosexuality as a pretended family relationship\" in state schools. Championed by Conservative MPs and staunchly backed by Prime Minister Margaret Thatcher, the legislation provoked massive civil rights demonstrations and prompted direct action protests, including lesbian activists abseiling into the House of Lords chamber during debates.",
+      "text": "24 May saw the British Parliament enact the controversial **Section 28** of the Local Government Act 1988, barring local authorities from \"intentionally promoting homosexuality\" or teaching the \"acceptability of homosexuality as a pretended family relationship\" in state schools. Championed by Conservative MPs and staunchly backed by Prime Minister Margaret Thatcher, the legislation provoked massive civil rights demonstrations and prompted direct action protests, including lesbian activists abseiling into the House of Lords chamber during debates.",
       "wiki": "Section 28",
       "youtube": "Section 28 protests London 1988 news report",
       "source": "https://en.wikipedia.org/wiki/Section_28",
@@ -2323,60 +2245,60 @@ window.ALL_DATA['1988-05'] = {
       "entries": [
         {
           "pos": 1,
-          "title": "With a Little Help from My Friends",
-          "by": "Wet Wet Wet"
+          "title": "With a Little Help from My Friends / She's Leaving Home",
+          "by": "Wet Wet Wet / Billy Bragg with Cara Tivey"
         },
         {
           "pos": 2,
-          "title": "Blue Monday 1988",
-          "by": "New Order"
-        },
-        {
-          "pos": 3,
-          "title": "Theme from S-Express",
-          "by": "S'Express"
-        },
-        {
-          "pos": 4,
           "title": "Perfect",
           "by": "Fairground Attraction"
         },
         {
+          "pos": 3,
+          "title": "Anfield Rap (Red Machine in Full Effect)",
+          "by": "Liverpool FC"
+        },
+        {
+          "pos": 4,
+          "title": "Got to Be Certain",
+          "by": "Kylie Minogue"
+        },
+        {
           "pos": 5,
-          "title": "One More Try",
-          "by": "George Michael"
+          "title": "Blue Monday 1988",
+          "by": "New Order"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 14 May, Gallup via The Guardian)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Target:_Renegade",
+      "source": "https://computerhits.org/archive/the%20guardian_1988-05-25_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Target: Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Steve Davis Snooker",
+          "by": "Blue Ribbon"
         },
         {
           "pos": 2,
-          "title": "Predator",
-          "by": "Activision"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 3,
-          "title": "Match Day II",
-          "by": "Ocean Software"
+          "title": "BMX Simulator",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "IK+",
-          "by": "System 3"
+          "title": "The Way of the Exploding Fist",
+          "by": "Ricochet"
         },
         {
           "pos": 5,
-          "title": "Platoon",
-          "by": "Ocean Software"
+          "title": "Grand Prix Simulator",
+          "by": "Codemasters"
         }
       ]
     },
@@ -2424,12 +2346,9 @@ window.ALL_DATA['1988-05'] = {
     ],
     "genre": "Futuristic Cyberpunk Sports",
     "director": "Mike Montgomery / Steve Kelly / Eric Matthews",
-    "reviewScore": "90%",
-    "reviewQuote": "Fast, brutal, metallic, and utterly addictive. The Bitmap Brothers have made video game violence stylish.",
-    "reviewSource": "The Games Machine (Issue 7)",
     "headline": "Chrome, Steel Balls, and Cyberpunk Mayhem",
     "gameplay": "Developed by a swaggering new collective of East London coders known as The Bitmap Brothers, *Speedball* imagined a dystopian 21st-century bloodsport combining elements of five-a-side football, ice hockey, and roller derby. Teams clashed in enclosed, polished metallic arenas without referees or fouls. Players bounced heavy steel balls off side bumpers, slide-tackled rivals into unconsciousness, collected illicit stadium coins, and visited the locker room to bribe referees or pump their squad full of performance-enhancing stimulants.",
-    "reception": "Hitting 16-bit computers in May 1988, *Speedball* became an instant cult phenomenon. Critics lauded its razor-fast gameplay, distinctive metallic sound effects, and cool cyberpunk aesthetic. It swept European gaming awards, winning the prestigious **Golden Joystick Award for 16-Bit Game of the Year 1988**, and established The Bitmap Brothers as the gaming equivalent of rock stars.",
+    "reception": "Hitting 16-bit computers in May 1988, *Speedball* became an instant cult phenomenon. Critics lauded its razor-fast gameplay, distinctive metallic sound effects, and cool cyberpunk aesthetic.",
     "impact": "*Speedball* put The Bitmap Brothers on the map, inaugurating a golden era of British 16-bit game design characterized by metallic pixel art, attitude, and cutting-edge synth soundtracks. It spawned the legendary 1990 sequel *Speedball 2: Brutal Deluxe* and proved that futuristic sports could stand shoulder-to-shoulder with conventional arcade genres.",
     "wiki": "Speedball (video game)",
     "youtube": "Speedball Atari ST 1988 gameplay",
@@ -2487,18 +2406,6 @@ window.ALL_DATA['1988-06'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
-    },
-    {
-      "id": "1988-06-29-rambo-three-release",
-      "date": "1988-06-29",
-      "topic": "film",
-      "text": "29 June saw Sylvester Stallone return to cinema screens as troubled Vietnam veteran John Rambo in *Rambo III*, arriving in UK multiplexes as the most expensive motion picture ever produced up to that time. Armed with an explosive bow and arrow alongside an iconic survival knife, Rambo trekked deep into the Afghan mountains to rescue his captured mentor Colonel Trautman from a sadistic Soviet military commander. The film set a Guinness World Record for on-screen violence with over 100 on-screen casualties, delivering an unadulterated spectacle of late Cold War firepower.",
-      "wiki": "Rambo III",
-      "youtube": "Rambo III theatrical trailer 1988 Sylvester Stallone",
-      "source": "https://en.wikipedia.org/wiki/Rambo_III",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
@@ -2514,55 +2421,55 @@ window.ALL_DATA['1988-06'] = {
         },
         {
           "pos": 2,
-          "title": "Got to Be Certain",
-          "by": "Kylie Minogue"
-        },
-        {
-          "pos": 3,
           "title": "Doctorin' the Tardis",
           "by": "The Timelords"
         },
         {
+          "pos": 3,
+          "title": "Boys (Summertime Love)",
+          "by": "Sabrina"
+        },
+        {
           "pos": 4,
-          "title": "Theme from S-Express",
-          "by": "S'Express"
+          "title": "The Twist (Yo, Twist)",
+          "by": "The Fat Boys with Chubby Checker"
         },
         {
           "pos": 5,
-          "title": "Boys (Summertime Love)",
-          "by": "Sabrina"
+          "title": "Wild World",
+          "by": "Maxi Priest"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 11 June, Gallup via The Guardian)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Target:_Renegade",
+      "source": "https://computerhits.org/archive/the%20guardian_1988-06-22_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Target: Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 2,
-          "title": "IK+",
-          "by": "System 3"
+          "title": "The Way of the Exploding Fist",
+          "by": "Ricochet"
         },
         {
           "pos": 3,
-          "title": "Predator",
-          "by": "Activision"
+          "title": "Yogi Bear",
+          "by": "Alternative"
         },
         {
           "pos": 4,
-          "title": "Match Day II",
-          "by": "Ocean Software"
+          "title": "Steve Davis Snooker",
+          "by": "Blue Ribbon"
         },
         {
           "pos": 5,
-          "title": "Gothic",
-          "by": "Virgin Games"
+          "title": "Grand Prix Simulator",
+          "by": "Codemasters"
         }
       ]
     },
@@ -2610,9 +2517,6 @@ window.ALL_DATA['1988-06'] = {
     ],
     "genre": "Combat Flight Simulator",
     "director": "Sid Meier / Andy Hollis",
-    "reviewScore": "94%",
-    "reviewQuote": "A technical masterpiece of geopolitics and aviation. Sneaking past Soviet radar networks is sheer, sweating tension.",
-    "reviewSource": "Computer Gaming World",
     "headline": "Cold War Intrigue Months Ahead of the Pentagon",
     "gameplay": "Co-designed by legendary programmer Sid Meier and flight sim engineer Andy Hollis, *F-19 Stealth Fighter* tackled one of the military's most guarded secrets: radar-deflecting stealth aviation. Working entirely from speculative aviation rumors—months before the Pentagon officially acknowledged the real F-117 Nighthawk in late 1988—the simulator plunged pilots into tense Cold War missions across the Persian Gulf, North Cape, Central Europe, and Libya. The core gameplay relied on tracking the aircraft's **radar cross-section**, flying under enemy radar cones, managing electronic countermeasures, and completing covert strikes without igniting World War III.",
     "reception": "Released for PC MS-DOS in June 1988, *F-19* was hailed by military aviation enthusiasts and gaming journalists as a monumental leap forward for PC gaming. Reviewers lauded its sophisticated 3D vector landscape rendering, deep procedural mission debriefings, and authentic geopolitical depth. *Computer Gaming World* named it the Simulation of the Year.",
@@ -2651,6 +2555,18 @@ window.ALL_DATA['1988-07'] = {
       "importance": 5
     },
     {
+      "id": "1988-07-10-great-american-bash-flair-luger",
+      "date": "1988-07-10",
+      "topic": "wrestling",
+      "text": "10 July saw Jim Crockett Promotions stage **The Great American Bash 1988** before 14,000 raucous fans at the Baltimore Arena in Maryland, headlined by **Ric Flair** defending his NWA World Heavyweight Championship against Lex Luger. In a fiercely dramatic encounter, Luger appeared on the verge of claiming the gold as he hoisted the champion into his trademark \"Torture Rack\" submission. Suddenly, ringside officials intervened on behalf of the Maryland State Athletic Commission to award Flair a controversial stoppage victory due to a deep laceration on Luger's forehead, inciting near-riots among frustrated fans.",
+      "wiki": "The Great American Bash (1988)",
+      "youtube": "Ric Flair vs Lex Luger Great American Bash 1988",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1988)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1988-07-15-die-hard-premiere",
       "date": "1988-07-15",
       "topic": "film",
@@ -2673,18 +2589,6 @@ window.ALL_DATA['1988-07'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1988-07-31-great-american-bash-flair-luger",
-      "date": "1988-07-31",
-      "topic": "wrestling",
-      "text": "31 July saw Jim Crockett Promotions stage **The Great American Bash 1988** before 13,000 raucous fans at the Baltimore Arena in Maryland, headlined by **Ric Flair** defending his NWA World Heavyweight Championship against Lex Luger. In a fiercely dramatic encounter, Luger appeared on the verge of claiming the gold as he hoisted the champion into his trademark \"Torture Rack\" submission. Suddenly, ringside officials intervened on behalf of the Maryland State Athletic Commission to award Flair a controversial stoppage victory due to a deep laceration on Luger's forehead, inciting near-riots among frustrated fans.",
-      "wiki": "The Great American Bash (1988)",
-      "youtube": "Ric Flair vs Lex Luger Great American Bash 1988",
-      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1988)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
@@ -2700,55 +2604,55 @@ window.ALL_DATA['1988-07'] = {
         },
         {
           "pos": 2,
-          "title": "I Owe You Nothing",
-          "by": "Bros"
-        },
-        {
-          "pos": 3,
-          "title": "Push It",
+          "title": "Push It / Tramp",
           "by": "Salt-N-Pepa"
         },
         {
+          "pos": 3,
+          "title": "I Don't Want to Talk About It",
+          "by": "Everything but the Girl"
+        },
+        {
           "pos": 4,
-          "title": "Fast Car",
-          "by": "Tracy Chapman"
+          "title": "Dirty Diana",
+          "by": "Michael Jackson"
         },
         {
           "pos": 5,
-          "title": "The Twist",
-          "by": "Fat Boys with Chubby Checker"
+          "title": "I Want Your Love",
+          "by": "Transvision Vamp"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 16 July, Gallup via The Guardian)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Target:_Renegade",
+      "source": "https://computerhits.org/archive/the%20guardian_1988-07-27_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Target: Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Football Manager 2",
+          "by": "Addictive"
         },
         {
           "pos": 2,
-          "title": "IK+",
-          "by": "System 3"
+          "title": "Yogi Bear",
+          "by": "Alternative"
         },
         {
           "pos": 3,
-          "title": "Platoon",
-          "by": "Ocean Software"
+          "title": "European 5-a-Side",
+          "by": "Silverbird"
         },
         {
           "pos": 4,
-          "title": "The Empire Strikes Back",
-          "by": "Domark"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 5,
-          "title": "Match Day II",
-          "by": "Ocean Software"
+          "title": "ACE: The Ultimate Combat Jet Simulator",
+          "by": "Cascade"
         }
       ]
     },
@@ -2797,12 +2701,9 @@ window.ALL_DATA['1988-07'] = {
     ],
     "genre": "Platformer",
     "director": "Kazutomo Ishida",
-    "reviewScore": "92%",
-    "reviewQuote": "Unbelievably charming, fiendishly difficult, and packed with hidden secret warps. An arcade masterpiece.",
-    "reviewSource": "Crash (Issue 68)",
     "headline": "A Sneaker-Wearing Kiwi and the Great Maze Escape",
     "gameplay": "Starring **Tiki the Kiwi**—a bright yellow flightless bird sporting red sneakers—*The NewZealand Story* sent players on a daring rescue mission across Auckland and the North Island to liberate his kiwi brethren from a villainous blue leopard seal. Beyond running and firing arrows, Tiki could hijack balloons, floating rubber ducks, mechanical blimps, and alien UFOs to navigate sprawling, multi-tiered maze levels, discovering hidden spatial warps and battling gigantic robotic whales from within their digestive tracts.",
-    "reception": "Landing in arcades in July 1988 before making its celebrated journey to home computers via Ocean Software, the game was adored by critics and coin-op regulars alike. Its deceptively cute cartoon visuals masked an uncompromising, razor-sharp difficulty curve that demanded pinpoint accuracy. *Zzap!64* awarded the home conversion a 91% Sizzler, while *Crash* gave it 92%, calling it one of the most imaginative platformers of the decade.",
+    "reception": "Landing in arcades in July 1988 before making its celebrated journey to home computers via Ocean Software, the game was adored by critics and coin-op regulars alike. Its deceptively cute cartoon visuals masked an uncompromising, razor-sharp difficulty curve that demanded pinpoint accuracy.",
     "impact": "*The NewZealand Story* became one of Taito's signature arcade triumphs alongside *Bubble Bobble* and *Rainbow Islands*, proving that colourful, character-driven platform adventures could dominate arcade floors. It remains a beloved staple of the golden age of coin-ops and home micro conversions.",
     "wiki": "The NewZealand Story",
     "youtube": "The NewZealand Story arcade 1988 gameplay",
@@ -2862,6 +2763,18 @@ window.ALL_DATA['1988-08'] = {
       "importance": 5
     },
     {
+      "id": "1988-08-26-rambo-three-release",
+      "date": "1988-08-26",
+      "topic": "film",
+      "text": "26 August saw Sylvester Stallone return to cinema screens as troubled Vietnam veteran John Rambo in *Rambo III*, arriving in UK multiplexes as the most expensive motion picture ever produced up to that time. Armed with an explosive bow and arrow alongside an iconic survival knife, Rambo trekked deep into the Afghan mountains to rescue his captured mentor Colonel Trautman from a sadistic Soviet military commander. The film set a Guinness World Record for on-screen violence with over 100 on-screen casualties, delivering an unadulterated spectacle of late Cold War firepower.",
+      "wiki": "Rambo III",
+      "youtube": "Rambo III theatrical trailer 1988 Sylvester Stallone",
+      "source": "https://www.25thframe.co.uk/box-office/box-office.php?chart=19880902&full=true",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1988-08-29-summerslam-inaugural",
       "date": "1988-08-29",
       "topic": "wrestling",
@@ -2887,55 +2800,55 @@ window.ALL_DATA['1988-08'] = {
         },
         {
           "pos": 2,
-          "title": "Superfly Guy",
-          "by": "S'Express"
-        },
-        {
-          "pos": 3,
-          "title": "The Locomotion",
+          "title": "The Loco-Motion",
           "by": "Kylie Minogue"
         },
         {
+          "pos": 3,
+          "title": "The Harder I Try",
+          "by": "Brother Beyond"
+        },
+        {
           "pos": 4,
-          "title": "Push It",
-          "by": "Salt-N-Pepa"
+          "title": "Hands to Heaven",
+          "by": "Breathe"
         },
         {
           "pos": 5,
-          "title": "Monkey",
-          "by": "George Michael"
+          "title": "I Need You",
+          "by": "B.V.S.M.P."
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to 13 August, Gallup via Computer Gamesweek)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Target:_Renegade",
+      "source": "https://computerhits.org/archive/computer%20gamesweek_1988-08-31_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Target: Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Football Manager 2",
+          "by": "Addictive"
         },
         {
           "pos": 2,
-          "title": "Daley Thompson's Olympic Challenge",
-          "by": "Ocean Software"
+          "title": "ACE: The Ultimate Combat Jet Simulator",
+          "by": "Cascade"
         },
         {
           "pos": 3,
-          "title": "Bionic Commando",
-          "by": "Capcom / Go!"
+          "title": "Airwolf",
+          "by": "Encore"
         },
         {
           "pos": 4,
-          "title": "IK+",
-          "by": "System 3"
+          "title": "Frank Bruno's Boxing",
+          "by": "Encore"
         },
         {
           "pos": 5,
-          "title": "Platoon",
-          "by": "Ocean Software"
+          "title": "Steve Davis Snooker",
+          "by": "Blue Ribbon"
         }
       ]
     },
@@ -2982,9 +2895,6 @@ window.ALL_DATA['1988-08'] = {
     ],
     "genre": "Beat 'em Up / Action",
     "director": "Makoto Uchida",
-    "reviewScore": "86%",
-    "reviewQuote": "Terrifying transformations, thunderous digitized speech, and mythic carnage. A showcase of Sega's coin-op power.",
-    "reviewSource": "Computer & Video Games (Issue 84)",
     "headline": "Rise from Your Grave: Lycanthropy in Ancient Greece",
     "gameplay": "Created by Makoto Uchida on Sega's formidable System 16 arcade board, *Altered Beast* opened with Zeus's booming, scratchy digitized declaration: **\"Rise from your grave!\"** Resurrected to rescue the goddess Athena from the demonic underworld lord Neff, players fought through waves of rotting zombies and flesh-eating demons. By defeating two-headed wolves and grabbing glowing Spirit Balls, the centurion warrior's muscles tore through his armor in a dramatic transformation sequence, morphing into a **Werewolf, Were-tiger, Were-bear, or Golden Werewolf** with screen-shredding energy charges.",
     "reception": "Debuting in arcades in August 1988, *Altered Beast* drew immense crowds with its digitized voice acting, gigantic character sprites, and visceral body-horror power-ups. Critics praised its audio-visual spectacle, and it quickly established itself as one of the definitive summer arcade attractions in British seaside resorts and American shopping malls.",
@@ -3027,9 +2937,9 @@ window.ALL_DATA['1988-09'] = {
       "date": "1988-09-24",
       "topic": "sport",
       "text": "24 September saw Canadian sprinter **Ben Johnson** stun the world by winning the Olympic 100 metres final in Seoul in an astonishing world record time of 9.79 seconds, obliterating fierce rival Carl Lewis. Just three days later on 27 September, Olympic officials dropped an earthquake upon international athletics by announcing that Johnson had tested positive for the anabolic steroid stanozolol. Disqualified in disgrace and stripped of both his Olympic gold medal and world record, Johnson flew home in ignominy as the games suffered the darkest doping scandal in sports history.",
-      "wiki": "100 metres at the 1988 Summer Olympics",
+      "wiki": "Athletics at the 1988 Summer Olympics – Men's 100 metres",
       "youtube": "Ben Johnson 1988 Seoul 100m final and doping scandal news report",
-      "source": "https://en.wikipedia.org/wiki/100_metres_at_the_1988_Summer_Olympics",
+      "source": "https://en.wikipedia.org/wiki/Athletics_at_the_1988_Summer_Olympics_–_Men's_100_metres",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -3045,18 +2955,6 @@ window.ALL_DATA['1988-09'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
-    },
-    {
-      "id": "1988-09-30-daley-thompson-game",
-      "date": "1988-09-30",
-      "topic": "games",
-      "text": "30 September saw Ocean Software's decathlon title *Daley Thompson's Olympic Challenge* climb into the top tiers of the UK Gallup software charts, riding the wave of excitement surrounding the Seoul Games. Published for the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**, the multi-event sports title had players vigorously waggling joysticks to exhaustion in pursuit of gold medals in the 100m, long jump, shot put and pole vault. British micro owners happily wrecked cheap microswitch joysticks in their bedrooms to emulate their favourite Olympic decathlete.",
-      "wiki": "Daley Thompson's Olympic Challenge",
-      "youtube": "Daley Thompsons Olympic Challenge ZX Spectrum gameplay Ocean 1988",
-      "source": "https://en.wikipedia.org/wiki/Daley_Thompson%27s_Olympic_Challenge",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
@@ -3077,50 +2975,50 @@ window.ALL_DATA['1988-09'] = {
         },
         {
           "pos": 3,
-          "title": "The Only Way Is Up",
-          "by": "Yazz and the Plastic Population"
+          "title": "Teardrops",
+          "by": "Womack & Womack"
         },
         {
           "pos": 4,
-          "title": "One Moment in Time",
-          "by": "Whitney Houston"
+          "title": "Lovely Day (Sunshine Mix)",
+          "by": "Bill Withers"
         },
         {
           "pos": 5,
-          "title": "Teardrops",
-          "by": "Womack & Womack"
+          "title": "Nothing Can Divide Us",
+          "by": "Jason Donovan"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to 10 September, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Daley_Thompson%27s_Olympic_Challenge",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1988-10-15_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Daley Thompson's Olympic Challenge",
-          "by": "Ocean Software"
+          "title": "Bomb Jack",
+          "by": "Encore"
         },
         {
           "pos": 2,
-          "title": "Target: Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Football Manager 2",
+          "by": "Addictive"
         },
         {
           "pos": 3,
-          "title": "Bionic Commando",
-          "by": "Capcom / Go!"
+          "title": "Battle Ships",
+          "by": "Encore"
         },
         {
           "pos": 4,
-          "title": "Track & Field",
-          "by": "Ocean Software"
+          "title": "Gauntlet",
+          "by": "Kixx"
         },
         {
           "pos": 5,
-          "title": "Double Dragon",
-          "by": "Melbourne House / Virgin"
+          "title": "Airwolf",
+          "by": "Encore"
         }
       ]
     },
@@ -3167,9 +3065,6 @@ window.ALL_DATA['1988-09'] = {
     ],
     "genre": "Cyberpunk Graphic Adventure / Visual Novel",
     "director": "Hideo Kojima",
-    "reviewScore": "92%",
-    "reviewQuote": "A dark, mature interactive neo-noir detective thriller that elevates game storytelling into high cinematic art.",
-    "reviewSource": "MSX Magazine / Famitsu",
     "headline": "Neo-Kobe Cyberpunk and Kojima's Cinematic Ambition",
     "gameplay": "Conceived and scripted by Hideo Kojima, *Snatcher* took heavy inspiration from Ridley Scott's *Blade Runner* and James Cameron's *The Terminator*. Set in the neon-soaked, post-apocalyptic metropolis of **Neo Kobe City**, the game cast players as Gillian Seed, an amnesiac detective assigned to the anti-cyberoid taskforce JUNKER. Accompanied by his robotic support navigator Metal Gear Mk. II, Gillian investigated a string of gruesome murders committed by \"Snatchers\"—synthetic androids that killed VIP citizens and stole their skins to infiltrate human society.",
     "reception": "Released in Japan across the PC-8801 and MSX2 formats in September 1988, *Snatcher* stunned critics with its unprecedented literary depth, moody chiptune jazz soundtrack, and sharp comedic banter. Kojima combined first-person graphic adventure deduction with fast-paced shooting gallery gunfights, creating a narrative pace far superior to conventional Japanese text adventures of the period.",
@@ -3188,12 +3083,36 @@ window.ALL_DATA['1988-10'] = {
       "date": "1988-10-05",
       "topic": "politics",
       "text": "5 October saw Chilean democracy prevail in a historic national plebiscite as 56% of voters voted **\"NO\"**, rejecting an eight-year extension to military dictator General **Augusto Pinochet's** brutal fifteen-year rule. Driven by a brilliantly optimistic television campaign orchestrated by the opposition coalition that used rainbow iconography and joyful musical jingles, voters overcame widespread fear to turn out in record numbers. Pinochet's unexpected electoral defeat cleared the path for democratic presidential elections, peacefully ending one of South America's most repressive military regimes.",
-      "wiki": "1988 Chilean presidential plebiscite",
+      "wiki": "1988 Chilean national plebiscite",
       "youtube": "Chile NO campaign plebiscite victory 1988 news report",
-      "source": "https://en.wikipedia.org/wiki/1988_Chilean_presidential_plebiscite",
+      "source": "https://en.wikipedia.org/wiki/1988_Chilean_national_plebiscite",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1988-10-08-operation-wolf-release",
+      "date": "1988-10-08",
+      "topic": "games",
+      "text": "8 October saw Ocean Software release its conversion of Taito's arcade rail-shooter *Operation Wolf* across the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**, swiftly triggering massive retail demand. Tasked with infiltrating enemy jungle bases, rescuing POW hostages and boarding a getaway transport aircraft, players sprayed virtual machine-gun fire and launched rockets into waves of enemy soldiers, gunboats and attack helicopters. Ocean's port captured the arcade cabinet's adrenaline-fuelled intensity brilliantly, setting sales records across British high streets.",
+      "wiki": "Operation Wolf",
+      "youtube": "Operation Wolf ZX Spectrum Ocean gameplay 1988",
+      "source": "https://en.wikipedia.org/wiki/Operation_Wolf",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1988-10-08-daley-thompson-game",
+      "date": "1988-10-08",
+      "topic": "games",
+      "text": "8 October saw Ocean Software's decathlon title *Daley Thompson's Olympic Challenge* reach No. 1 on the UK Gallup software charts, riding the wave of excitement surrounding the Seoul Games. Published for the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**, the multi-event sports title had players vigorously waggling joysticks to exhaustion in pursuit of gold medals in the 100m, long jump, shot put and pole vault. British micro owners happily wrecked cheap microswitch joysticks in their bedrooms to emulate their favourite Olympic decathlete.",
+      "wiki": "Daley Thompson's Olympic Challenge",
+      "youtube": "Daley Thompsons Olympic Challenge ZX Spectrum gameplay Ocean 1988",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1988-11-15_all%20formats/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1988-10-19-broadcast-ban-sinn-fein",
@@ -3215,18 +3134,6 @@ window.ALL_DATA['1988-10'] = {
       "wiki": "Orinoco Flow",
       "youtube": "Enya Orinoco Flow official music video 1988",
       "source": "https://www.officialcharts.com/charts/singles-chart/19881023/7501/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1988-10-28-operation-wolf-release",
-      "date": "1988-10-28",
-      "topic": "games",
-      "text": "28 October saw Ocean Software release its conversion of Taito's arcade rail-shooter *Operation Wolf* across the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**, swiftly triggering massive retail demand. Tasked with infiltrating enemy jungle bases, rescuing POW hostages and boarding a getaway transport aircraft, players sprayed virtual machine-gun fire and launched rockets into waves of enemy soldiers, gunboats and attack helicopters. Ocean's port captured the arcade cabinet's adrenaline-fuelled intensity brilliantly, setting sales records across British high streets.",
-      "wiki": "Operation Wolf",
-      "youtube": "Operation Wolf ZX Spectrum Ocean gameplay 1988",
-      "source": "https://en.wikipedia.org/wiki/Operation_Wolf",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -3257,55 +3164,55 @@ window.ALL_DATA['1988-10'] = {
         },
         {
           "pos": 2,
-          "title": "Wee Rule",
-          "by": "The Wee Papa Girl Rappers"
+          "title": "Je Ne Sais Pas Pourquoi",
+          "by": "Kylie Minogue"
         },
         {
           "pos": 3,
-          "title": "A Groovy Kind of Love",
-          "by": "Phil Collins"
-        },
-        {
-          "pos": 4,
           "title": "One Moment in Time",
           "by": "Whitney Houston"
         },
         {
+          "pos": 4,
+          "title": "We Call It Acieed",
+          "by": "D Mob featuring Gary Haisman"
+        },
+        {
           "pos": 5,
-          "title": "Teardrops",
-          "by": "Womack & Womack"
+          "title": "A Little Respect",
+          "by": "Erasure"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to 8 October, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Operation_Wolf",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1988-11-15_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "Daley Thompson's Olympic Challenge",
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "Daley Thompson's Olympic Challenge",
-          "by": "Ocean Software"
+          "title": "Joe Blade II",
+          "by": "Players"
         },
         {
           "pos": 3,
-          "title": "Double Dragon",
-          "by": "Melbourne House"
+          "title": "Bomb Jack",
+          "by": "Encore"
         },
         {
           "pos": 4,
-          "title": "Out Run",
-          "by": "U.S. Gold"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 5,
-          "title": "Speedball",
-          "by": "Image Works"
+          "title": "Kikstart 2",
+          "by": "Mastertronic"
         }
       ]
     },
@@ -3351,9 +3258,6 @@ window.ALL_DATA['1988-10'] = {
     ],
     "genre": "Platformer",
     "director": "Shigeru Miyamoto / Takashi Tezuka",
-    "reviewScore": "98%",
-    "reviewQuote": "A triumphant, overflowing masterpiece of joy, variety, and boundless imagination. The ultimate video game.",
-    "reviewSource": "Famitsu / Electronic Gaming Monthly",
     "headline": "Raccoon Tails, Airships, and Platforming Perfection",
     "gameplay": "Directed by Shigeru Miyamoto and Takashi Tezuka with music by Koji Kondo, *Super Mario Bros. 3* shattered all expectations of what 8-bit hardware could achieve. The game introduced an innovative overhead **World Map** (from the giant hazards of Giant Land to the floating sky castles of Sky Land), airship levels commanded by Bowser's Koopalings, and an unforgettable arsenal of whimsical suits: the Super Leaf transforming Mario into **Raccoon Mario** (flying by building momentum), the Frog Suit for underwater mastery, the Tanooki Suit, Hammer Bros Suit, and Goomba's Shoe.",
     "reception": "Launching in Japan on 23 October 1988, the cartridge triggered immediate retail frenzy. Japanese electronics stores sold out within hours, with delivery trucks under security escort. Critics were unanimous in their praise, declaring it not merely the best Mario game, but the finest platform game ever constructed, praising its secrets, pitch-perfect controls, and astonishing thematic variety.",
@@ -3441,55 +3345,55 @@ window.ALL_DATA['1988-11'] = {
         },
         {
           "pos": 2,
-          "title": "Especially for You",
-          "by": "Kylie Minogue and Jason Donovan"
+          "title": "Need You Tonight",
+          "by": "INXS"
         },
         {
           "pos": 3,
-          "title": "Stand Up for Your Love Rights",
-          "by": "Yazz"
+          "title": "Missing You",
+          "by": "Chris de Burgh"
         },
         {
           "pos": 4,
-          "title": "Orinoco Flow",
-          "by": "Enya"
+          "title": "Twist and Shout",
+          "by": "Salt-N-Pepa"
         },
         {
           "pos": 5,
-          "title": "Je Ne Sais Pas Pourquoi",
-          "by": "Kylie Minogue"
+          "title": "Stand Up for Your Love Rights",
+          "by": "Yazz"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to 5 November, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Operation_Wolf",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1988-12-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "Last Ninja 2",
+          "by": "System 3 / Activision"
         },
         {
           "pos": 2,
-          "title": "Double Dragon",
-          "by": "Melbourne House"
+          "title": "Joe Blade II",
+          "by": "Players"
         },
         {
           "pos": 3,
-          "title": "Last Ninja 2",
-          "by": "System 3"
+          "title": "Bomb Jack",
+          "by": "Encore"
         },
         {
           "pos": 4,
-          "title": "R-Type",
-          "by": "Electric Dreams"
+          "title": "Footballer of the Year",
+          "by": "Kixx"
         },
         {
           "pos": 5,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Commando",
+          "by": "Encore"
         }
       ]
     },
@@ -3538,12 +3442,9 @@ window.ALL_DATA['1988-11'] = {
     ],
     "genre": "Top-Down Sports / Football",
     "director": "Jon Hare / Chris Yates",
-    "reviewScore": "90% Gold Medal",
-    "reviewQuote": "The most playable football game ever programmed. Fast, frantic, and that banana kick swerve is genius.",
-    "reviewSource": "Zzap!64 (Issue 44)",
     "headline": "The Birth of the Banana Kick and Sensible Footy",
     "gameplay": "Developed by Jon Hare and Chris Yates at Sensible Software, *MicroProse Soccer* liberated video game football from sluggish side-on simulations by adopting an overhead, dynamic vertical scrolling pitch filled with tiny, lightning-fast player sprites. Crucially, the game pioneered **after-touch ball swerve**—the legendary \"banana kick\" where a quick flick of the joystick curled the ball around diving goalkeepers. It also included an atmospheric six-a-side indoor arena mode with bouncy wooden sideboards, eliminating throw-ins for non-stop chaotic action.",
-    "reception": "Released in November 1988, the game was showered with awards. *Zzap!64* awarded it a coveted 90% \"Gold Medal\", *Crash* stamped it with 91%, and *The Games Machine* hailed its intuitive, addictive physics. Reviewers universally praised its muddy pitch weather effects (sliding tackles across puddles) and the pure, unadulterated joy of its two-player couch rivalry.",
+    "reception": "Released in November 1988, the game was showered with awards. Reviewers universally praised its muddy pitch weather effects (sliding tackles across puddles) and the pure, unadulterated joy of its two-player couch rivalry.",
     "impact": "*MicroProse Soccer* is the direct evolutionary ancestor of *Sensible Soccer* and *Sensible World of Soccer*, establishing Sensible Software as the masters of British sports gaming. Its emphasis on arcade tempo, accessible one-button passing, and ball physics defined European football gaming for the next decade.",
     "wiki": "MicroProse Soccer",
     "youtube": "MicroProse Soccer C64 1988 gameplay",
@@ -3579,6 +3480,18 @@ window.ALL_DATA['1988-12'] = {
       "importance": 5
     },
     {
+      "id": "1988-12-17-operation-wolf-christmas-number-one",
+      "date": "1988-12-17",
+      "topic": "games",
+      "text": "17 December saw Ocean Software's frantic coin-op port *Operation Wolf* top the UK Gallup software charts in the run-up to Christmas, capping a banner commercial year for the Manchester publisher. Published across the **Commodore 64**, **ZX Spectrum** and **Amstrad CPC**, the military rail-shooter became the fastest-selling home computer game of the holiday season, fending off Ocean's own newly released *RoboCop* and System 3's *Last Ninja 2*. The conversion proved that eighties gamers were more than willing to overlook repetitive wrist-ache in exchange for blistering arcade intensity.",
+      "wiki": "Operation Wolf",
+      "youtube": "Operation Wolf C64 gameplay Ocean 1988",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1989-01-09_all%20formats/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
       "id": "1988-12-18-cliff-richard-mistletoe-wine",
       "date": "1988-12-18",
       "topic": "music",
@@ -3598,18 +3511,6 @@ window.ALL_DATA['1988-12'] = {
       "wiki": "Pan Am Flight 103",
       "youtube": "Lockerbie disaster Pan Am 103 1988 BBC news report",
       "source": "https://en.wikipedia.org/wiki/Pan_Am_Flight_103",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1988-12-24-operation-wolf-christmas-number-one",
-      "date": "1988-12-24",
-      "topic": "games",
-      "text": "24 December saw Ocean Software's frantic coin-op port *Operation Wolf* capture the coveted Christmas number-one spot on the UK Gallup software charts, capping a banner commercial year for the Manchester publisher. Published across the **Commodore 64**, **ZX Spectrum** and **Amstrad CPC**, the military rail-shooter became the fastest-selling home computer game of the holiday season, fending off Ocean's own newly released *RoboCop* and System 3's *Last Ninja 2*. The conversion proved that eighties gamers were more than willing to overlook repetitive wrist-ache in exchange for blistering arcade intensity.",
-      "wiki": "Operation Wolf",
-      "youtube": "Operation Wolf C64 gameplay Ocean 1988",
-      "source": "https://en.wikipedia.org/wiki/Operation_Wolf",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -3633,40 +3534,40 @@ window.ALL_DATA['1988-12'] = {
         },
         {
           "pos": 3,
+          "title": "Crackers International (EP)",
+          "by": "Erasure"
+        },
+        {
+          "pos": 4,
           "title": "Suddenly",
           "by": "Angry Anderson"
         },
         {
-          "pos": 4,
-          "title": "Cat Among the Pigeons / Silent Night",
-          "by": "Bros"
-        },
-        {
           "pos": 5,
-          "title": "First Time",
-          "by": "Robin Beck"
+          "title": "Good Life",
+          "by": "Inner City"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to 17 December, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Operation_Wolf",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1989-01-09_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Last Ninja 2",
-          "by": "System 3"
+          "title": "Afterburner",
+          "by": "Activision"
         },
         {
           "pos": 4,
@@ -3675,8 +3576,8 @@ window.ALL_DATA['1988-12'] = {
         },
         {
           "pos": 5,
-          "title": "R-Type",
-          "by": "Electric Dreams"
+          "title": "Thunder Blade",
+          "by": "US Gold"
         }
       ]
     },
@@ -3726,13 +3627,10 @@ window.ALL_DATA['1988-12'] = {
     ],
     "genre": "Rail Shooter / Light Gun",
     "director": "Ocean Software (Programming Team)",
-    "reviewScore": "94% Crash Smash",
-    "reviewQuote": "A masterstroke of conversion programming. Relentless, blistering combat that pushes home hardware to the limit.",
-    "reviewSource": "Crash (Issue 60)",
     "headline": "Uzi Recoil, Jungle Extraction, and Christmas Sales Domination",
     "gameplay": "Adapted from Taito's coin-op smash featuring an arcade Uzi with real physical motor recoil, *Operation Wolf* charged players with infiltrating a heavily fortified tropical prison camp to rescue hostages. Across six gruelling operations—Communication Setup, Jungle Camp, Village, Powder Magazine, Prison, and Airport Runway—players sprayed machine gun fire and hurled explosive grenades at charging enemy infantry, patrol boats, armored gunships, and armored cars, while exercising trigger discipline to avoid shooting fleeing unarmed civilian nurses.",
-    "reception": "Ocean Software's 8-bit and 16-bit home conversions arrived in December 1988 to monumental critical and commercial acclaim. *Crash* awarded it 94%, *Sinclair User* gave it 93%, and *Zzap!64* stamped it with 91%. Critics marvelled at how smoothly the fast-paced scrolling arcade action translated to home micros without losing its intense arcade punch. It cleaned up at the Golden Joystick Awards, winning **Game of the Year 1988**.",
-    "impact": "*Operation Wolf* became the fastest-selling video game in UK history over the Christmas 1988 period, spending months locked at #1 across Europe. It set the definitive standard for military rail shooters, directly inspiring franchises like *Time Crisis* and *Virtua Cop*.",
+    "reception": "Ocean Software's 8-bit and 16-bit home conversions arrived in December 1988 to monumental critical and commercial acclaim. Critics marvelled at how smoothly the fast-paced scrolling arcade action translated to home micros without losing its intense arcade punch. It cleaned up at the Golden Joystick Awards, winning **Game of the Year 1988**.",
+    "impact": "It topped the UK Gallup chart in December 1988 and set a standard for military rail shooters.",
     "wiki": "Operation Wolf",
     "youtube": "Operation Wolf ZX Spectrum 1988",
     "source": "https://en.wikipedia.org/wiki/Operation_Wolf"
@@ -3753,6 +3651,18 @@ window.ALL_DATA['1989-01'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1989-01-07-kylie-jason-especially-for-you",
+      "date": "1989-01-07",
+      "topic": "music",
+      "text": "7 January saw *Neighbours* co-stars **Kylie Minogue and Jason Donovan** finally reach number one on the UK Singles Chart with their romantic duet ***Especially for You***. Written and produced by the hit factory Stock Aitken Waterman to capitalise on Scott and Charlene's record-breaking television wedding, the single spent three weeks at the summit, sparking pandemonium among teenage pop fans and shifting over a million physical copies across Britain.",
+      "wiki": "Especially for You",
+      "youtube": "Kylie Minogue Jason Donovan Especially For You Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/kylie-and-jason-especially-for-you/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1989-01-08-kegworth-air-disaster",
@@ -3801,35 +3711,23 @@ window.ALL_DATA['1989-01'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
-    },
-    {
-      "id": "1989-01-07-kylie-jason-especially-for-you",
-      "date": "1989-01-07",
-      "topic": "music",
-      "text": "7 January saw *Neighbours* co-stars **Kylie Minogue and Jason Donovan** finally reach number one on the UK Singles Chart with their romantic duet ***Especially for You***. Written and produced by the hit factory Stock Aitken Waterman to capitalise on Scott and Charlene's record-breaking television wedding, the single spent three weeks at the summit, sparking pandemonium among teenage pop fans and shifting over a million physical copies across Britain.",
-      "wiki": "Especially for You",
-      "youtube": "Kylie Minogue Jason Donovan Especially For You Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/kylie-and-jason-especially-for-you/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (7 January 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890101/7501/",
       "entries": [
         {
           "pos": 1,
           "title": "Especially for You",
-          "by": "Kylie Minogue & Jason Donovan"
+          "by": "Kylie Minogue and Jason Donovan"
         },
         {
           "pos": 2,
-          "title": "First Time",
-          "by": "Robin Beck"
+          "title": "Crackers International (EP)",
+          "by": "Erasure"
         },
         {
           "pos": 3,
@@ -3838,35 +3736,45 @@ window.ALL_DATA['1989-01'] = {
         },
         {
           "pos": 4,
-          "title": "She Makes My Day",
-          "by": "Robert Palmer"
+          "title": "Good Life",
+          "by": "Inner City"
+        },
+        {
+          "pos": 5,
+          "title": "Mistletoe and Wine",
+          "by": "Cliff Richard"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 14 January, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (January 1989)",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1989-01-30_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 2,
           "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Target; Renegade",
-          "by": "Imagine"
+          "title": "RoboCop",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Daley Thompson's Olympic Challenge",
-          "by": "Ocean Software"
+          "title": "Afterburner",
+          "by": "Activision"
+        },
+        {
+          "pos": 5,
+          "title": "Kikstart 2",
+          "by": "Mastertronic"
         }
       ]
     },
@@ -3916,13 +3824,10 @@ window.ALL_DATA['1989-01'] = {
     ],
     "genre": "Side-Scrolling Action / Shoot 'em Up",
     "director": "Mike Lamb",
-    "reviewScore": "94% Crash Smash",
-    "reviewQuote": "A jaw-dropping masterpiece of film adaptation. Speech, target practice, and devastating firepower.",
-    "reviewSource": "Crash (Issue 60)",
     "headline": "Part Man, Part Machine, All-Time Best Seller",
     "gameplay": "Adapted from Paul Verhoeven's ultraviolent sci-fi classic, *RoboCop* put players in the heavy titanium boots of officer Alex Murphy patrolling the crime-ridden streets of dystopian Old Detroit. Programmed by Mike Lamb with art by Ronnie Fowles, the game mixed punchy horizontal street-level shooting with first-person shooting gallery interludes and photographic identikit hostage rescues, punctuated by digitized speech shouts of **\"Drop it!\"** and **\"Thank you for your cooperation.\"**",
-    "reception": "Arriving on UK home micros in January 1989 following Christmas distribution delays, *RoboCop* was greeted with rapturous critical acclaim. *Crash* stamped it with a 94% \"Crash Smash\", *Sinclair User* awarded it 95%, and *Zzap!64* awarded it 89%. Critics praised its gritty, cinematic atmosphere and Jonathan Dunn's iconic, melancholy title theme on the 128K Spectrum and Game Boy.",
-    "impact": "*RoboCop* became a legendary commercial phenomenon, spending a record-breaking **75 consecutive weeks** in the UK top ten charts and selling over one million copies across Europe. It proved that licensed film adaptations could become the absolute pinnacle of home computer gaming.",
+    "reception": "Arriving on UK home micros in January 1989 following Christmas distribution delays, *RoboCop* was greeted with rapturous critical acclaim. Critics praised its gritty, cinematic atmosphere and Jonathan Dunn's iconic, melancholy title theme on the 128K Spectrum and Game Boy.",
+    "impact": "It sold over **one million** copies worldwide, topped the UK all-format full-price chart for a record **36 weeks**, and was the best-selling home computer game of the 1980s in the UK.",
     "wiki": "RoboCop (1988 video game)",
     "youtube": "RoboCop ZX Spectrum 1989 gameplay",
     "source": "https://en.wikipedia.org/wiki/RoboCop_(1988_video_game)"
@@ -3945,6 +3850,18 @@ window.ALL_DATA['1989-02'] = {
       "importance": 4
     },
     {
+      "id": "1989-02-04-marc-almond-gene-pitney-number-one",
+      "date": "1989-02-04",
+      "topic": "music",
+      "text": "4 February saw former Soft Cell frontman **Marc Almond** and American 1960s pop crooner **Gene Pitney** top the UK Singles Chart with their dramatic re-recording of ***Something's Gotten Hold of My Heart***. The unlikely duet became a runaway smash, topping the charts across Europe for four consecutive weeks and delivering Pitney his first-ever UK number-one single nearly three decades after his initial chart debut.",
+      "wiki": "Something's Gotten Hold of My Heart",
+      "youtube": "Marc Almond Gene Pitney Somethings Gotten Hold of My Heart TOTP 1989",
+      "source": "https://www.officialcharts.com/songs/marc-almond-feat-gene-pitney-somethings-gotten-hold-of-my-heart/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
       "id": "1989-02-14-salman-rushdie-fatwa",
       "date": "1989-02-14",
       "topic": "politics",
@@ -3952,18 +3869,6 @@ window.ALL_DATA['1989-02'] = {
       "wiki": "The Satanic Verses controversy",
       "youtube": "Salman Rushdie fatwa BBC news 1989",
       "source": "https://en.wikipedia.org/wiki/The_Satanic_Verses_controversy",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1989-02-15-soviet-afghan-withdrawal-complete",
-      "date": "1989-02-15",
-      "topic": "politics",
-      "text": "15 February saw the final column of Soviet troops, led by Lieutenant General Boris Gromov, cross the **Friendship Bridge** over the Amu Darya river into Uzbekistan, marking the official conclusion of the nine-year **Soviet–Afghan War**. The brutal conflict had cost over 14,000 Soviet lives and over one million Afghan lives, leaving the Soviet military deeply demoralized and contributing significantly to the economic and political collapse of the USSR.",
-      "wiki": "Soviet withdrawal from Afghanistan",
-      "youtube": "Soviet troops leave Afghanistan Friendship Bridge 1989",
-      "source": "https://en.wikipedia.org/wiki/Soviet_withdrawal_from_Afghanistan",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -3981,70 +3886,80 @@ window.ALL_DATA['1989-02'] = {
       "importance": 4
     },
     {
-      "id": "1989-02-04-marc-almond-gene-pitney-number-one",
-      "date": "1989-02-04",
-      "topic": "music",
-      "text": "4 February saw former Soft Cell frontman **Marc Almond** and American 1960s pop crooner **Gene Pitney** top the UK Singles Chart with their dramatic re-recording of ***Something's Gotten Hold of My Heart***. The unlikely duet became a runaway smash, topping the charts across Europe for four consecutive weeks and delivering Pitney his first-ever UK number-one single nearly three decades after his initial chart debut.",
-      "wiki": "Something's Gotten Hold of My Heart",
-      "youtube": "Marc Almond Gene Pitney Somethings Gotten Hold of My Heart TOTP 1989",
-      "source": "https://www.officialcharts.com/songs/marc-almond-feat-gene-pitney-somethings-gotten-hold-of-my-heart/",
+      "id": "1989-02-15-soviet-afghan-withdrawal-complete",
+      "date": "1989-02-15",
+      "topic": "politics",
+      "text": "15 February saw the final column of Soviet troops, led by Lieutenant General Boris Gromov, cross the **Friendship Bridge** over the Amu Darya river into Uzbekistan, marking the official conclusion of the nine-year **Soviet–Afghan War**. The brutal conflict had cost over 14,000 Soviet lives and over one million Afghan lives, leaving the Soviet military deeply demoralized and contributing significantly to the economic and political collapse of the USSR.",
+      "wiki": "Soviet withdrawal from Afghanistan",
+      "youtube": "Soviet troops leave Afghanistan Friendship Bridge 1989",
+      "source": "https://en.wikipedia.org/wiki/Soviet_withdrawal_from_Afghanistan",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (11 February 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890205/7501/",
       "entries": [
         {
           "pos": 1,
           "title": "Something's Gotten Hold of My Heart",
-          "by": "Marc Almond & Gene Pitney"
+          "by": "Marc Almond featuring Gene Pitney"
         },
         {
           "pos": 2,
-          "title": "Belfast Child",
-          "by": "Simple Minds"
+          "title": "The Living Years",
+          "by": "Mike and the Mechanics"
         },
         {
           "pos": 3,
+          "title": "You Got It",
+          "by": "Roy Orbison"
+        },
+        {
+          "pos": 4,
           "title": "Love Train",
           "by": "Holly Johnson"
         },
         {
-          "pos": 4,
-          "title": "You Got It",
-          "by": "Roy Orbison"
+          "pos": 5,
+          "title": "Cuddly Toy",
+          "by": "Roachford"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 18 February, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (February 1989)",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1989-03-06_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 2,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "Werewolves of London",
+          "by": "Mastertronic"
         },
         {
           "pos": 3,
-          "title": "After Burner",
-          "by": "Activision"
+          "title": "Treasure Island Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "R-Type",
-          "by": "Electric Dreams"
+          "title": "RoboCop",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Knightmare",
+          "by": "Ricochet"
         }
       ]
     },
@@ -4092,9 +4007,6 @@ window.ALL_DATA['1989-02'] = {
     ],
     "genre": "Hack and Slash / Action Platformer",
     "director": "Kouichi Yotsui",
-    "reviewScore": "93%",
-    "reviewQuote": "Unbelievable acrobatic velocity, giant mechanical gorillas, and slicing through Soviet airships with a laser cypher.",
-    "reviewSource": "Computer & Video Games (Issue 89)",
     "headline": "Acrobatic Ninja Sabotage in Neo-Soviet Moscow",
     "gameplay": "Directed by Kouichi Yotsui on Capcom's mighty CP System arcade hardware, *Strider* dropped high-tech assassin **Strider Hiryu** into dystopian 2048 Kazakhstan to assassinate the Grandmaster Meio. Wielding his glowing plasma cypher sword **Falchion**, Hiryu defied gravity: vaulting over sheer cliffs with a climbing sickle, sliding beneath armed sentries, running up inverted ceiling ramps, and summoning robotic panther and hawk droids to dismantle mechanized Soviet warmachines.",
     "reception": "Hitting arcades in February 1989, *Strider* dazzled players with its blistering scale and cinematic set-pieces, including an ascent up the sprawling flying fortress *Balrog* and an absurd battle against the giant robotic ouroboros *Ouroboros*. Critics lauded its peerless animation and dramatic synthesized score, hailing it as one of the most thrilling coin-op platformers ever built.",
@@ -4108,6 +4020,30 @@ window.ALL_DATA['1989-03'] = {
   "month": "1989-03",
   "region": "UK",
   "news": [
+    {
+      "id": "1989-03-03-madonna-like-a-prayer",
+      "date": "1989-03-03",
+      "topic": "music",
+      "text": "3 March saw **Madonna** premiere the music video for ***Like a Prayer***, igniting one of the fiercest cultural firestorms of the decade. Featuring burning crucifixes, stigmata, and a romantic narrative with a saintly Black icon, the video drew furious condemnation from the Vatican and prompted Pepsi to scrap a multi-million-dollar global sponsorship deal. Undeterred, the single shot directly to number one in the UK and US, staying atop the UK chart for three weeks.",
+      "wiki": "Like a Prayer (song)",
+      "youtube": "Madonna Like a Prayer official video 1989",
+      "source": "https://www.officialcharts.com/songs/madonna-like-a-prayer/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1989-03-11-jason-donovan-too-many-broken-hearts",
+      "date": "1989-03-11",
+      "topic": "music",
+      "text": "11 March saw Australian pop heartthrob **Jason Donovan** score his first solo UK number one single with the Stock Aitken Waterman-penned dance track ***Too Many Broken Hearts***. Filmed on location along the sun-drenched beaches of Sydney, the upbeat single spent two weeks at the summit of the charts and confirmed Donovan's status alongside Kylie Minogue as the reigning royalty of late-1980s teen pop.",
+      "wiki": "Too Many Broken Hearts",
+      "youtube": "Jason Donovan Too Many Broken Hearts TOTP 1989",
+      "source": "https://www.officialcharts.com/songs/jason-donovan-too-many-broken-hearts/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
     {
       "id": "1989-03-12-tim-berners-lee-world-wide-web",
       "date": "1989-03-12",
@@ -4143,84 +4079,70 @@ window.ALL_DATA['1989-03'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1989-03-03-madonna-like-a-prayer",
-      "date": "1989-03-03",
-      "topic": "music",
-      "text": "3 March saw **Madonna** premiere the music video for ***Like a Prayer***, igniting one of the fiercest cultural firestorms of the decade. Featuring burning crucifixes, stigmata, and a romantic narrative with a saintly Black icon, the video drew furious condemnation from the Vatican and prompted Pepsi to scrap a multi-million-dollar global sponsorship deal. Undeterred, the single shot directly to number one in the UK and US, staying atop the UK chart for three weeks.",
-      "wiki": "Like a Prayer (song)",
-      "youtube": "Madonna Like a Prayer official video 1989",
-      "source": "https://www.officialcharts.com/songs/madonna-like-a-prayer/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1989-03-25-jason-donovan-too-many-broken-hearts",
-      "date": "1989-03-25",
-      "topic": "music",
-      "text": "25 March saw Australian pop heartthrob **Jason Donovan** score his first solo UK number one single with the Stock Aitken Waterman-penned dance track ***Too Many Broken Hearts***. Filmed on location along the sun-drenched beaches of Sydney, the upbeat single spent two weeks at the summit of the charts and confirmed Donovan's status alongside Kylie Minogue as the reigning royalty of late-1980s teen pop.",
-      "wiki": "Too Many Broken Hearts",
-      "youtube": "Jason Donovan Too Many Broken Hearts TOTP 1989",
-      "source": "https://www.officialcharts.com/songs/jason-donovan-too-many-broken-hearts/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (25 March 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890319/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Too Many Broken Hearts",
-          "by": "Jason Donovan"
-        },
-        {
-          "pos": 2,
           "title": "Like a Prayer",
           "by": "Madonna"
         },
         {
+          "pos": 2,
+          "title": "Too Many Broken Hearts",
+          "by": "Jason Donovan"
+        },
+        {
           "pos": 3,
-          "title": "Help!",
-          "by": "Bananarama & Lananeeneenoonoo"
+          "title": "This Time I Know It's for Real",
+          "by": "Donna Summer"
         },
         {
           "pos": 4,
-          "title": "Leave Me Alone",
-          "by": "Michael Jackson"
+          "title": "Straight Up",
+          "by": "Paula Abdul"
+        },
+        {
+          "pos": 5,
+          "title": "Keep On Movin'",
+          "by": "Soul II Soul featuring Caron Wheeler"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 11 March, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (March 1989)",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1989-03-27_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "SAS Combat Simulator",
+          "by": "Codemasters"
         },
         {
           "pos": 2,
-          "title": "Last Ninja 2",
-          "by": "System 3"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 3,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "Treasure Island Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "After Burner",
-          "by": "Activision"
+          "title": "Werewolves of London",
+          "by": "Mastertronic"
+        },
+        {
+          "pos": 5,
+          "title": "RoboCop",
+          "by": "Ocean"
         }
       ]
     },
@@ -4269,9 +4191,6 @@ window.ALL_DATA['1989-03'] = {
     ],
     "genre": "City-Building Simulation",
     "director": "Will Wright",
-    "reviewScore": "95%",
-    "reviewQuote": "Hypnotically addictive. You don't play this game; you live inside its intricate economic and urban rhythms.",
-    "reviewSource": "Computer Gaming World",
     "headline": "Mayors, Power Grids, and the Birth of System Simulation",
     "gameplay": "Created by visionary designer Will Wright and co-founded with entrepreneur Jeff Braun at Maxis, *SimCity* introduced players to the revolutionary art of urban planning. Given an empty parcel of land, players acted as Mayor and City Planner: zoning residential, commercial, and industrial districts, routing power grids and roads, levying tax rates, managing crime rates, and occasionally triggering catastrophic earthquakes or rampaging monsters to test emergency disaster services.",
     "reception": "Initially rejected by publishers who argued that a game with \"no win condition\" would bore players, *SimCity* became a staggering critical sensation upon its early 1989 release. Critics marveled at its living, breathing emergent systems, where traffic jams, pollution plumes, and property values reacted dynamically to player decisions. Publications praised it as a triumph of software engineering and public education.",
@@ -4310,16 +4229,16 @@ window.ALL_DATA['1989-04'] = {
       "importance": 5
     },
     {
-      "id": "1989-04-21-game-boy-launch-japan",
-      "date": "1989-04-21",
-      "topic": "tech",
-      "text": "21 April saw Nintendo officially release the **Game Boy** handheld console in Japan, designed by legendary hardware engineer **Gunpei Yokoi**. Foregoing high-power battery-hungry colour screens in favour of a low-cost, durable grey-scale LCD screen powered by four AA batteries, the system launched alongside *Super Mario Land* and *Tetris*, selling out its initial 300,000 unit manufacturing run in a single day and creating the modern portable gaming industry.",
-      "wiki": "Game Boy",
-      "youtube": "Nintendo Game Boy Japan launch 1989 commercial",
-      "source": "https://en.wikipedia.org/wiki/Game_Boy",
+      "id": "1989-04-15-the-bangles-eternal-flame-number-one",
+      "date": "1989-04-15",
+      "topic": "music",
+      "text": "15 April saw American all-female pop-rock quartet **The Bangles** claim the UK number one spot with their tender acoustic ballad ***Eternal Flame***. Sung with impassioned vulnerability by frontwoman Susanna Hoffs, the single dethroned Madonna's *Like a Prayer* and remained at the top of the British charts for four weeks, becoming one of the most enduring power ballads of the late 1980s.",
+      "wiki": "Eternal Flame (song)",
+      "youtube": "The Bangles Eternal Flame Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/bangles-eternal-flame/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 3
     },
     {
       "id": "1989-04-18-tiananmen-protests-begin",
@@ -4334,23 +4253,23 @@ window.ALL_DATA['1989-04'] = {
       "importance": 5
     },
     {
-      "id": "1989-04-15-the-bangles-eternal-flame-number-one",
-      "date": "1989-04-15",
-      "topic": "music",
-      "text": "15 April saw American all-female pop-rock quartet **The Bangles** claim the UK number one spot with their tender acoustic ballad ***Eternal Flame***. Sung with impassioned vulnerability by frontwoman Susanna Hoffs, the single dethroned Madonna's *Like a Prayer* and remained at the top of the British charts for four weeks, becoming one of the most enduring power ballads of the late 1980s.",
-      "wiki": "Eternal Flame (song)",
-      "youtube": "The Bangles Eternal Flame Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/bangles-eternal-flame/",
+      "id": "1989-04-21-game-boy-launch-japan",
+      "date": "1989-04-21",
+      "topic": "tech",
+      "text": "21 April saw Nintendo officially release the **Game Boy** handheld console in Japan, designed by legendary hardware engineer **Gunpei Yokoi**. Foregoing high-power battery-hungry colour screens in favour of a low-cost, durable grey-scale LCD screen powered by four AA batteries, the system launched alongside *Super Mario Land* and *Tetris*, selling out its initial 300,000 unit manufacturing run in a single day and creating the modern portable gaming industry.",
+      "wiki": "Game Boy",
+      "youtube": "Nintendo Game Boy Japan launch 1989 commercial",
+      "source": "https://en.wikipedia.org/wiki/Game_Boy",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (22 April 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890416/7501/",
       "entries": [
         {
           "pos": 1,
@@ -4359,8 +4278,8 @@ window.ALL_DATA['1989-04'] = {
         },
         {
           "pos": 2,
-          "title": "Like a Prayer",
-          "by": "Madonna"
+          "title": "If You Don't Know Me by Now",
+          "by": "Simply Red"
         },
         {
           "pos": 3,
@@ -4369,35 +4288,45 @@ window.ALL_DATA['1989-04'] = {
         },
         {
           "pos": 4,
-          "title": "If You Don't Know Me by Now",
-          "by": "Simply Red"
+          "title": "Americanos",
+          "by": "Holly Johnson"
+        },
+        {
+          "pos": 5,
+          "title": "I Beg Your Pardon",
+          "by": "Kon Kan"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 15 April, Gallup via New Computer Express)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (April 1989)",
+      "source": "https://computerhits.org/archive/new%20computer%20express_1989-04-22_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
           "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Treasure Island Dizzy",
-          "by": "Codemasters"
+          "title": "Dragon Ninja",
+          "by": "Imagine / Ocean"
         },
         {
           "pos": 4,
-          "title": "MicroProse Soccer",
-          "by": "MicroProse"
+          "title": "Emlyn Hughes International Soccer",
+          "by": "Audiogenic"
+        },
+        {
+          "pos": 5,
+          "title": "War in Middle Earth",
+          "by": "Melbourne House"
         }
       ]
     },
@@ -4443,9 +4372,6 @@ window.ALL_DATA['1989-04'] = {
     ],
     "genre": "Platformer",
     "director": "Hiroji Kiyotake / Gunpei Yokoi",
-    "reviewScore": "90%",
-    "reviewQuote": "Mario in the palm of your hand! A magical, surreal portable adventure that makes the Game Boy essential.",
-    "reviewSource": "Famitsu / Computer & Video Games",
     "headline": "Sarasaland, Submarines, and Mario Goes Portable",
     "gameplay": "Directed by Hiroji Kiyotake and produced by Game Boy creator Gunpei Yokoi, *Super Mario Land* served as the premier showcase launch title for Nintendo's new handheld. Diverging wildly from the Mushroom Kingdom, the game was set in the exotic, mythological realms of **Sarasaland** (Birabuto, Muda, Easton, and Chai). Mario dodged exploding Koopas, piloted a yellow submarine (the Marine Pop) and airplane (the Sky Pop) in scrolling shoot 'em up stages, and hurled bouncing Superballs to rescue Princess Daisy from the alien invader Tatanga.",
     "reception": "Releasing alongside the Game Boy on 21 April 1989 in Japan, *Super Mario Land* was an instant triumph. Gamers were captivated by having full, responsive Mario platforming in the palm of their hand. Hirokazu Tanaka's infectious, jaunty chiptune score became an instant earworm, and the game drove massive hardware sales across Tokyo electronics districts.",
@@ -4472,18 +4398,6 @@ window.ALL_DATA['1989-05'] = {
       "importance": 5
     },
     {
-      "id": "1989-05-26-arsenal-title-anfield-michael-thomas",
-      "date": "1989-05-26",
-      "topic": "sport",
-      "text": "26 May saw the most dramatic title decider in English football history as **Arsenal** defeated Liverpool 2–0 at Anfield to steal the First Division championship in the dying seconds. Arsenal needed to win by two clear goals; with seconds remaining on the clock, midfielder **Michael Thomas** burst through the midfield, slipped past Steve Nicol, and delicately flicked the ball over Bruce Grobbelaar, prompting commentator Brian Moore's immortal cry: **\"It's up for grabs now!\"**",
-      "wiki": "Liverpool 0–2 Arsenal (26 May 1989)",
-      "youtube": "Michael Thomas goal Liverpool 0-2 Arsenal 1989 Brian Moore",
-      "source": "https://en.wikipedia.org/wiki/Liverpool_0%E2%80%932_Arsenal_(26_May_1989)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
       "id": "1989-05-07-ric-flair-steamboat-wrestlewar",
       "date": "1989-05-07",
       "topic": "wrestling",
@@ -4496,10 +4410,10 @@ window.ALL_DATA['1989-05'] = {
       "importance": 4
     },
     {
-      "id": "1989-05-13-ferry-cross-the-mersey-hillsborough-single",
-      "date": "1989-05-13",
+      "id": "1989-05-20-ferry-cross-the-mersey-hillsborough-single",
+      "date": "1989-05-20",
       "topic": "music",
-      "text": "13 May saw a star-studded charity ensemble featuring **Paul McCartney, Gerry Marsden, Holly Johnson, and The Christians** top the UK Singles Chart with a poignant re-recording of ***Ferry Cross the Mersey***. Produced by Stock Aitken Waterman following the Hillsborough disaster, the track held the number-one spot for three consecutive weeks, raising over a million pounds for the disaster appeal fund and serving as an emotional anthem of solidarity across Merseyside.",
+      "text": "20 May saw a star-studded charity ensemble featuring **Paul McCartney, Gerry Marsden, Holly Johnson, and The Christians** top the UK Singles Chart with a poignant re-recording of ***Ferry Cross the Mersey***. Produced by Stock Aitken Waterman following the Hillsborough disaster, the track held the number-one spot for three consecutive weeks, raising over a million pounds for the disaster appeal fund and serving as an emotional anthem of solidarity across Merseyside.",
       "wiki": "Ferry Cross the Mersey",
       "youtube": "Ferry Cross the Mersey Hillsborough charity single 1989",
       "source": "https://www.officialcharts.com/songs/the-christians-holly-johnson-paul-mccartney-gerry-marsden-ferry-cross-the-mersey/",
@@ -4518,67 +4432,89 @@ window.ALL_DATA['1989-05'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1989-05-26-arsenal-title-anfield-michael-thomas",
+      "date": "1989-05-26",
+      "topic": "sport",
+      "text": "26 May saw the most dramatic title decider in English football history as **Arsenal** defeated Liverpool 2–0 at Anfield to steal the First Division championship in the dying seconds. Arsenal needed to win by two clear goals; with seconds remaining on the clock, midfielder **Michael Thomas** burst through the midfield, slipped past Steve Nicol, and delicately flicked the ball over Bruce Grobbelaar, prompting commentator Brian Moore's immortal cry: **\"It's up for grabs now!\"**",
+      "wiki": "Liverpool 0–2 Arsenal (26 May 1989)",
+      "youtube": "Michael Thomas goal Liverpool 0-2 Arsenal 1989 Brian Moore",
+      "source": "https://en.wikipedia.org/wiki/Liverpool_0%E2%80%932_Arsenal_(26_May_1989)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (20 May 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890514/7501/",
       "entries": [
         {
           "pos": 1,
           "title": "Ferry Cross the Mersey",
-          "by": "The Christians, Holly Johnson, Paul McCartney, Gerry Marsden"
+          "by": "Gerry Marsden, Paul McCartney, Holly Johnson and The Christians"
         },
         {
           "pos": 2,
-          "title": "Manchild",
-          "by": "Neneh Cherry"
+          "title": "Hand on Your Heart",
+          "by": "Kylie Minogue"
         },
         {
           "pos": 3,
-          "title": "Eternal Flame",
-          "by": "The Bangles"
+          "title": "Miss You Like Crazy",
+          "by": "Natalie Cole"
         },
         {
           "pos": 4,
-          "title": "Lullaby",
-          "by": "The Cure"
+          "title": "Requiem",
+          "by": "London Boys"
+        },
+        {
+          "pos": 5,
+          "title": "I Want It All",
+          "by": "Queen"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about 15 May, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (May 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1989-06-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "The NewZealand Story",
-          "by": "Ocean Software"
+          "title": "Treasure Island Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 3,
-          "title": "MicroProse Soccer",
-          "by": "MicroProse"
+          "title": "Turbo Esprit",
+          "by": "Encore"
         },
         {
           "pos": 4,
-          "title": "Run the Gauntlet",
-          "by": "Ocean Software"
+          "title": "Dragon Ninja",
+          "by": "Imagine / Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Operation Wolf",
+          "by": "Ocean"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (5–7 May 1989)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 5–7 May 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890505&full=true ; Wikipedia has A Nightmare on Elm Street 4: The Dream Master at No. 1 for the week ending 11 May",
+      "source": "25thframe.co.uk, weekend of 5–7 May 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890505&full=true ; trade figures for the full week had A Nightmare on Elm Street 4: The Dream Master at No. 1, but this chart is for the weekend",
       "entries": [
         {
           "pos": 1,
@@ -4619,12 +4555,9 @@ window.ALL_DATA['1989-05'] = {
     ],
     "genre": "God Game / Real-Time Strategy",
     "director": "Peter Molyneux",
-    "reviewScore": "95%",
-    "reviewQuote": "An astonishing flash of genius. Shaping landscapes and guiding miniature civilizations makes you feel truly omnipotent.",
-    "reviewSource": "The Games Machine (Issue 19)",
     "headline": "Divine Intervention and the Invention of the God Game",
     "gameplay": "Conceived by Peter Molyneux and coded with Les Edgar at Guildford-based studio Bullfrog Productions, *Populous* birthed the **\"god game\"** genre. Viewed from an isometric 3D perspective, players took on the role of a divine deity directly manipulating terrain: raising flat land for miniature tribal followers to cultivate houses, lowering mountains, and directing them into holy war against rival non-believers. As mana gathered, divine powers were unleashed: raining volcanic fireballs, earthquakes, plagues, and summoning a devastating **Armageddon** to draw all living survivors into a final battle.",
-    "reception": "Releasing for 16-bit computers in May 1989, *Populous* became an overwhelming critical and commercial triumph. Critics gasped at its brilliant emergent artificial intelligence, intuitive mouse-driven terraforming, and pioneering two-player modem/null-cable multiplayer. *The Games Machine* awarded it 95%, and it swept industry honours, winning multiple Game of the Year awards.",
+    "reception": "Releasing for 16-bit computers in May 1989, *Populous* became an overwhelming critical and commercial triumph. Critics gasped at its brilliant emergent artificial intelligence, intuitive mouse-driven terraforming, and pioneering two-player modem/null-cable multiplayer.",
     "impact": "Selling over four million copies, *Populous* saved Bullfrog from bankruptcy, launched Peter Molyneux into international design superstardom, and founded the god game and simulation genre that gave rise to *SimCity*, *Theme Park*, *Dungeon Keeper*, and *Black & White*.",
     "wiki": "Populous (video game)",
     "youtube": "Populous Amiga 1989 gameplay",
@@ -4660,10 +4593,22 @@ window.ALL_DATA['1989-06'] = {
       "importance": 5
     },
     {
+      "id": "1989-06-10-jason-donovan-sealed-with-a-kiss",
+      "date": "1989-06-10",
+      "topic": "music",
+      "text": "10 June saw **Jason Donovan** score his second consecutive solo UK number-one single with his bubblegum pop cover of the 1960s classic ***Sealed with a Kiss***. Donovan became the most commercially dominant solo male artist in Britain in 1989, shifting millions of albums for the PWL production stable.",
+      "wiki": "Sealed with a Kiss",
+      "youtube": "Jason Donovan Sealed With a Kiss TOTP 1989",
+      "source": "https://www.officialcharts.com/songs/jason-donovan-sealed-with-a-kiss/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
       "id": "1989-06-23-batman-movie-premiere",
       "date": "1989-06-23",
       "topic": "film",
-      "text": "23 June saw Tim Burton's ***Batman*** hit cinemas, triggering an unprecedented cultural phenomenon known as \"Batmania\". Starring **Michael Keaton** as the brooding Dark Knight and **Jack Nicholson** in an anarchic, show-stealing turn as The Joker, the dark, stylish neo-noir thriller featured a brooding Danny Elfman score and Prince songs, grossing over $400 million and fundamentally reinventing the modern superhero blockbuster.",
+      "text": "23 June saw Tim Burton's ***Batman*** hit North American cinemas, triggering an unprecedented cultural phenomenon known as \"Batmania\". Starring **Michael Keaton** as the brooding Dark Knight and **Jack Nicholson** in an anarchic, show-stealing turn as The Joker, the dark, stylish neo-noir thriller featured a brooding Danny Elfman score and Prince songs, grossing over $400 million and fundamentally reinventing the modern superhero blockbuster. It reached Britain on 11 August.",
       "wiki": "Batman (1989 film)",
       "youtube": "Batman 1989 theatrical trailer Michael Keaton Jack Nicholson",
       "source": "https://en.wikipedia.org/wiki/Batman_(1989_film)",
@@ -4672,45 +4617,33 @@ window.ALL_DATA['1989-06'] = {
       "importance": 4
     },
     {
-      "id": "1989-06-17-soul-ii-soul-back-to-life",
-      "date": "1989-06-17",
+      "id": "1989-06-24-soul-ii-soul-back-to-life",
+      "date": "1989-06-24",
       "topic": "music",
-      "text": "17 June saw British sound system collective **Soul II Soul**, masterminded by Jazzie B and featuring powerhouse vocals from Caron Wheeler, hit number one on the UK Singles Chart with ***Back to Life (However Do You Want Me)***. Defining the buoyant sound of late-1980s Black British urban music with its fusion of R&B, hip-hop breaks, and lush string arrangements, the anthem stayed at number one for four weeks and conquered the US charts.",
+      "text": "24 June saw British sound system collective **Soul II Soul**, masterminded by Jazzie B and featuring powerhouse vocals from Caron Wheeler, hit number one on the UK Singles Chart with ***Back to Life (However Do You Want Me)***. Defining the buoyant sound of late-1980s Black British urban music with its fusion of R&B, hip-hop breaks, and lush string arrangements, the anthem stayed at number one for four weeks and conquered the US charts.",
       "wiki": "Back to Life (However Do You Want Me)",
       "youtube": "Soul II Soul Back To Life official video 1989",
       "source": "https://www.officialcharts.com/songs/soul-ii-soul-back-to-life-however-do-you-want-me/",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1989-06-24-jason-donovan-sealed-with-a-kiss",
-      "date": "1989-06-24",
-      "topic": "music",
-      "text": "24 June saw **Jason Donovan** score his second consecutive solo UK number-one single with his bubblegum pop cover of the 1960s classic ***Sealed with a Kiss***. Pushing Soul II Soul and Prince off the top spot, Donovan became the most commercially dominant solo male artist in Britain in 1989, shifting millions of albums for the PWL production stable.",
-      "wiki": "Sealed with a Kiss",
-      "youtube": "Jason Donovan Sealed With a Kiss TOTP 1989",
-      "source": "https://www.officialcharts.com/songs/jason-donovan-sealed-with-a-kiss/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (24 June 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890618/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Sealed with a Kiss",
-          "by": "Jason Donovan"
+          "title": "Back to Life (However Do You Want Me)",
+          "by": "Soul II Soul"
         },
         {
           "pos": 2,
-          "title": "Back to Life (However Do You Want Me)",
-          "by": "Soul II Soul"
+          "title": "Sealed with a Kiss",
+          "by": "Jason Donovan"
         },
         {
           "pos": 3,
@@ -4719,35 +4652,45 @@ window.ALL_DATA['1989-06'] = {
         },
         {
           "pos": 4,
-          "title": "It's Alright",
-          "by": "Pet Shop Boys"
+          "title": "Right Back Where We Started From",
+          "by": "Sinitta"
+        },
+        {
+          "pos": 5,
+          "title": "All I Want Is You",
+          "by": "U2"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-June, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (June 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1989-07-15_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "The NewZealand Story",
-          "by": "Ocean Software"
+          "title": "MicroProse Soccer",
+          "by": "MicroProse"
         },
         {
           "pos": 3,
-          "title": "Out Run",
-          "by": "Sega / US Gold"
+          "title": "Populous",
+          "by": "Electronic Arts"
         },
         {
           "pos": 4,
-          "title": "Silkworm",
-          "by": "Virgin Mastertronic"
+          "title": "Treasure Island Dizzy",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Turbo Esprit",
+          "by": "Encore"
         }
       ]
     },
@@ -4796,9 +4739,6 @@ window.ALL_DATA['1989-06'] = {
     ],
     "genre": "Side-Scrolling Hack and Slash / Beat 'em Up",
     "director": "Makoto Uchida",
-    "reviewScore": "92%",
-    "reviewQuote": "Summoning screen-filling lightning bolts and riding fire-breathing bizarrians with a friend. Arcade fantasy bliss.",
-    "reviewSource": "Computer & Video Games (Issue 92)",
     "headline": "Broadswords, Dragon Mounts, and Magic Potions",
     "gameplay": "Created by Makoto Uchida on Sega's System 16 arcade board, *Golden Axe* dragged the cooperative brawler out of gritty urban alleyways and plunged it into high fantasy inspired by *Conan the Barbarian*. Players chose between three vengeful champions: **Ax Battler** the barbarian, **Tyris Flare** the Amazon, and **Gilius Thunderhead** the axe-wielding dwarf. Beyond bashing Death Adder's armored minions, players kicked sleeping blue thieves to loot magical potions, hopped aboard rideable chicken-leg Bizarrians and fire-spitting dragons, and burned magic pots to summon screen-clearing firestorms and earth-shattering boulders.",
     "reception": "Debuting in arcades in June 1989, *Golden Axe* was an instant global coin-op sensation. Its dramatic orchestral chiptune themes, brutal bone-crushing sword hits, and simultaneous two-player cooperation drew packed crowds to arcade cabinets across the globe. Critics praised its vibrant fantasy pixel art and cinematic magic effects.",
@@ -4813,25 +4753,13 @@ window.ALL_DATA['1989-07'] = {
   "region": "UK",
   "news": [
     {
-      "id": "1989-07-14-french-revolution-bicentenary",
-      "date": "1989-07-14",
-      "topic": "politics",
-      "text": "14 July saw France stage lavish celebrations for the **Bicentenary of the French Revolution** in Paris, drawing 33 world leaders, including British Prime Minister Margaret Thatcher and US President George H. W. Bush. Highlights included the inauguration of the gleaming Grande Arche de la Défense and Jean-Paul Goude's theatrical parade down the Champs-Élysées, while Thatcher provoked French ire by declaring that human rights originated with the British Magna Carta.",
-      "wiki": "Bicentenary of the French Revolution",
-      "youtube": "French Revolution Bicentenary Paris parade 1989",
-      "source": "https://en.wikipedia.org/wiki/Bicentenary_of_the_French_Revolution",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1989-07-23-great-american-bash-flair-funk",
-      "date": "1989-07-23",
-      "topic": "wrestling",
-      "text": "23 July saw the NWA stage ***The Great American Bash 1989: The Glory Days*** at the Baltimore Arena, headlined by a bloody, visceral war where **Ric Flair** pinned **Terry Funk** with a quick inside cradle to retain the NWA World Heavyweight Championship. The night was widely heralded as one of the greatest pay-per-views in wrestling history, featuring an extraordinary WarGames match and The Great Muta defeating Sting for the TV Championship.",
-      "wiki": "The Great American Bash (1989)",
-      "youtube": "Ric Flair vs Terry Funk Great American Bash 1989",
-      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1989)",
+      "id": "1989-07-05-seinfeld-pilot-broadcast",
+      "date": "1989-07-05",
+      "topic": "film",
+      "text": "5 July saw NBC broadcast the quiet pilot episode of *The Seinfeld Chronicles* (later retitled ***Seinfeld***), created by stand-up comedians **Jerry Seinfeld and Larry David**. Focusing on trivial minutiae—deciphering whether a visiting female acquaintance meant romance or friendship—the low-key pilot received mediocre test audience scores but was championed by NBC executive Rick Ludwin, ultimately evolving into one of the most celebrated and lucrative sitcoms in television history.",
+      "wiki": "The Seinfeld Chronicles",
+      "youtube": "Seinfeld pilot episode original broadcast 1989",
+      "source": "https://en.wikipedia.org/wiki/The_Seinfeld_Chronicles",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -4849,82 +4777,104 @@ window.ALL_DATA['1989-07'] = {
       "importance": 3
     },
     {
-      "id": "1989-07-05-seinfeld-pilot-broadcast",
-      "date": "1989-07-05",
-      "topic": "film",
-      "text": "5 July saw NBC broadcast the quiet pilot episode of *The Seinfeld Chronicles* (later retitled ***Seinfeld***), created by stand-up comedians **Jerry Seinfeld and Larry David**. Focusing on trivial minutiae—deciphering whether a visiting female acquaintance meant romance or friendship—the low-key pilot received mediocre test audience scores but was championed by NBC executive Rick Ludwin, ultimately evolving into one of the most celebrated and lucrative sitcoms in television history.",
-      "wiki": "The Seinfeld Chronicles",
-      "youtube": "Seinfeld pilot episode original broadcast 1989",
-      "source": "https://en.wikipedia.org/wiki/The_Seinfeld_Chronicles",
+      "id": "1989-07-14-french-revolution-bicentenary",
+      "date": "1989-07-14",
+      "topic": "politics",
+      "text": "14 July saw France stage lavish celebrations for the **Bicentenary of the French Revolution** in Paris, drawing 33 world leaders, including British Prime Minister Margaret Thatcher and US President George H. W. Bush. Highlights included the inauguration of the gleaming Grande Arche de la Défense and Jean-Paul Goude's theatrical parade down the Champs-Élysées, while Thatcher provoked French ire by declaring that human rights originated with the British Magna Carta.",
+      "wiki": "Bicentenary of the French Revolution",
+      "youtube": "French Revolution Bicentenary Paris parade 1989",
+      "source": "https://en.wikipedia.org/wiki/Bicentenary_of_the_French_Revolution",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
     },
     {
-      "id": "1989-07-22-jive-bunny-swing-the-mood-number-one",
+      "id": "1989-07-22-sonia-youll-never-stop-me-number-one",
       "date": "1989-07-22",
       "topic": "music",
-      "text": "22 July saw novelty DJ outfit **Jive Bunny and the Mastermixers** hit number one on the UK Singles Chart with their 1950s rock-and-roll medley ***Swing the Mood***. Created in Rotherham by father-and-son producers John and Andy Pickles with DJ Les Hemstock, the infectious pastiche stitched together Bill Haley, Chuck Berry, and Little Richard, staying at number one for five straight weeks and sparking an unlikely international novelty craze.",
-      "wiki": "Swing the Mood",
-      "youtube": "Jive Bunny Swing The Mood Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/jive-bunny-and-the-mastermixers-swing-the-mood/",
+      "text": "22 July saw 18-year-old Liverpool pop starlet **Sonia** score a memorable UK number one single with her infectious debut ***You'll Never Stop Me Loving You***. Produced by the prolific Stock Aitken Waterman team, the effervescent dance-pop anthem spent two weeks at the summit, continuing PWL's total stranglehold over the British pop charts throughout the summer of 1989.",
+      "wiki": "You'll Never Stop Me Loving You",
+      "youtube": "Sonia Youll Never Stop Me Loving You Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/sonia-youll-never-stop-me-loving-you/",
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
+    },
+    {
+      "id": "1989-07-23-great-american-bash-flair-funk",
+      "date": "1989-07-23",
+      "topic": "wrestling",
+      "text": "23 July saw the NWA stage ***The Great American Bash 1989: The Glory Days*** at the Baltimore Arena, headlined by a bloody, visceral war where **Ric Flair** pinned **Terry Funk** with a quick inside cradle to retain the NWA World Heavyweight Championship. The night was widely heralded as one of the greatest pay-per-views in wrestling history, featuring an extraordinary WarGames match and The Great Muta defeating Sting for the TV Championship.",
+      "wiki": "The Great American Bash (1989)",
+      "youtube": "Ric Flair vs Terry Funk Great American Bash 1989",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1989)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (29 July 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890723/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Swing the Mood",
-          "by": "Jive Bunny and the Mastermixers"
-        },
-        {
-          "pos": 2,
           "title": "You'll Never Stop Me Loving You",
           "by": "Sonia"
         },
         {
+          "pos": 2,
+          "title": "Too Much",
+          "by": "Bros"
+        },
+        {
           "pos": 3,
-          "title": "On Our Own",
-          "by": "Bobby Brown"
+          "title": "Swing the Mood",
+          "by": "Jive Bunny and the Mastermixers"
         },
         {
           "pos": 4,
-          "title": "Back to Life",
-          "by": "Soul II Soul"
+          "title": "London Nights",
+          "by": "London Boys"
+        },
+        {
+          "pos": 5,
+          "title": "On Our Own",
+          "by": "Bobby Brown"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-July, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (July 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1989-08-15_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "Red Heat",
-          "by": "Ocean Software"
+          "title": "Enduro Racer",
+          "by": "The Hit Squad"
         },
         {
           "pos": 3,
-          "title": "The NewZealand Story",
-          "by": "Ocean Software"
+          "title": "Postman Pat",
+          "by": "Alternative"
         },
         {
           "pos": 4,
-          "title": "Shinobi",
-          "by": "Virgin Mastertronic"
+          "title": "Daley Thompson's Decathlon",
+          "by": "The Hit Squad"
+        },
+        {
+          "pos": 5,
+          "title": "MicroProse Soccer",
+          "by": "MicroProse"
         }
       ]
     },
@@ -4970,9 +4920,6 @@ window.ALL_DATA['1989-07'] = {
     ],
     "genre": "Puzzle",
     "director": "Alexey Pajitnov / Henk Rogers",
-    "reviewScore": "98%",
-    "reviewQuote": "The ultimate pack-in game. Hypnotic, mathematical perfection that will consume every waking hour of your life.",
-    "reviewSource": "Computer & Video Games (Issue 95)",
     "headline": "Falling Tetrominoes, Type A Korobeiniki, and Handheld Domination",
     "gameplay": "Originally invented in Soviet Moscow by mathematician Alexey Pajitnov, *Tetris* found its definitive worldwide form when Nintendo shrewdly bundled it with the Western launch of the Game Boy. Guided by simple geometry, players rotated falling geometric **tetrominoes** into solid horizontal rows to clear lines before the matrix stacked to the top. Featuring a gripping two-player Link Cable battle mode and Hirokazu Tanaka's jaunty 8-bit arrangement of Russian folk ballad **\"Korobeiniki\"** (Type A), it became an all-consuming addiction.",
     "reception": "Arriving on Western Game Boys in July 1989, *Tetris* was universally heralded as an immaculate work of design genius. Unlike traditional character games aimed at youngsters, *Tetris* transcended every demographic: commuters, parents, and children alike fell victim to the \"Tetris effect\", closing their eyes at night only to see falling blocks drifting into empty slots. Critics universally declared it the greatest puzzle game in history.",
@@ -4987,16 +4934,16 @@ window.ALL_DATA['1989-08'] = {
   "region": "UK",
   "news": [
     {
-      "id": "1989-08-25-voyager-2-neptune-flyby",
-      "date": "1989-08-25",
-      "topic": "science",
-      "text": "25 August saw NASA's deep-space probe **Voyager 2** make its historic closest approach to **Neptune**, sweeping just 3,000 miles above the gas giant's north pole after a 12-year journey across the solar system. The spacecraft transmitted breathtaking, high-resolution photographs revealing vibrant azure clouds, five previously unknown moons, delicate planetary ring arcs, and the churning storm of the **Great Dark Spot**, alongside geysers of liquid nitrogen erupting from the frozen moon Triton.",
-      "wiki": "Voyager 2",
-      "youtube": "Voyager 2 Neptune flyby NASA live 1989",
-      "source": "https://en.wikipedia.org/wiki/Voyager_2",
+      "id": "1989-08-05-jive-bunny-swing-the-mood-number-one",
+      "date": "1989-08-05",
+      "topic": "music",
+      "text": "5 August saw novelty DJ outfit **Jive Bunny and the Mastermixers** hit number one on the UK Singles Chart with their 1950s rock-and-roll medley ***Swing the Mood***. Created in Rotherham by father-and-son producers John and Andy Pickles with DJ Les Hemstock, the infectious pastiche stitched together Bill Haley, Chuck Berry, and Little Richard, staying at number one for five straight weeks and sparking an unlikely international novelty craze.",
+      "wiki": "Swing the Mood",
+      "youtube": "Jive Bunny Swing The Mood Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/jive-bunny-and-the-mastermixers-swing-the-mood/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 3
     },
     {
       "id": "1989-08-19-pan-european-picnic-hungary",
@@ -5023,6 +4970,18 @@ window.ALL_DATA['1989-08'] = {
       "importance": 4
     },
     {
+      "id": "1989-08-25-voyager-2-neptune-flyby",
+      "date": "1989-08-25",
+      "topic": "science",
+      "text": "25 August saw NASA's deep-space probe **Voyager 2** make its historic closest approach to **Neptune**, sweeping just 3,000 miles above the gas giant's north pole after a 12-year journey across the solar system. The spacecraft transmitted breathtaking, high-resolution photographs revealing vibrant azure clouds, five previously unknown moons, delicate planetary ring arcs, and the churning storm of the **Great Dark Spot**, alongside geysers of liquid nitrogen erupting from the frozen moon Triton.",
+      "wiki": "Voyager 2",
+      "youtube": "Voyager 2 Neptune flyby NASA live 1989",
+      "source": "https://en.wikipedia.org/wiki/Voyager_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
       "id": "1989-08-28-summerslam-1989-hogan-zeus",
       "date": "1989-08-28",
       "topic": "wrestling",
@@ -5033,25 +4992,13 @@ window.ALL_DATA['1989-08'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1989-08-12-sonia-youll-never-stop-me-number-one",
-      "date": "1989-08-12",
-      "topic": "music",
-      "text": "12 August saw 18-year-old Liverpool pop starlet **Sonia** score a memorable UK number one single with her infectious debut ***You'll Never Stop Me Loving You***. Produced by the prolific Stock Aitken Waterman team, the effervescent dance-pop anthem spent three weeks at the summit, continuing PWL's total stranglehold over the British pop charts throughout the summer of 1989.",
-      "wiki": "You'll Never Stop Me Loving You",
-      "youtube": "Sonia Youll Never Stop Me Loving You Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/sonia-youll-never-stop-me-loving-you/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (19 August 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890813/7501/",
       "entries": [
         {
           "pos": 1,
@@ -5060,45 +5007,55 @@ window.ALL_DATA['1989-08'] = {
         },
         {
           "pos": 2,
-          "title": "You'll Never Stop Me Loving You",
-          "by": "Sonia"
+          "title": "French Kiss",
+          "by": "Lil Louis"
         },
         {
           "pos": 3,
+          "title": "Wouldn't Change a Thing",
+          "by": "Kylie Minogue"
+        },
+        {
+          "pos": 4,
           "title": "Poison",
           "by": "Alice Cooper"
         },
         {
-          "pos": 4,
-          "title": "Too Much",
-          "by": "Bros"
+          "pos": 5,
+          "title": "Toy Soldiers",
+          "by": "Martika"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 12 August, Gallup via Oracle teletext)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (August 1989)",
+      "source": "https://computerhits.org/archive/oracle_all_19890828/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Indiana Jones and the Last Crusade",
+          "by": "US Gold"
         },
         {
           "pos": 2,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "RoboCop",
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Ghostbusters II",
-          "by": "Activision"
+          "title": "Yie Ar Kung-Fu",
+          "by": "The Hit Squad"
         },
         {
           "pos": 4,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "Crazy Cars",
+          "by": "The Hit Squad"
+        },
+        {
+          "pos": 5,
+          "title": "Green Beret",
+          "by": "The Hit Squad"
         }
       ]
     },
@@ -5144,9 +5101,6 @@ window.ALL_DATA['1989-08'] = {
     ],
     "genre": "Action Platformer",
     "director": "Noriyoshi Ohba",
-    "reviewScore": "94%",
-    "reviewQuote": "A staggering showcase of 16-bit console power. Yuzo Koshiro's club-ready soundtrack alone is worth buying a Mega Drive for.",
-    "reviewSource": "Mean Machines / Computer & Video Games",
     "headline": "Shurikens, Shadow Ninjas, and Yuzo Koshiro's Techno Revolution",
     "gameplay": "Directed by Noriyoshi Ohba for Sega's new 16-bit Mega Drive, *The Revenge of Shinobi* (released in Japan as *The Super Shinobi*) set modern ninja master **Joe Musashi** on a bloody vengeance quest against the resurrected Neo Zeed crime syndicate. Players executed somersaulting double-jumps to hurl eight-way shuriken spreads, blocked projectiles with defensive ninjutsu guard postures, and invoked four elemental spells: Fushin (super jumps), Ikazuchi (protective lightning), Karyu (roaring fire dragons), and Mijin (explosive self-sacrifice suicide).",
     "reception": "Debuting in late 1989, *The Revenge of Shinobi* was universally hailed as the first true masterpiece of the 16-bit console era. Critics were particularly enraptured by 21-year-old composer **Yuzo Koshiro's** revolutionary, house- and techno-infused FM synthesized score, which pushed the Yamaha YM2612 sound chip into uncharted musical territory. Early print runs famously featured unauthorized boss cameos from Godzilla, Spider-Man, the Terminator, and Batman.",
@@ -5161,16 +5115,28 @@ window.ALL_DATA['1989-09'] = {
   "region": "UK",
   "news": [
     {
-      "id": "1989-09-22-deal-barracks-bombing",
-      "date": "1989-09-22",
-      "topic": "politics",
-      "text": "22 September saw a devastating Provisional IRA bomb detonate inside the recreational centre at the **Royal Marines School of Music** in Deal, Kent. The timed 15-pound gelignite explosion caused the three-storey barracks building to collapse completely, killing **11 young bandsmen** and injuring 21 others. The tragedy sparked widespread national mourning across Britain, culminating in a poignant memorial parade through Deal by surviving bandsmen leaving empty spaces in their marching ranks.",
-      "wiki": "Deal barracks bombing",
-      "youtube": "Deal barracks bombing ITN news September 1989",
-      "source": "https://en.wikipedia.org/wiki/Deal_barracks_bombing",
+      "id": "1989-09-09-black-box-ride-on-time-number-one",
+      "date": "1989-09-09",
+      "topic": "music",
+      "text": "9 September saw Italian house music trio **Black Box** ascend to number one on the UK Singles Chart with their unstoppable piano-house anthem ***Ride on Time***. Built around a soaring, uncredited vocal sample of American singer Loleatta Holloway's 1980 disco track *Love Sensation*, the euphoric rave staple held the UK top spot for six consecutive weeks, becoming the best-selling single of 1989 in the United Kingdom despite subsequent copyright lawsuits.",
+      "wiki": "Ride on Time",
+      "youtube": "Black Box Ride On Time Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/black-box-ride-on-time/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 4
+    },
+    {
+      "id": "1989-09-10-sebastian-coe-world-cup-silver",
+      "date": "1989-09-10",
+      "topic": "sport",
+      "text": "10 September saw the athletics **World Cup** end in Barcelona, where **Sebastian Coe** took silver in the 1500 metres behind Somalia's Abdi Bile. At 32, the double Olympic champion had spent the season ranked British number one over both 800 and 1500 metres.",
+      "wiki": "1989 IAAF World Cup",
+      "youtube": "Sebastian Coe 1989 World Cup Barcelona 1500m",
+      "source": "https://en.wikipedia.org/wiki/1989_IAAF_World_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
     },
     {
       "id": "1989-09-21-hurricane-hugo-carolinas",
@@ -5185,47 +5151,35 @@ window.ALL_DATA['1989-09'] = {
       "importance": 4
     },
     {
-      "id": "1989-09-29-dead-poets-society-uk-release",
-      "date": "1989-09-29",
+      "id": "1989-09-22-deal-barracks-bombing",
+      "date": "1989-09-22",
+      "topic": "politics",
+      "text": "22 September saw a devastating Provisional IRA bomb detonate inside the recreational centre at the **Royal Marines School of Music** in Deal, Kent. The timed 15-pound gelignite explosion caused the three-storey barracks building to collapse completely, killing **11 young bandsmen** and injuring 21 others. The tragedy sparked widespread national mourning across Britain, culminating in a poignant memorial parade through Deal by surviving bandsmen leaving empty spaces in their marching ranks.",
+      "wiki": "Deal barracks bombing",
+      "youtube": "Deal barracks bombing ITN news September 1989",
+      "source": "https://en.wikipedia.org/wiki/Deal_barracks_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1989-09-22-dead-poets-society-uk-release",
+      "date": "1989-09-22",
       "topic": "film",
-      "text": "29 September saw Peter Weir's acclaimed drama ***Dead Poets Society*** open in British cinemas, starring **Robin Williams** in an Oscar-nominated performance as unconventional English teacher John Keating at a conservative 1950s New England prep boarding school. Urging his students to \"seize the day\" (*Carpe diem*) and stand on their desks to look at the world from a different perspective, the emotionally charged film grossed over $235 million and popularized the immortal classroom salute: **\"O Captain! My Captain!\"**",
+      "text": "22 September saw Peter Weir's acclaimed drama ***Dead Poets Society*** open in British cinemas, starring **Robin Williams** in an Oscar-nominated performance as unconventional English teacher John Keating at a conservative 1950s New England prep boarding school. Urging his students to \"seize the day\" (*Carpe diem*) and stand on their desks to look at the world from a different perspective, the emotionally charged film grossed over $235 million and popularized the immortal classroom salute: **\"O Captain! My Captain!\"**",
       "wiki": "Dead Poets Society",
       "youtube": "Dead Poets Society O Captain My Captain scene 1989",
-      "source": "https://en.wikipedia.org/wiki/Dead_Poets_Society",
+      "source": "https://www.25thframe.co.uk/box-office/box-office.php?chart=19891006&full=true",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1989-09-02-black-box-ride-on-time-number-one",
-      "date": "1989-09-02",
-      "topic": "music",
-      "text": "2 September saw Italian house music trio **Black Box** ascend to number one on the UK Singles Chart with their unstoppable piano-house anthem ***Ride on Time***. Built around a soaring, uncredited vocal sample of American singer Loleatta Holloway's 1980 disco track *Love Sensation*, the euphoric rave staple held the UK top spot for six consecutive weeks, becoming the best-selling single of 1989 in the United Kingdom despite subsequent copyright lawsuits.",
-      "wiki": "Ride on Time",
-      "youtube": "Black Box Ride On Time Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/black-box-ride-on-time/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1989-09-17-seattle-sounders-championship",
-      "date": "1989-09-17",
-      "topic": "sport",
-      "text": "17 September saw the high-stakes sports drama conclude as British middle-distance runner **Sebastian Coe** confirmed his retirement from professional athletics following a farewell competition in Rome. The two-time Olympic 1500m gold medallist hung up his spikes as one of the most decorated track legends in sporting history, having set eight outdoor and three indoor world records in a storied career that defined Britain's golden era of 1980s athletics.",
-      "wiki": "Sebastian Coe",
-      "youtube": "Sebastian Coe athletics career BBC documentary",
-      "source": "https://en.wikipedia.org/wiki/Sebastian_Coe",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (16 September 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890910/7501/",
       "entries": [
         {
           "pos": 1,
@@ -5234,8 +5188,8 @@ window.ALL_DATA['1989-09'] = {
         },
         {
           "pos": 2,
-          "title": "Swing the Mood",
-          "by": "Jive Bunny and the Mastermixers"
+          "title": "Every Day (I Love You More)",
+          "by": "Jason Donovan"
         },
         {
           "pos": 3,
@@ -5244,42 +5198,52 @@ window.ALL_DATA['1989-09'] = {
         },
         {
           "pos": 4,
-          "title": "The Best",
-          "by": "Tina Turner"
+          "title": "Swing the Mood",
+          "by": "Jive Bunny and the Mastermixers"
+        },
+        {
+          "pos": 5,
+          "title": "Sowing the Seeds of Love",
+          "by": "Tears for Fears"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-September, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (September 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1989-10-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "Crazy Cars",
+          "by": "The Hit Squad"
         },
         {
           "pos": 2,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Indiana Jones and the Last Crusade",
+          "by": "US Gold"
         },
         {
           "pos": 3,
-          "title": "Ghostbusters II",
-          "by": "Activision"
+          "title": "Green Beret",
+          "by": "The Hit Squad"
         },
         {
           "pos": 4,
-          "title": "Shinobi",
-          "by": "Virgin Mastertronic"
+          "title": "RoboCop",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Enduro Racer",
+          "by": "The Hit Squad"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (1–3 September 1989)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 1–3 September 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890901&full=true ; Wikipedia has Batman at No. 1 for the week ending 7 Sep",
+      "source": "25thframe.co.uk, weekend of 1–3 September 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890901&full=true ; trade figures for the full week had Batman at No. 1, but this chart is for the weekend",
       "entries": [
         {
           "pos": 1,
@@ -5321,9 +5285,6 @@ window.ALL_DATA['1989-09'] = {
     ],
     "genre": "Cinematic Platformer",
     "director": "Jordan Mechner",
-    "reviewScore": "96%",
-    "reviewQuote": "Astonishing, lifelike human rotoscoped animation. Leaping across crumbling flagstones and duelling palace guards is pure swashbuckling magic.",
-    "reviewSource": "Computer Gaming World",
     "headline": "Rotoscoped Swashbuckling, Pressure Plates, and 60 Minutes to Live",
     "gameplay": "Created almost single-handedly over several obsessive years by young designer Jordan Mechner on the Apple II, *Prince of Persia* birthed the **cinematic platformer**. Imprisoned in the Sultan's sprawling dungeon by the treacherous Grand Vizier Jaffar, the nameless protagonist had exactly **60 real-time minutes** to escape and rescue the captive Princess. Mechner revolutionized video game traversal by filming his teenage brother running, jumping, and clambering in white clothes, meticulously tracing the film frames using **rotoscoping** to produce eerily lifelike human movement.",
     "reception": "Releasing in late 1989, *Prince of Persia* stunned the software industry with its physical realism and deadly puzzle precision. Unlike twitchy arcade jumpers, the Prince had realistic momentum: falling from great heights proved fatal, while stepping on hidden pressure plates triggered slicing steel jaws, wall darts, and falling flagstones. Critics showered its sword-duelling mechanics and cinematic tension with rave reviews.",
@@ -5337,6 +5298,18 @@ window.ALL_DATA['1989-10'] = {
   "month": "1989-10",
   "region": "UK",
   "news": [
+    {
+      "id": "1989-10-09-leipzig-monday-demonstration",
+      "date": "1989-10-09",
+      "topic": "politics",
+      "text": "9 October saw the pivotal **Monday demonstration** in Leipzig, East Germany, swell to over **70,000 peaceful citizens** chanting *\"Wir sind das Volk!\"* (\"We are the people!\") outside the St. Nicholas Church. Despite intense fears of a bloody \"Tiananmen-style\" crackdown by heavily armed Stasi and military forces, security forces refrained from firing, demonstrating that the East German communist regime had lost the will to enforce rule by terror.",
+      "wiki": "Monday demonstrations in East Germany",
+      "youtube": "Leipzig Monday demonstration October 1989 news",
+      "source": "https://en.wikipedia.org/wiki/Monday_demonstrations_in_East_Germany",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
     {
       "id": "1989-10-17-loma-prieta-earthquake",
       "date": "1989-10-17",
@@ -5362,6 +5335,18 @@ window.ALL_DATA['1989-10'] = {
       "importance": 5
     },
     {
+      "id": "1989-10-21-jive-bunny-thats-what-i-like",
+      "date": "1989-10-21",
+      "topic": "music",
+      "text": "21 October saw **Jive Bunny and the Mastermixers** return to No. 1 with *That's What I Like*, their second chart-topper in three months. It ended six weeks at the top for **Black Box** and *Ride on Time*, and held on for three weeks itself.",
+      "wiki": "That's What I Like (Jive Bunny and the Mastermixers song)",
+      "youtube": "Jive Bunny That's What I Like",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19891022/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
       "id": "1989-10-28-halloween-havoc-thunderdome",
       "date": "1989-10-28",
       "topic": "wrestling",
@@ -5372,84 +5357,70 @@ window.ALL_DATA['1989-10'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1989-10-21-lisa-stansfield-all-around-the-world-number-one",
-      "date": "1989-10-21",
-      "topic": "music",
-      "text": "21 October saw Rochdale soul singer **Lisa Stansfield** reach number one on the UK Singles Chart with her breakout hit ***All Around the World***. Co-written with Ian Devaney and Andy Morris, the sophisticated blue-eyed soul groove, famous for Stansfield's distinctive kiss-curl hairstyle and passionate vocal delivery, remained at number one for two weeks and topped the US R&B charts, a rare feat for a British female artist.",
-      "wiki": "All Around the World (Lisa Stansfield song)",
-      "youtube": "Lisa Stansfield All Around The World Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/lisa-stansfield-all-around-the-world/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1989-10-09-leipzig-monday-demonstration",
-      "date": "1989-10-09",
-      "topic": "politics",
-      "text": "9 October saw the pivotal **Monday demonstration** in Leipzig, East Germany, swell to over **70,000 peaceful citizens** chanting *\"Wir sind das Volk!\"* (\"We are the people!\") outside the St. Nicholas Church. Despite intense fears of a bloody \"Tiananmen-style\" crackdown by heavily armed Stasi and military forces, security forces refrained from firing, demonstrating that the East German communist regime had lost the will to enforce rule by terror.",
-      "wiki": "Monday demonstrations in East Germany",
-      "youtube": "Leipzig Monday demonstration October 1989 news",
-      "source": "https://en.wikipedia.org/wiki/Monday_demonstrations_in_East_Germany",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (28 October 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19891022/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "All Around the World",
-          "by": "Lisa Stansfield"
+          "title": "That's What I Like",
+          "by": "Jive Bunny and the Mastermixers"
         },
         {
           "pos": 2,
-          "title": "Ride on Time",
-          "by": "Black Box"
+          "title": "Girl I'm Gonna Miss You",
+          "by": "Milli Vanilli"
         },
         {
           "pos": 3,
+          "title": "Street Tuff",
+          "by": "Rebel MC and Double Trouble"
+        },
+        {
+          "pos": 4,
           "title": "Leave a Light On",
           "by": "Belinda Carlisle"
         },
         {
-          "pos": 4,
-          "title": "That's What I Like",
-          "by": "Jive Bunny and the Mastermixers"
+          "pos": 5,
+          "title": "Ride on Time",
+          "by": "Black Box"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-October, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (October 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1989-11-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Crazy Cars",
+          "by": "The Hit Squad"
         },
         {
           "pos": 2,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "Indiana Jones and the Last Crusade",
+          "by": "US Gold"
         },
         {
           "pos": 3,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Ghostbusters II",
-          "by": "Activision"
+          "title": "Batman: The Movie",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Yie Ar Kung-Fu",
+          "by": "The Hit Squad"
         }
       ]
     },
@@ -5499,13 +5470,10 @@ window.ALL_DATA['1989-10'] = {
     ],
     "genre": "Multi-Genre Action / Platformer",
     "director": "Mike Lamb / John O'Brien",
-    "reviewScore": "93% Crash Smash",
-    "reviewQuote": "Batmobile driving, Batwing gas balloon slicing, and grappling across Gotham. Ocean's greatest movie licence yet.",
-    "reviewSource": "Crash (Issue 70)",
     "headline": "Batmania, Batrope Grappling, and Ocean's Christmas Champion",
     "gameplay": "Securing the official video game licence to Tim Burton's Hollywood smash hit, Ocean Software crafted a multi-tier masterpiece spanning five diverse stages: grappling through the Axis Chemical Plant to confront Jack Napier, an adrenaline-pumping 3D **Batmobile driving sequence** navigating Gotham traffic with grappling-hook turns, chemical laboratory puzzle deduction, piloting the Batwing to slice Joker's poisonous parade balloons, and a climactic cathedral duel against The Joker atop the bell tower.",
-    "reception": "Released in October 1989 to coincide with the film's European theatrical premiere, *Batman: The Movie* was greeted with sensational praise. *Crash* stamped it with a 93% \"Crash Smash\", *Zzap!64* awarded it 91%, and *Computer & Video Games* praised its impeccable multi-genre variety. The game set unprecedented sales records across the UK, quickly surpassing even *RoboCop*.",
-    "impact": "*Batman: The Movie* won the prestigious **Golden Joystick Award for Game of the Year 1989**, becoming a legendary staple of British computing history and the definitive pack-in software title for the iconic Commodore 64 and Amiga 500 \"Batman Packs\" that dominated Christmas wish-lists for years.",
+    "reception": "Released on **11 September 1989** for the Commodore 64 and ZX Spectrum, with other formats soon after, it collected a run of magazine awards and reached No. 1 in the Spectrum charts.",
+    "impact": "Commodore UK bundled it with the **Amiga 500** in Batman-themed boxes from October 1989. The run sold 186,000 machines, the most successful Amiga bundle Commodore ever sold.",
     "wiki": "Batman: The Movie (video game)",
     "youtube": "Batman The Movie Ocean 1989 Amiga Spectrum gameplay",
     "source": "https://en.wikipedia.org/wiki/Batman:_The_Movie_(video_game)"
@@ -5528,6 +5496,18 @@ window.ALL_DATA['1989-11'] = {
       "importance": 5
     },
     {
+      "id": "1989-11-11-lisa-stansfield-all-around-the-world-number-one",
+      "date": "1989-11-11",
+      "topic": "music",
+      "text": "11 November saw Rochdale soul singer **Lisa Stansfield** reach number one on the UK Singles Chart with her breakout hit ***All Around the World***. Co-written with Ian Devaney and Andy Morris, the sophisticated blue-eyed soul groove, famous for Stansfield's distinctive kiss-curl hairstyle and passionate vocal delivery, remained at number one for two weeks and topped the US R&B charts, a rare feat for a British female artist.",
+      "wiki": "All Around the World (Lisa Stansfield song)",
+      "youtube": "Lisa Stansfield All Around The World Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/lisa-stansfield-all-around-the-world/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1989-11-17-velvet-revolution-prague",
       "date": "1989-11-17",
       "topic": "politics",
@@ -5538,6 +5518,18 @@ window.ALL_DATA['1989-11'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1989-11-18-cobe-satellite-launched",
+      "date": "1989-11-18",
+      "topic": "science",
+      "text": "18 November saw NASA launch the **Cosmic Background Explorer (COBE)** satellite into orbit aboard a Delta rocket from Vandenberg Air Force Base in California. Designed to measure the cosmic microwave background radiation left over from the Big Bang, COBE's subsequent discoveries provided definitive, Nobel Prize-winning observational proof for the origin and structure of the universe.",
+      "wiki": "Cosmic Background Explorer",
+      "youtube": "NASA COBE satellite launch November 1989",
+      "source": "https://en.wikipedia.org/wiki/Cosmic_Background_Explorer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1989-11-23-survivor-series-1989",
@@ -5562,25 +5554,13 @@ window.ALL_DATA['1989-11'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
-    },
-    {
-      "id": "1989-11-18-cobe-satellite-launched",
-      "date": "1989-11-18",
-      "topic": "science",
-      "text": "18 November saw NASA launch the **Cosmic Background Explorer (COBE)** satellite into orbit aboard a Delta rocket from Vandenberg Air Force Base in California. Designed to measure the cosmic microwave background radiation left over from the Big Bang, COBE's subsequent discoveries provided definitive, Nobel Prize-winning observational proof for the origin and structure of the universe.",
-      "wiki": "Cosmic Background Explorer",
-      "youtube": "NASA COBE satellite launch November 1989",
-      "source": "https://en.wikipedia.org/wiki/Cosmic_Background_Explorer",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (25 November 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19891119/7501/",
       "entries": [
         {
           "pos": 1,
@@ -5594,40 +5574,50 @@ window.ALL_DATA['1989-11'] = {
         },
         {
           "pos": 3,
-          "title": "Girl I'm Gonna Miss You",
-          "by": "Milli Vanilli"
+          "title": "Don't Know Much",
+          "by": "Linda Ronstadt and Aaron Neville"
         },
         {
           "pos": 4,
-          "title": "Homely Girl",
-          "by": "UB40"
+          "title": "Another Day in Paradise",
+          "by": "Phil Collins"
+        },
+        {
+          "pos": 5,
+          "title": "Never Too Late",
+          "by": "Kylie Minogue"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to about 18 November, Gallup via South Wales Echo)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (November 1989)",
+      "source": "https://computerhits.org/archive/south%20wales%20echo_1989-12-02_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 3,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "RoboCop",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Ghostbusters II",
-          "by": "Activision"
+          "title": "Shinobi",
+          "by": "Virgin Games"
+        },
+        {
+          "pos": 5,
+          "title": "Rampage",
+          "by": "The Hit Squad"
         }
       ]
     },
@@ -5677,12 +5667,9 @@ window.ALL_DATA['1989-11'] = {
     ],
     "genre": "Vehicular Combat / Racing",
     "director": "Hiroyuki Sakamoto",
-    "reviewScore": "95% Crash Smash",
-    "reviewQuote": "This is Nancy at Chase HQ! Fast, furious, and utterly exhilarating. Ocean's greatest conversion of the year.",
-    "reviewSource": "Crash (Issue 71)",
     "headline": "Nancy at Chase H.Q., Turbo Boosters, and High-Speed Ramming",
     "gameplay": "Adapted from Taito's coin-op arcade sensation by Ocean Software's star programmer John O'Brien, *Chase H.Q.* cast players as undercover detectives Tony Gibson and Raymond Broady of the Special Investigation Department. Behind the wheel of a black **Porsche 928**, players sped down congested highways, listening for dispatcher Nancy's radio broadcasts: **\"This is Nancy at Chase H.Q. We've got an emergency here!\"** After catching the fleeing criminal's car before the timer expired, players fired emergency nitro boosters to physically ram the suspect's vehicle into a flaming wreck to make the arrest.",
-    "reception": "Hitting home computers in November 1989, *Chase H.Q.* was greeted with universal critical acclaim. *Crash* awarded the ZX Spectrum version an astonishing 95% \"Crash Smash\", hailing its blistering frame rate, textured roadside scenery, and digitized speech shouts as technical witchcraft on 8-bit hardware. *Zzap!64* awarded it 92%, calling it the most exciting driving game on home computers.",
+    "reception": "Hitting home computers in November 1989, *Chase H.Q.* was greeted with universal critical acclaim.",
     "impact": "*Chase H.Q.* became a gigantic commercial triumph across Europe throughout late 1989, holding top spots on software charts for months. Its signature concept of using the player's vehicle as a physical weapon directly laid the design foundation for arcade racing franchises like *Burnout* and *Need for Speed: Hot Pursuit*.",
     "wiki": "Chase H.Q.",
     "youtube": "Chase HQ Spectrum 1989 gameplay",
@@ -5694,25 +5681,13 @@ window.ALL_DATA['1989-12'] = {
   "region": "UK",
   "news": [
     {
-      "id": "1989-12-25-romanian-revolution-execution-ceausescu",
-      "date": "1989-12-25",
-      "topic": "politics",
-      "text": "25 December saw the bloody climax of the **Romanian Revolution** as long-ruling dictator **Nicolae Ceaușescu** and his wife Elena were convicted of genocide and corruption by a secret military tribunal and immediately executed by a firing squad in Târgoviște. Days earlier, a hostile crowd had booed Ceaușescu during a televised speech in Bucharest, triggering mass street fighting that killed over 1,000 citizens, bringing a violent end to 42 years of communist rule in Romania.",
-      "wiki": "Romanian Revolution",
-      "youtube": "Romanian Revolution Nicolae Ceausescu execution news 1989",
-      "source": "https://en.wikipedia.org/wiki/Romanian_Revolution",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1989-12-20-operation-just-cause-panama",
-      "date": "1989-12-20",
-      "topic": "politics",
-      "text": "20 December saw the United States launch **Operation Just Cause**, deploying over 27,000 troops into Panama to overthrow de facto military dictator **Manuel Noriega**, who had been indicted on federal drug trafficking charges. Noriega sought asylum in the Vatican diplomatic mission in Panama City, where US military forces psychological warfare units blasted non-stop, blaring rock music—including The Clash and Guns N' Roses—until he surrendered on 3 January 1990.",
-      "wiki": "United States invasion of Panama",
-      "youtube": "US invasion of Panama Operation Just Cause December 1989",
-      "source": "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
+      "id": "1989-12-13-starrcade-1989-future-shock",
+      "date": "1989-12-13",
+      "topic": "wrestling",
+      "text": "13 December saw the NWA present **Starrcade 1989: Future Shock** at The Omni in Atlanta, Georgia, utilizing an innovative round-robin tournament structure across a single evening. **Sting** emerged triumphant in the Iron Man singles tournament, defeating Ric Flair in the final match with a small package pin, while The Steiner Brothers captured the Iron Team tournament, establishing Sting as the NWA's premiere rising star heading into the 1990s.",
+      "wiki": "Starrcade (1989)",
+      "youtube": "Sting vs Ric Flair Starrcade 1989 Iron Man tournament",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_(1989)",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -5730,6 +5705,18 @@ window.ALL_DATA['1989-12'] = {
       "importance": 5
     },
     {
+      "id": "1989-12-20-operation-just-cause-panama",
+      "date": "1989-12-20",
+      "topic": "politics",
+      "text": "20 December saw the United States launch **Operation Just Cause**, deploying over 27,000 troops into Panama to overthrow de facto military dictator **Manuel Noriega**, who had been indicted on federal drug trafficking charges. Noriega sought asylum in the Vatican diplomatic mission in Panama City, where US military forces psychological warfare units blasted non-stop, blaring rock music—including The Clash and Guns N' Roses—until he surrendered on 3 January 1990.",
+      "wiki": "United States invasion of Panama",
+      "youtube": "US invasion of Panama Operation Just Cause December 1989",
+      "source": "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1989-12-23-band-aid-ii-christmas-number-one",
       "date": "1989-12-23",
       "topic": "music",
@@ -5742,23 +5729,23 @@ window.ALL_DATA['1989-12'] = {
       "importance": 4
     },
     {
-      "id": "1989-12-13-starrcade-1989-future-shock",
-      "date": "1989-12-13",
-      "topic": "wrestling",
-      "text": "13 December saw the NWA present **Starrcade 1989: Future Shock** at The Omni in Atlanta, Georgia, utilizing an innovative round-robin tournament structure across a single evening. **Sting** emerged triumphant in the Iron Man singles tournament, defeating Ric Flair in the final match with a small package pin, while The Steiner Brothers captured the Iron Team tournament, establishing Sting as the NWA's premiere rising star heading into the 1990s.",
-      "wiki": "Starrcade (1989)",
-      "youtube": "Sting vs Ric Flair Starrcade 1989 Iron Man tournament",
-      "source": "https://en.wikipedia.org/wiki/Starrcade_(1989)",
+      "id": "1989-12-25-romanian-revolution-execution-ceausescu",
+      "date": "1989-12-25",
+      "topic": "politics",
+      "text": "25 December saw the bloody climax of the **Romanian Revolution** as long-ruling dictator **Nicolae Ceaușescu** and his wife Elena were convicted of genocide and corruption by a secret military tribunal and immediately executed by a firing squad in Târgoviște. Days earlier, a hostile crowd had booed Ceaușescu during a televised speech in Bucharest, triggering mass street fighting that killed over 1,000 citizens, bringing a violent end to 42 years of communist rule in Romania.",
+      "wiki": "Romanian Revolution",
+      "youtube": "Romanian Revolution Nicolae Ceausescu execution news 1989",
+      "source": "https://en.wikipedia.org/wiki/Romanian_Revolution",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (23 December 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19891217/7501/",
       "entries": [
         {
           "pos": 1,
@@ -5777,35 +5764,45 @@ window.ALL_DATA['1989-12'] = {
         },
         {
           "pos": 4,
-          "title": "Dear Jessie",
-          "by": "Madonna"
+          "title": "Get a Life",
+          "by": "Soul II Soul"
+        },
+        {
+          "pos": 5,
+          "title": "Lambada",
+          "by": "Kaoma"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to about 16 December, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (December 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-02-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Chase H.Q.",
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "title": "Batman: The Movie",
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Ghouls 'n Ghosts",
-          "by": "US Gold"
+          "title": "Ghostbusters II",
+          "by": "Activision"
         },
         {
           "pos": 4,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Operation Thunderbolt",
+          "by": "Ocean"
         }
       ]
     },
@@ -5853,9 +5850,6 @@ window.ALL_DATA['1989-12'] = {
     ],
     "genre": "Side-Scrolling Action Platformer",
     "director": "Martin Edmondson / Paul Howarth",
-    "reviewScore": "90%",
-    "reviewQuote": "An unbelievable technical tour de force. Thirteen layers of parallax scrolling and Roger Dean artwork turn the Amiga into a 16-bit dream machine.",
-    "reviewSource": "The Games Machine (Issue 21)",
     "headline": "Thirteen Layers of Parallax and 16-Bit Graphical Stunner",
     "gameplay": "Developed by Newcastle-based Reflections Interactive (led by Martin Edmondson and Paul Howarth) and published by Liverpool's Psygnosis in their signature Roger Dean-illustrated packaging, *Shadow of the Beast* followed Aarbron, a human kidnapped as a child and mutated into a monstrous warrior-servant by the Beast Lord Maletoth. Escaping through eerie alien wastelands, underground caves, and mechanical castles, Aarbron fought to regain his humanity with brutal punches and ducking sweeps.",
     "reception": "Releasing for the Commodore Amiga in late 1989, *Shadow of the Beast* blew the 16-bit gaming world away. The game utilized custom copper coprocessor coding to display up to **13 layers of multi-directional parallax scrolling** and 128 colours on screen simultaneously at a locked 50 frames per second, complemented by David Whittaker's haunting, pan-flute synthesized soundtrack.",
@@ -5877,6 +5871,18 @@ window.ALL_DATA['1990-01'] = {
       "wiki": "Manuel Noriega",
       "youtube": "Manuel Noriega surrender January 1990 ABC news",
       "source": "https://en.wikipedia.org/wiki/Manuel_Noriega",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1990-01-11-lithuania-independence-rally",
+      "date": "1990-01-11",
+      "topic": "politics",
+      "text": "11 January saw over **250,000 citizens** rally in the central square of Vilnius, Lithuania, demanding full national independence from the Soviet Union. Confronted in person by visiting Soviet leader Mikhail Gorbachev, who desperately pleaded for political unity, the crowd waved pre-Soviet national flags and chanted for sovereign freedom, setting in motion the formal secession that shattered the USSR.",
+      "wiki": "Singing Revolution",
+      "youtube": "Gorbachev in Lithuania January 1990 news",
+      "source": "https://en.wikipedia.org/wiki/Singing_Revolution",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -5906,40 +5912,28 @@ window.ALL_DATA['1990-01'] = {
       "importance": 4
     },
     {
-      "id": "1990-01-27-sinead-oconnor-nothing-compares-2-u",
+      "id": "1990-01-27-kylie-tears-on-my-pillow",
       "date": "1990-01-27",
       "topic": "music",
-      "text": "27 January saw Irish singer-songwriter **Sinéad O'Connor** ascend to number one on the UK Singles Chart with her heartbreaking interpretation of Prince's ***Nothing Compares 2 U***. Accompanied by John Maybury's iconic, tear-stained close-up music video filmed in Paris, the raw ballad dominated the UK summit for four consecutive weeks, transforming O'Connor into an international superstar.",
-      "wiki": "Nothing Compares 2 U",
-      "youtube": "Sinead OConnor Nothing Compares 2 U official video 1990",
-      "source": "https://www.officialcharts.com/songs/sinead-oconnor-nothing-compares-2-u/",
+      "text": "27 January saw **Kylie Minogue** at No. 1 with *Tears on My Pillow*, a cover of a 1950s ballad. It lasted a single week before **Sinéad O'Connor** took over.",
+      "wiki": "Tears on My Pillow",
+      "youtube": "Kylie Minogue Tears on My Pillow",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900121/7501/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1990-01-11-lithuania-independence-rally",
-      "date": "1990-01-11",
-      "topic": "politics",
-      "text": "11 January saw over **250,000 citizens** rally in the central square of Vilnius, Lithuania, demanding full national independence from the Soviet Union. Confronted in person by visiting Soviet leader Mikhail Gorbachev, who desperately pleaded for political unity, the crowd waved pre-Soviet national flags and chanted for sovereign freedom, setting in motion the formal secession that shattered the USSR.",
-      "wiki": "Singing Revolution",
-      "youtube": "Gorbachev in Lithuania January 1990 news",
-      "source": "https://en.wikipedia.org/wiki/Singing_Revolution",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
+      "importance": 2
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (27 January 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900121/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Nothing Compares 2 U",
-          "by": "Sinéad O'Connor"
+          "title": "Tears on My Pillow",
+          "by": "Kylie Minogue"
         },
         {
           "pos": 2,
@@ -5948,40 +5942,50 @@ window.ALL_DATA['1990-01'] = {
         },
         {
           "pos": 3,
-          "title": "Tears on My Pillow",
-          "by": "Kylie Minogue"
+          "title": "Nothing Compares 2 U",
+          "by": "Sinéad O'Connor"
         },
         {
           "pos": 4,
-          "title": "Going Doally",
-          "by": "Reeves and Mortimer"
+          "title": "Touch Me",
+          "by": "49ers"
+        },
+        {
+          "pos": 5,
+          "title": "Got to Have Your Love",
+          "by": "Mantronix featuring Wondress"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to about 13 January, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (January 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-03-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 2,
           "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Turbo Out Run",
+          "by": "US Gold"
+        },
+        {
+          "pos": 5,
+          "title": "Buggy Boy",
+          "by": "Encore"
         }
       ]
     },
@@ -6027,12 +6031,9 @@ window.ALL_DATA['1990-01'] = {
     ],
     "genre": "Hack and Slash / Beat 'em Up",
     "director": "Makoto Uchida",
-    "reviewScore": "91%",
-    "reviewQuote": "An unbelievable home arcade conversion. The Mega Drive has brought real coin-op fantasy into our living rooms.",
-    "reviewSource": "Mean Machines (Issue 1)",
     "headline": "Barbaric Blades, Magic Potions, and 16-Bit Living Room Glory",
     "gameplay": "Adapted directly from Sega's arcade hit by a dedicated internal console team, *Golden Axe* on the Mega Drive proved that Sega's 16-bit hardware could deliver uncompromising arcade experiences at home. Choosing between Ax Battler, Tyris Flare, and Gilius Thunderhead, players battled Death Adder's brutal army across the Turtle Village and the Eagle Island. Crucially, the home console version expanded upon the arcade coin-op by adding an **exclusive Duel Mode** and an entire extra final castle stage confronting Death Adder himself.",
-    "reception": "Hitting UK and European import shops in January 1990, *Golden Axe* was praised as a technological triumph. Critics marvelled that the Mega Drive's 68000 processor faithfully reproduced the massive character sprites, ground-shaking magic animations, and digitized death groans with almost zero slowdown. *Computer & Video Games* awarded it 91%, cementing it as an essential early purchase.",
+    "reception": "Hitting UK and European import shops in January 1990, *Golden Axe* was praised as a technological triumph. Critics marvelled that the Mega Drive's 68000 processor faithfully reproduced the massive character sprites, ground-shaking magic animations, and digitized death groans with almost zero slowdown.",
     "impact": "*Golden Axe* was a cornerstone software pillar in establishing the Sega Mega Drive / Genesis as a hip, mature alternative to the 8-bit Nintendo Entertainment System, demonstrating the immense gulf in power between 8-bit and 16-bit gaming eras.",
     "wiki": "Golden Axe (video game)",
     "youtube": "Golden Axe Sega Genesis Mega Drive 1990 gameplay",
@@ -6043,6 +6044,18 @@ window.ALL_DATA['1990-02'] = {
   "month": "1990-02",
   "region": "UK",
   "news": [
+    {
+      "id": "1990-02-03-sinead-oconnor-nothing-compares-2-u",
+      "date": "1990-02-03",
+      "topic": "music",
+      "text": "3 February saw Irish singer-songwriter **Sinéad O'Connor** ascend to number one on the UK Singles Chart with her heartbreaking interpretation of Prince's ***Nothing Compares 2 U***. Accompanied by John Maybury's iconic, tear-stained close-up music video filmed in Paris, the raw ballad dominated the UK summit for four consecutive weeks, transforming O'Connor into an international superstar.",
+      "wiki": "Nothing Compares 2 U",
+      "youtube": "Sinead OConnor Nothing Compares 2 U official video 1990",
+      "source": "https://www.officialcharts.com/songs/sinead-oconnor-nothing-compares-2-u/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
     {
       "id": "1990-02-11-nelson-mandela-released",
       "date": "1990-02-11",
@@ -6090,72 +6103,70 @@ window.ALL_DATA['1990-02'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1990-02-24-beats-international-dub-be-good-to-me",
-      "date": "1990-02-24",
-      "topic": "music",
-      "text": "24 February saw Norman Cook's electronic collective **Beats International** climb to number one on the UK Singles Chart with ***Dub Be Good to Me***. Featuring lead vocals from Lindy Layton and borrowing the iconic bassline from The Clash's *The Guns of Brixton*, the breezy dub-reggae crossover held the top spot for four consecutive weeks and served as the international launchpad for Cook's subsequent mega-career as Fatboy Slim.",
-      "wiki": "Dub Be Good to Me",
-      "youtube": "Beats International Dub Be Good To Me Top of the Pops 1990",
-      "source": "https://www.officialcharts.com/songs/beats-international-dub-be-good-to-me/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (24 February 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900218/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Dub Be Good to Me",
-          "by": "Beats International"
-        },
-        {
-          "pos": 2,
           "title": "Nothing Compares 2 U",
           "by": "Sinéad O'Connor"
         },
         {
+          "pos": 2,
+          "title": "Dub Be Good to Me",
+          "by": "Beats International featuring Lindy Layton"
+        },
+        {
           "pos": 3,
-          "title": "Get Up! (Before the Night Is Over)",
-          "by": "Technotronic"
+          "title": "Get Up (Before the Night Is Over)",
+          "by": "Technotronic featuring Ya Kid K"
         },
         {
           "pos": 4,
-          "title": "Enjoy the Silence",
-          "by": "Depeche Mode"
+          "title": "I Don't Know Anybody Else",
+          "by": "Black Box"
+        },
+        {
+          "pos": 5,
+          "title": "How Am I Supposed to Live Without You",
+          "by": "Michael Bolton"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to about 17 February, Gallup via South Wales Echo)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (February 1990)",
+      "source": "https://computerhits.org/archive/south%20wales%20echo_1990-03-03_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 2,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 3,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Chase H.Q.",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Ghouls 'n Ghosts",
-          "by": "US Gold"
+          "title": "Buggy Boy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Ghosts 'n Goblins",
+          "by": "Encore"
         }
       ]
     },
@@ -6201,9 +6212,6 @@ window.ALL_DATA['1990-02'] = {
     ],
     "genre": "Role-Playing Game (JRPG)",
     "director": "Yuji Horii",
-    "reviewScore": "37/40",
-    "reviewQuote": "An episodic narrative marvel. Splitting the epic across distinct character chapters was a stroke of storytelling genius.",
-    "reviewSource": "Famitsu",
     "headline": "Five Chapters, Autonomous AI, and Horii's Narrative Peak",
     "gameplay": "Penned by writer Yuji Horii with character art by Akira Toriyama, *Dragon Quest IV* broke radical ground for 8-bit console RPGs by adopting an **episodic, multi-chapter narrative structure**. Instead of controlling a single band of heroes from start to finish, the first four chapters followed separate characters with unique playstyles—Ragnar McRyan the soldier, Princess Alena the martial artist, Torneko Taloon the merchant running his own shop, and Meena and Maya seeking vengeance—before Chapter Five united all companions under the Hero to battle Psaro the Manslayer.",
     "reception": "Launching in Japan on 11 February 1990, *Dragon Quest IV* was greeted with massive, orderly weekend queues outside retail outlets. Critics showered praise on its innovative **Tactics AI system**, where party members acted autonomously based on behavioral doctrines assigned by the player. It sold over three million copies in Japan alone within months.",
@@ -6218,16 +6226,16 @@ window.ALL_DATA['1990-03'] = {
   "region": "UK",
   "news": [
     {
-      "id": "1990-03-31-poll-tax-riot-london",
-      "date": "1990-03-31",
-      "topic": "politics",
-      "text": "31 March saw central London plunge into chaotic civil unrest during the **Trafalgar Square Poll Tax riot**. Over 200,000 demonstrators gathered in the capital to protest Margaret Thatcher's deeply unpopular Community Charge. When police blocked the entrance to Whitehall, violent street battles erupted throughout Trafalgar Square and the West End, leaving buildings looted, cars set ablaze, 541 police officers and civilians injured, and 339 arrested, fatally mortally wounding Thatcher's premiership.",
-      "wiki": "Poll tax riots",
-      "youtube": "Poll Tax riot Trafalgar Square 31 March 1990 ITN news",
-      "source": "https://en.wikipedia.org/wiki/Poll_tax_riots",
+      "id": "1990-03-03-beats-international-dub-be-good-to-me",
+      "date": "1990-03-03",
+      "topic": "music",
+      "text": "3 March saw Norman Cook's electronic collective **Beats International** climb to number one on the UK Singles Chart with ***Dub Be Good to Me***. Featuring lead vocals from Lindy Layton and borrowing the iconic bassline from The Clash's *The Guns of Brixton*, the breezy dub-reggae crossover held the top spot for four consecutive weeks and served as the international launchpad for Cook's subsequent mega-career as Fatboy Slim.",
+      "wiki": "Dub Be Good to Me",
+      "youtube": "Beats International Dub Be Good To Me Top of the Pops 1990",
+      "source": "https://www.officialcharts.com/songs/beats-international-dub-be-good-to-me/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 3
     },
     {
       "id": "1990-03-11-lithuania-declares-independence",
@@ -6257,13 +6265,25 @@ window.ALL_DATA['1990-03'] = {
       "id": "1990-03-23-pretty-woman-premiere",
       "date": "1990-03-23",
       "topic": "film",
-      "text": "23 March saw Garry Marshall release the romantic comedy ***Pretty Woman*** in cinemas, starring Richard Gere as ruthless corporate raider Edward Lewis and **Julia Roberts** in an electrifying, star-making turn as Hollywood Boulevard escort Vivian Ward. Filled with iconic Rodeo Drive shopping montages and Roy Orbison songs, the Cinderella-inspired romance grossed over $463 million, making Roberts the undisputed box-office queen of the 1990s.",
+      "text": "23 March saw Garry Marshall release the romantic comedy ***Pretty Woman*** in North American cinemas, starring Richard Gere as ruthless corporate raider Edward Lewis and **Julia Roberts** in an electrifying, star-making turn as Hollywood Boulevard escort Vivian Ward. Filled with iconic Rodeo Drive shopping montages and Roy Orbison songs, the Cinderella-inspired romance grossed over $463 million, making Roberts the undisputed box-office queen of the 1990s.",
       "wiki": "Pretty Woman",
       "youtube": "Pretty Woman original theatrical trailer 1990",
       "source": "https://en.wikipedia.org/wiki/Pretty_Woman",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1990-03-31-poll-tax-riot-london",
+      "date": "1990-03-31",
+      "topic": "politics",
+      "text": "31 March saw central London plunge into chaotic civil unrest during the **Trafalgar Square Poll Tax riot**. Over 200,000 demonstrators gathered in the capital to protest Margaret Thatcher's deeply unpopular Community Charge. When police blocked the entrance to Whitehall, violent street battles erupted throughout Trafalgar Square and the West End, leaving buildings looted, cars set ablaze, 541 police officers and civilians injured, and 339 arrested, fatally mortally wounding Thatcher's premiership.",
+      "wiki": "Poll tax riots",
+      "youtube": "Poll Tax riot Trafalgar Square 31 March 1990 ITN news",
+      "source": "https://en.wikipedia.org/wiki/Poll_tax_riots",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
     },
     {
       "id": "1990-03-31-snap-the-power-number-one",
@@ -6280,9 +6300,9 @@ window.ALL_DATA['1990-03'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (31 March 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900325/7501/",
       "entries": [
         {
           "pos": 1,
@@ -6296,40 +6316,50 @@ window.ALL_DATA['1990-03'] = {
         },
         {
           "pos": 3,
-          "title": "Dub Be Good to Me",
-          "by": "Beats International"
+          "title": "Strawberry Fields Forever",
+          "by": "Candy Flip"
         },
         {
           "pos": 4,
           "title": "Blue Savannah",
           "by": "Erasure"
+        },
+        {
+          "pos": 5,
+          "title": "Dub Be Good to Me",
+          "by": "Beats International featuring Lindy Layton"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-March, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (March 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-04-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 2,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 3,
-          "title": "Rainbow Islands",
-          "by": "Ocean Software"
+          "title": "Ikari Warriors",
+          "by": "Encore"
         },
         {
           "pos": 4,
-          "title": "Puzznic",
-          "by": "Ocean Software"
+          "title": "Buggy Boy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Rainbow Islands",
+          "by": "Ocean"
         }
       ]
     },
@@ -6377,12 +6407,9 @@ window.ALL_DATA['1990-03'] = {
     ],
     "genre": "Run and Gun / Action Platformer",
     "director": "Manfred Trenz",
-    "reviewScore": "96% Gold Medal",
-    "reviewQuote": "A technical triumph of astonishing magnitude. Huge sprawling levels, devastating weapons, and Chris Hülsbeck's god-tier soundtrack.",
-    "reviewSource": "Zzap!64 (Issue 62)",
     "headline": "Sprawling Alien Mazes and Hülsbeck's Chiptune Symphony",
     "gameplay": "Created by solo German programming genius Manfred Trenz on the Commodore 64, *Turrican* took the multi-directional action shooting of *Metroid* and married it with the blisteringly fast run-and-gun combat of *Contra*. Donning a bio-mechanical combat suit on the lost colony of Alterra, players navigated five massive, non-linear multi-screen worlds packed with secret alcoves, wielding multi-directional laser beams, bouncing smart mines, and morphing into an invulnerable **buzzsaw gyroscope wheel** to lay down carpet bombs.",
-    "reception": "Releasing in March 1990, *Turrican* blew European home computer gamers away. *Zzap!64* awarded it an astonishing 96% \"Gold Medal\", *The Games Machine* gave it 93%, and *Amiga Power* later named its 16-bit conversion one of the greatest shooters in history. Particular reverence was directed at composer **Chris Hülsbeck**, whose epic, prog-rock synth soundtrack pushed the C64 SID chip and Amiga Paula sound chip to their absolute outer limits.",
+    "reception": "Releasing in March 1990, *Turrican* blew European home computer gamers away. Particular reverence was directed at composer **Chris Hülsbeck**, whose epic, prog-rock synth soundtrack pushed the C64 SID chip and Amiga Paula sound chip to their absolute outer limits.",
     "impact": "*Turrican* established European home computer developers as masters of sprawling, exploratory action shooters. It launched a revered franchise across 16-bit systems, proving that Western microcomputer games could match and even exceed Japanese arcade titles in scale and mechanical depth.",
     "wiki": "Turrican",
     "youtube": "Turrican C64 1990 original gameplay Chris Hulsbeck",
@@ -6401,18 +6428,6 @@ window.ALL_DATA['1990-04'] = {
       "wiki": "WrestleMania VI",
       "youtube": "Hulk Hogan vs Ultimate Warrior WrestleMania 6 1990",
       "source": "https://en.wikipedia.org/wiki/WrestleMania_VI",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1990-04-24-hubble-space-telescope-launch",
-      "date": "1990-04-24",
-      "topic": "science",
-      "text": "24 April saw NASA successfully deploy the **Hubble Space Telescope** into low Earth orbit aboard Space Shuttle *Discovery* (mission STS-31) from Kennedy Space Center, Florida. Designed to observe the cosmos free from the distorting effects of the Earth's atmosphere, the $1.5 billion observatory soon revealed a devastating spherical aberration in its primary mirror, sparking public controversy that was triumphantly resolved three years later by a daring space shuttle repair mission.",
-      "wiki": "Hubble Space Telescope",
-      "youtube": "Hubble Space Telescope launch STS-31 April 1990",
-      "source": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -6452,13 +6467,25 @@ window.ALL_DATA['1990-04'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
+    },
+    {
+      "id": "1990-04-24-hubble-space-telescope-launch",
+      "date": "1990-04-24",
+      "topic": "science",
+      "text": "24 April saw NASA successfully deploy the **Hubble Space Telescope** into low Earth orbit aboard Space Shuttle *Discovery* (mission STS-31) from Kennedy Space Center, Florida. Designed to observe the cosmos free from the distorting effects of the Earth's atmosphere, the $1.5 billion observatory soon revealed a devastating spherical aberration in its primary mirror, sparking public controversy that was triumphantly resolved three years later by a daring space shuttle repair mission.",
+      "wiki": "Hubble Space Telescope",
+      "youtube": "Hubble Space Telescope launch STS-31 April 1990",
+      "source": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (21 April 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900415/7501/",
       "entries": [
         {
           "pos": 1,
@@ -6467,45 +6494,55 @@ window.ALL_DATA['1990-04'] = {
         },
         {
           "pos": 2,
-          "title": "The Power",
-          "by": "Snap!"
+          "title": "Black Velvet",
+          "by": "Alannah Myles"
         },
         {
           "pos": 3,
-          "title": "Love Shack",
-          "by": "The B-52's"
+          "title": "The Power",
+          "by": "Snap!"
         },
         {
           "pos": 4,
           "title": "Kingston Town",
           "by": "UB40"
+        },
+        {
+          "pos": 5,
+          "title": "Opposites Attract",
+          "by": "Paula Abdul with the Wild Pair"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-April, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (April 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-05-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Rainbow Islands",
-          "by": "Ocean Software"
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 2,
-          "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 3,
-          "title": "Puzznic",
-          "by": "Ocean Software"
+          "title": "Rock Star Ate My Hamster",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Rainbow Islands",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Thomas the Tank Engine & Friends",
+          "by": "Alternative"
         }
       ]
     },
@@ -6551,9 +6588,6 @@ window.ALL_DATA['1990-04'] = {
     ],
     "genre": "Role-Playing Game (JRPG)",
     "director": "Hironobu Sakaguchi",
-    "reviewScore": "36/40",
-    "reviewQuote": "A towering high-water mark for the 8-bit Famicom. The job-switching system and summon magic are perfection.",
-    "reviewSource": "Famitsu",
     "headline": "Job Classes, Summoned Monsters, and the 8-Bit Crystal Peak",
     "gameplay": "Directed by Hironobu Sakaguchi with battle programming by Nasir Gebelli and an iconic soundtrack by Nobuo Uematsu, *Final Fantasy III* took the 8-bit Famicom to its absolute technical limits. Following four orphan youths blessed by the Wind Crystal, the game introduced the revolutionary **Job System**, allowing players to freely reassign character classes mid-game across 22 vocations (including White Mage, Dragoon, Ninja, and Sage). It was also the very first entry to introduce **Summon Magic**, allowing casters to call Bahamut, Shiva, and Ifrit directly into battle.",
     "reception": "Releasing in Japan on 27 April 1990, *Final Fantasy III* was hailed as a tour de force, pushing past the limitations of the aging Famicom hardware with sprawling multi-tier airships (the *Invincible*) and breathtaking visual detail. It sold 1.4 million cartridges in Japan, solidifying Square as Enix's fiercest rival in the golden age of JRPGs.",
@@ -6567,42 +6601,6 @@ window.ALL_DATA['1990-05'] = {
   "month": "1990-05",
   "region": "UK",
   "news": [
-    {
-      "id": "1990-05-22-yemeni-unification",
-      "date": "1990-05-22",
-      "topic": "politics",
-      "text": "22 May saw North Yemen (the Yemen Arab Republic) and South Yemen (the Marxist People's Democratic Republic of Yemen) officially unite to establish the unified **Republic of Yemen**. Following decades of Cold War border skirmishes and ideological proxy warfare, the historic reunification was celebrated in Aden, with northern leader **Ali Abdullah Saleh** assuming office as the new republic's President.",
-      "wiki": "Yemeni unification",
-      "youtube": "Yemen unification ceremony May 1990 news",
-      "source": "https://en.wikipedia.org/wiki/Yemeni_unification",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1990-05-29-boris-yeltsin-elected-russian-parliament",
-      "date": "1990-05-29",
-      "topic": "politics",
-      "text": "29 May saw populist political maverick **Boris Yeltsin** elected Chairman of the Supreme Soviet of the Russian SFSR on the third round of balloting in Moscow, despite fierce personal opposition from Soviet President Mikhail Gorbachev. Yeltsin's dramatic triumph made him the de facto leader of the Russian republic, immediately setting up a titanic constitutional rivalry between Russian national sovereignty and the central Soviet apparatus.",
-      "wiki": "Boris Yeltsin",
-      "youtube": "Boris Yeltsin elected Russian leader May 1990 BBC news",
-      "source": "https://en.wikipedia.org/wiki/Boris_Yeltsin",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1990-05-25-back-to-the-future-part-iii-premiere",
-      "date": "1990-05-25",
-      "topic": "film",
-      "text": "25 May saw Robert Zemeckis release ***Back to the Future Part III*** in cinemas, wrapping up the beloved time-travel trilogy in the Old West of 1885. Starring **Michael J. Fox** as Marty McFly (adopting the moniker \"Clint Eastwood\") and Christopher Lloyd as Doc Brown falling head-over-heels in love with frontier schoolteacher Clara Clayton (Mary Steenburgen), the train-powered Western romp grossed $244 million and delivered a heartwarming, critically acclaimed farewell to the DeLorean.",
-      "wiki": "Back to the Future Part III",
-      "youtube": "Back to the Future Part 3 theatrical trailer 1990",
-      "source": "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
     {
       "id": "1990-05-12-adamski-seal-killer-number-one",
       "date": "1990-05-12",
@@ -6626,60 +6624,106 @@ window.ALL_DATA['1990-05'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
+    },
+    {
+      "id": "1990-05-22-yemeni-unification",
+      "date": "1990-05-22",
+      "topic": "politics",
+      "text": "22 May saw North Yemen (the Yemen Arab Republic) and South Yemen (the Marxist People's Democratic Republic of Yemen) officially unite to establish the unified **Republic of Yemen**. Following decades of Cold War border skirmishes and ideological proxy warfare, the historic reunification was celebrated in Aden, with northern leader **Ali Abdullah Saleh** assuming office as the new republic's President.",
+      "wiki": "Yemeni unification",
+      "youtube": "Yemen unification ceremony May 1990 news",
+      "source": "https://en.wikipedia.org/wiki/Yemeni_unification",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1990-05-25-back-to-the-future-part-iii-premiere",
+      "date": "1990-05-25",
+      "topic": "film",
+      "text": "25 May saw Robert Zemeckis release ***Back to the Future Part III*** in North American cinemas, wrapping up the beloved time-travel trilogy in the Old West of 1885. Starring **Michael J. Fox** as Marty McFly (adopting the moniker \"Clint Eastwood\") and Christopher Lloyd as Doc Brown falling head-over-heels in love with frontier schoolteacher Clara Clayton (Mary Steenburgen), the train-powered Western romp grossed $244 million and delivered a heartwarming, critically acclaimed farewell to the DeLorean.",
+      "wiki": "Back to the Future Part III",
+      "youtube": "Back to the Future Part 3 theatrical trailer 1990",
+      "source": "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1990-05-29-boris-yeltsin-elected-russian-parliament",
+      "date": "1990-05-29",
+      "topic": "politics",
+      "text": "29 May saw populist political maverick **Boris Yeltsin** elected Chairman of the Supreme Soviet of the Russian SFSR on the third round of balloting in Moscow, despite fierce personal opposition from Soviet President Mikhail Gorbachev. Yeltsin's dramatic triumph made him the de facto leader of the Russian republic, immediately setting up a titanic constitutional rivalry between Russian national sovereignty and the central Soviet apparatus.",
+      "wiki": "Boris Yeltsin",
+      "youtube": "Boris Yeltsin elected Russian leader May 1990 BBC news",
+      "source": "https://en.wikipedia.org/wiki/Boris_Yeltsin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (19 May 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900513/7501/",
       "entries": [
         {
           "pos": 1,
           "title": "Killer",
-          "by": "Adamski & Seal"
+          "by": "Adamski"
         },
         {
           "pos": 2,
-          "title": "Vogue",
-          "by": "Madonna"
+          "title": "Better the Devil You Know",
+          "by": "Kylie Minogue"
         },
         {
           "pos": 3,
-          "title": "Dirty Cash (Money Talks)",
+          "title": "Dirty Cash",
           "by": "The Adventures of Stevie V"
         },
         {
           "pos": 4,
-          "title": "Better the Devil You Know",
-          "by": "Kylie Minogue"
+          "title": "Cover Girl",
+          "by": "New Kids on the Block"
+        },
+        {
+          "pos": 5,
+          "title": "Opposites Attract",
+          "by": "Paula Abdul with the Wild Pair"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-May, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (May 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-06-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Rainbow Islands",
-          "by": "Ocean Software"
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 2,
-          "title": "Puzznic",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 3,
-          "title": "Pipe Mania",
-          "by": "Empire"
+          "title": "Indiana Jones and the Temple of Doom",
+          "by": "Kixx"
         },
         {
           "pos": 4,
-          "title": "Bloodwych",
-          "by": "Mirrorsoft"
+          "title": "Rock Star Ate My Hamster",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Buggy Boy",
+          "by": "Encore"
         }
       ]
     },
@@ -6726,12 +6770,9 @@ window.ALL_DATA['1990-05'] = {
     ],
     "genre": "Top-Down Football / Sports",
     "director": "Dino Dini",
-    "reviewScore": "96%",
-    "reviewQuote": "The greatest football game ever conceived. Fast, surgical, and utterly uncompromising in its technical brilliance.",
-    "reviewSource": "Amiga Format (Issue 12)",
     "headline": "Aftertouch Curves, Overhead View, and Dino Dini's Football Masterpiece",
     "gameplay": "Created by Bristol-based coding virtuoso Dino Dini for Anco Software on the Commodore Amiga and Atari ST, *Kick Off 2* perfected the overhead simulation of association football. Unlike arcade games where the ball glued magically to a striker's boots, Dini's physics engine treated the ball as a completely independent, rolling projectile: players had to tap the joystick precisely to dribble, calculate defensive sliding tackles, bend shots around goalkeepers using **aftertouch swerve**, and master set-piece routines.",
-    "reception": "Arriving on 16-bit computers in May 1990 just in time for the Italia '90 World Cup, *Kick Off 2* received ecstatic, worshipful reviews. *Amiga Format* awarded it a dazzling 96%, *The One* gave it 94%, and *CU Amiga* stamped it with 95%. Critics universally proclaimed it the undisputed king of computer football, citing its ferocious tempo and infinite skill ceiling.",
+    "reception": "Arriving on 16-bit computers in May 1990 just in time for the Italia '90 World Cup, *Kick Off 2* received ecstatic, worshipful reviews. Critics universally proclaimed it the undisputed king of computer football, citing its ferocious tempo and infinite skill ceiling.",
     "impact": "*Kick Off 2* sparked intense international competitive leagues and tournaments across Europe and established the high-speed overhead football template that defined 1990s computer gaming, directly inspiring Jon Hare's legendary response with *Sensible Soccer* two years later.",
     "wiki": "Kick Off 2",
     "youtube": "Kick Off 2 Amiga 1990 gameplay Dino Dini",
@@ -6742,6 +6783,30 @@ window.ALL_DATA['1990-06'] = {
   "month": "1990-06",
   "region": "UK",
   "news": [
+    {
+      "id": "1990-06-01-total-recall-premiere",
+      "date": "1990-06-01",
+      "topic": "film",
+      "text": "1 June saw Paul Verhoeven's sci-fi action thriller ***Total Recall***, loosely adapted from Philip K. Dick's story *We Can Remember It for You Wholesale*, explode into North American cinemas. Starring **Arnold Schwarzenegger** as construction worker Douglas Quaid discovering his memory has been artificially wiped and Sharon Stone as his lethal double-agent wife, the $65 million spectacle delivered jaw-dropping practical mutant effects, Martian shootouts, and mind-bending reality twists, grossing over $261 million.",
+      "wiki": "Total Recall (1990 film)",
+      "youtube": "Total Recall 1990 theatrical trailer Arnold Schwarzenegger",
+      "source": "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1990-06-01-chemical-weapons-accord-bush-gorbachev",
+      "date": "1990-06-01",
+      "topic": "politics",
+      "text": "1 June saw US President George H. W. Bush and Soviet leader Mikhail Gorbachev sign the historic **Chemical Weapons Accord** during a high-stakes summit in Washington D.C. The bilateral treaty committed both superpowers to halt all production of chemical weapons immediately and systematically destroy at least 80% of their existing chemical munitions stockpiles, marking a monumental step toward dismantling Cold War arsenals.",
+      "wiki": "1990 Chemical Weapons Accord",
+      "youtube": "Bush Gorbachev chemical weapons treaty Washington 1990",
+      "source": "https://en.wikipedia.org/wiki/1990_Chemical_Weapons_Accord",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
     {
       "id": "1990-06-08-italia-90-world-cup-kicks-off",
       "date": "1990-06-08",
@@ -6755,18 +6820,6 @@ window.ALL_DATA['1990-06'] = {
       "importance": 5
     },
     {
-      "id": "1990-06-01-total-recall-premiere",
-      "date": "1990-06-01",
-      "topic": "film",
-      "text": "1 June saw Paul Verhoeven's sci-fi action thriller ***Total Recall***, loosely adapted from Philip K. Dick's story *We Can Remember It for You Wholesale*, explode into cinemas. Starring **Arnold Schwarzenegger** as construction worker Douglas Quaid discovering his memory has been artificially wiped and Sharon Stone as his lethal double-agent wife, the $65 million spectacle delivered jaw-dropping practical mutant effects, Martian shootouts, and mind-bending reality twists, grossing over $261 million.",
-      "wiki": "Total Recall (1990 film)",
-      "youtube": "Total Recall 1990 theatrical trailer Arnold Schwarzenegger",
-      "source": "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1990-06-09-new-order-world-in-motion-number-one",
       "date": "1990-06-09",
       "topic": "music",
@@ -6774,18 +6827,6 @@ window.ALL_DATA['1990-06'] = {
       "wiki": "World in Motion",
       "youtube": "New Order World in Motion official video John Barnes rap 1990",
       "source": "https://www.officialcharts.com/songs/new-order-world-in-motion/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1990-06-01-chemical-weapons-accord-bush-gorbachev",
-      "date": "1990-06-01",
-      "topic": "politics",
-      "text": "1 June saw US President George H. W. Bush and Soviet leader Mikhail Gorbachev sign the historic **Chemical Weapons Accord** during a high-stakes summit in Washington D.C. The bilateral treaty committed both superpowers to halt all production of chemical weapons immediately and systematically destroy at least 80% of their existing chemical munitions stockpiles, marking a monumental step toward dismantling Cold War arsenals.",
-      "wiki": "Chemical Weapons Convention",
-      "youtube": "Bush Gorbachev chemical weapons treaty Washington 1990",
-      "source": "https://en.wikipedia.org/wiki/Chemical_Weapons_Convention",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -6805,56 +6846,66 @@ window.ALL_DATA['1990-06'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (16 June 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900610/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "World in Motion",
-          "by": "New Order"
+          "title": "World in Motion...",
+          "by": "Englandneworder"
         },
         {
           "pos": 2,
-          "title": "It Must Have Been Love",
-          "by": "Roxette"
+          "title": "Step by Step",
+          "by": "New Kids on the Block"
         },
         {
           "pos": 3,
-          "title": "Killer",
-          "by": "Adamski & Seal"
+          "title": "Hear the Drummer (Get Wicked)",
+          "by": "Chad Jackson"
         },
         {
           "pos": 4,
-          "title": "Ooops Up",
-          "by": "Snap!"
+          "title": "Killer",
+          "by": "Adamski"
+        },
+        {
+          "pos": 5,
+          "title": "Sacrifice / Healing Hands",
+          "by": "Elton John"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-June, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (June 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-07-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Kick Off 2",
-          "by": "Anco Software"
-        },
-        {
-          "pos": 2,
           "title": "Italy 1990",
           "by": "US Gold"
         },
         {
+          "pos": 2,
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
+        },
+        {
           "pos": 3,
-          "title": "Rainbow Islands",
-          "by": "Ocean Software"
+          "title": "Pro Boxing Simulator",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "World Cup Soccer: Italia '90",
-          "by": "Virgin Mastertronic"
+          "title": "Paperboy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Yogi's Great Escape",
+          "by": "Hi-Tec"
         }
       ]
     },
@@ -6900,12 +6951,9 @@ window.ALL_DATA['1990-06'] = {
     ],
     "genre": "Platformer",
     "director": "Shigeru Miyamoto / Takashi Tezuka",
-    "reviewScore": "98%",
-    "reviewQuote": "The greatest 8-bit platformer ever built. Overflowing with secrets, Raccoon suits, and pure unadulterated joy.",
-    "reviewSource": "Mean Machines (Issue 1)",
     "headline": "Batmania for Mario: The Golden Age of NES Platforming",
     "gameplay": "Promoted relentlessly across the West through the Hollywood movie *The Wizard* (where Fred Savage's character famously unveiled it in a tournament), *Super Mario Bros. 3* arrived on Western NES consoles in mid-1990. Directed by Shigeru Miyamoto and Takashi Tezuka, the game introduced the world to **Raccoon Mario** (taking flight with a swishing tail), Frog Suits, Tanooki Suits, and eight massive themed worlds (including the surreal Giant Land) navigated via an interactive overhead map.",
-    "reception": "Releasing across North America and Europe throughout mid-1990, *Super Mario Bros. 3* sparked absolute retail hysteria. Department stores sold out instantly, with delivery trucks under armed watch. *Mean Machines* awarded it an astonishing 98%, calling it the finest platformer ever constructed on any system, praising its responsive inertia, immaculate secrets, and Koji Kondo's timeless musical score.",
+    "reception": "Releasing across North America and Europe throughout mid-1990, *Super Mario Bros. 3* sparked absolute retail hysteria. Department stores sold out instantly, with delivery trucks under armed watch.",
     "impact": "Selling over **17 million copies**, *Super Mario Bros. 3* generated over $500 million in revenue, surpassing the box office hauls of contemporary Hollywood blockbusters and cementing Mario as the undisputed king of popular entertainment at the dawn of the 1990s.",
     "wiki": "Super Mario Bros. 3",
     "youtube": "Super Mario Bros 3 NES Western commercial 1990",
@@ -6981,9 +7029,21 @@ window.ALL_DATA['1990-07'] = {
       "date": "1990-07-27",
       "topic": "politics",
       "text": "27 July saw the Supreme Soviet of the **Byelorussian SSR** formally adopt the **Declaration of State Sovereignty**, declaring the supremacy of Belarusian laws over Soviet central legislation. Marking a vital step in the accelerating dissolution of the USSR, the parliament declared the republic's intention to establish a democratic state, independent foreign policy, and **non-nuclear territory**.",
-      "wiki": "Declaration of State Sovereignty of Belarus",
+      "wiki": "Declaration of State Sovereignty of the Byelorussian Soviet Socialist Republic",
       "youtube": "Belarus independence declaration 1990 archive news",
-      "source": "https://en.wikipedia.org/wiki/Declaration_of_State_Sovereignty_of_Belarus",
+      "source": "https://en.wikipedia.org/wiki/Declaration_of_State_Sovereignty_of_the_Byelorussian_Soviet_Socialist_Republic",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1990-07-28-turtle-power-number-one",
+      "date": "1990-07-28",
+      "topic": "music",
+      "text": "28 July saw hip-hop duo Partners in Kryme conquer the top of the UK Singles Chart with ***Turtle Power!***, the infectious soundtrack theme from the smash-hit live-action film ***Teenage Mutant Ninja Turtles***. Despite famously misidentifying Raphael as the team's leader in its lyrics, the fast-paced rap track captivated British youth and held the **number-one spot** for four consecutive weeks.",
+      "wiki": "Turtle Power!",
+      "youtube": "Partners in Kryme Turtle Power official music video 1990",
+      "source": "https://en.wikipedia.org/wiki/Turtle_Power!",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -6991,63 +7051,73 @@ window.ALL_DATA['1990-07'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (28 July 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900722/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Sacrifice / Healing Hands",
-          "by": "Elton John"
-        },
-        {
-          "pos": 2,
           "title": "Turtle Power",
           "by": "Partners in Kryme"
         },
         {
+          "pos": 2,
+          "title": "Sacrifice / Healing Hands",
+          "by": "Elton John"
+        },
+        {
           "pos": 3,
-          "title": "Nessun Dorma",
-          "by": "Luciano Pavarotti"
+          "title": "Mona",
+          "by": "Craig McLachlan and Check 1-2"
         },
         {
           "pos": 4,
-          "title": "World in Motion",
-          "by": "New Order"
+          "title": "Hanky Panky",
+          "by": "Madonna"
+        },
+        {
+          "pos": 5,
+          "title": "U Can't Touch This",
+          "by": "MC Hammer"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-July, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (July 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-08-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Kick Off 2",
-          "by": "Anco Software"
-        },
-        {
-          "pos": 2,
           "title": "Italy 1990",
           "by": "US Gold"
         },
         {
+          "pos": 2,
+          "title": "Kick Off 2",
+          "by": "Anco"
+        },
+        {
           "pos": 3,
-          "title": "World Cup Soccer: Italia '90",
-          "by": "Virgin Mastertronic"
+          "title": "Pro Boxing Simulator",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "Rainbow Islands",
-          "by": "Ocean Software"
+          "title": "Football Manager: World Cup Edition",
+          "by": "Addictive"
+        },
+        {
+          "pos": 5,
+          "title": "Paperboy",
+          "by": "Encore"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (6–8 July 1990)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 6–8 July 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900706&full=true ; Wikipedia has Pretty Woman at No. 1 for the week ending 12 Jul",
+      "source": "25thframe.co.uk, weekend of 6–8 July 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900706&full=true ; trade figures for the full week had Pretty Woman at No. 1, but this chart is for the weekend",
       "entries": [
         {
           "pos": 1,
@@ -7086,9 +7156,6 @@ window.ALL_DATA['1990-07'] = {
     ],
     "genre": "Stealth / Action-Adventure",
     "director": "Hideo Kojima",
-    "reviewScore": "95%",
-    "reviewQuote": "A breathtaking espionage masterpiece that takes storytelling and stealth mechanics to heights thought impossible on 8-bit computers.",
-    "reviewSource": "MSX Magazine Japan (July 1990)",
     "headline": "Espionage, Kneeling Grass, and Kojima's Tactical Masterpiece",
     "gameplay": "Released for the MSX2 computer in Japan on 20 July 1990, *Metal Gear 2: Solid Snake* dramatically expanded stealth-action gaming. Directed and written by **Hideo Kojima**, the sequel introduced revolutionary mechanics including crawling through ducts and under desks to evade detection, making noise to distract guards, and navigating with a nine-quadrant **radar screen** tracking enemy movement. Unlike the simplistic sight-lines of the 1987 original, enemies in *Metal Gear 2* possessed a 45-degree field of vision and turned their heads while patrolling.",
     "reception": "Acclaimed upon release across Japan as a technical and narrative tour de force, *Metal Gear 2* pushed the MSX2 hardware to its absolute limits with sophisticated sound-chip utilisation and elaborate anime-style portraits. Critics lauded the game's mature anti-war themes, philosophical dialogues concerning nuclear proliferation, and tense cinematic pacing, establishing Kojima as a visionary designer.",
@@ -7139,18 +7206,6 @@ window.ALL_DATA['1990-08'] = {
       "importance": 5
     },
     {
-      "id": "1990-08-11-turtle-power-number-one",
-      "date": "1990-08-11",
-      "topic": "music",
-      "text": "11 August saw hip-hop duo Partners in Kryme conquer the top of the UK Singles Chart with ***Turtle Power!***, the infectious soundtrack theme from the smash-hit live-action film ***Teenage Mutant Ninja Turtles***. Despite famously misidentifying Raphael as the team's leader in its lyrics, the fast-paced rap track captivated British youth and held the **number-one spot** for four consecutive weeks.",
-      "wiki": "Turtle Power!",
-      "youtube": "Partners in Kryme Turtle Power official music video 1990",
-      "source": "https://en.wikipedia.org/wiki/Turtle_Power!",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1990-08-23-armenia-declares-independence",
       "date": "1990-08-23",
       "topic": "politics",
@@ -7177,9 +7232,9 @@ window.ALL_DATA['1990-08'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (18 August 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900812/7501/",
       "entries": [
         {
           "pos": 1,
@@ -7189,44 +7244,54 @@ window.ALL_DATA['1990-08'] = {
         {
           "pos": 2,
           "title": "Tom's Diner",
-          "by": "DNA feat. Suzanne Vega"
+          "by": "DNA featuring Suzanne Vega"
         },
         {
           "pos": 3,
-          "title": "Tonight",
-          "by": "New Kids on the Block"
+          "title": "Itsy Bitsy Teeny Weeny Yellow Polka Dot Bikini",
+          "by": "Bombalurina"
         },
         {
           "pos": 4,
-          "title": "Itsy Bitsy Teeny Weeny Yellow Polka Dot Bikini",
-          "by": "Bombalurina"
+          "title": "Naked in the Rain",
+          "by": "Blue Pearl"
+        },
+        {
+          "pos": 5,
+          "title": "U Can't Touch This",
+          "by": "MC Hammer"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to about 25 August, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (August 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-10-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Italy 1990",
-          "by": "US Gold"
+          "title": "Shadow Warriors",
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "Kick Off 2",
-          "by": "Anco Software"
+          "title": "Quattro Adventure",
+          "by": "Codemasters"
         },
         {
           "pos": 3,
-          "title": "Turrican",
-          "by": "Rainbow Arts"
+          "title": "Rastan",
+          "by": "The Hit Squad"
         },
         {
           "pos": 4,
-          "title": "Golden Axe",
-          "by": "Virgin Mastertronic"
+          "title": "Pro Boxing Simulator",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Indiana Jones and the Temple of Doom",
+          "by": "Kixx"
         }
       ]
     },
@@ -7273,9 +7338,6 @@ window.ALL_DATA['1990-08'] = {
     ],
     "genre": "Action / Puzzle",
     "director": "Takahiro Harada",
-    "reviewScore": "89%",
-    "reviewQuote": "A fiendishly addictive puzzle game that combines Tetris-style urgency with virus-busting strategy. Once you start matching capsules, you simply cannot put it down.",
-    "reviewSource": "Mean Machines",
     "headline": "Vitamin Pills, Dancing Germs, and Miyamoto-Free Puzzling Perfection",
     "gameplay": "Produced by legendary Game Boy creator **Gunpei Yokoi** and directed by Takahiro Harada, *Dr. Mario* debuted on Famicom and Game Boy in late summer 1990. Players helped Mario toss two-coloured medical vitamin capsules into a medicine bottle to destroy red, yellow, and blue viruses. Aligning four or more matching colour segments horizontally or vertically eliminated the viruses, whilst cascading multi-clears delivered crushing junk pieces to opponents in the blisteringly competitive **two-player versus mode**.",
     "reception": "Reviewers lauded *Dr. Mario* as Nintendo's most polished original puzzle title since *Tetris*. Critics singled out the timeless infectious soundtrack composed by Hirokazu Tanaka—specifically the selectable chiptune tracks 'Fever' and 'Chill'—which became instantly recognisable worldwide gaming anthems.",
@@ -7317,7 +7379,7 @@ window.ALL_DATA['1990-09'] = {
       "id": "1990-09-15-the-joker-number-one-levis",
       "date": "1990-09-15",
       "topic": "music",
-      "text": "15 September saw American rock group The Steve Miller Band soar to number one on the UK Singles Chart with ***The Joker***, sixteen years after its original 1973 release. Powered by Hugh Johnson's wildly stylish **Levi's 501 jeans television commercial** featuring motorcycle-riding star Peter Carey, the resurrected track spent two weeks atop the **British charts**.",
+      "text": "15 September saw American rock group The Steve Miller Band soar to number one on the UK Singles Chart with ***The Joker***, sixteen years after its original 1973 release. Powered by a **Levi's jeans television commercial**, the resurrected track spent two weeks atop the **British charts**.",
       "wiki": "The Joker (song)",
       "youtube": "Levis 501 The Joker commercial 1990 Steve Miller Band",
       "source": "https://en.wikipedia.org/wiki/The_Joker_(song)",
@@ -7326,10 +7388,10 @@ window.ALL_DATA['1990-09'] = {
       "importance": 4
     },
     {
-      "id": "1990-09-19-goodfellas-cinema-release",
-      "date": "1990-09-19",
+      "id": "1990-09-18-goodfellas-cinema-release",
+      "date": "1990-09-18",
       "topic": "film",
-      "text": "19 September saw Martin Scorsese's biographical crime drama ***Goodfellas*** open in North American cinemas before its international rollout. Starring Ray Liotta, Robert De Niro, and **Joe Pesci**, the visceral adaptation of Nicholas Pileggi's *Wiseguy* was hailed as an instant cinematic masterpiece for its kinetic camera movements, freeze frames, and unvarnished portrait of **American mafia life**.",
+      "text": "18 September saw Martin Scorsese's biographical crime drama ***Goodfellas*** open in North American cinemas before its international rollout. Starring Ray Liotta, Robert De Niro, and **Joe Pesci**, the visceral adaptation of Nicholas Pileggi's *Wiseguy* was hailed as an instant cinematic masterpiece for its kinetic camera movements, freeze frames, and unvarnished portrait of **American mafia life**.",
       "wiki": "Goodfellas",
       "youtube": "Goodfellas original theatrical trailer 1990 Martin Scorsese",
       "source": "https://en.wikipedia.org/wiki/Goodfellas",
@@ -7352,56 +7414,66 @@ window.ALL_DATA['1990-09'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (22 September 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900916/7501/",
       "entries": [
         {
           "pos": 1,
           "title": "The Joker",
-          "by": "The Steve Miller Band"
+          "by": "Steve Miller Band"
         },
         {
           "pos": 2,
-          "title": "Groove Is in the Heart",
+          "title": "Groove Is in the Heart / What Is Love?",
           "by": "Deee-Lite"
         },
         {
           "pos": 3,
-          "title": "Four Bacharach & David Songs (EP)",
-          "by": "Deacon Blue"
+          "title": "Holy Smoke",
+          "by": "Iron Maiden"
         },
         {
           "pos": 4,
-          "title": "I've Been Thinking About You",
-          "by": "Londonbeat"
+          "title": "Show Me Heaven",
+          "by": "Maria McKee"
+        },
+        {
+          "pos": 5,
+          "title": "Four Bacharach and David Songs (EP)",
+          "by": "Deacon Blue"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 1 September, Gallup via Oracle teletext)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (September 1990)",
+      "source": "https://computerhits.org/archive/oracle_all_19900917/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop 2",
-          "by": "Ocean Software"
+          "title": "Quattro Adventure",
+          "by": "Codemasters"
         },
         {
           "pos": 2,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "title": "Rastan",
+          "by": "The Hit Squad"
         },
         {
           "pos": 3,
-          "title": "Kick Off 2",
-          "by": "Anco Software"
+          "title": "Shadow Warriors",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Shadow of the Beast II",
-          "by": "Psygnosis"
+          "title": "Paperboy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Quattro Sports",
+          "by": "Codemasters"
         }
       ]
     },
@@ -7448,9 +7520,6 @@ window.ALL_DATA['1990-09'] = {
     ],
     "genre": "Space Combat Simulation",
     "director": "Chris Roberts",
-    "reviewScore": "96%",
-    "reviewQuote": "Wing Commander is a monumental leap forward in PC entertainment. The graphics are simply stunning and the cinematic atmosphere makes you feel like you are genuinely living inside a sci-fi blockbuster.",
-    "reviewSource": "Computer Gaming World",
     "headline": "Dogfights in the Kilrathi Void, 256 VGA Colours, and Cinematic PC Greatness",
     "gameplay": "Released on 26 September 1990 for MS-DOS computers, *Wing Commander* revolutionised space combat gaming. Designed and directed by **Chris Roberts**, the game cast players as a rookie starfighter pilot aboard the carrier *TCS Tiger's Claw*, battling the predatory feline Kilrathi empire. Roberts pioneered dynamic bitmap sprite scaling to simulate full 3D space dogfights, paired with interactive shipboard cockpit views, wingman tactical radio commands, and a **branching mission tree** where failure in battle redirected the campaign without ending the game.",
     "reception": "Demanding state-of-the-art 386 processors, 256-colour VGA displays, and Sound Blaster audio cards, *Wing Commander* astonished contemporary critics. Publications hailed its living, breathing shipboard environment—where pilots gossiped in the officer's bar and attended military funeral ceremonies for fallen wingmen—as the pinnacle of computer gaming immersion.",
@@ -7483,7 +7552,7 @@ window.ALL_DATA['1990-10'] = {
       "text": "5 October saw Paramount Pictures' romantic fantasy thriller ***Ghost*** receive its nationwide theatrical release in the United Kingdom. Starring Patrick Swayze, **Demi Moore**, and Whoopi Goldberg, the poignant supernatural drama captivated audiences and critics alike, turning the film's famous pottery-wheel scene set to The Righteous Brothers' *Unchained Melody* into an **iconic pop-culture touchstone**.",
       "wiki": "Ghost (1990 film)",
       "youtube": "Ghost 1990 original trailer Patrick Swayze Demi Moore",
-      "source": "https://en.wikipedia.org/wiki/Ghost_(1990_film)",
+      "source": "https://www.25thframe.co.uk/box-office/box-office.php?chart=19901005&full=true",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -7501,6 +7570,18 @@ window.ALL_DATA['1990-10'] = {
       "importance": 5
     },
     {
+      "id": "1990-10-20-show-me-heaven-maria-mckee",
+      "date": "1990-10-20",
+      "topic": "music",
+      "text": "20 October saw American singer Maria McKee spend her fourth consecutive week at number one on the UK Singles Chart with ***Show Me Heaven***. Taken from the soundtrack to Tom Cruise's NASCAR drama ***Days of Thunder***, the soaring orchestral power ballad remained at the summit for four weeks and stood as one of the best-selling **British singles of the autumn**.",
+      "wiki": "Show Me Heaven",
+      "youtube": "Maria McKee Show Me Heaven Days of Thunder video 1990",
+      "source": "https://en.wikipedia.org/wiki/Show_Me_Heaven",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1990-10-27-halloween-havoc-1990-sting-sid",
       "date": "1990-10-27",
       "topic": "wrestling",
@@ -7511,72 +7592,70 @@ window.ALL_DATA['1990-10'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1990-10-28-show-me-heaven-maria-mckee",
-      "date": "1990-10-28",
-      "topic": "music",
-      "text": "28 October saw American singer Maria McKee spend her fourth consecutive week at number one on the UK Singles Chart with ***Show Me Heaven***. Taken from the soundtrack to Tom Cruise's NASCAR drama ***Days of Thunder***, the soaring orchestral power ballad remained at the summit for four weeks and stood as one of the best-selling **British singles of the autumn**.",
-      "wiki": "Show Me Heaven",
-      "youtube": "Maria McKee Show Me Heaven Days of Thunder video 1990",
-      "source": "https://en.wikipedia.org/wiki/Show_Me_Heaven",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (27 October 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19901021/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Show Me Heaven",
-          "by": "Maria McKee"
-        },
-        {
-          "pos": 2,
           "title": "A Little Time",
           "by": "The Beautiful South"
         },
         {
+          "pos": 2,
+          "title": "Show Me Heaven",
+          "by": "Maria McKee"
+        },
+        {
           "pos": 3,
-          "title": "So Hard",
-          "by": "Pet Shop Boys"
+          "title": "Unchained Melody",
+          "by": "The Righteous Brothers"
         },
         {
           "pos": 4,
-          "title": "Blue Savannah",
-          "by": "Erasure"
+          "title": "The Anniversary Waltz – Part One",
+          "by": "Status Quo"
+        },
+        {
+          "pos": 5,
+          "title": "Kinky Afro",
+          "by": "Happy Mondays"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-October, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (October 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-11-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "title": "Guardian Angel",
+          "by": "Codemasters"
         },
         {
           "pos": 2,
-          "title": "RoboCop 2",
-          "by": "Ocean Software"
+          "title": "Run the Gauntlet",
+          "by": "The Hit Squad"
         },
         {
           "pos": 3,
-          "title": "Lotus Esprit Turbo Challenge",
-          "by": "Gremlin Graphics"
+          "title": "Soccer Double",
+          "by": "E&J Software"
         },
         {
           "pos": 4,
-          "title": "Rick Dangerous 2",
-          "by": "Micro Style"
+          "title": "Quattro Combat",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Quattro Adventure",
+          "by": "Codemasters"
         }
       ]
     },
@@ -7624,9 +7703,6 @@ window.ALL_DATA['1990-10'] = {
     ],
     "genre": "Point-and-Click Graphic Adventure",
     "director": "Ron Gilbert",
-    "reviewScore": "96%",
-    "reviewQuote": "Without doubt the funniest, most imaginative, and best-constructed adventure game ever produced. Ron Gilbert and his team have created an outright masterpiece.",
-    "reviewSource": "Amiga Power / The One",
     "headline": "Rubber Chickens, Insult Sword Fighting, and Guybrush Threepwood's Pirate Quest",
     "gameplay": "Released in October 1990 by Lucasfilm Games, *The Secret of Monkey Island* redefined graphic adventures. Conceived and directed by **Ron Gilbert** alongside co-writers Tim Schafer and Dave Grossman, players guided enthusiastic wannabe-pirate **Guybrush Threepwood** across Mêlée Island to pass the Three Trials and defeat the ghost pirate LeChuck. Gilbert revolutionised the genre through his SCUMM engine interface, eliminating cruel unwinnable states, dead-ends, and unfair player deaths, whilst replacing arbitrary puzzles with clever inventory logic and the legendary **insult sword fighting** minigame.",
     "reception": "Critics showered *The Secret of Monkey Island* with near-universal acclaim upon release. Reviewers praised its lush 256-colour VGA pirate backdrops, witty comedic dialogue, and Michael Land's atmospheric Caribbean reggae musical score, hailing it as an artistic triumph that surpassed rival Sierra On-Line adventure titles.",
@@ -7715,9 +7791,9 @@ window.ALL_DATA['1990-11'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (24 November 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19901118/7501/",
       "entries": [
         {
           "pos": 1,
@@ -7726,45 +7802,55 @@ window.ALL_DATA['1990-11'] = {
         },
         {
           "pos": 2,
-          "title": "Fantasy",
-          "by": "Earth, Wind & Fire"
+          "title": "Don't Worry",
+          "by": "Kim Appleby"
         },
         {
           "pos": 3,
-          "title": "I've Been Thinking About You",
-          "by": "Londonbeat"
+          "title": "Ice Ice Baby",
+          "by": "Vanilla Ice"
         },
         {
           "pos": 4,
-          "title": "To Love Somebody",
-          "by": "Jimmy Somerville"
+          "title": "Fog on the Tyne (Revisited)",
+          "by": "Gazza and Lindisfarne"
+        },
+        {
+          "pos": 5,
+          "title": "Unbelievable",
+          "by": "EMF"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-November, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (November 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-12-15_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Lotus Esprit Turbo Challenge",
-          "by": "Gremlin Graphics"
+          "title": "Out Run",
+          "by": "Kixx"
         },
         {
           "pos": 2,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "title": "Guardian Angel",
+          "by": "Codemasters"
         },
         {
           "pos": 3,
-          "title": "RoboCop 2",
-          "by": "Ocean Software"
+          "title": "Target: Renegade",
+          "by": "The Hit Squad"
         },
         {
           "pos": 4,
-          "title": "Shadow of the Beast II",
-          "by": "Psygnosis"
+          "title": "Jaws",
+          "by": "Alternative"
+        },
+        {
+          "pos": 5,
+          "title": "Quattro Adventure",
+          "by": "Codemasters"
         }
       ]
     },
@@ -7810,9 +7896,6 @@ window.ALL_DATA['1990-11'] = {
     ],
     "genre": "Platformer",
     "director": "Takashi Tezuka",
-    "reviewScore": "98%",
-    "reviewQuote": "Super Mario World is the finest platform game ever created. Yoshi is an inspired addition, the secret exits are ingenious, and it proves 16-bit gaming has truly arrived.",
-    "reviewSource": "Famitsu / Computer & Video Games",
     "headline": "Yoshi's Debut, Dinosaur Land, and 96 Exits of 16-Bit Perfection",
     "gameplay": "Released in Japan on 21 November 1990 alongside the Super Famicom console, *Super Mario World* elevated platform game design to legendary heights. Directed by **Takashi Tezuka** and produced by Shigeru Miyamoto, the game introduced Mario's green dinosaur companion **Yoshi**, capable of swallowing enemies, spitting fireballs, and granting high-jumping mobility. Players explored the vast expanse of Dinosaur Land across **96 distinct exits**, discovering hidden keyhole exits, flying with the Cape Feather, and conquering secret Star World and Special World stages.",
     "reception": "Japanese critics and import magazines hailed *Super Mario World* as an absolute masterpiece. Reviewers praised its vibrant colour palettes, expressive sprite animations, dynamic Koji Kondo musical themes that rearranged seamlessly when riding Yoshi, and masterclass level design that balanced accessible fun with deviously challenging secret objectives.",
@@ -7842,7 +7925,7 @@ window.ALL_DATA['1990-12'] = {
       "id": "1990-12-07-home-alone-uk-release",
       "date": "1990-12-07",
       "topic": "film",
-      "text": "7 December saw director Chris Columbus and writer John Hughes' festive comedy ***Home Alone*** open across British cinemas. Starring eight-year-old **Macaulay Culkin** as Kevin McCallister, an accidental castaway defending his Chicago suburban home from bumbling burglars with elaborate booby traps, the film became an unprecedented global box office phenomenon and an enduring **Christmas holiday classic**.",
+      "text": "7 December saw director Chris Columbus and writer John Hughes' festive comedy ***Home Alone*** open across British cinemas. Starring **Macaulay Culkin** as eight-year-old Kevin McCallister, an accidental castaway defending his Chicago suburban home from bumbling burglars with elaborate booby traps, the film became an unprecedented global box office phenomenon and an enduring **Christmas holiday classic**.",
       "wiki": "Home Alone",
       "youtube": "Home Alone original 1990 cinema trailer Macaulay Culkin",
       "source": "https://en.wikipedia.org/wiki/Home_Alone",
@@ -7879,9 +7962,9 @@ window.ALL_DATA['1990-12'] = {
       "date": "1990-12-20",
       "topic": "tech",
       "text": "20 December saw British computer scientist **Tim Berners-Lee** put the world's first website and hypertext server into live operation on a NeXT workstation at CERN in Switzerland. Located at the URL `info.cern.ch`, the historic site described the fundamentals of the **World Wide Web**, explaining how users could access hypertext documents, search for information, and set up their own **web servers**.",
-      "wiki": "World Wide Web",
+      "wiki": "History of the World Wide Web",
       "youtube": "Tim Berners-Lee invents World Wide Web 1990 archive CERN",
-      "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
+      "source": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -7901,9 +7984,9 @@ window.ALL_DATA['1990-12'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (29 December 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19901223/7501/",
       "entries": [
         {
           "pos": 1,
@@ -7917,40 +8000,50 @@ window.ALL_DATA['1990-12'] = {
         },
         {
           "pos": 3,
-          "title": "All Together Now",
-          "by": "The Farm"
+          "title": "You've Lost That Lovin' Feelin'",
+          "by": "The Righteous Brothers"
         },
         {
           "pos": 4,
-          "title": "Unchained Melody",
-          "by": "The Righteous Brothers"
+          "title": "Sadeness Part 1",
+          "by": "Enigma"
+        },
+        {
+          "pos": 5,
+          "title": "The Grease Megamix",
+          "by": "John Travolta and Olivia Newton-John"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-December, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (December 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1991-01-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop 2",
-          "by": "Ocean Software"
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
         },
         {
           "pos": 2,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 3,
-          "title": "Lotus Esprit Turbo Challenge",
-          "by": "Gremlin Graphics"
+          "title": "Out Run",
+          "by": "Kixx"
         },
         {
           "pos": 4,
-          "title": "Manchester United",
-          "by": "Krisalis Software"
+          "title": "Guardian Angel",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Quattro Adventure",
+          "by": "Codemasters"
         }
       ]
     },
@@ -7996,9 +8089,6 @@ window.ALL_DATA['1990-12'] = {
     ],
     "genre": "Platformer",
     "director": "Tom Hall",
-    "reviewScore": "90%",
-    "reviewQuote": "Smooth scrolling on an IBM PC that rivals the Nintendo Entertainment System! Commander Keen is a landmark achievement for shareware computer gaming.",
-    "reviewSource": "PC Gamer / Apogee Newsletter",
     "headline": "Pogo Sticks, Vorticons, and Carmack's Engine that Birthed id Software",
     "gameplay": "Released on 14 December 1990 for MS-DOS as shareware by Apogee Software, *Commander Keen in Invasion of the Vorticons* was developed by Ideas from the Deep—a team comprising **John Carmack**, **John Romero**, Tom Hall, and Adrian Carmack. Players guided eight-year-old boy genius Billy Blaze (Commander Keen) across Mars to recover stolen ship parts using a trusty raygun and high-bouncing **pogo stick**, evading alien Vorticons and hazard spikes. Carmack achieved what the industry believed impossible on PC hardware: silky-smooth 16-colour EGA **adaptive tile refresh** scrolling matching the responsiveness of console platformers.",
     "reception": "Distributing Episode 1 *Marooned on Mars* as free shareware while selling Episodes 2 and 3 by mail order, *Commander Keen* became an unprecedented commercial sensation. Apogee generated tens of thousands of dollars in monthly orders, proving the viability of PC shareware and astonishing computer players accustomed to sluggish, jerky PC action titles.",
@@ -8061,10 +8151,10 @@ window.ALL_DATA['1991-01'] = {
       "importance": 4
     },
     {
-      "id": "1991-01-29-siad-barre-overthrown-somalia",
-      "date": "1991-01-29",
+      "id": "1991-01-26-siad-barre-overthrown-somalia",
+      "date": "1991-01-26",
       "topic": "politics",
-      "text": "29 January saw Somali military dictator **Siad Barre** flee the capital of Mogadishu after rebel forces belonging to the United Somali Congress captured the presidential villa. Barre's dramatic ouster ended **21 years of authoritarian rule**, plunging the East African nation into a protracted civil war that prompted severe famine and international **United Nations intervention**.",
+      "text": "26 January saw Somali military dictator **Siad Barre** flee the capital of Mogadishu after rebel forces belonging to the United Somali Congress captured the presidential villa. Barre's dramatic ouster ended **21 years of authoritarian rule**, plunging the East African nation into a protracted civil war that prompted severe famine and international **United Nations intervention**.",
       "wiki": "Siad Barre",
       "youtube": "Somalia civil war Siad Barre ousted January 1991 news",
       "source": "https://en.wikipedia.org/wiki/Siad_Barre",
@@ -8075,56 +8165,66 @@ window.ALL_DATA['1991-01'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (12 January 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910106/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Sadeness (Part I)",
-          "by": "Enigma"
-        },
-        {
-          "pos": 2,
           "title": "Bring Your Daughter... to the Slaughter",
           "by": "Iron Maiden"
         },
         {
+          "pos": 2,
+          "title": "Sadeness Part 1",
+          "by": "Enigma"
+        },
+        {
           "pos": 3,
-          "title": "Ice Ice Baby",
-          "by": "Vanilla Ice"
+          "title": "The Grease Megamix",
+          "by": "John Travolta and Olivia Newton-John"
         },
         {
           "pos": 4,
-          "title": "The Grease Megamix",
-          "by": "John Travolta and Olivia Newton-John"
+          "title": "Crazy",
+          "by": "Seal"
+        },
+        {
+          "pos": 5,
+          "title": "Ice Ice Baby",
+          "by": "Vanilla Ice"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 12 January, Gallup via South Wales Echo)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (January 1991)",
+      "source": "https://computerhits.org/archive/south%20wales%20echo_1991-01-26_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
           "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "by": "Image Works"
         },
         {
           "pos": 2,
-          "title": "RoboCop 2",
-          "by": "Ocean Software"
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
         },
         {
           "pos": 3,
-          "title": "Lotus Esprit Turbo Challenge",
-          "by": "Gremlin Graphics"
+          "title": "Golden Axe",
+          "by": "Virgin Games"
         },
         {
           "pos": 4,
-          "title": "Manchester United",
-          "by": "Krisalis Software"
+          "title": "Hollywood Collection",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "RoboCop 2",
+          "by": "Ocean"
         }
       ]
     },
@@ -8172,13 +8272,10 @@ window.ALL_DATA['1991-01'] = {
     ],
     "genre": "Sports / Cyberpunk Action",
     "director": "Mike Montgomery",
-    "reviewScore": "96%",
-    "reviewQuote": "Ice cream! Ice cream! The greatest futuristic sports game ever created. Speedball 2 is pure, unadulterated metallic brilliance.",
-    "reviewSource": "CU Amiga",
     "headline": "Metallic Clangs, Cyberpunk Brawls, and 'Ice Cream' Perfection",
     "gameplay": "Designed by the legendary East London studio **The Bitmap Brothers**, *Speedball 2: Brutal Deluxe* redefined futuristic sports gaming. Players managed and captained Brutal Deluxe, a down-on-their-luck rookie team in an ultra-violent 21st-century sport blending handball, rugby, and ice hockey. Scoring points via goals, bouncing the steel ball off scoring bounce domes, or hospitalising opposing players for injury bonuses, the game paired blistering tactical speed with deep **team management and stat upgrades**.",
     "reception": "Critics universally lavished *Speedball 2* with praise upon release on Amiga and Atari ST. Publications lauded Dan Malone's grim metallic art deco visual style, the tactile click of the steel ball against chrome walls, and Richard Joseph's iconic audio design—including digitized crowd roars and the famous vendors shouting **'Ice Cream! Ice Cream!'**.",
-    "impact": "Winning Golden Joystick Awards for Game of the Year and Best Soundtrack, *Speedball 2* cemented The Bitmap Brothers' status as the rock stars of 16-bit British game development and remains an all-time classic of computer gaming.",
+    "impact": "It has sold over **two million** copies, and its music won the 1991 Golden Joystick Award for Best Soundtrack.",
     "wiki": "Speedball 2: Brutal Deluxe",
     "youtube": "Speedball 2 Brutal Deluxe Amiga gameplay 1991",
     "source": "https://en.wikipedia.org/wiki/Speedball_2:_Brutal_Deluxe"
@@ -8251,9 +8348,9 @@ window.ALL_DATA['1991-02'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (23 February 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910217/7501/",
       "entries": [
         {
           "pos": 1,
@@ -8262,25 +8359,30 @@ window.ALL_DATA['1991-02'] = {
         },
         {
           "pos": 2,
-          "title": "3 a.m. Eternal",
-          "by": "The KLF"
+          "title": "(I Wanna Give You) Devotion",
+          "by": "Nomad featuring MC Mikee Freedom"
         },
         {
           "pos": 3,
-          "title": "Only You",
-          "by": "Praise"
+          "title": "3 a.m. Eternal",
+          "by": "The KLF featuring the Children of the Revolution"
         },
         {
           "pos": 4,
-          "title": "Gonna Make You Sweat",
-          "by": "C+C Music Factory"
+          "title": "Get Here",
+          "by": "Oleta Adams"
+        },
+        {
+          "pos": 5,
+          "title": "Only You",
+          "by": "Praise"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 16 February, Gallup via Burton Mail)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (February 1991)",
+      "source": "https://computerhits.org/archive/burton%20mail_1991-03-02_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
@@ -8289,18 +8391,23 @@ window.ALL_DATA['1991-02'] = {
         },
         {
           "pos": 2,
-          "title": "Lotus Esprit Turbo Challenge",
-          "by": "Gremlin Graphics"
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
         },
         {
           "pos": 3,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "title": "Speedball 2",
+          "by": "Image Works"
         },
         {
           "pos": 4,
-          "title": "RoboCop 2",
-          "by": "Ocean Software"
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Golden Axe",
+          "by": "Virgin Games"
         }
       ]
     },
@@ -8348,12 +8455,9 @@ window.ALL_DATA['1991-02'] = {
     ],
     "genre": "Puzzle-Platformer",
     "director": "David Jones",
-    "reviewScore": "97%",
-    "reviewQuote": "An absolute stroke of programming genius. Lemmings is funny, maddeningly addictive, and utterly indispensable.",
-    "reviewSource": "Amiga Power (Issue 1)",
     "headline": "Green Hair, Floaters, Bashers, and DMA Design's Puzzling Triumph",
     "gameplay": "Conceived in Dundee, Scotland by **DMA Design** and published in Psygnosis's lavish dark packaging, *Lemmings* became a worldwide sensation upon its Valentine's Day 1991 debut on the Amiga. Faced with lines of mindless, green-haired creatures marching blithely towards cliff edges and boiling lava, players assigned eight distinct skills—climbing, floating, blocking, building, bashing, mining, digging, and suicide-exploding—to carve paths toward safety before the **countdown timer** expired.",
-    "reception": "Critics showered *Lemmings* with near-unprecedented praise. Publications celebrated its charming pixel animations, ingenious difficulty curve, and delightful renditions of traditional folk tunes and classical melodies arranged by Scott Johnston and Brian Johnston. Review scores routinely exceeded 95%, establishing DMA Design as a world-class British development studio.",
+    "reception": "Critics showered *Lemmings* with near-unprecedented praise. Publications celebrated its charming pixel animations, ingenious difficulty curve, and delightful renditions of traditional folk tunes and classical melodies arranged by Scott Johnston and Brian Johnston.",
     "impact": "Selling millions of copies and ported to virtually every computer, console, and handheld system on earth, *Lemmings* established DMA Design (later **Rockstar North**, creators of *Grand Theft Auto*) as a titan of British software development.",
     "wiki": "Lemmings (video game)",
     "youtube": "Lemmings Amiga original 1991 intro and gameplay",
@@ -8459,6 +8563,18 @@ window.ALL_DATA['1991-03'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1991-03-30-chesney-hawkes-the-one-and-only",
+      "date": "1991-03-30",
+      "topic": "music",
+      "text": "30 March saw 19-year-old English pop singer Chesney Hawkes climb to number one on the UK Singles Chart with ***The One and Only***. Written by Nik Kershaw and featured prominently in the British coming-of-age film *Buddy's Song*, the exuberant synth-pop power anthem dominated the number-one spot for **five consecutive weeks**, standing as one of the definitive **British tracks of 1991**.",
+      "wiki": "The One and Only (Chesney Hawkes song)",
+      "youtube": "Chesney Hawkes The One and Only official music video 1991",
+      "source": "https://en.wikipedia.org/wiki/The_One_and_Only_(Chesney_Hawkes_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     }
   ],
   "charts": [
@@ -8470,7 +8586,7 @@ window.ALL_DATA['1991-03'] = {
         {
           "pos": 1,
           "title": "The Stonk",
-          "by": "Hale & Pace and The Stonkers"
+          "by": "Hale and Pace and the Stonkers"
         },
         {
           "pos": 2,
@@ -8495,98 +8611,34 @@ window.ALL_DATA['1991-03'] = {
       ]
     },
     {
-      "section": "All Formats",
+      "section": "UK Computer Games Top 5, Full Price (week to 16 March, Gallup via Games-X)",
       "kind": "games",
-      "source": "https://computerhits.org/ (Gallup UK Full Price Chart, Week to 1991-03-16)",
+      "source": "https://computerhits.org/archive/games-x_1991-03_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
           "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "by": "Image Works"
         },
         {
           "pos": 2,
-          "title": "Turrican II",
-          "by": "Rainbow Arts"
-        },
-        {
-          "pos": 3,
           "title": "Dizzy Collection",
           "by": "Codemasters"
         },
         {
-          "pos": 4,
-          "title": "Castle of Illusion Starring Mickey Mouse",
-          "by": "Sega"
-        },
-        {
-          "pos": 5,
-          "title": "Fists of Fury",
-          "by": "Mastertronic"
-        }
-      ]
-    },
-    {
-      "section": "Commodore 64",
-      "kind": "games",
-      "source": "https://computerhits.org/ (Gallup UK Chart, March 1991)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
-        },
-        {
-          "pos": 2,
+          "pos": 3,
           "title": "Turrican II",
           "by": "Rainbow Arts"
         },
         {
-          "pos": 3,
-          "title": "Double Dragon",
-          "by": "Mastertronic"
-        },
-        {
           "pos": 4,
-          "title": "Paperboy",
-          "by": "Elite Systems"
+          "title": "Big Box",
+          "by": "Beau Jolly"
         },
         {
           "pos": 5,
-          "title": "Kwik Snax",
-          "by": "Codemasters"
-        }
-      ]
-    },
-    {
-      "section": "Amiga",
-      "kind": "games",
-      "source": "https://computerhits.org/ (Gallup UK Chart, March 1991)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Lemmings",
-          "by": "Psygnosis"
-        },
-        {
-          "pos": 2,
-          "title": "Turrican II",
-          "by": "Rainbow Arts"
-        },
-        {
-          "pos": 3,
-          "title": "Gods",
-          "by": "Renegade"
-        },
-        {
-          "pos": 4,
-          "title": "Speedball 2: Brutal Deluxe",
-          "by": "Image Works"
-        },
-        {
-          "pos": 5,
-          "title": "Shadow of the Beast II",
-          "by": "Psygnosis"
+          "title": "SWIV",
+          "by": "Storm"
         }
       ]
     },
@@ -8623,7 +8675,6 @@ window.ALL_DATA['1991-03'] = {
       ]
     }
   ],
-  "chartSource": "Official Charts Company / Gallup UK charts, March 1991",
   "gaming": {
     "title": "Street Fighter II: The World Warrior",
     "developer": "Capcom",
@@ -8633,9 +8684,6 @@ window.ALL_DATA['1991-03'] = {
     ],
     "genre": "One-on-One Fighting",
     "director": "Yoshiki Okamoto / Akira Nishitani",
-    "reviewScore": "97%",
-    "reviewQuote": "An absolute revelation. Eight masterfully balanced fighters, lightning combos, and arcade competitive perfection.",
-    "reviewSource": "Computer & Video Games (Issue 114)",
     "headline": "Eight World Warriors and the Coin-Op Golden Age",
     "gameplay": "Directed by Yoshiki Okamoto and Akira Nishitani on Capcom's powerhouse CP System arcade hardware, *Street Fighter II: The World Warrior* exploded into arcades in March 1991. The game revolutionized head-to-head competition by offering **eight distinct playable characters**, each with unique fighting styles and nationalities: Ryu, Ken, Chun-Li, Guile, Blanka, E. Honda, Zangief, and Dhalsim. Crucially, an accidental coding quirk discovered during development allowed players to cancel recovery frames into subsequent attacks, birthing the concept of **multi-hit combos**.",
     "reception": "Debuting in March 1991, *Street Fighter II* became an instant worldwide cultural phenomenon. Massive crowds gathered around arcade cabinets with quarters and 10p coins lined up along the bezel to claim next match. Critics lauded its immaculate competitive balance, Yoko Shimomura's iconic character themes, and Chun-Li's breakthrough status as gaming's first iconic female martial arts hero.",
@@ -8665,7 +8713,7 @@ window.ALL_DATA['1991-04'] = {
       "id": "1991-04-14-tottenham-arsenal-fa-cup-semi",
       "date": "1991-04-14",
       "topic": "sport",
-      "text": "14 April saw Tottenham Hotspur defeat arch-rivals Arsenal 3–1 in the historic first-ever **FA Cup semi-final** staged at Wembley Stadium before 77,963 roaring spectators. The North London derby was immortalised by 23-year-old **Paul Gascoigne**, who unleashed a sensational 35-yard **screaming free-kick** past David Seaman into the top corner in the opening five minutes.",
+      "text": "14 April saw Tottenham Hotspur defeat arch-rivals Arsenal 3–1 in the historic first-ever **FA Cup semi-final** staged at Wembley Stadium before 77,893 roaring spectators. The North London derby was immortalised by 23-year-old **Paul Gascoigne**, who unleashed a sensational 35-yard **screaming free-kick** past David Seaman into the top corner in the opening five minutes.",
       "wiki": "1990–91 FA Cup",
       "youtube": "Paul Gascoigne free kick Tottenham vs Arsenal FA Cup semi final 1991",
       "source": "https://en.wikipedia.org/wiki/1990%E2%80%9391_FA_Cup",
@@ -8674,28 +8722,16 @@ window.ALL_DATA['1991-04'] = {
       "importance": 4
     },
     {
-      "id": "1991-04-18-hubble-telescope-first-anniversary",
-      "date": "1991-04-18",
-      "topic": "science",
-      "text": "18 April saw astronomers celebrate the first operational anniversary of the **Hubble Space Telescope** by releasing high-resolution ultraviolet imagery of distant star clusters and quasars. Despite the spherical aberration flaw in its primary mirror discovered in late 1990, sophisticated computer deconvolution techniques allowed researchers to peer deeper into stellar nurseries than any **ground-based telescope** in history.",
-      "wiki": "Hubble Space Telescope",
-      "youtube": "Hubble Space Telescope first images anniversary 1991 report",
-      "source": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1991-04-20-chesney-hawkes-the-one-and-only",
-      "date": "1991-04-20",
+      "id": "1991-04-27-chesney-fifth-week",
+      "date": "1991-04-27",
       "topic": "music",
-      "text": "20 April saw 19-year-old English pop singer Chesney Hawkes climb to number one on the UK Singles Chart with ***The One and Only***. Written by Nik Kershaw and featured prominently in the British coming-of-age film *Buddy's Song*, the exuberant synth-pop power anthem dominated the number-one spot for **five consecutive weeks**, standing as one of the definitive **British tracks of 1991**.",
-      "wiki": "The One and Only (Chesney Hawkes song)",
-      "youtube": "Chesney Hawkes The One and Only official music video 1991",
-      "source": "https://en.wikipedia.org/wiki/The_One_and_Only_(Chesney_Hawkes_song)",
+      "text": "27 April saw **Chesney Hawkes** complete five weeks at No. 1 with *The One and Only*. **Cher** was waiting at No. 2 with *The Shoop Shoop Song*, and took over the week after.",
+      "wiki": "The Shoop Shoop Song (It's in His Kiss)",
+      "youtube": "Cher The Shoop Shoop Song video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910421/7501/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 2
     },
     {
       "id": "1991-04-29-bangladesh-cyclone-1991",
@@ -8712,9 +8748,9 @@ window.ALL_DATA['1991-04'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (27 April 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910421/7501/",
       "entries": [
         {
           "pos": 1,
@@ -8723,25 +8759,30 @@ window.ALL_DATA['1991-04'] = {
         },
         {
           "pos": 2,
-          "title": "Sit Down",
-          "by": "James"
-        },
-        {
-          "pos": 3,
           "title": "The Shoop Shoop Song (It's in His Kiss)",
           "by": "Cher"
         },
         {
+          "pos": 3,
+          "title": "Sit Down",
+          "by": "James"
+        },
+        {
           "pos": 4,
-          "title": "Deep, Deep Trouble",
-          "by": "The Simpsons"
+          "title": "The Whole of the Moon",
+          "by": "The Waterboys"
+        },
+        {
+          "pos": 5,
+          "title": "Rescue Me",
+          "by": "Madonna"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 13 April, Gallup via Games-X)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (April 1991)",
+      "source": "https://computerhits.org/archive/games-x_1991-04-26_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
@@ -8750,18 +8791,23 @@ window.ALL_DATA['1991-04'] = {
         },
         {
           "pos": 2,
-          "title": "Turrican II",
-          "by": "Rainbow Arts"
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
         },
         {
           "pos": 3,
-          "title": "Magic Pockets",
-          "by": "Renegade"
+          "title": "Viz: The Computer Game",
+          "by": "Virgin Games"
         },
         {
           "pos": 4,
-          "title": "First Samuraï",
-          "by": "Vivid Image"
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Power Up",
+          "by": "Ocean"
         }
       ]
     },
@@ -8808,9 +8854,6 @@ window.ALL_DATA['1991-04'] = {
     ],
     "genre": "First-Person Dungeon Crawler / RPG",
     "director": "Brett Sperry",
-    "reviewScore": "93%",
-    "reviewQuote": "The greatest Dungeons & Dragons computer game ever made. Atmospheric, gorgeous 256-colour VGA art and deadly real-time combat.",
-    "reviewSource": "Computer Gaming World",
     "headline": "Waterdeep Sewers, Mind Flayers, and Westwood's AD&D Masterpiece",
     "gameplay": "Developed by Louis Castle and Brett Sperry's **Westwood Studios**, *Eye of the Beholder* brought the official Advanced Dungeons & Dragons 2nd Edition ruleset into modern first-person real-time 3D exploration. Commissioned by the Lords of Waterdeep to investigate a subterranean evil beneath the city, players created a party of four adventurers and descended through twelve perilous dungeon levels, solving switch puzzles, casting point-and-click magic spells, and battling deadly drow, skeletal warriors, and beholders with **real-time mouse attacks**.",
     "reception": "Praised upon release as a monumental advancement over older turn-based RPGs, *Eye of the Beholder* stunned critics with its vivid 256-colour VGA artwork, smooth step-based movement, and genuinely terrifying monster encounters. Reviewers celebrated Westwood's seamless interface and rich atmospheric audio.",
@@ -8887,9 +8930,9 @@ window.ALL_DATA['1991-05'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (25 May 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910519/7501/",
       "entries": [
         {
           "pos": 1,
@@ -8898,45 +8941,55 @@ window.ALL_DATA['1991-05'] = {
         },
         {
           "pos": 2,
-          "title": "I Wanna Sex You Up",
-          "by": "Color Me Badd"
-        },
-        {
-          "pos": 3,
-          "title": "Gypsy Woman (She's Homeless)",
+          "title": "Gypsy Woman (La Da Dee)",
           "by": "Crystal Waters"
         },
         {
+          "pos": 3,
+          "title": "Promise Me",
+          "by": "Beverley Craven"
+        },
+        {
           "pos": 4,
-          "title": "The Whole of the Moon",
-          "by": "The Waterboys"
+          "title": "Last Train to Trancentral",
+          "by": "The KLF featuring the Children of the Revolution"
+        },
+        {
+          "pos": 5,
+          "title": "Tainted Love",
+          "by": "Soft Cell featuring Marc Almond"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 18 May, Gallup via Games-X)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (May 1991)",
+      "source": "https://computerhits.org/archive/games-x_1991-05-31_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
-          "title": "Lemmings",
-          "by": "Psygnosis"
+          "title": "Eye of the Beholder",
+          "by": "SSI"
         },
         {
           "pos": 2,
-          "title": "Speedball 2",
+          "title": "Teenage Mutant Hero Turtles",
           "by": "Image Works"
         },
         {
           "pos": 3,
-          "title": "WWF WrestleMania",
-          "by": "Ocean Software"
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "Pang",
-          "by": "Ocean Software"
+          "title": "Hero Quest",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 5,
+          "title": "The Secret of Monkey Island",
+          "by": "US Gold / Lucasfilm"
         }
       ]
     },
@@ -8984,9 +9037,6 @@ window.ALL_DATA['1991-05'] = {
     ],
     "genre": "Run and Gun / Action-Platformer",
     "director": "Manfred Trenz",
-    "reviewScore": "96%",
-    "reviewQuote": "An undisputed action masterpiece. Immense sprawling levels, jaw-dropping multi-directional scrolling, and the finest soundtrack the Amiga has ever produced.",
-    "reviewSource": "The One (Issue 31)",
     "headline": "Super-Weapons, Gyro-Wheel Mayhem, and Chris Huelsbeck's Audio Odyssey",
     "gameplay": "Created by German coding genius **Manfred Trenz** alongside Julian Eggebrecht's Factor 5 team, *Turrican II: The Final Fight* pushed the Commodore Amiga to its technical zenith. Battling the cybernetic warlord The Machine across five vast planetary worlds, players piloted Bren McGuire's heavily armored combat suit, unleashing spread lasers, bouncing plasma bullets, lightning beam whips, and turning into an invincible rolling **Gyroscope Wheel** to lay minefields.",
     "reception": "Reviewers showered *Turrican II* with rave reviews across Europe. Critics marveled at the silky-smooth 50Hz full-screen parallax scrolling and massive screen-filling robotic bosses. Special reverence was reserved for composer **Chris Huelsbeck**, whose 25-minute orchestral chiptune soundtrack utilized custom audio compression routines that became a legendary milestone in video game music history.",
@@ -9040,7 +9090,7 @@ window.ALL_DATA['1991-06'] = {
       "id": "1991-06-23-sonic-the-hedgehog-released",
       "date": "1991-06-23",
       "topic": "games",
-      "text": "23 June saw Sega release ***Sonic the Hedgehog*** for the Genesis / Mega Drive in North America and Europe, instantly igniting the fierce 16-bit console wars. Created by programmer **Yuji Naka** and designer Naoto Ohshima, the blue hedgehog's blistering loop-de-loop momentum and vibrant Green Hill Zone presentation established Sega as a formidable commercial rival to **Nintendo**.",
+      "text": "June saw Sega release ***Sonic the Hedgehog*** for the Genesis / Mega Drive in North America and Europe, instantly igniting the fierce 16-bit console wars. Created by programmer **Yuji Naka** and designer Naoto Ohshima, the blue hedgehog's blistering loop-de-loop momentum and vibrant Green Hill Zone presentation established Sega as a formidable commercial rival to **Nintendo**.",
       "wiki": "Sonic the Hedgehog (1991 video game)",
       "youtube": "Sonic the Hedgehog Sega Genesis 1991 original commercial and gameplay",
       "source": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
@@ -9063,56 +9113,66 @@ window.ALL_DATA['1991-06'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (22 June 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910616/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Any Dream Will Do",
-          "by": "Jason Donovan"
-        },
-        {
-          "pos": 2,
           "title": "I Wanna Sex You Up",
           "by": "Color Me Badd"
         },
         {
+          "pos": 2,
+          "title": "Any Dream Will Do",
+          "by": "Jason Donovan"
+        },
+        {
           "pos": 3,
-          "title": "Gypsy Woman (She's Homeless)",
-          "by": "Crystal Waters"
+          "title": "Baby Baby",
+          "by": "Amy Grant"
         },
         {
           "pos": 4,
+          "title": "The Shoop Shoop Song (It's in His Kiss)",
+          "by": "Cher"
+        },
+        {
+          "pos": 5,
           "title": "Thinking About Your Love",
           "by": "Kenny Thomas"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 15 June, Gallup via Games-X)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (June 1991)",
+      "source": "https://computerhits.org/archive/games-x_1991-06-27_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
-          "title": "Sonic the Hedgehog",
-          "by": "Sega"
+          "title": "Eye of the Beholder",
+          "by": "SSI"
         },
         {
           "pos": 2,
+          "title": "PGA Tour Golf",
+          "by": "Electronic Arts"
+        },
+        {
+          "pos": 3,
           "title": "Lemmings",
           "by": "Psygnosis"
         },
         {
-          "pos": 3,
-          "title": "WWF WrestleMania",
-          "by": "Ocean Software"
+          "pos": 4,
+          "title": "Shadow Dancer",
+          "by": "US Gold"
         },
         {
-          "pos": 4,
-          "title": "Jimmy White's 'Whirlwind' Snooker",
-          "by": "Virgin Games"
+          "pos": 5,
+          "title": "Multi-Player Soccer Manager",
+          "by": "D&H Games"
         }
       ]
     },
@@ -9158,12 +9218,9 @@ window.ALL_DATA['1991-06'] = {
     ],
     "genre": "Platformer",
     "director": "Hirokazu Yasuhara",
-    "reviewScore": "94%",
-    "reviewQuote": "The fastest, slickest, most exhilarating platform game ever made. Sonic turns Mario green with envy and proves the Mega Drive has arrived.",
-    "reviewSource": "Mean Machines (Issue 10)",
     "headline": "Blast Processing, Loop-de-Loops, and the Blue Blur's Revolution",
     "gameplay": "Conceived by Sega to deliver a mascot that could challenge Mario's supremacy, *Sonic the Hedgehog* launched on the Mega Drive in June 1991. Directed by **Hirokazu Yasuhara**, programmed by engine virtuoso **Yuji Naka**, and designed by Naoto Ohshima, players sprinted through Green Hill Zone and Marble Zone, curling into a deadly high-speed spinning ball, bouncing off springs, gathering golden rings, and smashing Dr. Robotnik's badniks to free trapped woodland animals.",
-    "reception": "The game was hailed as a revolutionary triumph upon arrival. Critics marveled at Naka's groundbreaking physics engine which allowed smooth curved terrain and 360-degree vertical loop-de-loops at blistering frame rates. Masato Nakamura's dynamic pop chiptune score and the game's bold, cool attitude won near-perfect review scores worldwide, including 94% in *Mean Machines*.",
+    "reception": "The game was hailed as a revolutionary triumph upon arrival. Critics marveled at Naka's groundbreaking physics engine which allowed smooth curved terrain and 360-degree vertical loop-de-loops at blistering frame rates.",
     "impact": "Selling over 15 million copies on the console alone, *Sonic the Hedgehog* transformed Sega from an arcade underdog into a market leader in North America and the UK, sparking the legendary 16-bit console wars of the 1990s.",
     "wiki": "Sonic the Hedgehog (1991 video game)",
     "youtube": "Sonic the Hedgehog Sega Genesis 1991 original commercial and gameplay",
@@ -9237,9 +9294,9 @@ window.ALL_DATA['1991-07'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (27 July 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910721/7501/",
       "entries": [
         {
           "pos": 1,
@@ -9249,7 +9306,7 @@ window.ALL_DATA['1991-07'] = {
         {
           "pos": 2,
           "title": "Now That We Found Love",
-          "by": "Heavy D & the Boyz"
+          "by": "Heavy D and the Boyz"
         },
         {
           "pos": 3,
@@ -9259,34 +9316,44 @@ window.ALL_DATA['1991-07'] = {
         {
           "pos": 4,
           "title": "Things That Make You Go Hmmm...",
-          "by": "C+C Music Factory"
+          "by": "C+C Music Factory featuring Freedom Williams"
+        },
+        {
+          "pos": 5,
+          "title": "You Could Be Mine",
+          "by": "Guns N' Roses"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 20 July, Gallup via Games-X)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (July 1991)",
+      "source": "https://computerhits.org/archive/games-x_1991-08-01_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
-          "title": "Sonic the Hedgehog",
-          "by": "Sega"
+          "title": "Manchester United Europe",
+          "by": "Krisalis"
         },
         {
           "pos": 2,
-          "title": "Lemmings",
-          "by": "Psygnosis"
+          "title": "Hero Quest",
+          "by": "Gremlin"
         },
         {
           "pos": 3,
-          "title": "Jimmy White's 'Whirlwind' Snooker",
-          "by": "Virgin Games"
+          "title": "Power Up",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Manchester United: Europe",
-          "by": "Krisalis Software"
+          "title": "F-15 Strike Eagle II",
+          "by": "MicroProse"
+        },
+        {
+          "pos": 5,
+          "title": "The Secret of Monkey Island",
+          "by": "US Gold / Lucasfilm"
         }
       ]
     },
@@ -9332,9 +9399,6 @@ window.ALL_DATA['1991-07'] = {
     ],
     "genre": "Japanese Role-Playing Game",
     "director": "Hironobu Sakaguchi",
-    "reviewScore": "94%",
-    "reviewQuote": "A dramatic leap forward for narrative gaming. The Active Time Battle system and Nobuo Uematsu's orchestral score elevate RPGs to high art.",
-    "reviewSource": "Famitsu (Issue 144)",
     "headline": "Dark Knights, Active Time Battle, and Square's 16-Bit Storytelling Leap",
     "gameplay": "Released on 19 July 1991 for the Super Famicom in Japan (and later localised as *Final Fantasy II* in North America), *Final Fantasy IV* revolutionised JRPGs. Conceived by **Hironobu Sakaguchi** with battle system design by Hiroyuki Ito, the game introduced the iconic **Active Time Battle (ATB)** system, replacing rigid turn-based turns with real-time gauges. Players guided dark knight Cecil Harvey on a moral journey of redemption, transitioning to a paladin alongside memorable allies like Kain Highwind and Rydia to thwart the mysterious sorcerer Golbez.",
     "reception": "Critically celebrated upon release, the title earned high acclaim from *Famitsu* and import magazines. Reviewers praised its operatic dramatic pacing, heartbreaking character sacrifices, Mode 7 airship scaling, and Nobuo Uematsu's peerless 44-track musical score, featuring the timeless 'Theme of Love'.",
@@ -9353,9 +9417,9 @@ window.ALL_DATA['1991-08'] = {
       "date": "1991-08-06",
       "topic": "tech",
       "text": "6 August saw British computer scientist **Tim Berners-Lee** post a public summary of the **World Wide Web** project on the Usenet newsgroup `alt.hypertext`. Explaining the concepts of hypertext markup, hyperlinks, and web servers, Berners-Lee invited international programmers to download CERN's free line-mode browser, marking the **public birth of the global internet**.",
-      "wiki": "World Wide Web",
+      "wiki": "History of the World Wide Web",
       "youtube": "Tim Berners Lee World Wide Web public announcement August 1991 CERN",
-      "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
+      "source": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -9411,9 +9475,9 @@ window.ALL_DATA['1991-08'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (24 August 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910818/7501/",
       "entries": [
         {
           "pos": 1,
@@ -9434,32 +9498,42 @@ window.ALL_DATA['1991-08'] = {
           "pos": 4,
           "title": "More Than Words",
           "by": "Extreme"
+        },
+        {
+          "pos": 5,
+          "title": "All 4 Love",
+          "by": "Color Me Badd"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 17 August, Gallup via Games-X)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (August 1991)",
+      "source": "https://computerhits.org/archive/games-x_1991-08-29_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
-          "title": "Sonic the Hedgehog",
-          "by": "Sega"
+          "title": "Manchester United Europe",
+          "by": "Krisalis"
         },
         {
           "pos": 2,
-          "title": "Lemmings",
-          "by": "Psygnosis"
+          "title": "The Rainbow Collection",
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Jimmy White's 'Whirlwind' Snooker",
-          "by": "Virgin Games"
+          "title": "Hero Quest",
+          "by": "Gremlin"
         },
         {
           "pos": 4,
-          "title": "Micro Machines",
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
+        },
+        {
+          "pos": 5,
+          "title": "Dizzy Collection",
           "by": "Codemasters"
         }
       ]
@@ -9506,9 +9580,6 @@ window.ALL_DATA['1991-08'] = {
     ],
     "genre": "Motorcycle Racing / Combat",
     "director": "Randy Breen",
-    "reviewScore": "91%",
-    "reviewQuote": "Insanely fast, hilariously violent, and dangerously addictive. Kicking rival bikers into oncoming traffic is the most fun you can have on a Mega Drive.",
-    "reviewSource": "MegaTech (Issue 1)",
     "headline": "Chain Whips, High-Speed Crashes, and Outrunning Officer O'Leary",
     "gameplay": "Conceived at Electronic Arts by producer Randy Breen and programmer Dan Geisler, *Road Rash* debuted on the Sega Genesis / Mega Drive in August 1991. Competing in illegal cross-country motorcycle street races across California—from the Pacific Coast to the Sierra Nevada—players navigated undulating hills, dodged oncoming civilian traffic, and engaged in brutal hand-to-hand combat, using clubs, chains, and well-timed **kicks to dismount rival racers** whilst evading police motorcycle cop Officer O'Leary.",
     "reception": "Reviewers lauded *Road Rash* as a masterclass in aggressive arcade thrills. Critics praised Geisler's innovative pseudo-3D road-scaling engine that simulated authentic vehicular weight and stomach-churning hill crests, as well as the hilarious physics when riders were launched headfirst over their handlebars into roadside telephone poles.",
@@ -9535,18 +9606,6 @@ window.ALL_DATA['1991-09'] = {
       "importance": 5
     },
     {
-      "id": "1991-09-09-ric-flair-wwf-debut",
-      "date": "1991-09-09",
-      "topic": "wrestling",
-      "text": "9 September saw former NWA/WCW World Heavyweight Champion **Ric Flair** make his shocking televised debut in the World Wrestling Federation on *Prime Time Wrestling*. Introduced by Bobby \"The Brain\" Heenan, the \"Nature Boy\" strutted onto WWF programming brandishing the actual **Big Gold Belt**, boldly proclaiming himself the **\"Real World's Heavyweight Champion\"** and challenging Hulk Hogan.",
-      "wiki": "Ric Flair",
-      "youtube": "Ric Flair WWF debut with Big Gold Belt Prime Time Wrestling 1991",
-      "source": "https://en.wikipedia.org/wiki/Ric_Flair",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1991-09-19-otzi-iceman-discovered",
       "date": "1991-09-19",
       "topic": "science",
@@ -9557,6 +9616,18 @@ window.ALL_DATA['1991-09'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1991-09-21-ric-flair-wwf-debut",
+      "date": "1991-09-21",
+      "topic": "wrestling",
+      "text": "21 September saw former NWA/WCW World Heavyweight Champion **Ric Flair** make his shocking televised debut in the World Wrestling Federation on *WWF Superstars*. Hyped for weeks by Bobby \"The Brain\" Heenan, the \"Nature Boy\" strutted onto WWF programming brandishing the actual **Big Gold Belt**, boldly proclaiming himself the **\"Real World's Heavyweight Champion\"** and challenging Hulk Hogan.",
+      "wiki": "Ric Flair",
+      "youtube": "Ric Flair WWF debut with Big Gold Belt Prime Time Wrestling 1991",
+      "source": "https://en.wikipedia.org/wiki/Ric_Flair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1991-09-24-nirvana-nevermind-released",
@@ -9585,9 +9656,9 @@ window.ALL_DATA['1991-09'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (21 September 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910915/7501/",
       "entries": [
         {
           "pos": 1,
@@ -9601,40 +9672,50 @@ window.ALL_DATA['1991-09'] = {
         },
         {
           "pos": 3,
-          "title": "Love... Thy Will Be Done",
-          "by": "Martika"
+          "title": "Let's Talk About Sex",
+          "by": "Salt-N-Pepa"
         },
         {
           "pos": 4,
           "title": "Insanity",
           "by": "Oceanic"
+        },
+        {
+          "pos": 5,
+          "title": "Sunshine on a Rainy Day",
+          "by": "Zoë"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 14 September, Gallup via Games-X)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (September 1991)",
+      "source": "https://computerhits.org/archive/games-x_1991-09-26_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
-          "title": "Terminator 2: Judgment Day",
-          "by": "Ocean Software"
+          "title": "Manchester United Europe",
+          "by": "Krisalis"
         },
         {
           "pos": 2,
-          "title": "Sonic the Hedgehog",
-          "by": "Sega"
+          "title": "Cruise for a Corpse",
+          "by": "US Gold"
         },
         {
           "pos": 3,
-          "title": "Jimmy White's 'Whirlwind' Snooker",
-          "by": "Virgin Games"
+          "title": "The Rainbow Collection",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Lemmings",
-          "by": "Psygnosis"
+          "title": "Thunderhawk",
+          "by": "Core Design"
+        },
+        {
+          "pos": 5,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
         }
       ]
     },
@@ -9682,9 +9763,6 @@ window.ALL_DATA['1991-09'] = {
     ],
     "genre": "Cinematic Platformer / Action-Adventure",
     "director": "Éric Chahi",
-    "reviewScore": "95%",
-    "reviewQuote": "A breathtaking cinematic masterpiece. Éric Chahi has single-handedly pushed computer entertainment into the realms of pure cinematic art.",
-    "reviewSource": "Amiga Action",
     "headline": "Vector Polygons, Alien Desolation, and Éric Chahi's Cinematic Breakthrough",
     "gameplay": "Crafted entirely by French solo visionary **Éric Chahi** over two obsessive years of programming and rotoscoping, *Another World* debuted on the Amiga in September 1991. Casting players as young physicist Lester Knight Chaykin—teleported to a barren alien world after a particle accelerator experiment is struck by lightning—the game dispensed with all traditional HUDs, score counters, and dialogue, telling its gripping story entirely through **real-time vector polygon animation** and mime.",
     "reception": "Contemporary critics were stunned by the game's uncompromising cinematic flair. The opening intro cinematic, the iconic black beast pursuit, and the desperate laser shootouts using plasma energy shields and super-blasts earned universal acclaim. Publications praised its seamless pacing and emotional bond formed between Lester and his alien prison companion 'Buddy'.",
@@ -9761,9 +9839,9 @@ window.ALL_DATA['1991-10'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (26 October 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19911020/7501/",
       "entries": [
         {
           "pos": 1,
@@ -9772,45 +9850,55 @@ window.ALL_DATA['1991-10'] = {
         },
         {
           "pos": 2,
-          "title": "The Fly",
-          "by": "U2"
-        },
-        {
-          "pos": 3,
           "title": "Get Ready for This",
           "by": "2 Unlimited"
         },
         {
+          "pos": 3,
+          "title": "Wind of Change",
+          "by": "Scorpions"
+        },
+        {
           "pos": 4,
-          "title": "Dizzy",
-          "by": "Vic Reeves & The Wonder Stuff"
+          "title": "World in Union",
+          "by": "Kiri Te Kanawa"
+        },
+        {
+          "pos": 5,
+          "title": "Always Look on the Bright Side of Life",
+          "by": "Monty Python"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 12 October, Gallup via Games-X)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (October 1991)",
+      "source": "https://computerhits.org/archive/games-x_1991-10-24_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
           "title": "Terminator 2: Judgment Day",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "First Samuraï",
-          "by": "Vivid Image"
+          "title": "Final Fight",
+          "by": "US Gold"
         },
         {
           "pos": 3,
-          "title": "Sonic the Hedgehog",
-          "by": "Sega"
+          "title": "Manchester United Europe",
+          "by": "Krisalis"
         },
         {
           "pos": 4,
-          "title": "Micro Machines",
-          "by": "Codemasters"
+          "title": "Magic Pockets",
+          "by": "Renegade Software"
+        },
+        {
+          "pos": 5,
+          "title": "Jimmy White's Whirlwind Snooker",
+          "by": "Virgin Games"
         }
       ]
     },
@@ -9858,12 +9946,9 @@ window.ALL_DATA['1991-10'] = {
     ],
     "genre": "Turn-Based 4X Grand Strategy",
     "director": "Sid Meier",
-    "reviewScore": "98%",
-    "reviewQuote": "Just one more turn! Civilization is an addictive masterpiece of immense scope and brilliant design that will swallow entire weeks of your life.",
-    "reviewSource": "Computer Gaming World",
     "headline": "Chariots, Tech Trees, and 'Just One More Turn' Perfection",
     "gameplay": "Designed and programmed by **Sid Meier** and Bruce Shelley at MicroProse, *Civilization* launched for MS-DOS in October 1991. Tasking players with guiding a fledgling prehistoric tribe through 6,000 years of human history to conquer the globe or launch an interstellar colony ship to Alpha Centauri, the game pioneered the **4X genre** (eXplore, eXpand, eXploit, eXterminate). Players founded cities, researched branched technologies on the revolutionary **tech tree**, conducted diplomacy with historical leaders like Gandhi and Lincoln, and managed civic wonders of the world.",
-    "reception": "Critical acclaim was ecstatic and universal upon release. Reviewers hailed its flawless pacing, accessible interface, and terrifying psychological addiction that coined the famous industry phrase **'just one more turn syndrome'**. Publications routinely awarded it 95% to 98%, placing it at the summit of strategy gaming.",
+    "reception": "Critical acclaim was ecstatic and universal upon release. Reviewers hailed its flawless pacing, accessible interface, and terrifying psychological addiction that coined the famous industry phrase **'just one more turn syndrome'**.",
     "impact": "Selling millions of units and launching an ongoing multi-decade flagship franchise, *Civilization* remains widely cited by historians and critics as one of the greatest video games ever conceived.",
     "wiki": "Civilization (video game)",
     "youtube": "Civilization 1 1991 PC DOS gameplay intro",
@@ -9937,9 +10022,9 @@ window.ALL_DATA['1991-11'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (23 November 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19911117/7501/",
       "entries": [
         {
           "pos": 1,
@@ -9949,7 +10034,7 @@ window.ALL_DATA['1991-11'] = {
         {
           "pos": 2,
           "title": "Dizzy",
-          "by": "Vic Reeves & The Wonder Stuff"
+          "by": "Vic Reeves and The Wonder Stuff"
         },
         {
           "pos": 3,
@@ -9958,35 +10043,45 @@ window.ALL_DATA['1991-11'] = {
         },
         {
           "pos": 4,
-          "title": "When a Man Loves a Woman",
-          "by": "Michael Bolton"
+          "title": "Activ 8 (Come with Me)",
+          "by": "Altern-8"
+        },
+        {
+          "pos": 5,
+          "title": "Is There Anybody Out There?",
+          "by": "Bassheads"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 16 November, Gallup via Games-X)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (November 1991)",
+      "source": "https://computerhits.org/archive/games-x_1991-11-28_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
           "title": "Terminator 2: Judgment Day",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "Sonic the Hedgehog",
-          "by": "Sega"
+          "title": "Mega Lo Mania",
+          "by": "Image Works"
         },
         {
           "pos": 3,
-          "title": "Jimmy White's 'Whirlwind' Snooker",
-          "by": "Virgin Games"
+          "title": "Lotus Turbo Challenge 2",
+          "by": "Gremlin"
         },
         {
           "pos": 4,
-          "title": "RoboCop 3",
-          "by": "Ocean Software"
+          "title": "Final Fight",
+          "by": "US Gold"
+        },
+        {
+          "pos": 5,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
         }
       ]
     },
@@ -10032,12 +10127,9 @@ window.ALL_DATA['1991-11'] = {
     ],
     "genre": "Action-Adventure",
     "director": "Takashi Tezuka",
-    "reviewScore": "39/40 (98%)",
-    "reviewQuote": "A tour de force of interactive fantasy. The parallel world structure, exquisite puzzle design, and peerless music make this the definitive action-adventure game.",
-    "reviewSource": "Famitsu (Issue 154)",
     "headline": "The Master Sword, Parallel Realities, and Miyamoto's Golden Masterpiece",
     "gameplay": "Released on 21 November 1991 for the Super Famicom in Japan, *The Legend of Zelda: A Link to the Past* returned the franchise to its classic top-down perspective whilst leveraging 16-bit hardware to create an expansive, living world. Directed by **Takashi Tezuka** and produced by Shigeru Miyamoto, players guided young hero Link to claim the legendary **Master Sword** from the sacred Lost Woods, using the Magic Mirror to warp seamlessly between the vibrant Light World of Hyrule and the corrupted, shadow-drenched **Dark World** across twelve labyrinthine dungeons.",
-    "reception": "Reviewers greeted the title with ecstatic praise. Japan's *Famitsu* awarded it an extraordinary 39/40 (one of the highest scores in the magazine's history). Critics lauded Koji Kondo's sweeping orchestral chiptune soundtrack, the intuitive multi-tiered puzzle logic using the Hookshot and Pegasus Boots, and the atmospheric weather effects like the memorable thunderstorm opening rescue of Princess Zelda.",
+    "reception": "Reviewers greeted the title with ecstatic praise. Critics lauded Koji Kondo's sweeping orchestral chiptune soundtrack, the intuitive multi-tiered puzzle logic using the Hookshot and Pegasus Boots, and the atmospheric weather effects like the memorable thunderstorm opening rescue of Princess Zelda.",
     "impact": "Widely regarded as one of the greatest video games ever made, *A Link to the Past* defined the structural vocabulary for the action-adventure genre and remains the high-water mark for 2D game design.",
     "wiki": "The Legend of Zelda: A Link to the Past",
     "youtube": "Zelda A Link to the Past Super Famicom 1991 gameplay",
@@ -10111,9 +10203,9 @@ window.ALL_DATA['1991-12'] = {
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (28 December 1991)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19911222/7501/",
       "entries": [
         {
           "pos": 1,
@@ -10122,45 +10214,55 @@ window.ALL_DATA['1991-12'] = {
         },
         {
           "pos": 2,
-          "title": "Black or White",
-          "by": "Michael Jackson"
+          "title": "When You Tell Me That You Love Me",
+          "by": "Diana Ross"
         },
         {
           "pos": 3,
-          "title": "Justified & Ancient",
-          "by": "The KLF feat. Tammy Wynette"
+          "title": "Don't Let the Sun Go Down on Me",
+          "by": "George Michael and Elton John"
         },
         {
           "pos": 4,
-          "title": "Driven by You",
-          "by": "Brian May"
+          "title": "Justified and Ancient",
+          "by": "The KLF featuring Tammy Wynette"
+        },
+        {
+          "pos": 5,
+          "title": "Don't Talk Just Kiss",
+          "by": "Right Said Fred"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 14 December, Gallup via Games-X)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (December 1991)",
+      "source": "https://computerhits.org/archive/games-x_1992-01-02_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
-          "title": "Terminator 2: Judgment Day",
-          "by": "Ocean Software"
+          "title": "WWF WrestleMania",
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "Sonic the Hedgehog",
-          "by": "Sega"
+          "title": "The Simpsons: Bart vs. the Space Mutants",
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "WWF WrestleMania",
-          "by": "Ocean Software"
+          "title": "Terminator 2: Judgment Day",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "RoboCop 3",
-          "by": "Ocean Software"
+          "title": "Teenage Mutant Hero Turtles: The Coin-Op",
+          "by": "Image Works"
+        },
+        {
+          "pos": 5,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
         }
       ]
     },
@@ -10207,9 +10309,6 @@ window.ALL_DATA['1991-12'] = {
     ],
     "genre": "Point-and-Click Graphic Adventure",
     "director": "Ron Gilbert",
-    "reviewScore": "96%",
-    "reviewQuote": "Funner, bigger, and infinitely more gorgeous than the original. The iMUSE dynamic musical score and hand-painted 256-colour art are pure wizardry.",
-    "reviewSource": "Amiga Power (Issue 9)",
     "headline": "Big Whoop, Voodoo Dolls, and the iMUSE Musical Revolution",
     "gameplay": "Written and directed by **Ron Gilbert** alongside co-writers Tim Schafer and Dave Grossman, *Monkey Island 2: LeChuck's Revenge* debuted for MS-DOS in December 1991. Guiding aspiring pirate **Guybrush Threepwood** across Scabb, Phatt, and Booty Islands in search of the mythical treasure of Big Whoop, players navigated devilishly clever inventory puzzles, constructed a voodoo doll to neutralize the resurrected zombie pirate LeChuck, and participated in the infamous spitting competition. Crucially, the game debuted the **iMUSE interactive music engine**, blending seamless live musical transitions between scenes.",
     "reception": "Critics greeted the sequel with universal adoration. Publications lauded Peter Chan's hand-painted, storybook 256-colour VGA backgrounds, Michael Land and Clint Bajakian's adaptive reggae-infused soundtrack, and Gilbert's subversive, fourth-wall-shattering carnival climax, hailing it as the undisputed pinnacle of the graphic adventure genre.",
@@ -10217,3328 +10316,6 @@ window.ALL_DATA['1991-12'] = {
     "wiki": "Monkey Island 2: LeChuck's Revenge",
     "youtube": "Monkey Island 2 LeChucks Revenge PC DOS intro and gameplay 1991",
     "source": "https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck%27s_Revenge"
-  }
-};
-window.ALL_DATA['1996-10'] = {
-  "month": "1996-10",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1996-10-03-milky-way-black-hole",
-      "date": "1996-10-03",
-      "topic": "science",
-      "text": "3 October saw astrophysicists publish decisive orbital measurements demonstrating the presence of a supermassive **black hole** at the centre of our galaxy, **Sagittarius A***. By tracking the astonishing velocities of nearby stars orbiting the Milky Way's core, researchers proved that millions of solar masses were concentrated in an extraordinarily compact cosmic region. The landmark discovery provided conclusive proof for long-debated gravitational theories, eventually yielding the 2020 Nobel Prize in Physics.",
-      "wiki": "Sagittarius A*",
-      "youtube": "Sagittarius A black hole discovery documentary",
-      "source": "https://en.wikipedia.org/wiki/Sagittarius_A*",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1996-10-09-two-fat-ladies-debut",
-      "date": "1996-10-09",
-      "topic": "film",
-      "text": "9 October saw culinary duo Clarissa Dickson Wright and Jennifer Paterson roar onto **BBC Two** with the debut of *Two Fat Ladies*. Riding a 1930s-style Triumph Thunderbird motorcycle with a Watsonian sidecar, the eccentric cooks traversed the British countryside preparing lavish meals packed with lard, double cream, and unrepentant quantities of **butter**. The show was an immediate smash hit, offering an anarchic rebuke to contemporary healthy eating advice with hearty laughter and liberal splashes of alcohol.",
-      "wiki": "Two Fat Ladies",
-      "youtube": "Two Fat Ladies BBC 1996 first episode",
-      "source": "https://en.wikipedia.org/wiki/Two_Fat_Ladies",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1996-10-16-cullen-report-dunblane",
-      "date": "1996-10-16",
-      "topic": "politics",
-      "text": "16 October saw the official publication of the **Cullen Report** into the tragic Dunblane primary school massacre. Led by Lord Cullen, the public inquiry severely criticized police licensing procedures and set out recommendations that led directly to a near-total ban on civilian **handgun ownership** across Great Britain. Backed by the public *Snowdrop Campaign*, the findings prompted Prime Minister John Major's government to draft stringent firearms legislation that permanently reshaped British gun control.",
-      "wiki": "Dunblane massacre",
-      "youtube": "Cullen Report Dunblane Commons statement 1996",
-      "source": "https://en.wikipedia.org/wiki/Dunblane_massacre#Cullen_Report",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1996-10-20-buried-alive",
-      "date": "1996-10-20",
-      "topic": "wrestling",
-      "text": "20 October saw the WWF host its first ever Buried Alive match at *In Your House 11* in Indianapolis. **The Undertaker** successfully defeated bitter rival **Mankind** by chokeslamming him into an open grave and burying him in dirt, only to be ambushed by The Executioner, Goldust, Crush and Triple H. The villains proceeded to bury The Undertaker beneath a towering mound of earth, only for a dramatic flash of lightning to strike the grave as the show closed, revealing the Deadman's gloved hand clawing its way back to the surface.",
-      "wiki": "In Your House 11: Buried Alive",
-      "youtube": "Undertaker vs Mankind Buried Alive 1996",
-      "source": "https://en.wikipedia.org/wiki/In_Your_House_11:_Buried_Alive",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1996-10-20-newcastle-five-man-utd-zero",
-      "date": "1996-10-20",
-      "topic": "sport",
-      "text": "20 October saw Kevin Keegan's **Newcastle United** demolish reigning champions **Manchester United 5–0** in an electrifying Premier League clash at St James' Park. Goals from Darren Peacock, David Ginola, Les Ferdinand and Alan Shearer had already left Alex Ferguson's side shellshocked before Belgian defender Philippe Albert capped the rout with an outrageous 25-yard chip over Peter Schmeichel. Commentator Andy Gray memorably remarked that if the performance was the cake, Albert's chip was the icing.",
-      "wiki": "Newcastle United F.C. 5–0 Manchester United F.C.",
-      "youtube": "Newcastle 5 Manchester United 0 1996 Philippe Albert chip",
-      "source": "https://www.premierleague.com/match/1779",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1996-10-22-matthew-harding-death",
-      "date": "1996-10-22",
-      "topic": "deaths",
-      "text": "22 October saw the tragic death of **Chelsea FC** vice-chairman and millionaire businessman **Matthew Harding** at the age of 42 in a helicopter crash in Cheshire. Harding, a passionate supporter who had invested heavily in modernising Stamford Bridge and transforming the club's fortunes on the pitch, was returning home from a League Cup tie against Bolton Wanderers. Tributes flooded in from across English football, with Chelsea subsequently naming the new North Stand in his honour.",
-      "wiki": "Matthew Harding",
-      "youtube": "Matthew Harding Chelsea tribute 1996",
-      "source": "https://en.wikipedia.org/wiki/Matthew_Harding",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1996-10-25-tomb-raider-release",
-      "date": "1996-10-25",
-      "topic": "games",
-      "text": "25 October saw British developer Core Design unleash *Tomb Raider* across European store shelves, making its exclusive debut on the **Sega Saturn**. Starring aristocratic adventurer **Lara Croft**, the game dazzled gamers with fluid acrobatics, complex ancient puzzles, and sweeping three-dimensional environments that redefined action-adventure gaming. The title became an immediate sensation and propelled its digital heroine into a bona fide global cultural icon.",
-      "wiki": "Tomb Raider (1996 video game)",
-      "youtube": "Tomb Raider Sega Saturn 1996 original release",
-      "source": "https://en.wikipedia.org/wiki/Tomb_Raider_(1996_video_game)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1996-10-26-spice-girls-say-youll-be-there",
-      "date": "1996-10-26",
-      "topic": "music",
-      "text": "26 October saw pop phenomenon the **Spice Girls** secure their second consecutive number one on the UK singles chart with *Say You'll Be There*. Following the enormous summer breakthrough of *Wannabe*, the sleek harmonica-laced pop track proved that **Girl Power** was far more than a one-hit novelty. The accompanying music video, which saw the group dressed as ninja-styled secret agents in the Mojave Desert, received relentless rotation across music television channels.",
-      "wiki": "Say You'll Be There",
-      "youtube": "Spice Girls Say Youll Be There official video 1996",
-      "source": "https://www.officialcharts.com/songs/spice-girls-say-youll-be-there/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19961020/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Say You'll Be There",
-          "by": "Spice Girls"
-        },
-        {
-          "pos": 2,
-          "title": "Words",
-          "by": "Boyzone"
-        },
-        {
-          "pos": 3,
-          "title": "Insomnia",
-          "by": "Faithless"
-        },
-        {
-          "pos": 4,
-          "title": "Flying",
-          "by": "Cast"
-        },
-        {
-          "pos": 5,
-          "title": "It's All Coming Back to Me Now",
-          "by": "Celine Dion"
-        }
-      ]
-    },
-    {
-      "section": "UK CD Top 5, All Formats (19 October, ELSPA / Chart-Track via Digitiser)",
-      "kind": "games",
-      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-10-19.htm",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Tekken 2",
-          "by": "PlayStation"
-        },
-        {
-          "pos": 2,
-          "title": "Formula 1",
-          "by": "PlayStation"
-        },
-        {
-          "pos": 3,
-          "title": "Championship Manager 2",
-          "by": "PC"
-        },
-        {
-          "pos": 4,
-          "title": "Final Doom",
-          "by": "PlayStation"
-        },
-        {
-          "pos": 5,
-          "title": "Network Rally Championship",
-          "by": "PC"
-        }
-      ]
-    },
-    {
-      "section": "UK Cartridge Top 5 (19 October, ELSPA / Chart-Track via Digitiser)",
-      "kind": "games",
-      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-10-19.htm",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Road Rash II",
-          "by": "Mega Drive"
-        },
-        {
-          "pos": 2,
-          "title": "Mario & Yoshi",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 3,
-          "title": "Desert Strike",
-          "by": "Mega Drive"
-        },
-        {
-          "pos": 4,
-          "title": "Toy Story",
-          "by": "Mega Drive"
-        },
-        {
-          "pos": 5,
-          "title": "FIFA Soccer 96",
-          "by": "Mega Drive"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (4–6 October 1996)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 4–6 October 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19961004&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "The Nutty Professor",
-          "by": "£2,278,236, new"
-        },
-        {
-          "pos": 2,
-          "title": "Courage Under Fire",
-          "by": "£718,347, new"
-        },
-        {
-          "pos": 3,
-          "title": "Last Man Standing",
-          "by": "£462,056, week 2"
-        },
-        {
-          "pos": 4,
-          "title": "A Time to Kill",
-          "by": "£420,349, week 4"
-        },
-        {
-          "pos": 5,
-          "title": "Emma",
-          "by": "£310,795, week 4"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Gallup C&VG, October 1996",
-  "gaming": {
-    "title": "Tomb Raider",
-    "developer": "Core Design",
-    "publisher": "Eidos Interactive",
-    "platforms": [
-      "Sega Saturn",
-      "Sony PlayStation",
-      "MS-DOS PC"
-    ],
-    "genre": "3D Action-Adventure",
-    "director": "Toby Gard",
-    "reviewScore": "95%",
-    "reviewQuote": "Astonishing 3D scale, breathtaking athletic precision, and the arrival of a genuine cultural icon in Lara Croft.",
-    "reviewSource": "Computer & Video Games (Issue 180)",
-    "headline": "Peruvian Tombs, T-Rex Encounters, and the Rise of Lara Croft",
-    "gameplay": "Created by a small team in Derby led by artist Toby Gard, *Tomb Raider* debuted British aristocrat and archaeologist-adventurer **Lara Croft**. Guided through perilous lost tombs in Peru, Greece, Egypt, and Atlantis, players solved intricate mechanical block puzzles, executed running long jumps and swan dives, and unholstered dual pistols to battle wolves, bats, and a terrifying, sudden encounter with a roaring 3D **Tyrannosaurus Rex**.",
-    "reception": "Released across Europe in late October 1996 (first on Sega Saturn before its celebrated PlayStation launch in November), *Tomb Raider* was a critical sensation. *Computer & Video Games* awarded it 95%, praising its cinematic camera work, eerie acoustic silence, and Nathan McCree's soaring oboe and choir musical cues. Lara Croft became an instant mainstream celebrity, appearing on the cover of style magazine *The Face*.",
-    "impact": "Selling over seven million copies, *Tomb Raider* established the PlayStation as a hip cultural staple of 1990s Cool Britannia and demonstrated the immense commercial power of female protagonists in video games. It redefined 3D environmental platforming and launched one of gaming's most enduring multimedia franchises.",
-    "wiki": "Tomb Raider (1996 video game)",
-    "youtube": "Tomb Raider 1 original 1996 trailer",
-    "source": "https://en.wikipedia.org/wiki/Tomb_Raider_(1996_video_game)"
-  }
-};
-window.ALL_DATA['1996-11'] = {
-  "month": "1996-11",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1996-11-07-mgs",
-      "date": "1996-11-07",
-      "topic": "science",
-      "text": "7 November saw the launch of the **Mars Global Surveyor** from Cape Canaveral in Florida. The probe was sent to map the planet's surface features and work out what its rocks and soil are made of. It was due to circle Mars roughly every two hours at about 235 miles up, helping scientists pick landing sites for future rover missions, and it kept working for almost ten years before contact was lost.",
-      "wiki": "Mars Global Surveyor",
-      "youtube": "Mars Global Surveyor launch 1996",
-      "source": "Supplied page: C&VG, November 1996",
-      "status": "from_magazine"
-    },
-    {
-      "id": "1996-11-12-buzzcocks",
-      "date": "1996-11-12",
-      "topic": "film",
-      "text": "12 November saw the debut of the music-themed comedy panel show *Never Mind The Buzzcocks* on the BBC. Hosted by **Mark Lamarr**, with team captains **Phil Jupitus** and **Sean Hughes**, it quickly became must-watch television thanks to its sarcastic humour and habit of taunting its guests.",
-      "wiki": "Never Mind the Buzzcocks",
-      "youtube": "Never Mind the Buzzcocks 1996 first episode",
-      "source": "Supplied page: C&VG, November 1996",
-      "status": "from_magazine"
-    },
-    {
-      "id": "1996-11-18-first-contact",
-      "date": "1996-11-18",
-      "topic": "film",
-      "text": "18 November saw the worldwide premiere of the film *Star Trek: First Contact*. A Borg escape pod heads for Earth after the Borg cube is destroyed by a fleet led by **Picard**, and the new **USS Enterprise** follows it through a time distortion into the 21st century. To stop Earth being assimilated, the crew must help **Zefram Cochrane** build the first faster-than-light spacecraft.",
-      "wiki": "Star Trek: First Contact",
-      "youtube": "Star Trek First Contact trailer 1996",
-      "source": "Supplied page: C&VG, November 1996",
-      "status": "from_magazine"
-    },
-    {
-      "id": "1996-11-26-bentine",
-      "date": "1996-11-26",
-      "topic": "deaths",
-      "text": "26 November saw the death of comedian, actor and writer **Michael Bentine** from prostate cancer, aged 74. He was best remembered as a founding member of *The Goons*, the radio comedy show that ran from 1951 to 1960.",
-      "wiki": "Michael Bentine",
-      "youtube": "Michael Bentine The Goons",
-      "source": "Supplied page: C&VG, November 1996",
-      "status": "from_magazine"
-    }
-  ],
-  "charts": [
-    {
-      "section": "UK CD Top 5, All Formats (23 November, ELSPA / Chart-Track via Digitiser)",
-      "kind": "games",
-      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-11-23.htm",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Soviet Strike",
-          "by": "PlayStation"
-        },
-        {
-          "pos": 2,
-          "title": "Crash Bandicoot",
-          "by": "PlayStation"
-        },
-        {
-          "pos": 3,
-          "title": "Formula 1",
-          "by": "PlayStation"
-        },
-        {
-          "pos": 4,
-          "title": "Flight Simulator 6.0",
-          "by": "PC"
-        },
-        {
-          "pos": 5,
-          "title": "Tekken 2",
-          "by": "PlayStation"
-        }
-      ]
-    },
-    {
-      "section": "UK Cartridge Top 5 (23 November, ELSPA / Chart-Track via Digitiser)",
-      "kind": "games",
-      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-11-23.htm",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Premier Manager 97",
-          "by": "Mega Drive"
-        },
-        {
-          "pos": 2,
-          "title": "Toy Story",
-          "by": "Mega Drive"
-        },
-        {
-          "pos": 3,
-          "title": "Sonic 3D",
-          "by": "Mega Drive"
-        },
-        {
-          "pos": 4,
-          "title": "Mario & Yoshi",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 5,
-          "title": "Worms",
-          "by": "Mega Drive"
-        }
-      ]
-    },
-    {
-      "section": "Music",
-      "kind": "music",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Say You'll Be There",
-          "by": "Spice Girls"
-        },
-        {
-          "pos": 2,
-          "title": "If You Ever",
-          "by": "East 17 featuring Gabrielle"
-        },
-        {
-          "pos": 3,
-          "title": "Words",
-          "by": "Boyzone"
-        },
-        {
-          "pos": 4,
-          "title": "Un-break My Heart",
-          "by": "Toni Braxton"
-        },
-        {
-          "pos": 5,
-          "title": "Insomnia",
-          "by": "Faithless"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (1–3 November 1996)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 1–3 November 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19961101&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Dragonheart",
-          "by": "£722,106, week 3"
-        },
-        {
-          "pos": 2,
-          "title": "Brassed Off",
-          "by": "£708,790, new"
-        },
-        {
-          "pos": 3,
-          "title": "The Nutty Professor",
-          "by": "£309,645, week 5"
-        },
-        {
-          "pos": 4,
-          "title": "Jack",
-          "by": "£293,223, week 4"
-        },
-        {
-          "pos": 5,
-          "title": "The Fan",
-          "by": "£229,727, new"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Supplied page: C&VG, November 1996",
-  "gaming": {
-    "title": "Command & Conquer: Red Alert",
-    "developer": "Westwood Studios",
-    "publisher": "Virgin Interactive",
-    "platforms": [
-      "MS-DOS PC",
-      "Windows 95"
-    ],
-    "genre": "Real-Time Strategy (RTS)",
-    "director": "Brett Sperry / Eydie Laramore",
-    "reviewScore": "94%",
-    "reviewQuote": "Albert Einstein, Soviet Mammoth Tanks, and Hell March. Westwood has delivered the definitive PC strategy experience.",
-    "reviewSource": "PC Gamer (Issue 37)",
-    "headline": "Time Travel, Mammoth Tanks, and the Thumping Hell March",
-    "gameplay": "Developed by Westwood Studios in Las Vegas, *Command & Conquer: Red Alert* plunged players into an alternate timeline where Albert Einstein used a chrono-displacement device to assassinate Adolf Hitler in 1924, inadvertently unleashing an unchecked Soviet Union under Joseph Stalin to invade Western Europe. Players chose between the technologically cunning **Allies** (Chronospheres, GPS satellites, Tanya Adams) and the brute mechanized strength of the **Soviets** (Mammoth Tanks, Tesla Coils, Iron Curtain invulnerability).",
-    "reception": "Releasing in November 1996, *Red Alert* became an astronomical commercial smash on PC, shifting over 1.5 million copies in its first month alone. Critics praised its campy live-action FMV cutscenes starring Frank Klepacki's legendary industrial metal track **\"Hell March\"**, while local LAN and modem multiplayer turned dorm rooms and offices into late-night tank-rush warzones.",
-    "impact": "*Red Alert* cemented Westwood Studios alongside Blizzard as the twin rulers of the real-time strategy golden age. Its fast-paced base building, instant unit queues, and irresistible alternate-history swagger established it as one of the most beloved PC strategy games of all time.",
-    "wiki": "Command & Conquer: Red Alert",
-    "youtube": "Command and Conquer Red Alert 1 intro 1996",
-    "source": "https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert"
-  }
-};
-window.ALL_DATA['1998-01'] = {
-  "month": "1998-01",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-01-05-sonny-bono-death",
-      "date": "1998-01-05",
-      "topic": "deaths",
-      "text": "5 January saw American pop icon and Republican congressman **Sonny Bono** die at the age of 62 after colliding with a tree while skiing in Lake Tahoe. Rising to international fame alongside former wife Cher with 1960s anthems like *I Got You Babe*, Bono had pulled off the remarkably improbable transition from bell-bottomed pop star to respected Capitol Hill politician. Fellow politicians praised his self-deprecating wit, admitting they had rarely met a legislator who took his work so seriously and his own ego so lightly.",
-      "wiki": "Sonny Bono",
-      "youtube": "Sonny Bono memorial news report 1998",
-      "source": "https://en.wikipedia.org/wiki/Sonny_Bono",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-01-07-lunar-prospector-launch",
-      "date": "1998-01-07",
-      "topic": "science",
-      "text": "7 January saw NASA launch the **Lunar Prospector** orbiter from Cape Canaveral atop an Athena II rocket, tasked with mapping the Moon's surface composition and searching for polar ice. Operating on a shoestring budget, the compact probe carried five scientific instruments and an ounce of ashes belonging to famed astrogeologist **Eugene Shoemaker**. Mission scientists were thrilled when subsequent data revealed significant hydrogen deposits at the lunar poles, raising hopes that future colonists might not have to import all their tea water from Earth.",
-      "wiki": "Lunar Prospector",
-      "youtube": "Lunar Prospector launch 1998 NASA",
-      "source": "https://en.wikipedia.org/wiki/Lunar_Prospector",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-01-18-royal-rumble-austin",
-      "date": "1998-01-18",
-      "topic": "wrestling",
-      "text": "18 January saw **\"Stone Cold\" Steve Austin** win the 30-man Royal Rumble match in San Jose, California, punching his ticket to the main event of *WrestleMania XIV*. Austin last eliminated rising rival The Rock, while Mick Foley set a bizarre longevity record by entering the match three separate times under his various personas of Cactus Jack, Chainsaw Charlie and Mankind. Up in a private luxury box, suspended heavyweight boxer **Mike Tyson** applauded the mayhem, setting the stage for an explosive pop-culture crossover.",
-      "wiki": "Royal Rumble (1998)",
-      "youtube": "Royal Rumble 1998 Stone Cold Steve Austin win",
-      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(1998)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-01-21-resident-evil-2",
-      "date": "1998-01-21",
-      "topic": "games",
-      "text": "21 January saw Capcom unleash survival horror landmark *Resident Evil 2* on the **Sony PlayStation** in North America, establishing a new high watermark for digital dread. Introducing rookie police officer Leon S. Kennedy and college student Claire Redfield amid the catastrophic destruction of **Raccoon City**, the game employed two discs and a clever zapping system that let players experience interlocking perspectives. Gamers quickly forgave the awkward tank controls in exchange for the sheer thrill of running out of shotgun shells in dark corridors.",
-      "wiki": "Resident Evil 2",
-      "youtube": "Resident Evil 2 original PS1 trailer 1998",
-      "source": "https://en.wikipedia.org/wiki/Resident_Evil_2",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-01-23-titanic-uk-release",
-      "date": "1998-01-23",
-      "topic": "film",
-      "text": "23 January saw James Cameron's cinematic juggernaut *Titanic* dock in British cinemas, unleashing unprecedented queues at multiplex box offices nationwide. Starring **Leonardo DiCaprio** and **Kate Winslet** as star-crossed lovers aboard the doomed luxury liner, the three-hour disaster romance silenced critics who had predicted an expensive box office catastrophe. Instead, audiences flocked back for repeated viewings, leaving cinema aisles littered with soggy tissues and ushering in an era of unavoidable Celine Dion ballads.",
-      "wiki": "Titanic (1997 film)",
-      "youtube": "Titanic 1997 original theatrical trailer",
-      "source": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-01-24-oasis-longest-number-one",
-      "date": "1998-01-24",
-      "topic": "music",
-      "text": "24 January saw Britpop titans **Oasis** climb to number one on the UK singles chart with *All Around the World*. Clocking in at an indulgent nine minutes and thirty-eight seconds, the sprawling orchestral epic set an enduring Guinness World Record as the longest single ever to top the British charts. Noel Gallagher unapologetically loaded the track with dozens of guitar overdubs and repeated key changes, apparently operating on the logic that more of everything was invariably better.",
-      "wiki": "All Around the World (Oasis song)",
-      "youtube": "Oasis All Around the World official video 1998",
-      "source": "https://www.officialcharts.com/songs/oasis-all-around-the-world/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-01-26-clinton-lewinsky-denial",
-      "date": "1998-01-26",
-      "topic": "politics",
-      "text": "26 January saw US President **Bill Clinton** forcefully deny allegations of an extramarital affair with former White House intern Monica Lewinsky during a televised press conference. Wagging his index finger firmly toward reporters, Clinton famously declared that he did not have sexual relations with that woman. Political analysts marvelled at the sheer bravado of the performance, oblivious to the fact that linguistic gymnastics over the definition of the word \"is\" would soon dominate global news headlines for months.",
-      "wiki": "Clinton–Lewinsky scandal",
-      "youtube": "Bill Clinton I did not have sexual relations with that woman 1998",
-      "source": "https://en.wikipedia.org/wiki/Clinton%E2%80%93Lewinsky_scandal",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-01-28-ford-volvo-deal",
-      "date": "1998-01-28",
-      "topic": "business",
-      "text": "28 January saw the automotive world abuzz as American giant **Ford** moved closer to acquiring the passenger car division of Sweden's **Volvo** in an eye-watering $6.45 billion deal. The transaction sought to combine Ford's global manufacturing muscle with the Swedish marque's unimpeachable reputation for boxy styling and uncompromising passenger safety. Motorists wondered whether future Swedish estates might trade their traditional Scandinavian sturdiness for Detroit-style cup holders.",
-      "wiki": "Volvo Cars",
-      "youtube": "Ford buys Volvo 1998 news report",
-      "source": "https://en.wikipedia.org/wiki/Volvo_Cars",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19980118/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "All Around the World",
-          "by": "Oasis"
-        },
-        {
-          "pos": 2,
-          "title": "Never Ever",
-          "by": "All Saints"
-        },
-        {
-          "pos": 3,
-          "title": "Bamboogie",
-          "by": "Bamboo"
-        },
-        {
-          "pos": 4,
-          "title": "No Surprises",
-          "by": "Radiohead"
-        },
-        {
-          "pos": 5,
-          "title": "My Star",
-          "by": "Ian Brown"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, January 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Tomb Raider II",
-          "by": "Eidos"
-        },
-        {
-          "pos": 2,
-          "title": "FIFA: Road to World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 3,
-          "title": "Crash Bandicoot 2: Cortex Strikes Back",
-          "by": "Sony"
-        },
-        {
-          "pos": 4,
-          "title": "TOCA Touring Car Championship",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 5,
-          "title": "Formula 1 97",
-          "by": "Psygnosis"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, January 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "Diddy Kong Racing",
-          "by": "Rare"
-        },
-        {
-          "pos": 3,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 4,
-          "title": "Mario Kart 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "Lylat Wars",
-          "by": "Nintendo"
-        }
-      ]
-    },
-    {
-      "section": "PC",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, January 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "FIFA: Road to World Cup 98",
-          "by": "Electronic Arts"
-        },
-        {
-          "pos": 2,
-          "title": "Riven: The Sequel to Myst",
-          "by": "Red Orb Entertainment"
-        },
-        {
-          "pos": 3,
-          "title": "Tomb Raider II",
-          "by": "Eidos"
-        },
-        {
-          "pos": 4,
-          "title": "Blade Runner",
-          "by": "Virgin Interactive"
-        },
-        {
-          "pos": 5,
-          "title": "Age of Empires",
-          "by": "Microsoft"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (2–4 January 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 2–4 January 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980102&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Starship Troopers",
-          "by": "£2,221,631, new"
-        },
-        {
-          "pos": 2,
-          "title": "Spiceworld",
-          "by": "£1,932,812, week 2"
-        },
-        {
-          "pos": 3,
-          "title": "Tomorrow Never Dies",
-          "by": "£1,784,417, week 4"
-        },
-        {
-          "pos": 4,
-          "title": "George of the Jungle",
-          "by": "£898,522, week 3"
-        },
-        {
-          "pos": 5,
-          "title": "The Borrowers",
-          "by": "£750,565, week 5"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, January 1998",
-  "gaming": {
-    "title": "Resident Evil 2",
-    "developer": "Capcom",
-    "publisher": "Capcom / Virgin Interactive",
-    "platforms": [
-      "Sony PlayStation"
-    ],
-    "genre": "Survival Horror",
-    "director": "Hideki Kamiya",
-    "reviewScore": "95%",
-    "reviewQuote": "Better than the original in every conceivable way... A towering masterpiece of digital dread.",
-    "reviewSource": "Computer & Video Games (Issue 198)",
-    "headline": "A Masterclass in Digital Dread",
-    "gameplay": "Directed by 27-year-old Hideki Kamiya and supervised by Shinji Mikami, *Resident Evil 2* expanded the claustrophobic zombie outbreak of the original Spencer Mansion into the apocalyptic ruins of **Raccoon City**. Introducing rookie cop Leon S. Kennedy and college student Claire Redfield, the game made brilliant use of two CDs and an innovative \"Zapping System\" where actions taken on Disc 1 dynamically altered puzzles, item layouts, and enemy encounters on Disc 2.",
-    "reception": "The game was greeted with near-universal critical adoration upon release in late January 1998. *Official PlayStation Magazine UK* awarded it 10/10, declaring it the definitive PlayStation adventure, while US magazine *Electronic Gaming Monthly* bestowed its prestigious \"Game of the Month\" honour. Reviewers universally praised the cinematic pacing and terrifying Licker monsters, happily forgiving the notoriously stubborn tank controls in exchange for sheer tension.",
-    "impact": "*Resident Evil 2* shattered commercial records by raking in over $19 million in its opening weekend in the United States alone—surpassing the box-office hauls of almost every Hollywood blockbuster that season. It firmly cemented survival horror as an A-list commercial genre, proved video games could deliver Hollywood-calibre interactive horror, and spawned an acclaimed full remake over two decades later in 2019.",
-    "wiki": "Resident Evil 2",
-    "youtube": "Resident Evil 2 original PS1 trailer 1998",
-    "source": "https://en.wikipedia.org/wiki/Resident_Evil_2"
-  }
-};
-window.ALL_DATA['1998-02'] = {
-  "month": "1998-02",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-02-07-nagano-olympics",
-      "date": "1998-02-07",
-      "topic": "sport",
-      "text": "7 February saw the opening ceremony of the **1998 Winter Olympics** in Nagano, Japan, featuring the Olympic debut of snowboarding and women's ice hockey. The games produced early high comedy when Canadian snowboarder Ross Rebagliati was stripped of his giant slalom gold medal after testing positive for minute traces of cannabis, claiming he had merely inhaled secondhand smoke at a party in Whistler. The IOC hastily restored the medal upon discovering that cannabis was not actually on their official list of banned substances.",
-      "wiki": "1998 Winter Olympics",
-      "youtube": "Nagano 1998 Winter Olympics opening ceremony",
-      "source": "https://en.wikipedia.org/wiki/1998_Winter_Olympics",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-02-09-chumbawamba-prescott",
-      "date": "1998-02-09",
-      "topic": "music",
-      "text": "9 February saw punk collective **Chumbawamba** inject anarchy into the 18th Brit Awards when vocalist Danbert Nobacon dumped an ice bucket over Deputy Prime Minister **John Prescott**. Protesting New Labour's cozy courting of the \"Cool Britannia\" music establishment, Nobacon dashed to the politician's VIP table at the London Arena and drenched his impeccably tailored suit in freezing water. Prescott's team loudly condemned the attack as cowardly and contemptible, while the band cheerfully expressed surprise that anyone took award shows so seriously.",
-      "wiki": "1998 Brit Awards",
-      "youtube": "Chumbawamba iced water John Prescott Brit Awards 1998",
-      "source": "https://en.wikipedia.org/wiki/1998_Brit_Awards",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-02-15-no-way-out-austin",
-      "date": "1998-02-15",
-      "topic": "wrestling",
-      "text": "15 February saw the WWF roll into Houston for *No Way Out of Texas*, headlined by an unsanctioned eight-man brawl that tore down the ringside barriers. With WWF Champion Shawn Michaels sidelined by severe spinal injuries, Savio Vega stepped in alongside Triple H and the **New Age Outlaws** to battle **\"Stone Cold\" Steve Austin**, Owen Hart, Cactus Jack and Chainsaw Charlie. Austin sealed victory by delivering a thunderous Stone Cold Stunner to Road Dogg, cementing his status as the unstoppable fan favourite heading into Boston.",
-      "wiki": "No Way Out of Texas: In Your House",
-      "youtube": "No Way Out of Texas 1998 main event eight man tag",
-      "source": "https://en.wikipedia.org/wiki/No_Way_Out_of_Texas:_In_Your_House",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-02-15-celine-dion-number-one",
-      "date": "1998-02-15",
-      "topic": "music",
-      "text": "15 February saw Canadian powerhouse **Celine Dion** sail to number one on the UK singles chart with *My Heart Will Go On*. Propelled by the record-breaking cinema run of *Titanic*, the dramatic tin-whistle anthem became an inescapable fixture of British radio stations, supermarket aisles, and school disco slow dances. Sarcastic pop listeners pleaded for an iceberg to collide with the airwaves, but the single stubbornly refused to sink, dominating charts worldwide.",
-      "wiki": "My Heart Will Go On",
-      "youtube": "Celine Dion My Heart Will Go On official video 1998",
-      "source": "https://www.officialcharts.com/songs/celine-dion-my-heart-will-go-on/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-02-23-bin-laden-fatwa",
-      "date": "1998-02-23",
-      "topic": "politics",
-      "text": "23 February saw exiled militant **Osama bin Laden** and Egyptian extremist Ayman al-Zawahiri issue a notorious religious decree declaring holy war against the United States. Published in the London-based Arabic newspaper *Al-Quds Al-Arabi* under the banner of the **World Islamic Front**, the manifesto called for attacks against American military personnel and civilians across the globe. While Western intelligence agencies initially dismissed the declaration as grandiose desert posturing, the threats would soon bear deadly fruit.",
-      "wiki": "World Islamic Front",
-      "youtube": "Osama bin Laden 1998 declaration history documentary",
-      "source": "https://en.wikipedia.org/wiki/World_Islamic_Front",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-02-26-tenchu-stealth-assassins",
-      "date": "1998-02-26",
-      "topic": "games",
-      "text": "26 February saw Japanese developer Acquire release *Tenchu: Stealth Assassins* for the **Sony PlayStation** in Japan, pioneering modern 3D ninja gameplay. Guiding shinobi assassins Rikimaru and Ayame across moonlit feudal rooftops with grappling hooks, players were taught that creeping silently through bamboo groves was vastly more rewarding than charging in sword flailing. The title's gruesome stealth-kill animations and atmospheric traditional soundtrack set a blueprint that action stealth games would copy for a generation.",
-      "wiki": "Tenchu: Stealth Assassins",
-      "youtube": "Tenchu Stealth Assassins PS1 Japanese release 1998",
-      "source": "https://en.wikipedia.org/wiki/Tenchu:_Stealth_Assassins",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
-    },
-    {
-      "id": "1998-02-28-wakefield-lancet-paper",
-      "date": "1998-02-28",
-      "topic": "science",
-      "text": "28 February saw British medical journal *The Lancet* publish a fateful research paper by doctor **Andrew Wakefield** alleging a link between the measles, mumps, and rubella (**MMR**) vaccine and autism. Based on an extraordinarily tiny sample of just twelve children, the study triggered sensationalist tabloid headlines and ignited widespread panic among British parents. The paper would eventually be unmasked as an elaborate financial fraud and fully retracted, but the ghost of its bogus conclusions lingered on.",
-      "wiki": "Lancet MMR autism fraud",
-      "youtube": "Andrew Wakefield MMR vaccine controversy 1998",
-      "source": "https://en.wikipedia.org/wiki/Lancet_MMR_autism_fraud",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19980215/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "My Heart Will Go On",
-          "by": "Celine Dion"
-        },
-        {
-          "pos": 2,
-          "title": "Brimful of Asha (Norman Cook Remix)",
-          "by": "Cornershop"
-        },
-        {
-          "pos": 3,
-          "title": "Doctor Jones",
-          "by": "Aqua"
-        },
-        {
-          "pos": 4,
-          "title": "Never Ever",
-          "by": "All Saints"
-        },
-        {
-          "pos": 5,
-          "title": "You Make Me Wanna...",
-          "by": "Usher"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, February 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Tomb Raider II",
-          "by": "Eidos"
-        },
-        {
-          "pos": 2,
-          "title": "Crash Bandicoot 2: Cortex Strikes Back",
-          "by": "Sony"
-        },
-        {
-          "pos": 3,
-          "title": "FIFA: Road to World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 4,
-          "title": "TOCA Touring Car Championship",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 5,
-          "title": "Riven: The Sequel to Myst",
-          "by": "Virgin"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, February 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "Diddy Kong Racing",
-          "by": "Rare"
-        },
-        {
-          "pos": 3,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 4,
-          "title": "Lylat Wars",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "Mario Kart 64",
-          "by": "Nintendo"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (6–8 February 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 6–8 February 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980206&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Titanic",
-          "by": "£4,274,375, week 3"
-        },
-        {
-          "pos": 2,
-          "title": "Flubber",
-          "by": "£1,420,911, new"
-        },
-        {
-          "pos": 3,
-          "title": "Up 'n' Under",
-          "by": "£436,299, week 3"
-        },
-        {
-          "pos": 4,
-          "title": "The Devil's Advocate",
-          "by": "£415,773, week 4"
-        },
-        {
-          "pos": 5,
-          "title": "Boogie Nights",
-          "by": "£335,106, week 4"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, February 1998",
-  "gaming": {
-    "title": "Xenogears",
-    "developer": "Square",
-    "publisher": "Square",
-    "platforms": [
-      "Sony PlayStation"
-    ],
-    "genre": "Role-Playing Game (JRPG)",
-    "director": "Tetsuya Takahashi",
-    "reviewScore": "91%",
-    "reviewQuote": "A staggering, mind-bending epic of mecha warfare, Jungian psychology, and religious existentialism.",
-    "reviewSource": "Electronic Gaming Monthly (Issue 113)",
-    "headline": "Martial Arts, Giant Mecha, and Philosophical Audacity",
-    "gameplay": "Originally pitched as a dark treatment for *Final Fantasy VII*, *Xenogears* was directed by Tetsuya Takahashi with character writing by Soraya Saga and a breathtaking Celtic-infused score by Yasunori Mitsuda. Casting players as martial artist Fei Fong Wong, the game pioneered a dual-layer combat system: kinetic ground combat stringing together fighting-game button combos (Deathblows) and high-stakes **Gear battles** piloting gigantic armored robots, carefully managing fuel reserves and engine output levels.",
-    "reception": "Releasing in Japan in February 1998 (and in North America later that year), *Xenogears* electrified RPG enthusiasts with its unflinching narrative maturity. Tackling Freudian psychology, Nietzschean will, and Gnostic religious subversion, it was hailed by *Famitsu* and western gaming press alike as one of the most intellectually daring narratives ever written for a video game.",
-    "impact": "*Xenogears* achieved legendary cult status, establishing Takahashi's reputation as a world-class visionary and paving the way for the acclaimed *Xenosaga* and *Xenoblade Chronicles* franchises. Decades later, its ambitious scope and Mitsuda's iconic score remain universally revered in the pantheon of PlayStation classics.",
-    "wiki": "Xenogears",
-    "youtube": "Xenogears PS1 1998 intro",
-    "source": "https://en.wikipedia.org/wiki/Xenogears"
-  }
-};
-window.ALL_DATA['1998-03'] = {
-  "month": "1998-03",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-03-05-lunar-prospector-water",
-      "date": "1998-03-05",
-      "topic": "science",
-      "text": "5 March saw NASA scientists announce that the orbiting **Lunar Prospector** spacecraft had detected compelling evidence of water ice buried at the Moon's polar craters. Using a neutron spectrometer to peer into permanently frozen shadows, the probe identified significant hydrogen signatures that suggested frozen reservoirs beneath the lunar dust. Space enthusiasts excitedly celebrated the prospect of future moon bases brewing their own tea, though engineers cautioned that mining frozen regolith remained somewhat challenging.",
-      "wiki": "Lunar Prospector",
-      "youtube": "Lunar Prospector water on moon NASA 1998",
-      "source": "https://en.wikipedia.org/wiki/Lunar_Prospector",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-03-15-run-dmc-number-one",
-      "date": "1998-03-15",
-      "topic": "music",
-      "text": "15 March saw American hip-hop veterans **Run-D.M.C.** and dance producer Jason Nevins claim number one on the UK singles chart with their pulsating remix of *It's Like That*. The breakbeat revival of the 1983 rap classic proved so dominant that it kept the Spice Girls' retro Motown homage *Stop* firmly stuck at number two, ending their record run of six consecutive debut number ones. Pop pundits proclaimed the death of bubblegum pop, blissfully unaware that girl groups were merely catching their breath.",
-      "wiki": "It's Like That (song)",
-      "youtube": "Run DMC vs Jason Nevins Its Like That official video 1998",
-      "source": "https://www.officialcharts.com/songs/run-dmc-vs-jason-nevins-its-like-that/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-03-23-oscars-titanic-sweep",
-      "date": "1998-03-23",
-      "topic": "film",
-      "text": "23 March saw *Titanic* conquer the **70th Academy Awards** at the Shrine Auditorium in Los Angeles, matching the historic benchmark of eleven Oscar statuettes set by *Ben-Hur*. Taking the stage to collect Best Director, Canadian filmmaker **James Cameron** famously quoted his own screenplay by shouting to the star-studded audience that he was the king of the world. While Hollywood rivals cringed into their champagne flutes at his unchecked hubris, Cameron was entirely too busy counting his billions to notice.",
-      "wiki": "70th Academy Awards",
-      "youtube": "James Cameron Im the king of the world Oscar speech 1998",
-      "source": "https://en.wikipedia.org/wiki/70th_Academy_Awards",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-03-24-euro-convergence",
-      "date": "1998-03-24",
-      "topic": "business",
-      "text": "24 March saw the European Commission confirm that eleven European Union countries had successfully met the economic criteria to launch the **Euro** single currency in January 1999. While France and Germany toasted the historic step toward continent-wide integration, the United Kingdom pointedly remained on the sidelines under its hard-won opt-out clause. Fleet Street tabloids breathed a collective sigh of relief that the British sovereign, and more importantly the portrait of Her Majesty, would not yet be exchanged for European banknotes.",
-      "wiki": "History of the euro",
-      "youtube": "Euro launch preparation European Commission 1998",
-      "source": "https://en.wikipedia.org/wiki/History_of_the_euro",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-03-29-wrestlemania-xiv",
-      "date": "1998-03-29",
-      "topic": "wrestling",
-      "text": "29 March saw **\"Stone Cold\" Steve Austin** defeat Shawn Michaels at *WrestleMania XIV* in Boston to win his first WWF World Heavyweight Championship, ushering in the peak of the Attitude Era. Special outside enforcer **Mike Tyson** turned on D-Generation X to count the winning three-fall, subsequently decking Michaels with a vicious right hand when the former champion protested. Michaels departed the ring to nurse severe back injuries that would keep him retired for four years, leaving Austin in undisputed possession of the company.",
-      "wiki": "WrestleMania XIV",
-      "youtube": "WrestleMania XIV Stone Cold vs Shawn Michaels Mike Tyson",
-      "source": "https://en.wikipedia.org/wiki/WrestleMania_XIV",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-03-31-starcraft-launch",
-      "date": "1998-03-31",
-      "topic": "games",
-      "text": "31 March saw Blizzard Entertainment release real-time strategy powerhouse *StarCraft* for Windows PCs, sparking an electronic sports revolution that would grip millions. Pitting the militaristic Terrans, biomechanical Zerg, and psionic Protoss against one another in an unforgiving space opera, its razor-sharp faction balance transformed strategy gaming from a relaxed pastime into an intense test of actions-per-minute. Within months, South Korean internet cafés were packed with teenage tacticians forgoing sleep to master the dreaded six-pool Zergling rush.",
-      "wiki": "StarCraft (video game)",
-      "youtube": "StarCraft 1998 original PC trailer Blizzard",
-      "source": "https://en.wikipedia.org/wiki/StarCraft_(video_game)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19980315/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "It's Like That",
-          "by": "Run-D.M.C. vs. Jason Nevins"
-        },
-        {
-          "pos": 2,
-          "title": "Stop",
-          "by": "Spice Girls"
-        },
-        {
-          "pos": 3,
-          "title": "My Heart Will Go On",
-          "by": "Celine Dion"
-        },
-        {
-          "pos": 4,
-          "title": "Brimful of Asha (Norman Cook Remix)",
-          "by": "Cornershop"
-        },
-        {
-          "pos": 5,
-          "title": "Frozen",
-          "by": "Madonna"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, March 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Resident Evil 2",
-          "by": "Capcom"
-        },
-        {
-          "pos": 2,
-          "title": "FIFA: Road to World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 3,
-          "title": "Tomb Raider II",
-          "by": "Eidos"
-        },
-        {
-          "pos": 4,
-          "title": "Crash Bandicoot 2: Cortex Strikes Back",
-          "by": "Sony"
-        },
-        {
-          "pos": 5,
-          "title": "TOCA Touring Car Championship",
-          "by": "Codemasters"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, March 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "Diddy Kong Racing",
-          "by": "Rare"
-        },
-        {
-          "pos": 3,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 4,
-          "title": "Mario Kart 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "Snowboard Kids",
-          "by": "Atlus"
-        }
-      ]
-    },
-    {
-      "section": "PC",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, March 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "StarCraft",
-          "by": "Blizzard"
-        },
-        {
-          "pos": 2,
-          "title": "Riven: The Sequel to Myst",
-          "by": "Red Orb"
-        },
-        {
-          "pos": 3,
-          "title": "FIFA: Road to World Cup 98",
-          "by": "Electronic Arts"
-        },
-        {
-          "pos": 4,
-          "title": "Quake II",
-          "by": "Activision"
-        },
-        {
-          "pos": 5,
-          "title": "Age of Empires",
-          "by": "Microsoft"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (6–8 March 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 6–8 March 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980306&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Titanic",
-          "by": "£3,010,921, week 7"
-        },
-        {
-          "pos": 2,
-          "title": "Good Will Hunting",
-          "by": "£1,232,624, new"
-        },
-        {
-          "pos": 3,
-          "title": "Kiss the Girls",
-          "by": "£832,646, new"
-        },
-        {
-          "pos": 4,
-          "title": "Flubber",
-          "by": "£507,922, week 5"
-        },
-        {
-          "pos": 5,
-          "title": "Amistad",
-          "by": "£349,872, week 2"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, March 1998",
-  "gaming": {
-    "title": "StarCraft",
-    "developer": "Blizzard Entertainment",
-    "publisher": "Blizzard Entertainment",
-    "platforms": [
-      "Windows PC",
-      "Mac OS"
-    ],
-    "genre": "Real-Time Strategy (RTS)",
-    "director": "Chris Metzen / James Phinney",
-    "reviewScore": "92%",
-    "reviewQuote": "The greatest real-time strategy game ever created. Three completely distinct factions in razor-sharp balance.",
-    "reviewSource": "PC Gamer (Issue 50)",
-    "headline": "The Zerg Swarm, Battle.net, and the Dawn of Global Esports",
-    "gameplay": "Moving away from the fantasy setting of *Warcraft*, Blizzard unleashed *StarCraft* in the distant Koprulu Sector. The game revolutionized the real-time strategy genre by introducing three radically asymmetric factions: the resilient and adaptable human **Terrans**, the voracious, biological swarm of the **Zerg**, and the enigmatic, technologically superior psionic **Protoss**. Each faction featured completely unique resource dynamics, building mechanics, and combat doctrines, locked in immaculate competitive equilibrium.",
-    "reception": "Launching on 31 March 1998, *StarCraft* was showered with universal critical praise. Reviewers praised its engrossing, character-driven military campaign (following Jim Raynor and the tragic betrayal of Sarah Kerrigan into the Queen of Blades) and its rock-solid free online multiplayer via Blizzard's **Battle.net** service, which made matchmaking seamless worldwide.",
-    "impact": "*StarCraft* became the best-selling PC game of 1998, shifting millions of copies and finding an extraordinary second home in South Korea. There, it practically created modern **esports**: spawning professional leagues, live stadium tournaments, and full-time pro gamers broadcast on dedicated 24-hour cable television channels. It remains one of the most culturally influential PC titles in human history.",
-    "wiki": "StarCraft (video game)",
-    "youtube": "StarCraft 1 original 1998 trailer",
-    "source": "https://en.wikipedia.org/wiki/StarCraft_(video_game)"
-  }
-};
-window.ALL_DATA['1998-04'] = {
-  "month": "1998-04",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-04-06-citigroup-merger",
-      "date": "1998-04-06",
-      "topic": "business",
-      "text": "6 April saw American banking heavyweights Citicorp and Travelers Group announce an astronomical $70 billion merger to form **Citigroup**, creating the largest financial services empire on Earth. Led by Sanford Weill and John Reed, the titanic union boldly bypassed Depression-era Glass-Steagall regulations separating commercial and investment banking, effectively daring US lawmakers to rewrite the rulebook to suit them. Wall Street greeted the birth of the financial mega-supermarket with delight, having thoroughly convinced itself that institutions could never become too big to fail.",
-      "wiki": "Citigroup",
-      "youtube": "Citigroup merger announcement 1998",
-      "source": "https://en.wikipedia.org/wiki/Citigroup",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-04-07-george-michael-arrest",
-      "date": "1998-04-07",
-      "topic": "music",
-      "text": "7 April saw British pop icon **George Michael** arrested by an undercover police officer in a Beverly Hills public restroom for engaging in a lewd act. Rather than issuing a standard remorseful celebrity apology, Michael gave frank television interviews publicly coming out as gay and boldly skewered the Beverly Hills police department with his hit single *Outside*. The resulting music video turned police surveillance into a disco party complete with mirror-ball urinals, proving that a true pop veteran can spin even a public convenience disaster into gold.",
-      "wiki": "George Michael",
-      "youtube": "George Michael Outside official music video 1998",
-      "source": "https://en.wikipedia.org/wiki/George_Michael",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-04-10-good-friday-agreement",
-      "date": "1998-04-10",
-      "topic": "politics",
-      "text": "10 April saw political leaders sign the historic **Good Friday Agreement** at Stormont Castle, opening a path toward peace in Northern Ireland after three decades of the Troubles. Brokered by US Senator George Mitchell alongside British Prime Minister **Tony Blair** and Irish Taoiseach Bertie Ahern, the landmark accord established cross-community power-sharing and the decommissioning of paramilitary arsenals. Blair famously declared that he felt the hand of history upon his shoulder, leaving cynical observers to hope history was not about to push him into a ditch.",
-      "wiki": "Good Friday Agreement",
-      "youtube": "Good Friday Agreement signed 1998 news report",
-      "source": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-04-15-pol-pot-death",
-      "date": "1998-04-15",
-      "topic": "deaths",
-      "text": "15 April saw brutal former Cambodian tyrant **Pol Pot** die at the age of 72 while under house arrest in a remote jungle camp near the Thai border. As the architect of the Khmer Rouge's nightmarish agrarian revolution, he had overseen the extermination of an estimated two million Cambodians in the notorious **Killing Fields**. His sudden demise cheated surviving victims of the chance to see him tried in an international courtroom, his loyalists unceremoniously cremating his remains on a pyre of old car tyres and firewood.",
-      "wiki": "Pol Pot",
-      "youtube": "Pol Pot death news report 1998",
-      "source": "https://en.wikipedia.org/wiki/Pol_Pot",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-04-26-unforgiven-inferno-match",
-      "date": "1998-04-26",
-      "topic": "wrestling",
-      "text": "26 April saw the WWF unveil the dangerous **Inferno Match** at *Unforgiven* in Greensboro, North Carolina, surrounding the squared circle with roaring eight-foot walls of real fire. In a grudge match with macabre sibling rivalry, **The Undertaker** successfully defeated masked half-brother Kane when a boot to the stomach sent Kane's right arm careening into the flames, setting his sleeve ablaze. Meanwhile, WWF Champion Stone Cold Steve Austin struck company owner Vince McMahon with a steel chair before driving off on his pickup truck, delighting millions of office workers.",
-      "wiki": "Unforgiven: In Your House",
-      "youtube": "Undertaker vs Kane first Inferno Match Unforgiven 1998",
-      "source": "https://en.wikipedia.org/wiki/Unforgiven:_In_Your_House",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19980412/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "It's Like That",
-          "by": "Run-D.M.C. vs. Jason Nevins"
-        },
-        {
-          "pos": 2,
-          "title": "All That I Need",
-          "by": "Boyzone"
-        },
-        {
-          "pos": 3,
-          "title": "Under the Bridge / Lady Marmalade",
-          "by": "All Saints"
-        },
-        {
-          "pos": 4,
-          "title": "Turn Back Time",
-          "by": "Aqua"
-        },
-        {
-          "pos": 5,
-          "title": "Feel It",
-          "by": "The Tamperer featuring Maya"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, April 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "FIFA: Road to World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 2,
-          "title": "Resident Evil 2",
-          "by": "Capcom"
-        },
-        {
-          "pos": 3,
-          "title": "Tomb Raider II",
-          "by": "Eidos"
-        },
-        {
-          "pos": 4,
-          "title": "Crash Bandicoot 2: Cortex Strikes Back",
-          "by": "Sony"
-        },
-        {
-          "pos": 5,
-          "title": "TOCA Touring Car Championship",
-          "by": "Codemasters"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, April 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "Yoshi's Story",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 3,
-          "title": "Diddy Kong Racing",
-          "by": "Rare"
-        },
-        {
-          "pos": 4,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "Lylat Wars",
-          "by": "Nintendo"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (3–5 April 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 3–5 April 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980403&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Titanic",
-          "by": "£1,504,551, week 11"
-        },
-        {
-          "pos": 2,
-          "title": "Mousehunt",
-          "by": "£975,360, new"
-        },
-        {
-          "pos": 3,
-          "title": "As Good as It Gets",
-          "by": "£804,673, week 4"
-        },
-        {
-          "pos": 4,
-          "title": "Anastasia",
-          "by": "£645,939, new"
-        },
-        {
-          "pos": 5,
-          "title": "Hard Rain",
-          "by": "£472,553, new"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, April 1998",
-  "gaming": {
-    "title": "Unreal",
-    "developer": "Epic MegaGames / Digital Extremes",
-    "publisher": "GT Interactive",
-    "platforms": [
-      "Windows PC"
-    ],
-    "genre": "First-Person Shooter",
-    "director": "Tim Sweeney / Cliff Bleszinski",
-    "reviewScore": "94%",
-    "reviewQuote": "A technical miracle. Walking out of the prison ship into that vast, breathing alien world will leave you speechless.",
-    "reviewSource": "PC Zone (Issue 64)",
-    "headline": "Na Pali Vistas, 3dfx Glories, and the Engine That Built Modern Gaming",
-    "gameplay": "Stepping into the boots of escaped convict Prisoner 849, *Unreal* began inside the groaning wreckage of the crashed prison ship *Vortex Rikers* on the mysterious alien world of **Na Pali**. Engineered by coding savant Tim Sweeney with level design by Cliff Bleszinski, the game delivered jaw-dropping 3D scale: stepping through the ship's emergency hatch revealed expansive open-air valleys, shimmering translucent water surfaces, coloured volumetric lighting, and grazing alien wildlife, all defended by cunning, side-dodging Skaarj predators.",
-    "reception": "Arriving on PCs in April and May 1998, *Unreal* took the gaming world by storm, providing the ultimate benchmark for newly popular **3dfx Voodoo** 3D accelerator cards. *PC Zone* awarded it 94%, declaring that id Software's *Quake II* had just been thoroughly outclassed in sheer visual grandeur, while *PC Gamer* praised its rich, ambient Alexander Brandon tracking soundtrack.",
-    "impact": "Beyond its gripping single-player campaign, *Unreal* unleashed the **Unreal Engine** upon the world. Tim Sweeney's modular, highly licensable software architecture evolved to become the industry's dominant game development engine, powering hundreds of blockbuster games, virtual reality environments, and Hollywood film productions for the next quarter-century.",
-    "wiki": "Unreal (1998 video game)",
-    "youtube": "Unreal 1998 PC intro and gameplay",
-    "source": "https://en.wikipedia.org/wiki/Unreal_(1998_video_game)"
-  }
-};
-window.ALL_DATA['1998-05'] = {
-  "month": "1998-05",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-05-03-arsenal-title-adams",
-      "date": "1998-05-03",
-      "topic": "sport",
-      "text": "3 May saw **Arsenal** seal the Premier League title in magnificent style by routing Everton 4–0 at Highbury. The crowning moment arrived when reformed captain **Tony Adams** galloped through the Toffees' backline to half-volley a majestic fourth goal into the North Bank net, cementing French manager Arsène Wenger's historic debut league title. Sceptical football columnists who had famously greeted the Frenchman's 1996 appointment with the headline \"Arsène Who?\" discreetly recycled their old back-page columns.",
-      "wiki": "1997–98 Arsenal F.C. season",
-      "youtube": "Arsenal 4 Everton 0 1998 Tony Adams goal Highbury",
-      "source": "https://www.premierleague.com/match/2387",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-05-08-gran-turismo-eu-launch",
-      "date": "1998-05-08",
-      "topic": "games",
-      "text": "8 May saw Sony and Polyphony Digital release driving simulator *Gran Turismo* across Europe on the **PlayStation**, permanently redefining the digital racing genre. Boasting over 140 photorealistic licensed vehicles and authentic suspension physics, the game demanded that players patiently pass rigorous licence tests in sluggish family hatchbacks before they were permitted near a Dodge Viper. The title's jaw-dropping replay cameras and meticulous realism propelled it to become the best-selling PlayStation game of all time.",
-      "wiki": "Gran Turismo (video game)",
-      "youtube": "Gran Turismo 1 original PlayStation European release 1998",
-      "source": "https://en.wikipedia.org/wiki/Gran_Turismo_(video_game)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-05-11-india-nuclear-tests",
-      "date": "1998-05-11",
-      "topic": "science",
-      "text": "11 May saw India conduct three underground nuclear tests at the **Pokhran** test range in the Thar Desert, defying global non-proliferation treaties. Prime Minister Atal Bihari Vajpayee declared India a full-fledged nuclear weapons state, blindsiding Western intelligence satellites and triggering immediate economic sanctions from Washington. Regional tensions escalated drastically two weeks later when neighbouring Pakistan retaliated with its own atomic tests, establishing a perilous nuclear standoff over Kashmir.",
-      "wiki": "Pokhran-II",
-      "youtube": "India nuclear tests Pokhran 1998 news report",
-      "source": "https://en.wikipedia.org/wiki/Pokhran-II",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-05-14-frank-sinatra-death",
-      "date": "1998-05-14",
-      "topic": "deaths",
-      "text": "14 May saw the incomparable American crooner and Oscar-winning actor **Frank Sinatra** pass away from a heart attack in Los Angeles at the age of 82. Known universally as \"Ol' Blue Eyes\" and the \"Chairman of the Board\", his impeccable phrasing and velvet baritone had defined classic twentieth-century American song from the swinging Rat Pack era to *My Way*. The lights along the Las Vegas Strip were dimmed in his honour, marking the quiet departure of showbiz royalty.",
-      "wiki": "Frank Sinatra",
-      "youtube": "Frank Sinatra death announcement news report 1998",
-      "source": "https://en.wikipedia.org/wiki/Frank_Sinatra",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-05-14-seinfeld-finale",
-      "date": "1998-05-14",
-      "topic": "film",
-      "text": "14 May saw sitcom juggernaut *Seinfeld* bow out on NBC after nine celebrated seasons, drawing a colossal television audience of 76 million viewers in the United States alone. In an unapologetically abrasive finale that subverted standard Hollywood sentimentality, Jerry, George, Elaine, and Kramer were convicted of criminal indifference under a \"Good Samaritan\" statute and sentenced to a year in prison. Devoted fans grumbled bitterly that the show about nothing had finished by sending its characters nowhere.",
-      "wiki": "The Finale (Seinfeld)",
-      "youtube": "Seinfeld finale final scene 1998 NBC",
-      "source": "https://en.wikipedia.org/wiki/The_Finale_(Seinfeld)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-05-22-good-friday-referendum",
-      "date": "1998-05-22",
-      "topic": "politics",
-      "text": "22 May saw voters on both sides of the Irish border deliver a resounding democratic endorsement of the **Good Friday Agreement** in twin historic referendums. The peace pact was backed by 71.1% of voters in **Northern Ireland** and an overwhelming 94.4% in the Republic of Ireland, giving the new power-sharing institutions unimpeachable popular legitimacy. The massive turnout demonstrated that the ordinary public possessed a far greater appetite for reconciliation than the sectarian hardliners who had spent decades fighting.",
-      "wiki": "1998 Northern Ireland Good Friday Agreement referendum",
-      "youtube": "Good Friday Agreement referendum results 1998",
-      "source": "https://en.wikipedia.org/wiki/1998_Northern_Ireland_Good_Friday_Agreement_referendum",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-05-31-over-the-edge-dude-love",
-      "date": "1998-05-31",
-      "topic": "wrestling",
-      "text": "31 May saw WWF Champion **\"Stone Cold\" Steve Austin** survive a web of corporate corruption to defeat Dude Love in a wild Falls Count Anywhere match at *Over the Edge* in Milwaukee. With team owner **Vince McMahon** acting as a notoriously biased referee, Austin used McMahon's own hand to count the winning three-count after knocking out stooges Pat Patterson and Gerald Brisco. The chaotic climax had arenas erupting, with fans thoroughly revelling in Austin's relentless weekly defiance of the managerial class.",
-      "wiki": "Over the Edge: In Your House",
-      "youtube": "Stone Cold Steve Austin vs Dude Love Over the Edge 1998",
-      "source": "https://en.wikipedia.org/wiki/Over_the_Edge:_In_Your_House",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19980517/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Feel It",
-          "by": "The Tamperer featuring Maya"
-        },
-        {
-          "pos": 2,
-          "title": "All That I Need",
-          "by": "Boyzone"
-        },
-        {
-          "pos": 3,
-          "title": "Under the Bridge / Lady Marmalade",
-          "by": "All Saints"
-        },
-        {
-          "pos": 4,
-          "title": "Ray of Light",
-          "by": "Madonna"
-        },
-        {
-          "pos": 5,
-          "title": "Too Close",
-          "by": "Next"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, May 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Gran Turismo",
-          "by": "Sony"
-        },
-        {
-          "pos": 2,
-          "title": "FIFA: Road to World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 3,
-          "title": "Resident Evil 2",
-          "by": "Capcom"
-        },
-        {
-          "pos": 4,
-          "title": "Tomb Raider II",
-          "by": "Eidos"
-        },
-        {
-          "pos": 5,
-          "title": "Crash Bandicoot 2: Cortex Strikes Back",
-          "by": "Sony"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, May 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "Yoshi's Story",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 3,
-          "title": "Diddy Kong Racing",
-          "by": "Rare"
-        },
-        {
-          "pos": 4,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "Mario Kart 64",
-          "by": "Nintendo"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (1–3 May 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 1–3 May 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980501&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Scream 2",
-          "by": "£2,493,950, new"
-        },
-        {
-          "pos": 2,
-          "title": "Sliding Doors",
-          "by": "£1,134,641, new"
-        },
-        {
-          "pos": 3,
-          "title": "Breakdown",
-          "by": "£589,478, new"
-        },
-        {
-          "pos": 4,
-          "title": "Titanic",
-          "by": "£526,477, week 15"
-        },
-        {
-          "pos": 5,
-          "title": "U.S. Marshals",
-          "by": "£386,810, week 2"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, May 1998",
-  "gaming": {
-    "title": "Gran Turismo",
-    "developer": "Polyphony Digital",
-    "publisher": "Sony Computer Entertainment",
-    "platforms": [
-      "Sony PlayStation"
-    ],
-    "genre": "Racing Simulation",
-    "director": "Kazunori Yamauchi",
-    "reviewScore": "95%",
-    "reviewQuote": "The definitive automotive masterpiece. It redefines what home consoles are capable of simulating.",
-    "reviewSource": "Official PlayStation Magazine UK",
-    "headline": "The Real Driving Simulator and the 10-Million Seller",
-    "gameplay": "Conceived and directed by Kazunori Yamauchi over five obsessive years of development, *Gran Turismo* arrived with the bold subtitle **\"The Real Driving Simulator\"**. Bypassing arcade fantasy, the game introduced rigorous real-world vehicle physics, authentic tire friction, suspension weight transfer, and an unprecedented stable of **140 accurately modelled production cars** from Aston Martin, Chevrolet, Nissan, Honda, and Toyota. Players had to pass demanding driving licence tests, hone their braking lines, and upgrade everything from gear ratios to turbochargers.",
-    "reception": "Releasing across Europe on 8 May 1998 (following its record-setting Japanese debut), *Gran Turismo* generated sheer euphoria among critics and car enthusiasts alike. *Official UK PlayStation Magazine* awarded it a dazzling 95%, while *Computer & Video Games* praised its photo-realistic replay modes. Players spent countless weekends grinding the Sunday Cup to afford a second-hand Nissan Skyline GT-R.",
-    "impact": "*Gran Turismo* went on to sell an astonishing **10.85 million copies**, standing as the best-selling video game in the entire history of the original Sony PlayStation. It single-handedly transformed automotive video games into a billion-dollar simulation genre and ignited a global cultural obsession with Japanese import car tuning.",
-    "wiki": "Gran Turismo (video game)",
-    "youtube": "Gran Turismo 1 original PS1 intro 1998",
-    "source": "https://en.wikipedia.org/wiki/Gran_Turismo_(video_game)"
-  }
-};
-window.ALL_DATA['1998-06'] = {
-  "month": "1998-06",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-06-07-bwitched-cest-la-vie",
-      "date": "1998-06-07",
-      "topic": "music",
-      "text": "7 June saw Dublin teen pop quartet **B*Witched** leap straight to number one on the UK singles chart with their infectious debut *C'est la Vie*. Sporting matching head-to-toe double denim and executing lightning-fast traditional Irish step-dancing, the four singers unleashed a relentless pop hurricane of tin whistles and cheerful innuendo. The track instantly took up permanent residence inside the heads of British school pupils, making denim waistcoats an inescapable summer uniform.",
-      "wiki": "C'est la Vie (B*Witched song)",
-      "youtube": "BWitched Cest la Vie official video 1998",
-      "source": "https://www.officialcharts.com/songs/bwitched-cest-la-vie/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-06-12-tekken-3-eu-release",
-      "date": "1998-06-12",
-      "topic": "games",
-      "text": "12 June saw Namco release the home conversion of fighting tour-de-force *Tekken 3* for the **PlayStation** across Europe, pushing Sony's 32-bit hardware to its absolute limit. Introducing capoeira fighter Eddy Gordo, kickboxer Bryan Fury, and martial artist Ling Xiaoyu, the game delivered blistering 60-frames-per-second animation alongside the bizarre volleyball-inspired mini-game *Tekken Ball*. Players rapidly discovered that button-mashing Eddy Gordo's handstand kicks was practically guaranteed to ruin lifelong school friendships.",
-      "wiki": "Tekken 3",
-      "youtube": "Tekken 3 PS1 European release trailer 1998",
-      "source": "https://en.wikipedia.org/wiki/Tekken_3",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-06-25-windows-98-launch",
-      "date": "1998-06-25",
-      "topic": "tech",
-      "text": "25 June saw Microsoft officially release **Windows 98** to retail stores worldwide, cementing Bill Gates' hegemony over home personal computing. The operating system integrated Internet Explorer directly into the desktop interface and offered plug-and-play support for new-fangled USB peripherals, banishing the nightmarish hardware conflicts of the dial-up era. Millions of computer owners eagerly handed over their cash, politely ignoring the fact that Bill Gates had suffered an embarrassing blue-screen crash while demonstrating it live two months earlier.",
-      "wiki": "Windows 98",
-      "youtube": "Windows 98 retail launch Bill Gates 1998",
-      "source": "https://en.wikipedia.org/wiki/Windows_98",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-06-28-hell-in-a-cell-mankind",
-      "date": "1998-06-28",
-      "topic": "wrestling",
-      "text": "28 June saw professional wrestling history etched in blood and steel at *King of the Ring* in Pittsburgh during the legendary **Hell in a Cell** match. In a moment that stunned the arena, **The Undertaker** hurled Mankind (Mick Foley) from the roof of the 16-foot steel cage, sending him crashing through the Spanish announce table and prompting Jim Ross's agonised cry: \"Good God Almighty! They've killed him!\" Foley astonishingly climbed back up, only to be chokeslammed through the cage roof and knocked unconscious, cementing his reputation as the sport's immortal stuntman.",
-      "wiki": "King of the Ring (1998)",
-      "youtube": "Undertaker vs Mankind Hell in a Cell 1998 Mick Foley fall",
-      "source": "https://en.wikipedia.org/wiki/King_of_the_Ring_(1998)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-06-29-banjo-kazooie-n64",
-      "date": "1998-06-29",
-      "topic": "games",
-      "text": "29 June saw British studio Rare and Nintendo launch 3D platformer *Banjo-Kazooie* on the **Nintendo 64** in North America, raising the bar for colourful collect-a-thons. Pairing a mild-mannered honey bear with a gloriously ill-mannered red-crested breegull stuffed inside his backpack, the game dazzled players with seamlessly transforming hub worlds and witty musical jibberish dialogue. Gruntilda the witch gave evil rhyming insults, while players spent countless summer hours scouring every square inch of Mumbo's Mountain for stray golden Jiggies.",
-      "wiki": "Banjo-Kazooie",
-      "youtube": "Banjo Kazooie original N64 trailer 1998 Rare",
-      "source": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-06-30-england-argentina-beckham",
-      "date": "1998-06-30",
-      "topic": "sport",
-      "text": "30 June saw England suffer a heart-wrenching World Cup exit against fierce rivals Argentina in a dramatic last-16 encounter in Saint-Étienne. After 18-year-old **Michael Owen** scored an electrifying solo wondergoal, midfielder **David Beckham** was red-carded early in the second half for petulantly flicking his boot at Diego Simeone. England battled heroically with ten men before inevitably losing on penalties, leaving British tabloids to hang effigies of Beckham outside London pubs and mourn their traditional tournament fate.",
-      "wiki": "Argentina v England (1998 FIFA World Cup)",
-      "youtube": "England vs Argentina 1998 Michael Owen goal David Beckham red card",
-      "source": "https://en.wikipedia.org/wiki/Argentina_v_England_(1998_FIFA_World_Cup)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19980614/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "3 Lions '98",
-          "by": "Baddiel, Skinner & The Lightning Seeds"
-        },
-        {
-          "pos": 2,
-          "title": "Vindaloo",
-          "by": "Fat Les"
-        },
-        {
-          "pos": 3,
-          "title": "C'est la Vie",
-          "by": "B*Witched"
-        },
-        {
-          "pos": 4,
-          "title": "Carnaval de Paris",
-          "by": "Dario G"
-        },
-        {
-          "pos": 5,
-          "title": "The Cup of Life",
-          "by": "Ricky Martin"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, June 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Tekken 3",
-          "by": "Namco"
-        },
-        {
-          "pos": 2,
-          "title": "World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 3,
-          "title": "Gran Turismo",
-          "by": "Sony"
-        },
-        {
-          "pos": 4,
-          "title": "Resident Evil 2",
-          "by": "Capcom"
-        },
-        {
-          "pos": 5,
-          "title": "FIFA: Road to World Cup 98",
-          "by": "EA Sports"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, June 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 2,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 3,
-          "title": "Yoshi's Story",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 4,
-          "title": "Diddy Kong Racing",
-          "by": "Rare"
-        },
-        {
-          "pos": 5,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        }
-      ]
-    },
-    {
-      "section": "PC",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, June 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 2,
-          "title": "Unreal",
-          "by": "GT Interactive"
-        },
-        {
-          "pos": 3,
-          "title": "StarCraft",
-          "by": "Blizzard"
-        },
-        {
-          "pos": 4,
-          "title": "Grand Prix II",
-          "by": "MicroProse"
-        },
-        {
-          "pos": 5,
-          "title": "FIFA: Road to World Cup 98",
-          "by": "Electronic Arts"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (5–7 June 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 5–7 June 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980605&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "The Wedding Singer",
-          "by": "£1,031,660, new"
-        },
-        {
-          "pos": 2,
-          "title": "Deep Impact",
-          "by": "£733,302, week 4"
-        },
-        {
-          "pos": 3,
-          "title": "Sliding Doors",
-          "by": "£677,963, week 6"
-        },
-        {
-          "pos": 4,
-          "title": "Red Corner",
-          "by": "£200,350, new"
-        },
-        {
-          "pos": 5,
-          "title": "Wishmaster",
-          "by": "£197,485, week 2"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, June 1998",
-  "gaming": {
-    "title": "Banjo-Kazooie",
-    "developer": "Rare",
-    "publisher": "Nintendo",
-    "platforms": [
-      "Nintendo 64"
-    ],
-    "genre": "3D Platformer",
-    "director": "Gregg Mayles",
-    "reviewScore": "95%",
-    "reviewQuote": "The new king of 3D platformers. Bursting with charm, razor-sharp design, and musical genius.",
-    "reviewSource": "N64 Magazine (Issue 18)",
-    "headline": "Jigsaw Pieces, Rhyming Witches, and Rare's Golden Age",
-    "gameplay": "Developed by Rare's elite Twycross team led by Gregg Mayles, *Banjo-Kazooie* followed the adventures of mild-mannered honey bear **Banjo** and his sarcastic, red-crested Breegull sidekick **Kazooie** as they ventured to rescue young Tooty from the rhyming witch Gruntilda. The game expanded 3D exploration across nine enormous, interconnected worlds (from the sandy pirate shores of Treasure Trove Cove to the frosty peaks of Freezeezy Peak), with Kazooie providing talon-trots, aerial glides, and rapid-fire egg spitting to overcome obstacles.",
-    "reception": "Released in late June 1998, *Banjo-Kazooie* was greeted with ecstatic reviews, with critics hailing it as the first 3D platformer capable of matching or even surpassing *Super Mario 64*. *N64 Magazine* awarded it 95%, and IGN gave it a 9.6/10. Particular adoration was showered on composer Grant Kirkhope's dynamic, interactive music engine, where background instruments seamlessly morphed in real time as players dipped underwater or crept near enemy lairs.",
-    "impact": "Selling over three million copies, *Banjo-Kazooie* represented the zenith of the late-90s 3D \"collect-a-thon\" platformer, solidifying Rare's status as Nintendo's premier second-party development powerhouse. Its witty dialogue, flawless camera work, and enduring characters cemented it as an indelible classic of the 64-bit generation.",
-    "wiki": "Banjo-Kazooie",
-    "youtube": "Banjo-Kazooie N64 intro 1998",
-    "source": "https://en.wikipedia.org/wiki/Banjo-Kazooie"
-  }
-};
-window.ALL_DATA['1998-07'] = {
-  "month": "1998-07",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-07-05-billie-piper-record",
-      "date": "1998-07-05",
-      "topic": "music",
-      "text": "5 July saw 15-year-old Swindon-born teenager **Billie Piper** make British pop history when her bubbly debut single *Because We Want To* entered straight at number one on the UK singles chart. Entering the Guinness Book of Records as the youngest female solo artist to debut at the chart summit, the former stage-school student became an overnight pin-up for the smash-hits generation. Pop observers predicted her teen-idol fame would quickly fade, failing to foresee her future reinvention as a critically acclaimed dramatic actress.",
-      "wiki": "Because We Want To",
-      "youtube": "Billie Piper Because We Want To official video 1998",
-      "source": "https://www.officialcharts.com/songs/billie-because-we-want-to/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-07-06-chek-lap-kok-airport",
-      "date": "1998-07-06",
-      "topic": "tech",
-      "text": "6 July saw commercial flight operations begin at the ultra-modern **Hong Kong International Airport** at Chek Lap Kok, built on a vast reclaimed island in the South China Sea. Replacing the terrifyingly tight rooftop-skimming approaches of the beloved old Kai Tak Airport, the Norman Foster-designed terminal was hailed as an engineering marvel of the late twentieth century. However, initial computer malfunctions threw the automated luggage and cargo handling systems into total chaos, leaving mountains of unclaimed suitcases and spoiling seafood stranded in the summer heat.",
-      "wiki": "Hong Kong International Airport",
-      "youtube": "Kai Tak closes Chek Lap Kok opens Hong Kong 1998 news",
-      "source": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-07-12-world-cup-final-zidane",
-      "date": "1998-07-12",
-      "topic": "sport",
-      "text": "12 July saw host nation France win their first FIFA World Cup in spectacular fashion, stunning pre-tournament favourites Brazil 3–0 at the Stade de France. Two commanding first-half headers from majestic midfielder **Zinedine Zidane** ignited euphoria along the Champs-Élysées, while Brazilian wonder **Ronaldo** played like a dazed shadow following a mysterious convulsive fit hours before kick-off. Brazilian politicians immediately launched formal inquiries into shoe sponsorship conspiracies, refusing to believe their team had simply been outplayed.",
-      "wiki": "1998 FIFA World Cup final",
-      "youtube": "France vs Brazil 1998 World Cup Final highlights Zidane",
-      "source": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_final",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-07-17-festina-tour-de-france",
-      "date": "1998-07-17",
-      "topic": "sport",
-      "text": "17 July saw the 1998 Tour de France implode under the weight of the **Festina affair** as French police formally expelled the entire Festina cycling team over industrial-scale doping. Customs officers had stopped team masseur Willy Voet near the Belgian border and found his car boot packed with hundreds of bottles of EPO, steroids, and human growth hormones. What followed was unprecedented farce: armed police raided hotel rooms, humiliated cyclists staged sit-down strikes on mountain roads, and the myth of pristine pedal power was punctured forever.",
-      "wiki": "Festina affair",
-      "youtube": "Festina scandal Tour de France 1998 news report",
-      "source": "https://en.wikipedia.org/wiki/Festina_affair",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-07-24-saving-private-ryan",
-      "date": "1998-07-24",
-      "topic": "film",
-      "text": "24 July saw Steven Spielberg's harrowing World War II drama *Saving Private Ryan* arrive in American cinemas, shaking audiences with its uncompromising brutality. Starring **Tom Hanks** as an army captain tasked with locating a paratrooper whose brothers have all been killed in action, the film opened with a devastating 27-minute recreation of the **Omaha Beach** D-Day landings. War veterans wept openly in cinema lobbies, stunned by handheld camera techniques and sound design that stripped away Hollywood heroics to reveal terrifying frontline slaughter.",
-      "wiki": "Saving Private Ryan",
-      "youtube": "Saving Private Ryan original theatrical trailer 1998",
-      "source": "https://en.wikipedia.org/wiki/Saving_Private_Ryan",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-07-26-fully-loaded-austin-undertaker",
-      "date": "1998-07-26",
-      "topic": "wrestling",
-      "text": "26 July saw an uneasy alliance take center stage at *Fully Loaded* in Fresno, California, as WWF Champion **\"Stone Cold\" Steve Austin** and **The Undertaker** teamed up to challenge Kane and Mankind. Despite deep mutual suspicion and refusal to tag each other in, the superstar duo captured the WWF Tag Team Championship when The Undertaker chokeslammed Kane for the three-count. The Deadman immediately scooped up both championship belts and strode out alone, leaving a bewildered Austin to celebrate with a solitary ring-post beer bash.",
-      "wiki": "Fully Loaded: In Your House",
-      "youtube": "Austin and Undertaker win Tag Titles Fully Loaded 1998",
-      "source": "https://en.wikipedia.org/wiki/Fully_Loaded:_In_Your_House",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19980719/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Deeper Underground",
-          "by": "Jamiroquai"
-        },
-        {
-          "pos": 2,
-          "title": "C'est la Vie",
-          "by": "B*Witched"
-        },
-        {
-          "pos": 3,
-          "title": "Ghetto Supastar (That Is What You Are)",
-          "by": "Pras Michel featuring Ol' Dirty Bastard & Mýa"
-        },
-        {
-          "pos": 4,
-          "title": "Life",
-          "by": "Des'ree"
-        },
-        {
-          "pos": 5,
-          "title": "Freak Me",
-          "by": "Another Level"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, July 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Tekken 3",
-          "by": "Namco"
-        },
-        {
-          "pos": 2,
-          "title": "Gran Turismo",
-          "by": "Sony"
-        },
-        {
-          "pos": 3,
-          "title": "World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 4,
-          "title": "Resident Evil 2",
-          "by": "Capcom"
-        },
-        {
-          "pos": 5,
-          "title": "Crash Bandicoot 2: Cortex Strikes Back",
-          "by": "Sony"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, July 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Banjo-Kazooie",
-          "by": "Rare / Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 3,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 4,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "Diddy Kong Racing",
-          "by": "Rare"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (3–5 July 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 3–5 July 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980703&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Six Days Seven Nights",
-          "by": "£908,713, new"
-        },
-        {
-          "pos": 2,
-          "title": "City of Angels",
-          "by": "£441,543, week 3"
-        },
-        {
-          "pos": 3,
-          "title": "The Wedding Singer",
-          "by": "£422,055, week 5"
-        },
-        {
-          "pos": 4,
-          "title": "Mimic",
-          "by": "£288,023, week 2"
-        },
-        {
-          "pos": 5,
-          "title": "Sliding Doors",
-          "by": "£251,629, week 10"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, July 1998",
-  "gaming": {
-    "title": "F-Zero X",
-    "developer": "Nintendo EAD",
-    "publisher": "Nintendo",
-    "platforms": [
-      "Nintendo 64"
-    ],
-    "genre": "Futuristic Anti-Gravity Racing",
-    "director": "Tadashi Sugiyama",
-    "reviewScore": "92%",
-    "reviewQuote": "Unrelenting, heart-in-the-mouth velocity at a flawless 60 frames per second. An adrenaline rush like no other.",
-    "reviewSource": "N64 Magazine (Issue 20)",
-    "headline": "30 Craft, Pipe Tracks, and 60 FPS Anti-Gravity Velocity",
-    "gameplay": "Directed by Tadashi Sugiyama with music by Taro Bando, *F-Zero X* delivered an uncompromising vision of futuristic speed. In a bold technical gamble, Nintendo's programmers stripped away complex background textures in exchange for pure, unadulterated performance: rendering **30 anti-gravity racers on screen simultaneously at a locked, butter-smooth 60 frames per second**. Pilots hurled craft like Captain Falcon's Blue Falcon through magnetic cylinder pipes, multi-tier loops, and death-defying corkscrews, spinning into rival hovercraft to knock them off sheer cliffs.",
-    "reception": "Launching in Japan in July 1998 before speeding to the West, *F-Zero X* received widespread acclaim for its ferocious sense of speed and surgical controls. *N64 Magazine* awarded it 92%, praising its death-match \"X-Cup\" mode (which procedurally generated random tracks on the fly) and its blaring, wailing heavy metal electric guitar soundtrack that perfectly complemented the dizzying pace.",
-    "impact": "*F-Zero X* set the gold standard for high-frame-rate console racing, proving that framerate and responsiveness mattered far more than superficial graphical sheen. It remains a fan-favorite cult masterpiece, with its brutal difficulty and precision physics celebrated by competitive speedrunners decades later.",
-    "wiki": "F-Zero X",
-    "youtube": "F-Zero X N64 gameplay 60fps",
-    "source": "https://en.wikipedia.org/wiki/F-Zero_X"
-  }
-};
-window.ALL_DATA['1998-08'] = {
-  "month": "1998-08",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-08-09-boyzone-no-matter-what",
-      "date": "1998-08-09",
-      "topic": "music",
-      "text": "9 August saw Irish boy band **Boyzone** climb to number one on the UK singles chart with their soaring ballad *No Matter What*, penned by Andrew Lloyd Webber and Jim Steinman for the stage musical *Whistle Down the Wind*. Fronted by Ronan Keating and Stephen Gately, the earnest acoustic singalong spent three weeks at the summit and went on to become the best-selling single of 1998 in the United Kingdom. Hardened indie rockers covered their ears in despair, entirely powerless against the sheer, unbridled commercial force of Irish pop.",
-      "wiki": "No Matter What (Boyzone song)",
-      "youtube": "Boyzone No Matter What official video 1998",
-      "source": "https://www.officialcharts.com/songs/boyzone-no-matter-what/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-08-15-imac-g3-launch",
-      "date": "1998-08-15",
-      "topic": "tech",
-      "text": "15 August saw Apple unleash the **iMac G3** onto computer store shelves in its eye-catching translucent \"Bondi Blue\" teardrop casing, sparking a design revolution across consumer electronics. Championed by newly returned chief executive **Steve Jobs** and British industrial designer Jony Ive, the all-in-one machine brazenly abandoned legacy serial ports and 3.5-inch floppy drives in favor of futuristic USB ports and an integrated dial-up modem. The candy-coloured machine rescued Apple from the brink of financial bankruptcy and banished boring beige computing towers for good.",
-      "wiki": "IMac G3",
-      "youtube": "Steve Jobs introduces original iMac 1998",
-      "source": "https://en.wikipedia.org/wiki/IMac_G3",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-08-15-omagh-bombing",
-      "date": "1998-08-15",
-      "topic": "politics",
-      "text": "15 August saw tragedy strike Northern Ireland when a 500-pound car bomb planted by the dissident **Real IRA** ripped through the crowded market town of **Omagh** in County Tyrone, killing 29 people and injuring over 200. Carried out mere months after the Good Friday Agreement, the carnage united politicians, church leaders, and ordinary citizens across all political and religious divides in universal horror and outrage. Rather than derailing the fragile peace process as its perpetrators had intended, the atrocity permanently extinguished public tolerance for paramilitary violence.",
-      "wiki": "Omagh bombing",
-      "youtube": "Omagh bombing news report August 1998",
-      "source": "https://en.wikipedia.org/wiki/Omagh_bombing",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-08-17-clinton-grand-jury-speech",
-      "date": "1998-08-17",
-      "topic": "politics",
-      "text": "17 August saw US President **Bill Clinton** address the American public on television to confess that he had misled the country about an extramarital relationship with Monica Lewinsky that was not appropriate. Delivered shortly after completing four hours of gruelling closed-circuit testimony before Kenneth Starr's grand jury, the combative four-minute speech mixed personal contrition with biting fury at prosecutors peering into his private life. Late-night comedians sharpen their pens with glee as the Washington political establishment immediately geared up for full-blown impeachment hearings.",
-      "wiki": "Bill Clinton's address to the nation (August 17, 1998)",
-      "youtube": "Bill Clinton address to nation August 17 1998 Lewinsky",
-      "source": "https://en.wikipedia.org/wiki/Bill_Clinton%27s_address_to_the_nation_(August_17,_1998)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-08-28-lock-stock-two-smoking-barrels",
-      "date": "1998-08-28",
-      "topic": "film",
-      "text": "28 August saw British director Guy Ritchie burst onto cinema screens with his razor-sharp Cockney crime comedy *Lock, Stock and Two Smoking Barrels*. Starring a rogue's gallery of London hard-men, including former Olympic diver **Jason Statham** and Wimbledon midfield enforcer **Vinnie Jones**, the film dazzled audiences with quick-fire banter, freeze-frame camera work, and intersecting antique shotgun capers. The sleeper hit rejuvenated modern British cinema and immediately spawned a swarm of imitators, each considerably less stylish than the last.",
-      "wiki": "Lock, Stock and Two Smoking Barrels",
-      "youtube": "Lock Stock and Two Smoking Barrels trailer 1998",
-      "source": "https://en.wikipedia.org/wiki/Lock,_Stock_and_Two_Smoking_Barrels",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-08-30-summerslam-highway-to-hell",
-      "date": "1998-08-30",
-      "topic": "wrestling",
-      "text": "30 August saw the WWF pack a feverish crowd of over 21,000 fans into Madison Square Garden for *SummerSlam* under the banner **Highway to Hell**. In an acclaimed semi-main event, **Triple H** climbed a 14-foot ladder to defeat The Rock for the Intercontinental Championship, cementing both men as future main-event superstars. In the main event, WWF Champion **\"Stone Cold\" Steve Austin** overcame The Undertaker with a low blow and a Stunner, keeping his title reign intact while both competitors earned a roaring standing ovation.",
-      "wiki": "SummerSlam (1998)",
-      "youtube": "SummerSlam 1998 Stone Cold vs Undertaker Madison Square Garden",
-      "source": "https://en.wikipedia.org/wiki/SummerSlam_(1998)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19980816/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "No Matter What",
-          "by": "Boyzone"
-        },
-        {
-          "pos": 2,
-          "title": "Viva Forever",
-          "by": "Spice Girls"
-        },
-        {
-          "pos": 3,
-          "title": "Music Sounds Better with You",
-          "by": "Stardust"
-        },
-        {
-          "pos": 4,
-          "title": "Ghetto Supastar (That Is What You Are)",
-          "by": "Pras Michel featuring Ol' Dirty Bastard & Mýa"
-        },
-        {
-          "pos": 5,
-          "title": "Life",
-          "by": "Des'ree"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, August 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Tekken 3",
-          "by": "Namco"
-        },
-        {
-          "pos": 2,
-          "title": "Gran Turismo",
-          "by": "Sony"
-        },
-        {
-          "pos": 3,
-          "title": "WWF War Zone",
-          "by": "Acclaim"
-        },
-        {
-          "pos": 4,
-          "title": "World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 5,
-          "title": "Command & Conquer: Red Alert",
-          "by": "Virgin"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, August 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Banjo-Kazooie",
-          "by": "Rare / Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 3,
-          "title": "World Cup 98",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 4,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "Diddy Kong Racing",
-          "by": "Rare"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (7–9 August 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 7–9 August 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980807&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Armageddon",
-          "by": "£2,732,785, new"
-        },
-        {
-          "pos": 2,
-          "title": "Doctor Dolittle",
-          "by": "£1,511,007, week 2"
-        },
-        {
-          "pos": 3,
-          "title": "Lost in Space",
-          "by": "£1,028,940, week 2"
-        },
-        {
-          "pos": 4,
-          "title": "Godzilla",
-          "by": "£419,138, week 4"
-        },
-        {
-          "pos": 5,
-          "title": "The Wedding Singer",
-          "by": "£120,873, week 10"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, August 1998",
-  "gaming": {
-    "title": "Tenchu: Stealth Assassins",
-    "developer": "Acquire",
-    "publisher": "Sony Music Entertainment / Activision",
-    "platforms": [
-      "Sony PlayStation"
-    ],
-    "genre": "Stealth / Ninja Action",
-    "director": "Takuma Endo",
-    "reviewScore": "90%",
-    "reviewQuote": "Grappling hooks, moonlit feudal rooftops, and silent, bloody stealth kills. The definitive ninja simulator.",
-    "reviewSource": "Official PlayStation Magazine (Issue 36)",
-    "headline": "Grappling Hooks, Rooftop Shadows, and Feudal Assassination",
-    "gameplay": "Developed by Japanese studio Acquire, *Tenchu: Stealth Assassins* cast players as ninja operatives Rikimaru and Ayame of the Azuma Ninja Clan in 16th-century feudal Japan. Equipped with a versatile **ninja grappling hook**, players scaled moonlit pagoda roofs, crouched in bamboo groves, threw poisoned rice dumplings to distract guard dogs, and executed gruesome, cinematic **stealth kills** on unsuspecting samurai from the shadows.",
-    "reception": "Releasing in August 1998 in the West following its initial Japanese launch, *Tenchu* earned glowing reviews for its atmospheric feudal immersion, Noriyuki Asakura's haunting traditional vocal soundtrack, and its strict stealth scoring system, which penalized clumsy direct combat while rewarding players who completed missions entirely undetected with grandmaster ninja status.",
-    "impact": "Arriving right alongside *Metal Gear Solid*, *Tenchu* helped cement 1998 as the landmark year of the 3D stealth genre. Its signature mechanics—3D grappling hooks, dynamic detection meters, and instant-kill stealth takedowns—directly laid the gameplay foundation for modern ninja and stealth classics, including FromSoftware's *Sekiro: Shadows Die Twice* (which originated as a *Tenchu* prototype).",
-    "wiki": "Tenchu: Stealth Assassins",
-    "youtube": "Tenchu Stealth Assassins PS1 1998 intro",
-    "source": "https://en.wikipedia.org/wiki/Tenchu:_Stealth_Assassins"
-  }
-};
-window.ALL_DATA['1998-09'] = {
-  "month": "1998-09",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-09-03-metal-gear-solid",
-      "date": "1998-09-03",
-      "topic": "games",
-      "text": "3 September saw Konami and visionary director **Hideo Kojima** release *Metal Gear Solid* on the **Sony PlayStation** in Japan, ushering in the modern era of cinematic interactive storytelling. Taking control of weathered operative Solid Snake as he infiltrated an Alaskan nuclear disposal facility seized by terrorists, players navigated an intricate spy thriller full of stealth infiltration, philosophical monologues, and fourth-wall-breaking boss fights like Psycho Mantis reading their memory cards. Video gaming had officially grown up and started directing its own Hollywood action films.",
-      "wiki": "Metal Gear Solid (video game)",
-      "youtube": "Metal Gear Solid original PS1 trailer 1998 Konami",
-      "source": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-09-04-google-incorporation",
-      "date": "1998-09-04",
-      "topic": "tech",
-      "text": "4 September saw Stanford graduate students **Larry Page** and **Sergey Brin** formally incorporate **Google** as a private business in a suburban Menlo Park garage owned by future YouTube head Susan Wojcicki. Armed with a revolutionary PageRank algorithm that indexed the internet based on the quality of incoming links and a $100,000 cheque from Sun Microsystems co-founder Andy Bechtolsheim, the founders set out to organize the world's information. Competing search engines like Yahoo! and AltaVista barely blinked, blissfully unaware that their lunch was about to be comprehensively eaten.",
-      "wiki": "History of Google",
-      "youtube": "Google founders 1998 garage documentary",
-      "source": "https://en.wikipedia.org/wiki/History_of_Google",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-09-04-who-wants-to-be-a-millionaire",
-      "date": "1998-09-04",
-      "topic": "film",
-      "text": "4 September saw quiz show phenomenon *Who Wants to Be a Millionaire?* debut on **ITV**, hosted with theatrical suspense by **Chris Tarrant**. Featuring heart-thumping electronic music, dramatic spotlight lighting, and lifeline options like \"Phone a Friend\" and \"Ask the Audience\", the show had the entire British nation glued to their living-room sofas screaming answers at the screen. The format proved an immediate global goldmine, swiftly licensed to dozens of international broadcasters and establishing the phrase \"Is that your final answer?\" into common parlance.",
-      "wiki": "Who Wants to Be a Millionaire? (British game show)",
-      "youtube": "Who Wants to Be a Millionaire first episode 1998 Chris Tarrant",
-      "source": "https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire%3F_(British_game_show)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-09-08-mcgwire-62nd-home-run",
-      "date": "1998-09-08",
-      "topic": "sport",
-      "text": "8 September saw St. Louis Cardinals slugger **Mark McGwire** crush his 62nd home run of the baseball season, breaking Roger Maris' 37-year-old Major League Baseball single-season record before a delirious home crowd at Busch Stadium. His summer duel against Chicago Cubs rival Sammy Sosa had captivated international sports fans and temporarily repaired the sport's tarnished image following the bitter 1994 players' strike. Years later, Congressional hearings and performance-enhancing drug admissions would cast a shadow over the milestone, but on that balmy evening, baseball felt entirely magical.",
-      "wiki": "1998 Major League Baseball home run chase",
-      "youtube": "Mark McGwire 62nd home run 1998 historic broadcast",
-      "source": "https://en.wikipedia.org/wiki/1998_Major_League_Baseball_home_run_chase",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-09-13-robbie-williams-millennium",
-      "date": "1998-09-13",
-      "topic": "music",
-      "text": "13 September saw former Take That bad boy **Robbie Williams** score his first solo number one on the UK singles chart with his lavish James Bond-sampling anthem *Millennium*. Borrowing the iconic sweeping strings from Nancy Sinatra's *You Only Live Twice*, the track cast Williams as an arch British secret agent and established him as Britain's premier pop showman. Critics who had written him off as a karaoke has-been following his boy band departure were forced to acknowledge that his imperial solo phase was now in full swing.",
-      "wiki": "Millennium (song)",
-      "youtube": "Robbie Williams Millennium official video 1998",
-      "source": "https://www.officialcharts.com/songs/robbie-williams-millennium/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-09-27-breakdown-triple-threat",
-      "date": "1998-09-27",
-      "topic": "wrestling",
-      "text": "27 September saw the WWF plunge into complete administrative turmoil at *Breakdown* in Hamilton, Ontario, when **The Undertaker** and **Kane** simultaneously pinned Stone Cold Steve Austin in a Triple Threat match. With both monstrous brothers covering the fallen champion at the exact same moment, corporate tyrant **Vince McMahon** sprinted down the ramp, seized the WWF Championship belt, and officially declared the title vacant. Austin was left furious in the ring, promising holy retribution against his boss and guaranteeing that the upcoming pay-per-views would descend into total warfare.",
-      "wiki": "Breakdown: In Your House",
-      "youtube": "Breakdown 1998 Undertaker and Kane pin Austin",
-      "source": "https://en.wikipedia.org/wiki/Breakdown:_In_Your_House",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19980913/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Millennium",
-          "by": "Robbie Williams"
-        },
-        {
-          "pos": 2,
-          "title": "I Want You Back",
-          "by": "Melanie B featuring Missy Elliott"
-        },
-        {
-          "pos": 3,
-          "title": "If You Tolerate This Your Children Will Be Next",
-          "by": "Manic Street Preachers"
-        },
-        {
-          "pos": 4,
-          "title": "Sex on the Beach",
-          "by": "T-Spoon"
-        },
-        {
-          "pos": 5,
-          "title": "Finally Found",
-          "by": "Honeyz"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, September 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Colin McRae Rally",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 2,
-          "title": "Gran Turismo",
-          "by": "Sony"
-        },
-        {
-          "pos": 3,
-          "title": "Tekken 3",
-          "by": "Namco"
-        },
-        {
-          "pos": 4,
-          "title": "WWF War Zone",
-          "by": "Acclaim"
-        },
-        {
-          "pos": 5,
-          "title": "Crash Bandicoot 2: Cortex Strikes Back",
-          "by": "Sony"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, September 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Banjo-Kazooie",
-          "by": "Rare / Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 3,
-          "title": "F-Zero X",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 4,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "Diddy Kong Racing",
-          "by": "Rare"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (4–6 September 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 4–6 September 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980904&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Lock, Stock and Two Smoking Barrels",
-          "by": "£1,147,448, week 2"
-        },
-        {
-          "pos": 2,
-          "title": "The Horse Whisperer",
-          "by": "£815,302, week 2"
-        },
-        {
-          "pos": 3,
-          "title": "Armageddon",
-          "by": "£796,753, week 5"
-        },
-        {
-          "pos": 4,
-          "title": "The X-Files",
-          "by": "£772,807, week 3"
-        },
-        {
-          "pos": 5,
-          "title": "Doctor Dolittle",
-          "by": "£763,425, week 6"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, September 1998",
-  "gaming": {
-    "title": "Metal Gear Solid",
-    "developer": "Konami Computer Entertainment Japan",
-    "publisher": "Konami",
-    "platforms": [
-      "Sony PlayStation"
-    ],
-    "genre": "Tactical Espionage Action",
-    "director": "Hideo Kojima",
-    "reviewScore": "95%",
-    "reviewQuote": "A cinematic tour de force that transcends the medium. Gaming's *Citizen Kane* moment has finally arrived.",
-    "reviewSource": "Official PlayStation Magazine UK",
-    "headline": "Shadow Moses, Psycho Mantis, and the Cinematic Revolution",
-    "gameplay": "Directed and produced by Hideo Kojima, *Metal Gear Solid* thrust veteran operative **Solid Snake** into the freezing, blizzard-lashed nuclear disposal facility on **Shadow Moses Island** in Alaska. Tasked with neutralizing a rogue FOXHOUND terrorist unit led by Liquid Snake, the game combined tactical stealth (radar cones, footprint tracking, thermal goggles) with Hollywood-calibre, fully-voiced real-time 3D cinematic cutscenes. The game famously broke the fourth wall: the telekinetic boss Psycho Mantis read the player's PlayStation memory card, commented on saved games, and forced players to plug their controller into port two to evade his mind control.",
-    "reception": "Released in September 1998 in Japan before sweeping across the West, *Metal Gear Solid* generated unprecedented critical delirium. *Official UK PlayStation Magazine* awarded it a near-flawless 95%, praising David Hayter's gritty voice acting and Harry Gregson-Williams' sweeping orchestral score. Critics declared it living proof that video games had matured into a premier dramatic storytelling art form.",
-    "impact": "Selling over six million copies, *Metal Gear Solid* popularized the stealth genre into a global mainstream obsession and transformed Hideo Kojima into gaming's first globally recognized auteur director. Its seamless marriage of cinematic narrative, cinematic camera angles, and deeply immersive meta-game mechanics permanently altered the course of game development.",
-    "wiki": "Metal Gear Solid (video game)",
-    "youtube": "Metal Gear Solid 1 original PS1 trailer 1998",
-    "source": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)"
-  }
-};
-window.ALL_DATA['1998-10'] = {
-  "month": "1998-10",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-10-16-pinochet-london-arrest",
-      "date": "1998-10-16",
-      "topic": "politics",
-      "text": "16 October saw former Chilean military dictator **Augusto Pinochet** arrested by British police while recovering from back surgery at a private clinic in London. Acting on an international extradition warrant issued by crusading Spanish magistrate Baltasar Garzón regarding the torture and disappearance of Spanish citizens, the arrest shattered the traditional assumption that former heads of state enjoyed permanent immunity for crimes against humanity. British legal circles erupted into fierce constitutional debate, while elderly Chilean exiles danced with joy in Trafalgar Square.",
-      "wiki": "Augusto Pinochet's arrest and trial",
-      "youtube": "Augusto Pinochet arrested in London 1998 news report",
-      "source": "https://en.wikipedia.org/wiki/Augusto_Pinochet%27s_arrest_and_trial",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-10-18-judgment-day-austin-ref",
-      "date": "1998-10-18",
-      "topic": "wrestling",
-      "text": "18 October saw absolute anarchy erupt at *Judgment Day* in Rosemont, Illinois, as The Undertaker and Kane fought for the vacant WWF Championship with **\"Stone Cold\" Steve Austin** presiding as referee. Ordered by Vince McMahon to crown a winner on pain of dismissal, Austin instead laid out both monsters with chair shots, counted a simultaneous three-fall against both men, and audaciously declared himself the undisputed champion. An apoplectic McMahon immediately snatched a microphone to scream \"You're fired!\", sending Austin on an unhinged rampage with a cement truck.",
-      "wiki": "Judgment Day: In Your House",
-      "youtube": "Stone Cold referee Undertaker Kane Judgment Day 1998",
-      "source": "https://en.wikipedia.org/wiki/Judgment_Day:_In_Your_House",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-10-21-game-boy-color-japan",
-      "date": "1998-10-21",
-      "topic": "games",
-      "text": "21 October saw Nintendo launch the **Game Boy Color** handheld console in Japan, banishing nine years of pea-soup green monochromatic screens to the history books. Powered by a zippy 8-bit Z80-derived processor and featuring full backward compatibility that intelligently colorized older Game Boy cartridges, the sleek handheld fit snugly into children's school blazers worldwide. Gamers marvelled at the vibrant full-colour graphics, politely ignoring the fact that it still lacked a built-in screen backlight, requiring acrobatic contortions under bedside lamps.",
-      "wiki": "Game Boy Color",
-      "youtube": "Game Boy Color original Japanese launch commercial 1998",
-      "source": "https://en.wikipedia.org/wiki/Game_Boy_Color",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-10-28-ted-hughes-death",
-      "date": "1998-10-28",
-      "topic": "deaths",
-      "text": "28 October saw British Poet Laureate **Ted Hughes** die of cancer in London at the age of 68. Celebrated for his elemental, visceral verse evoking the predatory beauty of the natural world in collections like *The Hawk in the Rain* and *Crow*, his private life had been permanently haunted by the tragic 1963 suicide of his former wife Sylvia Plath. Just months before his death, Hughes had broken 35 years of stoic silence with *Birthday Letters*, a tender poetic memoir that swept national literary awards.",
-      "wiki": "Ted Hughes",
-      "youtube": "Ted Hughes Poet Laureate obituary 1998 BBC",
-      "source": "https://en.wikipedia.org/wiki/Ted_Hughes",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-10-29-john-glenn-discovery",
-      "date": "1998-10-29",
-      "topic": "science",
-      "text": "29 October saw 77-year-old American senator and space pioneer **John Glenn** blast back into orbit aboard Space Shuttle *Discovery*, 36 years after becoming the first American to circle the globe in 1962. Becoming the oldest human ever to travel into the cosmos, Glenn subjected his veteran physique to rigorous geriatric medical tests to understand how weightlessness mirrored the human ageing process. A rapt worldwide audience watched his triumphant return to the stars, marvelling at an astronaut who flatly refused to act his age.",
-      "wiki": "STS-95",
-      "youtube": "John Glenn STS-95 Discovery launch 1998 NASA",
-      "source": "https://en.wikipedia.org/wiki/STS-95",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-10-31-cher-believe-number-one",
-      "date": "1998-10-31",
-      "topic": "music",
-      "text": "31 October saw pop legend **Cher** storm to number one on the UK singles chart with her gargantuan eurodance anthem *Believe*. The track famously pioneered the bold, metallic vocal effect of pitch-correction software **Auto-Tune**, creating an artificial futuristic stutter that sound engineers initially attempted to disguise as a trade secret. Spending seven unbroken weeks at the British summit, the irresistible floor-filler went on to become the best-selling single by a female solo artist in UK chart history.",
-      "wiki": "Believe (Cher song)",
-      "youtube": "Cher Believe official music video 1998",
-      "source": "https://www.officialcharts.com/songs/cher-believe/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19981025/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Believe",
-          "by": "Cher"
-        },
-        {
-          "pos": 2,
-          "title": "Gym and Tonic",
-          "by": "Spacedust"
-        },
-        {
-          "pos": 3,
-          "title": "More Than a Woman",
-          "by": "911"
-        },
-        {
-          "pos": 4,
-          "title": "Sweetest Thing",
-          "by": "U2"
-        },
-        {
-          "pos": 5,
-          "title": "Outside",
-          "by": "George Michael"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, October 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Colin McRae Rally",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 2,
-          "title": "Tekken 3",
-          "by": "Namco"
-        },
-        {
-          "pos": 3,
-          "title": "Gran Turismo",
-          "by": "Sony"
-        },
-        {
-          "pos": 4,
-          "title": "TOCA 2 Touring Cars",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 5,
-          "title": "FIFA 99",
-          "by": "EA Sports"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, October 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Banjo-Kazooie",
-          "by": "Rare / Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "F-Zero X",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 3,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 4,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "World Cup 98",
-          "by": "EA Sports"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (2–4 October 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 2–4 October 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19981002&full=true ; Wikipedia has There's Something About Mary at No. 1 for the weekend ending 4 Oct",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Elizabeth",
-          "by": "£2,778,432, new"
-        },
-        {
-          "pos": 2,
-          "title": "There's Something About Mary",
-          "by": "£2,026,662, week 2"
-        },
-        {
-          "pos": 3,
-          "title": "Saving Private Ryan",
-          "by": "£1,367,408, week 4"
-        },
-        {
-          "pos": 4,
-          "title": "Lethal Weapon 4",
-          "by": "£804,147, week 3"
-        },
-        {
-          "pos": 5,
-          "title": "Lock, Stock and Two Smoking Barrels",
-          "by": "£624,942, week 6"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, October 1998",
-  "gaming": {
-    "title": "Fallout 2",
-    "developer": "Black Isle Studios",
-    "publisher": "Interplay Productions",
-    "platforms": [
-      "Windows PC",
-      "Mac OS"
-    ],
-    "genre": "Post-Apocalyptic Role-Playing Game",
-    "director": "Feargus Urquhart / Tim Cain",
-    "reviewScore": "90%",
-    "reviewQuote": "Dark, satirical, massive, and morally complex. Western computer role-playing at its absolute peak.",
-    "reviewSource": "PC Gamer (Issue 56)",
-    "headline": "Wasteland Survival, the GECK, and Unapologetic Player Freedom",
-    "gameplay": "Developed by Black Isle Studios under director Feargus Urquhart, *Fallout 2* returned to the retro-futuristic, nuclear-ravaged wasteland of post-apocalyptic California in 2241. As the \"Chosen One\" of the primitive tribal village of Arroyo, players set out across a massive, morally ambiguous wasteland to retrieve the Garden of Eden Creation Kit (**G.E.C.K.**). The game expanded the iconic **S.P.E.C.I.A.L.** system, giving players absolute freedom to solve quests through silver-tongued diplomacy, scientific hacking, stealth, or gruesome tactical turn-based combat with targeted called shots.",
-    "reception": "Arriving on PCs in late October 1998, *Fallout 2* was celebrated for its razor-sharp satirical humor, rich branching dialogue trees, and astonishing scope. Reviewers praised its willingness to let players become anything from a saintly wasteland sheriff to a Mafia capo or boxing champion in New Reno, with *PC Gamer* awarding it 90% and praising its unmatched player agency.",
-    "impact": "*Fallout 2* is universally hailed as one of the greatest computer RPGs ever created, establishing the rich lore, dark comedic tone, and moral complexity that define the multi-billion-dollar *Fallout* franchise today. Its creators went on to found Obsidian Entertainment and shape modern RPG milestones like *Fallout: New Vegas*.",
-    "wiki": "Fallout 2",
-    "youtube": "Fallout 2 original intro 1998",
-    "source": "https://en.wikipedia.org/wiki/Fallout_2"
-  }
-};
-window.ALL_DATA['1998-11'] = {
-  "month": "1998-11",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-11-15-survivor-series-deadly-game",
-      "date": "1998-11-15",
-      "topic": "wrestling",
-      "text": "15 November saw the WWF stage the 14-man \"Deadly Game\" tournament at *Survivor Series* in St. Louis, culminating in one of the most calculated double-crosses in wrestling history. In the championship final, **The Rock** locked fan-favourite Mankind in the Sharpshooter, prompting company boss **Vince McMahon** to demand the bell be rung despite Mankind never submitting, precisely mirroring the 1997 Montreal Screwjob. The Rock embraced McMahon and was anointed the villainous \"Corporate Champion\", cementing his ascent to the absolute summit of sports entertainment.",
-      "wiki": "Survivor Series (1998)",
-      "youtube": "Survivor Series 1998 The Rock turns corporate Deadly Game",
-      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(1998)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-11-19-half-life-launch",
-      "date": "1998-11-19",
-      "topic": "games",
-      "text": "19 November saw debut studio Valve and publisher Sierra release first-person shooter masterpiece *Half-Life* for the PC, shattering existing conventions of action game design. Placing gamers into the hazardous-environment suit of crowbar-wielding physicist **Gordon Freeman** after a catastrophic resonance cascade at the subterranean **Black Mesa** facility, the game dispensed with traditional pre-rendered cutscenes in favor of real-time scripted narrative. Critics hailed its clever alien artificial intelligence and immersive pacing as nothing short of an artistic revolution.",
-      "wiki": "Half-Life (video game)",
-      "youtube": "Half-Life 1 original PC release trailer 1998 Valve",
-      "source": "https://en.wikipedia.org/wiki/Half-Life_(video_game)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-11-20-iss-zarya-launch",
-      "date": "1998-11-20",
-      "topic": "science",
-      "text": "20 November saw a Russian Proton-K rocket thunder into orbit from the Baikonur Cosmodrome carrying **Zarya**, the foundational 20-ton cargo module of the **International Space Station**. Orbiting 250 miles above Earth, the solar-powered cylindrical craft provided critical electrical power and propulsion for the fledgling orbital complex until American modules could join it. The launch inaugurated an unprecedented era of post-Cold War space cooperation, with Russian and American aerospace engineers peacefully collaborating on humanity's grandest orbital outpost.",
-      "wiki": "Zarya",
-      "youtube": "ISS Zarya launch Baikonur 1998 NASA Roscosmos",
-      "source": "https://en.wikipedia.org/wiki/Zarya",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-11-21-zelda-ocarina-of-time",
-      "date": "1998-11-21",
-      "topic": "games",
-      "text": "21 November saw Nintendo unleash *The Legend of Zelda: Ocarina of Time* for the **Nintendo 64** in Japan, creating an instant interactive masterpiece that set the gold standard for three-dimensional adventure games. Introducing the ingenious lock-on \"Z-targeting\" mechanic and an enchanting musical ocarina that manipulated time and weather across the realm of **Hyrule**, Shigeru Miyamoto's epic drew ecstatic reviews from gaming critics worldwide. Scores of reviewers abandoned their usual critical composure, unreservedly proclaiming it the finest video game ever crafted.",
-      "wiki": "The Legend of Zelda: Ocarina of Time",
-      "youtube": "Zelda Ocarina of Time original N64 launch commercial 1998",
-      "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-11-27-sega-dreamcast-japan",
-      "date": "1998-11-27",
-      "topic": "tech",
-      "text": "27 November saw Sega launch the **Dreamcast** home console in Japan, fired up by high hopes of reclaiming supremacy from Sony. Armed with a blazing 128-bit processor, a built-in 56k dial-up modem for online gaming, and unusual memory cards featuring mini LCD screens, the compact white box prompted massive overnight queues in Tokyo's Akihabara electronics district. However, acute manufacturing shortages of its PowerVR graphics chips throttled launch supplies, blunting Sega's crucial head-start before the PlayStation 2 was even unveiled.",
-      "wiki": "Dreamcast",
-      "youtube": "Sega Dreamcast Japanese launch day 1998 Akihabara",
-      "source": "https://en.wikipedia.org/wiki/Dreamcast",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19981115/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Believe",
-          "by": "Cher"
-        },
-        {
-          "pos": 2,
-          "title": "Heartbeat / Tragedy",
-          "by": "Steps"
-        },
-        {
-          "pos": 3,
-          "title": "Until the Time Is Through",
-          "by": "Five"
-        },
-        {
-          "pos": 4,
-          "title": "War of Nerves",
-          "by": "All Saints"
-        },
-        {
-          "pos": 5,
-          "title": "Irreplaceable",
-          "by": "Kerri-Ann"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, November 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Tomb Raider III: Adventures of Lara Croft",
-          "by": "Eidos"
-        },
-        {
-          "pos": 2,
-          "title": "FIFA 99",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 3,
-          "title": "Colin McRae Rally",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 4,
-          "title": "Crash Bandicoot 2: Cortex Strikes Back",
-          "by": "Sony"
-        },
-        {
-          "pos": 5,
-          "title": "Gran Turismo",
-          "by": "Sony"
-        }
-      ]
-    },
-    {
-      "section": "PC",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, November 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Half-Life",
-          "by": "Sierra / Valve"
-        },
-        {
-          "pos": 2,
-          "title": "FIFA 99",
-          "by": "Electronic Arts"
-        },
-        {
-          "pos": 3,
-          "title": "Tomb Raider III",
-          "by": "Eidos"
-        },
-        {
-          "pos": 4,
-          "title": "Championship Manager 97/98",
-          "by": "Eidos"
-        },
-        {
-          "pos": 5,
-          "title": "StarCraft",
-          "by": "Blizzard"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (6–8 November 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 6–8 November 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19981106&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Antz",
-          "by": "£1,650,562, new"
-        },
-        {
-          "pos": 2,
-          "title": "The Exorcist",
-          "by": "£1,179,724, reissue"
-        },
-        {
-          "pos": 3,
-          "title": "Snake Eyes",
-          "by": "£743,909, new"
-        },
-        {
-          "pos": 4,
-          "title": "Small Soldiers",
-          "by": "£505,483, week 3"
-        },
-        {
-          "pos": 5,
-          "title": "There's Something About Mary",
-          "by": "£472,924, week 7"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, November 1998",
-  "gaming": {
-    "title": "Half-Life",
-    "developer": "Valve",
-    "publisher": "Sierra Studios",
-    "platforms": [
-      "Windows PC"
-    ],
-    "genre": "First-Person Shooter",
-    "director": "Gabe Newell / Marc Laidlaw",
-    "reviewScore": "96%",
-    "reviewQuote": "A revolutionary triumph of immersive storytelling. The tram ride into Black Mesa changes everything.",
-    "reviewSource": "PC Zone (Issue 71)",
-    "headline": "The Resonance Cascade, Crowbars, and the FPS Revolution",
-    "gameplay": "The debut title from Gabe Newell's fledgling studio Valve, *Half-Life* placed players inside the hazard suit of silent theoretical physicist **Gordon Freeman** at the secretive Black Mesa Research Facility in New Mexico. When a routine anti-mass spectrometer experiment triggered a catastrophic \"Resonance Cascade\", dimensional rifts tore open, flooding the complex with hostile alien Xen creatures and ruthless government cleanup commandos. Revolutionizing the genre, the game completely abolished pre-rendered cutscenes: the entire narrative unfolded seamlessly through Freeman's eyes in real-time, uninterrupted by loading pauses or level-clearing score screens.",
-    "reception": "Launching on 19 November 1998, *Half-Life* was showered with over 50 \"Game of the Year\" awards from publications across the planet. *PC Zone* awarded it a staggering 96%, while *PC Gamer* called it the finest shooter ever made. Critics were mesmerized by the cunning artificial intelligence of the Hazardous Environment Combat Unit (HECU) marines, who flanked, flushed Freeman out with grenades, and communicated tactically in real-time.",
-    "impact": "*Half-Life* fundamentally rewritten the grammar of narrative first-person shooters, inspiring every story-driven game that followed from *BioShock* to *Call of Duty*. Furthermore, its flexible engine birthed a golden age of community modding, spawning cultural juggernauts including *Counter-Strike* and *Team Fortress*, and propelled Valve to become the dominant titan of PC gaming.",
-    "wiki": "Half-Life (video game)",
-    "youtube": "Half-Life 1 original 1998 trailer",
-    "source": "https://en.wikipedia.org/wiki/Half-Life_(video_game)"
-  }
-};
-window.ALL_DATA['1998-12'] = {
-  "month": "1998-12",
-  "region": "UK",
-  "news": [
-    {
-      "id": "1998-12-07-crash-bandicoot-3-warped",
-      "date": "1998-12-07",
-      "topic": "games",
-      "text": "7 December saw Naughty Dog and Sony release platforming triumph *Crash Bandicoot: Warped* for the **PlayStation** across Europe, capping a golden Christmas for the 32-bit console. Sending the spinning marsupial hopping through time-bending portals from prehistoric swamps to medieval castles, the sequel added tiger-riding dashes along the Great Wall of China and plane dogfights against biplanes. Tight controls and vibrant cartoon visuals convinced millions of festive shoppers that spinning bandicoots were vastly superior to Italian plumbers.",
-      "wiki": "Crash Bandicoot: Warped",
-      "youtube": "Crash Bandicoot 3 Warped original PS1 commercial 1998",
-      "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-12-11-zelda-ocarina-uk-release",
-      "date": "1998-12-11",
-      "topic": "games",
-      "text": "11 December saw Nintendo release *The Legend of Zelda: Ocarina of Time* on the **Nintendo 64** across Europe, triggering retail bedlam on British high streets. Widely hailed by gaming publications as the crowning achievement of the medium, stores exhausted their allocations within hours as frantic parents scrambled for golden cartridges. Lucky children who unwrapped it on Christmas morning promptly disappeared into the Water Temple, their festive holidays consumed by grappling hooks and iron boots.",
-      "wiki": "The Legend of Zelda: Ocarina of Time",
-      "youtube": "Zelda Ocarina of Time European launch 1998 N64",
-      "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-12-13-rock-bottom-buried-alive",
-      "date": "1998-12-13",
-      "topic": "wrestling",
-      "text": "13 December saw the WWF visit Vancouver for *Rock Bottom*, headlined by a bone-crunching **Buried Alive** match between \"Stone Cold\" Steve Austin and The Undertaker. Just as the Deadman seemed destined to dump Austin into the grave, Kane erupted from the shadows and used a yellow construction backhoe excavator to pour a massive shovel of earth over The Undertaker, handing Austin the victory and a spot in the 1999 Royal Rumble. Meanwhile, Mankind defeated The Rock with the Mandible Claw, only for corporate boss Vince McMahon to reverse the ruling on an absurd technicality.",
-      "wiki": "Rock Bottom: In Your House",
-      "youtube": "Stone Cold vs Undertaker Buried Alive Rock Bottom 1998",
-      "source": "https://en.wikipedia.org/wiki/Rock_Bottom:_In_Your_House",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1998-12-16-operation-desert-fox",
-      "date": "1998-12-16",
-      "topic": "politics",
-      "text": "16 December saw American and British air and naval forces commence **Operation Desert Fox**, launching a punishing four-day bombing campaign against military and security infrastructure across Iraq. Triggered by Saddam Hussein's continued expulsion and obstruction of United Nations weapons inspectors (**UNSCOM**), cruise missiles struck command bunkers and alleged chemical research sites. Sceptics in Washington noted that the fireworks conveniently coincided with the opening salvos of President Clinton's congressional impeachment debate, inspiring cynical comparisons to the Hollywood movie *Wag the Dog*.",
-      "wiki": "1998 bombing of Iraq",
-      "youtube": "Operation Desert Fox strikes Iraq December 1998 news report",
-      "source": "https://en.wikipedia.org/wiki/1998_bombing_of_Iraq",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-12-19-clinton-impeachment",
-      "date": "1998-12-19",
-      "topic": "politics",
-      "text": "19 December saw the United States House of Representatives vote to impeach President **Bill Clinton** on charges of perjury and obstruction of justice arising from the Monica Lewinsky scandal. Becoming only the second president in American history to suffer impeachment after Andrew Johnson in 1868, the bitter partisan vote in Washington exposed deep cultural and political fractures across the republic. Clinton remained characteristically unbowed in the Rose Garden, confident that the required two-thirds majority in the upcoming Senate trial would never be mustered.",
-      "wiki": "Impeachment of Bill Clinton",
-      "youtube": "House impeaches President Bill Clinton December 1998",
-      "source": "https://en.wikipedia.org/wiki/Impeachment_of_Bill_Clinton",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1998-12-25-spice-girls-goodbye-christmas",
-      "date": "1998-12-25",
-      "topic": "music",
-      "text": "25 December saw the **Spice Girls** equal an iconic pop milestone by scoring their third consecutive UK Christmas number one single with the bittersweet farewell ballad *Goodbye*. Matching the record set by **The Beatles** between 1963 and 1965, the single was the group's first release following the shocking departure of Geri Halliwell earlier that summer. Performing as a four-piece, the group proved that their chart momentum remained robust, leaving festive rivals like *Chef's Chocolate Salty Balls* stuck in the runners-up spot.",
-      "wiki": "Goodbye (Spice Girls song)",
-      "youtube": "Spice Girls Goodbye official video 1998 Christmas number 1",
-      "source": "https://www.officialcharts.com/songs/spice-girls-goodbye/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    }
-  ],
-  "charts": [
-    {
-      "section": "Music",
-      "kind": "music",
-      "source": "https://www.officialcharts.com/charts/singles-chart/19981220/7501/",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Goodbye",
-          "by": "Spice Girls"
-        },
-        {
-          "pos": 2,
-          "title": "Heartbeat / Tragedy",
-          "by": "Steps"
-        },
-        {
-          "pos": 3,
-          "title": "Chocolate Salty Balls (P.S. I Love You)",
-          "by": "Chef"
-        },
-        {
-          "pos": 4,
-          "title": "Believe",
-          "by": "Cher"
-        },
-        {
-          "pos": 5,
-          "title": "When You're Gone",
-          "by": "Bryan Adams featuring Melanie C"
-        }
-      ]
-    },
-    {
-      "section": "PlayStation",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, December 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Crash Bandicoot: Warped",
-          "by": "Sony"
-        },
-        {
-          "pos": 2,
-          "title": "Tomb Raider III: Adventures of Lara Croft",
-          "by": "Eidos"
-        },
-        {
-          "pos": 3,
-          "title": "FIFA 99",
-          "by": "EA Sports"
-        },
-        {
-          "pos": 4,
-          "title": "Gran Turismo",
-          "by": "Sony"
-        },
-        {
-          "pos": 5,
-          "title": "Tekken 3",
-          "by": "Namco"
-        }
-      ]
-    },
-    {
-      "section": "Nintendo 64",
-      "kind": "games",
-      "source": "https://www.chart-track.co.uk/ (ELSPA UK Chart, December 1998)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "The Legend of Zelda: Ocarina of Time",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 2,
-          "title": "Banjo-Kazooie",
-          "by": "Rare / Nintendo"
-        },
-        {
-          "pos": 3,
-          "title": "GoldenEye 007",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 4,
-          "title": "F-Zero X",
-          "by": "Nintendo"
-        },
-        {
-          "pos": 5,
-          "title": "Super Mario 64",
-          "by": "Nintendo"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 5 (4–6 December 1998)",
-      "kind": "film",
-      "source": "25thframe.co.uk, weekend of 4–6 December 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19981204&full=true",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Rush Hour",
-          "by": "£1,809,093, new"
-        },
-        {
-          "pos": 2,
-          "title": "Babe: Pig in the City",
-          "by": "£612,971, new"
-        },
-        {
-          "pos": 3,
-          "title": "Antz",
-          "by": "£527,426, week 5"
-        },
-        {
-          "pos": 4,
-          "title": "Out of Sight",
-          "by": "£497,920, week 2"
-        },
-        {
-          "pos": 5,
-          "title": "Blade",
-          "by": "£328,447, week 4"
-        }
-      ]
-    }
-  ],
-  "chartSource": "Official Charts Company / ELSPA Chart-Track, December 1998",
-  "gaming": {
-    "title": "The Legend of Zelda: Ocarina of Time",
-    "developer": "Nintendo EAD",
-    "publisher": "Nintendo",
-    "platforms": [
-      "Nintendo 64"
-    ],
-    "genre": "Action-Adventure",
-    "director": "Toru Osawa / Shigeru Miyamoto",
-    "reviewScore": "10/10 (Highest in History)",
-    "reviewQuote": "The greatest video game ever created by human hands. Flawless, magical, and utterly timeless.",
-    "reviewSource": "Edge (Issue 66)",
-    "headline": "Hyrule Field, Z-Targeting, and the Crown Jewel of Gaming",
-    "gameplay": "Supervised by Shigeru Miyamoto, *The Legend of Zelda: Ocarina of Time* translated the open wilderness of Hyrule into full three-dimensional space with unprecedented grace. Following young Link's quest across time—pulling the Master Sword from the Temple of Time to awaken seven years later as an adult—the game solved 3D spatial combat forever by inventing **Z-targeting** (locking onto enemies with circling camera focus). Players galloped across the rolling hills of Hyrule Field on horseback aboard Epona, solved diabolical water level puzzles in the infamous Water Temple, and played melodies on a virtual musical instrument to alter day, night, and weather.",
-    "reception": "Releasing worldwide in late November and December 1998, *Ocarina of Time* received the most ecstatic, reverent reviews in video game history. Renowned UK publication *Edge* awarded it only the second perfect 10/10 in its history, while *Famitsu* bestowed its first-ever 40/40 score. It sold 2.5 million copies in its first 39 days alone, sparking retail shortages that left parents scrambling across the Christmas shopping season.",
-    "impact": "*Ocarina of Time* holds the Guinness World Record as the highest-reviewed video game of all time on Metacritic (99/100). Its groundbreaking innovations—context-sensitive action buttons, lock-on targeting, dynamic horse riding, and sweeping day/night 3D world architecture—became the universal grammar for all modern 3D action-adventure games.",
-    "wiki": "The Legend of Zelda: Ocarina of Time",
-    "youtube": "The Legend of Zelda Ocarina of Time N64 trailer 1998",
-    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time"
   }
 };
 window.ALL_DATA['1992-01'] = {
@@ -13809,6 +10586,18 @@ window.ALL_DATA['1992-02'] = {
       "importance": 4
     },
     {
+      "id": "1992-02-13-my-girl-box-office",
+      "date": "1992-02-13",
+      "topic": "film",
+      "text": "13 February saw *My Girl* go top of the UK box office with **£1,652,035** for the week, unseating *JFK*. The coming-of-age comedy-drama starred **Anna Chlumsky** in her first major role as an 11-year-old raised in a funeral home, alongside Dan Aykroyd, Jamie Lee Curtis and **Macaulay Culkin**. It held No. 1 for a second week before *Father of the Bride* took over.",
+      "wiki": "My Girl (film)",
+      "youtube": "My Girl 1991 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
       "id": "1992-02-16-stay-number-one",
       "date": "1992-02-16",
       "topic": "music",
@@ -13831,18 +10620,6 @@ window.ALL_DATA['1992-02'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
-    },
-    {
-      "id": "1992-02-13-my-girl-box-office",
-      "date": "1992-02-13",
-      "topic": "film",
-      "text": "13 February saw *My Girl* go top of the UK box office with **£1,652,035** for the week, unseating *JFK*. The coming-of-age comedy-drama starred **Anna Chlumsky** in her first major role as an 11-year-old raised in a funeral home, alongside Dan Aykroyd, Jamie Lee Curtis and **Macaulay Culkin**. It held No. 1 for a second week before *Father of the Bride* took over.",
-      "wiki": "My Girl (film)",
-      "youtube": "My Girl 1991 trailer",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
-      "edition": "Researched",
-      "confidence": "medium",
-      "importance": 2
     },
     {
       "id": "1992-02-28-contra-iii-japan",
@@ -13937,7 +10714,7 @@ window.ALL_DATA['1992-02'] = {
     {
       "section": "UK Cinema Box Office Top 5 (7–9 February 1992)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 7–9 February 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920207&full=true ; Wikipedia has My Girl at No. 1 for the week ending 13 Feb",
+      "source": "25thframe.co.uk, weekend of 7–9 February 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920207&full=true ; trade figures for the full week had My Girl at No. 1, but this chart is for the weekend",
       "entries": [
         {
           "pos": 1,
@@ -14519,18 +11296,6 @@ window.ALL_DATA['1992-05'] = {
       "importance": 5
     },
     {
-      "id": "1992-05-07-endeavour-maiden-flight",
-      "date": "1992-05-07",
-      "topic": "science",
-      "text": "7 May saw the **Space Shuttle Endeavour** launch on its maiden flight, STS-49, to rescue the stranded **Intelsat 603** satellite. After two failed attempts to attach a capture bar, three astronauts went outside together and grabbed it by hand, in the first and only **three-person spacewalk** in history. The satellite was fitted with a new motor and sent on to its intended orbit.",
-      "wiki": "STS-49",
-      "youtube": "STS-49 Endeavour three person spacewalk Intelsat",
-      "source": "https://en.wikipedia.org/wiki/STS-49",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1992-05-06-marlene-dietrich-dies",
       "date": "1992-05-06",
       "topic": "deaths",
@@ -14541,6 +11306,18 @@ window.ALL_DATA['1992-05'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
+    },
+    {
+      "id": "1992-05-07-endeavour-maiden-flight",
+      "date": "1992-05-07",
+      "topic": "science",
+      "text": "7 May saw the **Space Shuttle Endeavour** launch on its maiden flight, STS-49, to rescue the stranded **Intelsat 603** satellite. After two failed attempts to attach a capture bar, three astronauts went outside together and grabbed it by hand, in the first and only **three-person spacewalk** in history. The satellite was fitted with a new motor and sent on to its intended orbit.",
+      "wiki": "STS-49",
+      "youtube": "STS-49 Endeavour three person spacewalk Intelsat",
+      "source": "https://en.wikipedia.org/wiki/STS-49",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1992-05-09-liverpool-fa-cup",
@@ -14736,6 +11513,18 @@ window.ALL_DATA['1992-06'] = {
       "importance": 4
     },
     {
+      "id": "1992-06-04-waynes-world-box-office",
+      "date": "1992-06-04",
+      "topic": "film",
+      "text": "4 June saw *Wayne's World* hold on at the top of the UK box office for a second week, with £1,581,563. The headbanging comedy stayed No. 1 for most of June and into July, interrupted for a single week by *Basic Instinct*.",
+      "wiki": "Wayne's World (film)",
+      "youtube": "Wayne's World 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
       "id": "1992-06-07-abba-esque-number-one",
       "date": "1992-06-07",
       "topic": "music",
@@ -14803,18 +11592,6 @@ window.ALL_DATA['1992-06'] = {
       "wiki": "Margaret Thatcher",
       "youtube": "Baroness Thatcher introduced House of Lords 1992",
       "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
-      "edition": "Researched",
-      "confidence": "medium",
-      "importance": 2
-    },
-    {
-      "id": "1992-06-04-waynes-world-box-office",
-      "date": "1992-06-04",
-      "topic": "film",
-      "text": "4 June saw *Wayne's World* hold on at the top of the UK box office for a second week, with £1,581,563. The headbanging comedy stayed No. 1 for most of June and into July, interrupted for a single week by *Basic Instinct*.",
-      "wiki": "Wayne's World (film)",
-      "youtube": "Wayne's World 1992 trailer",
-      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
       "edition": "Researched",
       "confidence": "medium",
       "importance": 2
@@ -16165,18 +12942,6 @@ window.ALL_DATA['1993-01'] = {
       "importance": 4
     },
     {
-      "id": "1993-01-11-raw-debuts",
-      "date": "1993-01-11",
-      "topic": "wrestling",
-      "text": "11 January saw *Monday Night Raw* debut on the USA Network, replacing *Prime Time Wrestling* after eight years. The original Raw was only sixty minutes long, but it broke new ground in televised wrestling and became one of the WWF's two flagship shows for decades to come.",
-      "wiki": "WWE Raw",
-      "youtube": "WWF Monday Night Raw first episode 1993",
-      "source": "https://en.wikipedia.org/wiki/WWE_Raw",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
       "id": "1993-01-10-whitney-still-number-one",
       "date": "1993-01-10",
       "topic": "music",
@@ -16187,6 +12952,18 @@ window.ALL_DATA['1993-01'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
+    },
+    {
+      "id": "1993-01-11-raw-debuts",
+      "date": "1993-01-11",
+      "topic": "wrestling",
+      "text": "11 January saw *Monday Night Raw* debut on the USA Network, replacing *Prime Time Wrestling* after eight years. The original Raw was only sixty minutes long, but it broke new ground in televised wrestling and became one of the WWF's two flagship shows for decades to come.",
+      "wiki": "WWE Raw",
+      "youtube": "WWF Monday Night Raw first episode 1993",
+      "source": "https://en.wikipedia.org/wiki/WWE_Raw",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
     },
     {
       "id": "1993-01-20-clinton-inaugurated",
@@ -16672,18 +13449,6 @@ window.ALL_DATA['1993-03'] = {
       "importance": 3
     },
     {
-      "id": "1993-03-29-unforgiven-oscars",
-      "date": "1993-03-29",
-      "topic": "film",
-      "text": "29 March saw Clint Eastwood's *Unforgiven* win four **Academy Awards** including Best Picture. *Bram Stoker's Dracula* and *Howards End* took three each, and Disney's *Aladdin* two.",
-      "wiki": "65th Academy Awards",
-      "youtube": "Unforgiven Best Picture Oscar 1993",
-      "source": "https://en.wikipedia.org/wiki/65th_Academy_Awards",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1993-03-28-forever-young-box-office",
       "date": "1993-03-28",
       "topic": "film",
@@ -16694,6 +13459,18 @@ window.ALL_DATA['1993-03'] = {
       "edition": "Researched",
       "confidence": "medium",
       "importance": 2
+    },
+    {
+      "id": "1993-03-29-unforgiven-oscars",
+      "date": "1993-03-29",
+      "topic": "film",
+      "text": "29 March saw Clint Eastwood's *Unforgiven* win four **Academy Awards** including Best Picture. *Bram Stoker's Dracula* and *Howards End* took three each, and Disney's *Aladdin* two.",
+      "wiki": "65th Academy Awards",
+      "youtube": "Unforgiven Best Picture Oscar 1993",
+      "source": "https://en.wikipedia.org/wiki/65th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     }
   ],
   "charts": [
@@ -16865,6 +13642,18 @@ window.ALL_DATA['1993-04'] = {
       "importance": 5
     },
     {
+      "id": "1993-04-11-jungle-book-reissue",
+      "date": "1993-04-11",
+      "topic": "film",
+      "text": "11 April saw a reissue of Disney's 1967 *The Jungle Book* take **£1,137,727** to stay top of the UK box office. It held No. 1 for three weekends.",
+      "wiki": "The Jungle Book (1967 film)",
+      "youtube": "The Jungle Book 1993 re-release trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "medium",
+      "importance": 2
+    },
+    {
       "id": "1993-04-19-waco-siege-ends",
       "date": "1993-04-19",
       "topic": "politics",
@@ -16911,18 +13700,6 @@ window.ALL_DATA['1993-04'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1993-04-11-jungle-book-reissue",
-      "date": "1993-04-11",
-      "topic": "film",
-      "text": "11 April saw a reissue of Disney's 1967 *The Jungle Book* take **£1,137,727** to stay top of the UK box office. It held No. 1 for three weekends.",
-      "wiki": "The Jungle Book (1967 film)",
-      "youtube": "The Jungle Book 1993 re-release trailer",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
-      "edition": "Researched",
-      "confidence": "medium",
-      "importance": 2
     }
   ],
   "charts": [
@@ -17985,18 +14762,6 @@ window.ALL_DATA['1993-09'] = {
       "importance": 5
     },
     {
-      "id": "1993-09-26-the-fugitive",
-      "date": "1993-09-26",
-      "topic": "film",
-      "text": "26 September saw *The Fugitive* knock *The Firm* off the top of the UK box office. **Harrison Ford** plays a surgeon framed for his wife's murder and hunted by **Tommy Lee Jones**, who won an Oscar for the role. It held No. 1 into November.",
-      "wiki": "The Fugitive (1993 film)",
-      "youtube": "The Fugitive 1993 trailer",
-      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
-    },
-    {
       "id": "1993-09-25-john-moores-dies",
       "date": "1993-09-25",
       "topic": "deaths",
@@ -18007,6 +14772,18 @@ window.ALL_DATA['1993-09'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 2
+    },
+    {
+      "id": "1993-09-26-the-fugitive",
+      "date": "1993-09-26",
+      "topic": "film",
+      "text": "26 September saw *The Fugitive* knock *The Firm* off the top of the UK box office. **Harrison Ford** plays a surgeon framed for his wife's murder and hunted by **Tommy Lee Jones**, who won an Oscar for the role. It held No. 1 into November.",
+      "wiki": "The Fugitive (1993 film)",
+      "youtube": "The Fugitive 1993 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
     }
   ],
   "charts": [
@@ -18933,13 +15710,33 @@ window.ALL_DATA['1994-01'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (January)",
+      "section": "UK All-Formats Console Top 5 (15 January, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-01-15.htm",
       "entries": [
         {
           "pos": 1,
+          "title": "Disney's Aladdin",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
           "title": "Sensible Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Jurassic Park",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 4,
+          "title": "Street Fighter II",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Sonic Spinball",
           "by": "Mega Drive"
         }
       ]
@@ -19131,14 +15928,34 @@ window.ALL_DATA['1994-02'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (February)",
+      "section": "UK All-Formats Console Top 5 (19 February, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-02-19.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "SimCity 2000",
-          "by": "PC / Mac"
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Sensible Soccer",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 3,
+          "title": "Disney's Aladdin",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Sensible Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "The Legend of Zelda: Link's Awakening",
+          "by": "Game Boy"
         }
       ]
     },
@@ -19323,14 +16140,34 @@ window.ALL_DATA['1994-03'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (March)",
+      "section": "UK All-Formats Console Top 5 (19 March, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-03-19.htm",
       "entries": [
         {
           "pos": 1,
+          "title": "Sonic the Hedgehog 3",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
           "title": "NBA Jam",
-          "by": "Mega Drive / SNES / Game Gear"
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "NBA Jam",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 4,
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Sensible Soccer",
+          "by": "Super Nintendo"
         }
       ]
     },
@@ -19354,32 +16191,32 @@ window.ALL_DATA['1994-03'] = {
     {
       "section": "UK Cinema Box Office Top 5 (4–6 March 1994)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 4–6 March 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940304&full=true ; Wikipedia has Philadelphia at No. 1 for the week ending 10 Mar",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict: https://www.25thframe.co.uk/box-office/box-office.php?chart=19940304&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Mrs. Doubtfire",
-          "by": "£1,694,123, week 6"
+          "title": "Philadelphia",
+          "by": "£1,533,479 (full week), week 2"
         },
         {
           "pos": 2,
-          "title": "Schindler's List",
-          "by": "£1,632,113, week 3"
+          "title": "Mrs. Doubtfire",
+          "by": "week 6"
         },
         {
           "pos": 3,
-          "title": "Philadelphia",
-          "by": "£1,533,479, week 2"
+          "title": "Schindler's List",
+          "by": "week 3"
         },
         {
           "pos": 4,
           "title": "Shadowlands",
-          "by": "£1,500,410, new"
+          "by": "new"
         },
         {
           "pos": 5,
           "title": "Cool Runnings",
-          "by": "£1,030,740, week 2"
+          "by": "week 2"
         }
       ]
     }
@@ -19527,14 +16364,34 @@ window.ALL_DATA['1994-04'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (April)",
+      "section": "UK All-Formats Console Top 5 (16 April, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-04-16.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Doom",
-          "by": "PC"
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Sonic the Hedgehog 3",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "PGA European Tour",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "NBA Jam",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Kirby's Pinball Land",
+          "by": "Game Boy"
         }
       ]
     },
@@ -19558,32 +16415,32 @@ window.ALL_DATA['1994-04'] = {
     {
       "section": "UK Cinema Box Office Top 5 (1–3 April 1994)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 1–3 April 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940401&full=true ; Wikipedia has Beethoven's 2nd at No. 1 for the week ending 7 Apr",
+      "source": "25thframe.co.uk, taken from the page dated a week later, whose No. 1 and gross match Variety's for the week ending 7 April 1994 (via https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom ): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940408&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Schindler's List",
-          "by": "£1,371,165, week 7"
+          "title": "Beethoven's 2nd",
+          "by": "£1,915,722 (full week)"
         },
         {
           "pos": 2,
-          "title": "Beethoven's 2nd",
-          "by": "£1,215,722, week 2"
+          "title": "Schindler's List",
+          "by": "£995,925"
         },
         {
           "pos": 3,
           "title": "Sister Act 2: Back in the Habit",
-          "by": "£1,075,363, week 2"
+          "by": "£486,223"
         },
         {
           "pos": 4,
           "title": "Mrs. Doubtfire",
-          "by": "£665,495, week 10"
+          "by": "£403,330"
         },
         {
           "pos": 5,
-          "title": "Philadelphia",
-          "by": "£372,139, week 6"
+          "title": "Shadowlands",
+          "by": "£105,674"
         }
       ]
     }
@@ -19752,14 +16609,34 @@ window.ALL_DATA['1994-05'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (May)",
+      "section": "UK All-Formats Console Top 5 (21 May, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-05-21.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "World Cup Striker",
-          "by": "SNES"
+          "title": "Wario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic the Hedgehog 3",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "PGA European Tour",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "ClayFighter",
+          "by": "Super Nintendo"
         }
       ]
     },
@@ -19967,14 +16844,34 @@ window.ALL_DATA['1994-06'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (June)",
+      "section": "UK All-Formats Console Top 5 (18 June, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-06-18.htm",
       "entries": [
         {
           "pos": 1,
+          "title": "FIFA International Soccer",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 2,
+          "title": "Wario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Virtua Racing",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
           "title": "World Cup USA '94",
-          "by": "Mega Drive / SNES / Game Gear"
+          "by": "Mega Drive"
         }
       ]
     },
@@ -20046,7 +16943,7 @@ window.ALL_DATA['1994-06'] = {
     "reviewSource": "Mean Machines Sega",
     "headline": "Official, If Not Brilliant",
     "gameplay": "The official game of the tournament, viewed from above, with the real groups, teams and fixture schedule. Halves can run from **one minute to the full 45**, and the Mega Drive version was the first console game to offer a **16:9 widescreen** mode.",
-    "reception": "*GamePro* liked the SNES version's controls and range of options but not its graphics. *Mean Machines Sega* was harsher, criticising minuscule sprites and minimal atmosphere, though it still topped the HMV chart in June.",
+    "reception": "*GamePro* liked the SNES version's controls and range of options but not its graphics. *Mean Machines Sega* was harsher, criticising minuscule sprites and minimal atmosphere, though it was still in the UK top five in June.",
     "impact": "It was the last official World Cup game before **Electronic Arts** took over the licence in 1996.",
     "wiki": "World Cup USA '94",
     "youtube": "World Cup USA 94 Mega Drive gameplay",
@@ -20176,14 +17073,34 @@ window.ALL_DATA['1994-07'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (July)",
+      "section": "UK All-Formats Console Top 5 (16 July, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-07-16.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Star Wars: TIE Fighter",
-          "by": "PC"
+          "title": "FIFA International Soccer",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 2,
+          "title": "Wario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 3,
+          "title": "Pete Sampras Tennis",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Starwing",
+          "by": "Super Nintendo"
         }
       ]
     },
@@ -20392,14 +17309,34 @@ window.ALL_DATA['1994-08'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (August)",
+      "section": "UK All-Formats Console Top 5 (6 August, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-08-06.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Super Street Fighter II",
+          "title": "FIFA International Soccer",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 2,
+          "title": "Wario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA International Soccer",
           "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Fantastic Dizzy",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Super Metroid",
+          "by": "Super Nintendo"
         }
       ]
     },
@@ -20583,14 +17520,34 @@ window.ALL_DATA['1994-09'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (September)",
+      "section": "UK All-Formats Console Top 5 (10 September, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-09-10.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Mortal Kombat II",
-          "by": "SNES / Mega Drive / Master System / Game Gear / Game Boy"
+          "title": "Super Street Fighter II",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "The Jungle Book",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Tetris 2",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 4,
+          "title": "Wario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -20789,14 +17746,34 @@ window.ALL_DATA['1994-10'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (October)",
+      "section": "UK All-Formats Console Top 5 (15 October, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-10-15.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Doom II",
-          "by": "PC"
+          "title": "Urban Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Stunt Race FX",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 3,
+          "title": "Mortal Kombat II",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Mortal Kombat II",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 5,
+          "title": "Jungle Strike",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -20991,14 +17968,34 @@ window.ALL_DATA['1994-11'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (November)",
+      "section": "UK All-Formats Console Top 5 (12 November, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-11-12.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "FIFA Soccer 95",
+          "title": "Sonic & Knuckles",
           "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Urban Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Super Mario World",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 5,
+          "title": "Super Mario Land",
+          "by": "Game Boy"
         }
       ]
     },
@@ -21177,13 +18174,33 @@ window.ALL_DATA['1994-12'] = {
       ]
     },
     {
-      "section": "UK No. 1 Game, HMV All-Formats (December)",
+      "section": "UK All-Formats Console Top 5 (17 December, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-12-17.htm",
       "entries": [
         {
           "pos": 1,
+          "title": "Donkey Kong Country",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 2,
           "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "The Lion King",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Micro Machines 2",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Sonic & Knuckles",
           "by": "Mega Drive"
         }
       ]
@@ -21351,9 +18368,9 @@ window.ALL_DATA['1995-01'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (January, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (14 January, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/8/84/CVG_UK_158.pdf#page=115",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-01-14.htm",
       "entries": [
         {
           "pos": 1,
@@ -21363,21 +18380,21 @@ window.ALL_DATA['1995-01'] = {
         {
           "pos": 2,
           "title": "Donkey Kong Country",
-          "by": "SNES"
+          "by": "Super Nintendo"
         },
         {
           "pos": 3,
-          "title": "PGA Tour Golf 3",
+          "title": "Micro Machines 2",
           "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Secret of Mana",
-          "by": "SNES"
+          "title": "The Lion King",
+          "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Micro Machines 2",
+          "title": "Jimmy White's Whirlwind Snooker",
           "by": "Mega Drive"
         }
       ]
@@ -21385,32 +18402,32 @@ window.ALL_DATA['1995-01'] = {
     {
       "section": "UK Cinema Box Office Top 5 (6–8 January 1995)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 6–8 January 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950106&full=true ; Wikipedia has Timecop at No. 1 for the weekend ending 8 Jan",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict; Shallow Grave removed (it opened ninth): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950106&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Stargate",
-          "by": "£3,056,586, new"
+          "title": "Timecop",
+          "by": "£1,026,140, new"
         },
         {
           "pos": 2,
-          "title": "Timecop",
-          "by": "£1,549,564, new"
+          "title": "Stargate",
+          "by": "new"
         },
         {
           "pos": 3,
           "title": "The Specialist",
-          "by": "£1,505,182, week 2"
+          "by": "week 2"
         },
         {
           "pos": 4,
           "title": "Wes Craven's New Nightmare",
-          "by": "£1,077,151, new"
+          "by": "new"
         },
         {
           "pos": 5,
-          "title": "Shallow Grave",
-          "by": "£1,071,587, new"
+          "title": "D2: The Mighty Ducks",
+          "by": "week 3"
         }
       ]
     }
@@ -21583,9 +18600,9 @@ window.ALL_DATA['1995-02'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (February, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (18 February, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/7/79/CVG_UK_159.pdf#page=95",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-02-18.htm",
       "entries": [
         {
           "pos": 1,
@@ -21594,23 +18611,23 @@ window.ALL_DATA['1995-02'] = {
         },
         {
           "pos": 2,
-          "title": "Earthworm Jim",
-          "by": "Mega Drive / SNES"
+          "title": "Donkey Kong Country",
+          "by": "Super Nintendo"
         },
         {
           "pos": 3,
-          "title": "Donkey Kong Country",
-          "by": "SNES"
+          "title": "The Lion King",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Mortal Kombat II",
-          "by": "Amiga / SNES / Mega Drive / Game Boy / Game Gear"
+          "title": "Micro Machines 2",
+          "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Cannon Fodder 2",
-          "by": "Amiga"
+          "title": "Sonic & Knuckles",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -21778,14 +18795,14 @@ window.ALL_DATA['1995-03'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (March, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (18 March, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/5/53/CVG_UK_160.pdf#page=113",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-03-18.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Sensible World of Soccer",
-          "by": "Amiga"
+          "title": "International Superstar Soccer",
+          "by": "Super Nintendo"
         },
         {
           "pos": 2,
@@ -21794,50 +18811,50 @@ window.ALL_DATA['1995-03'] = {
         },
         {
           "pos": 3,
-          "title": "Donkey Kong Country",
-          "by": "SNES"
+          "title": "Micro Machines 2",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Cannon Fodder",
+          "title": "Eternal Champions",
           "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Earthworm Jim",
-          "by": "Mega Drive / SNES"
+          "title": "Starwing",
+          "by": "Super Nintendo"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (3–5 March 1995)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 3–5 March 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950303&full=true ; Wikipedia has Natural Born Killers at No. 1 for the weekend ending 5 Mar",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict; Disclosure removed (its figure belongs to the following week): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950303&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Disclosure",
-          "by": "£2,639,354, new"
+          "title": "Natural Born Killers",
+          "by": "£788,662, week 2"
         },
         {
           "pos": 2,
           "title": "Star Trek Generations",
-          "by": "£1,258,080, week 4"
+          "by": "week 4"
         },
         {
           "pos": 3,
-          "title": "Natural Born Killers",
-          "by": "£1,198,567, week 2"
+          "title": "Rudyard Kipling's The Jungle Book",
+          "by": "week 3"
         },
         {
           "pos": 4,
-          "title": "Rudyard Kipling's The Jungle Book",
-          "by": "£1,052,838, week 3"
+          "title": "The River Wild",
+          "by": "week 2"
         },
         {
           "pos": 5,
-          "title": "The River Wild",
-          "by": "£903,780, week 2"
+          "title": "Prêt-à-Porter",
+          "by": "new"
         }
       ]
     }
@@ -21959,34 +18976,34 @@ window.ALL_DATA['1995-04'] = {
       ]
     },
     {
-      "section": "UK Cartridge Top 5 (April, Gallup / ELSPA via CVG)",
+      "section": "UK All-Formats Console Top 5 (15 April, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/5/5b/CVG_UK_161.pdf#page=113",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-04-15.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "FIFA Soccer 95",
+          "title": "Winter Olympics",
           "by": "Mega Drive"
         },
         {
           "pos": 2,
-          "title": "The Lion King",
-          "by": "Mega Drive / Game Gear / Master System / SNES"
+          "title": "Road Rash",
+          "by": "Game Gear"
         },
         {
           "pos": 3,
-          "title": "Cannon Fodder",
-          "by": "Mega Drive / SNES"
+          "title": "Road Rash",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Donkey Kong Country",
-          "by": "SNES"
+          "title": "PGA European Tour",
+          "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Micro Machines 2",
-          "by": "Mega Drive"
+          "title": "International Superstar Soccer",
+          "by": "Super Nintendo"
         }
       ]
     },
@@ -22175,66 +19192,66 @@ window.ALL_DATA['1995-05'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (May, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (20 May, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://archive.org/details/computer_and_video_games-162-may-1995-uk-preliminary-version",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-05-20.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Discworld",
-          "by": "PC CD-ROM"
+          "title": "Brian Lara Cricket",
+          "by": "Mega Drive"
         },
         {
           "pos": 2,
-          "title": "Dark Forces",
-          "by": "PC CD-ROM"
+          "title": "Winter Olympics",
+          "by": "Mega Drive"
         },
         {
           "pos": 3,
           "title": "International Superstar Soccer",
-          "by": "SNES"
+          "by": "Super Nintendo"
         },
         {
           "pos": 4,
-          "title": "NBA Jam Tournament Edition",
-          "by": "SNES / Mega Drive"
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Sensible World of Soccer",
-          "by": "Amiga"
+          "title": "Ballz",
+          "by": "Mega Drive"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (5–7 May 1995)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 5–7 May 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950505&full=true ; Wikipedia has Legends of the Fall at No. 1 for the weekend ending 7 May",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict: https://www.25thframe.co.uk/box-office/box-office.php?chart=19950505&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Muriel's Wedding",
-          "by": "£804,534, week 4"
+          "title": "Legends of the Fall",
+          "by": "£437,527, week 2"
         },
         {
           "pos": 2,
-          "title": "Outbreak",
-          "by": "£760,185, week 2"
+          "title": "Muriel's Wedding",
+          "by": "week 4"
         },
         {
           "pos": 3,
-          "title": "Legends of the Fall",
-          "by": "£550,454, week 2"
+          "title": "Outbreak",
+          "by": "week 2"
         },
         {
           "pos": 4,
           "title": "Milk Money",
-          "by": "£503,824, new"
+          "by": "new"
         },
         {
           "pos": 5,
           "title": "Dumb and Dumber",
-          "by": "£485,084, week 5"
+          "by": "week 5"
         }
       ]
     }
@@ -22381,66 +19398,66 @@ window.ALL_DATA['1995-06'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (June, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (17 June, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/7/7c/CVG_UK_163.pdf#page=113",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-06-17.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Super Karts",
-          "by": "PC CD-ROM"
+          "title": "Theme Park",
+          "by": "Mega Drive"
         },
         {
           "pos": 2,
-          "title": "Discworld",
-          "by": "PC CD-ROM"
+          "title": "Brian Lara Cricket",
+          "by": "Mega Drive"
         },
         {
           "pos": 3,
-          "title": "BioForge",
-          "by": "PC CD-ROM"
+          "title": "Rugby World Cup 95",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Star Wars: Dark Forces",
-          "by": "PC CD-ROM"
+          "title": "Road Rash 3",
+          "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Sensible World of Soccer",
-          "by": "Amiga"
+          "title": "International Superstar Soccer",
+          "by": "Super Nintendo"
         }
       ]
     },
     {
       "section": "UK Cinema Box Office Top 5 (2–4 June 1995)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 2–4 June 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950602&full=true ; Wikipedia has Richie Rich at No. 1 for the weekend ending 4 Jun",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict: https://www.25thframe.co.uk/box-office/box-office.php?chart=19950602&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Rob Roy",
-          "by": "£898,208, week 3"
+          "title": "Richie Rich",
+          "by": "£560,945, week 2"
         },
         {
           "pos": 2,
-          "title": "Jack & Sarah",
-          "by": "£711,393, new"
+          "title": "Rob Roy",
+          "by": "week 3"
         },
         {
           "pos": 3,
-          "title": "Tales from the Crypt: Demon Knight",
-          "by": "£626,913, new"
+          "title": "Jack & Sarah",
+          "by": "new"
         },
         {
           "pos": 4,
-          "title": "Richie Rich",
-          "by": "£540,729, week 2"
+          "title": "Tales from the Crypt: Demon Knight",
+          "by": "new"
         },
         {
           "pos": 5,
           "title": "Street Fighter",
-          "by": "£359,043, week 3"
+          "by": "week 3"
         }
       ]
     }
@@ -22455,9 +19472,9 @@ window.ALL_DATA['1995-06'] = {
     ],
     "genre": "Adventure",
     "headline": "Make It So, Mouse in Hand",
-    "gameplay": "Command **Captain Picard** and the Enterprise-D in search of the Garidians' legendary Fifth Scroll, mixing **point-and-click away missions** with free space exploration, diplomacy and ship-to-ship combat. Two endings depend on the player's choices.",
+    "gameplay": "Command **Captain Picard** and the Enterprise-D in search of the Garidians' legendary Fifth Scroll, mixing **point-and-click away missions** with free space exploration, diplomacy and ship-to-ship combat. Two endings depend on the player's choices. It came out in North America on **30 June** and in the UK on **7 July**.",
     "reception": "Originally planned for 1993, it slipped by two years. The show's cast **reprised their roles** to voice their characters.",
-    "impact": "It went straight to No. 1 in CVG's HMV all-formats chart in the September 1995 issue and finished 1995 as the UK's fifth best-selling CD-ROM game.",
+    "impact": "It was Spectrum HoloByte's second *Star Trek* game, after 1994's *Future's Past*.",
     "wiki": "Star Trek: The Next Generation – A Final Unity",
     "youtube": "Star Trek A Final Unity gameplay",
     "source": "https://en.wikipedia.org/wiki/Star_Trek:_The_Next_Generation_%E2%80%93_A_Final_Unity"
@@ -22574,34 +19591,34 @@ window.ALL_DATA['1995-07'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (July, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (15 July, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/9/90/CVG_UK_164.pdf#page=113",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-07-15.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Full Throttle",
-          "by": "PC"
-        },
-        {
-          "pos": 2,
-          "title": "Flight of the Amazon Queen",
-          "by": "PC CD-ROM"
-        },
-        {
-          "pos": 3,
           "title": "Brian Lara Cricket",
           "by": "Mega Drive"
         },
         {
+          "pos": 2,
+          "title": "Theme Park",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
           "pos": 4,
-          "title": "Star Wars: Dark Forces",
-          "by": "PC CD-ROM"
+          "title": "Super International Cricket",
+          "by": "Super Nintendo"
         },
         {
           "pos": 5,
-          "title": "Discworld",
-          "by": "PC CD-ROM"
+          "title": "PGA Tour Golf 3",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -22754,34 +19771,34 @@ window.ALL_DATA['1995-08'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (August, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (19 August, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/6/69/CVG_UK_165.pdf#page=97",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-08-19.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Virtual Pool",
-          "by": "PC CD-ROM"
+          "title": "Brian Lara Cricket",
+          "by": "Mega Drive"
         },
         {
           "pos": 2,
           "title": "Theme Park",
-          "by": "Amiga / Jaguar / 3DO / PC / Mega Drive"
+          "by": "Mega Drive"
         },
         {
           "pos": 3,
-          "title": "Full Throttle",
-          "by": "PC CD-ROM"
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Super International Cricket",
-          "by": "SNES"
+          "title": "PGA Tour Golf 3",
+          "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Rugby World Cup",
-          "by": "Mega Drive"
+          "title": "The Legend of Zelda: Link's Awakening",
+          "by": "Game Boy"
         }
       ]
     },
@@ -22946,34 +19963,34 @@ window.ALL_DATA['1995-09'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (September, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (16 September, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/0/0f/CVG_UK_166.pdf#page=97",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-09-16.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Star Trek: The Next Generation – A Final Unity",
-          "by": "PC CD-ROM"
+          "title": "Brian Lara Cricket",
+          "by": "Mega Drive"
         },
         {
           "pos": 2,
-          "title": "Wing Commander III",
-          "by": "3DO"
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
         },
         {
           "pos": 3,
-          "title": "Fever Pitch",
-          "by": "SNES / Mega Drive"
+          "title": "Theme Park",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Street Racer",
+          "title": "Primal Rage",
           "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "FX Fighter",
-          "by": "PC CD-ROM"
+          "title": "PGA Tour Golf 3",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -23151,34 +20168,34 @@ window.ALL_DATA['1995-10'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (October, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (14 October, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/a/ab/CVG_UK_167.pdf#page=113",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-10-14.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Player Manager 2",
-          "by": "PC CD-ROM"
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
         },
         {
           "pos": 2,
-          "title": "Sensible Golf",
-          "by": "Amiga"
+          "title": "PGA Tour Golf 3",
+          "by": "Mega Drive"
         },
         {
           "pos": 3,
-          "title": "Star Trek: The Next Generation – A Final Unity",
-          "by": "PC CD-ROM"
+          "title": "Brian Lara Cricket",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Across the Rhine",
-          "by": "PC CD-ROM"
+          "title": "Theme Park",
+          "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Terminal Velocity",
-          "by": "PC / PC CD-ROM"
+          "title": "Cannon Fodder",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -23368,34 +20385,34 @@ window.ALL_DATA['1995-11'] = {
       ]
     },
     {
-      "section": "UK All-Formats Top 5 (November, CVG / HMV)",
+      "section": "UK All-Formats Console Top 5 (18 November, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://retrocdn.net/images/e/e8/CVG_UK_168.pdf#page=97",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-11-18.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "The 7th Guest",
-          "by": "PC CD-ROM"
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
         },
         {
           "pos": 2,
-          "title": "Bug!",
-          "by": "Saturn"
+          "title": "Killer Instinct",
+          "by": "Super Nintendo"
         },
         {
           "pos": 3,
-          "title": "Player Manager 2",
-          "by": "PC CD-ROM"
+          "title": "Micro Machines 96",
+          "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Star Wars: Dark Forces",
-          "by": "PC CD-ROM"
+          "title": "International Superstar Soccer Deluxe",
+          "by": "Super Nintendo"
         },
         {
           "pos": 5,
-          "title": "Street Fighter: The Movie",
-          "by": "Saturn"
+          "title": "Mortal Kombat 3",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -23586,116 +20603,34 @@ window.ALL_DATA['1995-12'] = {
       ]
     },
     {
-      "section": "UK Best-Sellers of 1995 (CD-ROM)",
+      "section": "UK All-Formats Console Top 5 (16 December, ELSPA / Gallup via Digitiser)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1995_in_video_games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-12-16.htm",
       "entries": [
         {
           "pos": 1,
           "title": "FIFA Soccer 96",
-          "by": "CD-ROM"
+          "by": "Mega Drive"
         },
         {
           "pos": 2,
-          "title": "Destruction Derby",
-          "by": "CD-ROM"
-        },
-        {
-          "pos": 3,
-          "title": "Command & Conquer",
-          "by": "CD-ROM"
-        },
-        {
-          "pos": 4,
-          "title": "Discworld",
-          "by": "CD-ROM"
-        },
-        {
-          "pos": 5,
-          "title": "Star Trek: The Next Generation – A Final Unity",
-          "by": "CD-ROM"
-        },
-        {
-          "pos": 6,
-          "title": "Star Wars: Dark Forces",
-          "by": "CD-ROM"
-        },
-        {
-          "pos": 7,
-          "title": "Wipeout",
-          "by": "CD-ROM"
-        },
-        {
-          "pos": 8,
-          "title": "Tekken",
-          "by": "CD-ROM"
-        },
-        {
-          "pos": 9,
-          "title": "Star Wars: Rebel Assault",
-          "by": "CD-ROM"
-        },
-        {
-          "pos": 10,
-          "title": "Theme Park",
-          "by": "CD-ROM"
-        }
-      ]
-    },
-    {
-      "section": "UK Best-Sellers of 1995 (Cartridge)",
-      "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1995_in_video_games",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "FIFA Soccer 96",
-          "by": "Cartridge"
-        },
-        {
-          "pos": 2,
-          "title": "FIFA Soccer 95",
-          "by": "Cartridge"
-        },
-        {
-          "pos": 3,
-          "title": "The Lion King",
-          "by": "Cartridge"
-        },
-        {
-          "pos": 4,
-          "title": "Theme Park",
-          "by": "Cartridge"
-        },
-        {
-          "pos": 5,
-          "title": "Mortal Kombat 3",
-          "by": "Cartridge"
-        },
-        {
-          "pos": 6,
-          "title": "Killer Instinct",
-          "by": "Cartridge"
-        },
-        {
-          "pos": 7,
-          "title": "Mickey Mania",
-          "by": "Cartridge"
-        },
-        {
-          "pos": 8,
-          "title": "Brian Lara Cricket",
-          "by": "Cartridge"
-        },
-        {
-          "pos": 9,
-          "title": "Micro Machines Turbo Tournament '96",
-          "by": "Cartridge"
-        },
-        {
-          "pos": 10,
           "title": "Premier Manager",
-          "by": "Cartridge"
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA Soccer 96",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 4,
+          "title": "Micro Machines 96",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Killer Instinct",
+          "by": "Super Nintendo"
         }
       ]
     },
@@ -24408,10 +21343,9 @@ window.ALL_DATA['1996-03'] = {
       "Windows"
     ],
     "genre": "Turn-based strategy",
-    "reviewSource": "PC Data (sales chart)",
     "headline": "From Mud Huts to Alpha Centauri",
     "gameplay": "Players guide a civilisation from a **primitive tribe** to dominance, either by **conquering every rival** or by building the technology to reach space. It came out in North America in **March**.",
-    "reception": "It was a **commercial hit**, reaching No. 2 on PC Data's US computer game chart for April 1996 and staying in the top 10 for most of the year. It has since appeared on many \"best games of all time\" lists.",
+    "reception": "It was a **commercial hit** and won a string of awards. It has since appeared on many \"best games of all time\" lists.",
     "impact": "It sold around **three million** copies by 2001 and was followed by *Civilization III*.",
     "wiki": "Civilization II",
     "youtube": "Civilization II 1996 gameplay",
@@ -25072,7 +22006,7 @@ window.ALL_DATA['1996-06'] = {
     {
       "section": "UK Cinema Box Office Top 5 (7–9 June 1996)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 7–9 June 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960607&full=true ; Wikipedia has Up Close & Personal at No. 1 for the weekend ending 9 Jun",
+      "source": "25thframe.co.uk, weekend of 7–9 June 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19960607&full=true ; Screen International's own chart had Up Close & Personal at No. 1, a film missing from this top 5",
       "entries": [
         {
           "pos": 1,
@@ -25340,21 +22274,20 @@ window.ALL_DATA['1996-07'] = {
     }
   ],
   "gaming": {
-    "title": "Nights into Dreams",
-    "developer": "Sonic Team",
-    "publisher": "Sega",
+    "title": "Grand Prix 2",
+    "developer": "Geoff Crammond / MicroProse",
+    "publisher": "MicroProse",
     "platforms": [
-      "Sega Saturn"
+      "MS-DOS"
     ],
-    "genre": "Action",
-    "reviewSource": "Computer and Video Games",
-    "headline": "Flying Through Nightopia",
-    "gameplay": "Teenagers Elliot and Claris enter the dream world of **Nightopia**, where the exiled Nightmaren **NiGHTS** flies through their dreams against the clock to stop the evil **Wizeman**. It came out in Japan on **5 July**.",
-    "reception": "*Computer and Video Games* called it \"one of the most sensational video games EVER made\", and Tom Guise called it the perfect evolution of a Sonic game. It topped the Japanese all-format chart.",
-    "impact": "It was the best-selling Saturn game in Japan in 1996 and one of the Saturn's top sellers in the UK; Europe got it on 5 September.",
-    "wiki": "Nights into Dreams",
-    "youtube": "NiGHTS into Dreams Saturn gameplay",
-    "source": "https://en.wikipedia.org/wiki/Nights_into_Dreams"
+    "genre": "Racing simulation",
+    "headline": "The 1994 Season, One Pit Stop at a Time",
+    "gameplay": "Drive the whole **1994 Formula One** season, with all 16 circuits and the real teams, cars and drivers under an official licence. **Texture-mapped** 3D and a proper physics engine made it a serious simulation. It came out in **July**.",
+    "reception": "Critics called it stunning and the best of the Formula One simulations. GameSpot liked that adjustable settings let it be a serious simulation or something closer to an arcade racer.",
+    "impact": "It had sold **500,000** copies by September 1996 and 1.5 million by late 2000, with Europe driving much of the demand.",
+    "wiki": "Grand Prix 2",
+    "youtube": "Grand Prix 2 1996 MicroProse gameplay",
+    "source": "https://en.wikipedia.org/wiki/Grand_Prix_2"
   }
 };
 window.ALL_DATA['1996-08'] = {
@@ -25802,6 +22735,450 @@ window.ALL_DATA['1996-09'] = {
     }
   ],
   "gaming": {
+    "title": "Nights into Dreams",
+    "developer": "Sonic Team",
+    "publisher": "Sega",
+    "platforms": [
+      "Sega Saturn"
+    ],
+    "genre": "Action",
+    "reviewSource": "Computer and Video Games",
+    "headline": "Flying Through Nightopia",
+    "gameplay": "Teenagers Elliot and Claris enter the dream world of **Nightopia**, where the exiled Nightmaren **NiGHTS** flies through their dreams against the clock to stop the evil **Wizeman**. It reached Europe on **5 September**, two months after Japan.",
+    "reception": "*Computer and Video Games* called it \"one of the most sensational video games EVER made\", and Tom Guise called it the perfect evolution of a Sonic game. It topped the Japanese all-format chart.",
+    "impact": "It was the best-selling Saturn game in Japan in 1996 and one of the Saturn's top sellers in the UK.",
+    "wiki": "Nights into Dreams",
+    "youtube": "NiGHTS into Dreams Saturn gameplay",
+    "source": "https://en.wikipedia.org/wiki/Nights_into_Dreams"
+  }
+};
+window.ALL_DATA['1996-10'] = {
+  "month": "1996-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-10-03-milky-way-black-hole",
+      "date": "1996-10-03",
+      "topic": "science",
+      "text": "3 October saw astrophysicists publish decisive orbital measurements demonstrating the presence of a supermassive **black hole** at the centre of our galaxy, **Sagittarius A***. By tracking the astonishing velocities of nearby stars orbiting the Milky Way's core, researchers proved that millions of solar masses were concentrated in an extraordinarily compact cosmic region. The landmark discovery provided conclusive proof for long-debated gravitational theories, eventually yielding the 2020 Nobel Prize in Physics.",
+      "wiki": "Sagittarius A*",
+      "youtube": "Sagittarius A black hole discovery documentary",
+      "source": "https://en.wikipedia.org/wiki/Sagittarius_A*",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-10-09-two-fat-ladies-debut",
+      "date": "1996-10-09",
+      "topic": "film",
+      "text": "9 October saw culinary duo Clarissa Dickson Wright and Jennifer Paterson roar onto **BBC Two** with the debut of *Two Fat Ladies*. Riding a 1930s-style Triumph Thunderbird motorcycle with a Watsonian sidecar, the eccentric cooks traversed the British countryside preparing lavish meals packed with lard, double cream, and unrepentant quantities of **butter**. The show was an immediate smash hit, offering an anarchic rebuke to contemporary healthy eating advice with hearty laughter and liberal splashes of alcohol.",
+      "wiki": "Two Fat Ladies",
+      "youtube": "Two Fat Ladies BBC 1996 first episode",
+      "source": "https://en.wikipedia.org/wiki/Two_Fat_Ladies",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-10-16-cullen-report-dunblane",
+      "date": "1996-10-16",
+      "topic": "politics",
+      "text": "16 October saw the official publication of the **Cullen Report** into the tragic Dunblane primary school massacre. Led by Lord Cullen, the public inquiry severely criticized police licensing procedures and set out recommendations that led directly to a near-total ban on civilian **handgun ownership** across Great Britain. Backed by the public *Snowdrop Campaign*, the findings prompted Prime Minister John Major's government to draft stringent firearms legislation that permanently reshaped British gun control.",
+      "wiki": "Dunblane massacre",
+      "youtube": "Cullen Report Dunblane Commons statement 1996",
+      "source": "https://en.wikipedia.org/wiki/Dunblane_massacre#Cullen_Report",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1996-10-20-buried-alive",
+      "date": "1996-10-20",
+      "topic": "wrestling",
+      "text": "20 October saw the WWF host its first ever Buried Alive match at *In Your House 11* in Indianapolis. **The Undertaker** successfully defeated bitter rival **Mankind** by chokeslamming him into an open grave and burying him in dirt, only to be ambushed by The Executioner, Goldust, Crush and Triple H. The villains proceeded to bury The Undertaker beneath a towering mound of earth, only for a dramatic flash of lightning to strike the grave as the show closed, revealing the Deadman's gloved hand clawing its way back to the surface.",
+      "wiki": "In Your House 11: Buried Alive",
+      "youtube": "Undertaker vs Mankind Buried Alive 1996",
+      "source": "https://en.wikipedia.org/wiki/In_Your_House_11:_Buried_Alive",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-10-20-newcastle-five-man-utd-zero",
+      "date": "1996-10-20",
+      "topic": "sport",
+      "text": "20 October saw Kevin Keegan's **Newcastle United** demolish reigning champions **Manchester United 5–0** in an electrifying Premier League clash at St James' Park. Goals from Darren Peacock, David Ginola, Les Ferdinand and Alan Shearer had already left Alex Ferguson's side shellshocked before Belgian defender Philippe Albert capped the rout with an outrageous 25-yard chip over Peter Schmeichel. Commentator Andy Gray memorably remarked that if the performance was the cake, Albert's chip was the icing.",
+      "wiki": "Newcastle United F.C. 5–0 Manchester United F.C.",
+      "youtube": "Newcastle 5 Manchester United 0 1996 Philippe Albert chip",
+      "source": "https://www.premierleague.com/match/1779",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1996-10-22-matthew-harding-death",
+      "date": "1996-10-22",
+      "topic": "deaths",
+      "text": "22 October saw the tragic death of **Chelsea FC** vice-chairman and millionaire businessman **Matthew Harding** at the age of 42 in a helicopter crash in Cheshire. Harding, a passionate supporter who had invested heavily in modernising Stamford Bridge and transforming the club's fortunes on the pitch, was returning home from a League Cup tie against Bolton Wanderers. Tributes flooded in from across English football, with Chelsea subsequently naming the new North Stand in his honour.",
+      "wiki": "Matthew Harding",
+      "youtube": "Matthew Harding Chelsea tribute 1996",
+      "source": "https://en.wikipedia.org/wiki/Matthew_Harding",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1996-10-25-tomb-raider-release",
+      "date": "1996-10-25",
+      "topic": "games",
+      "text": "25 October saw British developer Core Design unleash *Tomb Raider* across European store shelves, making its exclusive debut on the **Sega Saturn**. Starring aristocratic adventurer **Lara Croft**, the game dazzled gamers with fluid acrobatics, complex ancient puzzles, and sweeping three-dimensional environments that redefined action-adventure gaming. The title became an immediate sensation and propelled its digital heroine into a bona fide global cultural icon.",
+      "wiki": "Tomb Raider (1996 video game)",
+      "youtube": "Tomb Raider Sega Saturn 1996 original release",
+      "source": "https://en.wikipedia.org/wiki/Tomb_Raider_(1996_video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1996-10-26-spice-girls-say-youll-be-there",
+      "date": "1996-10-26",
+      "topic": "music",
+      "text": "26 October saw pop phenomenon the **Spice Girls** secure their second consecutive number one on the UK singles chart with *Say You'll Be There*. Following the enormous summer breakthrough of *Wannabe*, the sleek harmonica-laced pop track proved that **Girl Power** was far more than a one-hit novelty. The accompanying music video, which saw the group dressed as ninja-styled secret agents in the Mojave Desert, received relentless rotation across music television channels.",
+      "wiki": "Say You'll Be There",
+      "youtube": "Spice Girls Say Youll Be There official video 1996",
+      "source": "https://www.officialcharts.com/songs/spice-girls-say-youll-be-there/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19961020/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Say You'll Be There",
+          "by": "Spice Girls"
+        },
+        {
+          "pos": 2,
+          "title": "Words",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 3,
+          "title": "Insomnia",
+          "by": "Faithless"
+        },
+        {
+          "pos": 4,
+          "title": "Flying",
+          "by": "Cast"
+        },
+        {
+          "pos": 5,
+          "title": "It's All Coming Back to Me Now",
+          "by": "Celine Dion"
+        }
+      ]
+    },
+    {
+      "section": "UK CD Top 5, All Formats (19 October, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-10-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tekken 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Formula 1",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Championship Manager 2",
+          "by": "PC"
+        },
+        {
+          "pos": 4,
+          "title": "Final Doom",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Network Rally Championship",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (19 October, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-10-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Road Rash II",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Mario & Yoshi",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 3,
+          "title": "Desert Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Toy Story",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 October 1996)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 October 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19961004&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Nutty Professor",
+          "by": "£2,278,236, new"
+        },
+        {
+          "pos": 2,
+          "title": "Courage Under Fire",
+          "by": "£718,347, new"
+        },
+        {
+          "pos": 3,
+          "title": "Last Man Standing",
+          "by": "£462,056, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "A Time to Kill",
+          "by": "£420,349, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Emma",
+          "by": "£310,795, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Tomb Raider",
+    "developer": "Core Design",
+    "publisher": "Eidos Interactive",
+    "platforms": [
+      "Sega Saturn",
+      "Sony PlayStation",
+      "MS-DOS PC"
+    ],
+    "genre": "3D Action-Adventure",
+    "director": "Toby Gard",
+    "headline": "Peruvian Tombs, T-Rex Encounters, and the Rise of Lara Croft",
+    "gameplay": "Created by a small team in Derby led by artist Toby Gard, *Tomb Raider* debuted British aristocrat and archaeologist-adventurer **Lara Croft**. Guided through perilous lost tombs in Peru, Greece, Egypt, and Atlantis, players solved intricate mechanical block puzzles, executed running long jumps and swan dives, and unholstered dual pistols to battle wolves, bats, and a terrifying, sudden encounter with a roaring 3D **Tyrannosaurus Rex**.",
+    "reception": "Released across Europe in late October 1996 (first on Sega Saturn before its celebrated PlayStation launch in November), *Tomb Raider* was a critical sensation. Lara Croft became an instant mainstream celebrity, appearing on the cover of style magazine *The Face*.",
+    "impact": "Selling over seven million copies, *Tomb Raider* established the PlayStation as a hip cultural staple of 1990s Cool Britannia and demonstrated the immense commercial power of female protagonists in video games. It redefined 3D environmental platforming and launched one of gaming's most enduring multimedia franchises.",
+    "wiki": "Tomb Raider (1996 video game)",
+    "youtube": "Tomb Raider 1 original 1996 trailer",
+    "source": "https://en.wikipedia.org/wiki/Tomb_Raider_(1996_video_game)"
+  }
+};
+window.ALL_DATA['1996-11'] = {
+  "month": "1996-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1996-11-07-mgs",
+      "date": "1996-11-07",
+      "topic": "science",
+      "text": "7 November saw the launch of the **Mars Global Surveyor** from Cape Canaveral in Florida. The probe was sent to map the planet's surface features and work out what its rocks and soil are made of. It was due to circle Mars roughly every two hours at about 235 miles up, helping scientists pick landing sites for future rover missions, and it kept working for almost ten years before contact was lost.",
+      "wiki": "Mars Global Surveyor",
+      "youtube": "Mars Global Surveyor launch 1996",
+      "source": "Supplied page: C&VG, November 1996",
+      "status": "from_magazine"
+    },
+    {
+      "id": "1996-11-12-buzzcocks",
+      "date": "1996-11-12",
+      "topic": "film",
+      "text": "12 November saw the debut of the music-themed comedy panel show *Never Mind The Buzzcocks* on the BBC. Hosted by **Mark Lamarr**, with team captains **Phil Jupitus** and **Sean Hughes**, it quickly became must-watch television thanks to its sarcastic humour and habit of taunting its guests.",
+      "wiki": "Never Mind the Buzzcocks",
+      "youtube": "Never Mind the Buzzcocks 1996 first episode",
+      "source": "Supplied page: C&VG, November 1996",
+      "status": "from_magazine"
+    },
+    {
+      "id": "1996-11-18-first-contact",
+      "date": "1996-11-18",
+      "topic": "film",
+      "text": "18 November saw the worldwide premiere of the film *Star Trek: First Contact*. A Borg escape pod heads for Earth after the Borg cube is destroyed by a fleet led by **Picard**, and the new **USS Enterprise** follows it through a time distortion into the 21st century. To stop Earth being assimilated, the crew must help **Zefram Cochrane** build the first faster-than-light spacecraft.",
+      "wiki": "Star Trek: First Contact",
+      "youtube": "Star Trek First Contact trailer 1996",
+      "source": "Supplied page: C&VG, November 1996",
+      "status": "from_magazine"
+    },
+    {
+      "id": "1996-11-26-bentine",
+      "date": "1996-11-26",
+      "topic": "deaths",
+      "text": "26 November saw the death of comedian, actor and writer **Michael Bentine** from prostate cancer, aged 74. He was best remembered as a founding member of *The Goons*, the radio comedy show that ran from 1951 to 1960.",
+      "wiki": "Michael Bentine",
+      "youtube": "Michael Bentine The Goons",
+      "source": "Supplied page: C&VG, November 1996",
+      "status": "from_magazine"
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19961117/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Breathe",
+          "by": "The Prodigy"
+        },
+        {
+          "pos": 2,
+          "title": "What's Love Got to Do with It",
+          "by": "Warren G featuring Adina Howard"
+        },
+        {
+          "pos": 3,
+          "title": "What Becomes of the Brokenhearted",
+          "by": "Robson & Jerome"
+        },
+        {
+          "pos": 4,
+          "title": "Un-Break My Heart",
+          "by": "Toni Braxton"
+        },
+        {
+          "pos": 5,
+          "title": "Hillbilly Rock Hillbilly Roll",
+          "by": "The Woolpackers"
+        }
+      ]
+    },
+    {
+      "section": "UK CD Top 5, All Formats (23 November, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-11-23.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Soviet Strike",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Crash Bandicoot",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Formula 1",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Flight Simulator 6.0",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Tekken 2",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (23 November, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-11-23.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Premier Manager 97",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Toy Story",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic 3D",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Mario & Yoshi",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "Worms",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 November 1996)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 November 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19961101&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Dragonheart",
+          "by": "£722,106, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Brassed Off",
+          "by": "£708,790, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Nutty Professor",
+          "by": "£309,645, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Jack",
+          "by": "£293,223, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Fan",
+          "by": "£229,727, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
     "title": "Crash Bandicoot",
     "developer": "Naughty Dog",
     "publisher": "Sony Computer Entertainment",
@@ -25811,9 +23188,9 @@ window.ALL_DATA['1996-09'] = {
     "genre": "Platform",
     "reviewSource": "GameFan",
     "headline": "Sony Gets a Mascot",
-    "gameplay": "Genetically enhanced bandicoot **Crash** sets out to foil **Doctor Neo Cortex**'s plans for world domination and rescue Tawna. The camera mostly trails **behind** Crash, with some side-scrolling stages. It reached North America on **9 September**.",
+    "gameplay": "Genetically enhanced bandicoot **Crash** sets out to foil **Doctor Neo Cortex**'s plans for world domination and rescue Tawna. The camera mostly trails **behind** Crash, with some side-scrolling stages. It reached Europe on **8 November**, two months after North America.",
     "reception": "*GameFan* gave it a perfect score and *Electronic Gaming Monthly* made it Game of the Month, though GameSpot called the gameplay \"flat as roadkill\". The **shifting perspectives** were widely liked.",
-    "impact": "It launched the *Crash Bandicoot* series; Europe got it on 8 November.",
+    "impact": "It sold over **one million** copies worldwide by the end of 1996 and launched the *Crash Bandicoot* series.",
     "wiki": "Crash Bandicoot (video game)",
     "youtube": "Crash Bandicoot 1996 gameplay",
     "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)"
@@ -26041,16 +23418,15 @@ window.ALL_DATA['1996-12'] = {
   "gaming": {
     "title": "Command & Conquer: Red Alert",
     "developer": "Westwood Studios",
-    "publisher": "Westwood Studios",
+    "publisher": "Virgin Interactive",
     "platforms": [
       "MS-DOS",
       "Windows"
     ],
     "genre": "Real-time strategy",
-    "reviewSource": "PC Data (sales chart)",
     "headline": "Cold War Goes Hot",
     "gameplay": "A prequel to *Command & Conquer* set in an **alternate history** where the **Allies** battle an aggressive **Soviet Union** for Europe. It reached Europe on **4 December**.",
-    "reception": "It debuted at **No. 2** on PC Data's US chart for November 1996 and was the year's seventh-best-selling computer game in the US. It is widely considered one of the greatest games ever made.",
+    "reception": "It sold **1.5 million** copies worldwide in its first month. *PC Gamer* later called it \"a perfectly balanced and action-packed epic\", and Frank Klepacki's soundtrack was voted the best of 1996.",
     "impact": "EA made it **freeware** in 2008; a PlayStation version followed in 1997.",
     "wiki": "Command & Conquer: Red Alert",
     "youtube": "Command and Conquer Red Alert 1996 gameplay",
@@ -26238,32 +23614,32 @@ window.ALL_DATA['1997-01'] = {
     {
       "section": "UK Cinema Box Office Top 5 (3–5 January 1997)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 3–5 January 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970103&full=true ; Wikipedia has Evita at No. 1 for the weekend ending 5 Jan",
+      "source": "25thframe.co.uk, taken from the page dated a week later because its January 1997 pages run a week behind Screen International's figures: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970110&full=true ; checked against https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom",
       "entries": [
         {
           "pos": 1,
-          "title": "101 Dalmatians",
-          "by": "£2,200,000, week 4"
+          "title": "Evita",
+          "by": "£2,068,488"
         },
         {
           "pos": 2,
-          "title": "Evita",
-          "by": "£2,008,920, new"
+          "title": "Matilda",
+          "by": "£1,423,939"
         },
         {
           "pos": 3,
-          "title": "Matilda",
-          "by": "£1,372,283, week 3"
+          "title": "101 Dalmatians",
+          "by": "£1,331,403"
         },
         {
           "pos": 4,
-          "title": "Daylight",
-          "by": "£1,025,418, week 2"
+          "title": "Shine",
+          "by": "£750,709"
         },
         {
           "pos": 5,
-          "title": "Star Trek: First Contact",
-          "by": "£855,090, week 4"
+          "title": "Michael Collins",
+          "by": "£575,946"
         }
       ]
     }
@@ -26479,32 +23855,32 @@ window.ALL_DATA['1997-02'] = {
     {
       "section": "UK Cinema Box Office Top 5 (7–9 February 1997)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 7–9 February 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970207&full=true ; Wikipedia has Ransom at No. 1 for the weekend ending 9 Feb",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970207&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Fly Away Home",
-          "by": "£880,340, new"
+          "title": "Ransom",
+          "by": "£3,283,302, week 2"
         },
         {
           "pos": 2,
-          "title": "Evita",
-          "by": "£838,500, week 6"
+          "title": "Fly Away Home",
+          "by": "new"
         },
         {
           "pos": 3,
-          "title": "Ransom",
-          "by": "£816,725, new"
+          "title": "Evita",
+          "by": "week 8"
         },
         {
           "pos": 4,
           "title": "Michael Collins",
-          "by": "£465,940, week 14"
+          "by": "week 14"
         },
         {
           "pos": 5,
           "title": "Extreme Measures",
-          "by": "£342,191, week 2"
+          "by": "week 2"
         }
       ]
     }
@@ -26949,32 +24325,32 @@ window.ALL_DATA['1997-04'] = {
     {
       "section": "UK Cinema Box Office Top 5 (4–6 April 1997)",
       "kind": "film",
-      "source": "25thframe.co.uk, weekend of 4–6 April 1997: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970404&full=true ; Wikipedia has Star Wars (Special Edition) at No. 1 for the weekend ending 6 Apr",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1997_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict: https://www.25thframe.co.uk/box-office/box-office.php?chart=19970404&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Space Jam",
-          "by": "£1,617,254, week 3"
+          "title": "Star Wars (Special Edition)",
+          "by": "£1,480,940, reissue"
         },
         {
           "pos": 2,
-          "title": "Star Wars",
-          "by": "£1,480,940, reissue"
+          "title": "Space Jam",
+          "by": "week 3"
         },
         {
           "pos": 3,
           "title": "Dante's Peak",
-          "by": "£1,043,852, week 2"
+          "by": "week 2"
         },
         {
           "pos": 4,
           "title": "The English Patient",
-          "by": "£794,217, week 4"
+          "by": "week 4"
         },
         {
           "pos": 5,
           "title": "Mars Attacks!",
-          "by": "£778,300, week 6"
+          "by": "week 6"
         }
       ]
     }
@@ -28783,5 +26159,5074 @@ window.ALL_DATA['1997-12'] = {
     "wiki": "Grand Theft Auto (video game)",
     "youtube": "Grand Theft Auto 1997 gameplay",
     "source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)"
+  }
+};
+window.ALL_DATA['1998-01'] = {
+  "month": "1998-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-01-05-sonny-bono-death",
+      "date": "1998-01-05",
+      "topic": "deaths",
+      "text": "5 January saw American pop icon and Republican congressman **Sonny Bono** die at the age of 62 after colliding with a tree while skiing in Lake Tahoe. Rising to international fame alongside former wife Cher with 1960s anthems like *I Got You Babe*, Bono had pulled off the remarkably improbable transition from bell-bottomed pop star to respected Capitol Hill politician. Fellow politicians praised his self-deprecating wit, admitting they had rarely met a legislator who took his work so seriously and his own ego so lightly.",
+      "wiki": "Sonny Bono",
+      "youtube": "Sonny Bono memorial news report 1998",
+      "source": "https://en.wikipedia.org/wiki/Sonny_Bono",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-01-07-lunar-prospector-launch",
+      "date": "1998-01-07",
+      "topic": "science",
+      "text": "7 January saw NASA launch the **Lunar Prospector** orbiter from Cape Canaveral atop an Athena II rocket, tasked with mapping the Moon's surface composition and searching for polar ice. Operating on a shoestring budget, the compact probe carried five scientific instruments and an ounce of ashes belonging to famed astrogeologist **Eugene Shoemaker**. Mission scientists were thrilled when subsequent data revealed significant hydrogen deposits at the lunar poles, raising hopes that future colonists might not have to import all their tea water from Earth.",
+      "wiki": "Lunar Prospector",
+      "youtube": "Lunar Prospector launch 1998 NASA",
+      "source": "https://en.wikipedia.org/wiki/Lunar_Prospector",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-01-18-royal-rumble-austin",
+      "date": "1998-01-18",
+      "topic": "wrestling",
+      "text": "18 January saw **\"Stone Cold\" Steve Austin** win the 30-man Royal Rumble match in San Jose, California, punching his ticket to the main event of *WrestleMania XIV*. Austin last eliminated rising rival The Rock, while Mick Foley set a bizarre longevity record by entering the match three separate times under his various personas of Cactus Jack, Chainsaw Charlie and Mankind. Up in a private luxury box, suspended heavyweight boxer **Mike Tyson** applauded the mayhem, setting the stage for an explosive pop-culture crossover.",
+      "wiki": "Royal Rumble (1998)",
+      "youtube": "Royal Rumble 1998 Stone Cold Steve Austin win",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(1998)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-01-21-resident-evil-2",
+      "date": "1998-01-21",
+      "topic": "games",
+      "text": "21 January saw Capcom unleash survival horror landmark *Resident Evil 2* on the **Sony PlayStation** in North America, establishing a new high watermark for digital dread. Introducing rookie police officer Leon S. Kennedy and college student Claire Redfield amid the catastrophic destruction of **Raccoon City**, the game employed two discs and a clever zapping system that let players experience interlocking perspectives. Gamers quickly forgave the awkward tank controls in exchange for the sheer thrill of running out of shotgun shells in dark corridors.",
+      "wiki": "Resident Evil 2",
+      "youtube": "Resident Evil 2 original PS1 trailer 1998",
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-01-23-titanic-uk-release",
+      "date": "1998-01-23",
+      "topic": "film",
+      "text": "23 January saw James Cameron's cinematic juggernaut *Titanic* dock in British cinemas, unleashing unprecedented queues at multiplex box offices nationwide. Starring **Leonardo DiCaprio** and **Kate Winslet** as star-crossed lovers aboard the doomed luxury liner, the three-hour disaster romance silenced critics who had predicted an expensive box office catastrophe. Instead, audiences flocked back for repeated viewings, leaving cinema aisles littered with soggy tissues and ushering in an era of unavoidable Celine Dion ballads.",
+      "wiki": "Titanic (1997 film)",
+      "youtube": "Titanic 1997 original theatrical trailer",
+      "source": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-01-24-oasis-longest-number-one",
+      "date": "1998-01-24",
+      "topic": "music",
+      "text": "24 January saw Britpop titans **Oasis** climb to number one on the UK singles chart with *All Around the World*. Clocking in at an indulgent nine minutes and thirty-eight seconds, the sprawling orchestral epic set an enduring Guinness World Record as the longest single ever to top the British charts. Noel Gallagher unapologetically loaded the track with dozens of guitar overdubs and repeated key changes, apparently operating on the logic that more of everything was invariably better.",
+      "wiki": "All Around the World (Oasis song)",
+      "youtube": "Oasis All Around the World official video 1998",
+      "source": "https://www.officialcharts.com/songs/oasis-all-around-the-world/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-01-26-clinton-lewinsky-denial",
+      "date": "1998-01-26",
+      "topic": "politics",
+      "text": "26 January saw US President **Bill Clinton** forcefully deny allegations of an extramarital affair with former White House intern Monica Lewinsky during a televised press conference. Wagging his index finger firmly toward reporters, Clinton famously declared that he did not have sexual relations with that woman. Political analysts marvelled at the sheer bravado of the performance, oblivious to the fact that linguistic gymnastics over the definition of the word \"is\" would soon dominate global news headlines for months.",
+      "wiki": "Clinton–Lewinsky scandal",
+      "youtube": "Bill Clinton I did not have sexual relations with that woman 1998",
+      "source": "https://en.wikipedia.org/wiki/Clinton%E2%80%93Lewinsky_scandal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19980118/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "All Around the World",
+          "by": "Oasis"
+        },
+        {
+          "pos": 2,
+          "title": "Never Ever",
+          "by": "All Saints"
+        },
+        {
+          "pos": 3,
+          "title": "Bamboogie",
+          "by": "Bamboo"
+        },
+        {
+          "pos": 4,
+          "title": "No Surprises",
+          "by": "Radiohead"
+        },
+        {
+          "pos": 5,
+          "title": "My Star",
+          "by": "Ian Brown"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (24 January, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-01-24.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 98",
+          "by": "Nintendo 64 / PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Tomb Raider II",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Grand Theft Auto",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "TOCA Touring Car Championship",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Nightmare Creatures",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 January 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 January 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980102&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Starship Troopers",
+          "by": "£2,221,631, new"
+        },
+        {
+          "pos": 2,
+          "title": "Spiceworld",
+          "by": "£1,932,812, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Tomorrow Never Dies",
+          "by": "£1,784,417, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "George of the Jungle",
+          "by": "£898,522, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Borrowers",
+          "by": "£750,565, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Resident Evil 2",
+    "developer": "Capcom",
+    "publisher": "Capcom / Virgin Interactive",
+    "platforms": [
+      "Sony PlayStation"
+    ],
+    "genre": "Survival Horror",
+    "director": "Hideki Kamiya",
+    "headline": "A Masterclass in Digital Dread",
+    "gameplay": "Directed by 27-year-old Hideki Kamiya and supervised by Shinji Mikami, *Resident Evil 2* expanded the claustrophobic zombie outbreak of the original Spencer Mansion into the apocalyptic ruins of **Raccoon City**. Introducing rookie cop Leon S. Kennedy and college student Claire Redfield, the game made brilliant use of two CDs and an innovative \"Zapping System\" where actions taken on Disc 1 dynamically altered puzzles, item layouts, and enemy encounters on Disc 2.",
+    "reception": "The game was greeted with near-universal critical adoration upon release in late January 1998. Reviewers universally praised the cinematic pacing and terrifying Licker monsters, happily forgiving the notoriously stubborn tank controls in exchange for sheer tension.",
+    "impact": "*Resident Evil 2* shattered commercial records by raking in over $19 million in its opening weekend in the United States alone—surpassing the box-office hauls of almost every Hollywood blockbuster that season. It firmly cemented survival horror as an A-list commercial genre, proved video games could deliver Hollywood-calibre interactive horror, and spawned an acclaimed full remake over two decades later in 2019.",
+    "wiki": "Resident Evil 2",
+    "youtube": "Resident Evil 2 original PS1 trailer 1998",
+    "source": "https://en.wikipedia.org/wiki/Resident_Evil_2"
+  }
+};
+window.ALL_DATA['1998-02'] = {
+  "month": "1998-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-02-07-nagano-olympics",
+      "date": "1998-02-07",
+      "topic": "sport",
+      "text": "7 February saw the opening ceremony of the **1998 Winter Olympics** in Nagano, Japan, featuring the Olympic debut of snowboarding and women's ice hockey. The games produced early high comedy when Canadian snowboarder Ross Rebagliati was stripped of his giant slalom gold medal after testing positive for minute traces of cannabis, claiming he had merely inhaled secondhand smoke at a party in Whistler. The IOC hastily restored the medal upon discovering that cannabis was not actually on their official list of banned substances.",
+      "wiki": "1998 Winter Olympics",
+      "youtube": "Nagano 1998 Winter Olympics opening ceremony",
+      "source": "https://en.wikipedia.org/wiki/1998_Winter_Olympics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-02-09-chumbawamba-prescott",
+      "date": "1998-02-09",
+      "topic": "music",
+      "text": "9 February saw punk collective **Chumbawamba** inject anarchy into the 18th Brit Awards when vocalist Danbert Nobacon dumped an ice bucket over Deputy Prime Minister **John Prescott**. Protesting New Labour's cozy courting of the \"Cool Britannia\" music establishment, Nobacon dashed to the politician's VIP table at the London Arena and drenched his impeccably tailored suit in freezing water. Prescott's team loudly condemned the attack as cowardly and contemptible, while the band cheerfully expressed surprise that anyone took award shows so seriously.",
+      "wiki": "1998 Brit Awards",
+      "youtube": "Chumbawamba iced water John Prescott Brit Awards 1998",
+      "source": "https://en.wikipedia.org/wiki/1998_Brit_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-02-15-no-way-out-austin",
+      "date": "1998-02-15",
+      "topic": "wrestling",
+      "text": "15 February saw the WWF roll into Houston for *No Way Out of Texas*, headlined by an unsanctioned eight-man brawl that tore down the ringside barriers. With WWF Champion Shawn Michaels sidelined by severe spinal injuries, Savio Vega stepped in alongside Triple H and the **New Age Outlaws** to battle **\"Stone Cold\" Steve Austin**, Owen Hart, Cactus Jack and Chainsaw Charlie. Austin sealed victory by delivering a thunderous Stone Cold Stunner to Road Dogg, cementing his status as the unstoppable fan favourite heading into Boston.",
+      "wiki": "No Way Out of Texas: In Your House",
+      "youtube": "No Way Out of Texas 1998 main event eight man tag",
+      "source": "https://en.wikipedia.org/wiki/No_Way_Out_of_Texas:_In_Your_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-02-15-celine-dion-number-one",
+      "date": "1998-02-15",
+      "topic": "music",
+      "text": "15 February saw Canadian powerhouse **Celine Dion** sail to number one on the UK singles chart with *My Heart Will Go On*. Propelled by the record-breaking cinema run of *Titanic*, the dramatic tin-whistle anthem became an inescapable fixture of British radio stations, supermarket aisles, and school disco slow dances. Sarcastic pop listeners pleaded for an iceberg to collide with the airwaves, but the single stubbornly refused to sink, dominating charts worldwide.",
+      "wiki": "My Heart Will Go On",
+      "youtube": "Celine Dion My Heart Will Go On official video 1998",
+      "source": "https://www.officialcharts.com/songs/celine-dion-my-heart-will-go-on/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-02-23-bin-laden-fatwa",
+      "date": "1998-02-23",
+      "topic": "politics",
+      "text": "23 February saw exiled militant **Osama bin Laden** and Egyptian extremist Ayman al-Zawahiri issue a notorious religious decree declaring holy war against the United States. Published in the London-based Arabic newspaper *Al-Quds Al-Arabi* under the banner of the **World Islamic Front**, the manifesto called for attacks against American military personnel and civilians across the globe. While Western intelligence agencies initially dismissed the declaration as grandiose desert posturing, the threats would soon bear deadly fruit.",
+      "wiki": "Fatwas of Osama bin Laden",
+      "youtube": "Osama bin Laden 1998 declaration history documentary",
+      "source": "https://en.wikipedia.org/wiki/Fatwas_of_Osama_bin_Laden",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-02-26-tenchu-stealth-assassins",
+      "date": "1998-02-26",
+      "topic": "games",
+      "text": "26 February saw Japanese developer Acquire release *Tenchu: Stealth Assassins* for the **Sony PlayStation** in Japan, pioneering modern 3D ninja gameplay. Guiding shinobi assassins Rikimaru and Ayame across moonlit feudal rooftops with grappling hooks, players were taught that creeping silently through bamboo groves was vastly more rewarding than charging in sword flailing. The title's gruesome stealth-kill animations and atmospheric traditional soundtrack set a blueprint that action stealth games would copy for a generation.",
+      "wiki": "Tenchu: Stealth Assassins",
+      "youtube": "Tenchu Stealth Assassins PS1 Japanese release 1998",
+      "source": "https://en.wikipedia.org/wiki/Tenchu:_Stealth_Assassins",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1998-02-28-wakefield-lancet-paper",
+      "date": "1998-02-28",
+      "topic": "science",
+      "text": "28 February saw British medical journal *The Lancet* publish a fateful research paper by doctor **Andrew Wakefield** alleging a link between the measles, mumps, and rubella (**MMR**) vaccine and autism. Based on an extraordinarily tiny sample of just twelve children, the study triggered sensationalist tabloid headlines and ignited widespread panic among British parents. The paper would eventually be unmasked as an elaborate financial fraud and fully retracted, but the ghost of its bogus conclusions lingered on.",
+      "wiki": "Lancet MMR autism fraud",
+      "youtube": "Andrew Wakefield MMR vaccine controversy 1998",
+      "source": "https://en.wikipedia.org/wiki/Lancet_MMR_autism_fraud",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19980215/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "My Heart Will Go On",
+          "by": "Celine Dion"
+        },
+        {
+          "pos": 2,
+          "title": "Doctor Jones",
+          "by": "Aqua"
+        },
+        {
+          "pos": 3,
+          "title": "Never Ever",
+          "by": "All Saints"
+        },
+        {
+          "pos": 4,
+          "title": "Angels",
+          "by": "Robbie Williams"
+        },
+        {
+          "pos": 5,
+          "title": "Let Me Show You",
+          "by": "Camisra"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (21 February, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-02-21.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 98",
+          "by": "Nintendo 64 / PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Tomb Raider II",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "GoldenEye 007",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 4,
+          "title": "Cool Boarders 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Nagano Winter Olympics 98",
+          "by": "PlayStation / Nintendo 64"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 February 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 February 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980206&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Titanic",
+          "by": "£4,274,375, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Flubber",
+          "by": "£1,420,911, new"
+        },
+        {
+          "pos": 3,
+          "title": "Up 'n' Under",
+          "by": "£436,299, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Devil's Advocate",
+          "by": "£415,773, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Boogie Nights",
+          "by": "£335,106, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Xenogears",
+    "developer": "Square",
+    "publisher": "Square",
+    "platforms": [
+      "Sony PlayStation"
+    ],
+    "genre": "Role-Playing Game (JRPG)",
+    "director": "Tetsuya Takahashi",
+    "headline": "Martial Arts, Giant Mecha, and Philosophical Audacity",
+    "gameplay": "Originally pitched as a dark treatment for *Final Fantasy VII*, *Xenogears* was directed by Tetsuya Takahashi with character writing by Soraya Saga and a breathtaking Celtic-infused score by Yasunori Mitsuda. Casting players as martial artist Fei Fong Wong, the game pioneered a dual-layer combat system: kinetic ground combat stringing together fighting-game button combos (Deathblows) and high-stakes **Gear battles** piloting gigantic armored robots, carefully managing fuel reserves and engine output levels.",
+    "reception": "Releasing in Japan in February 1998 (and in North America later that year), *Xenogears* electrified RPG enthusiasts with its unflinching narrative maturity. Tackling Freudian psychology, Nietzschean will, and Gnostic religious subversion, it was hailed by *Famitsu* and western gaming press alike as one of the most intellectually daring narratives ever written for a video game.",
+    "impact": "*Xenogears* achieved legendary cult status, establishing Takahashi's reputation as a world-class visionary and paving the way for the acclaimed *Xenosaga* and *Xenoblade Chronicles* franchises. Decades later, its ambitious scope and Mitsuda's iconic score remain universally revered in the pantheon of PlayStation classics.",
+    "wiki": "Xenogears",
+    "youtube": "Xenogears PS1 1998 intro",
+    "source": "https://en.wikipedia.org/wiki/Xenogears"
+  }
+};
+window.ALL_DATA['1998-03'] = {
+  "month": "1998-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-03-05-lunar-prospector-water",
+      "date": "1998-03-05",
+      "topic": "science",
+      "text": "5 March saw NASA scientists announce that the orbiting **Lunar Prospector** spacecraft had detected compelling evidence of water ice buried at the Moon's polar craters. Using a neutron spectrometer to peer into permanently frozen shadows, the probe identified significant hydrogen signatures that suggested frozen reservoirs beneath the lunar dust. Space enthusiasts excitedly celebrated the prospect of future moon bases brewing their own tea, though engineers cautioned that mining frozen regolith remained somewhat challenging.",
+      "wiki": "Lunar Prospector",
+      "youtube": "Lunar Prospector water on moon NASA 1998",
+      "source": "https://en.wikipedia.org/wiki/Lunar_Prospector",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-03-15-run-dmc-number-one",
+      "date": "1998-03-15",
+      "topic": "music",
+      "text": "15 March saw American hip-hop veterans **Run-D.M.C.** and dance producer Jason Nevins claim number one on the UK singles chart with their pulsating remix of *It's Like That*. The breakbeat revival of the 1983 rap classic proved so dominant that it kept the Spice Girls' retro Motown homage *Stop* firmly stuck at number two, ending their record run of six consecutive debut number ones. Pop pundits proclaimed the death of bubblegum pop, blissfully unaware that girl groups were merely catching their breath.",
+      "wiki": "It's Like That (song)",
+      "youtube": "Run DMC vs Jason Nevins Its Like That official video 1998",
+      "source": "https://www.officialcharts.com/songs/run-dmc-vs-jason-nevins-its-like-that/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-03-23-oscars-titanic-sweep",
+      "date": "1998-03-23",
+      "topic": "film",
+      "text": "23 March saw *Titanic* conquer the **70th Academy Awards** at the Shrine Auditorium in Los Angeles, matching the historic benchmark of eleven Oscar statuettes set by *Ben-Hur*. Taking the stage to collect Best Director, Canadian filmmaker **James Cameron** famously quoted his own screenplay by shouting to the star-studded audience that he was the king of the world. While Hollywood rivals cringed into their champagne flutes at his unchecked hubris, Cameron was entirely too busy counting his billions to notice.",
+      "wiki": "70th Academy Awards",
+      "youtube": "James Cameron Im the king of the world Oscar speech 1998",
+      "source": "https://en.wikipedia.org/wiki/70th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-03-29-wrestlemania-xiv",
+      "date": "1998-03-29",
+      "topic": "wrestling",
+      "text": "29 March saw **\"Stone Cold\" Steve Austin** defeat Shawn Michaels at *WrestleMania XIV* in Boston to win his first WWF World Heavyweight Championship, ushering in the peak of the Attitude Era. Special outside enforcer **Mike Tyson** turned on D-Generation X to count the winning three-fall, subsequently decking Michaels with a vicious right hand when the former champion protested. Michaels departed the ring to nurse severe back injuries that would keep him retired for four years, leaving Austin in undisputed possession of the company.",
+      "wiki": "WrestleMania XIV",
+      "youtube": "WrestleMania XIV Stone Cold vs Shawn Michaels Mike Tyson",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_XIV",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-03-31-starcraft-launch",
+      "date": "1998-03-31",
+      "topic": "games",
+      "text": "31 March saw Blizzard Entertainment release real-time strategy powerhouse *StarCraft* for Windows PCs, sparking an electronic sports revolution that would grip millions. Pitting the militaristic Terrans, biomechanical Zerg, and psionic Protoss against one another in an unforgiving space opera, its razor-sharp faction balance transformed strategy gaming from a relaxed pastime into an intense test of actions-per-minute. Within months, South Korean internet cafés were packed with teenage tacticians forgoing sleep to master the dreaded six-pool Zergling rush.",
+      "wiki": "StarCraft (video game)",
+      "youtube": "StarCraft 1998 original PC trailer Blizzard",
+      "source": "https://en.wikipedia.org/wiki/StarCraft_(video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19980315/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "It's Like That",
+          "by": "Run-D.M.C. vs Jason Nevins"
+        },
+        {
+          "pos": 2,
+          "title": "Stop",
+          "by": "Spice Girls"
+        },
+        {
+          "pos": 3,
+          "title": "My Heart Will Go On",
+          "by": "Celine Dion"
+        },
+        {
+          "pos": 4,
+          "title": "Say What You Want / Insane",
+          "by": "Texas featuring the Wu-Tang Clan"
+        },
+        {
+          "pos": 5,
+          "title": "Frozen",
+          "by": "Madonna"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (21 March, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-03-21.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Die Hard Trilogy",
+          "by": "PlayStation / PC / Saturn"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA 98",
+          "by": "Nintendo 64 / PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Tomb Raider II",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Micro Machines V3",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Crash Bandicoot",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 March 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 March 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980306&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Titanic",
+          "by": "£3,010,921, week 7"
+        },
+        {
+          "pos": 2,
+          "title": "Good Will Hunting",
+          "by": "£1,232,624, new"
+        },
+        {
+          "pos": 3,
+          "title": "Kiss the Girls",
+          "by": "£832,646, new"
+        },
+        {
+          "pos": 4,
+          "title": "Flubber",
+          "by": "£507,922, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Amistad",
+          "by": "£349,872, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "StarCraft",
+    "developer": "Blizzard Entertainment",
+    "publisher": "Blizzard Entertainment",
+    "platforms": [
+      "Windows PC",
+      "Mac OS"
+    ],
+    "genre": "Real-Time Strategy (RTS)",
+    "director": "Chris Metzen / James Phinney",
+    "headline": "The Zerg Swarm, Battle.net, and the Dawn of Global Esports",
+    "gameplay": "Moving away from the fantasy setting of *Warcraft*, Blizzard unleashed *StarCraft* in the distant Koprulu Sector. The game revolutionized the real-time strategy genre by introducing three radically asymmetric factions: the resilient and adaptable human **Terrans**, the voracious, biological swarm of the **Zerg**, and the enigmatic, technologically superior psionic **Protoss**. Each faction featured completely unique resource dynamics, building mechanics, and combat doctrines, locked in immaculate competitive equilibrium.",
+    "reception": "Launching on 31 March 1998, *StarCraft* was showered with universal critical praise. Reviewers praised its engrossing, character-driven military campaign (following Jim Raynor and the tragic betrayal of Sarah Kerrigan into the Queen of Blades) and its rock-solid free online multiplayer via Blizzard's **Battle.net** service, which made matchmaking seamless worldwide.",
+    "impact": "*StarCraft* became the best-selling PC game of 1998, shifting millions of copies and finding an extraordinary second home in South Korea. There, it practically created modern **esports**: spawning professional leagues, live stadium tournaments, and full-time pro gamers broadcast on dedicated 24-hour cable television channels. It remains one of the most culturally influential PC titles in human history.",
+    "wiki": "StarCraft (video game)",
+    "youtube": "StarCraft 1 original 1998 trailer",
+    "source": "https://en.wikipedia.org/wiki/StarCraft_(video_game)"
+  }
+};
+window.ALL_DATA['1998-04'] = {
+  "month": "1998-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-04-06-citigroup-merger",
+      "date": "1998-04-06",
+      "topic": "business",
+      "text": "6 April saw American banking heavyweights Citicorp and Travelers Group announce an astronomical $70 billion merger to form **Citigroup**, creating the largest financial services empire on Earth. Led by Sanford Weill and John Reed, the titanic union boldly bypassed Depression-era Glass-Steagall regulations separating commercial and investment banking, effectively daring US lawmakers to rewrite the rulebook to suit them. Wall Street greeted the birth of the financial mega-supermarket with delight, having thoroughly convinced itself that institutions could never become too big to fail.",
+      "wiki": "Citigroup",
+      "youtube": "Citigroup merger announcement 1998",
+      "source": "https://en.wikipedia.org/wiki/Citigroup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-04-07-george-michael-arrest",
+      "date": "1998-04-07",
+      "topic": "music",
+      "text": "7 April saw British pop icon **George Michael** arrested by an undercover police officer in a Beverly Hills public restroom for engaging in a lewd act. Rather than issuing a standard remorseful celebrity apology, Michael gave frank television interviews publicly coming out as gay and boldly skewered the Beverly Hills police department with his hit single *Outside*. The resulting music video turned police surveillance into a disco party complete with mirror-ball urinals, proving that a true pop veteran can spin even a public convenience disaster into gold.",
+      "wiki": "George Michael",
+      "youtube": "George Michael Outside official music video 1998",
+      "source": "https://en.wikipedia.org/wiki/George_Michael",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-04-10-good-friday-agreement",
+      "date": "1998-04-10",
+      "topic": "politics",
+      "text": "10 April saw political leaders sign the historic **Good Friday Agreement** at Stormont Castle, opening a path toward peace in Northern Ireland after three decades of the Troubles. Brokered by US Senator George Mitchell alongside British Prime Minister **Tony Blair** and Irish Taoiseach Bertie Ahern, the landmark accord established cross-community power-sharing and the decommissioning of paramilitary arsenals. Blair famously declared that he felt the hand of history upon his shoulder, leaving cynical observers to hope history was not about to push him into a ditch.",
+      "wiki": "Good Friday Agreement",
+      "youtube": "Good Friday Agreement signed 1998 news report",
+      "source": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-04-15-pol-pot-death",
+      "date": "1998-04-15",
+      "topic": "deaths",
+      "text": "15 April saw brutal former Cambodian tyrant **Pol Pot** die at the age of 72 while under house arrest in a remote jungle camp near the Thai border. As the architect of the Khmer Rouge's nightmarish agrarian revolution, he had overseen the extermination of an estimated two million Cambodians in the notorious **Killing Fields**. His sudden demise cheated surviving victims of the chance to see him tried in an international courtroom, his loyalists unceremoniously cremating his remains on a pyre of old car tyres and firewood.",
+      "wiki": "Pol Pot",
+      "youtube": "Pol Pot death news report 1998",
+      "source": "https://en.wikipedia.org/wiki/Pol_Pot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-04-26-unforgiven-inferno-match",
+      "date": "1998-04-26",
+      "topic": "wrestling",
+      "text": "26 April saw the WWF unveil the dangerous **Inferno Match** at *Unforgiven* in Greensboro, North Carolina, surrounding the squared circle with roaring eight-foot walls of real fire. In a grudge match with macabre sibling rivalry, **The Undertaker** successfully defeated masked half-brother Kane when a boot to the stomach sent Kane's right arm careening into the flames, setting his sleeve ablaze. Meanwhile, WWF Champion Stone Cold Steve Austin struck company owner Vince McMahon with a steel chair before driving off on his pickup truck, delighting millions of office workers.",
+      "wiki": "Unforgiven: In Your House",
+      "youtube": "Undertaker vs Kane first Inferno Match Unforgiven 1998",
+      "source": "https://en.wikipedia.org/wiki/Unforgiven:_In_Your_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19980412/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "It's Like That",
+          "by": "Run-D.M.C. vs Jason Nevins"
+        },
+        {
+          "pos": 2,
+          "title": "Turn It Up / Fire It Up",
+          "by": "Busta Rhymes"
+        },
+        {
+          "pos": 3,
+          "title": "My Heart Will Go On",
+          "by": "Celine Dion"
+        },
+        {
+          "pos": 4,
+          "title": "Kiss the Rain",
+          "by": "Billie Myers"
+        },
+        {
+          "pos": 5,
+          "title": "Truly Madly Deeply",
+          "by": "Savage Garden"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (18 April, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-04-18.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA 98",
+          "by": "Nintendo 64 / PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Crash Bandicoot",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Tekken 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Die Hard Trilogy",
+          "by": "PlayStation / PC / Saturn"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 April 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 April 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980403&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Titanic",
+          "by": "£1,504,551, week 11"
+        },
+        {
+          "pos": 2,
+          "title": "Mousehunt",
+          "by": "£975,360, new"
+        },
+        {
+          "pos": 3,
+          "title": "As Good as It Gets",
+          "by": "£804,673, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Anastasia",
+          "by": "£645,939, new"
+        },
+        {
+          "pos": 5,
+          "title": "Hard Rain",
+          "by": "£472,553, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Unreal",
+    "developer": "Epic MegaGames / Digital Extremes",
+    "publisher": "GT Interactive",
+    "platforms": [
+      "Windows PC"
+    ],
+    "genre": "First-Person Shooter",
+    "director": "Tim Sweeney / Cliff Bleszinski",
+    "headline": "Na Pali Vistas, 3dfx Glories, and the Engine That Built Modern Gaming",
+    "gameplay": "Stepping into the boots of escaped convict Prisoner 849, *Unreal* began inside the groaning wreckage of the crashed prison ship *Vortex Rikers* on the mysterious alien world of **Na Pali**. Engineered by coding savant Tim Sweeney with level design by Cliff Bleszinski, the game delivered jaw-dropping 3D scale: stepping through the ship's emergency hatch revealed expansive open-air valleys, shimmering translucent water surfaces, coloured volumetric lighting, and grazing alien wildlife, all defended by cunning, side-dodging Skaarj predators.",
+    "reception": "Arriving on PCs in April and May 1998, *Unreal* took the gaming world by storm, providing the ultimate benchmark for newly popular **3dfx Voodoo** 3D accelerator cards.",
+    "impact": "Beyond its gripping single-player campaign, *Unreal* unleashed the **Unreal Engine** upon the world. Tim Sweeney's modular, highly licensable software architecture evolved to become the industry's dominant game development engine, powering hundreds of blockbuster games, virtual reality environments, and Hollywood film productions for the next quarter-century.",
+    "wiki": "Unreal (1998 video game)",
+    "youtube": "Unreal 1998 PC intro and gameplay",
+    "source": "https://en.wikipedia.org/wiki/Unreal_(1998_video_game)"
+  }
+};
+window.ALL_DATA['1998-05'] = {
+  "month": "1998-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-05-03-arsenal-title-adams",
+      "date": "1998-05-03",
+      "topic": "sport",
+      "text": "3 May saw **Arsenal** seal the Premier League title in magnificent style by routing Everton 4–0 at Highbury. The crowning moment arrived when reformed captain **Tony Adams** galloped through the Toffees' backline to half-volley a majestic fourth goal into the North Bank net, cementing French manager Arsène Wenger's historic debut league title. Sceptical football columnists who had famously greeted the Frenchman's 1996 appointment with the headline \"Arsène Who?\" discreetly recycled their old back-page columns.",
+      "wiki": "1997–98 Arsenal F.C. season",
+      "youtube": "Arsenal 4 Everton 0 1998 Tony Adams goal Highbury",
+      "source": "https://www.premierleague.com/match/2387",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-05-03-euro-convergence",
+      "date": "1998-05-03",
+      "topic": "business",
+      "text": "3 May saw the European Council in Brussels choose the eleven European Union countries that would launch the **Euro** single currency in January 1999. While France and Germany toasted the historic step toward continent-wide integration, the United Kingdom pointedly remained on the sidelines under its hard-won opt-out clause. Fleet Street tabloids breathed a collective sigh of relief that the British sovereign, and more importantly the portrait of Her Majesty, would not yet be exchanged for European banknotes.",
+      "wiki": "History of the euro",
+      "youtube": "Euro launch preparation European Commission 1998",
+      "source": "https://en.wikipedia.org/wiki/History_of_the_euro",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-05-08-gran-turismo-eu-launch",
+      "date": "1998-05-08",
+      "topic": "games",
+      "text": "8 May saw Sony and Polyphony Digital release driving simulator *Gran Turismo* across Europe on the **PlayStation**, permanently redefining the digital racing genre. Boasting over 140 photorealistic licensed vehicles and authentic suspension physics, the game demanded that players patiently pass rigorous licence tests in sluggish family hatchbacks before they were permitted near a Dodge Viper. The title's jaw-dropping replay cameras and meticulous realism propelled it to become the best-selling PlayStation game of all time.",
+      "wiki": "Gran Turismo (1997 video game)",
+      "youtube": "Gran Turismo 1 original PlayStation European release 1998",
+      "source": "https://en.wikipedia.org/wiki/Gran_Turismo_(1997_video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-05-11-india-nuclear-tests",
+      "date": "1998-05-11",
+      "topic": "science",
+      "text": "11 May saw India conduct three underground nuclear tests at the **Pokhran** test range in the Thar Desert, defying global non-proliferation treaties. Prime Minister Atal Bihari Vajpayee declared India a full-fledged nuclear weapons state, blindsiding Western intelligence satellites and triggering immediate economic sanctions from Washington. Regional tensions escalated drastically two weeks later when neighbouring Pakistan retaliated with its own atomic tests, establishing a perilous nuclear standoff over Kashmir.",
+      "wiki": "Pokhran-II",
+      "youtube": "India nuclear tests Pokhran 1998 news report",
+      "source": "https://en.wikipedia.org/wiki/Pokhran-II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-05-14-frank-sinatra-death",
+      "date": "1998-05-14",
+      "topic": "deaths",
+      "text": "14 May saw the incomparable American crooner and Oscar-winning actor **Frank Sinatra** pass away from a heart attack in Los Angeles at the age of 82. Known universally as \"Ol' Blue Eyes\" and the \"Chairman of the Board\", his impeccable phrasing and velvet baritone had defined classic twentieth-century American song from the swinging Rat Pack era to *My Way*. The lights along the Las Vegas Strip were dimmed in his honour, marking the quiet departure of showbiz royalty.",
+      "wiki": "Frank Sinatra",
+      "youtube": "Frank Sinatra death announcement news report 1998",
+      "source": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-05-14-seinfeld-finale",
+      "date": "1998-05-14",
+      "topic": "film",
+      "text": "14 May saw sitcom juggernaut *Seinfeld* bow out on NBC after nine celebrated seasons, drawing a colossal television audience of 76 million viewers in the United States alone. In an unapologetically abrasive finale that subverted standard Hollywood sentimentality, Jerry, George, Elaine, and Kramer were convicted of criminal indifference under a \"Good Samaritan\" statute and sentenced to a year in prison. Devoted fans grumbled bitterly that the show about nothing had finished by sending its characters nowhere.",
+      "wiki": "The Finale (Seinfeld)",
+      "youtube": "Seinfeld finale final scene 1998 NBC",
+      "source": "https://en.wikipedia.org/wiki/The_Finale_(Seinfeld)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-05-22-good-friday-referendum",
+      "date": "1998-05-22",
+      "topic": "politics",
+      "text": "22 May saw voters on both sides of the Irish border deliver a resounding democratic endorsement of the **Good Friday Agreement** in twin historic referendums. The peace pact was backed by 71.1% of voters in **Northern Ireland** and an overwhelming 94.4% in the Republic of Ireland, giving the new power-sharing institutions unimpeachable popular legitimacy. The massive turnout demonstrated that the ordinary public possessed a far greater appetite for reconciliation than the sectarian hardliners who had spent decades fighting.",
+      "wiki": "1998 Northern Ireland Good Friday Agreement referendum",
+      "youtube": "Good Friday Agreement referendum results 1998",
+      "source": "https://en.wikipedia.org/wiki/1998_Northern_Ireland_Good_Friday_Agreement_referendum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-05-31-over-the-edge-dude-love",
+      "date": "1998-05-31",
+      "topic": "wrestling",
+      "text": "31 May saw WWF Champion **\"Stone Cold\" Steve Austin** survive a web of corporate corruption to defeat Dude Love in a wild Falls Count Anywhere match at *Over the Edge* in Milwaukee. With team owner **Vince McMahon** acting as a notoriously biased referee, Austin used McMahon's own hand to count the winning three-count after knocking out stooges Pat Patterson and Gerald Brisco. The chaotic climax had arenas erupting, with fans thoroughly revelling in Austin's relentless weekly defiance of the managerial class.",
+      "wiki": "Over the Edge: In Your House",
+      "youtube": "Stone Cold Steve Austin vs Dude Love Over the Edge 1998",
+      "source": "https://en.wikipedia.org/wiki/Over_the_Edge:_In_Your_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19980517/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Under the Bridge / Lady Marmalade",
+          "by": "All Saints"
+        },
+        {
+          "pos": 2,
+          "title": "Feel It",
+          "by": "The Tamperer featuring Maya"
+        },
+        {
+          "pos": 3,
+          "title": "Turn Back Time",
+          "by": "Aqua"
+        },
+        {
+          "pos": 4,
+          "title": "Gone Till November",
+          "by": "Wyclef Jean"
+        },
+        {
+          "pos": 5,
+          "title": "Stranded",
+          "by": "Lutricia McNeal"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (16 May, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-05-16.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gran Turismo",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Resident Evil 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        },
+        {
+          "pos": 4,
+          "title": "Tekken 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA 98",
+          "by": "Nintendo 64 / PlayStation / PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 May 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 May 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980501&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Scream 2",
+          "by": "£2,493,950, new"
+        },
+        {
+          "pos": 2,
+          "title": "Sliding Doors",
+          "by": "£1,134,641, new"
+        },
+        {
+          "pos": 3,
+          "title": "Breakdown",
+          "by": "£589,478, new"
+        },
+        {
+          "pos": 4,
+          "title": "Titanic",
+          "by": "£526,477, week 15"
+        },
+        {
+          "pos": 5,
+          "title": "U.S. Marshals",
+          "by": "£386,810, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gran Turismo",
+    "developer": "Polyphony Digital",
+    "publisher": "Sony Computer Entertainment",
+    "platforms": [
+      "Sony PlayStation"
+    ],
+    "genre": "Racing Simulation",
+    "director": "Kazunori Yamauchi",
+    "headline": "The Real Driving Simulator and the 10-Million Seller",
+    "gameplay": "Conceived and directed by Kazunori Yamauchi over five obsessive years of development, *Gran Turismo* arrived with the bold subtitle **\"The Real Driving Simulator\"**. Bypassing arcade fantasy, the game introduced rigorous real-world vehicle physics, authentic tire friction, suspension weight transfer, and an unprecedented stable of **140 accurately modelled production cars** from Aston Martin, Chevrolet, Nissan, Honda, and Toyota. Players had to pass demanding driving licence tests, hone their braking lines, and upgrade everything from gear ratios to turbochargers.",
+    "reception": "Releasing across Europe on 8 May 1998 (following its record-setting Japanese debut), *Gran Turismo* generated sheer euphoria among critics and car enthusiasts alike. Players spent countless weekends grinding the Sunday Cup to afford a second-hand Nissan Skyline GT-R.",
+    "impact": "*Gran Turismo* went on to sell an astonishing **10.85 million copies**, standing as the best-selling video game in the entire history of the original Sony PlayStation. It single-handedly transformed automotive video games into a billion-dollar simulation genre and ignited a global cultural obsession with Japanese import car tuning.",
+    "wiki": "Gran Turismo (video game)",
+    "youtube": "Gran Turismo 1 original PS1 intro 1998",
+    "source": "https://en.wikipedia.org/wiki/Gran_Turismo_(video_game)"
+  }
+};
+window.ALL_DATA['1998-06'] = {
+  "month": "1998-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-06-07-bwitched-cest-la-vie",
+      "date": "1998-06-07",
+      "topic": "music",
+      "text": "7 June saw Dublin teen pop quartet **B*Witched** leap straight to number one on the UK singles chart with their infectious debut *C'est la Vie*. Sporting matching head-to-toe double denim and executing lightning-fast traditional Irish step-dancing, the four singers unleashed a relentless pop hurricane of tin whistles and cheerful innuendo. The track instantly took up permanent residence inside the heads of British school pupils, making denim waistcoats an inescapable summer uniform.",
+      "wiki": "C'est la Vie (B*Witched song)",
+      "youtube": "BWitched Cest la Vie official video 1998",
+      "source": "https://www.officialcharts.com/songs/bwitched-cest-la-vie/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-06-25-windows-98-launch",
+      "date": "1998-06-25",
+      "topic": "tech",
+      "text": "25 June saw Microsoft officially release **Windows 98** to retail stores worldwide, cementing Bill Gates' hegemony over home personal computing. The operating system integrated Internet Explorer directly into the desktop interface and offered plug-and-play support for new-fangled USB peripherals, banishing the nightmarish hardware conflicts of the dial-up era. Millions of computer owners eagerly handed over their cash, politely ignoring the fact that Bill Gates had suffered an embarrassing blue-screen crash while demonstrating it live two months earlier.",
+      "wiki": "Windows 98",
+      "youtube": "Windows 98 retail launch Bill Gates 1998",
+      "source": "https://en.wikipedia.org/wiki/Windows_98",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-06-28-hell-in-a-cell-mankind",
+      "date": "1998-06-28",
+      "topic": "wrestling",
+      "text": "28 June saw professional wrestling history etched in blood and steel at *King of the Ring* in Pittsburgh during the legendary **Hell in a Cell** match. In a moment that stunned the arena, **The Undertaker** hurled Mankind (Mick Foley) from the roof of the 16-foot steel cage, sending him crashing through the Spanish announce table and prompting Jim Ross's agonised cry: \"Good God Almighty! They've killed him!\" Foley astonishingly climbed back up, only to be chokeslammed through the cage roof and knocked unconscious, cementing his reputation as the sport's immortal stuntman.",
+      "wiki": "King of the Ring (1998)",
+      "youtube": "Undertaker vs Mankind Hell in a Cell 1998 Mick Foley fall",
+      "source": "https://en.wikipedia.org/wiki/King_of_the_Ring_(1998)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-06-29-banjo-kazooie-n64",
+      "date": "1998-06-29",
+      "topic": "games",
+      "text": "29 June saw British studio Rare and Nintendo launch 3D platformer *Banjo-Kazooie* on the **Nintendo 64** in North America, raising the bar for colourful collect-a-thons. Pairing a mild-mannered honey bear with a gloriously ill-mannered red-crested breegull stuffed inside his backpack, the game dazzled players with seamlessly transforming hub worlds and witty musical jibberish dialogue. Gruntilda the witch gave evil rhyming insults, while players spent countless summer hours scouring every square inch of Mumbo's Mountain for stray golden Jiggies.",
+      "wiki": "Banjo-Kazooie",
+      "youtube": "Banjo Kazooie original N64 trailer 1998 Rare",
+      "source": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-06-30-england-argentina-beckham",
+      "date": "1998-06-30",
+      "topic": "sport",
+      "text": "30 June saw England suffer a heart-wrenching World Cup exit against fierce rivals Argentina in a dramatic last-16 encounter in Saint-Étienne. After 18-year-old **Michael Owen** scored an electrifying solo wondergoal, midfielder **David Beckham** was red-carded early in the second half for petulantly flicking his boot at Diego Simeone. England battled heroically with ten men before inevitably losing on penalties, leaving British tabloids to hang effigies of Beckham outside London pubs and mourn their traditional tournament fate.",
+      "wiki": "1998 FIFA World Cup knockout stage",
+      "youtube": "England vs Argentina 1998 Michael Owen goal David Beckham red card",
+      "source": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_knockout_stage",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19980614/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "3 Lions '98",
+          "by": "Baddiel, Skinner and The Lightning Seeds"
+        },
+        {
+          "pos": 2,
+          "title": "Vindaloo",
+          "by": "Fat Les"
+        },
+        {
+          "pos": 3,
+          "title": "Got the Feelin'",
+          "by": "Five"
+        },
+        {
+          "pos": 4,
+          "title": "C'est la Vie",
+          "by": "B*Witched"
+        },
+        {
+          "pos": 5,
+          "title": "Carnaval de Paris",
+          "by": "Dario G"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (13 June, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-06-13.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "World Cup 98",
+          "by": "PlayStation / PC / Nintendo 64"
+        },
+        {
+          "pos": 2,
+          "title": "Gran Turismo",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Resident Evil 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Tomb Raider",
+          "by": "PlayStation / PC / Saturn"
+        },
+        {
+          "pos": 5,
+          "title": "Tekken 2",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 June 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 June 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980605&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Wedding Singer",
+          "by": "£1,031,660, new"
+        },
+        {
+          "pos": 2,
+          "title": "Deep Impact",
+          "by": "£733,302, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Sliding Doors",
+          "by": "£677,963, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Red Corner",
+          "by": "£200,350, new"
+        },
+        {
+          "pos": 5,
+          "title": "Wishmaster",
+          "by": "£197,485, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Banjo-Kazooie",
+    "developer": "Rare",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "3D Platformer",
+    "director": "Gregg Mayles",
+    "headline": "Jigsaw Pieces, Rhyming Witches, and Rare's Golden Age",
+    "gameplay": "Developed by Rare's elite Twycross team led by Gregg Mayles, *Banjo-Kazooie* followed the adventures of mild-mannered honey bear **Banjo** and his sarcastic, red-crested Breegull sidekick **Kazooie** as they ventured to rescue young Tooty from the rhyming witch Gruntilda. The game expanded 3D exploration across nine enormous, interconnected worlds (from the sandy pirate shores of Treasure Trove Cove to the frosty peaks of Freezeezy Peak), with Kazooie providing talon-trots, aerial glides, and rapid-fire egg spitting to overcome obstacles.",
+    "reception": "Released in late June 1998, *Banjo-Kazooie* was greeted with ecstatic reviews, with critics hailing it as the first 3D platformer capable of matching or even surpassing *Super Mario 64*. Particular adoration was showered on composer Grant Kirkhope's dynamic, interactive music engine, where background instruments seamlessly morphed in real time as players dipped underwater or crept near enemy lairs.",
+    "impact": "Selling over three million copies, *Banjo-Kazooie* represented the zenith of the late-90s 3D \"collect-a-thon\" platformer, solidifying Rare's status as Nintendo's premier second-party development powerhouse. Its witty dialogue, flawless camera work, and enduring characters cemented it as an indelible classic of the 64-bit generation.",
+    "wiki": "Banjo-Kazooie",
+    "youtube": "Banjo-Kazooie N64 intro 1998",
+    "source": "https://en.wikipedia.org/wiki/Banjo-Kazooie"
+  }
+};
+window.ALL_DATA['1998-07'] = {
+  "month": "1998-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-07-05-billie-piper-record",
+      "date": "1998-07-05",
+      "topic": "music",
+      "text": "5 July saw 15-year-old Swindon-born teenager **Billie Piper** make British pop history when her bubbly debut single *Because We Want To* entered straight at number one on the UK singles chart. Entering the Guinness Book of Records as the youngest female solo artist to debut at the chart summit, the former stage-school student became an overnight pin-up for the smash-hits generation. Pop observers predicted her teen-idol fame would quickly fade, failing to foresee her future reinvention as a critically acclaimed dramatic actress.",
+      "wiki": "Because We Want To",
+      "youtube": "Billie Piper Because We Want To official video 1998",
+      "source": "https://www.officialcharts.com/songs/billie-because-we-want-to/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-07-06-chek-lap-kok-airport",
+      "date": "1998-07-06",
+      "topic": "tech",
+      "text": "6 July saw commercial flight operations begin at the ultra-modern **Hong Kong International Airport** at Chek Lap Kok, built on a vast reclaimed island in the South China Sea. Replacing the terrifyingly tight rooftop-skimming approaches of the beloved old Kai Tak Airport, the Norman Foster-designed terminal was hailed as an engineering marvel of the late twentieth century. However, initial computer malfunctions threw the automated luggage and cargo handling systems into total chaos, leaving mountains of unclaimed suitcases and spoiling seafood stranded in the summer heat.",
+      "wiki": "Hong Kong International Airport",
+      "youtube": "Kai Tak closes Chek Lap Kok opens Hong Kong 1998 news",
+      "source": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-07-12-world-cup-final-zidane",
+      "date": "1998-07-12",
+      "topic": "sport",
+      "text": "12 July saw host nation France win their first FIFA World Cup in spectacular fashion, stunning pre-tournament favourites Brazil 3–0 at the Stade de France. Two commanding first-half headers from majestic midfielder **Zinedine Zidane** ignited euphoria along the Champs-Élysées, while Brazilian wonder **Ronaldo** played like a dazed shadow following a mysterious convulsive fit hours before kick-off. Brazilian politicians immediately launched formal inquiries into shoe sponsorship conspiracies, refusing to believe their team had simply been outplayed.",
+      "wiki": "1998 FIFA World Cup final",
+      "youtube": "France vs Brazil 1998 World Cup Final highlights Zidane",
+      "source": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-07-17-festina-tour-de-france",
+      "date": "1998-07-17",
+      "topic": "sport",
+      "text": "17 July saw the 1998 Tour de France implode under the weight of the **Festina affair** as French police formally expelled the entire Festina cycling team over industrial-scale doping. Customs officers had stopped team masseur Willy Voet near the Belgian border and found his car boot packed with hundreds of bottles of EPO, steroids, and human growth hormones. What followed was unprecedented farce: armed police raided hotel rooms, humiliated cyclists staged sit-down strikes on mountain roads, and the myth of pristine pedal power was punctured forever.",
+      "wiki": "Festina affair",
+      "youtube": "Festina scandal Tour de France 1998 news report",
+      "source": "https://en.wikipedia.org/wiki/Festina_affair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-07-24-saving-private-ryan",
+      "date": "1998-07-24",
+      "topic": "film",
+      "text": "24 July saw Steven Spielberg's harrowing World War II drama *Saving Private Ryan* arrive in American cinemas, shaking audiences with its uncompromising brutality. Starring **Tom Hanks** as an army captain tasked with locating a paratrooper whose brothers have all been killed in action, the film opened with a devastating 27-minute recreation of the **Omaha Beach** D-Day landings. War veterans wept openly in cinema lobbies, stunned by handheld camera techniques and sound design that stripped away Hollywood heroics to reveal terrifying frontline slaughter.",
+      "wiki": "Saving Private Ryan",
+      "youtube": "Saving Private Ryan original theatrical trailer 1998",
+      "source": "https://en.wikipedia.org/wiki/Saving_Private_Ryan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-07-26-fully-loaded-austin-undertaker",
+      "date": "1998-07-26",
+      "topic": "wrestling",
+      "text": "26 July saw an uneasy alliance take center stage at *Fully Loaded* in Fresno, California, as WWF Champion **\"Stone Cold\" Steve Austin** and **The Undertaker** teamed up to challenge Kane and Mankind. Despite deep mutual suspicion and refusal to tag each other in, the superstar duo captured the WWF Tag Team Championship when The Undertaker chokeslammed Kane for the three-count. The Deadman immediately scooped up both championship belts and strode out alone, leaving a bewildered Austin to celebrate with a solitary ring-post beer bash.",
+      "wiki": "Fully Loaded: In Your House",
+      "youtube": "Austin and Undertaker win Tag Titles Fully Loaded 1998",
+      "source": "https://en.wikipedia.org/wiki/Fully_Loaded:_In_Your_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19980719/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Deeper Underground",
+          "by": "Jamiroquai"
+        },
+        {
+          "pos": 2,
+          "title": "Freak Me",
+          "by": "Another Level"
+        },
+        {
+          "pos": 3,
+          "title": "Ghetto Supastar (That Is What You Are)",
+          "by": "Pras Michel featuring ODB and Mýa"
+        },
+        {
+          "pos": 4,
+          "title": "You're the One That I Want",
+          "by": "John Travolta and Olivia Newton-John"
+        },
+        {
+          "pos": 5,
+          "title": "Life Is a Flower",
+          "by": "Ace of Base"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (18 July, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-07-18.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Premier Manager 98",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "World Cup 98",
+          "by": "PlayStation / PC / Nintendo 64"
+        },
+        {
+          "pos": 3,
+          "title": "Gran Turismo",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Three Lions",
+          "by": "PlayStation / PC / Nintendo 64"
+        },
+        {
+          "pos": 5,
+          "title": "Spice World",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 July 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 July 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980703&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Six Days Seven Nights",
+          "by": "£908,713, new"
+        },
+        {
+          "pos": 2,
+          "title": "City of Angels",
+          "by": "£441,543, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "The Wedding Singer",
+          "by": "£422,055, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Mimic",
+          "by": "£288,023, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Sliding Doors",
+          "by": "£251,629, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "F-Zero X",
+    "developer": "Nintendo EAD",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "Futuristic Anti-Gravity Racing",
+    "director": "Tadashi Sugiyama",
+    "headline": "30 Craft, Pipe Tracks, and 60 FPS Anti-Gravity Velocity",
+    "gameplay": "Directed by Tadashi Sugiyama with music by Taro Bando, *F-Zero X* delivered an uncompromising vision of futuristic speed. In a bold technical gamble, Nintendo's programmers stripped away complex background textures in exchange for pure, unadulterated performance: rendering **30 anti-gravity racers on screen simultaneously at a locked, butter-smooth 60 frames per second**. Pilots hurled craft like Captain Falcon's Blue Falcon through magnetic cylinder pipes, multi-tier loops, and death-defying corkscrews, spinning into rival hovercraft to knock them off sheer cliffs.",
+    "reception": "Launching in Japan in July 1998 before speeding to the West, *F-Zero X* received widespread acclaim for its ferocious sense of speed and surgical controls.",
+    "impact": "*F-Zero X* set the gold standard for high-frame-rate console racing, proving that framerate and responsiveness mattered far more than superficial graphical sheen. It remains a fan-favorite cult masterpiece, with its brutal difficulty and precision physics celebrated by competitive speedrunners decades later.",
+    "wiki": "F-Zero X",
+    "youtube": "F-Zero X N64 gameplay 60fps",
+    "source": "https://en.wikipedia.org/wiki/F-Zero_X"
+  }
+};
+window.ALL_DATA['1998-08'] = {
+  "month": "1998-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-08-09-boyzone-no-matter-what",
+      "date": "1998-08-09",
+      "topic": "music",
+      "text": "9 August saw Irish boy band **Boyzone** climb to number one on the UK singles chart with their soaring ballad *No Matter What*, penned by Andrew Lloyd Webber and Jim Steinman for the stage musical *Whistle Down the Wind*. Fronted by Ronan Keating and Stephen Gately, the earnest acoustic singalong spent three weeks at the summit and went on to become the best-selling single of 1998 in the United Kingdom. Hardened indie rockers covered their ears in despair, entirely powerless against the sheer, unbridled commercial force of Irish pop.",
+      "wiki": "No Matter What (Boyzone song)",
+      "youtube": "Boyzone No Matter What official video 1998",
+      "source": "https://www.officialcharts.com/songs/boyzone-no-matter-what/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-08-15-imac-g3-launch",
+      "date": "1998-08-15",
+      "topic": "tech",
+      "text": "15 August saw Apple unleash the **iMac G3** onto computer store shelves in its eye-catching translucent \"Bondi Blue\" teardrop casing, sparking a design revolution across consumer electronics. Championed by newly returned chief executive **Steve Jobs** and British industrial designer Jony Ive, the all-in-one machine brazenly abandoned legacy serial ports and 3.5-inch floppy drives in favor of futuristic USB ports and an integrated dial-up modem. The candy-coloured machine rescued Apple from the brink of financial bankruptcy and banished boring beige computing towers for good.",
+      "wiki": "IMac G3",
+      "youtube": "Steve Jobs introduces original iMac 1998",
+      "source": "https://en.wikipedia.org/wiki/IMac_G3",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-08-15-omagh-bombing",
+      "date": "1998-08-15",
+      "topic": "politics",
+      "text": "15 August saw tragedy strike Northern Ireland when a 500-pound car bomb planted by the dissident **Real IRA** ripped through the crowded market town of **Omagh** in County Tyrone, killing 29 people and injuring over 200. Carried out mere months after the Good Friday Agreement, the carnage united politicians, church leaders, and ordinary citizens across all political and religious divides in universal horror and outrage. Rather than derailing the fragile peace process as its perpetrators had intended, the atrocity permanently extinguished public tolerance for paramilitary violence.",
+      "wiki": "Omagh bombing",
+      "youtube": "Omagh bombing news report August 1998",
+      "source": "https://en.wikipedia.org/wiki/Omagh_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-08-17-clinton-grand-jury-speech",
+      "date": "1998-08-17",
+      "topic": "politics",
+      "text": "17 August saw US President **Bill Clinton** address the American public on television to confess that he had misled the country about an extramarital relationship with Monica Lewinsky that was not appropriate. Delivered shortly after completing four hours of gruelling closed-circuit testimony before Kenneth Starr's grand jury, the combative four-minute speech mixed personal contrition with biting fury at prosecutors peering into his private life. Late-night comedians sharpened their pens with glee as the Washington political establishment immediately geared up for full-blown impeachment hearings.",
+      "wiki": "Clinton–Lewinsky scandal",
+      "youtube": "Bill Clinton address to nation August 17 1998 Lewinsky",
+      "source": "https://en.wikipedia.org/wiki/Clinton–Lewinsky_scandal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-08-28-lock-stock-two-smoking-barrels",
+      "date": "1998-08-28",
+      "topic": "film",
+      "text": "28 August saw British director Guy Ritchie burst onto cinema screens with his razor-sharp Cockney crime comedy *Lock, Stock and Two Smoking Barrels*. Starring a rogue's gallery of London hard-men, including former Olympic diver **Jason Statham** and Wimbledon midfield enforcer **Vinnie Jones**, the film dazzled audiences with quick-fire banter, freeze-frame camera work, and intersecting antique shotgun capers. The sleeper hit rejuvenated modern British cinema and immediately spawned a swarm of imitators, each considerably less stylish than the last.",
+      "wiki": "Lock, Stock and Two Smoking Barrels",
+      "youtube": "Lock Stock and Two Smoking Barrels trailer 1998",
+      "source": "https://en.wikipedia.org/wiki/Lock,_Stock_and_Two_Smoking_Barrels",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-08-30-summerslam-highway-to-hell",
+      "date": "1998-08-30",
+      "topic": "wrestling",
+      "text": "30 August saw the WWF pack a feverish crowd of over 21,000 fans into Madison Square Garden for *SummerSlam* under the banner **Highway to Hell**. In an acclaimed semi-main event, **Triple H** climbed a 14-foot ladder to defeat The Rock for the Intercontinental Championship, cementing both men as future main-event superstars. In the main event, WWF Champion **\"Stone Cold\" Steve Austin** overcame The Undertaker with a low blow and a Stunner, keeping his title reign intact while both competitors earned a roaring standing ovation.",
+      "wiki": "SummerSlam (1998)",
+      "youtube": "SummerSlam 1998 Stone Cold vs Undertaker Madison Square Garden",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(1998)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19980816/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "No Matter What",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 2,
+          "title": "Music Sounds Better with You",
+          "by": "Stardust"
+        },
+        {
+          "pos": 3,
+          "title": "To the Moon and Back",
+          "by": "Savage Garden"
+        },
+        {
+          "pos": 4,
+          "title": "I Want You Back",
+          "by": "Cleopatra"
+        },
+        {
+          "pos": 5,
+          "title": "Mysterious Times",
+          "by": "Sash! featuring Tina Cousins"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (22 August, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-08-22.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Banjo-Kazooie",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 2,
+          "title": "World Cup 98",
+          "by": "PlayStation / PC / Nintendo 64"
+        },
+        {
+          "pos": 3,
+          "title": "Colin McRae Rally",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Premier Manager 98",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Gran Turismo",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 August 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 August 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980807&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Armageddon",
+          "by": "£2,732,785, new"
+        },
+        {
+          "pos": 2,
+          "title": "Doctor Dolittle",
+          "by": "£1,511,007, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Lost in Space",
+          "by": "£1,028,940, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Godzilla",
+          "by": "£419,138, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Wedding Singer",
+          "by": "£120,873, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Tenchu: Stealth Assassins",
+    "developer": "Acquire",
+    "publisher": "Sony Music Entertainment / Activision",
+    "platforms": [
+      "Sony PlayStation"
+    ],
+    "genre": "Stealth / Ninja Action",
+    "director": "Takuma Endo",
+    "headline": "Grappling Hooks, Rooftop Shadows, and Feudal Assassination",
+    "gameplay": "Developed by Japanese studio Acquire, *Tenchu: Stealth Assassins* cast players as ninja operatives Rikimaru and Ayame of the Azuma Ninja Clan in 16th-century feudal Japan. Equipped with a versatile **ninja grappling hook**, players scaled moonlit pagoda roofs, crouched in bamboo groves, threw poisoned rice dumplings to distract guard dogs, and executed gruesome, cinematic **stealth kills** on unsuspecting samurai from the shadows.",
+    "reception": "Releasing in August 1998 in the West following its initial Japanese launch, *Tenchu* earned glowing reviews for its atmospheric feudal immersion, Noriyuki Asakura's haunting traditional vocal soundtrack, and its strict stealth scoring system, which penalized clumsy direct combat while rewarding players who completed missions entirely undetected with grandmaster ninja status.",
+    "impact": "Arriving right alongside *Metal Gear Solid*, *Tenchu* helped cement 1998 as the landmark year of the 3D stealth genre. Its signature mechanics—3D grappling hooks, dynamic detection meters, and instant-kill stealth takedowns—directly laid the gameplay foundation for modern ninja and stealth classics, including FromSoftware's *Sekiro: Shadows Die Twice* (which originated as a *Tenchu* prototype).",
+    "wiki": "Tenchu: Stealth Assassins",
+    "youtube": "Tenchu Stealth Assassins PS1 1998 intro",
+    "source": "https://en.wikipedia.org/wiki/Tenchu:_Stealth_Assassins"
+  }
+};
+window.ALL_DATA['1998-09'] = {
+  "month": "1998-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-09-03-metal-gear-solid",
+      "date": "1998-09-03",
+      "topic": "games",
+      "text": "3 September saw Konami and visionary director **Hideo Kojima** release *Metal Gear Solid* on the **Sony PlayStation** in Japan, ushering in the modern era of cinematic interactive storytelling. Taking control of weathered operative Solid Snake as he infiltrated an Alaskan nuclear disposal facility seized by terrorists, players navigated an intricate spy thriller full of stealth infiltration, philosophical monologues, and fourth-wall-breaking boss fights like Psycho Mantis reading their memory cards. Video gaming had officially grown up and started directing its own Hollywood action films.",
+      "wiki": "Metal Gear Solid (1998 video game)",
+      "youtube": "Metal Gear Solid original PS1 trailer 1998 Konami",
+      "source": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-09-04-google-incorporation",
+      "date": "1998-09-04",
+      "topic": "tech",
+      "text": "4 September saw Stanford graduate students **Larry Page** and **Sergey Brin** formally incorporate **Google** as a private business in a suburban Menlo Park garage owned by future YouTube head Susan Wojcicki. Armed with a revolutionary PageRank algorithm that indexed the internet based on the quality of incoming links and a $100,000 cheque from Sun Microsystems co-founder Andy Bechtolsheim, the founders set out to organize the world's information. Competing search engines like Yahoo! and AltaVista barely blinked, blissfully unaware that their lunch was about to be comprehensively eaten.",
+      "wiki": "History of Google",
+      "youtube": "Google founders 1998 garage documentary",
+      "source": "https://en.wikipedia.org/wiki/History_of_Google",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-09-04-who-wants-to-be-a-millionaire",
+      "date": "1998-09-04",
+      "topic": "film",
+      "text": "4 September saw quiz show phenomenon *Who Wants to Be a Millionaire?* debut on **ITV**, hosted with theatrical suspense by **Chris Tarrant**. Featuring heart-thumping electronic music, dramatic spotlight lighting, and lifeline options like \"Phone a Friend\" and \"Ask the Audience\", the show had the entire British nation glued to their living-room sofas screaming answers at the screen. The format proved an immediate global goldmine, swiftly licensed to dozens of international broadcasters and establishing the phrase \"Is that your final answer?\" into common parlance.",
+      "wiki": "Who Wants to Be a Millionaire? (British game show)",
+      "youtube": "Who Wants to Be a Millionaire first episode 1998 Chris Tarrant",
+      "source": "https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire%3F_(British_game_show)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-09-08-mcgwire-62nd-home-run",
+      "date": "1998-09-08",
+      "topic": "sport",
+      "text": "8 September saw St. Louis Cardinals slugger **Mark McGwire** crush his 62nd home run of the baseball season, breaking Roger Maris' 37-year-old Major League Baseball single-season record before a delirious home crowd at Busch Stadium. His summer duel against Chicago Cubs rival Sammy Sosa had captivated international sports fans and temporarily repaired the sport's tarnished image following the bitter 1994 players' strike. Years later, Congressional hearings and performance-enhancing drug admissions would cast a shadow over the milestone, but on that balmy evening, baseball felt entirely magical.",
+      "wiki": "1998 Major League Baseball home run chase",
+      "youtube": "Mark McGwire 62nd home run 1998 historic broadcast",
+      "source": "https://en.wikipedia.org/wiki/1998_Major_League_Baseball_home_run_chase",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-09-12-tekken-3-eu-release",
+      "date": "1998-09-12",
+      "topic": "games",
+      "text": "12 September saw Namco release the home conversion of fighting tour-de-force *Tekken 3* for the **PlayStation** across Europe, pushing Sony's 32-bit hardware to its absolute limit. Introducing capoeira fighter Eddy Gordo, kickboxer Bryan Fury, and martial artist Ling Xiaoyu, the game delivered blistering 60-frames-per-second animation alongside the bizarre volleyball-inspired mini-game *Tekken Ball*. Players rapidly discovered that button-mashing Eddy Gordo's handstand kicks was practically guaranteed to ruin lifelong school friendships.",
+      "wiki": "Tekken 3",
+      "youtube": "Tekken 3 PS1 European release trailer 1998",
+      "source": "https://en.wikipedia.org/wiki/Tekken_3",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-09-13-robbie-williams-millennium",
+      "date": "1998-09-13",
+      "topic": "music",
+      "text": "13 September saw former Take That bad boy **Robbie Williams** score his first solo number one on the UK singles chart with his lavish James Bond-sampling anthem *Millennium*. Borrowing the iconic sweeping strings from Nancy Sinatra's *You Only Live Twice*, the track cast Williams as an arch British secret agent and established him as Britain's premier pop showman. Critics who had written him off as a karaoke has-been following his boy band departure were forced to acknowledge that his imperial solo phase was now in full swing.",
+      "wiki": "Millennium (song)",
+      "youtube": "Robbie Williams Millennium official video 1998",
+      "source": "https://www.officialcharts.com/songs/robbie-williams-millennium/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-09-27-breakdown-triple-threat",
+      "date": "1998-09-27",
+      "topic": "wrestling",
+      "text": "27 September saw the WWF plunge into complete administrative turmoil at *Breakdown* in Hamilton, Ontario, when **The Undertaker** and **Kane** simultaneously pinned Stone Cold Steve Austin in a Triple Threat match. With both monstrous brothers covering the fallen champion at the exact same moment, corporate tyrant **Vince McMahon** sprinted down the ramp, seized the WWF Championship belt, and officially declared the title vacant. Austin was left furious in the ring, promising holy retribution against his boss and guaranteeing that the upcoming pay-per-views would descend into total warfare.",
+      "wiki": "Breakdown: In Your House",
+      "youtube": "Breakdown 1998 Undertaker and Kane pin Austin",
+      "source": "https://en.wikipedia.org/wiki/Breakdown:_In_Your_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19980913/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Millennium",
+          "by": "Robbie Williams"
+        },
+        {
+          "pos": 2,
+          "title": "Sex on the Beach",
+          "by": "T-Spoon"
+        },
+        {
+          "pos": 3,
+          "title": "No Matter What",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 4,
+          "title": "Finally Found",
+          "by": "Honeyz"
+        },
+        {
+          "pos": 5,
+          "title": "Crush",
+          "by": "Jennifer Paige"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (19 September, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-09-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tekken 3",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "TOCA Touring Car Championship",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Colin McRae Rally",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "International Superstar Soccer 98",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 5,
+          "title": "Gran Turismo",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 September 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 September 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19980904&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Lock, Stock and Two Smoking Barrels",
+          "by": "£1,147,448, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Horse Whisperer",
+          "by": "£815,302, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Armageddon",
+          "by": "£796,753, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "The X-Files",
+          "by": "£772,807, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Doctor Dolittle",
+          "by": "£763,425, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Metal Gear Solid",
+    "developer": "Konami Computer Entertainment Japan",
+    "publisher": "Konami",
+    "platforms": [
+      "Sony PlayStation"
+    ],
+    "genre": "Tactical Espionage Action",
+    "director": "Hideo Kojima",
+    "headline": "Shadow Moses, Psycho Mantis, and the Cinematic Revolution",
+    "gameplay": "Directed and produced by Hideo Kojima, *Metal Gear Solid* thrust veteran operative **Solid Snake** into the freezing, blizzard-lashed nuclear disposal facility on **Shadow Moses Island** in Alaska. Tasked with neutralizing a rogue FOXHOUND terrorist unit led by Liquid Snake, the game combined tactical stealth (radar cones, footprint tracking, thermal goggles) with Hollywood-calibre, fully-voiced real-time 3D cinematic cutscenes. The game famously broke the fourth wall: the telekinetic boss Psycho Mantis read the player's PlayStation memory card, commented on saved games, and forced players to plug their controller into port two to evade his mind control.",
+    "reception": "Released in September 1998 in Japan before sweeping across the West, *Metal Gear Solid* generated unprecedented critical delirium. Critics declared it living proof that video games had matured into a premier dramatic storytelling art form.",
+    "impact": "Selling over six million copies, *Metal Gear Solid* popularized the stealth genre into a global mainstream obsession and transformed Hideo Kojima into gaming's first globally recognized auteur director. Its seamless marriage of cinematic narrative, cinematic camera angles, and deeply immersive meta-game mechanics permanently altered the course of game development.",
+    "wiki": "Metal Gear Solid (video game)",
+    "youtube": "Metal Gear Solid 1 original PS1 trailer 1998",
+    "source": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)"
+  }
+};
+window.ALL_DATA['1998-10'] = {
+  "month": "1998-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-10-16-pinochet-london-arrest",
+      "date": "1998-10-16",
+      "topic": "politics",
+      "text": "16 October saw former Chilean military dictator **Augusto Pinochet** arrested by British police while recovering from back surgery at a private clinic in London. Acting on an international extradition warrant issued by crusading Spanish magistrate Baltasar Garzón regarding the torture and disappearance of Spanish citizens, the arrest shattered the traditional assumption that former heads of state enjoyed permanent immunity for crimes against humanity. British legal circles erupted into fierce constitutional debate, while elderly Chilean exiles danced with joy in Trafalgar Square.",
+      "wiki": "Augusto Pinochet's arrest and trial",
+      "youtube": "Augusto Pinochet arrested in London 1998 news report",
+      "source": "https://en.wikipedia.org/wiki/Augusto_Pinochet%27s_arrest_and_trial",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-10-18-judgment-day-austin-ref",
+      "date": "1998-10-18",
+      "topic": "wrestling",
+      "text": "18 October saw absolute anarchy erupt at *Judgment Day* in Rosemont, Illinois, as The Undertaker and Kane fought for the vacant WWF Championship with **\"Stone Cold\" Steve Austin** presiding as referee. Ordered by Vince McMahon to crown a winner on pain of dismissal, Austin instead laid out both monsters with chair shots, counted a simultaneous three-fall against both men, and audaciously declared himself the undisputed champion. An apoplectic McMahon immediately snatched a microphone to scream \"You're fired!\", sending Austin on an unhinged rampage with a cement truck.",
+      "wiki": "Judgment Day: In Your House",
+      "youtube": "Stone Cold referee Undertaker Kane Judgment Day 1998",
+      "source": "https://en.wikipedia.org/wiki/Judgment_Day:_In_Your_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-10-21-game-boy-color-japan",
+      "date": "1998-10-21",
+      "topic": "games",
+      "text": "21 October saw Nintendo launch the **Game Boy Color** handheld console in Japan, banishing nine years of pea-soup green monochromatic screens to the history books. Powered by a zippy 8-bit Z80-derived processor and featuring full backward compatibility that intelligently colorized older Game Boy cartridges, the sleek handheld fit snugly into children's school blazers worldwide. Gamers marvelled at the vibrant full-colour graphics, politely ignoring the fact that it still lacked a built-in screen backlight, requiring acrobatic contortions under bedside lamps.",
+      "wiki": "Game Boy Color",
+      "youtube": "Game Boy Color original Japanese launch commercial 1998",
+      "source": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-10-28-ted-hughes-death",
+      "date": "1998-10-28",
+      "topic": "deaths",
+      "text": "28 October saw British Poet Laureate **Ted Hughes** die of cancer in London at the age of 68. Celebrated for his elemental, visceral verse evoking the predatory beauty of the natural world in collections like *The Hawk in the Rain* and *Crow*, his private life had been permanently haunted by the tragic 1963 suicide of his former wife Sylvia Plath. Just months before his death, Hughes had broken 35 years of stoic silence with *Birthday Letters*, a tender poetic memoir that swept national literary awards.",
+      "wiki": "Ted Hughes",
+      "youtube": "Ted Hughes Poet Laureate obituary 1998 BBC",
+      "source": "https://en.wikipedia.org/wiki/Ted_Hughes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-10-29-john-glenn-discovery",
+      "date": "1998-10-29",
+      "topic": "science",
+      "text": "29 October saw 77-year-old American senator and space pioneer **John Glenn** blast back into orbit aboard Space Shuttle *Discovery*, 36 years after becoming the first American to circle the globe in 1962. Becoming the oldest human ever to travel into the cosmos, Glenn subjected his veteran physique to rigorous geriatric medical tests to understand how weightlessness mirrored the human ageing process. A rapt worldwide audience watched his triumphant return to the stars, marvelling at an astronaut who flatly refused to act his age.",
+      "wiki": "STS-95",
+      "youtube": "John Glenn STS-95 Discovery launch 1998 NASA",
+      "source": "https://en.wikipedia.org/wiki/STS-95",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-10-31-cher-believe-number-one",
+      "date": "1998-10-31",
+      "topic": "music",
+      "text": "31 October saw pop legend **Cher** storm to number one on the UK singles chart with her gargantuan eurodance anthem *Believe*. The track famously pioneered the bold, metallic vocal effect of pitch-correction software **Auto-Tune**, creating an artificial futuristic stutter that sound engineers initially attempted to disguise as a trade secret. Spending seven unbroken weeks at the British summit, the irresistible floor-filler went on to become the best-selling single by a female solo artist in UK chart history.",
+      "wiki": "Believe (Cher song)",
+      "youtube": "Cher Believe official music video 1998",
+      "source": "https://www.officialcharts.com/songs/cher-believe/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19981025/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Believe",
+          "by": "Cher"
+        },
+        {
+          "pos": 2,
+          "title": "Outside",
+          "by": "George Michael"
+        },
+        {
+          "pos": 3,
+          "title": "Sweetest Thing",
+          "by": "U2"
+        },
+        {
+          "pos": 4,
+          "title": "I Just Wanna Be Loved",
+          "by": "Culture Club"
+        },
+        {
+          "pos": 5,
+          "title": "Thank U",
+          "by": "Alanis Morissette"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (17 October, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-10-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "F1 World Grand Prix",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 2,
+          "title": "Tekken 3",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Colin McRae Rally",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "TOCA Touring Car Championship",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "International Superstar Soccer 98",
+          "by": "PlayStation / Nintendo 64"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 October 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 October 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19981002&full=true ; Wikipedia lists There's Something About Mary at No. 1 without giving a source, so this chart is kept",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Elizabeth",
+          "by": "£2,778,432, new"
+        },
+        {
+          "pos": 2,
+          "title": "There's Something About Mary",
+          "by": "£2,026,662, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Saving Private Ryan",
+          "by": "£1,367,408, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Lethal Weapon 4",
+          "by": "£804,147, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Lock, Stock and Two Smoking Barrels",
+          "by": "£624,942, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Fallout 2",
+    "developer": "Black Isle Studios",
+    "publisher": "Interplay Productions",
+    "platforms": [
+      "Windows PC",
+      "Mac OS"
+    ],
+    "genre": "Post-Apocalyptic Role-Playing Game",
+    "director": "Feargus Urquhart / Tim Cain",
+    "headline": "Wasteland Survival, the GECK, and Unapologetic Player Freedom",
+    "gameplay": "Developed by Black Isle Studios under director Feargus Urquhart, *Fallout 2* returned to the retro-futuristic, nuclear-ravaged wasteland of post-apocalyptic California in 2241. As the \"Chosen One\" of the primitive tribal village of Arroyo, players set out across a massive, morally ambiguous wasteland to retrieve the Garden of Eden Creation Kit (**G.E.C.K.**). The game expanded the iconic **S.P.E.C.I.A.L.** system, giving players absolute freedom to solve quests through silver-tongued diplomacy, scientific hacking, stealth, or gruesome tactical turn-based combat with targeted called shots.",
+    "reception": "Arriving on PCs in late October 1998, *Fallout 2* was celebrated for its razor-sharp satirical humor, rich branching dialogue trees, and astonishing scope.",
+    "impact": "*Fallout 2* is universally hailed as one of the greatest computer RPGs ever created, establishing the rich lore, dark comedic tone, and moral complexity that define the multi-billion-dollar *Fallout* franchise today. Its creators went on to found Obsidian Entertainment and shape modern RPG milestones like *Fallout: New Vegas*.",
+    "wiki": "Fallout 2",
+    "youtube": "Fallout 2 original intro 1998",
+    "source": "https://en.wikipedia.org/wiki/Fallout_2"
+  }
+};
+window.ALL_DATA['1998-11'] = {
+  "month": "1998-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-11-15-survivor-series-deadly-game",
+      "date": "1998-11-15",
+      "topic": "wrestling",
+      "text": "15 November saw the WWF stage the 14-man \"Deadly Game\" tournament at *Survivor Series* in St. Louis, culminating in one of the most calculated double-crosses in wrestling history. In the championship final, **The Rock** locked fan-favourite Mankind in the Sharpshooter, prompting company boss **Vince McMahon** to demand the bell be rung despite Mankind never submitting, precisely mirroring the 1997 Montreal Screwjob. The Rock embraced McMahon and was anointed the villainous \"Corporate Champion\", cementing his ascent to the absolute summit of sports entertainment.",
+      "wiki": "Survivor Series (1998)",
+      "youtube": "Survivor Series 1998 The Rock turns corporate Deadly Game",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(1998)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-11-19-half-life-launch",
+      "date": "1998-11-19",
+      "topic": "games",
+      "text": "19 November saw debut studio Valve and publisher Sierra release first-person shooter masterpiece *Half-Life* for the PC, shattering existing conventions of action game design. Placing gamers into the hazardous-environment suit of crowbar-wielding physicist **Gordon Freeman** after a catastrophic resonance cascade at the subterranean **Black Mesa** facility, the game dispensed with traditional pre-rendered cutscenes in favor of real-time scripted narrative. Critics hailed its clever alien artificial intelligence and immersive pacing as nothing short of an artistic revolution.",
+      "wiki": "Half-Life (video game)",
+      "youtube": "Half-Life 1 original PC release trailer 1998 Valve",
+      "source": "https://en.wikipedia.org/wiki/Half-Life_(video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-11-20-iss-zarya-launch",
+      "date": "1998-11-20",
+      "topic": "science",
+      "text": "20 November saw a Russian Proton-K rocket thunder into orbit from the Baikonur Cosmodrome carrying **Zarya**, the foundational 20-ton cargo module of the **International Space Station**. Orbiting 250 miles above Earth, the solar-powered cylindrical craft provided critical electrical power and propulsion for the fledgling orbital complex until American modules could join it. The launch inaugurated an unprecedented era of post-Cold War space cooperation, with Russian and American aerospace engineers peacefully collaborating on humanity's grandest orbital outpost.",
+      "wiki": "Zarya (ISS module)",
+      "youtube": "ISS Zarya launch Baikonur 1998 NASA Roscosmos",
+      "source": "https://en.wikipedia.org/wiki/Zarya_(ISS_module)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-11-21-zelda-ocarina-of-time",
+      "date": "1998-11-21",
+      "topic": "games",
+      "text": "21 November saw Nintendo unleash *The Legend of Zelda: Ocarina of Time* for the **Nintendo 64** in Japan, creating an instant interactive masterpiece that set the gold standard for three-dimensional adventure games. Introducing the ingenious lock-on \"Z-targeting\" mechanic and an enchanting musical ocarina that manipulated time and weather across the realm of **Hyrule**, Shigeru Miyamoto's epic drew ecstatic reviews from gaming critics worldwide. Scores of reviewers abandoned their usual critical composure, unreservedly proclaiming it the finest video game ever crafted.",
+      "wiki": "The Legend of Zelda: Ocarina of Time",
+      "youtube": "Zelda Ocarina of Time original N64 launch commercial 1998",
+      "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-11-27-sega-dreamcast-japan",
+      "date": "1998-11-27",
+      "topic": "tech",
+      "text": "27 November saw Sega launch the **Dreamcast** home console in Japan, fired up by high hopes of reclaiming supremacy from Sony. Armed with a blazing 128-bit processor, a built-in 56k dial-up modem for online gaming, and unusual memory cards featuring mini LCD screens, the compact white box prompted massive overnight queues in Tokyo's Akihabara electronics district. However, acute manufacturing shortages of its PowerVR graphics chips throttled launch supplies, blunting Sega's crucial head-start before the PlayStation 2 was even unveiled.",
+      "wiki": "Dreamcast",
+      "youtube": "Sega Dreamcast Japanese launch day 1998 Akihabara",
+      "source": "https://en.wikipedia.org/wiki/Dreamcast",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19981115/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Believe",
+          "by": "Cher"
+        },
+        {
+          "pos": 2,
+          "title": "Heartbeat / Tragedy",
+          "by": "Steps"
+        },
+        {
+          "pos": 3,
+          "title": "The Bartender and the Thief",
+          "by": "Stereophonics"
+        },
+        {
+          "pos": 4,
+          "title": "If You Buy This Record Your Life Will Be Better",
+          "by": "The Tamperer featuring Maya"
+        },
+        {
+          "pos": 5,
+          "title": "Each Time",
+          "by": "E-17"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (21 November, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-11-21.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Spyro the Dragon",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "TOCA Touring Car Championship",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Tenchu: Stealth Assassins",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Grand Theft Auto",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Formula 1 98",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 November 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 November 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19981106&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Antz",
+          "by": "£1,650,562, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Exorcist",
+          "by": "£1,179,724, reissue"
+        },
+        {
+          "pos": 3,
+          "title": "Snake Eyes",
+          "by": "£743,909, new"
+        },
+        {
+          "pos": 4,
+          "title": "Small Soldiers",
+          "by": "£505,483, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "There's Something About Mary",
+          "by": "£472,924, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Half-Life",
+    "developer": "Valve",
+    "publisher": "Sierra Studios",
+    "platforms": [
+      "Windows PC"
+    ],
+    "genre": "First-Person Shooter",
+    "director": "Gabe Newell / Marc Laidlaw",
+    "headline": "The Resonance Cascade, Crowbars, and the FPS Revolution",
+    "gameplay": "The debut title from Gabe Newell's fledgling studio Valve, *Half-Life* placed players inside the hazard suit of silent theoretical physicist **Gordon Freeman** at the secretive Black Mesa Research Facility in New Mexico. When a routine anti-mass spectrometer experiment triggered a catastrophic \"Resonance Cascade\", dimensional rifts tore open, flooding the complex with hostile alien Xen creatures and ruthless government cleanup commandos. Revolutionizing the genre, the game completely abolished pre-rendered cutscenes: the entire narrative unfolded seamlessly through Freeman's eyes in real-time, uninterrupted by loading pauses or level-clearing score screens.",
+    "reception": "Critics were mesmerized by the cunning artificial intelligence of the Hazardous Environment Combat Unit (HECU) marines, who flanked, flushed Freeman out with grenades, and communicated tactically in real-time.",
+    "impact": "*Half-Life* fundamentally rewritten the grammar of narrative first-person shooters, inspiring every story-driven game that followed from *BioShock* to *Call of Duty*. Furthermore, its flexible engine birthed a golden age of community modding, spawning cultural juggernauts including *Counter-Strike* and *Team Fortress*, and propelled Valve to become the dominant titan of PC gaming.",
+    "wiki": "Half-Life (video game)",
+    "youtube": "Half-Life 1 original 1998 trailer",
+    "source": "https://en.wikipedia.org/wiki/Half-Life_(video_game)"
+  }
+};
+window.ALL_DATA['1998-12'] = {
+  "month": "1998-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1998-12-11-crash-bandicoot-3-warped",
+      "date": "1998-12-11",
+      "topic": "games",
+      "text": "11 December saw Naughty Dog and Sony release platforming triumph *Crash Bandicoot: Warped* for the **PlayStation** across Europe, capping a golden Christmas for the 32-bit console. Sending the spinning marsupial hopping through time-bending portals from prehistoric swamps to medieval castles, the sequel added tiger-riding dashes along the Great Wall of China and plane dogfights against biplanes. Tight controls and vibrant cartoon visuals convinced millions of festive shoppers that spinning bandicoots were vastly superior to Italian plumbers.",
+      "wiki": "Crash Bandicoot: Warped",
+      "youtube": "Crash Bandicoot 3 Warped original PS1 commercial 1998",
+      "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-12-11-zelda-ocarina-uk-release",
+      "date": "1998-12-11",
+      "topic": "games",
+      "text": "11 December saw Nintendo release *The Legend of Zelda: Ocarina of Time* on the **Nintendo 64** across Europe, triggering retail bedlam on British high streets. Widely hailed by gaming publications as the crowning achievement of the medium, stores exhausted their allocations within hours as frantic parents scrambled for golden cartridges. Lucky children who unwrapped it on Christmas morning promptly disappeared into the Water Temple, their festive holidays consumed by grappling hooks and iron boots.",
+      "wiki": "The Legend of Zelda: Ocarina of Time",
+      "youtube": "Zelda Ocarina of Time European launch 1998 N64",
+      "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-12-13-rock-bottom-buried-alive",
+      "date": "1998-12-13",
+      "topic": "wrestling",
+      "text": "13 December saw the WWF visit Vancouver for *Rock Bottom*, headlined by a bone-crunching **Buried Alive** match between \"Stone Cold\" Steve Austin and The Undertaker. Just as the Deadman seemed destined to dump Austin into the grave, Kane erupted from the shadows and used a yellow construction backhoe excavator to pour a massive shovel of earth over The Undertaker, handing Austin the victory and a spot in the 1999 Royal Rumble. Meanwhile, Mankind defeated The Rock with the Mandible Claw, only for corporate boss Vince McMahon to reverse the ruling on an absurd technicality.",
+      "wiki": "Rock Bottom: In Your House",
+      "youtube": "Stone Cold vs Undertaker Buried Alive Rock Bottom 1998",
+      "source": "https://en.wikipedia.org/wiki/Rock_Bottom:_In_Your_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-12-16-operation-desert-fox",
+      "date": "1998-12-16",
+      "topic": "politics",
+      "text": "16 December saw American and British air and naval forces commence **Operation Desert Fox**, launching a punishing four-day bombing campaign against military and security infrastructure across Iraq. Triggered by Saddam Hussein's continued expulsion and obstruction of United Nations weapons inspectors (**UNSCOM**), cruise missiles struck command bunkers and alleged chemical research sites. Sceptics in Washington noted that the fireworks conveniently coincided with the opening salvos of President Clinton's congressional impeachment debate, inspiring cynical comparisons to the Hollywood movie *Wag the Dog*.",
+      "wiki": "1998 bombing of Iraq",
+      "youtube": "Operation Desert Fox strikes Iraq December 1998 news report",
+      "source": "https://en.wikipedia.org/wiki/1998_bombing_of_Iraq",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-12-19-clinton-impeachment",
+      "date": "1998-12-19",
+      "topic": "politics",
+      "text": "19 December saw the United States House of Representatives vote to impeach President **Bill Clinton** on charges of perjury and obstruction of justice arising from the Monica Lewinsky scandal. Becoming only the second president in American history to suffer impeachment after Andrew Johnson in 1868, the bitter partisan vote in Washington exposed deep cultural and political fractures across the republic. Clinton remained characteristically unbowed in the Rose Garden, confident that the required two-thirds majority in the upcoming Senate trial would never be mustered.",
+      "wiki": "Impeachment of Bill Clinton",
+      "youtube": "House impeaches President Bill Clinton December 1998",
+      "source": "https://en.wikipedia.org/wiki/Impeachment_of_Bill_Clinton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-12-25-spice-girls-goodbye-christmas",
+      "date": "1998-12-25",
+      "topic": "music",
+      "text": "25 December saw the **Spice Girls** equal an iconic pop milestone by scoring their third consecutive UK Christmas number one single with the bittersweet farewell ballad *Goodbye*. Matching the record set by **The Beatles** between 1963 and 1965, the single was the group's first release following the shocking departure of Geri Halliwell earlier that summer. Performing as a four-piece, the group proved that their chart momentum remained robust, leaving festive rivals like *Chef's Chocolate Salty Balls* stuck in the runners-up spot.",
+      "wiki": "Goodbye (Spice Girls song)",
+      "youtube": "Spice Girls Goodbye official video 1998 Christmas number 1",
+      "source": "https://www.officialcharts.com/songs/spice-girls-goodbye/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19981220/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Goodbye",
+          "by": "Spice Girls"
+        },
+        {
+          "pos": 2,
+          "title": "Chocolate Salty Balls (P.S. I Love You)",
+          "by": "Chef"
+        },
+        {
+          "pos": 3,
+          "title": "Especially for You",
+          "by": "Denise and Johnny"
+        },
+        {
+          "pos": 4,
+          "title": "Believe",
+          "by": "Cher"
+        },
+        {
+          "pos": 5,
+          "title": "To You I Belong",
+          "by": "B*Witched"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (12 December, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1998-12-12.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 99",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Tomb Raider III",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Spyro the Dragon",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Oddworld: Abe's Exoddus",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Tekken 3",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 December 1998)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 December 1998: https://www.25thframe.co.uk/box-office/box-office.php?chart=19981204&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rush Hour",
+          "by": "£1,809,093, new"
+        },
+        {
+          "pos": 2,
+          "title": "Babe: Pig in the City",
+          "by": "£612,971, new"
+        },
+        {
+          "pos": 3,
+          "title": "Antz",
+          "by": "£527,426, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Out of Sight",
+          "by": "£497,920, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Blade",
+          "by": "£328,447, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "developer": "Nintendo EAD",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo 64"
+    ],
+    "genre": "Action-Adventure",
+    "director": "Toru Osawa / Shigeru Miyamoto",
+    "headline": "Hyrule Field, Z-Targeting, and the Crown Jewel of Gaming",
+    "gameplay": "Supervised by Shigeru Miyamoto, *The Legend of Zelda: Ocarina of Time* translated the open wilderness of Hyrule into full three-dimensional space with unprecedented grace. Following young Link's quest across time—pulling the Master Sword from the Temple of Time to awaken seven years later as an adult—the game solved 3D spatial combat forever by inventing **Z-targeting** (locking onto enemies with circling camera focus). Players galloped across the rolling hills of Hyrule Field on horseback aboard Epona, solved diabolical water level puzzles in the infamous Water Temple, and played melodies on a virtual musical instrument to alter day, night, and weather.",
+    "reception": "Releasing worldwide in late November and December 1998, *Ocarina of Time* received the most ecstatic, reverent reviews in video game history. Renowned UK publication *Edge* awarded it only the second perfect 10/10 in its history, while *Famitsu* bestowed its first-ever 40/40 score. It sold 2.5 million copies in its first 39 days alone, sparking retail shortages that left parents scrambling across the Christmas shopping season.",
+    "impact": "*Ocarina of Time* holds the Guinness World Record as the highest-reviewed video game of all time on Metacritic (99/100). Its groundbreaking innovations—context-sensitive action buttons, lock-on targeting, dynamic horse riding, and sweeping day/night 3D world architecture—became the universal grammar for all modern 3D action-adventure games.",
+    "wiki": "The Legend of Zelda: Ocarina of Time",
+    "youtube": "The Legend of Zelda Ocarina of Time N64 trailer 1998",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time"
+  }
+};
+window.ALL_DATA['1999-01'] = {
+  "month": "1999-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-01-01-euro-launched",
+      "date": "1999-01-01",
+      "topic": "politics",
+      "text": "1 January saw the **euro** come into being in eleven European Union countries. The **United Kingdom** stayed out and kept the pound.",
+      "wiki": "Euro",
+      "youtube": "Euro launch 1 January 1999 news",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-01-04-fingerpoke-of-doom",
+      "date": "1999-01-04",
+      "topic": "wrestling",
+      "text": "4 January saw the **Fingerpoke of Doom**. In the main event of *WCW Monday Nitro* at the Georgia Dome, champion **Kevin Nash** fell flat after a single prod from **Hollywood Hogan**, who took the title and annoyed almost everybody.",
+      "wiki": "Fingerpoke of Doom",
+      "youtube": "Fingerpoke of Doom Hogan Nash Nitro 1999",
+      "source": "https://en.wikipedia.org/wiki/Fingerpoke_of_Doom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-01-09-steps-tragedy-number-one",
+      "date": "1999-01-09",
+      "topic": "music",
+      "text": "9 January saw **Steps** top the singles chart for the first time with *Heartbeat / Tragedy*. The second half is a cover of the **Bee Gees** song that had itself been No. 1 twenty years earlier.",
+      "wiki": "Tragedy (Bee Gees song)",
+      "youtube": "Steps Tragedy official video",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-01-11-league-of-gentlemen",
+      "date": "1999-01-11",
+      "topic": "film",
+      "text": "11 January saw *The League of Gentlemen* arrive on **BBC Two**. Mark Gatiss, Steve Pemberton and Reece Shearsmith play most of the residents of **Royston Vasey**, a northern town best driven through quickly.",
+      "wiki": "The League of Gentlemen",
+      "youtube": "The League of Gentlemen series 1 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-01-12-holby-city-begins",
+      "date": "1999-01-12",
+      "topic": "film",
+      "text": "12 January saw **BBC One** launch *Holby City*, a spin-off from *Casualty* set upstairs in the same hospital. It would keep operating until **2022**.",
+      "wiki": "Holby City",
+      "youtube": "Holby City first episode 1999",
+      "source": "https://en.wikipedia.org/wiki/Holby_City",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1999-01-24-royal-rumble",
+      "date": "1999-01-24",
+      "topic": "wrestling",
+      "text": "24 January saw **Mr McMahon** win the **Royal Rumble** in Anaheim, having promised that Stone Cold Steve Austin had \"no chance in hell\". Being the owner of the company is some help in these matters.",
+      "wiki": "Royal Rumble (1999)",
+      "youtube": "Royal Rumble 1999 McMahon Austin",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(1999)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-01-28-ford-volvo",
+      "date": "1999-01-28",
+      "topic": "politics",
+      "text": "28 January saw **Ford** announce that it was buying **Volvo Cars**. The deal was priced at **$6.45 billion**, and it left the Volvo name shared between the cars and a separate company making lorries.",
+      "wiki": "Volvo Cars",
+      "youtube": "Ford buys Volvo 1999 news",
+      "source": "https://en.wikipedia.org/wiki/Volvo_Cars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-01-30-hoddle-times-interview",
+      "date": "1999-01-30",
+      "topic": "sport",
+      "text": "30 January saw *The Times* publish an interview with England manager **Glenn Hoddle** that caused outrage over his remarks about **disabled people** and reincarnation. He was out of the job within days.",
+      "wiki": "Glenn Hoddle",
+      "youtube": "Glenn Hoddle Times interview 1999 news",
+      "source": "https://en.wikipedia.org/wiki/Glenn_Hoddle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990117/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Little Bit More",
+          "by": "911"
+        },
+        {
+          "pos": 2,
+          "title": "I Want You for Myself",
+          "by": "Another Level / Ghostface Killah"
+        },
+        {
+          "pos": 3,
+          "title": "Heartbeat / Tragedy",
+          "by": "Steps"
+        },
+        {
+          "pos": 4,
+          "title": "Praise You",
+          "by": "Fatboy Slim"
+        },
+        {
+          "pos": 5,
+          "title": "More Than This",
+          "by": "Emmie"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (16 January, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-01-16.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 99",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Tomb Raider III",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Crash Bandicoot 3: Warped",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Turok 2: Seeds of Evil",
+          "by": "Nintendo 64"
+        },
+        {
+          "pos": 5,
+          "title": "TOCA Touring Car Championship",
+          "by": "PlayStation / PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 January 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 January 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990101&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Trek: Insurrection",
+          "by": "£2,706,800, new"
+        },
+        {
+          "pos": 2,
+          "title": "Enemy of the State",
+          "by": "£1,511,188, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Prince of Egypt",
+          "by": "£614,169, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Mask of Zorro",
+          "by": "£604,698, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Parent Trap",
+          "by": "£521,286, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Baldur's Gate",
+    "developer": "BioWare",
+    "publisher": "Interplay",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Role-playing",
+    "headline": "Swords, Sorcery and a Sceptical Head Office",
+    "gameplay": "Create a hero and lead a party of companions across the **Sword Coast**, seen from above. It uses the **Dungeons & Dragons** rules and reached North American shops just before Christmas.",
+    "reception": "Interplay's British office had predicted **zero** UK sales. It was No. 1 on Chart-Track's UK computer game chart by its second week.",
+    "impact": "It was credited with **reviving** the computer role-playing game, and led to *Baldur's Gate II* and, much later, *Baldur's Gate 3*.",
+    "wiki": "Baldur's Gate (video game)",
+    "youtube": "Baldur's Gate 1998 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Baldur's_Gate_(video_game)"
+  }
+};
+window.ALL_DATA['1999-02'] = {
+  "month": "1999-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-02-02-hoddle-sacked",
+      "date": "1999-02-02",
+      "topic": "sport",
+      "text": "2 February saw **Glenn Hoddle** dismissed as **England** manager, three days after his interview with *The Times*. The team was left without a permanent boss in the middle of qualifying for Euro 2000.",
+      "wiki": "Glenn Hoddle",
+      "youtube": "Glenn Hoddle sacked England 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-02-07-king-hussein-dies",
+      "date": "1999-02-07",
+      "topic": "deaths",
+      "text": "7 February saw **King Hussein** of Jordan die after a reign that began in **1952**. His son **Abdullah II** succeeded him.",
+      "wiki": "Hussein of Jordan",
+      "youtube": "King Hussein funeral 1999",
+      "source": "https://en.wikipedia.org/wiki/Hussein_of_Jordan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-02-07-bugs-life-record",
+      "date": "1999-02-07",
+      "topic": "film",
+      "text": "7 February saw *A Bug's Life* end its first weekend with **£4,204,678**, a UK opening record for an animated film. Pixar beat its own mark: the previous best was *Toy Story*.",
+      "wiki": "A Bug's Life",
+      "youtube": "A Bug's Life UK trailer 1999",
+      "source": "https://en.wikipedia.org/wiki/List_of_1999_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-02-12-clinton-acquitted",
+      "date": "1999-02-12",
+      "topic": "politics",
+      "text": "12 February saw **Bill Clinton** acquitted by the US Senate on both articles of **impeachment**. Conviction needed 67 votes, and neither charge came close.",
+      "wiki": "Impeachment of Bill Clinton",
+      "youtube": "Clinton acquitted Senate vote February 1999",
+      "source": "https://en.wikipedia.org/wiki/Impeachment_of_Bill_Clinton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-02-14-st-valentines-day-massacre",
+      "date": "1999-02-14",
+      "topic": "wrestling",
+      "text": "14 February saw **Stone Cold Steve Austin** beat **Vince McMahon** in a steel cage at *St. Valentine's Day Massacre* in Memphis. Paul Wight, formerly the Giant in WCW, made his WWF debut the same night.",
+      "wiki": "St. Valentine's Day Massacre: In Your House",
+      "youtube": "St Valentines Day Massacre 1999 Austin McMahon cage",
+      "source": "https://en.wikipedia.org/wiki/St._Valentine's_Day_Massacre:_In_Your_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-02-16-brit-awards-belle-sebastian",
+      "date": "1999-02-16",
+      "topic": "music",
+      "text": "16 February saw **Belle & Sebastian** win Best British Newcomer at the **Brit Awards**, ahead of chart-toppers **Steps**. The vote was held online, and the newcomers had already made three albums.",
+      "wiki": "1999 Brit Awards",
+      "youtube": "Brit Awards 1999 Belle and Sebastian Steps",
+      "source": "https://en.wikipedia.org/wiki/1999_Brit_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-02-23-queer-as-folk",
+      "date": "1999-02-23",
+      "topic": "film",
+      "text": "23 February saw **Channel 4** begin *Queer as Folk*, Russell T Davies's drama about three gay men in **Manchester's** Canal Street.",
+      "wiki": "Queer as Folk (British TV series)",
+      "youtube": "Queer as Folk 1999 Channel 4 trailer",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-02-24-macpherson-report",
+      "date": "1999-02-24",
+      "topic": "politics",
+      "text": "24 February saw the **Macpherson report** into the murder of **Stephen Lawrence** published. It found the Metropolitan Police investigation incompetent and the force **institutionally racist**.",
+      "wiki": "Murder of Stephen Lawrence",
+      "youtube": "Macpherson report Stephen Lawrence 1999 news",
+      "source": "https://en.wikipedia.org/wiki/Murder_of_Stephen_Lawrence",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-02-27-baby-one-more-time",
+      "date": "1999-02-27",
+      "topic": "music",
+      "text": "27 February saw **Britney Spears** at No. 1 with *...Baby One More Time*, her first single. It sold **463,722** copies in its opening week.",
+      "wiki": "...Baby One More Time (song)",
+      "youtube": "Britney Spears Baby One More Time video",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990214/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Fly Away",
+          "by": "Lenny Kravitz"
+        },
+        {
+          "pos": 2,
+          "title": "Maria",
+          "by": "Blondie"
+        },
+        {
+          "pos": 3,
+          "title": "Changes",
+          "by": "2Pac"
+        },
+        {
+          "pos": 4,
+          "title": "Protect Your Mind (For the Love of a Princess)",
+          "by": "DJ Sakin & Friends"
+        },
+        {
+          "pos": 5,
+          "title": "One Week",
+          "by": "Barenaked Ladies"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (20 February, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-02-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "SimCity 3000",
+          "by": "PC"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars: Rogue Squadron",
+          "by": "Nintendo 64 / PC"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA 99",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Premier Manager 99",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "The Legend of Zelda: Ocarina of Time",
+          "by": "Nintendo 64"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 February 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 February 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990205&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Bug's Life",
+          "by": "£4,204,678, new"
+        },
+        {
+          "pos": 2,
+          "title": "Shakespeare in Love",
+          "by": "£1,679,818, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Stepmom",
+          "by": "£569,854, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Little Voice",
+          "by": "£530,543, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Practical Magic",
+          "by": "£339,803, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Metal Gear Solid",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Stealth action",
+    "headline": "Hiding in Plain Sight",
+    "gameplay": "Guide **Solid Snake** through Shadow Moses, a nuclear weapons facility seized by the rogue unit **FOXHOUND**, preferably without being noticed. It reached Europe on **22 February**.",
+    "reception": "The UK's *Official PlayStation Magazine* called it \"the best game ever made\". It went to No. 1 in the UK.",
+    "impact": "It sold about **400,000** copies in the UK during 1999, putting it among the year's three best sellers.",
+    "wiki": "Metal Gear Solid (1998 video game)",
+    "youtube": "Metal Gear Solid PlayStation 1998 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)"
+  }
+};
+window.ALL_DATA['1999-03'] = {
+  "month": "1999-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-03-02-dusty-springfield-dies",
+      "date": "1999-03-02",
+      "topic": "deaths",
+      "text": "2 March saw **Dusty Springfield** die at 59. Born Mary O'Brien, she was one of the most successful British singers of the **1960s**.",
+      "wiki": "Dusty Springfield",
+      "youtube": "Dusty Springfield obituary 1999",
+      "source": "https://en.wikipedia.org/wiki/Dusty_Springfield",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-03-05-news-at-ten-ends",
+      "date": "1999-03-05",
+      "topic": "film",
+      "text": "5 March saw **ITV** broadcast *News at Ten* for the last time after nearly 32 years. It would turn out to be less final than it sounded.",
+      "wiki": "ITV News at Ten",
+      "youtube": "News at Ten final edition March 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-03-07-stanley-kubrick-dies",
+      "date": "1999-03-07",
+      "topic": "deaths",
+      "text": "7 March saw **Stanley Kubrick** die at 70. The director's last film, *Eyes Wide Shut*, had still to reach cinemas.",
+      "wiki": "Stanley Kubrick",
+      "youtube": "Stanley Kubrick death news 1999",
+      "source": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-03-12-doctor-who-comic-relief",
+      "date": "1999-03-12",
+      "topic": "film",
+      "text": "12 March saw **Rowan Atkinson** play the Doctor in *The Curse of Fatal Death*, a four-part spoof written for **Comic Relief** on BBC One.",
+      "wiki": "Doctor Who and the Curse of Fatal Death",
+      "youtube": "Doctor Who Curse of Fatal Death Rowan Atkinson",
+      "source": "https://en.wikipedia.org/wiki/Doctor_Who_and_the_Curse_of_Fatal_Death",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-03-17-rod-hull-dies",
+      "date": "1999-03-17",
+      "topic": "deaths",
+      "text": "17 March saw **Rod Hull** die at 63. Few entertainers have been so thoroughly upstaged by their own arm, which was usually inside **Emu**.",
+      "wiki": "Rod Hull",
+      "youtube": "Rod Hull and Emu Parkinson",
+      "source": "https://en.wikipedia.org/wiki/Rod_Hull",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-03-21-round-the-world-balloon",
+      "date": "1999-03-21",
+      "topic": "science",
+      "text": "21 March saw **Bertrand Piccard** and **Brian Jones** complete the first non-stop balloon flight **around the world**. *Breitling Orbiter 3* was built in Bristol.",
+      "wiki": "Breitling Orbiter 3",
+      "youtube": "Breitling Orbiter 3 round the world balloon 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-03-21-shakespeare-in-love-oscars",
+      "date": "1999-03-21",
+      "topic": "film",
+      "text": "21 March saw *Shakespeare in Love* win **seven Oscars**, Best Picture among them. *Saving Private Ryan* went home with five.",
+      "wiki": "71st Academy Awards",
+      "youtube": "Shakespeare in Love Best Picture Oscars 1999",
+      "source": "https://en.wikipedia.org/wiki/71st_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-03-21-ernie-wise-dies",
+      "date": "1999-03-21",
+      "topic": "deaths",
+      "text": "21 March saw **Ernie Wise** die at 73, nearly fifteen years after his partner **Eric Morecambe**.",
+      "wiki": "Ernie Wise",
+      "youtube": "Ernie Wise obituary Morecambe and Wise",
+      "source": "https://en.wikipedia.org/wiki/Ernie_Wise",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-03-24-nato-bombs-yugoslavia",
+      "date": "1999-03-24",
+      "topic": "politics",
+      "text": "24 March saw **NATO** begin air strikes on **Yugoslavia** over its actions in Kosovo. The bombing would go on until 10 June.",
+      "wiki": "NATO bombing of Yugoslavia",
+      "youtube": "NATO bombing Yugoslavia March 1999 news",
+      "source": "https://en.wikipedia.org/wiki/NATO_bombing_of_Yugoslavia",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-03-28-wrestlemania-xv",
+      "date": "1999-03-28",
+      "topic": "wrestling",
+      "text": "28 March saw **Stone Cold Steve Austin** beat **The Rock** for the WWF Championship at *WrestleMania XV* in Philadelphia. More than **20,000** tickets were sold.",
+      "wiki": "WrestleMania XV",
+      "youtube": "WrestleMania XV Austin vs The Rock",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_XV",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990314/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "When the Going Gets Tough",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 2,
+          "title": "Better Best Forgotten",
+          "by": "Steps"
+        },
+        {
+          "pos": 3,
+          "title": "...Baby One More Time",
+          "by": "Britney Spears"
+        },
+        {
+          "pos": 4,
+          "title": "We Like to Party! (The Vengabus)",
+          "by": "Vengaboys"
+        },
+        {
+          "pos": 5,
+          "title": "You Stole the Sun from My Heart",
+          "by": "Manic Street Preachers"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (20 March, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-03-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Metal Gear Solid",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "South Park",
+          "by": "Nintendo 64 / PC"
+        },
+        {
+          "pos": 3,
+          "title": "A Bug's Life",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Premier Manager 99",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA 99",
+          "by": "PlayStation / PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 March 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 March 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990305&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Bug's Life",
+          "by": "£1,509,076, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "The Thin Red Line",
+          "by": "£1,134,952, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "You've Got Mail",
+          "by": "£897,972, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Shakespeare in Love",
+          "by": "£820,286, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "This Year's Love",
+          "by": "£460,933, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Championship Manager 3",
+    "developer": "Sports Interactive",
+    "publisher": "Eidos Interactive",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Football management",
+    "headline": "Spreadsheets at Three O'Clock on a Saturday",
+    "gameplay": "The first of a new generation of the series, with a rebuilt interface, a better **match engine** and proper reserve and youth squads. Up to **16 managers** could play over a network. It came out on **26 March**.",
+    "reception": "*PC Zone* gave it **93%**, praising the depth of its database but not its speed on older machines.",
+    "impact": "It was No. 1 on the UK all-formats chart by 10 April and sold **170,000** copies in the UK.",
+    "wiki": "Championship Manager 3",
+    "youtube": "Championship Manager 3 1999 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Championship_Manager_3"
+  }
+};
+window.ALL_DATA['1999-04'] = {
+  "month": "1999-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-04-01-minimum-wage",
+      "date": "1999-04-01",
+      "topic": "politics",
+      "text": "1 April saw the UK's first national **minimum wage** take effect, at **£3.60** an hour for adults and £3.00 for those under 22.",
+      "wiki": "National Minimum Wage Act 1998",
+      "youtube": "National minimum wage 1999 £3.60 news",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-04-05-lockerbie-suspects",
+      "date": "1999-04-05",
+      "topic": "politics",
+      "text": "5 April saw two Libyans accused of the **Lockerbie** bombing flown to the Netherlands. They were to be tried under **Scots law** at a disused US air base.",
+      "wiki": "Pan Am Flight 103 bombing trial",
+      "youtube": "Lockerbie suspects handed over April 1999",
+      "source": "https://en.wikipedia.org/wiki/Pan_Am_Flight_103_bombing_trial",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-04-06-mamma-mia-opens",
+      "date": "1999-04-06",
+      "topic": "music",
+      "text": "6 April saw *Mamma Mia!* open at the **Prince Edward Theatre** in the West End. Catherine Johnson's story was built around existing **ABBA** songs.",
+      "wiki": "Mamma Mia! (musical)",
+      "youtube": "Mamma Mia musical West End 1999",
+      "source": "https://en.wikipedia.org/wiki/Mamma_Mia!_(musical)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-04-09-bskyb-man-utd-blocked",
+      "date": "1999-04-09",
+      "topic": "sport",
+      "text": "9 April saw the government block **BSkyB's** takeover of **Manchester United**.",
+      "wiki": "Manchester United F.C.",
+      "youtube": "BSkyB Manchester United takeover blocked 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-04-12-bob-the-builder",
+      "date": "1999-04-12",
+      "topic": "film",
+      "text": "12 April saw *Bob the Builder* start work on **BBC One**. Keith Chapman's cheerful contractor was not yet a threat to the pop charts.",
+      "wiki": "Bob the Builder",
+      "youtube": "Bob the Builder first episode 1999",
+      "source": "https://en.wikipedia.org/wiki/Bob_the_Builder",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1999-04-17-martine-mccutcheon-number-one",
+      "date": "1999-04-17",
+      "topic": "music",
+      "text": "17 April saw **Martine McCutcheon** at No. 1 with *Perfect Moment*, not long after Tiffany's exit from *EastEnders*.",
+      "wiki": "Martine McCutcheon",
+      "youtube": "Martine McCutcheon Perfect Moment",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-04-20-columbine",
+      "date": "1999-04-20",
+      "topic": "politics",
+      "text": "20 April saw two pupils kill **13 people** at **Columbine High School** in Colorado before taking their own lives.",
+      "wiki": "Columbine High School massacre",
+      "youtube": "Columbine High School news report April 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-04-25-backlash",
+      "date": "1999-04-25",
+      "topic": "wrestling",
+      "text": "25 April saw **Steve Austin** and **The Rock** meet again at the first *Backlash*, in Providence, Rhode Island. **Shane McMahon** was the referee, in the loosest sense.",
+      "wiki": "Backlash (1999)",
+      "youtube": "Backlash 1999 Austin vs The Rock",
+      "source": "https://en.wikipedia.org/wiki/Backlash_(1999)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-04-26-jill-dando-murdered",
+      "date": "1999-04-26",
+      "topic": "politics",
+      "text": "26 April saw the *Crimewatch* presenter **Jill Dando** shot dead outside her home in **Fulham**.",
+      "wiki": "Murder of Jill Dando",
+      "youtube": "Jill Dando news report April 1999",
+      "source": "https://en.wikipedia.org/wiki/Murder_of_Jill_Dando",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-04-30-london-nail-bombs",
+      "date": "1999-04-30",
+      "topic": "politics",
+      "text": "30 April saw a nail bomb explode in the **Admiral Duncan** pub in Soho, the third attack in **three weekends** after Brixton and Brick Lane. **David Copeland** was arrested.",
+      "wiki": "1999 London nail bombings",
+      "youtube": "London nail bombings 1999 news Admiral Duncan",
+      "source": "https://en.wikipedia.org/wiki/1999_London_nail_bombings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990411/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Perfect Moment",
+          "by": "Martine McCutcheon"
+        },
+        {
+          "pos": 2,
+          "title": "Flat Beat",
+          "by": "Mr. Oizo"
+        },
+        {
+          "pos": 3,
+          "title": "My Name Is",
+          "by": "Eminem"
+        },
+        {
+          "pos": 4,
+          "title": "Turn Around",
+          "by": "Phats & Small"
+        },
+        {
+          "pos": 5,
+          "title": "Thank ABBA for the Music",
+          "by": "Various Artists"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (10 April, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-04-10.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Championship Manager 3",
+          "by": "PC"
+        },
+        {
+          "pos": 2,
+          "title": "The Rugrats",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Metal Gear Solid",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "FIFA 99",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "A Bug's Life",
+          "by": "PlayStation / PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 April 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 April 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990402&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Rugrats Movie",
+          "by": "£1,403,862, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Plunkett & Macleane",
+          "by": "£760,281, new"
+        },
+        {
+          "pos": 3,
+          "title": "Payback",
+          "by": "£707,689, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Waking Ned",
+          "by": "£606,631, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Shakespeare in Love",
+          "by": "£507,396, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Ridge Racer Type 4",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Racing",
+    "headline": "Real Racing Roots",
+    "gameplay": "Join one of **four teams**, each with its own manager and story, and slide around corners in one of more than **300 cars**. It reached Europe on **16 April**.",
+    "reception": "*Official UK PlayStation Magazine* said it combined \"immediate gameplay and real depth\". Some reviewers found the drifting too light.",
+    "impact": "It was No. 2 in the UK by mid-May, and is often named as the best of the PlayStation *Ridge Racer* games.",
+    "wiki": "Ridge Racer Type 4",
+    "youtube": "Ridge Racer Type 4 intro PlayStation",
+    "source": "https://en.wikipedia.org/wiki/Ridge_Racer_Type_4"
+  }
+};
+window.ALL_DATA['1999-05'] = {
+  "month": "1999-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-05-01-andrew-motion-laureate",
+      "date": "1999-05-01",
+      "topic": "politics",
+      "text": "1 May saw **Andrew Motion** become **Poet Laureate**, following Ted Hughes. He would hold the post for ten years.",
+      "wiki": "Andrew Motion",
+      "youtube": "Andrew Motion Poet Laureate 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1999-05-06-devolved-elections",
+      "date": "1999-05-06",
+      "topic": "politics",
+      "text": "6 May saw the first elections to the **Scottish Parliament** and the **Welsh Assembly**. Labour and the Liberal Democrats went on to share power in Edinburgh, with **Donald Dewar** as First Minister.",
+      "wiki": "1999 Scottish Parliament election",
+      "youtube": "Scottish Parliament election 1999 news",
+      "source": "https://en.wikipedia.org/wiki/1999_Scottish_Parliament_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-05-16-no-mercy-manchester",
+      "date": "1999-05-16",
+      "topic": "wrestling",
+      "text": "16 May saw the WWF bring *No Mercy* to **Manchester**, a pay-per-view for British viewers only. **Steve Austin** kept the WWF Championship.",
+      "wiki": "No Mercy (1999)",
+      "youtube": "WWF No Mercy UK 1999 Manchester",
+      "source": "https://en.wikipedia.org/wiki/1999_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-05-22-boyzone-you-needed-me",
+      "date": "1999-05-22",
+      "topic": "music",
+      "text": "22 May saw **Boyzone** top the chart with *You Needed Me*, denying **Geri Halliwell** and *Look at Me* the No. 1 for her first solo single.",
+      "wiki": "Boyzone",
+      "youtube": "Boyzone You Needed Me video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990516/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1999-05-23-owen-hart-dies",
+      "date": "1999-05-23",
+      "topic": "wrestling",
+      "text": "23 May saw **Owen Hart** fall to his death while being lowered into the ring at *Over the Edge* in **Kansas City**. The show carried on.",
+      "wiki": "Death of Owen Hart",
+      "youtube": "Owen Hart tribute Raw is Owen",
+      "source": "https://en.wikipedia.org/wiki/Death_of_Owen_Hart",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-05-26-man-utd-treble",
+      "date": "1999-05-26",
+      "topic": "sport",
+      "text": "26 May saw **Manchester United** win the **Champions League** and complete the Treble. They trailed Bayern Munich 1–0 until injury time, when **Teddy Sheringham** and **Ole Gunnar Solskjær** both scored.",
+      "wiki": "1999 UEFA Champions League final",
+      "youtube": "Manchester United Bayern Munich 1999 final injury time",
+      "source": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-05-30-notting-hill-number-one",
+      "date": "1999-05-30",
+      "topic": "film",
+      "text": "30 May saw *Notting Hill* at No. 1 with a weekend of **£4,323,678**. **Hugh Grant** plays a bookseller who falls for a film star, played by **Julia Roberts**.",
+      "wiki": "Notting Hill (film)",
+      "youtube": "Notting Hill trailer 1999",
+      "source": "https://en.wikipedia.org/wiki/List_of_1999_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990516/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "You Needed Me",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 2,
+          "title": "Look at Me",
+          "by": "Geri Halliwell"
+        },
+        {
+          "pos": 3,
+          "title": "That Don't Impress Me Much",
+          "by": "Shania Twain"
+        },
+        {
+          "pos": 4,
+          "title": "I Want It That Way",
+          "by": "Backstreet Boys"
+        },
+        {
+          "pos": 5,
+          "title": "No Scrubs",
+          "by": "TLC"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 May, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-05-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Grand Theft Auto: London 1969",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Ridge Racer Type 4",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Championship Manager 3",
+          "by": "PC"
+        },
+        {
+          "pos": 4,
+          "title": "Grand Theft Auto",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA 99",
+          "by": "PlayStation / PC / Nintendo 64"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 May 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 May 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990507&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Still Know What You Did Last Summer",
+          "by": "£802,498, new"
+        },
+        {
+          "pos": 2,
+          "title": "Forces of Nature",
+          "by": "£730,208, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Waterboy",
+          "by": "£620,141, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "eXistenZ",
+          "by": "£286,137, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "8mm",
+          "by": "£282,815, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Grand Theft Auto: London 1969",
+    "developer": "Rockstar Canada",
+    "publisher": "Rockstar Games",
+    "platforms": [
+      "PlayStation",
+      "MS-DOS",
+      "Windows"
+    ],
+    "genre": "Action",
+    "headline": "You're Nicked",
+    "gameplay": "A mission pack that moves *Grand Theft Auto* to **London** in the 1960s, with the cars and the slang to match. It came out on **30 April**.",
+    "reception": "It was No. 1 on the UK all-formats chart by **15 May**, with the original game back in the top five beside it.",
+    "impact": "A follow-up, *London 1961*, appeared the same year as a free download for the PC.",
+    "wiki": "Grand Theft Auto: London 1969",
+    "youtube": "Grand Theft Auto London 1969 PlayStation",
+    "source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969"
+  }
+};
+window.ALL_DATA['1999-06'] = {
+  "month": "1999-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-06-01-napster",
+      "date": "1999-06-01",
+      "topic": "tech",
+      "text": "1 June saw **Napster** launched by Shawn Fanning and Sean Parker. It let users swap **MP3** files directly, and the record industry was not among its admirers.",
+      "wiki": "Napster",
+      "youtube": "Napster 1999 file sharing news",
+      "source": "https://en.wikipedia.org/wiki/1999",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-06-08-aitken-jailed",
+      "date": "1999-06-08",
+      "topic": "politics",
+      "text": "8 June saw former cabinet minister **Jonathan Aitken** jailed for **18 months** for perjury. It arose from his failed libel case against *The Guardian*.",
+      "wiki": "Jonathan Aitken",
+      "youtube": "Jonathan Aitken jailed 1999 news",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-06-10-nato-suspends-strikes",
+      "date": "1999-06-10",
+      "topic": "politics",
+      "text": "10 June saw **NATO** suspend its bombing after **78 days**, as Yugoslav forces agreed to leave **Kosovo**.",
+      "wiki": "NATO bombing of Yugoslavia",
+      "youtube": "Kosovo war ends June 1999 news",
+      "source": "https://en.wikipedia.org/wiki/NATO_bombing_of_Yugoslavia",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-06-13-matrix-number-one",
+      "date": "1999-06-13",
+      "topic": "film",
+      "text": "13 June saw *The Matrix* reach No. 1 at the UK box office. **Keanu Reeves** plays a hacker who learns that the world is a simulation, and that he is rather good at kung fu.",
+      "wiki": "The Matrix",
+      "youtube": "The Matrix trailer 1999",
+      "source": "https://en.wikipedia.org/wiki/List_of_1999_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-06-16-screaming-lord-sutch-dies",
+      "date": "1999-06-16",
+      "topic": "deaths",
+      "text": "16 June saw **Screaming Lord Sutch** found dead at 58. The founder of the **Official Monster Raving Loony Party** had lost more parliamentary elections than anyone else.",
+      "wiki": "Screaming Lord Sutch",
+      "youtube": "Screaming Lord Sutch tribute",
+      "source": "https://en.wikipedia.org/wiki/Screaming_Lord_Sutch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-06-19-edward-sophie-wedding",
+      "date": "1999-06-19",
+      "topic": "politics",
+      "text": "19 June saw **Prince Edward** marry **Sophie Rhys-Jones** at St George's Chapel, Windsor. He became **Earl of Wessex** a few hours before the ceremony.",
+      "wiki": "Wedding of Prince Edward and Sophie Rhys-Jones",
+      "youtube": "Edward and Sophie wedding 1999 Windsor",
+      "source": "https://en.wikipedia.org/wiki/Wedding_of_Prince_Edward_and_Sophie_Rhys-Jones",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-06-19-s-club-7-number-one",
+      "date": "1999-06-19",
+      "topic": "music",
+      "text": "19 June saw **S Club 7** at No. 1 with their first single, *Bring It All Back*. The group was assembled by **Simon Fuller** after the Spice Girls dispensed with him.",
+      "wiki": "S Club 7",
+      "youtube": "S Club 7 Bring It All Back video",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-06-20-cricket-world-cup-final",
+      "date": "1999-06-20",
+      "topic": "sport",
+      "text": "20 June saw **Australia** beat Pakistan by **eight wickets** at Lord's to win the Cricket World Cup.",
+      "wiki": "1999 Cricket World Cup final",
+      "youtube": "1999 Cricket World Cup final Australia Pakistan",
+      "source": "https://en.wikipedia.org/wiki/1999_Cricket_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-06-26-millennium-stadium-opens",
+      "date": "1999-06-26",
+      "topic": "sport",
+      "text": "26 June saw Cardiff's **Millennium Stadium** stage its first big match. **Wales** beat **South Africa** 29–19 in a ground that was still being finished.",
+      "wiki": "Millennium Stadium",
+      "youtube": "Wales South Africa 1999 Millennium Stadium first match",
+      "source": "https://en.wikipedia.org/wiki/Millennium_Stadium",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-06-27-king-of-the-ring",
+      "date": "1999-06-27",
+      "topic": "wrestling",
+      "text": "27 June saw **Vince** and **Shane McMahon** beat Steve Austin in a ladder match at *King of the Ring*. The prize was control of the WWF.",
+      "wiki": "King of the Ring (1999)",
+      "youtube": "King of the Ring 1999 ladder match Austin McMahons",
+      "source": "https://en.wikipedia.org/wiki/1999_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-06-30-man-utd-fa-cup-withdrawal",
+      "date": "1999-06-30",
+      "topic": "sport",
+      "text": "30 June saw holders **Manchester United** pull out of the next season's **FA Cup** to play in FIFA's Club World Championship.",
+      "wiki": "1999–2000 FA Cup",
+      "youtube": "Manchester United withdraw FA Cup 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990613/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bring It All Back",
+          "by": "S Club 7"
+        },
+        {
+          "pos": 2,
+          "title": "Beautiful Stranger",
+          "by": "Madonna"
+        },
+        {
+          "pos": 3,
+          "title": "Everybody's Free (To Wear Sunscreen)",
+          "by": "Baz Luhrmann"
+        },
+        {
+          "pos": 4,
+          "title": "That Don't Impress Me Much",
+          "by": "Shania Twain"
+        },
+        {
+          "pos": 5,
+          "title": "Sweet Like Chocolate",
+          "by": "Shanks & Bigfoot"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (12 June, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-06-12.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gran Turismo",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars Episode I: Racer",
+          "by": "PC / Nintendo 64"
+        },
+        {
+          "pos": 3,
+          "title": "Final Fantasy VII",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Grand Theft Auto: London 1969",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Grand Theft Auto",
+          "by": "PlayStation / PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 June 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 June 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990604&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Notting Hill",
+          "by": "£3,004,696, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "She's All That",
+          "by": "£655,255, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Human Traffic",
+          "by": "£434,261, new"
+        },
+        {
+          "pos": 4,
+          "title": "The King and I",
+          "by": "£376,526, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "My Favorite Martian",
+          "by": "£353,283, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Driver",
+    "developer": "Reflections Interactive",
+    "publisher": "GT Interactive",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Driving",
+    "headline": "The Getaway, Made in Newcastle",
+    "gameplay": "Play **John Tanner**, an undercover policeman working as a getaway driver in Miami, San Francisco, Los Angeles and New York. The chases owe a good deal to 1970s films. It came out on **25 June**.",
+    "reception": "Reviews were very favourable, and it had sold more than **one million** copies by early August.",
+    "impact": "It spent the summer at No. 1 in the UK and started a series. The PC version hides a bonus city: **Newcastle**, the studio's home.",
+    "wiki": "Driver (video game)",
+    "youtube": "Driver PlayStation 1999 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Driver_(video_game)"
+  }
+};
+window.ALL_DATA['1999-07'] = {
+  "month": "1999-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-07-01-scottish-parliament-opens",
+      "date": "1999-07-01",
+      "topic": "politics",
+      "text": "1 July saw the Queen open the **Scottish Parliament**, which took up its powers the same day.",
+      "wiki": "Scottish Parliament",
+      "youtube": "Scottish Parliament opening 1 July 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-07-04-nick-leeson-home",
+      "date": "1999-07-04",
+      "topic": "politics",
+      "text": "4 July saw **Nick Leeson** come home after more than four years in prison in **Singapore**. His trading losses had brought down Barings Bank in 1995.",
+      "wiki": "Nick Leeson",
+      "youtube": "Nick Leeson released returns 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-07-15-sopranos-channel-4",
+      "date": "1999-07-15",
+      "topic": "film",
+      "text": "15 July saw *The Sopranos* begin on **Channel 4**. James Gandolfini plays a **New Jersey** mob boss who takes his panic attacks to a psychiatrist.",
+      "wiki": "The Sopranos",
+      "youtube": "The Sopranos series 1 trailer",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-07-16-jfk-jr-dies",
+      "date": "1999-07-16",
+      "topic": "deaths",
+      "text": "16 July saw **John F. Kennedy Jr.** killed with his wife Carolyn and her sister when the light aircraft he was flying crashed off **Martha's Vineyard**.",
+      "wiki": "John F. Kennedy Jr. plane crash",
+      "youtube": "JFK Jr plane crash news July 1999",
+      "source": "https://en.wikipedia.org/wiki/John_F._Kennedy_Jr._plane_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-07-17-livin-la-vida-loca",
+      "date": "1999-07-17",
+      "topic": "music",
+      "text": "17 July saw **Ricky Martin** at No. 1 with *Livin' la Vida Loca*, keeping out new arrivals from Steps.",
+      "wiki": "Livin' la Vida Loca",
+      "youtube": "Ricky Martin Livin la Vida Loca video",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-07-18-phantom-menace-record",
+      "date": "1999-07-18",
+      "topic": "film",
+      "text": "18 July saw *Star Wars: Episode I – The Phantom Menace* finish its first UK weekend with a record **£9,528,131**. It was the first new *Star Wars* film since 1983.",
+      "wiki": "Star Wars: Episode I – The Phantom Menace",
+      "youtube": "Phantom Menace UK premiere 1999",
+      "source": "https://en.wikipedia.org/wiki/List_of_1999_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-07-22-channel-4-test-cricket",
+      "date": "1999-07-22",
+      "topic": "sport",
+      "text": "22 July saw **Channel 4** show its first **Test match**, ending the BBC's long hold on live home Test cricket.",
+      "wiki": "Test cricket",
+      "youtube": "Channel 4 cricket 1999 first Test",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-07-25-fully-loaded",
+      "date": "1999-07-25",
+      "topic": "wrestling",
+      "text": "25 July saw **Steve Austin** beat **The Undertaker** in a First Blood match at *Fully Loaded* in Buffalo. Under the stipulation, Vince McMahon had to leave WWF television.",
+      "wiki": "Fully Loaded (1999)",
+      "youtube": "Fully Loaded 1999 Austin Undertaker First Blood",
+      "source": "https://en.wikipedia.org/wiki/Fully_Loaded_(1999)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990718/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Livin' la Vida Loca",
+          "by": "Ricky Martin"
+        },
+        {
+          "pos": 2,
+          "title": "Love's Got a Hold on My Heart",
+          "by": "Steps"
+        },
+        {
+          "pos": 3,
+          "title": "9PM (Till I Come)",
+          "by": "ATB"
+        },
+        {
+          "pos": 4,
+          "title": "Wild Wild West",
+          "by": "Will Smith"
+        },
+        {
+          "pos": 5,
+          "title": "Boom, Boom, Boom, Boom!!",
+          "by": "Vengaboys"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (17 July, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-07-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Driver",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "V-Rally 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Bugs Bunny: Lost in Time",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Aliens Versus Predator",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Gran Turismo",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 July 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 July 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990702&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Mummy",
+          "by": "£2,535,195, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Entrapment",
+          "by": "£1,374,600, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Matrix",
+          "by": "£1,079,406, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Notting Hill",
+          "by": "£773,673, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "Cruel Intentions",
+          "by": "£401,240, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Silent Hill",
+    "developer": "Konami (Team Silent)",
+    "publisher": "Konami",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Survival horror",
+    "headline": "Mind the Fog",
+    "gameplay": "**Harry Mason** searches a deserted American town for his missing daughter. The **fog** and darkness hide the limits of the console, and quite a lot else. It reached Europe on **16 July**.",
+    "reception": "*Edge* called it \"a near-perfect sim nightmare\". Comparisons with *Resident Evil* were frequent, but this was a quieter sort of dread.",
+    "impact": "It sold over **two million** copies and began a long series.",
+    "wiki": "Silent Hill (video game)",
+    "youtube": "Silent Hill 1999 PlayStation intro",
+    "source": "https://en.wikipedia.org/wiki/Silent_Hill_(video_game)"
+  }
+};
+window.ALL_DATA['1999-08'] = {
+  "month": "1999-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-08-09-charles-kennedy-leader",
+      "date": "1999-08-09",
+      "topic": "politics",
+      "text": "9 August saw **Charles Kennedy** elected leader of the **Liberal Democrats** after Paddy Ashdown stood down. He beat Simon Hughes in the final round with **57%**.",
+      "wiki": "Charles Kennedy",
+      "youtube": "Charles Kennedy elected Lib Dem leader 1999",
+      "source": "https://en.wikipedia.org/wiki/Charles_Kennedy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-08-11-total-eclipse",
+      "date": "1999-08-11",
+      "topic": "science",
+      "text": "11 August saw a **total solar eclipse** cross **Cornwall** and Devon on its way over Europe. It was one of the most watched in history, cloud permitting.",
+      "wiki": "Solar eclipse of August 11, 1999",
+      "youtube": "Total solar eclipse Cornwall 11 August 1999 BBC",
+      "source": "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_11,_1999",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-08-17-izmit-earthquake",
+      "date": "1999-08-17",
+      "topic": "politics",
+      "text": "17 August saw a magnitude **7.6** earthquake strike **İzmit** in north-west Turkey. The official death toll passed 18,000.",
+      "wiki": "1999 İzmit earthquake",
+      "youtube": "Izmit earthquake Turkey August 1999 news",
+      "source": "https://en.wikipedia.org/wiki/1999_%C4%B0zmit_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-08-20-tony-martin-shooting",
+      "date": "1999-08-20",
+      "topic": "politics",
+      "text": "20 August saw Norfolk farmer **Tony Martin** shoot two burglars at his home, killing one. The case set off a long argument over how far a **householder** may go.",
+      "wiki": "Tony Martin (farmer)",
+      "youtube": "Tony Martin farmer case news",
+      "source": "https://en.wikipedia.org/wiki/Tony_Martin_(farmer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-08-21-westlife-if-i-let-you-go",
+      "date": "1999-08-21",
+      "topic": "music",
+      "text": "21 August saw **Westlife** at No. 1 with *If I Let You Go*, their **second chart-topper** from two releases.",
+      "wiki": "If I Let You Go",
+      "youtube": "Westlife If I Let You Go video",
+      "source": "https://en.wikipedia.org/wiki/If_I_Let_You_Go",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1999-08-22-summerslam",
+      "date": "1999-08-22",
+      "topic": "wrestling",
+      "text": "22 August saw **Mankind** win the WWF Championship at *SummerSlam* in Minneapolis, beating Steve Austin and Triple H. **Jesse Ventura**, by then governor of Minnesota, was the referee.",
+      "wiki": "SummerSlam (1999)",
+      "youtube": "SummerSlam 1999 Mankind Austin Triple H Ventura",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(1999)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-08-26-smackdown-begins",
+      "date": "1999-08-26",
+      "topic": "wrestling",
+      "text": "26 August saw the WWF launch *SmackDown* as a **weekly** companion to *Raw*.",
+      "wiki": "WWE SmackDown",
+      "youtube": "First episode of SmackDown August 1999",
+      "source": "https://en.wikipedia.org/wiki/WWE_SmackDown",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-08-29-oasis-guigsy-leaves",
+      "date": "1999-08-29",
+      "topic": "music",
+      "text": "29 August saw it reported that bassist **Paul \"Guigsy\" McGuigan** was leaving **Oasis**, soon after guitarist Paul \"Bonehead\" Arthurs. The Gallaghers were running short of colleagues.",
+      "wiki": "Oasis (band)",
+      "youtube": "Oasis Bonehead Guigsy leave 1999 news",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990815/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "If I Let You Go",
+          "by": "Westlife"
+        },
+        {
+          "pos": 2,
+          "title": "Better Off Alone",
+          "by": "Alice Deejay"
+        },
+        {
+          "pos": 3,
+          "title": "Drinking in L.A.",
+          "by": "Bran Van 3000"
+        },
+        {
+          "pos": 4,
+          "title": "When You Say Nothing at All",
+          "by": "Ronan Keating"
+        },
+        {
+          "pos": 5,
+          "title": "Livin' la Vida Loca",
+          "by": "Ricky Martin"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (7 August, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-08-07.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Driver",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "Syphon Filter",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Silent Hill",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Colin McRae Rally",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Gran Turismo",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 August 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 August 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990806&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Austin Powers: The Spy Who Shagged Me",
+          "by": "£3,421,492, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars: Episode I – The Phantom Menace",
+          "by": "£3,153,693, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Notting Hill",
+          "by": "£577,304, week 12"
+        },
+        {
+          "pos": 4,
+          "title": "The Mummy",
+          "by": "£489,054, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "The Matrix",
+          "by": "£245,823, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Command & Conquer: Tiberian Sun",
+    "developer": "Westwood Studios",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Real-time strategy",
+    "headline": "Kane Lives",
+    "gameplay": "The sequel to *Command & Conquer* sends the **Global Defense Initiative** and the **Brotherhood of Nod** back to war on a dying Earth, now with hovering and burrowing vehicles. It came out on **27 August**, after many delays.",
+    "reception": "Critics liked it in spite of its bugs. Some players found it too slow and gloomy.",
+    "impact": "It sold **1.5 million** copies within a month, and was No. 1 on the UK all-formats chart on 25 September.",
+    "wiki": "Command & Conquer: Tiberian Sun",
+    "youtube": "Tiberian Sun 1999 intro",
+    "source": "https://en.wikipedia.org/wiki/Command_&_Conquer:_Tiberian_Sun"
+  }
+};
+window.ALL_DATA['1999-09'] = {
+  "month": "1999-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-09-06-loose-women-tweenies",
+      "date": "1999-09-06",
+      "topic": "film",
+      "text": "6 September saw *Loose Women* start on **ITV** and the *Tweenies* on the **BBC**. Only one of them was aimed at under-fives.",
+      "wiki": "Loose Women",
+      "youtube": "Loose Women 1999 first episode",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1999-09-07-segaworld-closes",
+      "date": "1999-09-07",
+      "topic": "games",
+      "text": "7 September saw **SegaWorld** in London's Trocadero close, exactly three years after it opened.",
+      "wiki": "Sega World",
+      "youtube": "SegaWorld London Trocadero 1996",
+      "source": "https://en.wikipedia.org/wiki/Sega_World",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-09-09-patten-report",
+      "date": "1999-09-09",
+      "topic": "politics",
+      "text": "9 September saw **Chris Patten's** commission publish 175 recommendations on policing in **Northern Ireland**, as the Good Friday Agreement had required.",
+      "wiki": "Independent Commission on Policing for Northern Ireland",
+      "youtube": "Patten report RUC 1999 news",
+      "source": "https://en.wikipedia.org/wiki/Independent_Commission_on_Policing_for_Northern_Ireland",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-09-18-vengaboys-ibiza",
+      "date": "1999-09-18",
+      "topic": "music",
+      "text": "18 September saw the **Vengaboys** at No. 1 with *We're Going to Ibiza!*, just as the summer ended.",
+      "wiki": "Vengaboys",
+      "youtube": "Vengaboys We're Going to Ibiza video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990912/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1999-09-21-bowie-hours-download",
+      "date": "1999-09-21",
+      "topic": "music",
+      "text": "21 September saw **David Bowie** release *Hours* as a **download**, two weeks ahead of the CD. It was among the first albums by a major artist sold that way.",
+      "wiki": "Hours (David Bowie album)",
+      "youtube": "David Bowie Hours 1999 Thursday's Child",
+      "source": "https://en.wikipedia.org/wiki/Hours_(David_Bowie_album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-09-21-futurama-sky-one",
+      "date": "1999-09-21",
+      "topic": "film",
+      "text": "21 September saw *Futurama* reach the UK on **Sky One**. Matt Groening's hero is frozen in 1999 and wakes up as a delivery boy in the year **3000**.",
+      "wiki": "Futurama",
+      "youtube": "Futurama 1999 first episode trailer",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-09-24-spaced-begins",
+      "date": "1999-09-24",
+      "topic": "film",
+      "text": "24 September saw *Spaced* start on **Channel 4**. **Simon Pegg** and **Jessica Stevenson** play strangers posing as a couple to rent a flat.",
+      "wiki": "Spaced",
+      "youtube": "Spaced series 1 Channel 4 1999",
+      "source": "https://en.wikipedia.org/wiki/Spaced",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-09-26-unforgiven",
+      "date": "1999-09-26",
+      "topic": "wrestling",
+      "text": "26 September saw **Triple H** win the vacant WWF Championship at *Unforgiven*, outlasting The Rock, Mankind, Kane, Big Show and the **British Bulldog**.",
+      "wiki": "Unforgiven (1999)",
+      "youtube": "Unforgiven 1999 six pack challenge",
+      "source": "https://en.wikipedia.org/wiki/Unforgiven_(1999)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-09-27-midland-bank-hsbc",
+      "date": "1999-09-27",
+      "topic": "politics",
+      "text": "27 September saw the **Midland Bank** name disappear from the high street, replaced by **HSBC**. The original had been founded in Birmingham in 1836.",
+      "wiki": "Midland Bank",
+      "youtube": "Midland Bank becomes HSBC 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990912/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "We're Going to Ibiza!",
+          "by": "Vengaboys"
+        },
+        {
+          "pos": 2,
+          "title": "Mambo No. 5 (A Little Bit of...)",
+          "by": "Lou Bega"
+        },
+        {
+          "pos": 3,
+          "title": "The Launch",
+          "by": "DJ Jean"
+        },
+        {
+          "pos": 4,
+          "title": "Mickey",
+          "by": "Lolly"
+        },
+        {
+          "pos": 5,
+          "title": "Friends Forever",
+          "by": "Thunderbugs"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (25 September, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-09-25.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Command & Conquer: Tiberian Sun",
+          "by": "PC"
+        },
+        {
+          "pos": 2,
+          "title": "Tekken 3",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Legacy of Kain: Soul Reaver",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "WWF Attitude",
+          "by": "PlayStation / Nintendo 64"
+        },
+        {
+          "pos": 5,
+          "title": "Colin McRae Rally",
+          "by": "PlayStation / PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 September 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 September 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990903&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "South Park: Bigger, Longer & Uncut",
+          "by": "£813,613, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars: Episode I – The Phantom Menace",
+          "by": "£678,759, week 8"
+        },
+        {
+          "pos": 3,
+          "title": "Never Been Kissed",
+          "by": "£591,945, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Austin Powers: The Spy Who Shagged Me",
+          "by": "£531,909, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "The Thomas Crown Affair",
+          "by": "£501,214, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Legacy of Kain: Soul Reaver",
+    "developer": "Crystal Dynamics",
+    "publisher": "Eidos Interactive",
+    "platforms": [
+      "PlayStation",
+      "Windows"
+    ],
+    "genre": "Action-adventure",
+    "headline": "A Vampire with a Grudge",
+    "gameplay": "**Raziel**, a vampire killed by his master **Kain**, returns as a wraith to take revenge. He moves between the material and spectral worlds to get about. It reached the UK on **3 September**.",
+    "reception": "IGN praised its ambition and its soundtrack. *Next Generation* warned that the hard puzzles and missing map made it one for the devoted.",
+    "impact": "It was No. 3 on the UK all-formats chart on **25 September**, and a direct sequel followed.",
+    "wiki": "Legacy of Kain: Soul Reaver",
+    "youtube": "Soul Reaver 1999 PlayStation intro",
+    "source": "https://en.wikipedia.org/wiki/Legacy_of_Kain:_Soul_Reaver"
+  }
+};
+window.ALL_DATA['1999-10'] = {
+  "month": "1999-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-10-01-rugby-world-cup",
+      "date": "1999-10-01",
+      "topic": "sport",
+      "text": "1 October saw the **Rugby World Cup** open in Cardiff, where hosts **Wales** beat Argentina 23–18.",
+      "wiki": "1999 Rugby World Cup",
+      "youtube": "1999 Rugby World Cup Wales Argentina",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-10-02-wwf-rebellion",
+      "date": "1999-10-02",
+      "topic": "wrestling",
+      "text": "2 October saw the WWF hold *Rebellion* in **Birmingham**, another show for UK viewers only. **Triple H** kept his title against The Rock.",
+      "wiki": "WWF Rebellion",
+      "youtube": "WWF Rebellion 1999 Birmingham Triple H Rock",
+      "source": "https://en.wikipedia.org/wiki/1999_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-10-04-walking-with-dinosaurs",
+      "date": "1999-10-04",
+      "topic": "science",
+      "text": "4 October saw *Walking with Dinosaurs* begin on **BBC One**. About **15 million** people watched the first episode, a remarkable figure for a science programme.",
+      "wiki": "Walking with Dinosaurs",
+      "youtube": "Walking with Dinosaurs 1999 BBC trailer",
+      "source": "https://en.wikipedia.org/wiki/Walking_with_Dinosaurs",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-10-05-ladbroke-grove-crash",
+      "date": "1999-10-05",
+      "topic": "politics",
+      "text": "5 October saw two trains collide at **Ladbroke Grove**, near Paddington, after one passed a red signal. **31 people** died and more than 400 were hurt.",
+      "wiki": "Ladbroke Grove rail crash",
+      "youtube": "Ladbroke Grove rail crash 1999 news",
+      "source": "https://en.wikipedia.org/wiki/Ladbroke_Grove_rail_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-10-12-pakistan-coup",
+      "date": "1999-10-12",
+      "topic": "politics",
+      "text": "12 October saw General **Pervez Musharraf** take power in **Pakistan** in a bloodless coup against Prime Minister Nawaz Sharif.",
+      "wiki": "1999 Pakistani coup d'état",
+      "youtube": "Musharraf coup October 1999 news",
+      "source": "https://en.wikipedia.org/wiki/1999_Pakistani_coup_d'%C3%A9tat",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-10-14-dreamcast-uk-launch",
+      "date": "1999-10-14",
+      "topic": "games",
+      "text": "14 October saw **Sega** launch the **Dreamcast** in Europe at **£200**. It sold 400,000 there in under six weeks, which was the good news.",
+      "wiki": "Dreamcast",
+      "youtube": "Dreamcast UK advert 1999",
+      "source": "https://en.wikipedia.org/wiki/Dreamcast",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-10-16-pokemon-uk-chart",
+      "date": "1999-10-16",
+      "topic": "games",
+      "text": "16 October saw *Pokémon Blue* in the UK all-formats top five on the **Game Boy**. By November *Red* would be there as well.",
+      "wiki": "Pokémon Red, Blue, and Yellow",
+      "youtube": "Pokemon Red Blue UK advert 1999",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-10-16.htm",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-10-19-tracey-emin-my-bed",
+      "date": "1999-10-19",
+      "topic": "politics",
+      "text": "19 October saw **Tracey Emin's** *My Bed* on show at the **Tate Gallery** among the Turner Prize contenders. It did not win, but nobody remembers it as a runner-up.",
+      "wiki": "My Bed",
+      "youtube": "Tracey Emin My Bed Turner Prize 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-10-31-blair-witch-number-one",
+      "date": "1999-10-31",
+      "topic": "film",
+      "text": "31 October saw *The Blair Witch Project* top the UK box office with **£5,875,318**. Not bad for three students lost in the woods with a camera.",
+      "wiki": "The Blair Witch Project",
+      "youtube": "The Blair Witch Project trailer 1999",
+      "source": "https://en.wikipedia.org/wiki/List_of_1999_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19991017/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Genie in a Bottle",
+          "by": "Christina Aguilera"
+        },
+        {
+          "pos": 2,
+          "title": "2 Times",
+          "by": "Ann Lee"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Stop",
+          "by": "ATB"
+        },
+        {
+          "pos": 4,
+          "title": "Blue (Da Ba Dee)",
+          "by": "Eiffel 65"
+        },
+        {
+          "pos": 5,
+          "title": "After the Love Has Gone",
+          "by": "Steps"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (16 October, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-10-16.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars Episode I: The Phantom Menace",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "LMA Manager",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Tony Hawk's Skateboarding",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Driver",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Pokémon Blue",
+          "by": "Game Boy"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 October 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 October 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19991001&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Big Daddy",
+          "by": "£1,360,121, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Haunting",
+          "by": "£1,093,884, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Analyze This",
+          "by": "£725,801, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Eyes Wide Shut",
+          "by": "£353,813, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The General's Daughter",
+          "by": "£324,681, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Final Fantasy VIII",
+    "developer": "Square",
+    "publisher": "Square",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Role-playing",
+    "headline": "Love in a Time of Sorceresses",
+    "gameplay": "Mercenary **Squall Leonhart** and his friends are drawn into a war started by the sorceress **Edea**. Characters have realistic proportions for the first time, and magic points are gone. It reached Europe on **27 October**.",
+    "reception": "*Edge* judged it \"a far more accomplished game than *FFVII*\", though it was less taken with the plot twists.",
+    "impact": "It was No. 2 on the UK all-formats chart by **20 November**, behind *FIFA 2000*.",
+    "wiki": "Final Fantasy VIII",
+    "youtube": "Final Fantasy VIII 1999 trailer",
+    "source": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII"
+  }
+};
+window.ALL_DATA['1999-11'] = {
+  "month": "1999-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-11-11-house-of-lords-act",
+      "date": "1999-11-11",
+      "topic": "politics",
+      "text": "11 November saw the **House of Lords Act** become law. It ended the automatic right of **hereditary peers** to sit in Parliament, though a compromise let some of them stay.",
+      "wiki": "House of Lords Act 1999",
+      "youtube": "House of Lords Act 1999 hereditary peers news",
+      "source": "https://en.wikipedia.org/wiki/House_of_Lords_Act_1999",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-11-12-gary-glitter-jailed",
+      "date": "1999-11-12",
+      "topic": "politics",
+      "text": "12 November saw **Gary Glitter** jailed for **four months** after admitting that he had downloaded thousands of images of child abuse.",
+      "wiki": "Gary Glitter",
+      "youtube": "Gary Glitter jailed 1999 news",
+      "source": "https://en.wikipedia.org/wiki/Gary_Glitter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-11-13-lennox-lewis-undisputed",
+      "date": "1999-11-13",
+      "topic": "sport",
+      "text": "13 November saw **Lennox Lewis** beat **Evander Holyfield** in Las Vegas, eight months after a much-disputed draw. It made him undisputed heavyweight champion.",
+      "wiki": "Lennox Lewis",
+      "youtube": "Lennox Lewis Holyfield II 1999",
+      "source": "https://en.wikipedia.org/wiki/Lennox_Lewis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-11-14-survivor-series",
+      "date": "1999-11-14",
+      "topic": "wrestling",
+      "text": "14 November saw **Big Show** win the WWF Championship at *Survivor Series* in Detroit. He was a late replacement for **Steve Austin**, written out by a hit-and-run so that he could have spinal surgery.",
+      "wiki": "Survivor Series (1999)",
+      "youtube": "Survivor Series 1999 Big Show wins title Austin run over",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(1999)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-11-17-england-scotland-play-off",
+      "date": "1999-11-17",
+      "topic": "sport",
+      "text": "17 November saw **England** reach Euro 2000 by beating **Scotland** 2–1 over two legs. Scotland won at Wembley, but had left themselves too much to do.",
+      "wiki": "UEFA Euro 2000 qualifying play-offs",
+      "youtube": "England Scotland Euro 2000 play off 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-11-19-super-smash-bros-europe",
+      "date": "1999-11-19",
+      "topic": "games",
+      "text": "19 November saw *Super Smash Bros.* reach **Europe** on the **Nintendo 64**, ten months after Japan. Mario could at last settle things with Pikachu.",
+      "wiki": "Super Smash Bros. (video game)",
+      "youtube": "Super Smash Bros N64 1999 advert",
+      "source": "https://en.wikipedia.org/wiki/Super_Smash_Bros._(video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-11-21-wcw-mayhem",
+      "date": "1999-11-21",
+      "topic": "wrestling",
+      "text": "21 November saw **Bret Hart** win the vacant WCW title in his home country, beating **Chris Benoit** in the final at *Mayhem* in Toronto.",
+      "wiki": "Mayhem (1999)",
+      "youtube": "WCW Mayhem 1999 Bret Hart Benoit",
+      "source": "https://en.wikipedia.org/wiki/Mayhem_(1999)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-11-28-world-is-not-enough-number-one",
+      "date": "1999-11-28",
+      "topic": "film",
+      "text": "28 November saw *The World Is Not Enough* open at No. 1 with **£6,273,584**. It was **Pierce Brosnan's** third film as James Bond.",
+      "wiki": "The World Is Not Enough",
+      "youtube": "The World Is Not Enough trailer 1999",
+      "source": "https://en.wikipedia.org/wiki/List_of_1999_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19991114/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "She's the One / It's Only Us",
+          "by": "Robbie Williams"
+        },
+        {
+          "pos": 2,
+          "title": "Will 2K",
+          "by": "Will Smith"
+        },
+        {
+          "pos": 3,
+          "title": "Everytime / Ready or Not",
+          "by": "A1"
+        },
+        {
+          "pos": 4,
+          "title": "Lift Me Up",
+          "by": "Geri Halliwell"
+        },
+        {
+          "pos": 5,
+          "title": "If I Could Turn Back the Hands of Time",
+          "by": "R. Kelly"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (20 November, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-11-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 2000",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Final Fantasy VIII",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Dino Crisis",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Pokémon Blue",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "Pokémon Red",
+          "by": "Game Boy"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 November 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 November 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19991105&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Blair Witch Project",
+          "by": "£2,290,106, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Tarzan",
+          "by": "£1,312,368, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "American Pie",
+          "by": "£875,050, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Deep Blue Sea",
+          "by": "£541,017, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "East Is East",
+          "by": "£435,627, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Soulcalibur",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "Dreamcast"
+    ],
+    "genre": "Fighting",
+    "headline": "The Reason to Buy a Dreamcast",
+    "gameplay": "Warriors with swords, staffs and worse fight over the cursed blade **Soul Edge**. Its **eight-way run** lets them move freely around the arena. The Dreamcast version reached Europe on **26 November**.",
+    "reception": "Critics were close to unanimous, and it still holds a **98** rating on Metacritic. It was one of the few home conversions to outdo its arcade parent.",
+    "impact": "It sold over **one million** copies on Dreamcast by the end of the year.",
+    "wiki": "Soulcalibur (video game)",
+    "youtube": "Soulcalibur Dreamcast 1999 intro",
+    "source": "https://en.wikipedia.org/wiki/Soulcalibur_(video_game)"
+  }
+};
+window.ALL_DATA['1999-12'] = {
+  "month": "1999-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-12-03-mars-polar-lander-lost",
+      "date": "1999-12-03",
+      "topic": "science",
+      "text": "3 December saw NASA lose contact with the **Mars Polar Lander** as it came down near the planet's **south pole**. It was never heard from again.",
+      "wiki": "Mars Polar Lander",
+      "youtube": "Mars Polar Lander lost December 1999 news",
+      "source": "https://en.wikipedia.org/wiki/Mars_Polar_Lander",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-12-03-tomb-raider-last-revelation",
+      "date": "1999-12-03",
+      "topic": "games",
+      "text": "3 December saw *Tomb Raider: The Last Revelation* released in Europe. Two weeks later **Lara Croft** was at No. 1 on the UK **all-formats chart**.",
+      "wiki": "Tomb Raider: The Last Revelation",
+      "youtube": "Tomb Raider The Last Revelation 1999 trailer",
+      "source": "https://en.wikipedia.org/wiki/Tomb_Raider:_The_Last_Revelation",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-12-04-millennium-prayer-number-one",
+      "date": "1999-12-04",
+      "topic": "music",
+      "text": "4 December saw **Cliff Richard** begin three weeks at No. 1 with *The Millennium Prayer*: the **Lord's Prayer**, sung to the tune of *Auld Lang Syne*.",
+      "wiki": "The Millennium Prayer",
+      "youtube": "Cliff Richard Millennium Prayer",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-12-12-ali-sports-personality-century",
+      "date": "1999-12-12",
+      "topic": "sport",
+      "text": "12 December saw **Muhammad Ali** voted the BBC's **Sports Personality of the Century**. **Lennox Lewis** took the prize for the year.",
+      "wiki": "BBC Sports Personality of the Year",
+      "youtube": "Muhammad Ali BBC Sports Personality of the Century 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-12-12-armageddon",
+      "date": "1999-12-12",
+      "topic": "wrestling",
+      "text": "12 December saw **Triple H** beat Vince McMahon at the first *Armageddon*, in Florida. **Stephanie McMahon** helped him do it, and a new regime began.",
+      "wiki": "Armageddon (1999)",
+      "youtube": "Armageddon 1999 Triple H Vince McMahon Stephanie",
+      "source": "https://en.wikipedia.org/wiki/Armageddon_(1999)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-12-20-macau-handover",
+      "date": "1999-12-20",
+      "topic": "politics",
+      "text": "20 December saw **Portugal** hand **Macau** back to China after **442 years**.",
+      "wiki": "Handover of Macau",
+      "youtube": "Macau handover ceremony 1999",
+      "source": "https://en.wikipedia.org/wiki/Handover_of_Macau",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-12-24-tfi-friday-millionaire",
+      "date": "1999-12-24",
+      "topic": "film",
+      "text": "24 December saw *TFI Friday* give away **£1 million** on Channel 4, the first British show to do so. *Who Wants to Be a Millionaire?* had yet to part with its own.",
+      "wiki": "TFI Friday",
+      "youtube": "TFI Friday Someone's Going to Be a Millionaire 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1999-12-25-westlife-christmas-number-one",
+      "date": "1999-12-25",
+      "topic": "music",
+      "text": "25 December saw **Westlife** at Christmas No. 1 with *I Have a Dream / Seasons in the Sun*. The first half is an **ABBA** song, which rather summed up the year.",
+      "wiki": "I Have a Dream (song)",
+      "youtube": "Westlife I Have a Dream video",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-12-30-george-harrison-attacked",
+      "date": "1999-12-30",
+      "topic": "music",
+      "text": "30 December saw **George Harrison** stabbed by an intruder at **Friar Park**, his home. He and his wife Olivia fought the man off.",
+      "wiki": "George Harrison",
+      "youtube": "George Harrison attack Friar Park 1999 news",
+      "source": "https://en.wikipedia.org/wiki/George_Harrison",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-12-31-yeltsin-resigns",
+      "date": "1999-12-31",
+      "topic": "politics",
+      "text": "31 December saw **Boris Yeltsin** resign as president of Russia during a televised New Year address. He named **Vladimir Putin** as his successor.",
+      "wiki": "Boris Yeltsin",
+      "youtube": "Yeltsin resigns 31 December 1999",
+      "source": "https://en.wikipedia.org/wiki/Boris_Yeltsin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-12-31-millennium-dome-opens",
+      "date": "1999-12-31",
+      "topic": "politics",
+      "text": "31 December saw the **Millennium Dome** opened in Greenwich with a New Year's Eve party. The public were let in the next day, in smaller numbers than hoped.",
+      "wiki": "Millennium Dome",
+      "youtube": "Millennium Dome opening night 31 December 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19991219/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Have a Dream / Seasons in the Sun",
+          "by": "Westlife"
+        },
+        {
+          "pos": 2,
+          "title": "The Millennium Prayer",
+          "by": "Cliff Richard"
+        },
+        {
+          "pos": 3,
+          "title": "Imagine",
+          "by": "John Lennon"
+        },
+        {
+          "pos": 4,
+          "title": "Cognoscenti vs Intelligentsia",
+          "by": "The Cuban Boys"
+        },
+        {
+          "pos": 5,
+          "title": "Two in a Million / You're My Number One",
+          "by": "S Club 7"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (18 December, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-12-18.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tomb Raider: The Last Revelation",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA 2000",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Tomorrow Never Dies",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Championship Manager 99/00",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Crash Team Racing",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 December 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 December 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19991203&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The World Is Not Enough",
+          "by": "£3,842,119, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Sixth Sense",
+          "by": "£1,341,865, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Guest House Paradiso",
+          "by": "£672,979, new"
+        },
+        {
+          "pos": 4,
+          "title": "East Is East",
+          "by": "£607,763, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Fight Club",
+          "by": "£390,636, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Quake III Arena",
+    "developer": "id Software",
+    "publisher": "Activision",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "First-person shooter",
+    "headline": "Nobody Here for the Story",
+    "gameplay": "A shooter built for **multiplayer**. The single-player game simply swaps human opponents for computer ones. It reached Europe on **17 December**.",
+    "reception": "Reviewers found it fast and addictive, and best played online. It asked a lot of older PCs.",
+    "impact": "It became a fixture of **competitive gaming**, including tournaments such as QuakeCon.",
+    "wiki": "Quake III Arena",
+    "youtube": "Quake III Arena 1999 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Quake_III_Arena"
   }
 };
