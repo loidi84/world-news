@@ -20,7 +20,7 @@
 - **Offline Bundle:** Root `bundle.js` compiled and up to date with all 163 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
-  - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version (`v2.7`), your current saved place, and a `Check for Updates & Reload` button.
+  - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
   - Adjustable Story Text Size (Accessibility): Added dynamic text size scaling with 5 comfortable reading levels (85% Compact, 100% Default, 115% Large, 130% Larger, 150% Largest). Features a quick-cycle `aA` button on the top navigation bar, plus detailed stepper buttons (`A-` / `A+`), dropdown selector, and live preview in Settings (⚙), with persistent `localStorage` saving.
   - Responsive Single-Row Top Bar: Removed the redundant top "Page 2" button so the 4 tabs (`News`, `Gaming`, `Charts`, `★ Saved`) and tool icons (`🌙 / ☀️` Theme, `aA` Font Size, and `⚙` Settings) sit cleanly on a single row across all mobile screen sizes without wrapping onto an awkward extra line.
   - Interactive In-Article Page Pill: Replaced the static `PAGE 1 OF 2` badge in the newspaper header with an interactive button (`PAGE 1 OF 2 →` on page 1, `← PAGE 2 OF 2` on page 2) featuring tactile hover/active feedback and red arrow indicator, allowing 1-tap page turning right where the eye naturally lands.
@@ -43,21 +43,21 @@
 | 1987-07 | Done | 7 | 3 | *Metal Gear* | First WarGames, 5 Billion Day, Taiwan martial law, RoboCop, Madonna #1 |
 | 1987-08 | Done | 7 | 3 | *Street Fighter* | Flight 255 survivor, Rudolf Hess death, Hungerford, Rick Astley debut, Bad |
 | 1987-09 | Done | 4 | 3 | *The Legend of Zelda* | goiania accident, montreal protocol signed, star trek tng premiere, randy savage king ring |
-| 1987-10 | Done | 6 | 3 | *Dungeon Master* | mega powers born, great storm michael fish, black monday crash, renegade ocean chart, bee gees you win again |
-| 1987-11 | Done | 7 | 3 | *Driller* | enniskillen bombing, kings cross fire, survivor series debut, joe blade chart top, grand prix simulator top |
+| 1987-10 | Done | 6 | 3 | *Driller* | mega powers born, great storm michael fish, black monday crash, renegade ocean chart, bee gees you win again |
+| 1987-11 | Done | 7 | 3 | *Dungeon Master* | enniskillen bombing, kings cross fire, survivor series debut, joe blade chart top, grand prix simulator top |
 | 1987-12 | Done | 7 | 3 | *Mega Man* | INF Treaty, First Intifada, Final Fantasy, Out Run #1, Pet Shop Boys Xmas #1, Dona Paz |
 | 1988-01 | Done | 6 | 3 | *Platoon* | perestroika effect, first royal rumble, chiang ching kuo death, belinda carlisle heaven, australian bicentenary |
 | 1988-02 | Done | 8 | 3 | *Dragon Quest III: The Seeds of Salvation* | Hogan vs Andre, Red Dwarf, Eddie the Eagle, Kylie #1 |
 | 1988-03 | Done | 5 | 3 | *Target: Renegade* | operation flavius, milltown cemetery attack, corporals killings, wrestlemania iv savage champion, aswad dont turn around |
-| 1988-04 | Done | 5 | 3 | *R-Type* | Geneva Accords, Totoro / Fireflies, Pet Shop Boys Heart #1, Aloha Flight 243, Celine Dion Eurovision |
-| 1988-05 | Done | 5 | 3 | *Speedball* | wimbledon crazy gang fa cup, soviet afghanistan withdrawal, section 28 passed, reagan gorbachev moscow, wet wet wet little help |
-| 1988-06 | Done | 4 | 3 | *F-19 Stealth Fighter* | mandela tribute concert, who framed roger rabbit, euro 88 van basten volley, bros owe you nothing |
-| 1988-07 | Done | 5 | 3 | *The NewZealand Story* | iran air 655, piper alpha disaster, die hard premiere, great american bash flair luger, glenn medeiros number one |
-| 1988-08 | Done | 6 | 3 | *Altered Beast* | burma 8888 uprising, zia ul haq plane crash, iran iraq war ceasefire, yazz only way is up, summerslam inaugural |
-| 1988-09 | Done | 4 | 3 | *Snatcher* | seoul olympics open, ben johnson 100m doping, space shuttle discovery return, hollies miller lite number one |
+| 1988-04 | Done | 5 | 3 | *Operation Wolf* | Geneva Accords, Totoro / Fireflies, Pet Shop Boys Heart #1, Aloha Flight 243, Celine Dion Eurovision |
+| 1988-05 | Done | 5 | 3 | *MicroProse Soccer* | wimbledon crazy gang fa cup, soviet afghanistan withdrawal, section 28 passed, reagan gorbachev moscow, wet wet wet little help |
+| 1988-06 | Done | 4 | 3 | *Altered Beast* | mandela tribute concert, who framed roger rabbit, euro 88 van basten volley, bros owe you nothing |
+| 1988-07 | Done | 5 | 3 | *F-19 Stealth Fighter* | iran air 655, piper alpha disaster, die hard premiere, great american bash flair luger, glenn medeiros number one |
+| 1988-08 | Done | 6 | 3 | *The NewZealand Story* | burma 8888 uprising, zia ul haq plane crash, iran iraq war ceasefire, yazz only way is up, summerslam inaugural |
+| 1988-09 | Done | 4 | 3 | *R-Type* | seoul olympics open, ben johnson 100m doping, space shuttle discovery return, hollies miller lite number one |
 | 1988-10 | Done | 6 | 3 | *Super Mario Bros. 3* | chile plebiscite no, sega mega drive japan, operation wolf release, daley thompson game, broadcast ban sinn fein |
-| 1988-11 | Done | 5 | 3 | *MicroProse Soccer* | Morris worm, George Bush election win, Buran space shuttle, Robin Beck Coke #1, Survivor Series Mega Powers |
-| 1988-12 | Done | 5 | 3 | *Operation Wolf* | spitak armenia earthquake, clapham junction crash, operation wolf christmas number one, cliff richard mistletoe wine, lockerbie pan am 103 |
+| 1988-11 | Done | 5 | 3 | *Speedball* | Morris worm, George Bush election win, Buran space shuttle, Robin Beck Coke #1, Survivor Series Mega Powers |
+| 1988-12 | Done | 5 | 3 | *Snatcher* | spitak armenia earthquake, clapham junction crash, operation wolf christmas number one, cliff richard mistletoe wine, lockerbie pan am 103 |
 | 1989-01 | Done | 6 | 3 | *RoboCop* | emperor hirohito death, george bush inauguration, kylie jason especially for you, kegworth air disaster, royal rumble studd |
 | 1989-02 | Done | 5 | 3 | *Strider* | salman rushdie fatwa, soviet afghan withdrawal complete, mega powers explode, first gps block ii satellite, marc almond gene pitney number one |
 | 1989-03 | Done | 5 | 3 | *SimCity* | tim berners lee world wide web, exxon valdez oil spill, madonna like a prayer, soviet congress elections, jason donovan too many broken hearts |
@@ -65,17 +65,17 @@
 | 1989-05 | Done | 5 | 3 | *Populous* | hungary dismantles border fence, arsenal title anfield michael thomas, ric flair steamboat wrestlewar, ferry cross the mersey hillsborough single, indiana jones last crusade premiere |
 | 1989-06 | Done | 5 | 3 | *Golden Axe* | tiananmen square massacre, solidarity polish election, batman movie premiere, soul ii soul back to life, jason donovan sealed with a kiss |
 | 1989-07 | Done | 5 | 3 | *Tetris (Game Boy)* | seinfeld pilot broadcast, french revolution bicentenary, great american bash flair funk, lethal weapon 2 premiere, sonia youll never stop me number one |
-| 1989-08 | Done | 5 | 3 | *The Revenge of Shinobi* | pan european picnic hungary, voyager 2 neptune flyby, marchioness disaster thames, summerslam 1989 hogan zeus, jive bunny swing the mood number one |
-| 1989-09 | Done | 5 | 3 | *Prince of Persia* | deal barracks bombing, black box ride on time number one, hurricane hugo carolinas, dead poets society uk release, sebastian coe world cup silver |
-| 1989-10 | Done | 5 | 3 | *Batman: The Movie* | leipzig monday demonstration, loma prieta earthquake, guildford four convictions quashed, halloween havoc thunderdome, jive bunny thats what i like |
+| 1989-08 | Done | 5 | 3 | *Shadow of the Beast* | pan european picnic hungary, voyager 2 neptune flyby, marchioness disaster thames, summerslam 1989 hogan zeus, jive bunny swing the mood number one |
+| 1989-09 | Done | 5 | 3 | *Batman: The Movie* | deal barracks bombing, black box ride on time number one, hurricane hugo carolinas, dead poets society uk release, sebastian coe world cup silver |
+| 1989-10 | Done | 5 | 3 | *Prince of Persia* | leipzig monday demonstration, loma prieta earthquake, guildford four convictions quashed, halloween havoc thunderdome, jive bunny thats what i like |
 | 1989-11 | Done | 6 | 3 | *Chase H.Q.* | fall of the berlin wall, velvet revolution prague, lisa stansfield all around the world number one, cobe satellite launched, survivor series 1989 |
-| 1989-12 | Done | 5 | 3 | *Shadow of the Beast* | the simpsons premiere, romanian revolution execution ceausescu, starrcade 1989 future shock, operation just cause panama, band aid ii christmas number one |
+| 1989-12 | Done | 5 | 3 | *The Revenge of Shinobi* | the simpsons premiere, romanian revolution execution ceausescu, starrcade 1989 future shock, operation just cause panama, band aid ii christmas number one |
 | 1990-01 | Done | 5 | 3 | *Golden Axe (Mega Drive)* | manuel noriega surrenders, lithuania independence rally, royal rumble 1990 hogan warrior, burns day storm, kylie tears on my pillow |
 | 1990-02 | Done | 5 | 3 | *Dragon Quest IV: Chapters of the Chosen* | nelson mandela released, buster douglas knocks out mike tyson, pale blue dot voyager 1, sinead oconnor nothing compares 2 u, wrestlewar 1990 horsemen turn on sting |
 | 1990-03 | Done | 6 | 3 | *Turrican* | lithuania declares independence, poll tax riot london, namibia independence, pretty woman premiere, beats international dub be good to me |
 | 1990-04 | Done | 5 | 3 | *Final Fantasy III* | wrestlemania vi ultimate challenge, hubble space telescope launch, twin peaks premiere, madonna vogue number one, earth day twentieth anniversary |
 | 1990-05 | Done | 5 | 3 | *Kick Off 2* | boris yeltsin elected russian parliament, adamski seal killer number one, yemeni unification, back to the future part iii premiere, capital combat robocop wrestling |
-| 1990-06 | Done | 5 | 3 | *Super Mario Bros. 3 (Western Release)* | italia 90 world cup kicks off, total recall premiere, chemical weapons accord bush gorbachev, new order world in motion number one, elton john sacrifices healing hands |
+| 1990-06 | Done | 5 | 3 | *Super Mario Bros. 3* | italia 90 world cup kicks off, total recall premiere, chemical weapons accord bush gorbachev, new order world in motion number one, elton john sacrifices healing hands |
 | 1990-07 | Done | 7 | 3 | *Metal Gear 2: Solid Snake* | italia 90 semi final gazza, west germany wins world cup, three tenors debut rome, great american bash sting flair, roger waters the wall berlin |
 | 1990-08 | Done | 5 | 3 | *Dr. Mario* | iraqi invasion of kuwait, un resolution 661 sanctions, operation desert shield begins, armenia declares independence, summerslam 1990 steel cage |
 | 1990-09 | Done | 5 | 3 | *Wing Commander* | two plus four agreement signed, goodfellas cinema release, fresh prince of bel air premiere, the joker number one levis, washington national cathedral complete |
@@ -90,8 +90,8 @@
 | 1991-06 | Done | 5 | 3 | *Sonic the Hedgehog* | Boris Yeltsin elected Russian president, Mount Pinatubo eruption, South Africa repeals apartheid act, Sonic the Hedgehog launch, Slovenia/Croatia independence |
 | 1991-07 | Done | 5 | 3 | *Final Fantasy IV* | Warsaw Pact dissolved, Michael Stich wins Wimbledon, Bryan Adams begins 16-week #1 run, WCW Great American Bash (Luger wins title), START I signed |
 | 1991-08 | Done | 5 | 3 | *Road Rash* | Tim Berners-Lee publishes WWW on Usenet, August Coup in Moscow (Yeltsin on tank), Coup collapses & CPSU banned, Ukraine independence, SummerSlam 1991 (Match in Heaven) |
-| 1991-09 | Done | 5 | 3 | *Another World* | baltic states independence saint petersburg, otzi iceman discovered, nirvana nevermind released, ric flair wwf debut, haitian coup aristide |
-| 1991-10 | Done | 5 | 3 | *Sid Meier's Civilization* | Anita Hill testimony, Luby's massacre, WCW Halloween Havoc (Chamber of Horrors), Minnesota Twins World Series, Madrid Peace Conference |
+| 1991-09 | Done | 5 | 3 | *Sid Meier's Civilization* | baltic states independence saint petersburg, otzi iceman discovered, nirvana nevermind released, ric flair wwf debut, haitian coup aristide |
+| 1991-10 | Done | 5 | 3 | *Another World* | Anita Hill testimony, Luby's massacre, WCW Halloween Havoc (Chamber of Horrors), Minnesota Twins World Series, Madrid Peace Conference |
 | 1991-11 | Done | 5 | 3 | *The Legend of Zelda: A Link to the Past* | Robert Maxwell dies at sea, Vic Reeves Dizzy #1, Zelda: A Link to the Past Japan launch, Freddie Mercury passes away, Survivor Series (Undertaker 1st title) |
 | 1991-12 | Done | 5 | 3 | *Monkey Island 2: LeChuck's Revenge* | Belovezha Accords (CIS formed), Maastricht Treaty agreed, Queen Bohemian Rhapsody returns to #1, Gorbachev resigns & USSR dissolves, WCW Starrcade Battlebowl |
 | 1992-01 | Done | 8 | 3 | *WWF WrestleMania* | teebane bombing, flair wins royal rumble, wrexham beat arsenal, first exoplanets, goodnight girl number one |
@@ -168,12 +168,12 @@
 | 1997-12 | Done | 10 | 3 | *Grand Theft Auto* | landmine treaty, kyoto protocol, billy wright killed, starrcade 1997, teletubbies number one |
 | 1998-01 | Done | 7 | 3 | *Resident Evil 2* | royal rumble austin, titanic uk release, clinton lewinsky denial, sonny bono death, lunar prospector launch |
 | 1998-02 | Done | 7 | 3 | *Xenogears* | Nagano Olympics, Chumbawamba/Prescott, No Way Out, Celine Dion #1 |
-| 1998-03 | Done | 5 | 3 | *StarCraft* | oscars titanic sweep, wrestlemania xiv, lunar prospector water, run dmc number one, starcraft launch |
-| 1998-04 | Done | 5 | 3 | *Unreal* | Good Friday Agreement, George Michael arrest, Pol Pot death, Inferno Match |
+| 1998-03 | Done | 5 | 3 | *Tenchu: Stealth Assassins* | oscars titanic sweep, wrestlemania xiv, lunar prospector water, run dmc number one, starcraft launch |
+| 1998-04 | Done | 5 | 3 | *StarCraft* | Good Friday Agreement, George Michael arrest, Pol Pot death, Inferno Match |
 | 1998-05 | Done | 8 | 3 | *Gran Turismo* | arsenal title adams, india nuclear tests, frank sinatra death, good friday referendum, euro convergence |
-| 1998-06 | Done | 5 | 3 | *Banjo-Kazooie* | windows 98 launch, hell in a cell mankind, england argentina beckham, bwitched cest la vie, banjo kazooie n64 |
-| 1998-07 | Done | 6 | 3 | *F-Zero X* | France World Cup, Saving Private Ryan, Festina scandal, Billie Piper record |
-| 1998-08 | Done | 6 | 3 | *Tenchu: Stealth Assassins* | Omagh bombing, iMac G3, Clinton grand jury, Lock Stock, SummerSlam |
+| 1998-06 | Done | 5 | 3 | *Unreal* | windows 98 launch, hell in a cell mankind, england argentina beckham, bwitched cest la vie, banjo kazooie n64 |
+| 1998-07 | Done | 6 | 3 | *Banjo-Kazooie* | France World Cup, Saving Private Ryan, Festina scandal, Billie Piper record |
+| 1998-08 | Done | 6 | 3 | *F-Zero X* | Omagh bombing, iMac G3, Clinton grand jury, Lock Stock, SummerSlam |
 | 1998-09 | Done | 7 | 3 | *Metal Gear Solid* | metal gear solid, google incorporation, who wants to be a millionaire, mcgwire 62nd home run, tekken 3 eu release |
 | 1998-10 | Done | 6 | 3 | *Fallout 2* | Pinochet arrest, Judgment Day, Game Boy Color, John Glenn, Cher Believe |
 | 1998-11 | Done | 5 | 3 | *Half-Life* | Survivor Series Deadly Game, ISS Zarya launch |
@@ -259,3 +259,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Sources:** written mainly from the Wikipedia article each story links to, read from the Wikimedia dump. Names and numbers were then compared with those pages by script, and the ones not found there were reviewed by eye. Some linking details (who somebody was, what happened later) are general knowledge and are not on the linked page.
 - **Dates corrected:** Kevin Keegan left Newcastle on 8 January 1997 (was 5 January), the first Heathrow mortar attack was on 9 March 1994 (was 8 March), and the South East Staffordshire by-election was on 11 April 1996 (was 16 April). A saved copy of one of those three stories may need saving again.
 - **Facts corrected:** Armenia declared sovereignty, not independence, in August 1990; *Saviour's Day* was Cliff Richard's 13th No. 1, not his 14th; Edberg, not Becker, was the world No. 1 before the 1991 Wimbledon final. Eleven article links that went to the wrong page or a list of pages now go to the right one.
+
+## v3.9: older spotlights and longer stories fact-checked (23/12/2026)
+- **67 older spotlights** (June 1987 to December 1991, and all of 1998) were checked line by line and rewritten from their own Wikipedia articles, as the earlier text held many details no source supports. Developers, directors, platforms and links were corrected too.
+- **Spotlights moved** to the month their game came out: *Driller* (Oct 1987), *Dungeon Master* (Nov 1987), *Operation Wolf*, *MicroProse Soccer*, *Altered Beast*, *F-19 Stealth Fighter*, *The NewZealand Story*, *R-Type*, *Speedball* and *Snatcher* (1988), *Shadow of the Beast*, *Batman: The Movie*, *Prince of Persia* and *The Revenge of Shinobi* (1989), *Civilization* and *Another World* (1991), *Tenchu*, *StarCraft*, *Unreal*, *Banjo-Kazooie* and *F-Zero X* (1998). *F-19 Stealth Fighter* and *Dungeon Master* still sit a little outside their release dates; the text gives the real ones.
+- **806 stories lengthened in v3.8** were read against their linked pages and about 430 further ones. Details found on no page were cut or replaced in 55 stories. One was plainly wrong: in the 1990 BSE story the minister's daughter turned the burger down, and he ate it.
+- **Source links:** about 300 stories now carry an `also` list of the further Wikipedia pages that back their details, shown as extra links under the story. Stories sourced to a list or year page also link to their subject's own article.
+- **34 medium-confidence stories** were checked against a second source; 33 are now high. *My Girl* (February 1992) stays medium, because two charts differ by a week on when it reached No. 1. *Virtua Fighter* (October 1993) was reworded, as that month was only its American trade-show debut.
+- **Four November 1996 stories** that rested on a magazine page now have opened sources and are marked high.
+- **Limits:** the check was sentence by sentence, mostly against Wikipedia, with pattern searches for names and numbers. Wry comments were left alone. The news prose of 1987, 1988 and 1998 was not part of it (dates only, in v3.6).
