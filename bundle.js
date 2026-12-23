@@ -10700,14 +10700,66 @@ window.ALL_DATA['1992-01'] = {
       ]
     },
     {
-      "section": "UK No. 1 Computer Game (January)",
+      "section": "UK Computer Games Top 5, Full Price (week to 18 January, Gallup via Games-X)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/games-x_1992-01-30_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
           "title": "WWF WrestleMania",
-          "by": "Ocean Software, home computers"
+          "by": "Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "Dizzy's Excellent Adventures",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 3,
+          "title": "The Simpsons: Bart vs. the Space Mutants",
+          "by": "Ocean"
+        },
+        {
+          "pos": 4,
+          "title": "Terminator 2: Judgment Day",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 18 January, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2022/03/top-10-cartridge-individual-formats.html",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sonic the Hedgehog",
+          "by": "Game Gear"
+        },
+        {
+          "pos": 2,
+          "title": "James Pond II: Codename RoboCod",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic the Hedgehog",
+          "by": "Master System"
+        },
+        {
+          "pos": 4,
+          "title": "Road Rash",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "The Lucky Dime Caper Starring Donald Duck",
+          "by": "Master System"
         }
       ]
     },
@@ -10927,34 +10979,66 @@ window.ALL_DATA['1992-02'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (February)",
+      "section": "UK Computer Games Top 5, Full Price (week to 15 February, Gallup via Games-X)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/games-x_1992-02-27_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
-          "title": "Robocod",
-          "by": "Mega Drive"
+          "title": "Formula One Grand Prix",
+          "by": "MicroProse"
         },
+        {
+          "pos": 2,
+          "title": "WWF WrestleMania",
+          "by": "Ocean"
+        },
+        {
+          "pos": 3,
+          "title": "Dizzy's Excellent Adventures",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 4,
+          "title": "The Simpsons: Bart vs. the Space Mutants",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Jimmy White's Whirlwind Snooker",
+          "by": "Virgin Games"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 15 February, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2023/03/top-20-cartridge-individual-formats_11.html",
+      "entries": [
         {
           "pos": 1,
           "title": "Sonic the Hedgehog",
           "by": "Master System"
         },
         {
-          "pos": 1,
+          "pos": 2,
+          "title": "Streets of Rage",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "The Lucky Dime Caper Starring Donald Duck",
+          "by": "Master System"
+        },
+        {
+          "pos": 4,
+          "title": "PGA Tour Golf",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
           "title": "Super Mario Bros. 3",
           "by": "NES"
-        },
-        {
-          "pos": 1,
-          "title": "Super Mario Land",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 1,
-          "title": "Formula One Grand Prix",
-          "by": "Amiga"
         }
       ]
     },
@@ -11158,34 +11242,66 @@ window.ALL_DATA['1992-03'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (March)",
+      "section": "UK Computer Games Top 5, Full Price (week to 7 March, Gallup via Games-X)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/games-x_1992-03-19_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
-          "title": "QuackShot",
-          "by": "Mega Drive"
+          "title": "WWF WrestleMania",
+          "by": "Ocean"
         },
         {
+          "pos": 2,
+          "title": "Dizzy's Excellent Adventures",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 3,
+          "title": "The Simpsons: Bart vs. the Space Mutants",
+          "by": "Ocean"
+        },
+        {
+          "pos": 4,
+          "title": "Formula One Grand Prix",
+          "by": "MicroProse"
+        },
+        {
+          "pos": 5,
+          "title": "Terminator 2: Judgment Day",
+          "by": "Ocean"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 7 March, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2023/03/top-20-cartridge-individual-formats_24.html",
+      "entries": [
+        {
           "pos": 1,
-          "title": "Asterix",
+          "title": "Sonic the Hedgehog",
           "by": "Master System"
         },
         {
-          "pos": 1,
-          "title": "Super Mario Bros. 3",
-          "by": "NES"
-        },
-        {
-          "pos": 1,
+          "pos": 2,
           "title": "Super Mario Land",
           "by": "Game Boy"
         },
         {
-          "pos": 1,
-          "title": "1st Division Manager",
-          "by": "Amiga"
+          "pos": 3,
+          "title": "James Pond II: Codename RoboCod",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Road Rash",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "The Lucky Dime Caper Starring Donald Duck",
+          "by": "Game Gear"
         }
       ]
     },
@@ -11235,7 +11351,7 @@ window.ALL_DATA['1992-03'] = {
     "reviewSource": "Sega Pro (Damian Butt)",
     "headline": "Donald Duck Goes Treasure Hunting",
     "gameplay": "Donald Duck and his nephews **Huey, Dewey and Louie** chase a lost treasure of King Garuzia from Duckburg to India and Egypt, in an adventure that borrows liberally from *Indiana Jones*. Donald's weapon is a **plunger gun**, which stuns enemies and later doubles as a climbing aid, with popcorn and bubblegum as extra ammunition. Chilli peppers wind up his temper until he flies into an invincible **\"quack attack\"**, and the nephews' biplane ferries him between the overland stages and the dungeons.",
-    "reception": "Magazines were united on the graphics, with *Sega Pro* calling them some of the best around and giving it 95%. The music and puzzles were praised too, though some reviewers felt it was slower-paced and easier than they would like. It was the top-selling Mega Drive game in the UK on release, and still topped the Mega Drive chart in March 1992.",
+    "reception": "Magazines were united on the graphics, with *Sega Pro* calling them some of the best around and giving it 95%. The music and puzzles were praised too, though some reviewers felt it was slower-paced and easier than they would like. It was the top-selling Mega Drive game in the UK on release, and stood first in the Mega Drive chart in *Mean Machines*' May 1992 issue.",
     "impact": "*QuackShot* was later paired with *Castle of Illusion* on *The Disney Collection* for the Genesis in 1996, and ported to the Sega Saturn in Japan.",
     "wiki": "QuackShot",
     "youtube": "QuackShot Mega Drive gameplay",
@@ -11431,9 +11547,41 @@ window.ALL_DATA['1992-04'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (April)",
+      "section": "UK Computer Games Top 5, Full Price (week to 25 April, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1992-05-11_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "John Madden American Football",
+          "by": "Electronic Arts"
+        },
+        {
+          "pos": 2,
+          "title": "Dizzy's Excellent Adventures",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 3,
+          "title": "WWF WrestleMania",
+          "by": "Ocean"
+        },
+        {
+          "pos": 4,
+          "title": "Formula One Grand Prix",
+          "by": "MicroProse"
+        },
+        {
+          "pos": 5,
+          "title": "Project-X",
+          "by": "Team17"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 25 April, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-20-cartridge-individual-formats_3.html",
       "entries": [
         {
           "pos": 1,
@@ -11441,24 +11589,24 @@ window.ALL_DATA['1992-04'] = {
           "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Asterix",
+          "pos": 2,
+          "title": "Sonic the Hedgehog",
           "by": "Master System"
         },
         {
-          "pos": 1,
-          "title": "Super Mario Bros. 3",
-          "by": "NES"
-        },
-        {
-          "pos": 1,
+          "pos": 3,
           "title": "Super Mario Land",
           "by": "Game Boy"
         },
         {
-          "pos": 1,
-          "title": "Project-X",
-          "by": "Amiga"
+          "pos": 4,
+          "title": "Super Kick Off",
+          "by": "Master System"
+        },
+        {
+          "pos": 5,
+          "title": "Chip 'n Dale Rescue Rangers",
+          "by": "NES"
         }
       ]
     },
@@ -11683,9 +11831,41 @@ window.ALL_DATA['1992-05'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (May)",
+      "section": "UK Computer Games Top 5, Full Price (week to 23 May, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1992-06-01_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Epic",
+          "by": "Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "Formula One Grand Prix",
+          "by": "MicroProse"
+        },
+        {
+          "pos": 3,
+          "title": "Dizzy's Excellent Adventures",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 4,
+          "title": "Space Crusade",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 5,
+          "title": "WWF WrestleMania",
+          "by": "Ocean"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 23 May, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-20-cartridge-individual-formats_25.html",
       "entries": [
         {
           "pos": 1,
@@ -11693,24 +11873,24 @@ window.ALL_DATA['1992-05'] = {
           "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Super Kick Off",
+          "pos": 2,
+          "title": "Asterix",
           "by": "Master System"
         },
         {
-          "pos": 1,
-          "title": "Super Mario Bros. 3",
-          "by": "NES"
+          "pos": 3,
+          "title": "Super Kick Off",
+          "by": "Game Gear"
         },
         {
-          "pos": 1,
-          "title": "Super Mario Land",
+          "pos": 4,
+          "title": "Sonic the Hedgehog",
+          "by": "Master System"
+        },
+        {
+          "pos": 5,
+          "title": "Terminator 2: Judgment Day",
           "by": "Game Boy"
-        },
-        {
-          "pos": 1,
-          "title": "John Madden Football",
-          "by": "Amiga"
         }
       ]
     },
@@ -11909,9 +12089,41 @@ window.ALL_DATA['1992-06'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (June)",
+      "section": "UK Computer Games Top 5, Full Price (week to 13 June, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1992-06-22_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Renegade"
+        },
+        {
+          "pos": 2,
+          "title": "Striker",
+          "by": "Rage Software"
+        },
+        {
+          "pos": 3,
+          "title": "Dizzy's Excellent Adventures",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 4,
+          "title": "WWF WrestleMania",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 13 June, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-20-cartridge-individual-formats_8.html",
       "entries": [
         {
           "pos": 1,
@@ -11919,29 +12131,24 @@ window.ALL_DATA['1992-06'] = {
           "by": "Mega Drive"
         },
         {
-          "pos": 1,
+          "pos": 2,
+          "title": "Sonic the Hedgehog",
+          "by": "Master System"
+        },
+        {
+          "pos": 3,
+          "title": "Asterix",
+          "by": "Master System"
+        },
+        {
+          "pos": 4,
           "title": "Champions of Europe",
           "by": "Master System"
         },
         {
-          "pos": 1,
-          "title": "Rescue Rangers",
-          "by": "NES"
-        },
-        {
-          "pos": 1,
-          "title": "Super Mario Land",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 1,
-          "title": "Sensible Soccer",
-          "by": "Amiga"
-        },
-        {
-          "pos": 1,
-          "title": "Italia '90",
-          "by": "ZX Spectrum"
+          "pos": 5,
+          "title": "Chase H.Q. II: Special Criminal Investigation",
+          "by": "Commodore 64"
         }
       ]
     },
@@ -12117,9 +12324,41 @@ window.ALL_DATA['1992-07'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (July)",
+      "section": "UK Computer Games Top 5, Full Price (week to 25 July, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1992-08-03_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Renegade"
+        },
+        {
+          "pos": 2,
+          "title": "Monkey Island 2: LeChuck's Revenge",
+          "by": "US Gold"
+        },
+        {
+          "pos": 3,
+          "title": "Civilization",
+          "by": "MicroProse"
+        },
+        {
+          "pos": 4,
+          "title": "Epic",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Formula One Grand Prix",
+          "by": "MicroProse"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 25 July, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-20-cartridge-individual-formats_45.html",
       "entries": [
         {
           "pos": 1,
@@ -12127,29 +12366,24 @@ window.ALL_DATA['1992-07'] = {
           "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Wimbledon",
-          "by": "Master System"
+          "pos": 2,
+          "title": "Olympic Gold",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Rescue Rangers",
-          "by": "NES"
+          "pos": 3,
+          "title": "Desert Strike",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Super Mario Land",
-          "by": "Game Boy"
+          "pos": 4,
+          "title": "WWF Super WrestleMania",
+          "by": "SNES"
         },
         {
-          "pos": 1,
-          "title": "Sensible Soccer",
-          "by": "Amiga"
-        },
-        {
-          "pos": 1,
-          "title": "Italia '90",
-          "by": "ZX Spectrum"
+          "pos": 5,
+          "title": "Olympic Gold",
+          "by": "Game Gear"
         }
       ]
     },
@@ -12358,24 +12592,66 @@ window.ALL_DATA['1992-08'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (August)",
+      "section": "UK Computer Games Top 5 (week to 15 August, Gallup via Retro Game Charts)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/retrogamechartsall%20formats19920815/",
       "entries": [
         {
           "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Renegade"
+        },
+        {
+          "pos": 2,
+          "title": "The Games '92: España",
+          "by": "Ocean"
+        },
+        {
+          "pos": 3,
+          "title": "Dizzy's Excellent Adventures",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 4,
+          "title": "Civilization",
+          "by": "MicroProse"
+        },
+        {
+          "pos": 5,
+          "title": "WWF WrestleMania",
+          "by": "Ocean"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 15 August, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-20-cartridge-individual-formats_59.html",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Taz-Mania",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
           "title": "Olympic Gold",
           "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Sensible Soccer",
-          "by": "Amiga"
+          "pos": 3,
+          "title": "Olympic Gold",
+          "by": "Master System"
         },
         {
-          "pos": 1,
-          "title": "Rainbow Islands",
-          "by": "ZX Spectrum"
+          "pos": 4,
+          "title": "Ayrton Senna's Super Monaco GP II",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "The Terminator",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -12576,9 +12852,41 @@ window.ALL_DATA['1992-09'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (September)",
+      "section": "UK Computer Games Top 5, Full Price (week to 5 September, Gallup via Retro Game Charts)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/retrogamechartsall%20formats%20full%20price19920905/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Renegade"
+        },
+        {
+          "pos": 2,
+          "title": "Civilization",
+          "by": "MicroProse"
+        },
+        {
+          "pos": 3,
+          "title": "Championship Manager",
+          "by": "Domark"
+        },
+        {
+          "pos": 4,
+          "title": "Premiere",
+          "by": "Core Design"
+        },
+        {
+          "pos": 5,
+          "title": "Formula One Grand Prix",
+          "by": "MicroProse"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 19 September, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/01/top-20-cartridge-all-formats-chart-week.html",
       "entries": [
         {
           "pos": 1,
@@ -12586,19 +12894,24 @@ window.ALL_DATA['1992-09'] = {
           "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "WWF Super WrestleMania",
-          "by": "SNES"
+          "pos": 2,
+          "title": "European Club Soccer",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Sensible Soccer",
-          "by": "Amiga"
+          "pos": 3,
+          "title": "Taz-Mania",
+          "by": "Mega Drive"
         },
         {
-          "pos": 1,
-          "title": "Rainbow Islands",
-          "by": "ZX Spectrum"
+          "pos": 4,
+          "title": "Desert Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "The Terminator",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -12790,14 +13103,66 @@ window.ALL_DATA['1992-10'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (October)",
+      "section": "UK Computer Games Top 5, Full Price (week to 17 October, Gallup via Retro Game Charts)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/retrogamechartsall%20formats%20full%20price19921017/",
       "entries": [
         {
           "pos": 1,
-          "title": "Street Fighter II",
-          "by": "SNES (all formats)"
+          "title": "Zool",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 2,
+          "title": "Lotus III: The Ultimate Challenge",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 3,
+          "title": "Sensible Soccer",
+          "by": "Renegade"
+        },
+        {
+          "pos": 4,
+          "title": "Jimmy White's Whirlwind Snooker",
+          "by": "Virgin Games"
+        },
+        {
+          "pos": 5,
+          "title": "Shadow of the Beast III",
+          "by": "Psygnosis"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 17 October, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-20-cartridge-individual-formats_39.html",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "European Club Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Taz-Mania",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Alien 3",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Super Mario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "Ayrton Senna's Super Monaco GP II",
+          "by": "Mega Drive"
         }
       ]
     },
@@ -12983,14 +13348,66 @@ window.ALL_DATA['1992-11'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (November)",
+      "section": "UK Computer Games Top 5, Full Price (week to 7 November, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1992-11-16_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
-          "title": "Sonic the Hedgehog 2",
-          "by": "Mega Drive (all formats)"
+          "title": "Pinball Fantasies",
+          "by": "21st Century"
+        },
+        {
+          "pos": 2,
+          "title": "Zool",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 3,
+          "title": "Campaign",
+          "by": "Empire"
+        },
+        {
+          "pos": 4,
+          "title": "Sensible Soccer",
+          "by": "Renegade"
+        },
+        {
+          "pos": 5,
+          "title": "Putty",
+          "by": "System 3"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 7 November, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-20-cartridge-individual-formats_63.html",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Speedball 2",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "European Club Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Super Mario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 4,
+          "title": "NHLPA Hockey '93",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Street Fighter II",
+          "by": "SNES"
         }
       ]
     },
@@ -13178,14 +13595,66 @@ window.ALL_DATA['1992-12'] = {
       ]
     },
     {
-      "section": "UK No. 1 Games by Format (December)",
+      "section": "UK Computer Games Top 5 (week to 19 December, Gallup via Retro Game Charts)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/1992_in_video_games",
+      "source": "https://computerhits.org/archive/retrogamechartsall%20formats19921219/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Street Fighter II",
+          "by": "US Gold"
+        },
+        {
+          "pos": 2,
+          "title": "Sensible Soccer 92/93",
+          "by": "Renegade"
+        },
+        {
+          "pos": 3,
+          "title": "Zool",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 4,
+          "title": "WWF European Rampage Tour",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Wing Commander",
+          "by": "Origin"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 19 December, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-10-cartridge-individual-formats_94.html",
       "entries": [
         {
           "pos": 1,
           "title": "Sonic the Hedgehog 2",
-          "by": "Mega Drive (all formats)"
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Master System"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Game Gear"
+        },
+        {
+          "pos": 4,
+          "title": "Super Mario Land 2: 6 Golden Coins",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "Super Mario Kart",
+          "by": "SNES"
         }
       ]
     },
