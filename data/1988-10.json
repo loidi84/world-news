@@ -6,19 +6,46 @@
       "id": "1988-10-05-chile-plebiscite-no",
       "date": "1988-10-05",
       "topic": "politics",
-      "text": "5 October saw Chilean democracy prevail in a historic national plebiscite as 56% of voters voted **\"NO\"**, rejecting an eight-year extension to military dictator General **Augusto Pinochet's** brutal fifteen-year rule. Driven by a brilliantly optimistic television campaign orchestrated by the opposition coalition that used rainbow iconography and joyful musical jingles, voters overcame widespread fear to turn out in record numbers. Pinochet's unexpected electoral defeat cleared the path for democratic presidential elections, peacefully ending one of South America's most repressive military regimes.",
-      "wiki": "1988 Chilean presidential plebiscite",
+      "text": "5 October saw Chilean democracy prevail in a historic national plebiscite as 56% of voters voted **\"NO\"**, rejecting a further eight-year extension to military dictator General **Augusto Pinochet's** rule. The opposition's brilliantly optimistic television campaign used a rainbow symbol and a joyful jingle, and promised that happiness was on its way. The result ended a rule of sixteen and a half years. An election followed in December 1989, and Pinochet handed over the presidency in March 1990, though he stayed on as head of the army.",
+      "wiki": "1988 Chilean national plebiscite",
       "youtube": "Chile NO campaign plebiscite victory 1988 news report",
-      "source": "https://en.wikipedia.org/wiki/1988_Chilean_presidential_plebiscite",
+      "source": "https://en.wikipedia.org/wiki/1988_Chilean_national_plebiscite",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Augusto Pinochet"
+      ]
+    },
+    {
+      "id": "1988-10-08-operation-wolf-release",
+      "date": "1988-10-08",
+      "topic": "games",
+      "text": "8 October saw Ocean Software release its conversion of Taito's arcade rail-shooter *Operation Wolf* across the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**. Tasked with infiltrating enemy jungle bases, rescuing POW hostages and boarding a getaway transport aircraft, players sprayed virtual machine-gun fire and launched rockets into waves of enemy soldiers, gunboats and attack helicopters. The arcade original was built around a mounted gun, which was not something that the average bedroom could offer. It was one of the biggest arcade hits of the year, though, and won the **Golden Joystick Award** for Game of the Year. The home versions had to rely on a good deal of imagination.",
+      "wiki": "Operation Wolf",
+      "youtube": "Operation Wolf ZX Spectrum Ocean gameplay 1988",
+      "source": "https://en.wikipedia.org/wiki/Operation_Wolf",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1988-10-08-daley-thompson-game",
+      "date": "1988-10-08",
+      "topic": "games",
+      "text": "8 October saw Ocean Software's decathlon title *Daley Thompson's Olympic Challenge* reach No. 1 on the UK Gallup software charts, riding the wave of excitement surrounding the Seoul Games. Published for the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**, the multi-event sports title had players vigorously waggling joysticks to exhaustion in pursuit of gold medals in the 100m, long jump, shot put and pole vault. Thompson himself, champion in 1980 and 1984, finished fourth in Seoul. His digital version had no such trouble, although the same could not be said for the nation's joysticks.",
+      "wiki": "Daley Thompson",
+      "youtube": "Daley Thompsons Olympic Challenge ZX Spectrum gameplay Ocean 1988",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1988-11-15_all%20formats/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1988-10-19-broadcast-ban-sinn-fein",
       "date": "1988-10-19",
       "topic": "politics",
-      "text": "19 October saw Home Secretary Douglas Hurd introduce controversial **broadcasting voice restrictions** across British radio and television, forbidding the direct broadcast of spoken statements by representatives of Sinn Féin and republican paramilitaries. Intended by Margaret Thatcher's government to deprive terrorists of the \"oxygen of publicity\", the censorship measure was heavily condemned by the National Union of Journalists. Broadcasters quickly discovered an absurd loophole: hiring professional voice actors to lip-sync Gerry Adams's words, creating a surreal television spectacle that lasted six years.",
+      "text": "19 October saw Home Secretary Douglas Hurd introduce controversial **broadcasting voice restrictions** across British radio and television, forbidding the direct broadcast of spoken statements by representatives of Sinn Féin and republican paramilitaries. Intended by Margaret Thatcher's government to deprive terrorists of the \"oxygen of publicity\", the censorship measure was heavily condemned by the National Union of Journalists. Broadcasters quickly found a way round it: **actors** read out the words of Gerry Adams and others while the pictures ran as normal, some of them with an impressively close match. The effect was very strange, and it went on until September 1994.",
       "wiki": "1988–1994 British broadcasting voice restrictions",
       "youtube": "Sinn Fein broadcasting ban 1988 BBC news report",
       "source": "https://en.wikipedia.org/wiki/1988%E2%80%931994_British_broadcasting_voice_restrictions",
@@ -30,7 +57,7 @@
       "id": "1988-10-23-enya-orinoco-flow",
       "date": "1988-10-23",
       "topic": "music",
-      "text": "23 October saw Irish singer-composer **Enya** score an unlikely number-one single on the UK charts with her lush, multi-layered Celtic dream-pop track *Orinoco Flow (Sail Away)*. Taken from her breakthrough studio album *Watermark*, the track stood out dramatically against the prevailing Hi-NRG and acid-house pop landscape thanks to its pizzicato strings, cascading vocal harmonies and references to distant geographic ports. The hypnotic single spent three weeks at the summit of the British charts, proving an international crossover phenomenon that introduced ambient Celtic new-age music to millions.",
+      "text": "23 October saw Irish singer-composer **Enya** reach number one on the UK singles chart with her lush, multi-layered Celtic dream-pop track *Orinoco Flow (Sail Away)*. Taken from her breakthrough studio album *Watermark*, the track sounded like nothing else in the chart. Its plucked sound came from a synthesizer patch, and its title came partly from the river in South America and partly from **Orinoco Studios**, where it was recorded. The words sail past a long list of far-off places. It stayed at number one for three weeks, and has been the sound of a calm bath ever since.",
       "wiki": "Orinoco Flow",
       "youtube": "Enya Orinoco Flow official music video 1988",
       "source": "https://www.officialcharts.com/charts/singles-chart/19881023/7501/",
@@ -39,22 +66,10 @@
       "importance": 4
     },
     {
-      "id": "1988-10-28-operation-wolf-release",
-      "date": "1988-10-28",
-      "topic": "games",
-      "text": "28 October saw Ocean Software release its conversion of Taito's arcade rail-shooter *Operation Wolf* across the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**, swiftly triggering massive retail demand. Tasked with infiltrating enemy jungle bases, rescuing POW hostages and boarding a getaway transport aircraft, players sprayed virtual machine-gun fire and launched rockets into waves of enemy soldiers, gunboats and attack helicopters. Ocean's port captured the arcade cabinet's adrenaline-fuelled intensity brilliantly, setting sales records across British high streets.",
-      "wiki": "Operation Wolf",
-      "youtube": "Operation Wolf ZX Spectrum Ocean gameplay 1988",
-      "source": "https://en.wikipedia.org/wiki/Operation_Wolf",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1988-10-29-sega-mega-drive-japan",
       "date": "1988-10-29",
       "topic": "tech",
-      "text": "29 October saw Sega officially launch the **Mega Drive** 16-bit home video game console in Japan, marking a pivotal milestone in gaming history. Powered by the formidable Motorola 68000 processor and a Yamaha FM sound chip, the sleek black console was designed to bring genuine arcade-quality audio and visuals directly into domestic living rooms. Launching with ports of *Space Harrier II* and *Super Hang-On*, the console fired the opening salvo in Sega's aggressive global assault on Nintendo's home console monopoly.",
+      "text": "29 October saw Sega officially launch the **Mega Drive** 16-bit home video game console in Japan, marking a pivotal milestone in gaming history. Powered by the formidable Motorola 68000 processor and a Yamaha FM sound chip, the sleek black console was designed to bring genuine arcade-quality audio and visuals directly into domestic living rooms. The launch was rather overshadowed by Nintendo, which had released *Super Mario Bros. 3* a week earlier, and the console fared poorly in Japan against its Nintendo and NEC rivals. Abroad, where it was called the **Genesis** in America, it did far better, and its fight with Nintendo became known as the \"console war\".",
       "wiki": "Sega Genesis",
       "youtube": "Sega Mega Drive Japanese launch commercial 1988",
       "source": "https://en.wikipedia.org/wiki/Sega_Genesis",
@@ -76,77 +91,87 @@
         },
         {
           "pos": 2,
-          "title": "Wee Rule",
-          "by": "The Wee Papa Girl Rappers"
+          "title": "Je Ne Sais Pas Pourquoi",
+          "by": "Kylie Minogue"
         },
         {
           "pos": 3,
-          "title": "A Groovy Kind of Love",
-          "by": "Phil Collins"
-        },
-        {
-          "pos": 4,
           "title": "One Moment in Time",
           "by": "Whitney Houston"
         },
         {
+          "pos": 4,
+          "title": "We Call It Acieed",
+          "by": "D Mob featuring Gary Haisman"
+        },
+        {
           "pos": 5,
-          "title": "Teardrops",
-          "by": "Womack & Womack"
+          "title": "A Little Respect",
+          "by": "Erasure"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to 8 October, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Operation_Wolf",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1988-11-15_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "Daley Thompson's Olympic Challenge",
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "Daley Thompson's Olympic Challenge",
-          "by": "Ocean Software"
+          "title": "Joe Blade II",
+          "by": "Players"
         },
         {
           "pos": 3,
-          "title": "Double Dragon",
-          "by": "Melbourne House"
+          "title": "Bomb Jack",
+          "by": "Encore"
         },
         {
           "pos": 4,
-          "title": "Out Run",
-          "by": "U.S. Gold"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 5,
-          "title": "Speedball",
-          "by": "Image Works"
+          "title": "Kikstart 2",
+          "by": "Mastertronic"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 October 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1988)",
+      "source": "25thframe.co.uk, weekend of 7–9 October 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19881007&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "A Fish Called Wanda",
-          "by": "UIP / MGM"
+          "title": "Good Morning, Vietnam",
+          "by": "£742,164, week 2"
         },
         {
           "pos": 2,
-          "title": "Buster",
-          "by": "Vestron Pictures"
+          "title": "Midnight Run",
+          "by": "£705,274, new"
         },
         {
           "pos": 3,
-          "title": "Good Morning, Vietnam",
-          "by": "Touchstone / Warner Bros."
+          "title": "The Running Man",
+          "by": "£165,442, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Distant Voices, Still Lives",
+          "by": "£154,509, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Poltergeist III",
+          "by": "£73,258, week 3"
         }
       ]
     }
@@ -160,13 +185,10 @@
     ],
     "genre": "Platformer",
     "director": "Shigeru Miyamoto / Takashi Tezuka",
-    "reviewScore": "98%",
-    "reviewQuote": "A triumphant, overflowing masterpiece of joy, variety, and boundless imagination. The ultimate video game.",
-    "reviewSource": "Famitsu / Electronic Gaming Monthly",
-    "headline": "Raccoon Tails, Airships, and Platforming Perfection",
-    "gameplay": "Directed by Shigeru Miyamoto and Takashi Tezuka with music by Koji Kondo, *Super Mario Bros. 3* shattered all expectations of what 8-bit hardware could achieve. The game introduced an innovative overhead **World Map** (from the giant hazards of Giant Land to the floating sky castles of Sky Land), airship levels commanded by Bowser's Koopalings, and an unforgettable arsenal of whimsical suits: the Super Leaf transforming Mario into **Raccoon Mario** (flying by building momentum), the Frog Suit for underwater mastery, the Tanooki Suit, Hammer Bros Suit, and Goomba's Shoe.",
-    "reception": "Launching in Japan on 23 October 1988, the cartridge triggered immediate retail frenzy. Japanese electronics stores sold out within hours, with delivery trucks under security escort. Critics were unanimous in their praise, declaring it not merely the best Mario game, but the finest platform game ever constructed, praising its secrets, pitch-perfect controls, and astonishing thematic variety.",
-    "impact": "Selling over 17 million copies, *Super Mario Bros. 3* remains widely regarded by gaming historians and publications as one of the greatest video games of all time. Its world map structure, inventory storage, and suit-based transformations became permanent design pillars of the platforming genre.",
+    "headline": "Mario Learns to Fly",
+    "gameplay": "Mario or Luigi must rescue the rulers of **seven kingdoms** from Bowser and his children. Each kingdom has a map with several ways across it, so you can choose your route or avoid a level you do not like. Suits do most of the magic. The Super Leaf gives Mario a raccoon's ears and tail and lets him **fly** for a short while, the Frog Suit helps him swim, and the Hammer Suit lets him throw hammers.",
+    "reception": "It came out in Japan on 23 October 1988, topped the sales chart there that December and January, and was the country's second best-selling game of the year, after *Dragon Quest III*. America waited until 1990 and Europe until August 1991.",
+    "impact": "It sold more than **17 million** copies, and for a long time no other game sold on its own had done better. An animated television series followed.",
     "wiki": "Super Mario Bros. 3",
     "youtube": "Super Mario Bros 3 Japanese Famicom 1988 commercial",
     "source": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3"

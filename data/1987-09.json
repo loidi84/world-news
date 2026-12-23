@@ -6,7 +6,7 @@
       "id": "1987-09-04-randy-savage-king-ring",
       "date": "1987-09-04",
       "topic": "wrestling",
-      "text": "4 September saw **\"Macho Man\" Randy Savage** triumph in the WWF's third annual **King of the Ring** tournament at the Providence Civic Center in Rhode Island. Accompanied by Miss Elizabeth, Savage battled through a gruelling 16-man bracket, defeating Nikolai Volkoff, Jim Brunzell and Danny Davis before toppling 460-pound behemoth King Kong Bundy in the final with his patented top-rope elbow drop. The deafening roar of approval from the sold-out 12,000-strong arena crowd accelerated Savage's transition into a beloved fan favourite.",
+      "text": "4 September saw **\"Macho Man\" Randy Savage** triumph in the WWF's third annual **King of the Ring** tournament at the Providence Civic Center in Rhode Island. Accompanied by Miss Elizabeth, Savage battled through a gruelling 16-man bracket, defeating Nikolai Volkoff, Jim Brunzell and Danny Davis before toppling King Kong Bundy in the final with his patented top-rope elbow drop. There were **12,000** people in the building but no television cameras, because the event was never broadcast. A month later Savage was teaming up with Hulk Hogan, so the crown came at a good time.",
       "wiki": "King of the Ring (1987)",
       "youtube": "Randy Savage wins 1987 King of the Ring",
       "source": "https://en.wikipedia.org/wiki/King_of_the_Ring_(1987)",
@@ -18,7 +18,7 @@
       "id": "1987-09-13-goiania-accident",
       "date": "1987-09-13",
       "topic": "science",
-      "text": "13 September saw a catastrophic radiological emergency begin in **Goiânia, Brazil**, after scrap scavengers entered an abandoned hospital clinic and salvaged a heavy radiotherapy machine. Enchanted by the glowing blue Caesium-137 powder contained within, the men distributed fragments of the lethal radioactive material to friends and family as curious souvenirs. Four people died from acute radiation sickness and hundreds suffered severe contamination, forcing Brazilian health authorities to bulldoze entire suburban homes into sealed lead containers.",
+      "text": "13 September saw a catastrophic radiological emergency begin in **Goiânia, Brazil**, after scrap scavengers entered an abandoned hospital clinic and salvaged a heavy radiotherapy machine. Enchanted by the glowing blue Caesium-137 powder contained within, the men distributed fragments of the lethal radioactive material to friends and family as curious souvenirs. Four people died, and **249** were found to be contaminated. The clean-up meant knocking down several houses and scraping away the topsoil around them. It remains one of the world's worst radiation accidents, and it began with two men looking for scrap metal.",
       "wiki": "Goiânia accident",
       "youtube": "Goiania accident 1987 radiation news report",
       "source": "https://en.wikipedia.org/wiki/Goi%C3%A2nia_accident",
@@ -30,7 +30,7 @@
       "id": "1987-09-16-montreal-protocol-signed",
       "date": "1987-09-16",
       "topic": "science",
-      "text": "16 September saw representatives from twenty-four nations assemble in Canada to sign the landmark **Montreal Protocol**, committing to phase out production of chlorofluorocarbons (CFCs) that were depleting the Earth's **ozone layer**. Motivated by scientific alarm over an expanding atmospheric hole above Antarctica, the treaty proved to be an unprecedented diplomatic triumph of international environmental cooperation. Observers lauded the agreement as rare proof that the global community could act with collective urgency when skin cancer was on the ballot.",
+      "text": "16 September saw countries begin signing the landmark **Montreal Protocol** in Canada, committing themselves to phase out production of chlorofluorocarbons (CFCs) that were depleting the Earth's **ozone layer**. Motivated by scientific alarm over an expanding atmospheric hole above Antarctica, the treaty proved to be an unprecedented diplomatic triumph of international environmental cooperation. It came into force in 1989 and was later ratified by every member of the United Nations, something almost no other treaty has managed. The hole over Antarctica is now slowly recovering.",
       "wiki": "Montreal Protocol",
       "youtube": "Montreal Protocol signed 1987 news report ozone layer",
       "source": "https://en.wikipedia.org/wiki/Montreal_Protocol",
@@ -39,28 +39,19 @@
       "importance": 5
     },
     {
-      "id": "1987-09-18-renegade-ocean-chart",
-      "date": "1987-09-18",
-      "topic": "games",
-      "text": "18 September saw Ocean Software's gritty arcade conversion *Renegade* conquer the UK Gallup software charts, establishing itself as an essential smash hit across the **ZX Spectrum** and **Commodore 64**. Programmed under Ocean's Imagine label, the relentless side-scrolling beat-'em-up let players kick, punch and headbutt street thugs off train platforms and across grim subway alleys to rescue their girlfriend. The title effectively defined the urban street-brawler genre for home micro owners, offering satisfyingly crunchy eight-bit vigilante violence.",
-      "wiki": "Renegade (video game)",
-      "youtube": "Renegade ZX Spectrum Ocean gameplay 1987",
-      "source": "https://en.wikipedia.org/wiki/Renegade_(video_game)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1987-09-28-star-trek-tng-premiere",
       "date": "1987-09-28",
       "topic": "film",
-      "text": "28 September saw *Star Trek: The Next Generation* beam onto North American television screens with the epic two-hour pilot episode *Encounter at Farpoint*. Introducing classically trained British actor **Patrick Stewart** as the cerebral, dignified Captain Jean-Luc Picard aboard the USS Enterprise-D, the series initially faced severe doubts from viewers fiercely loyal to Kirk and Spock. The debut introduced the omnipotent cosmic trickster Q and established a thoughtful, philosophical tone that would launch an eighteen-year television dynasty.",
+      "text": "28 September saw *Star Trek: The Next Generation* beam onto North American television screens with the epic two-hour pilot episode *Encounter at Farpoint*. Introducing classically trained British actor **Patrick Stewart** as the cerebral, dignified Captain Jean-Luc Picard aboard the USS Enterprise-D, the series had doubters on the inside too: most of the cast thought it would not last more than a year. The pilot also introduced the all-powerful trickster **Q**, who puts humanity on trial. The verdict was kinder than expected, and the show ran for seven seasons and 178 episodes.",
       "wiki": "Encounter at Farpoint",
       "youtube": "Star Trek The Next Generation Encounter at Farpoint trailer 1987",
       "source": "https://en.wikipedia.org/wiki/Encounter_at_Farpoint",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Star Trek: The Next Generation"
+      ]
     }
   ],
   "charts": [
@@ -76,77 +67,87 @@
         },
         {
           "pos": 2,
-          "title": "What Have I Done to Deserve This?",
-          "by": "Pet Shop Boys with Dusty Springfield"
+          "title": "Pump Up the Volume / Anitina (The First Time I See She Dance)",
+          "by": "M/A/R/R/S"
         },
         {
           "pos": 3,
           "title": "Wipeout",
-          "by": "Fat Boys and The Beach Boys"
+          "by": "The Fat Boys and The Beach Boys"
         },
         {
           "pos": 4,
-          "title": "Pump Up the Volume",
-          "by": "M/A/R/R/S"
+          "title": "Heart and Soul",
+          "by": "T'Pau"
         },
         {
           "pos": 5,
-          "title": "Some People",
-          "by": "Cliff Richard"
+          "title": "Where the Streets Have No Name",
+          "by": "U2"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 12 September, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-09-18",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-09-25_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Run for Gold",
+          "by": "Alternative"
         },
         {
           "pos": 2,
-          "title": "California Games",
-          "by": "Epyx / US Gold"
-        },
-        {
-          "pos": 3,
-          "title": "Milk Race",
-          "by": "Mastertronic"
-        },
-        {
-          "pos": 4,
           "title": "BMX Simulator",
           "by": "Codemasters"
         },
         {
+          "pos": 3,
+          "title": "Paperboy",
+          "by": "Elite Systems"
+        },
+        {
+          "pos": 4,
+          "title": "Super Robin Hood",
+          "by": "Codemasters"
+        },
+        {
           "pos": 5,
-          "title": "Exolon",
-          "by": "Hewson"
+          "title": "Cricket International",
+          "by": "Alternative"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 September 1987)",
       "kind": "film",
-      "source": "Screen International / BFI (September 1987)",
+      "source": "25thframe.co.uk, weekend of 4–6 September 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870904&full=true ; Screen International's own chart had Lethal Weapon at No. 1; figures this early are approximate",
       "entries": [
         {
           "pos": 1,
-          "title": "Full Metal Jacket",
-          "by": "Warner Bros."
+          "title": "Blind Date",
+          "by": "£633,472, week 4"
         },
         {
           "pos": 2,
-          "title": "The Untouchables",
-          "by": "UIP / Paramount"
+          "title": "Lethal Weapon",
+          "by": "£589,225, week 2"
         },
         {
           "pos": 3,
-          "title": "Lethal Weapon",
-          "by": "Warner Bros."
+          "title": "Hope and Glory",
+          "by": "£380,667, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Living Daylights",
+          "by": "£196,384, week 10"
+        },
+        {
+          "pos": 5,
+          "title": "Dragnet",
+          "by": "£156,278, week 5"
         }
       ]
     }
@@ -160,13 +161,10 @@
     ],
     "genre": "Action-Adventure",
     "director": "Shigeru Miyamoto / Takashi Tezuka",
-    "reviewScore": "95%",
-    "reviewQuote": "A breathtaking golden cartridge holding an entire living world of secrets and adventure.",
-    "reviewSource": "Computer and Video Games (Issue 74)",
-    "headline": "Gold Cartridges and the Open Wilderness of Hyrule",
-    "gameplay": "Inspired by Shigeru Miyamoto's childhood explorations of the Kyoto countryside and hillside caves, *The Legend of Zelda* unleashed young hero **Link** into the sprawling, non-linear fantasy wilderness of **Hyrule**. Unlike straightforward linear platformers, the game placed an emphasis on boundless curiosity, cryptic dungeon riddles, burning bushes with candles, bombing suspicious rock faces, and assembling the eight fragments of the **Triforce of Wisdom** to vanquish Ganon.",
-    "reception": "When the gold-plated cartridge launched in North America in late August and September 1987, it triggered absolute delirium among NES owners. Crucially, it was the first home console cartridge to incorporate an internal battery-backed lithium RAM chip, allowing players to save their quest directly instead of memorising punishing 24-character alphanumeric passwords. Reviewers praised its unparalleled scale and atmospheric mystery, making it an instant multi-million seller.",
-    "impact": "*The Legend of Zelda* defined the action-adventure genre, establishing exploration, environmental puzzles, inventory upgrades, and open-ended map discovery as industry staples. It sold over 6.5 million copies, elevated the NES into an unassailable global powerhouse, and founded one of the most revered and influential franchises in video game history.",
+    "headline": "A Gold Cartridge and a Whole Kingdom",
+    "gameplay": "**Link** sets out across Hyrule to collect the eight pieces of the **Triforce of Wisdom** and rescue Princess Zelda from Ganon. He starts with only a small shield, though an old man in a cave will give him a sword. You look down on him from above and can wander where you like, finding underground dungeons, secrets, and rupees to spend in the shops. A battery inside the cartridge **saved your progress**, which was still a novelty in America.",
+    "reception": "It had been out in Japan since February 1986. The American version arrived on 22 August 1987, in a box with a corner cut away to show off the gold cartridge, and was the first NES game to sell more than a million there. Europe got it that November.",
+    "impact": "It sold about **6.5 million** copies in the end. Later adventure and role-playing games owe a good deal to its open world.",
     "wiki": "The Legend of Zelda (video game)",
     "youtube": "The Legend of Zelda NES commercial 1987",
     "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)"

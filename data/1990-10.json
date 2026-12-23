@@ -18,10 +18,10 @@
       "id": "1990-10-05-ghost-cinema-release-uk",
       "date": "1990-10-05",
       "topic": "film",
-      "text": "5 October saw Paramount Pictures' romantic fantasy thriller ***Ghost*** receive its nationwide theatrical release in the United Kingdom. Starring Patrick Swayze, **Demi Moore**, and Whoopi Goldberg, the poignant supernatural drama captivated audiences and critics alike, turning the film's famous pottery-wheel scene set to The Righteous Brothers' *Unchained Melody* into an **iconic pop-culture touchstone**.",
+      "text": "5 October saw *Ghost* open in British cinemas. **Patrick Swayze** is a banker who is murdered in the street, but can't leave, because his girlfriend, **Demi Moore**, is still in danger. Only a medium can hear him, and nobody is more surprised than she is, as she had always made it up. **Whoopi Goldberg** won an Oscar for that, and so did the screenplay. The scene everybody knows takes place before he dies, with the two of them at a **potter's wheel**, to the sound of the Righteous Brothers, and has been made fun of ever since. It was the highest-grossing film of 1990 anywhere, and took $505 million.",
       "wiki": "Ghost (1990 film)",
       "youtube": "Ghost 1990 original trailer Patrick Swayze Demi Moore",
-      "source": "https://en.wikipedia.org/wiki/Ghost_(1990_film)",
+      "source": "https://www.25thframe.co.uk/box-office/box-office.php?chart=19901005&full=true",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -30,13 +30,28 @@
       "id": "1990-10-15-mikhail-gorbachev-nobel-peace-prize",
       "date": "1990-10-15",
       "topic": "politics",
-      "text": "15 October saw Soviet President **Mikhail Gorbachev** awarded the **Nobel Peace Prize** by the Norwegian Nobel Committee in Oslo. The committee honoured the Soviet leader for his pioneering policies of *glasnost* and *perestroika*, his crucial role in arms reduction negotiations, and his refusal to use military force as communist regimes crumbled peacefully across **Eastern Europe**.",
+      "text": "15 October saw **Mikhail Gorbachev** awarded the **Nobel Peace Prize**, for what the committee called his leading part in the peace process. In the past year the Berlin Wall had come down and one Communist government after another had fallen in **Eastern Europe**, and he hadn't sent in the tanks, as those before him would have done. He admitted to mixed feelings about it. It went down very well abroad, but at home there was nothing in the shops, and polls suggested that 90% of Soviet citizens disapproved. He did not go to Oslo to collect it. Three months later Soviet troops killed 14 people in **Vilnius**.",
       "wiki": "Mikhail Gorbachev",
       "youtube": "Gorbachev wins Nobel Peace Prize October 1990 news",
       "source": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Revolutions of 1989"
+      ]
+    },
+    {
+      "id": "1990-10-20-show-me-heaven-maria-mckee",
+      "date": "1990-10-20",
+      "topic": "music",
+      "text": "20 October saw American singer Maria McKee spend her fourth consecutive week at number one on the UK Singles Chart with ***Show Me Heaven***. Taken from the soundtrack to Tom Cruise's NASCAR drama ***Days of Thunder***, the soaring orchestral power ballad remained at the summit for four weeks and stood as one of the best-selling **British singles of the autumn**.",
+      "wiki": "Show Me Heaven",
+      "youtube": "Maria McKee Show Me Heaven Days of Thunder video 1990",
+      "source": "https://en.wikipedia.org/wiki/Show_Me_Heaven",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1990-10-27-halloween-havoc-1990-sting-sid",
@@ -49,94 +64,102 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1990-10-28-show-me-heaven-maria-mckee",
-      "date": "1990-10-28",
-      "topic": "music",
-      "text": "28 October saw American singer Maria McKee spend her fourth consecutive week at number one on the UK Singles Chart with ***Show Me Heaven***. Taken from the soundtrack to Tom Cruise's NASCAR drama ***Days of Thunder***, the soaring orchestral power ballad remained at the summit for four weeks and stood as one of the best-selling **British singles of the autumn**.",
-      "wiki": "Show Me Heaven",
-      "youtube": "Maria McKee Show Me Heaven Days of Thunder video 1990",
-      "source": "https://en.wikipedia.org/wiki/Show_Me_Heaven",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (27 October 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19901021/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Show Me Heaven",
-          "by": "Maria McKee"
-        },
-        {
-          "pos": 2,
           "title": "A Little Time",
           "by": "The Beautiful South"
         },
         {
+          "pos": 2,
+          "title": "Show Me Heaven",
+          "by": "Maria McKee"
+        },
+        {
           "pos": 3,
-          "title": "So Hard",
-          "by": "Pet Shop Boys"
+          "title": "Unchained Melody",
+          "by": "The Righteous Brothers"
         },
         {
           "pos": 4,
-          "title": "Blue Savannah",
-          "by": "Erasure"
+          "title": "The Anniversary Waltz – Part One",
+          "by": "Status Quo"
+        },
+        {
+          "pos": 5,
+          "title": "Kinky Afro",
+          "by": "Happy Mondays"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-October, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (October 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-11-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "title": "Guardian Angel",
+          "by": "Codemasters"
         },
         {
           "pos": 2,
-          "title": "RoboCop 2",
-          "by": "Ocean Software"
+          "title": "Run the Gauntlet",
+          "by": "The Hit Squad"
         },
         {
           "pos": 3,
-          "title": "Lotus Esprit Turbo Challenge",
-          "by": "Gremlin Graphics"
+          "title": "Soccer Double",
+          "by": "E&J Software"
         },
         {
           "pos": 4,
-          "title": "Rick Dangerous 2",
-          "by": "Micro Style"
+          "title": "Quattro Combat",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Quattro Adventure",
+          "by": "Codemasters"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 October 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1990)",
+      "source": "25thframe.co.uk, weekend of 5–7 October 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19901005&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Ghost",
-          "by": "UIP / Paramount"
+          "by": "£2,677,450, new"
         },
         {
           "pos": 2,
-          "title": "Days of Thunder",
-          "by": "UIP / Paramount"
+          "title": "Presumed Innocent",
+          "by": "£1,020,403, week 2"
         },
         {
           "pos": 3,
-          "title": "Memphis Belle",
-          "by": "Warner Bros."
+          "title": "Cadillac Man",
+          "by": "£652,083, new"
+        },
+        {
+          "pos": 4,
+          "title": "Heart Condition",
+          "by": "£223,513, new"
+        },
+        {
+          "pos": 5,
+          "title": "Hardware",
+          "by": "£156,519, new"
         }
       ]
     }
@@ -152,13 +175,10 @@
     ],
     "genre": "Point-and-Click Graphic Adventure",
     "director": "Ron Gilbert",
-    "reviewScore": "96%",
-    "reviewQuote": "Without doubt the funniest, most imaginative, and best-constructed adventure game ever produced. Ron Gilbert and his team have created an outright masterpiece.",
-    "reviewSource": "Amiga Power / The One",
-    "headline": "Rubber Chickens, Insult Sword Fighting, and Guybrush Threepwood's Pirate Quest",
-    "gameplay": "Released in October 1990 by Lucasfilm Games, *The Secret of Monkey Island* redefined graphic adventures. Conceived and directed by **Ron Gilbert** alongside co-writers Tim Schafer and Dave Grossman, players guided enthusiastic wannabe-pirate **Guybrush Threepwood** across Mêlée Island to pass the Three Trials and defeat the ghost pirate LeChuck. Gilbert revolutionised the genre through his SCUMM engine interface, eliminating cruel unwinnable states, dead-ends, and unfair player deaths, whilst replacing arbitrary puzzles with clever inventory logic and the legendary **insult sword fighting** minigame.",
-    "reception": "Critics showered *The Secret of Monkey Island* with near-universal acclaim upon release. Reviewers praised its lush 256-colour VGA pirate backdrops, witty comedic dialogue, and Michael Land's atmospheric Caribbean reggae musical score, hailing it as an artistic triumph that surpassed rival Sierra On-Line adventure titles.",
-    "impact": "Consistently ranked among the greatest video games of all time, *Monkey Island* birthed an iconic multi-game franchise, elevated video game comedy writing to an artform, and established Lucasfilm Games (soon LucasArts) as the undisputed gold standard of adventure gaming.",
+    "headline": "Sword Fights by Insult",
+    "gameplay": "**Guybrush Threepwood** wants to be a pirate. The pirate leaders set him three trials: to beat the swordmaster in a duel, find buried treasure and steal an idol from the governor's mansion. You point at things and choose what to do with them. Sword fights are won by **insults**, because the designers had noticed that Errol Flynn's opponents did more taunting than fighting. It is almost impossible to die, unless you leave him under water for ten minutes.",
+    "reception": "**Ron Gilbert** devised it with Tim Schafer and Dave Grossman, partly because other adventure games annoyed him. Reviews were good. It sold well, Gilbert said, but was never a big hit.",
+    "impact": "It is now often listed among the best games ever made, and has had several sequels. The music was the composer **Michael Land's** first job for the company.",
     "wiki": "The Secret of Monkey Island",
     "youtube": "The Secret of Monkey Island 1990 PC VGA gameplay",
     "source": "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island"

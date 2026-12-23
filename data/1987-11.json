@@ -6,7 +6,7 @@
       "id": "1987-11-06-joe-blade-chart-top",
       "date": "1987-11-06",
       "topic": "games",
-      "text": "6 November saw Players Software's budget action title *Joe Blade* vault to number one on the UK Gallup software charts across the **ZX Spectrum** and **Commodore 64**. Created by programmer Colin Swinbourne, the £1.99 infiltration platformer cast players as a lone military commando tasked with rescuing six kidnapped leaders held inside a complex terrorist headquarters. Featuring tight flick-screen exploration and a tricky sub-game to defuse explosive charges, the budget tape proved an irresistible staple in school satchels across the country.",
+      "text": "6 November saw Players Software's budget action title *Joe Blade* vault to number one on the UK Gallup software charts across the **ZX Spectrum** and **Commodore 64**. Created by programmer Colin Swinbourne, the £1.99 infiltration platformer cast players as a lone military commando tasked with rescuing a group of captured diplomats from an evil mastermind's headquarters. It knocked Ocean's *Renegade* off the top, which was quite a result for a budget label up against a full-price arcade conversion. Two sequels followed in 1988 and 1989, so the diplomats of the world evidently kept getting themselves captured.",
       "wiki": "Joe Blade",
       "youtube": "Joe Blade ZX Spectrum Players gameplay 1987",
       "source": "https://en.wikipedia.org/wiki/Joe_Blade",
@@ -18,7 +18,7 @@
       "id": "1987-11-08-enniskillen-bombing",
       "date": "1987-11-08",
       "topic": "politics",
-      "text": "8 November saw tragedy strike Northern Ireland when a Provisional IRA bomb detonated near the war memorial in **Enniskillen**, County Fermanagh, during a Remembrance Sunday service. The explosion collapsed a gable wall onto the assembled crowd of civilians, killing eleven people—mostly pensioners—and injuring sixty-three others. The attack provoked near-universal revulsion across both Britain and the Republic of Ireland, severely damaging public sympathy for republican paramilitaries and galvanising British and Irish political leaders to seek fresh diplomatic paths toward peace.",
+      "text": "8 November saw tragedy strike Northern Ireland when a Provisional IRA bomb detonated near the war memorial in **Enniskillen**, County Fermanagh, during a Remembrance Sunday service. The explosion collapsed a gable wall onto the assembled crowd of civilians, killing eleven people, many of them elderly, and injuring sixty-three. A twelfth victim died after thirteen years in a coma. The attack provoked near-universal revulsion across both Britain and the Republic of Ireland. The IRA said it had made a mistake and that soldiers had been the target. The bombing is often described as a **turning point** in the Troubles, not least because of the public anger it caused.",
       "wiki": "Remembrance Day bombing",
       "youtube": "Enniskillen Remembrance Day bombing 1987 news report",
       "source": "https://en.wikipedia.org/wiki/Remembrance_Day_bombing",
@@ -27,10 +27,25 @@
       "importance": 5
     },
     {
+      "id": "1987-11-14-grand-prix-simulator-top",
+      "date": "1987-11-14",
+      "topic": "games",
+      "text": "14 November saw Codemasters' budget motorsport title *Grand Prix Simulator* claim the number one spot on the UK Gallup software charts, a budget game beating full-price competition. Written by the teenage **Oliver Twins**, the £1.99 cassette delivered frenetic top-down Formula One racing across twisting tracks on the **Commodore 64** and **ZX Spectrum**. Races were three laps long, seen from directly above, with oil patches waiting to spin careless drivers round. Two people could play at once, and it went on to sell more than a **quarter of a million** copies.",
+      "wiki": "Grand Prix Simulator",
+      "youtube": "Grand Prix Simulator C64 gameplay Codemasters 1987",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-11-19_all%20formats/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Oliver Twins"
+      ]
+    },
+    {
       "id": "1987-11-15-tpau-china-in-your-hand",
       "date": "1987-11-15",
       "topic": "music",
-      "text": "15 November saw British pop-rock band **T'Pau** continue their iron grip on the UK singles chart as *China in Your Hand* held the number one spot during an imposing five-week residency. Fronted by fiery flame-haired vocalist Carol Decker, the dramatic power ballad took its inspiration from Mary Shelley's classic gothic novel *Frankenstein*, chronicling human hubris and delicate destruction. The track went on to become the 600th number one in the history of the British charts, with Decker's soaring vocal runs echoing out of car radios nationwide all winter.",
+      "text": "15 November saw British pop-rock band **T'Pau** continue their iron grip on the UK singles chart as *China in Your Hand* held the number one spot during an imposing five-week residency. Fronted by fiery flame-haired vocalist Carol Decker, the dramatic power ballad took its inspiration from Mary Shelley's classic gothic novel *Frankenstein*, chronicling human hubris and delicate destruction. The track went on to become the **600th number one** in the history of the British charts, a neat distinction for a song about creating a monster.",
       "wiki": "China in Your Hand",
       "youtube": "TPau China in Your Hand official video 1987",
       "source": "https://www.officialcharts.com/charts/singles-chart/19871115/7501/",
@@ -42,7 +57,7 @@
       "id": "1987-11-18-kings-cross-fire",
       "date": "1987-11-18",
       "topic": "deaths",
-      "text": "18 November saw a catastrophic disaster engulf the London Underground when a lethal fire erupted beneath a wooden escalator at **King's Cross St. Pancras** station, claiming thirty-one lives. Caused by a discarded lit match igniting accumulated grease and wooden debris, the blaze suddenly produced an explosive \"trench effect\" fireball that shot straight up into the crowded ticket hall. The resulting public inquiry under Desmond Fennell prompted sweeping safety overhauls, bringing an immediate ban on smoking across the network, the removal of wooden escalators and mandatory sprinkler installations.",
+      "text": "18 November saw a catastrophic disaster engulf the London Underground when a lethal fire erupted beneath a wooden escalator at **King's Cross St. Pancras** station, claiming thirty-one lives. It was most likely started by a dropped match, which set light to accumulated grease and wooden debris. The flames then lay down along the escalator trench and shot up into the crowded ticket hall. The resulting public inquiry under Desmond Fennell prompted sweeping safety overhauls, and wooden escalators were gradually replaced with metal ones. Smoking on Underground trains had been banned since 1984. Studying the fire gave science a new term, the **trench effect**.",
       "wiki": "King's Cross fire",
       "youtube": "Kings Cross fire 1987 ITN news report London Underground",
       "source": "https://en.wikipedia.org/wiki/King%27s_Cross_fire",
@@ -54,7 +69,7 @@
       "id": "1987-11-25-planes-trains-automobiles",
       "date": "1987-11-25",
       "topic": "film",
-      "text": "25 November saw John Hughes' beloved Thanksgiving road trip comedy *Planes, Trains and Automobiles* arrive in cinemas, establishing an enduring seasonal holiday classic. Pairing **Steve Martin** as high-strung corporate marketing executive Neal Page opposite **John Candy** as the garrulous, shower-curtain-ring salesman Del Griffith, the film charted their disastrous odyssey to reach Chicago through blizzards and burned-out rental cars. Audiences howled at Martin's profanity-laden car rental tirade before being thoroughly disarmed by the story's deeply touching emotional climax.",
+      "text": "25 November saw John Hughes' beloved Thanksgiving road trip comedy *Planes, Trains and Automobiles* arrive in cinemas, establishing an enduring seasonal holiday classic. Pairing **Steve Martin** as high-strung advertising man Neal Page opposite **John Candy** as the garrulous, shower-curtain-ring salesman Del Griffith, the film charted their disastrous odyssey to reach Chicago through blizzards and burned-out rental cars. Martin's swearing at the car rental desk is one of the great losses of temper in film comedy. Underneath all the disasters it is a kind film, which creeps up on you just as the credits approach.",
       "wiki": "Planes, Trains and Automobiles",
       "youtube": "Planes Trains and Automobiles original trailer 1987 Steve Martin John Candy",
       "source": "https://en.wikipedia.org/wiki/Planes,_Trains_and_Automobiles",
@@ -109,80 +124,87 @@
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 14 November, Gallup via Popular Computing Weekly)",
       "kind": "games",
-      "source": "https://archive.org/details/popular-computing-weekly-1987-11-06",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-11-19_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Joe Blade",
-          "by": "Interceptor / Players"
-        },
-        {
-          "pos": 2,
           "title": "Grand Prix Simulator",
           "by": "Codemasters"
         },
         {
-          "pos": 3,
-          "title": "Renegade",
-          "by": "Ocean / Imagine"
+          "pos": 2,
+          "title": "Joe Blade",
+          "by": "Players"
         },
         {
-          "pos": 4,
+          "pos": 3,
           "title": "Soccer Boss",
           "by": "Alternative"
         },
         {
+          "pos": 4,
+          "title": "Game, Set and Match",
+          "by": "Ocean"
+        },
+        {
           "pos": 5,
-          "title": "Indiana Jones and the Temple of Doom",
-          "by": "US Gold / Atari"
+          "title": "Renegade",
+          "by": "Imagine / Ocean"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 November 1987)",
       "kind": "film",
-      "source": "Screen International / BFI (November 1987)",
+      "source": "25thframe.co.uk, weekend of 6–8 November 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19871106&full=true ; Screen International's own chart had A Nightmare on Elm Street 3: Dream Warriors at No. 1; figures this early are approximate",
       "entries": [
         {
           "pos": 1,
-          "title": "A Nightmare on Elm Street 3: Dream Warriors",
-          "by": "Palace Pictures"
+          "title": "Beverly Hills Cop II",
+          "by": "£687,177, week 4"
         },
         {
           "pos": 2,
-          "title": "Beverly Hills Cop II",
-          "by": "UIP / Paramount"
+          "title": "The Witches of Eastwick",
+          "by": "£591,659, week 3"
         },
         {
           "pos": 3,
-          "title": "The Witches of Eastwick",
-          "by": "Warner Bros."
+          "title": "The Lost Boys",
+          "by": "£431,552, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Dirty Dancing",
+          "by": "£126,763, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Maximum Overdrive",
+          "by": "£92,500, week 2"
         }
       ]
     }
   ],
   "gaming": {
-    "title": "Driller",
-    "developer": "Incentive Software",
-    "publisher": "Incentive Software",
+    "title": "Dungeon Master",
+    "developer": "FTL Games",
+    "publisher": "FTL Games",
     "platforms": [
-      "ZX Spectrum",
-      "Commodore 64",
-      "Amstrad CPC"
+      "Atari ST",
+      "Commodore Amiga",
+      "MS-DOS"
     ],
-    "genre": "3D Puzzle Adventure / Exploration",
-    "director": "Major Developments (Ian Andrew / Chris Valentyne)",
-    "reviewScore": "96% Gold Award",
-    "reviewQuote": "A breathtaking technical milestone. True solid 3D worlds running on an 8-bit computer seemed impossible until today.",
-    "reviewSource": "Zzap!64 (Issue 33)",
-    "headline": "The Solid 3D Freescape Miracle on 8-Bit Tape",
-    "gameplay": "Set on the abandoned gas-logged moon of **Mitral**, *Driller* tasked players with navigating a heavy exploration rig across 18 dangerous sectors to deploy drilling rigs and avert a cataclysmic volcanic eruption. The game was built upon the revolutionary **Freescape engine**, developed by Chris Valentyne and Ian Andrew. While contemporary 3D was limited to transparent wireframes (like *Elite*), Freescape rendered solid, flat-shaded polygon buildings, ramps, and observation towers in real time, granting players full freedom to look up, down, roll, and explore.",
-    "reception": "When *Driller* arrived in UK shops in November 1987, British games magazines lost their collective minds over its technical wizardry. *Crash* stamped it with a 96% \"Crash Smash\", *Zzap!64* gave it a 96% \"Gold Award\", and *Sinclair User* awarded it 95%. Critics marvelled that humble home micros with just 48K or 64K of RAM could render solid, shaded geometric architecture with such mathematical elegance.",
-    "impact": "*Driller* established Incentive Software as pioneers of first-person perspective environments, spawning a line of Freescape titles including *Dark Side* and *Castle Master*. It stands in gaming history as the direct technological grandfather of first-person shooters and 3D virtual worlds, proving that full 360-degree polygonal exploration was achievable years before *Wolfenstein 3D*.",
-    "wiki": "Driller (video game)",
-    "youtube": "Driller ZX Spectrum Freescape 1987",
-    "source": "https://en.wikipedia.org/wiki/Driller_(video_game)"
+    "genre": "Real-Time Dungeon Crawler RPG",
+    "director": "Doug Bell",
+    "headline": "Four Champions in the Dark",
+    "gameplay": "You choose up to **four champions** from a hall of mirrors, each holding a frozen adventurer, and lead them down into a dungeon to recover a magic staff called the Firestaff. You see it through their eyes, and it does not wait for you to think: everything happens in **real time**. Spells are cast by learning sequences of runes. Characters improve by using their skills rather than by collecting points, and sounds warn you when something is close.",
+    "reception": "FTL released it for the Atari ST in America in December 1987, and Europe had it in 1988. Its designer, Doug Bell, reckoned that more than half of all ST owners had bought it at one point, helped by copy protection that was very hard to crack.",
+    "impact": "It sold 40,000 copies in its first year and became the **best-selling ST game** of all. *Eye of the Beholder* followed the same plan in 1991.",
+    "wiki": "Dungeon Master (video game)",
+    "youtube": "Dungeon Master Atari ST 1987 intro gameplay",
+    "source": "https://en.wikipedia.org/wiki/Dungeon_Master_(video_game)"
   }
 }

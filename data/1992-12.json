@@ -1,0 +1,247 @@
+{
+  "month": "1992-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-12-03-first-text-message",
+      "date": "1992-12-03",
+      "topic": "tech",
+      "text": "3 December saw the world's first **SMS text message** sent over the **Vodafone** GSM network in the UK. Sema Group test engineer **Neil Papworth** typed \"Merry Christmas\" on a personal computer and sent it to the Orbitel 901 handset of Vodafone's Richard Jarvis. He could not reply, since telephones had no way of typing one. The messages had been thought of as something for the network to send to its customers, not for people to send to each other. It was several years before teenagers explained to the industry what it had invented.",
+      "wiki": "SMS",
+      "youtube": "First text message Merry Christmas 1992 Neil Papworth",
+      "source": "https://en.wikipedia.org/wiki/SMS",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-12-09-charles-diana-separate",
+      "date": "1992-12-09",
+      "topic": "politics",
+      "text": "9 December saw **John Major** announce the separation of the **Prince and Princess of Wales** after months of speculation. The decision was amicable, he told a silent House of Commons, and there were no plans for a divorce. There was no reason why Diana should not be crowned queen in due course, he added, which struck many people as optimistic. She was told that she might expect to share the care of William and Harry, who were ten and eight. The marriage had begun in front of 750 million viewers in 1981. It capped the Queen's **\"annus horribilis\"**.",
+      "wiki": "Diana, Princess of Wales",
+      "youtube": "Charles and Diana separation announced 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1992-12-13-whitney-number-one",
+      "date": "1992-12-13",
+      "topic": "music",
+      "text": "13 December saw **Whitney Houston**'s *I Will Always Love You*, from *The Bodyguard*, in the middle of its run at No. 1, which carried on into February 1993. **Dolly Parton** had written it in 1973 as a gentle farewell to her partner in business, Porter Wagoner. Houston began it with no accompaniment at all and then built it up into something that could be heard in the next street. It spent 14 weeks at the top in America, a record at the time. Michael Jackson's *Heal the World* sat at No. 2, and Take That's *Could It Be Magic* at No. 5.",
+      "wiki": "I Will Always Love You",
+      "youtube": "Whitney Houston I Will Always Love You video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921213/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-12-13-wwf-slam-jam",
+      "date": "1992-12-13",
+      "topic": "wrestling",
+      "text": "13 December saw the **WWF Superstars** at No. 4 in the UK singles chart with *Slam Jam*, proof of how big the federation had become in Britain since *SummerSlam* at Wembley in August, when some 80,000 people had turned up. Several of the wrestlers said a few words each over a busy dance beat, which was wise, as none of them was a singer. It was produced by **Mike Stock** and Pete Waterman, who had made stars of Kylie Minogue and Rick Astley, and there was an album to follow. British children were clearly in charge of the household budget that month.",
+      "wiki": "WWF Superstars",
+      "youtube": "WWF Superstars Slam Jam video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921213/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Stock Aitken Waterman",
+        "SummerSlam (1992)",
+        "WrestleMania: The Album"
+      ]
+    },
+    {
+      "id": "1992-12-17-home-alone-2",
+      "date": "1992-12-17",
+      "topic": "film",
+      "text": "17 December saw *Home Alone 2: Lost in New York* go top of the UK box office with **£2,995,947**, holding on through Christmas. **Macaulay Culkin** manages to get on the wrong aeroplane, checks in at the Plaza Hotel with his father's credit card, and runs into the same two burglars, **Joe Pesci** and Daniel Stern, who have learned nothing. Brenda Fricker plays a lonely woman who feeds the pigeons in Central Park. It was much the same story as the first, which was what everybody wanted. *The Bodyguard* took over at the very end of the year.",
+      "wiki": "Home Alone 2: Lost in New York",
+      "youtube": "Home Alone 2 trailer 1992",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1992-12-28-starrcade-battlebowl",
+      "date": "1992-12-28",
+      "topic": "wrestling",
+      "text": "28 December saw WCW's *Starrcade '92: Battlebowl – The Lethal Lottery II* at the Omni in Atlanta. Partners were drawn at random, enemies included, and the winning pairs went into a battle royal at the end of the night, where **The Great Muta** last eliminated Barry Windham. Sting faced **Big Van Vader** in the final of the King of Cable tournament, and Vader regained the WCW World Heavyweight Championship two days later. It was the last WCW pay-per-view for the commentator Jim Ross, who was about to move to the WWF.",
+      "wiki": "Starrcade (1992)",
+      "youtube": "Starrcade 1992 Battlebowl",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_(1992)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Jim Ross"
+      ]
+    },
+    {
+      "id": "1992-12-31-thames-tv-ends",
+      "date": "1992-12-31",
+      "topic": "business",
+      "text": "31 December saw **Thames Television**, **TVS**, **TSW** and **TV-am** broadcast for the last time, as the new ITV franchise holders took over. The licences had been auctioned the year before under a new law, and all four had been outbid or turned down. Thames had served London on weekdays since 1968, with programmes such as *Minder* and *The Bill*, and it carried on as an independent production company. **Carlton** came in its place, GMTV at breakfast. ITV's Oracle teletext service was also switched off.",
+      "wiki": "Thames Television",
+      "youtube": "Thames Television final closedown 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1991 ITV franchise auctions"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19921213/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Will Always Love You",
+          "by": "Whitney Houston"
+        },
+        {
+          "pos": 2,
+          "title": "Heal the World",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 3,
+          "title": "Would I Lie to You?",
+          "by": "Charles & Eddie"
+        },
+        {
+          "pos": 4,
+          "title": "Slam Jam",
+          "by": "WWF Superstars"
+        },
+        {
+          "pos": 5,
+          "title": "Could It Be Magic",
+          "by": "Take That"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (week to 19 December, Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/retrogamechartsall%20formats19921219/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Street Fighter II",
+          "by": "US Gold"
+        },
+        {
+          "pos": 2,
+          "title": "Sensible Soccer 92/93",
+          "by": "Renegade"
+        },
+        {
+          "pos": 3,
+          "title": "Zool",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 4,
+          "title": "WWF European Rampage Tour",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Wing Commander",
+          "by": "Origin"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 19 December, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-10-cartridge-individual-formats_94.html",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Master System"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Game Gear"
+        },
+        {
+          "pos": 4,
+          "title": "Super Mario Land 2: 6 Golden Coins",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "Super Mario Kart",
+          "by": "SNES"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 December 1992)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 December 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19921204&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Death Becomes Her",
+          "by": "£1,643,994, new"
+        },
+        {
+          "pos": 2,
+          "title": "Sister Act",
+          "by": "£1,089,230, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Single White Female",
+          "by": "£477,277, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Of Mice and Men",
+          "by": "£351,027, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Crying Game",
+          "by": "£260,767, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Dune II: The Building of a Dynasty",
+    "developer": "Westwood Studios",
+    "publisher": "Virgin Games",
+    "platforms": [
+      "MS-DOS"
+    ],
+    "genre": "Real-time strategy",
+    "headline": "He Who Controls the Spice",
+    "gameplay": "Emperor Frederick IV offers the governorship of Arrakis to whichever of three Houses, **Atreides, Harkonnen or Ordos**, harvests the most **spice**. You build a base, gather resources and churn out units, all in real time while rival houses do the same. Each house has weapons that the others lack, and the map stays dark until you have explored it. Giant sandworms are liable to swallow your harvester just when you can least afford a new one.",
+    "reception": "Striking a balance between complexity and innovation, it was a huge success and is seen as the archetypal real-time strategy game.",
+    "impact": "It established the template for the genre and laid the foundations for *Warcraft*, *Age of Empires* and Westwood's own *Command & Conquer*.",
+    "wiki": "Dune II",
+    "youtube": "Dune II 1992 DOS gameplay",
+    "source": "https://en.wikipedia.org/wiki/Dune_II"
+  }
+}

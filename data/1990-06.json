@@ -3,6 +3,30 @@
   "region": "UK",
   "news": [
     {
+      "id": "1990-06-01-total-recall-premiere",
+      "date": "1990-06-01",
+      "topic": "film",
+      "text": "1 June saw Paul Verhoeven's sci-fi action thriller ***Total Recall***, loosely adapted from Philip K. Dick's story *We Can Remember It for You Wholesale*, explode into North American cinemas. Starring **Arnold Schwarzenegger** as construction worker Douglas Quaid discovering his memory has been artificially wiped and Sharon Stone as his lethal double-agent wife, the $65 million spectacle delivered jaw-dropping practical mutant effects, Martian shootouts, and mind-bending reality twists, grossing over $261 million.",
+      "wiki": "Total Recall (1990 film)",
+      "youtube": "Total Recall 1990 theatrical trailer Arnold Schwarzenegger",
+      "source": "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1990-06-01-chemical-weapons-accord-bush-gorbachev",
+      "date": "1990-06-01",
+      "topic": "politics",
+      "text": "1 June saw US President George H. W. Bush and Soviet leader Mikhail Gorbachev sign the historic **Chemical Weapons Accord** during a high-stakes summit in Washington D.C. The bilateral treaty committed both superpowers to halt all production of chemical weapons immediately and systematically destroy at least 80% of their existing chemical munitions stockpiles, marking a monumental step toward dismantling Cold War arsenals.",
+      "wiki": "1990 Chemical Weapons Accord",
+      "youtube": "Bush Gorbachev chemical weapons treaty Washington 1990",
+      "source": "https://en.wikipedia.org/wiki/1990_Chemical_Weapons_Accord",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1990-06-08-italia-90-world-cup-kicks-off",
       "date": "1990-06-08",
       "topic": "sport",
@@ -15,18 +39,6 @@
       "importance": 5
     },
     {
-      "id": "1990-06-01-total-recall-premiere",
-      "date": "1990-06-01",
-      "topic": "film",
-      "text": "1 June saw Paul Verhoeven's sci-fi action thriller ***Total Recall***, loosely adapted from Philip K. Dick's story *We Can Remember It for You Wholesale*, explode into cinemas. Starring **Arnold Schwarzenegger** as construction worker Douglas Quaid discovering his memory has been artificially wiped and Sharon Stone as his lethal double-agent wife, the $65 million spectacle delivered jaw-dropping practical mutant effects, Martian shootouts, and mind-bending reality twists, grossing over $261 million.",
-      "wiki": "Total Recall (1990 film)",
-      "youtube": "Total Recall 1990 theatrical trailer Arnold Schwarzenegger",
-      "source": "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
       "id": "1990-06-09-new-order-world-in-motion-number-one",
       "date": "1990-06-09",
       "topic": "music",
@@ -34,18 +46,6 @@
       "wiki": "World in Motion",
       "youtube": "New Order World in Motion official video John Barnes rap 1990",
       "source": "https://www.officialcharts.com/songs/new-order-world-in-motion/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1990-06-01-chemical-weapons-accord-bush-gorbachev",
-      "date": "1990-06-01",
-      "topic": "politics",
-      "text": "1 June saw US President George H. W. Bush and Soviet leader Mikhail Gorbachev sign the historic **Chemical Weapons Accord** during a high-stakes summit in Washington D.C. The bilateral treaty committed both superpowers to halt all production of chemical weapons immediately and systematically destroy at least 80% of their existing chemical munitions stockpiles, marking a monumental step toward dismantling Cold War arsenals.",
-      "wiki": "Chemical Weapons Convention",
-      "youtube": "Bush Gorbachev chemical weapons treaty Washington 1990",
-      "source": "https://en.wikipedia.org/wiki/Chemical_Weapons_Convention",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -65,78 +65,98 @@
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (16 June 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900610/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "World in Motion",
-          "by": "New Order"
+          "title": "World in Motion...",
+          "by": "Englandneworder"
         },
         {
           "pos": 2,
-          "title": "It Must Have Been Love",
-          "by": "Roxette"
+          "title": "Step by Step",
+          "by": "New Kids on the Block"
         },
         {
           "pos": 3,
-          "title": "Killer",
-          "by": "Adamski & Seal"
+          "title": "Hear the Drummer (Get Wicked)",
+          "by": "Chad Jackson"
         },
         {
           "pos": 4,
-          "title": "Ooops Up",
-          "by": "Snap!"
+          "title": "Killer",
+          "by": "Adamski"
+        },
+        {
+          "pos": 5,
+          "title": "Sacrifice / Healing Hands",
+          "by": "Elton John"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-June, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (June 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-07-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Kick Off 2",
-          "by": "Anco Software"
-        },
-        {
-          "pos": 2,
           "title": "Italy 1990",
           "by": "US Gold"
         },
         {
+          "pos": 2,
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
+        },
+        {
           "pos": 3,
-          "title": "Rainbow Islands",
-          "by": "Ocean Software"
+          "title": "Pro Boxing Simulator",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "World Cup Soccer: Italia '90",
-          "by": "Virgin Mastertronic"
+          "title": "Paperboy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Yogi's Great Escape",
+          "by": "Hi-Tec"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 June 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (June 1990)",
+      "source": "25thframe.co.uk, weekend of 1–3 June 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900601&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Pretty Woman",
-          "by": "Touchstone / Warner Bros."
+          "by": "£1,351,836, new"
         },
         {
           "pos": 2,
-          "title": "Teenage Mutant Ninja Turtles",
-          "by": "Virgin / 20th Century Fox"
+          "title": "The Witches",
+          "by": "£446,736, week 2"
         },
         {
           "pos": 3,
-          "title": "Dick Tracy",
-          "by": "Warner Bros."
+          "title": "Harlem Nights",
+          "by": "£395,192, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Hard to Kill",
+          "by": "£316,072, new"
+        },
+        {
+          "pos": 5,
+          "title": "Nuns on the Run",
+          "by": "£140,008, week 5"
         }
       ]
     }
@@ -150,13 +170,10 @@
     ],
     "genre": "Platformer",
     "director": "Shigeru Miyamoto / Takashi Tezuka",
-    "reviewScore": "98%",
-    "reviewQuote": "The greatest 8-bit platformer ever built. Overflowing with secrets, Raccoon suits, and pure unadulterated joy.",
-    "reviewSource": "Mean Machines (Issue 1)",
-    "headline": "Batmania for Mario: The Golden Age of NES Platforming",
-    "gameplay": "Promoted relentlessly across the West through the Hollywood movie *The Wizard* (where Fred Savage's character famously unveiled it in a tournament), *Super Mario Bros. 3* arrived on Western NES consoles in mid-1990. Directed by Shigeru Miyamoto and Takashi Tezuka, the game introduced the world to **Raccoon Mario** (taking flight with a swishing tail), Frog Suits, Tanooki Suits, and eight massive themed worlds (including the surreal Giant Land) navigated via an interactive overhead map.",
-    "reception": "Releasing across North America and Europe throughout mid-1990, *Super Mario Bros. 3* sparked absolute retail hysteria. Department stores sold out instantly, with delivery trucks under armed watch. *Mean Machines* awarded it an astonishing 98%, calling it the finest platformer ever constructed on any system, praising its responsive inertia, immaculate secrets, and Koji Kondo's timeless musical score.",
-    "impact": "Selling over **17 million copies**, *Super Mario Bros. 3* generated over $500 million in revenue, surpassing the box office hauls of contemporary Hollywood blockbusters and cementing Mario as the undisputed king of popular entertainment at the dawn of the 1990s.",
+    "headline": "America Catches Up with Mario",
+    "gameplay": "Japan had been playing this since October 1988. There are **seven kingdoms** to save, each with a map, side roads and a castle, and Bowser's children, the **Koopalings**, make their first appearance. Mario can fly with a raccoon's tail, and one of his suits lets him turn into a statue for a moment when things get difficult. There are slopes to slide down, usually into somebody. The composer, Koji Kondo, found it the hardest game he had yet worked on.",
+    "reception": "It reached America on 12 February 1990. A version for arcades had gone ahead of it there in July 1989. Europe had to wait until **August 1991**.",
+    "impact": "More than 17 million copies were sold around the world, and only two other games for the console sold more. By 2011 it was reckoned to have earned **$1.7 billion**, allowing for inflation.",
     "wiki": "Super Mario Bros. 3",
     "youtube": "Super Mario Bros 3 NES Western commercial 1990",
     "source": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3"

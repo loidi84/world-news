@@ -3,42 +3,6 @@
   "region": "UK",
   "news": [
     {
-      "id": "1989-07-14-french-revolution-bicentenary",
-      "date": "1989-07-14",
-      "topic": "politics",
-      "text": "14 July saw France stage lavish celebrations for the **Bicentenary of the French Revolution** in Paris, drawing 33 world leaders, including British Prime Minister Margaret Thatcher and US President George H. W. Bush. Highlights included the inauguration of the gleaming Grande Arche de la Défense and Jean-Paul Goude's theatrical parade down the Champs-Élysées, while Thatcher provoked French ire by declaring that human rights originated with the British Magna Carta.",
-      "wiki": "Bicentenary of the French Revolution",
-      "youtube": "French Revolution Bicentenary Paris parade 1989",
-      "source": "https://en.wikipedia.org/wiki/Bicentenary_of_the_French_Revolution",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1989-07-23-great-american-bash-flair-funk",
-      "date": "1989-07-23",
-      "topic": "wrestling",
-      "text": "23 July saw the NWA stage ***The Great American Bash 1989: The Glory Days*** at the Baltimore Arena, headlined by a bloody, visceral war where **Ric Flair** pinned **Terry Funk** with a quick inside cradle to retain the NWA World Heavyweight Championship. The night was widely heralded as one of the greatest pay-per-views in wrestling history, featuring an extraordinary WarGames match and The Great Muta defeating Sting for the TV Championship.",
-      "wiki": "The Great American Bash (1989)",
-      "youtube": "Ric Flair vs Terry Funk Great American Bash 1989",
-      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1989)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1989-07-07-lethal-weapon-2-premiere",
-      "date": "1989-07-07",
-      "topic": "film",
-      "text": "7 July saw Richard Donner release ***Lethal Weapon 2*** in cinemas, reuniting Mel Gibson as unhinged detective Martin Riggs and Danny Glover as long-suffering partner Roger Murtaugh. Introducing Joe Pesci as motor-mouthed federal witness Leo Getz, the explosive buddy-cop sequel pitted the LAPD duo against ruthless, gold-smuggling South African diplomats hiding behind \"diplomatic immunity\", grossing over $227 million worldwide.",
-      "wiki": "Lethal Weapon 2",
-      "youtube": "Lethal Weapon 2 trailer 1989",
-      "source": "https://en.wikipedia.org/wiki/Lethal_Weapon_2",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
-    },
-    {
       "id": "1989-07-05-seinfeld-pilot-broadcast",
       "date": "1989-07-05",
       "topic": "film",
@@ -51,112 +15,173 @@
       "importance": 4
     },
     {
-      "id": "1989-07-22-jive-bunny-swing-the-mood-number-one",
-      "date": "1989-07-22",
-      "topic": "music",
-      "text": "22 July saw novelty DJ outfit **Jive Bunny and the Mastermixers** hit number one on the UK Singles Chart with their 1950s rock-and-roll medley ***Swing the Mood***. Created in Rotherham by father-and-son producers John and Andy Pickles with DJ Les Hemstock, the infectious pastiche stitched together Bill Haley, Chuck Berry, and Little Richard, staying at number one for five straight weeks and sparking an unlikely international novelty craze.",
-      "wiki": "Swing the Mood",
-      "youtube": "Jive Bunny Swing The Mood Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/jive-bunny-and-the-mastermixers-swing-the-mood/",
+      "id": "1989-07-07-lethal-weapon-2-premiere",
+      "date": "1989-07-07",
+      "topic": "film",
+      "text": "7 July saw *Lethal Weapon 2* open in American cinemas, with **Mel Gibson** and **Danny Glover** back as the detectives Riggs and Murtaugh, one of whom doesn't care if he lives or dies, and the other of whom would like to reach his pension. Now they are after a gang of smugglers from the **South African** consulate, whose leader only has to wave his papers and say \"diplomatic immunity\". **Joe Pesci** is the witness they have to look after, who never stops talking. In the best-known scene Murtaugh finds that there is a bomb under his lavatory, while he is sitting on it. It made more than $227 million around the world.",
+      "wiki": "Lethal Weapon 2",
+      "youtube": "Lethal Weapon 2 trailer 1989",
+      "source": "https://en.wikipedia.org/wiki/Lethal_Weapon_2",
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
+    },
+    {
+      "id": "1989-07-14-french-revolution-bicentenary",
+      "date": "1989-07-14",
+      "topic": "politics",
+      "text": "14 July saw France stage lavish celebrations in Paris for the **bicentenary of the French Revolution**, with US President George H. W. Bush and 33 other world leaders looking on. The highlight was **Jean-Paul Goude**'s theatrical parade down the Champs-Élysées, watched by half a million people in the streets and hundreds of millions on television. The gleaming **Grande Arche de la Défense**, rushed to completion for the occasion, housed that weekend's G7 summit. **Margaret Thatcher** declined to be swept along, telling an interviewer there that human rights had not started two hundred years ago, and bringing up Magna Carta.",
+      "wiki": "French Revolution",
+      "youtube": "French Revolution Bicentenary Paris parade 1989",
+      "source": "https://time.com/archive/6703037/france-vive-la-revolution",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jean-Paul Goude",
+        "Grande Arche",
+        "15th G7 summit"
+      ]
+    },
+    {
+      "id": "1989-07-22-sonia-youll-never-stop-me-number-one",
+      "date": "1989-07-22",
+      "topic": "music",
+      "text": "22 July saw **Sonia**, who was 18 and from Liverpool, reach No. 1 with her first single, *You'll Never Stop Me Loving You*. She had been unknown until she went to a radio roadshow in the city and pestered **Pete Waterman** to let her sing for him. He was impressed, and with his partners, Mike Stock and Matt Aitken, wrote and produced this for her. It was top for two weeks, during a summer when it could seem that nobody else was allowed to make records. She never had another No. 1, but in 1993 she sang for the UK at **Eurovision**, and came second.",
+      "wiki": "You'll Never Stop Me Loving You",
+      "youtube": "Sonia Youll Never Stop Me Loving You Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/sonia-youll-never-stop-me-loving-you/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Sonia (singer)"
+      ]
+    },
+    {
+      "id": "1989-07-23-great-american-bash-flair-funk",
+      "date": "1989-07-23",
+      "topic": "wrestling",
+      "text": "23 July saw the NWA stage ***The Great American Bash 1989: The Glory Days*** at the Baltimore Arena, headlined by a bloody, visceral war where **Ric Flair** pinned **Terry Funk** with a quick inside cradle to retain the NWA World Heavyweight Championship. The night was widely heralded as one of the greatest pay-per-views in wrestling history, featuring an extraordinary WarGames match and The Great Muta defeating Sting for the TV Championship.",
+      "wiki": "The Great American Bash (1989)",
+      "youtube": "Ric Flair vs Terry Funk Great American Bash 1989",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1989)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (29 July 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890723/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Swing the Mood",
-          "by": "Jive Bunny and the Mastermixers"
-        },
-        {
-          "pos": 2,
           "title": "You'll Never Stop Me Loving You",
           "by": "Sonia"
         },
         {
+          "pos": 2,
+          "title": "Too Much",
+          "by": "Bros"
+        },
+        {
           "pos": 3,
-          "title": "On Our Own",
-          "by": "Bobby Brown"
+          "title": "Swing the Mood",
+          "by": "Jive Bunny and the Mastermixers"
         },
         {
           "pos": 4,
-          "title": "Back to Life",
-          "by": "Soul II Soul"
+          "title": "London Nights",
+          "by": "London Boys"
+        },
+        {
+          "pos": 5,
+          "title": "On Our Own",
+          "by": "Bobby Brown"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-July, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (July 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1989-08-15_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "Red Heat",
-          "by": "Ocean Software"
+          "title": "Enduro Racer",
+          "by": "The Hit Squad"
         },
         {
           "pos": 3,
-          "title": "The NewZealand Story",
-          "by": "Ocean Software"
+          "title": "Postman Pat",
+          "by": "Alternative"
         },
         {
           "pos": 4,
-          "title": "Shinobi",
-          "by": "Virgin Mastertronic"
+          "title": "Daley Thompson's Decathlon",
+          "by": "The Hit Squad"
+        },
+        {
+          "pos": 5,
+          "title": "MicroProse Soccer",
+          "by": "MicroProse"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 July 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (July 1989)",
+      "source": "25thframe.co.uk, weekend of 7–9 July 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890707&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Indiana Jones and the Last Crusade",
-          "by": "UIP / Paramount"
+          "by": "£1,059,026, week 2"
         },
         {
           "pos": 2,
-          "title": "Licence to Kill",
-          "by": "UIP / United Artists"
+          "title": "Dirty Rotten Scoundrels",
+          "by": "£354,013, week 2"
         },
         {
           "pos": 3,
-          "title": "Batman",
-          "by": "Warner Bros."
+          "title": "Skin Deep",
+          "by": "£327,914, new"
+        },
+        {
+          "pos": 4,
+          "title": "Farewell to the King",
+          "by": "£290,349, new"
+        },
+        {
+          "pos": 5,
+          "title": "Hellbound: Hellraiser II",
+          "by": "£134,414, week 4"
         }
       ]
     }
   ],
   "gaming": {
     "title": "Tetris (Game Boy)",
-    "developer": "Nintendo R&D1 / Bullet-Proof Software",
+    "developer": "Nintendo R&D1",
     "publisher": "Nintendo",
     "platforms": [
       "Game Boy"
     ],
     "genre": "Puzzle",
-    "director": "Alexey Pajitnov / Henk Rogers",
-    "reviewScore": "98%",
-    "reviewQuote": "The ultimate pack-in game. Hypnotic, mathematical perfection that will consume every waking hour of your life.",
-    "reviewSource": "Computer & Video Games (Issue 95)",
-    "headline": "Falling Tetrominoes, Type A Korobeiniki, and Handheld Domination",
-    "gameplay": "Originally invented in Soviet Moscow by mathematician Alexey Pajitnov, *Tetris* found its definitive worldwide form when Nintendo shrewdly bundled it with the Western launch of the Game Boy. Guided by simple geometry, players rotated falling geometric **tetrominoes** into solid horizontal rows to clear lines before the matrix stacked to the top. Featuring a gripping two-player Link Cable battle mode and Hirokazu Tanaka's jaunty 8-bit arrangement of Russian folk ballad **\"Korobeiniki\"** (Type A), it became an all-consuming addiction.",
-    "reception": "Arriving on Western Game Boys in July 1989, *Tetris* was universally heralded as an immaculate work of design genius. Unlike traditional character games aimed at youngsters, *Tetris* transcended every demographic: commuters, parents, and children alike fell victim to the \"Tetris effect\", closing their eyes at night only to see falling blocks drifting into empty slots. Critics universally declared it the greatest puzzle game in history.",
-    "impact": "Selling an extraordinary **35 million copies** on Game Boy alone, *Tetris* propelled Nintendo's handheld from a curious novelty into a global cultural phenomenon. It proved that simple, elegant game mechanics could conquer the world and remains one of the most played and cloned video games in human history.",
+    "director": "Satoru Okada",
+    "headline": "Falling Blocks in Your Pocket",
+    "gameplay": "Shapes made of four squares fall down the screen, and you turn and slide them to make a complete line, which vanishes. Every ten lines they fall faster, until you lose. One mode goes on for as long as you can; the other asks you to clear 25 lines. With a second Game Boy and a cable, your lines become somebody else's problem. The best-known of its three tunes is a Russian folk song, **Korobeiniki**.",
+    "reception": "Alexey Pajitnov's puzzle was already on home computers when **Henk Rogers** suggested that Nintendo should give it away with its new handheld. Nintendo had planned to use a Mario game. Rogers argued that Mario would sell the machine to boys, and *Tetris* would sell it to everyone.",
+    "impact": "It came with the **Game Boy** in America in 1989 and in Europe in 1990. Pajitnov has called it his favourite version.",
     "wiki": "Tetris (Game Boy video game)",
     "youtube": "Tetris Game Boy 1989 commercial",
     "source": "https://en.wikipedia.org/wiki/Tetris_(Game_Boy_video_game)"

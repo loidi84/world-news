@@ -15,18 +15,6 @@
       "importance": 5
     },
     {
-      "id": "1990-04-24-hubble-space-telescope-launch",
-      "date": "1990-04-24",
-      "topic": "science",
-      "text": "24 April saw NASA successfully deploy the **Hubble Space Telescope** into low Earth orbit aboard Space Shuttle *Discovery* (mission STS-31) from Kennedy Space Center, Florida. Designed to observe the cosmos free from the distorting effects of the Earth's atmosphere, the $1.5 billion observatory soon revealed a devastating spherical aberration in its primary mirror, sparking public controversy that was triumphantly resolved three years later by a daring space shuttle repair mission.",
-      "wiki": "Hubble Space Telescope",
-      "youtube": "Hubble Space Telescope launch STS-31 April 1990",
-      "source": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
       "id": "1990-04-08-twin-peaks-premiere",
       "date": "1990-04-08",
       "topic": "film",
@@ -54,20 +42,32 @@
       "id": "1990-04-22-earth-day-twentieth-anniversary",
       "date": "1990-04-22",
       "topic": "science",
-      "text": "22 April saw over **200 million people across 141 countries** participate in the 20th anniversary of **Earth Day**, marking the moment the environmental movement became a truly global political phenomenon. With mass recycling drives, tree-planting campaigns, and rallies from London to Tokyo, the worldwide mobilization gave tremendous momentum to the 1992 United Nations Earth Summit in Rio de Janeiro.",
+      "text": "22 April saw some **200 million people in 141 countries** take part in **Earth Day**, on its 20th anniversary. The first, in 1970, had been the idea of an American senator, Gaylord Nelson, and was only held in the United States. The same organiser, **Denis Hayes**, was persuaded to do it again, for the whole world this time. People planted trees, picked up litter, and went on marches. It did a great deal for **recycling**, which until then had mostly been for enthusiasts, and helped to prepare the way for the Earth Summit in Rio two years later. It has been held every year since.",
       "wiki": "Earth Day",
       "youtube": "Earth Day 1990 global news report",
       "source": "https://en.wikipedia.org/wiki/Earth_Day",
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
+    },
+    {
+      "id": "1990-04-24-hubble-space-telescope-launch",
+      "date": "1990-04-24",
+      "topic": "science",
+      "text": "24 April saw NASA successfully deploy the **Hubble Space Telescope** into low Earth orbit aboard Space Shuttle *Discovery* (mission STS-31) from Kennedy Space Center, Florida. Designed to observe the cosmos free from the distorting effects of the Earth's atmosphere, the $1.5 billion observatory soon revealed a devastating spherical aberration in its primary mirror, sparking public controversy that was triumphantly resolved three years later by a daring space shuttle repair mission.",
+      "wiki": "Hubble Space Telescope",
+      "youtube": "Hubble Space Telescope launch STS-31 April 1990",
+      "source": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (21 April 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900415/7501/",
       "entries": [
         {
           "pos": 1,
@@ -76,67 +76,87 @@
         },
         {
           "pos": 2,
-          "title": "The Power",
-          "by": "Snap!"
+          "title": "Black Velvet",
+          "by": "Alannah Myles"
         },
         {
           "pos": 3,
-          "title": "Love Shack",
-          "by": "The B-52's"
+          "title": "The Power",
+          "by": "Snap!"
         },
         {
           "pos": 4,
           "title": "Kingston Town",
           "by": "UB40"
+        },
+        {
+          "pos": 5,
+          "title": "Opposites Attract",
+          "by": "Paula Abdul with the Wild Pair"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-April, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (April 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-05-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Rainbow Islands",
-          "by": "Ocean Software"
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 2,
-          "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 3,
-          "title": "Puzznic",
-          "by": "Ocean Software"
+          "title": "Rock Star Ate My Hamster",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Rainbow Islands",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Thomas the Tank Engine & Friends",
+          "by": "Alternative"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 April 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (April 1990)",
+      "source": "25thframe.co.uk, weekend of 6–8 April 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900406&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Look Who's Talking",
-          "by": "Tri-Star Pictures"
+          "by": "£1,886,779, new"
         },
         {
           "pos": 2,
-          "title": "The War of the Roses",
-          "by": "20th Century Fox"
+          "title": "National Lampoon's Christmas Vacation",
+          "by": "£807,835, new"
         },
         {
           "pos": 3,
-          "title": "The Krays",
-          "by": "Rank Film Distributors"
+          "title": "Tango & Cash",
+          "by": "£328,513, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The War of the Roses",
+          "by": "£190,779, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Born on the Fourth of July",
+          "by": "£117,826, week 6"
         }
       ]
     }
@@ -150,13 +170,10 @@
     ],
     "genre": "Role-Playing Game (JRPG)",
     "director": "Hironobu Sakaguchi",
-    "reviewScore": "36/40",
-    "reviewQuote": "A towering high-water mark for the 8-bit Famicom. The job-switching system and summon magic are perfection.",
-    "reviewSource": "Famitsu",
-    "headline": "Job Classes, Summoned Monsters, and the 8-Bit Crystal Peak",
-    "gameplay": "Directed by Hironobu Sakaguchi with battle programming by Nasir Gebelli and an iconic soundtrack by Nobuo Uematsu, *Final Fantasy III* took the 8-bit Famicom to its absolute technical limits. Following four orphan youths blessed by the Wind Crystal, the game introduced the revolutionary **Job System**, allowing players to freely reassign character classes mid-game across 22 vocations (including White Mage, Dragoon, Ninja, and Sage). It was also the very first entry to introduce **Summon Magic**, allowing casters to call Bahamut, Shiva, and Ifrit directly into battle.",
-    "reception": "Releasing in Japan on 27 April 1990, *Final Fantasy III* was hailed as a tour de force, pushing past the limitations of the aging Famicom hardware with sprawling multi-tier airships (the *Invincible*) and breathtaking visual detail. It sold 1.4 million cartridges in Japan, solidifying Square as Enix's fiercest rival in the golden age of JRPGs.",
-    "impact": "*Final Fantasy III* established the flexible job-changing mechanics and summon beast lore that became permanent hallmarks of the franchise, directly paving the way for the masterpiece *Final Fantasy V* and the global explosion of the series on 16-bit and 32-bit platforms.",
+    "headline": "Change Your Job, Save the World",
+    "gameplay": "Four orphans from the village of Ur are chosen by a crystal to put the world back in balance. The clever idea is the **job system**. Any of the four can become a warrior, a monk, a black or white mage, a ninja or a dragoon, and change again later, and each job has its own weapons and tricks. Ninjas steal; dragoons jump on people. Summoners can call up **monsters** to fight for them, which was new to the series and has been in it ever since.",
+    "reception": "It was released in Japan on 27 April 1990 and sold 1.4 million copies. *Famitsu's* reviewers liked the jobs and the fighting, though two of them complained that you could not save your game in the dungeons.",
+    "impact": "The original version was not released outside Japan until **2021**, although a remake was. The programmer, Nasir Gebelli, did not work on the series again.",
     "wiki": "Final Fantasy III",
     "youtube": "Final Fantasy 3 Famicom 1990 commercial and intro",
     "source": "https://en.wikipedia.org/wiki/Final_Fantasy_III"

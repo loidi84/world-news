@@ -55,7 +55,7 @@
       "date": "1996-10-20",
       "topic": "sport",
       "text": "20 October saw Kevin Keegan's **Newcastle United** demolish reigning champions **Manchester United 5–0** in an electrifying Premier League clash at St James' Park. Goals from Darren Peacock, David Ginola, Les Ferdinand and Alan Shearer had already left Alex Ferguson's side shellshocked before Belgian defender Philippe Albert capped the rout with an outrageous 25-yard chip over Peter Schmeichel. Commentator Andy Gray memorably remarked that if the performance was the cake, Albert's chip was the icing.",
-      "wiki": "Newcastle United F.C. 5–0 Manchester United F.C.",
+      "wiki": "1996–97 Newcastle United F.C. season",
       "youtube": "Newcastle 5 Manchester United 0 1996 Philippe Albert chip",
       "source": "https://www.premierleague.com/match/1779",
       "edition": "Researched",
@@ -133,125 +133,102 @@
       ]
     },
     {
-      "section": "PlayStation",
+      "section": "UK CD Top 5, All Formats (19 October, ELSPA / Chart-Track via Digitiser)",
       "kind": "games",
-      "source": "https://www.outofprintarchive.com/catalogue/cvg/CVG179.html (C&VG Issue 179 / ELSPA UK Chart, October 1996)",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-10-19.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "Formula 1",
-          "by": "Psygnosis"
-        },
-        {
-          "pos": 2,
           "title": "Tekken 2",
-          "by": "Namco"
-        },
-        {
-          "pos": 3,
-          "title": "Resident Evil",
-          "by": "Virgin Interactive"
-        },
-        {
-          "pos": 4,
-          "title": "WipEout 2097",
-          "by": "Psygnosis"
-        },
-        {
-          "pos": 5,
-          "title": "Alien Trilogy",
-          "by": "Acclaim"
-        }
-      ]
-    },
-    {
-      "section": "PC",
-      "kind": "games",
-      "source": "https://www.outofprintarchive.com/catalogue/cvg/CVG179.html (C&VG Issue 179 / ELSPA UK Chart, October 1996)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Quake",
-          "by": "GT Interactive"
+          "by": "PlayStation"
         },
         {
           "pos": 2,
-          "title": "Grand Prix II",
-          "by": "MicroProse"
+          "title": "Formula 1",
+          "by": "PlayStation"
         },
         {
           "pos": 3,
-          "title": "Z",
-          "by": "Virgin Interactive"
-        },
-        {
-          "pos": 4,
           "title": "Championship Manager 2",
-          "by": "Domark"
-        },
-        {
-          "pos": 5,
-          "title": "Civilization II",
-          "by": "MicroProse"
-        }
-      ]
-    },
-    {
-      "section": "Sega Saturn",
-      "kind": "games",
-      "source": "https://www.outofprintarchive.com/catalogue/cvg/CVG179.html (C&VG Issue 179 / ELSPA UK Chart, October 1996)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Tomb Raider",
-          "by": "Eidos Interactive"
-        },
-        {
-          "pos": 2,
-          "title": "Nights into Dreams...",
-          "by": "Sega"
-        },
-        {
-          "pos": 3,
-          "title": "Virtua Fighter 2",
-          "by": "Sega"
+          "by": "PC"
         },
         {
           "pos": 4,
-          "title": "Sega Rally Championship",
-          "by": "Sega"
+          "title": "Final Doom",
+          "by": "PlayStation"
         },
         {
           "pos": 5,
-          "title": "Resident Evil",
-          "by": "Virgin Interactive"
+          "title": "Network Rally Championship",
+          "by": "PC"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cartridge Top 5 (19 October, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-10-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Road Rash II",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Mario & Yoshi",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 3,
+          "title": "Desert Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Toy Story",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA Soccer 96",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 October 1996)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1996)",
+      "source": "25thframe.co.uk, weekend of 4–6 October 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19961004&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "The Nutty Professor",
-          "by": "UIP / Universal"
+          "by": "£2,278,236, new"
         },
         {
           "pos": 2,
-          "title": "Dragonheart",
-          "by": "UIP / Universal"
+          "title": "Courage Under Fire",
+          "by": "£718,347, new"
         },
         {
           "pos": 3,
-          "title": "Independence Day",
-          "by": "20th Century Fox"
+          "title": "Last Man Standing",
+          "by": "£462,056, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "A Time to Kill",
+          "by": "£420,349, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Emma",
+          "by": "£310,795, week 4"
         }
       ]
     }
   ],
-  "chartSource": "Official Charts Company / ELSPA Gallup C&VG, October 1996",
   "gaming": {
     "title": "Tomb Raider",
     "developer": "Core Design",
@@ -263,12 +240,9 @@
     ],
     "genre": "3D Action-Adventure",
     "director": "Toby Gard",
-    "reviewScore": "95%",
-    "reviewQuote": "Astonishing 3D scale, breathtaking athletic precision, and the arrival of a genuine cultural icon in Lara Croft.",
-    "reviewSource": "Computer & Video Games (Issue 180)",
     "headline": "Peruvian Tombs, T-Rex Encounters, and the Rise of Lara Croft",
     "gameplay": "Created by a small team in Derby led by artist Toby Gard, *Tomb Raider* debuted British aristocrat and archaeologist-adventurer **Lara Croft**. Guided through perilous lost tombs in Peru, Greece, Egypt, and Atlantis, players solved intricate mechanical block puzzles, executed running long jumps and swan dives, and unholstered dual pistols to battle wolves, bats, and a terrifying, sudden encounter with a roaring 3D **Tyrannosaurus Rex**.",
-    "reception": "Released across Europe in late October 1996 (first on Sega Saturn before its celebrated PlayStation launch in November), *Tomb Raider* was a critical sensation. *Computer & Video Games* awarded it 95%, praising its cinematic camera work, eerie acoustic silence, and Nathan McCree's soaring oboe and choir musical cues. Lara Croft became an instant mainstream celebrity, appearing on the cover of style magazine *The Face*.",
+    "reception": "Released across Europe in late October 1996 (first on Sega Saturn before its celebrated PlayStation launch in November), *Tomb Raider* was a critical sensation. Lara Croft became an instant mainstream celebrity, appearing on the cover of style magazine *The Face*.",
     "impact": "Selling over seven million copies, *Tomb Raider* established the PlayStation as a hip cultural staple of 1990s Cool Britannia and demonstrated the immense commercial power of female protagonists in video games. It redefined 3D environmental platforming and launched one of gaming's most enduring multimedia franchises.",
     "wiki": "Tomb Raider (1996 video game)",
     "youtube": "Tomb Raider 1 original 1996 trailer",

@@ -27,10 +27,26 @@
       "importance": 5
     },
     {
+      "id": "1989-06-10-jason-donovan-sealed-with-a-kiss",
+      "date": "1989-06-10",
+      "topic": "music",
+      "text": "10 June saw **Jason Donovan** go to No. 1 with *Sealed with a Kiss*, his second solo chart-topper in a row. It is about two sweethearts who have to spend the summer apart, and was a hit for **Brian Hyland** in 1962. The composer said it was based on a finger exercise by Bach. Donovan was still best known as Scott in *Neighbours*, whose wedding to Charlene had been watched by nearly 20 million people in Britain the previous autumn. The record came from the **Stock Aitken Waterman** team, who also looked after Kylie Minogue. His album, *Ten Good Reasons*, was the best-selling one of the year.",
+      "wiki": "Sealed with a Kiss",
+      "youtube": "Jason Donovan Sealed With a Kiss TOTP 1989",
+      "source": "https://www.officialcharts.com/songs/jason-donovan-sealed-with-a-kiss/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Kylie Minogue",
+        "Jason Donovan"
+      ]
+    },
+    {
       "id": "1989-06-23-batman-movie-premiere",
       "date": "1989-06-23",
       "topic": "film",
-      "text": "23 June saw Tim Burton's ***Batman*** hit cinemas, triggering an unprecedented cultural phenomenon known as \"Batmania\". Starring **Michael Keaton** as the brooding Dark Knight and **Jack Nicholson** in an anarchic, show-stealing turn as The Joker, the dark, stylish neo-noir thriller featured a brooding Danny Elfman score and Prince songs, grossing over $400 million and fundamentally reinventing the modern superhero blockbuster.",
+      "text": "23 June saw Tim Burton's ***Batman*** hit North American cinemas, triggering an unprecedented cultural phenomenon known as \"Batmania\". Starring **Michael Keaton** as the brooding Dark Knight and **Jack Nicholson** in an anarchic, show-stealing turn as The Joker, the dark, stylish neo-noir thriller featured a brooding Danny Elfman score and Prince songs, grossing over $400 million and fundamentally reinventing the modern superhero blockbuster. It reached Britain on 11 August.",
       "wiki": "Batman (1989 film)",
       "youtube": "Batman 1989 theatrical trailer Michael Keaton Jack Nicholson",
       "source": "https://en.wikipedia.org/wiki/Batman_(1989_film)",
@@ -39,45 +55,33 @@
       "importance": 4
     },
     {
-      "id": "1989-06-17-soul-ii-soul-back-to-life",
-      "date": "1989-06-17",
+      "id": "1989-06-24-soul-ii-soul-back-to-life",
+      "date": "1989-06-24",
       "topic": "music",
-      "text": "17 June saw British sound system collective **Soul II Soul**, masterminded by Jazzie B and featuring powerhouse vocals from Caron Wheeler, hit number one on the UK Singles Chart with ***Back to Life (However Do You Want Me)***. Defining the buoyant sound of late-1980s Black British urban music with its fusion of R&B, hip-hop breaks, and lush string arrangements, the anthem stayed at number one for four weeks and conquered the US charts.",
+      "text": "24 June saw British sound system collective **Soul II Soul**, masterminded by Jazzie B and featuring powerhouse vocals from Caron Wheeler, hit number one on the UK Singles Chart with ***Back to Life (However Do You Want Me)***. Defining the buoyant sound of late-1980s Black British urban music with its fusion of R&B, hip-hop breaks, and lush string arrangements, the anthem stayed at number one for four weeks and conquered the US charts.",
       "wiki": "Back to Life (However Do You Want Me)",
       "youtube": "Soul II Soul Back To Life official video 1989",
       "source": "https://www.officialcharts.com/songs/soul-ii-soul-back-to-life-however-do-you-want-me/",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1989-06-24-jason-donovan-sealed-with-a-kiss",
-      "date": "1989-06-24",
-      "topic": "music",
-      "text": "24 June saw **Jason Donovan** score his second consecutive solo UK number-one single with his bubblegum pop cover of the 1960s classic ***Sealed with a Kiss***. Pushing Soul II Soul and Prince off the top spot, Donovan became the most commercially dominant solo male artist in Britain in 1989, shifting millions of albums for the PWL production stable.",
-      "wiki": "Sealed with a Kiss",
-      "youtube": "Jason Donovan Sealed With a Kiss TOTP 1989",
-      "source": "https://www.officialcharts.com/songs/jason-donovan-sealed-with-a-kiss/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (24 June 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890618/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Sealed with a Kiss",
-          "by": "Jason Donovan"
+          "title": "Back to Life (However Do You Want Me)",
+          "by": "Soul II Soul"
         },
         {
           "pos": 2,
-          "title": "Back to Life (However Do You Want Me)",
-          "by": "Soul II Soul"
+          "title": "Sealed with a Kiss",
+          "by": "Jason Donovan"
         },
         {
           "pos": 3,
@@ -86,64 +90,84 @@
         },
         {
           "pos": 4,
-          "title": "It's Alright",
-          "by": "Pet Shop Boys"
+          "title": "Right Back Where We Started From",
+          "by": "Sinitta"
+        },
+        {
+          "pos": 5,
+          "title": "All I Want Is You",
+          "by": "U2"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-June, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (June 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1989-07-15_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "The NewZealand Story",
-          "by": "Ocean Software"
+          "title": "MicroProse Soccer",
+          "by": "MicroProse"
         },
         {
           "pos": 3,
-          "title": "Out Run",
-          "by": "Sega / US Gold"
+          "title": "Populous",
+          "by": "Electronic Arts"
         },
         {
           "pos": 4,
-          "title": "Silkworm",
-          "by": "Virgin Mastertronic"
+          "title": "Treasure Island Dizzy",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Turbo Esprit",
+          "by": "Encore"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 June 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (June 1989)",
+      "source": "25thframe.co.uk, weekend of 2–4 June 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890602&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Licence to Kill",
-          "by": "UIP / United Artists"
+          "title": "Mississippi Burning",
+          "by": "£302,436, week 5"
         },
         {
           "pos": 2,
           "title": "Beaches",
-          "by": "Touchstone / Warner Bros."
+          "by": "£300,045, week 3"
         },
         {
           "pos": 3,
-          "title": "Hellbound: Hellraiser II",
-          "by": "Premier Releasing"
+          "title": "Child's Play",
+          "by": "£292,005, new"
+        },
+        {
+          "pos": 4,
+          "title": "Warlock",
+          "by": "£243,904, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Blob",
+          "by": "£105,125, week 2"
         }
       ]
     }
   ],
   "gaming": {
     "title": "Golden Axe",
-    "developer": "Sega",
+    "developer": "Team Shinobi (Sega)",
     "publisher": "Sega",
     "platforms": [
       "Arcade (Sega System 16)",
@@ -153,13 +177,10 @@
     ],
     "genre": "Side-Scrolling Hack and Slash / Beat 'em Up",
     "director": "Makoto Uchida",
-    "reviewScore": "92%",
-    "reviewQuote": "Summoning screen-filling lightning bolts and riding fire-breathing bizarrians with a friend. Arcade fantasy bliss.",
-    "reviewSource": "Computer & Video Games (Issue 92)",
-    "headline": "Broadswords, Dragon Mounts, and Magic Potions",
-    "gameplay": "Created by Makoto Uchida on Sega's System 16 arcade board, *Golden Axe* dragged the cooperative brawler out of gritty urban alleyways and plunged it into high fantasy inspired by *Conan the Barbarian*. Players chose between three vengeful champions: **Ax Battler** the barbarian, **Tyris Flare** the Amazon, and **Gilius Thunderhead** the axe-wielding dwarf. Beyond bashing Death Adder's armored minions, players kicked sleeping blue thieves to loot magical potions, hopped aboard rideable chicken-leg Bizarrians and fire-spitting dragons, and burned magic pots to summon screen-clearing firestorms and earth-shattering boulders.",
-    "reception": "Debuting in arcades in June 1989, *Golden Axe* was an instant global coin-op sensation. Its dramatic orchestral chiptune themes, brutal bone-crushing sword hits, and simultaneous two-player cooperation drew packed crowds to arcade cabinets across the globe. Critics praised its vibrant fantasy pixel art and cinematic magic effects.",
-    "impact": "*Golden Axe* established a golden age for arcade fantasy beat 'em ups, directly inspiring Capcom's *Tower of Doom* and *Dungeons & Dragons*. Its legendary 1989 home conversion for the Sega Mega Drive became one of the key system-seller titles that established Sega's 16-bit console as a must-have for teenagers.",
+    "headline": "Three Warriors and a Stolen Axe",
+    "gameplay": "**Death Adder** rules the land of Yuria and carries the Golden Axe. Against him stand Ax Battler, a barbarian; Tyris Flare, an Amazon; and Gilius Thunderhead, a dwarf with a battle-axe, all of whom have lost family to him. You hack your way along, stopping to kick a small thief until he drops his **magic potions**. Knock an enemy off a beast and you can ride it yourself. Part of the journey is made on the back of a giant turtle.",
+    "reception": "It arrived in Western arcades in May 1989, and was well received. The designer, **Makoto Uchida**, had set out to combine the magic and swords of *Dragon Quest* with the fighting of *Double Dragon*.",
+    "impact": "Uchida had made *Altered Beast* the year before. *Golden Axe II* followed in 1991, and more after that.",
     "wiki": "Golden Axe (video game)",
     "youtube": "Golden Axe original arcade 1989 gameplay",
     "source": "https://en.wikipedia.org/wiki/Golden_Axe_(video_game)"

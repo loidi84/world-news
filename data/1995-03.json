@@ -1,0 +1,197 @@
+{
+  "month": "1995-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-03-09-queen-northern-ireland-south-africa",
+      "date": "1995-03-09",
+      "topic": "politics",
+      "text": "9 March saw **the Queen** and Prince Philip visit **Northern Ireland** for the first time since the IRA and loyalist ceasefires of the previous year. Her earlier visits had been surrounded by so much security that hardly anybody saw her, and this one was a little more relaxed. On 20 March she arrived in **Cape Town** for the first royal visit to South Africa in nearly fifty years. On the last, in 1947, she had turned 21, and promised in a broadcast to devote her whole life to the service of her people. The country had held its first elections open to everybody the year before.",
+      "wiki": "Elizabeth II",
+      "youtube": "Queen visit South Africa 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-03-12-disclosure-number-one",
+      "date": "1995-03-12",
+      "topic": "film",
+      "text": "12 March saw *Disclosure* top the UK box office with **£1,659,674**, the start of a four-weekend run. **Michael Douglas** works for a computer company, where a woman whom he used to go out with is now above him. She is **Demi Moore**, who invites him to her office, he turns her down, and she accuses him of harassment. It was based on a novel by Michael Crichton, author of *Jurassic Park*. Film critics argued over whether it had anything serious to say about its subject. It also has a chase through a virtual reality filing cabinet, which has not aged well.",
+      "wiki": "Disclosure (1994 film)",
+      "youtube": "Disclosure 1994 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1995-03-19-uncensored-1995",
+      "date": "1995-03-19",
+      "topic": "wrestling",
+      "text": "19 March saw **Hulk Hogan** beat **Vader** in a leather strap match at WCW's *Uncensored*, held in Tupelo, Mississippi. The two were tied together, and to win a man had to drag his opponent round to touch all four corners. Hogan dragged **Ric Flair** round instead, who was not even in the match, and was given the victory all the same. The promise of the title was that there would be no rules, and that was one way of proving it. Hogan's manager had been kidnapped beforehand, and a masked man who attacked him turned out to be his friend **Randy Savage**.",
+      "wiki": "Uncensored (1995)",
+      "youtube": "WCW Uncensored 1995 Hogan Vader strap match",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-03-19-love-can-build-a-bridge",
+      "date": "1995-03-19",
+      "topic": "music",
+      "text": "19 March saw **Cher, Chrissie Hynde and Neneh Cherry**, with **Eric Clapton** on guitar, at No. 1 with *Love Can Build a Bridge*, selling 125,000 copies that week. It was the official single for **Comic Relief**, and for once there was nothing funny about it. The song had been a country hit in America for the Judds, a mother and daughter. It was only Clapton's first No. 1 here since his name was made, and his part lasts about half a minute. It stayed for a single week. It ended Celine Dion's seven-week run with *Think Twice*, now down at No. 3.",
+      "wiki": "Neneh Cherry",
+      "youtube": "Cher Chrissie Hynde Neneh Cherry Love Can Build a Bridge",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950319/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Eric Clapton",
+        "Love Can Build a Bridge"
+      ]
+    },
+    {
+      "id": "1995-03-23-cantona-sentenced",
+      "date": "1995-03-23",
+      "topic": "sport",
+      "text": "23 March saw **Eric Cantona** sentenced to **fourteen days in prison** at Croydon for January's assault on a Crystal Palace fan, to which he had pleaded guilty. He was let out on bail the same afternoon. On 31 March he won his appeal, and the sentence was cut to **120 hours of community service**, which he spent teaching children to play football. Afterwards he told the reporters who had packed into the room that when the seagulls follow the trawler, it is because they think that sardines will be thrown into the sea. Then he got up and left. They are still working on it.",
+      "wiki": "Eric Cantona",
+      "youtube": "Eric Cantona court 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-03-23-davie-cooper-dies",
+      "date": "1995-03-23",
+      "topic": "deaths",
+      "text": "23 March saw former **Scotland** winger **Davie Cooper** die aged 39 after a brain haemorrhage. He had collapsed the day before while making a coaching film for children at Clyde's ground, and still played for Clydebank, where he had begun. In between he spent 12 years with **Rangers**. A brilliant and rather moody dribbler, he took the penalty that saved Scotland from going out of the World Cup in 1985, on the night when the manager, Jock Stein, collapsed and died. Later he won the Scottish Cup with **Motherwell**. Thousands of people lined the streets of Hamilton for his funeral.",
+      "wiki": "Davie Cooper",
+      "youtube": "Davie Cooper Rangers",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950319/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Love Can Build a Bridge",
+          "by": "Cher, Chrissie Hynde & Neneh Cherry with Eric Clapton"
+        },
+        {
+          "pos": 2,
+          "title": "Don't Stop (Wiggle Wiggle)",
+          "by": "The Outhere Brothers"
+        },
+        {
+          "pos": 3,
+          "title": "Think Twice",
+          "by": "Celine Dion"
+        },
+        {
+          "pos": 4,
+          "title": "Turn On, Tune In, Cop Out",
+          "by": "Freak Power"
+        },
+        {
+          "pos": 5,
+          "title": "Don't Give Me Your Life",
+          "by": "Alex Party"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Console Top 5 (18 March, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-03-18.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "International Superstar Soccer",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Micro Machines 2",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Eternal Champions",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Starwing",
+          "by": "Super Nintendo"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 March 1995)",
+      "kind": "film",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict; Disclosure removed (its figure belongs to the following week): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950303&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Natural Born Killers",
+          "by": "£788,662, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Star Trek Generations",
+          "by": "week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Rudyard Kipling's The Jungle Book",
+          "by": "week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The River Wild",
+          "by": "week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Prêt-à-Porter",
+          "by": "new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Chrono Trigger",
+    "developer": "Square",
+    "publisher": "Square",
+    "platforms": [
+      "SNES"
+    ],
+    "genre": "Role-playing",
+    "reviewSource": "Nintendo Power",
+    "headline": "The Dream Team Bends Time",
+    "gameplay": "A band of adventurers travel through time to head off a **global catastrophe**, from the days of the dinosaurs to a ruined future. Square's so-called **Dream Team** of Hironobu Sakaguchi, Yuji Horii and *Dragon Ball* artist **Akira Toriyama** shaped it, with enemies visible on the map, combo attacks between party members and **multiple endings**. What you do in one age has consequences in another, and one of the heroes is a frog with a sword.",
+    "reception": "*Nintendo Power* called aspects of it revolutionary, and *Super Play* liked the visible enemies and combos, though it compared the character arcs unfavourably with *Final Fantasy VI*. It is now regarded as one of the greatest video games ever made.",
+    "impact": "It became the first instalment of the *Chrono* series.",
+    "wiki": "Chrono Trigger",
+    "youtube": "Chrono Trigger SNES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Chrono_Trigger"
+  }
+}

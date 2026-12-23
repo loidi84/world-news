@@ -1,0 +1,182 @@
+{
+  "month": "1991-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1991-04-09-georgia-declares-independence",
+      "date": "1991-04-09",
+      "topic": "politics",
+      "text": "9 April saw **Georgia** declare its independence from the **Soviet Union**, the first republic outside the Baltic to do so. There had been a referendum nine days before, and hardly anyone voted against. The date was chosen carefully. On 9 April 1989 soldiers had attacked a peaceful crowd in the capital, **Tbilisi**, with shovels and gas, and about 20 people had died, most of them women. The following month the country elected as its president **Zviad Gamsakhurdia**, a professor of literature who had been in prison for his opinions. He was driven out by a civil war in less than a year. The first country to recognise Georgia was Romania, in August.",
+      "wiki": "Georgia (country)",
+      "youtube": "Georgia declares independence from USSR April 1991 news",
+      "source": "https://en.wikipedia.org/wiki/Georgia_(country)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Massacre of Tbilisi"
+      ]
+    },
+    {
+      "id": "1991-04-14-tottenham-arsenal-fa-cup-semi",
+      "date": "1991-04-14",
+      "topic": "sport",
+      "text": "14 April saw **Tottenham** beat Arsenal 3–1 in the first FA Cup semi-final ever to be played at **Wembley**. There were 77,893 there. After five minutes Spurs had a free kick, about 35 yards out, which was too far to shoot from, and **Paul Gascoigne**, who had been in hospital for an operation only a few weeks earlier, put it into the top corner. David Seaman got a hand to it, for all the good it did. Gary Lineker scored the other two. Arsenal had been hoping to win both League and Cup, and had to be content with the **League**. In the final Gascoigne was carried off with a ruined knee after 15 minutes, though Spurs won.",
+      "wiki": "1990–91 FA Cup",
+      "youtube": "Paul Gascoigne free kick Tottenham vs Arsenal FA Cup semi final 1991",
+      "source": "https://en.wikipedia.org/wiki/1990%E2%80%9391_FA_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Paul Gascoigne",
+        "1991 FA Cup final",
+        "1990–91 Arsenal F.C. season"
+      ]
+    },
+    {
+      "id": "1991-04-27-chesney-fifth-week",
+      "date": "1991-04-27",
+      "topic": "music",
+      "text": "27 April saw **Chesney Hawkes** complete five weeks at No. 1 with *The One and Only*. He was 19, and his father had been the singer with the **Tremeloes**. The song was written by Nik Kershaw, for a film called *Buddy's Song*, in which Chesney starred with **Roger Daltrey** as his dad. It turned out to be his one and only big hit, and he has been good-humoured about that for more than 30 years. **Cher** was waiting at No. 2 with *The Shoop Shoop Song*, and took over the week after. That was from a film as well, *Mermaids*, and was her first chart-topper by herself. The one before was *I Got You Babe*, with Sonny, in **1965**.",
+      "wiki": "The Shoop Shoop Song (It's in His Kiss)",
+      "youtube": "Cher The Shoop Shoop Song video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910421/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Chesney Hawkes",
+        "The One and Only (song)"
+      ]
+    },
+    {
+      "id": "1991-04-29-bangladesh-cyclone-1991",
+      "date": "1991-04-29",
+      "topic": "science",
+      "text": "29 April saw one of the deadliest **cyclones** on record hit the coast of **Bangladesh**, near Chittagong. The winds were bad enough, at around 250 km/h, but it was the water that did most of the killing. A wave about six metres high came in at night, over land that is hardly above the sea at all, and washed right across the islands. At least **138,000 people** died, and millions lost their homes. There had been warnings, but many had nowhere to go, or did not believe it would be so bad. American ships on their way back from the Gulf War were sent to help. Since then thousands of concrete **shelters** have been built, and later storms have killed far fewer.",
+      "wiki": "1991 Bangladesh cyclone",
+      "youtube": "Bangladesh cyclone 1991 BBC news report Chittagong",
+      "source": "https://en.wikipedia.org/wiki/1991_Bangladesh_cyclone",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910421/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The One and Only",
+          "by": "Chesney Hawkes"
+        },
+        {
+          "pos": 2,
+          "title": "The Shoop Shoop Song (It's in His Kiss)",
+          "by": "Cher"
+        },
+        {
+          "pos": 3,
+          "title": "Sit Down",
+          "by": "James"
+        },
+        {
+          "pos": 4,
+          "title": "The Whole of the Moon",
+          "by": "The Waterboys"
+        },
+        {
+          "pos": 5,
+          "title": "Rescue Me",
+          "by": "Madonna"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5, Full Price (week to 13 April, Gallup via Games-X)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/games-x_1991-04-26_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Lemmings",
+          "by": "Psygnosis"
+        },
+        {
+          "pos": 2,
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
+        },
+        {
+          "pos": 3,
+          "title": "Viz: The Computer Game",
+          "by": "Virgin Games"
+        },
+        {
+          "pos": 4,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Power Up",
+          "by": "Ocean"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 April 1991)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 April 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910405&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Dances with Wolves",
+          "by": "£1,201,344, week 9"
+        },
+        {
+          "pos": 2,
+          "title": "King Ralph",
+          "by": "£592,468, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Look Who's Talking Too",
+          "by": "£502,394, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Quigley Down Under",
+          "by": "£326,297, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Miracle",
+          "by": "£319,117, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Eye of the Beholder",
+    "developer": "Westwood Associates",
+    "publisher": "Strategic Simulations, Inc. (SSI)",
+    "platforms": [
+      "MS-DOS",
+      "Amiga"
+    ],
+    "genre": "First-Person Dungeon Crawler / RPG",
+    "director": "Brett Sperry",
+    "headline": "Down the Drain in Waterdeep",
+    "gameplay": "The lords of **Waterdeep** hire your party of four to look into something evil under the city. You go down into the sewers, the roof falls in behind you, and the only way is on, past dwarves and drow, to the lair of a many-eyed monster called **Xanathar**. You see it all through the party's eyes and use the mouse to fight and cast spells. It works much like *Dungeon Master*, but with official *Dungeons & Dragons* rules. Two others can be recruited on the way.",
+    "reception": "It went to No. 1 in the American software publishers' chart, and more than 150,000 had been sold by the middle of 1991. The one complaint was the **ending**. After all that, PC owners got a small blue window telling them that they had won.",
+    "impact": "The Amiga version put that right with a proper animated ending. **Westwood** had a sequel out within the year.",
+    "wiki": "Eye of the Beholder (video game)",
+    "youtube": "Eye of the Beholder PC DOS 1991 intro and gameplay",
+    "source": "https://en.wikipedia.org/wiki/Eye_of_the_Beholder_(video_game)"
+  }
+}

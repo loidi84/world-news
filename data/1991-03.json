@@ -97,6 +97,18 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1991-03-30-chesney-hawkes-the-one-and-only",
+      "date": "1991-03-30",
+      "topic": "music",
+      "text": "30 March saw 19-year-old English pop singer Chesney Hawkes climb to number one on the UK Singles Chart with ***The One and Only***. Written by Nik Kershaw and featured prominently in the British coming-of-age film *Buddy's Song*, the exuberant synth-pop power anthem dominated the number-one spot for **five consecutive weeks**, standing as one of the definitive **British tracks of 1991**.",
+      "wiki": "The One and Only (song)",
+      "youtube": "Chesney Hawkes The One and Only official music video 1991",
+      "source": "https://en.wikipedia.org/wiki/The_One_and_Only_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     }
   ],
   "charts": [
@@ -108,7 +120,7 @@
         {
           "pos": 1,
           "title": "The Stonk",
-          "by": "Hale & Pace and The Stonkers"
+          "by": "Hale and Pace and the Stonkers"
         },
         {
           "pos": 2,
@@ -133,125 +145,70 @@
       ]
     },
     {
-      "section": "All Formats",
+      "section": "UK Computer Games Top 5, Full Price (week to 16 March, Gallup via Games-X)",
       "kind": "games",
-      "source": "https://computerhits.org/ (Gallup UK Full Price Chart, Week to 1991-03-16)",
+      "source": "https://computerhits.org/archive/games-x_1991-03_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
           "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "by": "Image Works"
         },
         {
           "pos": 2,
-          "title": "Turrican II",
-          "by": "Rainbow Arts"
-        },
-        {
-          "pos": 3,
           "title": "Dizzy Collection",
           "by": "Codemasters"
         },
         {
-          "pos": 4,
-          "title": "Castle of Illusion Starring Mickey Mouse",
-          "by": "Sega"
-        },
-        {
-          "pos": 5,
-          "title": "Fists of Fury",
-          "by": "Mastertronic"
-        }
-      ]
-    },
-    {
-      "section": "Commodore 64",
-      "kind": "games",
-      "source": "https://computerhits.org/ (Gallup UK Chart, March 1991)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
-        },
-        {
-          "pos": 2,
+          "pos": 3,
           "title": "Turrican II",
           "by": "Rainbow Arts"
         },
         {
-          "pos": 3,
-          "title": "Double Dragon",
-          "by": "Mastertronic"
-        },
-        {
           "pos": 4,
-          "title": "Paperboy",
-          "by": "Elite Systems"
+          "title": "Big Box",
+          "by": "Beau Jolly"
         },
         {
           "pos": 5,
-          "title": "Kwik Snax",
-          "by": "Codemasters"
+          "title": "SWIV",
+          "by": "Storm"
         }
       ]
     },
     {
-      "section": "Amiga",
-      "kind": "games",
-      "source": "https://computerhits.org/ (Gallup UK Chart, March 1991)",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Lemmings",
-          "by": "Psygnosis"
-        },
-        {
-          "pos": 2,
-          "title": "Turrican II",
-          "by": "Rainbow Arts"
-        },
-        {
-          "pos": 3,
-          "title": "Gods",
-          "by": "Renegade"
-        },
-        {
-          "pos": 4,
-          "title": "Speedball 2: Brutal Deluxe",
-          "by": "Image Works"
-        },
-        {
-          "pos": 5,
-          "title": "Shadow of the Beast II",
-          "by": "Psygnosis"
-        }
-      ]
-    },
-    {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 March 1991)",
       "kind": "film",
-      "source": "Screen International / BFI (March 1991)",
+      "source": "25thframe.co.uk, weekend of 1–3 March 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910301&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Three Men and a Little Lady",
-          "by": "Touchstone / Warner Bros."
+          "by": "£1,425,722, week 4"
         },
         {
           "pos": 2,
           "title": "Green Card",
-          "by": "Touchstone / Warner Bros."
+          "by": "£1,148,556, new"
         },
         {
           "pos": 3,
-          "title": "Look Who's Talking Too",
-          "by": "Tri-Star Pictures"
+          "title": "The Russia House",
+          "by": "£401,767, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Dances with Wolves",
+          "by": "£330,703, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Field",
+          "by": "£247,207, week 2"
         }
       ]
     }
   ],
-  "chartSource": "Official Charts Company / Gallup UK charts, March 1991",
   "gaming": {
     "title": "Street Fighter II: The World Warrior",
     "developer": "Capcom",
@@ -260,14 +217,11 @@
       "Arcade (CP System)"
     ],
     "genre": "One-on-One Fighting",
-    "director": "Yoshiki Okamoto / Akira Nishitani",
-    "reviewScore": "97%",
-    "reviewQuote": "An absolute revelation. Eight masterfully balanced fighters, lightning combos, and arcade competitive perfection.",
-    "reviewSource": "Computer & Video Games (Issue 114)",
-    "headline": "Eight World Warriors and the Coin-Op Golden Age",
-    "gameplay": "Directed by Yoshiki Okamoto and Akira Nishitani on Capcom's powerhouse CP System arcade hardware, *Street Fighter II: The World Warrior* exploded into arcades in March 1991. The game revolutionized head-to-head competition by offering **eight distinct playable characters**, each with unique fighting styles and nationalities: Ryu, Ken, Chun-Li, Guile, Blanka, E. Honda, Zangief, and Dhalsim. Crucially, an accidental coding quirk discovered during development allowed players to cancel recovery frames into subsequent attacks, birthing the concept of **multi-hit combos**.",
-    "reception": "Debuting in March 1991, *Street Fighter II* became an instant worldwide cultural phenomenon. Massive crowds gathered around arcade cabinets with quarters and 10p coins lined up along the bezel to claim next match. Critics lauded its immaculate competitive balance, Yoko Shimomura's iconic character themes, and Chun-Li's breakthrough status as gaming's first iconic female martial arts hero.",
-    "impact": "*Street Fighter II* single-handedly revitalized the global arcade industry in the early 1990s, generating billions in coin drop and establishing the tournament fighting community that thrives today. It remains the definitive blueprint against which all competitive fighters are judged.",
+    "director": "Akira Nishitani",
+    "headline": "Choose Your Fighter",
+    "gameplay": "The first game gave you Ryu. This one lets you choose from **eight fighters**, including Chun-Li, Guile, Blanka and Zangief, each with their own style and special moves. As before there are six buttons, for light, medium and heavy punches and kicks. The designers found that some attacks, timed exactly, could not be blocked once the first had landed. It had come about more or less by accident, and **combinations** have been in fighting games ever since.",
+    "reception": "Capcom released it in arcades in March 1991. By the middle of the year there were 10,000 machines in **Britain**, each taking between £70 and £1,000 a week. It is estimated to have taken £260 million a year here until 1993.",
+    "impact": "More than 200,000 machines were sold worldwide, and over **6.3 million** cartridges for the Super Nintendo.",
     "wiki": "Street Fighter II: The World Warrior",
     "youtube": "Street Fighter 2 original arcade 1991",
     "source": "https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior"

@@ -3,6 +3,30 @@
   "region": "UK",
   "news": [
     {
+      "id": "1989-03-03-madonna-like-a-prayer",
+      "date": "1989-03-03",
+      "topic": "music",
+      "text": "3 March saw **Madonna** premiere the music video for ***Like a Prayer***, igniting one of the fiercest cultural firestorms of the decade. Featuring burning crucifixes, stigmata, and a romantic narrative with a saintly Black icon, the video drew furious condemnation from the Vatican and prompted Pepsi to scrap a multi-million-dollar global sponsorship deal. Undeterred, the single shot directly to number one in the UK and US, staying atop the UK chart for three weeks.",
+      "wiki": "Like a Prayer (song)",
+      "youtube": "Madonna Like a Prayer official video 1989",
+      "source": "https://www.officialcharts.com/songs/madonna-like-a-prayer/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1989-03-11-jason-donovan-too-many-broken-hearts",
+      "date": "1989-03-11",
+      "topic": "music",
+      "text": "11 March saw Australian pop heartthrob **Jason Donovan** score his first solo UK number one single with the Stock Aitken Waterman-penned dance track ***Too Many Broken Hearts***. Filmed on location along the sun-drenched beaches of Sydney, the upbeat single spent two weeks at the summit of the charts and confirmed Donovan's status alongside Kylie Minogue as the reigning royalty of late-1980s teen pop.",
+      "wiki": "Too Many Broken Hearts",
+      "youtube": "Jason Donovan Too Many Broken Hearts TOTP 1989",
+      "source": "https://www.officialcharts.com/songs/jason-donovan-too-many-broken-hearts/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
       "id": "1989-03-12-tim-berners-lee-world-wide-web",
       "date": "1989-03-12",
       "topic": "tech",
@@ -30,113 +54,113 @@
       "id": "1989-03-26-soviet-congress-elections",
       "date": "1989-03-26",
       "topic": "politics",
-      "text": "26 March saw the Soviet Union hold its first multi-candidate national elections for the **Congress of People's Deputies**, marking Mikhail Gorbachev's historic implementation of *demokratizatsiya*. In a devastating blow to the Communist Party establishment, reformists, dissidents, and anti-corruption crusaders—most notably **Boris Yeltsin** and Andrei Sakharov—swept major urban constituencies, setting the stage for democratic upheaval across the USSR.",
+      "text": "26 March saw the Soviet Union hold the first elections in its history in which voters had any real choice, for a new **Congress of People's Deputies**. This was **Mikhail Gorbachev**'s idea. Most of the candidates were still Communists, and a third of the seats were set aside for the party and other approved bodies, but nearly 90% of the public voted, and in the big cities they took great pleasure in throwing out the official choice. In Moscow **Boris Yeltsin**, whom Gorbachev had sacked, won by a landslide. The physicist **Andrei Sakharov**, not long back from exile, got in as well. It was the last election of its kind, as the country itself had less than three years left.",
       "wiki": "1989 Soviet Union legislative election",
       "youtube": "1989 Soviet elections Boris Yeltsin news",
       "source": "https://en.wikipedia.org/wiki/1989_Soviet_Union_legislative_election",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1989-03-03-madonna-like-a-prayer",
-      "date": "1989-03-03",
-      "topic": "music",
-      "text": "3 March saw **Madonna** premiere the music video for ***Like a Prayer***, igniting one of the fiercest cultural firestorms of the decade. Featuring burning crucifixes, stigmata, and a romantic narrative with a saintly Black icon, the video drew furious condemnation from the Vatican and prompted Pepsi to scrap a multi-million-dollar global sponsorship deal. Undeterred, the single shot directly to number one in the UK and US, staying atop the UK chart for three weeks.",
-      "wiki": "Like a Prayer (song)",
-      "youtube": "Madonna Like a Prayer official video 1989",
-      "source": "https://www.officialcharts.com/songs/madonna-like-a-prayer/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1989-03-25-jason-donovan-too-many-broken-hearts",
-      "date": "1989-03-25",
-      "topic": "music",
-      "text": "25 March saw Australian pop heartthrob **Jason Donovan** score his first solo UK number one single with the Stock Aitken Waterman-penned dance track ***Too Many Broken Hearts***. Filmed on location along the sun-drenched beaches of Sydney, the upbeat single spent two weeks at the summit of the charts and confirmed Donovan's status alongside Kylie Minogue as the reigning royalty of late-1980s teen pop.",
-      "wiki": "Too Many Broken Hearts",
-      "youtube": "Jason Donovan Too Many Broken Hearts TOTP 1989",
-      "source": "https://www.officialcharts.com/songs/jason-donovan-too-many-broken-hearts/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
+      "importance": 4,
+      "also": [
+        "Boris Yeltsin",
+        "Andrei Sakharov"
+      ]
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (25 March 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890319/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Too Many Broken Hearts",
-          "by": "Jason Donovan"
-        },
-        {
-          "pos": 2,
           "title": "Like a Prayer",
           "by": "Madonna"
         },
         {
+          "pos": 2,
+          "title": "Too Many Broken Hearts",
+          "by": "Jason Donovan"
+        },
+        {
           "pos": 3,
-          "title": "Help!",
-          "by": "Bananarama & Lananeeneenoonoo"
+          "title": "This Time I Know It's for Real",
+          "by": "Donna Summer"
         },
         {
           "pos": 4,
-          "title": "Leave Me Alone",
-          "by": "Michael Jackson"
+          "title": "Straight Up",
+          "by": "Paula Abdul"
+        },
+        {
+          "pos": 5,
+          "title": "Keep On Movin'",
+          "by": "Soul II Soul featuring Caron Wheeler"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 11 March, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (March 1989)",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1989-03-27_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "SAS Combat Simulator",
+          "by": "Codemasters"
         },
         {
           "pos": 2,
-          "title": "Last Ninja 2",
-          "by": "System 3"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 3,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "Treasure Island Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "After Burner",
-          "by": "Activision"
+          "title": "Werewolves of London",
+          "by": "Mastertronic"
+        },
+        {
+          "pos": 5,
+          "title": "RoboCop",
+          "by": "Ocean"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 March 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (March 1989)",
+      "source": "25thframe.co.uk, weekend of 3–5 March 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890303&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Rain Man",
-          "by": "UIP / United Artists"
+          "title": "The Naked Gun: From the Files of Police Squad!",
+          "by": "£654,055, week 4"
         },
         {
           "pos": 2,
-          "title": "Twins",
-          "by": "UIP / Universal"
+          "title": "Rain Man",
+          "by": "£565,036, new"
         },
         {
           "pos": 3,
-          "title": "The Naked Gun: From the Files of Police Squad!",
-          "by": "UIP / Paramount"
+          "title": "Scandal",
+          "by": "£437,786, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Accidental Tourist",
+          "by": "£274,796, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "D.O.A.",
+          "by": "£232,952, new"
         }
       ]
     }
@@ -153,13 +177,10 @@
     ],
     "genre": "City-Building Simulation",
     "director": "Will Wright",
-    "reviewScore": "95%",
-    "reviewQuote": "Hypnotically addictive. You don't play this game; you live inside its intricate economic and urban rhythms.",
-    "reviewSource": "Computer Gaming World",
-    "headline": "Mayors, Power Grids, and the Birth of System Simulation",
-    "gameplay": "Created by visionary designer Will Wright and co-founded with entrepreneur Jeff Braun at Maxis, *SimCity* introduced players to the revolutionary art of urban planning. Given an empty parcel of land, players acted as Mayor and City Planner: zoning residential, commercial, and industrial districts, routing power grids and roads, levying tax rates, managing crime rates, and occasionally triggering catastrophic earthquakes or rampaging monsters to test emergency disaster services.",
-    "reception": "Initially rejected by publishers who argued that a game with \"no win condition\" would bore players, *SimCity* became a staggering critical sensation upon its early 1989 release. Critics marveled at its living, breathing emergent systems, where traffic jams, pollution plumes, and property values reacted dynamically to player decisions. Publications praised it as a triumph of software engineering and public education.",
-    "impact": "*SimCity* pioneered the simulation genre, demonstrating that non-linear, open-ended systems could achieve massive mainstream commercial success. It spawned an iconic multi-million-selling franchise and laid the design philosophy for Will Wright's subsequent creations, culminating in *The Sims* a decade later.",
+    "headline": "The Game You Could Not Win",
+    "gameplay": "You are given an empty piece of land and some money, and asked to build a **city**. You mark out zones for homes, shops and factories, lay roads and power lines, and set the taxes, and small unseen citizens called **Sims** decide whether to move in. There is no particular goal. If things go too smoothly there are floods, fires, tornadoes, earthquakes and a monster.",
+    "reception": "**Will Wright** had the idea while designing islands for a helicopter game and finding that he liked it more than playing. The first version was ready in 1985, but publishers would not touch a game with no action in it. It came out in America in February 1989 and sold slowly until the press took notice.",
+    "impact": "It sold 500,000 copies on home computers and nearly two million on the Super Nintendo. Wright's later game *The Sims* did better still.",
     "wiki": "SimCity (1989 video game)",
     "youtube": "SimCity 1989 original Mac PC gameplay",
     "source": "https://en.wikipedia.org/wiki/SimCity_(1989_video_game)"

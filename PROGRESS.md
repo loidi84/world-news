@@ -277,3 +277,7 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Weeks were chosen to avoid slips on the blog.** It lists *Super Mario Land 2* in July to September, before its release (*Mean Machines* shows it was the first game), and *Rescue Rangers* as a Game Boy game in mid-March (it was on the NES). So March uses the week to 7 March, and September's cartridge chart is the week to 19 September while its computer chart is the week to 5 September.
 - **March 1992 spotlight:** the line about *QuackShot* topping the Mega Drive chart now credits *Mean Machines*, as Gallup's chart had *RoboCod* higher.
 - **Layout:** long source links under a chart now wrap instead of running off the page.
+
+## v3.11: January 1993 games chart and refreshed monthly files (23/12/2026)
+- **January 1993:** the games chart is now the Gallup cartridge top 5 for the week to 16 January, from retrogamecharts.blogspot.com, in place of one shop's list (Virgin Games Centre). It was checked against *Mega*'s printed Gallup Mega Drive chart (April 1993 issue), which has the same three Mega Drive games in the same order. February 1993 still uses the Virgin list.
+- **Monthly files:** all 163 files in `data/` were rewritten from `bundle.js`, so the two match again and `scripts/validate.ps1` is safe to run. Any later change to `bundle.js` must be made in `data/` too.

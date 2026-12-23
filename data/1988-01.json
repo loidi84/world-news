@@ -6,55 +6,53 @@
       "id": "1988-01-01-perestroika-effect",
       "date": "1988-01-01",
       "topic": "politics",
-      "text": "1 January saw Soviet General Secretary Mikhail Gorbachev's radical policy of **Perestroika** officially take effect across the USSR, introducing structural economic decentralisation and semi-private cooperative businesses. Designed to kick-start a stagnant Soviet planned economy without fully dismantling communist ideology, the reforms allowed factory directors to negotiate their own production targets and keep surplus revenue. Skeptical party hardliners warned that flirtation with market forces would undermine state stability, unaware the economic avalanche had just begun.",
+      "text": "1 January saw the **Law on State Enterprise** take effect in the Soviet Union, putting a central part of Mikhail Gorbachev's **perestroika**, or restructuring, into practice. Passed the previous summer, it let state factories set output according to demand once government orders had been met, and expected them to cover their own costs, wages and debts. A law allowing private co-operative businesses followed in May. It was meant to rescue the planned economy rather than replace it, which turned out to be the difficult part.",
       "wiki": "Perestroika",
       "youtube": "Perestroika begins Soviet Union 1988 news report",
       "source": "https://en.wikipedia.org/wiki/Perestroika",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Enterprises in the Soviet Union"
+      ]
     },
     {
       "id": "1988-01-13-chiang-ching-kuo-death",
       "date": "1988-01-13",
       "topic": "deaths",
-      "text": "13 January saw the death of Taiwanese President **Chiang Ching-kuo** at the age of 77, drawing to a close four decades of unbroken governance by the Chiang dynasty. Having overseen Taiwan's explosive economic \"miracle\" alongside his historic decision to lift martial law the previous summer, Chiang was promptly succeeded by Vice President **Lee Teng-hui**, who became the island's first native-born head of state. Lee promised to accelerate democratic political reforms, reassuring citizens that Taiwan's progressive democratic course remained irreversible.",
+      "text": "13 January saw the death of Taiwanese President **Chiang Ching-kuo** at the age of 77. He and his father, Chiang Kai-shek, had led Taiwan for most of the previous four decades. Having overseen years of rapid economic growth and lifted martial law the previous summer, Chiang was promptly succeeded by Vice President **Lee Teng-hui**, who became the first president to have been born in Taiwan. Lee went on to push through democratic reforms, and in 1996 won the island's first direct presidential election.",
       "wiki": "Chiang Ching-kuo",
       "youtube": "Chiang Ching-kuo death 1988 news report Taiwan",
       "source": "https://en.wikipedia.org/wiki/Chiang_Ching-kuo",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1988-01-16-platoon-gallup-lead",
-      "date": "1988-01-16",
-      "topic": "games",
-      "text": "16 January saw Ocean Software's celebrated war film conversion *Platoon* claim the number one spot on the UK Gallup software charts across the **Commodore 64** and **ZX Spectrum**. Adapting Oliver Stone's Oscar-winning Vietnam movie, the game challenged home computer owners to lead a platoon of infantrymen through perilous jungle paths, claustrophobic tunnel mazes and tense trench firefights. Gamers happily endured gruelling tripwire booby-traps and sniper ambushes, making the title one of Manchester-based Ocean's greatest commercial triumphs.",
-      "wiki": "Platoon (video game)",
-      "youtube": "Platoon ZX Spectrum Ocean gameplay 1988",
-      "source": "https://en.wikipedia.org/wiki/Platoon_(video_game)",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Lee Teng-hui"
+      ]
     },
     {
       "id": "1988-01-17-belinda-carlisle-heaven",
       "date": "1988-01-17",
       "topic": "music",
-      "text": "17 January saw American power-pop songstress **Belinda Carlisle** top the UK singles chart with her uplifting radio anthem *Heaven Is a Place on Earth*. Propelled by soaring guitar chords and production from Rick Nowels, the former Go-Go's lead singer comfortably held off fellow American teen sensation Tiffany's *I Think We're Alone Now*. Accompanied by a swirling music video directed by Academy Award winner Diane Keaton, the single firmly established Carlisle as one of the premier international solo female pop artists of the late eighties.",
+      "text": "17 January saw American power-pop songstress **Belinda Carlisle** top the UK singles chart with her uplifting radio anthem *Heaven Is a Place on Earth*. Propelled by soaring guitar chords and production from Rick Nowels, the former Go-Go's lead singer had found her solo signature song. The video was directed by **Diane Keaton**, better known for winning an Oscar for *Annie Hall* than for filming children carrying glowing globes. The single stayed at number one for two weeks and had already topped the American chart in December.",
       "wiki": "Heaven Is a Place on Earth",
       "youtube": "Belinda Carlisle Heaven Is a Place on Earth official video 1988",
       "source": "https://www.officialcharts.com/charts/singles-chart/19880117/7501/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Belinda Carlisle",
+        "Diane Keaton"
+      ]
     },
     {
       "id": "1988-01-24-first-royal-rumble",
       "date": "1988-01-24",
       "topic": "wrestling",
-      "text": "24 January saw the World Wrestling Federation stage the inaugural **Royal Rumble** at the Copps Coliseum in Hamilton, Ontario, broadcast live as a free television special on the USA Network. The innovative twenty-man over-the-top-rope battle royal was conceived by ring legend Pat Patterson, culminating in fan-favourite patriot **\"Hacksaw\" Jim Duggan** eliminating the colossal One Man Gang to win the match. The broadcast delivered record cable ratings for the WWF, successfully torpedoing Jim Crockett's rival NWA *Bunkhouse Stampede* pay-per-view.",
+      "text": "24 January saw the World Wrestling Federation stage the inaugural **Royal Rumble** at the Copps Coliseum in Hamilton, Ontario, broadcast live as a free television special on the USA Network. The innovative twenty-man over-the-top-rope battle royal was conceived by ring legend Pat Patterson, culminating in fan-favourite patriot **\"Hacksaw\" Jim Duggan** eliminating the colossal One Man Gang to win the match. It drew a rating of **8.2**, a record for the network at the time, on the same night as Jim Crockett's rival NWA *Bunkhouse Stampede* pay-per-view.",
       "wiki": "Royal Rumble (1988)",
       "youtube": "First Royal Rumble 1988 Hacksaw Jim Duggan win",
       "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(1988)",
@@ -66,10 +64,22 @@
       "id": "1988-01-26-australian-bicentenary",
       "date": "1988-01-26",
       "topic": "politics",
-      "text": "26 January saw over two million spectators gather around Sydney Harbour to commemorate the **Australian Bicentenary**, marking two centuries since the arrival of the First Fleet of British convict ships in 1788. While celebrations featured a grand parade of eleven tall ships, the anniversary was met with massive protest rallies by over 40,000 Indigenous Australians and supporters who marched under the banner of \"Invasion Day\". The counter-demonstrations marked the largest coordinated civil rights protest in Australian history, forcing national reflection on colonial displacement.",
+      "text": "26 January saw huge crowds gather around Sydney Harbour to mark the **Australian Bicentenary**, two centuries after the arrival of the First Fleet of British convict ships in 1788. Tall ships filled the harbour, among them a re-enactment of the First Fleet. The same day more than **40,000** people, among them Aboriginal Australians who had travelled from across the country, marched through the city for land rights. It was Sydney's largest march since the Vietnam protests of the early 1970s, and it made plain that not everyone saw the date as a birthday.",
       "wiki": "Australian Bicentenary",
       "youtube": "Australian Bicentenary Sydney Harbour 1988 news report",
       "source": "https://en.wikipedia.org/wiki/Australian_Bicentenary",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1988-01-30-platoon-gallup-lead",
+      "date": "1988-01-30",
+      "topic": "games",
+      "text": "30 January saw Ocean Software's celebrated war film conversion *Platoon* claim the number one spot on the UK Gallup software charts across the **Commodore 64** and **ZX Spectrum**. Adapting Oliver Stone's Oscar-winning Vietnam movie, the game challenged home computer owners to lead a platoon of infantrymen through perilous jungle paths, claustrophobic tunnel mazes and tense trench firefights. The first section had tripwires and enemy patrols to avoid, and the second switched to a first-person view of the tunnels. It was a serious film to turn into a computer game, but Ocean had rather a knack for licences.",
+      "wiki": "Platoon (video game)",
+      "youtube": "Platoon ZX Spectrum Ocean gameplay 1988",
+      "source": "https://computerhits.org/archive/the%20guardian_1988-02-24_all%20formats/",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -88,77 +98,87 @@
         },
         {
           "pos": 2,
-          "title": "I Think We're Alone Now",
-          "by": "Tiffany"
-        },
-        {
-          "pos": 3,
-          "title": "When Will I Be Famous?",
-          "by": "Bros"
-        },
-        {
-          "pos": 4,
           "title": "Sign Your Name",
           "by": "Terence Trent D'Arby"
         },
         {
-          "pos": 5,
+          "pos": 3,
+          "title": "I Think We're Alone Now",
+          "by": "Tiffany"
+        },
+        {
+          "pos": 4,
           "title": "House Arrest",
           "by": "Krush"
+        },
+        {
+          "pos": 5,
+          "title": "Stutter Rap (No Sleep til Bedtime)",
+          "by": "Morris Minor and the Majors"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to about 30 January, Gallup via The Guardian)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Platoon_(video_game)",
+      "source": "https://computerhits.org/archive/the%20guardian_1988-02-24_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "Platoon",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
           "title": "Out Run",
-          "by": "U.S. Gold"
+          "by": "US Gold"
         },
         {
           "pos": 3,
-          "title": "Match Day II",
-          "by": "Ocean Software"
+          "title": "The Way of the Exploding Fist",
+          "by": "Ricochet"
         },
         {
           "pos": 4,
-          "title": "Grand Prix Simulator",
+          "title": "BMX Simulator",
           "by": "Codemasters"
         },
         {
           "pos": 5,
-          "title": "Renegade",
-          "by": "Ocean / Imagine"
+          "title": "Soccer Boss",
+          "by": "Alternative"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 January 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (January 1988)",
+      "source": "25thframe.co.uk, weekend of 1–3 January 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880101&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Fatal Attraction",
-          "by": "UIP / Paramount"
+          "title": "Masters of the Universe",
+          "by": "£342,680, week 2"
         },
         {
           "pos": 2,
           "title": "Predator",
-          "by": "20th Century Fox"
+          "by": "£300,892, new"
         },
         {
           "pos": 3,
-          "title": "Masters of the Universe",
-          "by": "Cannon Films"
+          "title": "Beverly Hills Cop II",
+          "by": "£121,224, week 12"
+        },
+        {
+          "pos": 4,
+          "title": "Spaceballs",
+          "by": "£91,248, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Bigfoot and the Hendersons",
+          "by": "£74,712, week 4"
         }
       ]
     }
@@ -173,14 +193,11 @@
       "Amstrad CPC"
     ],
     "genre": "Multi-Genre Action / Movie Adaptation",
-    "director": "Zach Townsend",
-    "reviewScore": "91% Sizzler",
-    "reviewQuote": "A stunning, atmospheric triumph that captures the claustrophobia and raw tension of Oliver Stone's cinematic masterpiece.",
-    "reviewSource": "Zzap!64 (Issue 34)",
-    "headline": "Jungle Traps, Underground Tunnels, and Ocean's Hollywood Triumph",
-    "gameplay": "Programmed by Zach Townsend and based on Oliver Stone's Oscar-winning Vietnam war film, *Platoon* translated cinematic drama into a multi-stage tour de force across four distinct gameplay styles: navigating deadly jungle mazes while dodging tripwires and camouflaged snipers, exploring pitch-black underground tunnel complexes in a revolutionary first-person pseudo-3D perspective, defending a night-time perimeter village, and fighting through a storm-lashed bunker complex to settle the score with the treacherous Sergeant Barnes.",
-    "reception": "Hitting UK high streets in January 1988, *Platoon* became an immediate critical and commercial juggernaut. *Zzap!64* stamped it with a 91% \"Sizzler\", praising its haunting musical score and intense atmospheric dread, while *Crash* awarded it 88% and *Computer & Video Games* praised its cinematic variety with 89%. It shot directly to the top of the UK sales charts across Spectrum, Commodore 64, and Amstrad formats.",
-    "impact": "*Platoon* established Manchester-based Ocean Software as the undisputed global kings of the Hollywood movie tie-in, demonstrating that licensed games could deliver exceptional, multi-genre design rather than cheap cash-ins. It paved the way for Ocean's subsequent blockbuster adaptations including *RoboCop* and *Batman*.",
+    "director": "Simon Butler",
+    "headline": "Six Ways into the Jungle",
+    "gameplay": "Ocean's version of the **Oliver Stone** film changes its rules as it goes along. First you creep through the jungle, seen from the side, to find some explosives and blow up a bridge; by the fourth stage you are seen from behind, with four minutes to get through while dodging snipers. It was the company's first film licence made up of several different games, a plan it used again for *RoboCop* and *Batman*. Only the **Commodore 64** version was made in-house. A firm in Northern Ireland wrote the Spectrum, Amstrad, ST and Amiga ones.",
+    "reception": "It was released on 25 January 1988, the same month as the film's UK video, which carried a trailer for the game. Reviews were mixed about how it played, but some were glowing: *Zzap!64* gave it 94% and called it the best film tie-in to date.",
+    "impact": "Working with Orion Pictures on this led Ocean to the licence for **RoboCop**, which became Britain's biggest-selling game of the decade.",
     "wiki": "Platoon (video game)",
     "youtube": "Platoon C64 game 1988",
     "source": "https://en.wikipedia.org/wiki/Platoon_(video_game)"

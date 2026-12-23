@@ -1,0 +1,190 @@
+{
+  "month": "1995-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-04-01-daewoo-uk-launch",
+      "date": "1995-04-01",
+      "topic": "business",
+      "text": "1 April saw South Korean carmaker **Daewoo** start selling cars in Britain with a two-model range, the **Nexia** and **Espero**. Both were reworked versions of cars that Vauxhall had stopped making, the previous Astra and Cavalier, but they came with three years of servicing for nothing, and that was the point. There were no salesmen on commission and no haggling. It ran its own **showrooms**, with a play area for the children, and left customers alone until they asked for something. Within a year or so it had 1% of the market, which had taken other newcomers much longer.",
+      "wiki": "Daewoo Motors",
+      "youtube": "Daewoo UK launch 1995 advert",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Daewoo Espero"
+      ]
+    },
+    {
+      "id": "1995-04-02-wrestlemania-xi",
+      "date": "1995-04-02",
+      "topic": "wrestling",
+      "text": "2 April saw American football star **Lawrence Taylor** beat **Bam Bam Bigelow** in the main event of *WrestleMania XI* in Hartford, Connecticut, with Pat Patterson as special guest referee. The two had fallen out at January's *Royal Rumble*,where Taylor was in the audience. Taylor had been one of the most feared **linebackers** in the history of the game, and to general surprise he turned out to be rather good at this one too. Poor Bigelow, a huge man with flames tattooed on his head, was thrown out of his gang for losing to a beginner.",
+      "wiki": "WrestleMania XI",
+      "youtube": "WrestleMania XI Lawrence Taylor Bam Bam Bigelow",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bam Bam Bigelow",
+        "Lawrence Taylor"
+      ]
+    },
+    {
+      "id": "1995-04-08-back-for-good-number-one",
+      "date": "1995-04-08",
+      "topic": "music",
+      "text": "8 April saw **Take That** go straight in at No. 1 with *Back for Good*, selling **346,000 copies** in its first week, almost as many as the rest of the top ten put together. It had been sent to radio stations a full six weeks early, because demand was so great. **Gary Barlow** said that it had taken him about a quarter of an hour to write. People who would not have been seen dead at one of their concerts had to admit that it was good, and it was their only real hit in **America**. It stayed there for four weeks, keeping the Outhere Brothers at No. 2.",
+      "wiki": "Back for Good (song)",
+      "youtube": "Take That Back for Good video",
+      "source": "https://en.wikipedia.org/wiki/1995_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-04-09-dumb-and-dumber",
+      "date": "1995-04-09",
+      "topic": "film",
+      "text": "9 April saw *Dumb and Dumber* take the UK box office with **£1,500,892**, staying on top for three weekends. **Jim Carrey** and **Jeff Daniels** play two friends of very small brain who drive across America to give a woman back her briefcase, unaware that it is full of ransom money, and that others are looking for it. For part of the way they do it on a tiny motorbike. Daniels had been a serious actor until then, and was warned that it would ruin him. It was the first film by the Farrelly brothers. The comedy finished the year as Britain's tenth-biggest film.",
+      "wiki": "Dumb and Dumber",
+      "youtube": "Dumb and Dumber trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Jeff Daniels"
+      ]
+    },
+    {
+      "id": "1995-04-16-phoneday",
+      "date": "1995-04-16",
+      "topic": "tech",
+      "text": "16 April saw **PhONEday**, when telephone area codes changed across the whole UK. The country was running out of numbers, so a **1** was put in after the first 0. Inner London went from 071 to 0171, and Reading from 0734 to 01734. Five cities, among them Leeds and Sheffield, were given completely new codes. BT spent £16 million telling people about it, and for eight months beforehand both old and new codes had worked. Every letterhead, van and shop front in the country was now out of date. Londoners had to do it all over again in 2000.",
+      "wiki": "PhONEday",
+      "youtube": "PhONEday 1995 advert",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950409/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Back for Good",
+          "by": "Take That"
+        },
+        {
+          "pos": 2,
+          "title": "Don't Stop (Wiggle Wiggle)",
+          "by": "The Outhere Brothers"
+        },
+        {
+          "pos": 3,
+          "title": "Two Can Play That Game",
+          "by": "Bobby Brown"
+        },
+        {
+          "pos": 4,
+          "title": "U Sure Do",
+          "by": "Strike"
+        },
+        {
+          "pos": 5,
+          "title": "Baby Baby",
+          "by": "Corona"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Console Top 5 (15 April, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-04-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Winter Olympics",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Road Rash",
+          "by": "Game Gear"
+        },
+        {
+          "pos": 3,
+          "title": "Road Rash",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "PGA European Tour",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "International Superstar Soccer",
+          "by": "Super Nintendo"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 April 1995)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 April 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950407&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Dumb and Dumber",
+          "by": "£2,416,012, new"
+        },
+        {
+          "pos": 2,
+          "title": "Just Cause",
+          "by": "£850,817, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Little Rascals",
+          "by": "£769,292, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Madness of King George",
+          "by": "£592,061, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "One Hundred and One Dalmatians",
+          "by": "£378,828, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mortal Kombat 3",
+    "developer": "Midway",
+    "publisher": "Midway",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Fighting",
+    "headline": "Run, Combo, Animality",
+    "gameplay": "The tournament is gone: **Shao Kahn** has resurrected his bride Sindel and invaded Earthrealm. The blood stays, joined by new **Animality** finishers, in which the winner turns into a beast, pre-set **combos**, a **Run** button for dashing in, and *Kombat Kodes* that unlock extras in two-player games. Some arenas have a ceiling that you can punch your opponent through, to carry on the fight upstairs. Newcomers include a riot policeman and two cyborgs.",
+    "reception": "RePlay named it America's most popular arcade game of May 1995. Critics missed favourites such as **Scorpion** and **Kitana**, and the newcomer Stryker took much of the blame. The SNES version later sold over a million copies and was America's best-selling home game of 1995.",
+    "impact": "Home versions followed on Mega Drive, SNES, Game Boy and PlayStation.",
+    "wiki": "Mortal Kombat 3",
+    "youtube": "Mortal Kombat 3 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Mortal_Kombat_3"
+  }
+}

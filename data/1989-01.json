@@ -15,6 +15,18 @@
       "importance": 5
     },
     {
+      "id": "1989-01-07-kylie-jason-especially-for-you",
+      "date": "1989-01-07",
+      "topic": "music",
+      "text": "7 January saw *Neighbours* co-stars **Kylie Minogue and Jason Donovan** finally reach number one on the UK Singles Chart with their romantic duet ***Especially for You***. Written and produced by the hit factory Stock Aitken Waterman to capitalise on Scott and Charlene's record-breaking television wedding, the single spent three weeks at the summit, sparking pandemonium among teenage pop fans and shifting over a million physical copies across Britain.",
+      "wiki": "Especially for You",
+      "youtube": "Kylie Minogue Jason Donovan Especially For You Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/kylie-and-jason-especially-for-you/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1989-01-08-kegworth-air-disaster",
       "date": "1989-01-08",
       "topic": "politics",
@@ -61,35 +73,23 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
-    },
-    {
-      "id": "1989-01-07-kylie-jason-especially-for-you",
-      "date": "1989-01-07",
-      "topic": "music",
-      "text": "7 January saw *Neighbours* co-stars **Kylie Minogue and Jason Donovan** finally reach number one on the UK Singles Chart with their romantic duet ***Especially for You***. Written and produced by the hit factory Stock Aitken Waterman to capitalise on Scott and Charlene's record-breaking television wedding, the single spent three weeks at the summit, sparking pandemonium among teenage pop fans and shifting over a million physical copies across Britain.",
-      "wiki": "Especially for You",
-      "youtube": "Kylie Minogue Jason Donovan Especially For You Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/kylie-and-jason-especially-for-you/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (7 January 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890101/7501/",
       "entries": [
         {
           "pos": 1,
           "title": "Especially for You",
-          "by": "Kylie Minogue & Jason Donovan"
+          "by": "Kylie Minogue and Jason Donovan"
         },
         {
           "pos": 2,
-          "title": "First Time",
-          "by": "Robin Beck"
+          "title": "Crackers International (EP)",
+          "by": "Erasure"
         },
         {
           "pos": 3,
@@ -98,64 +98,84 @@
         },
         {
           "pos": 4,
-          "title": "She Makes My Day",
-          "by": "Robert Palmer"
+          "title": "Good Life",
+          "by": "Inner City"
+        },
+        {
+          "pos": 5,
+          "title": "Mistletoe and Wine",
+          "by": "Cliff Richard"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 14 January, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (January 1989)",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1989-01-30_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 2,
           "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Target; Renegade",
-          "by": "Imagine"
+          "title": "RoboCop",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Daley Thompson's Olympic Challenge",
-          "by": "Ocean Software"
+          "title": "Afterburner",
+          "by": "Activision"
+        },
+        {
+          "pos": 5,
+          "title": "Kikstart 2",
+          "by": "Mastertronic"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 January 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (January 1989)",
+      "source": "25thframe.co.uk, weekend of 6–8 January 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890106&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Who Framed Roger Rabbit",
-          "by": "Touchstone / Warner Bros."
+          "by": "£390,084, week 6"
         },
         {
           "pos": 2,
-          "title": "Cocktail",
-          "by": "Touchstone / Warner Bros."
+          "title": "Young Guns",
+          "by": "£350,750, new"
         },
         {
           "pos": 3,
-          "title": "The Tall Guy",
-          "by": "Virgin / LWT"
+          "title": "Short Circuit 2",
+          "by": "£350,552, new"
+        },
+        {
+          "pos": 4,
+          "title": "Moonwalker",
+          "by": "£272,234, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "A World Apart",
+          "by": "£220,000, week 2"
         }
       ]
     }
   ],
   "gaming": {
     "title": "RoboCop",
-    "developer": "Ocean Software",
+    "developer": "Ocean Software / Data East",
     "publisher": "Ocean Software",
     "platforms": [
       "ZX Spectrum",
@@ -165,14 +185,10 @@
       "Amiga"
     ],
     "genre": "Side-Scrolling Action / Shoot 'em Up",
-    "director": "Mike Lamb",
-    "reviewScore": "94% Crash Smash",
-    "reviewQuote": "A jaw-dropping masterpiece of film adaptation. Speech, target practice, and devastating firepower.",
-    "reviewSource": "Crash (Issue 60)",
-    "headline": "Part Man, Part Machine, All-Time Best Seller",
-    "gameplay": "Adapted from Paul Verhoeven's ultraviolent sci-fi classic, *RoboCop* put players in the heavy titanium boots of officer Alex Murphy patrolling the crime-ridden streets of dystopian Old Detroit. Programmed by Mike Lamb with art by Ronnie Fowles, the game mixed punchy horizontal street-level shooting with first-person shooting gallery interludes and photographic identikit hostage rescues, punctuated by digitized speech shouts of **\"Drop it!\"** and **\"Thank you for your cooperation.\"**",
-    "reception": "Arriving on UK home micros in January 1989 following Christmas distribution delays, *RoboCop* was greeted with rapturous critical acclaim. *Crash* stamped it with a 94% \"Crash Smash\", *Sinclair User* awarded it 95%, and *Zzap!64* awarded it 89%. Critics praised its gritty, cinematic atmosphere and Jonathan Dunn's iconic, melancholy title theme on the 128K Spectrum and Game Boy.",
-    "impact": "*RoboCop* became a legendary commercial phenomenon, spending a record-breaking **75 consecutive weeks** in the UK top ten charts and selling over one million copies across Europe. It proved that licensed film adaptations could become the absolute pinnacle of home computer gaming.",
+    "headline": "Part Man, Part Machine, Mostly No. 1",
+    "gameplay": "The game follows the 1987 film, sending **RoboCop** along streets full of criminals with his gun at the ready. Ocean had bought the rights while the film was still a script, then licensed the arcade version to the Japanese firm **Data East**. The two worked side by side. Ocean saw only an early, unfinished build of the arcade game, and had to work out the rest for home computers.",
+    "reception": "It entered the Spectrum chart in December 1988 and was still in the top five in February 1991. It also spent a record **36 weeks** at the top of the UK's full-price chart, until *Indiana Jones and the Last Crusade* moved it in August 1989. *Crash* made it a Smash.",
+    "impact": "It was Britain's best-selling home computer game of the **1980s**. Its calm title tune by Jonathan Dunn was later used in a series of television adverts for Ariston kitchen appliances.",
     "wiki": "RoboCop (1988 video game)",
     "youtube": "RoboCop ZX Spectrum 1989 gameplay",
     "source": "https://en.wikipedia.org/wiki/RoboCop_(1988_video_game)"

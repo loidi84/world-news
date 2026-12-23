@@ -3,6 +3,18 @@
   "region": "UK",
   "news": [
     {
+      "id": "1990-02-03-sinead-oconnor-nothing-compares-2-u",
+      "date": "1990-02-03",
+      "topic": "music",
+      "text": "3 February saw **Sinéad O'Connor** reach No. 1 with *Nothing Compares 2 U*, where she stayed for four weeks. **Prince** had written it in the 1980s for a group called the Family, and nobody had taken much notice. The video is mostly just her face, with her head shaved, against black. Towards the end two **tears** run down her cheeks. They were real, and she said that she had been thinking of her mother, who had died in a car crash five years before. It was No. 1 in many other countries too, including America. She later said that she and Prince had not got on at all.",
+      "wiki": "Nothing Compares 2 U",
+      "youtube": "Sinead OConnor Nothing Compares 2 U official video 1990",
+      "source": "https://www.officialcharts.com/songs/sinead-oconnor-nothing-compares-2-u/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1990-02-11-nelson-mandela-released",
       "date": "1990-02-11",
       "topic": "politics",
@@ -49,94 +61,102 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1990-02-24-beats-international-dub-be-good-to-me",
-      "date": "1990-02-24",
-      "topic": "music",
-      "text": "24 February saw Norman Cook's electronic collective **Beats International** climb to number one on the UK Singles Chart with ***Dub Be Good to Me***. Featuring lead vocals from Lindy Layton and borrowing the iconic bassline from The Clash's *The Guns of Brixton*, the breezy dub-reggae crossover held the top spot for four consecutive weeks and served as the international launchpad for Cook's subsequent mega-career as Fatboy Slim.",
-      "wiki": "Dub Be Good to Me",
-      "youtube": "Beats International Dub Be Good To Me Top of the Pops 1990",
-      "source": "https://www.officialcharts.com/songs/beats-international-dub-be-good-to-me/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (24 February 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900218/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Dub Be Good to Me",
-          "by": "Beats International"
-        },
-        {
-          "pos": 2,
           "title": "Nothing Compares 2 U",
           "by": "Sinéad O'Connor"
         },
         {
+          "pos": 2,
+          "title": "Dub Be Good to Me",
+          "by": "Beats International featuring Lindy Layton"
+        },
+        {
           "pos": 3,
-          "title": "Get Up! (Before the Night Is Over)",
-          "by": "Technotronic"
+          "title": "Get Up (Before the Night Is Over)",
+          "by": "Technotronic featuring Ya Kid K"
         },
         {
           "pos": 4,
-          "title": "Enjoy the Silence",
-          "by": "Depeche Mode"
+          "title": "I Don't Know Anybody Else",
+          "by": "Black Box"
+        },
+        {
+          "pos": 5,
+          "title": "How Am I Supposed to Live Without You",
+          "by": "Michael Bolton"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to about 17 February, Gallup via South Wales Echo)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (February 1990)",
+      "source": "https://computerhits.org/archive/south%20wales%20echo_1990-03-03_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 2,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 3,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Chase H.Q.",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Ghouls 'n Ghosts",
-          "by": "US Gold"
+          "title": "Buggy Boy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Ghosts 'n Goblins",
+          "by": "Encore"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 February 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (February 1990)",
+      "source": "25thframe.co.uk, weekend of 2–4 February 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900202&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Honey, I Shrunk the Kids",
-          "by": "Walt Disney"
+          "title": "Black Rain",
+          "by": "£801,322, week 2"
         },
         {
           "pos": 2,
-          "title": "Black Rain",
-          "by": "UIP / Paramount"
+          "title": "Parenthood",
+          "by": "£455,002, week 4"
         },
         {
           "pos": 3,
-          "title": "Dead Poets Society",
-          "by": "Touchstone / Warner Bros."
+          "title": "Lock Up",
+          "by": "£355,371, new"
+        },
+        {
+          "pos": 4,
+          "title": "Turner & Hooch",
+          "by": "£229,663, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Casualties of War",
+          "by": "£165,633, week 2"
         }
       ]
     }
@@ -149,14 +169,11 @@
       "Nintendo Famicom / NES"
     ],
     "genre": "Role-Playing Game (JRPG)",
-    "director": "Yuji Horii",
-    "reviewScore": "37/40",
-    "reviewQuote": "An episodic narrative marvel. Splitting the epic across distinct character chapters was a stroke of storytelling genius.",
-    "reviewSource": "Famitsu",
-    "headline": "Five Chapters, Autonomous AI, and Horii's Narrative Peak",
-    "gameplay": "Penned by writer Yuji Horii with character art by Akira Toriyama, *Dragon Quest IV* broke radical ground for 8-bit console RPGs by adopting an **episodic, multi-chapter narrative structure**. Instead of controlling a single band of heroes from start to finish, the first four chapters followed separate characters with unique playstyles—Ragnar McRyan the soldier, Princess Alena the martial artist, Torneko Taloon the merchant running his own shop, and Meena and Maya seeking vengeance—before Chapter Five united all companions under the Hero to battle Psaro the Manslayer.",
-    "reception": "Launching in Japan on 11 February 1990, *Dragon Quest IV* was greeted with massive, orderly weekend queues outside retail outlets. Critics showered praise on its innovative **Tactics AI system**, where party members acted autonomously based on behavioral doctrines assigned by the player. It sold over three million copies in Japan alone within months.",
-    "impact": "*Dragon Quest IV* revolutionized video game storytelling by proving that console games could handle intricate ensemble character arcs, multiple perspectives, and tactical automated combat routines. It remains celebrated as one of the finest role-playing accomplishments of the 8-bit era.",
+    "director": "Koichi Nakamura",
+    "headline": "A Story in Five Chapters",
+    "gameplay": "Most games of this kind begin with the hero. This one makes you wait. It has **five chapters**, and the first four each follow somebody else: a soldier named Ragnar, a princess called Alena and her friends, the merchant Torneko, and the sisters Maya and Meena. The hero arrives in the fifth, and gathers them all. In the last chapter your companions fight for themselves, and you give them only general **tactics**, such as doing as much damage as possible or looking after the wounded.",
+    "reception": "It was released in Japan on 11 February 1990, and 1.3 million copies are said to have been sold in the first hour, at about $75 each. It sold **3.1 million** there in all.",
+    "impact": "American players had it in October 1992. *Nintendo Power* later called it the best of the series on that console, and praised its story.",
     "wiki": "Dragon Quest IV",
     "youtube": "Dragon Quest 4 Famicom 1990 intro gameplay",
     "source": "https://en.wikipedia.org/wiki/Dragon_Quest_IV"

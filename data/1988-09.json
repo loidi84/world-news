@@ -6,7 +6,7 @@
       "id": "1988-09-17-seoul-olympics-open",
       "date": "1988-09-17",
       "topic": "sport",
-      "text": "17 September saw the **1988 Summer Olympics** officially open in **Seoul**, South Korea, marking the country's triumphant international coming-out party as a modern industrial democracy. Boycotted only by North Korea, Cuba, and a handful of allies, the games saw the return of full superpower athletic competition between the United States and the Soviet Union for the first time in twelve years. Nearly 8,400 athletes from 159 nations marched into the Olympic Stadium, heralding an unforgettable fortnight of world records and high-stakes drama.",
+      "text": "17 September saw the **1988 Summer Olympics** officially open in **Seoul**, South Korea. **North Korea** stayed away, along with Cuba, Ethiopia and a few others, but both superpowers took part, after the boycotts that had split the Games of **1980** and 1984. Nearly 8,400 athletes from 159 nations marched into the Olympic Stadium, and the Games ran until 2 October. The Soviet Union finished top of the medal table in what turned out to be its last Summer Olympics.",
       "wiki": "1988 Summer Olympics",
       "youtube": "Seoul Olympics 1988 Opening Ceremony highlights",
       "source": "https://en.wikipedia.org/wiki/1988_Summer_Olympics",
@@ -18,7 +18,7 @@
       "id": "1988-09-18-hollies-miller-lite-number-one",
       "date": "1988-09-18",
       "topic": "music",
-      "text": "18 September saw 1960s beat legends **The Hollies** claim the number one spot on the UK singles chart with *He Ain't Heavy, He's My Brother*, nineteen years after the song was originally recorded. The remarkable chart resurrection was ignited by a stylish television advertising campaign for Miller Lite lager, in which an American serviceman carries his buddy through rainstorms. The reissued ballad spent two weeks at the summit of the British charts, proving that emotional British pop classicism could be thoroughly revived by a great television commercial.",
+      "text": "18 September saw 1960s beat legends **The Hollies** claim the number one spot on the UK singles chart with *He Ain't Heavy, He's My Brother*, nineteen years after the song was originally recorded. It had been reissued that summer after being used in a television advertisement for **Miller Lite** beer. It spent two weeks at the top. The original had reached number three in 1969, with a young session musician called **Elton John** on piano. The brother may not have been heavy, but he had certainly taken his time.",
       "wiki": "He Ain't Heavy, He's My Brother",
       "youtube": "The Hollies He Aint Heavy Hes My Brother Miller Lite advert 1988",
       "source": "https://www.officialcharts.com/charts/singles-chart/19880918/7501/",
@@ -30,10 +30,10 @@
       "id": "1988-09-24-ben-johnson-100m-doping",
       "date": "1988-09-24",
       "topic": "sport",
-      "text": "24 September saw Canadian sprinter **Ben Johnson** stun the world by winning the Olympic 100 metres final in Seoul in an astonishing world record time of 9.79 seconds, obliterating fierce rival Carl Lewis. Just three days later on 27 September, Olympic officials dropped an earthquake upon international athletics by announcing that Johnson had tested positive for the anabolic steroid stanozolol. Disqualified in disgrace and stripped of both his Olympic gold medal and world record, Johnson flew home in ignominy as the games suffered the darkest doping scandal in sports history.",
-      "wiki": "100 metres at the 1988 Summer Olympics",
+      "text": "24 September saw Canadian sprinter **Ben Johnson** stun the world by winning the Olympic 100 metres final in Seoul in an astonishing world record time of 9.79 seconds, obliterating fierce rival Carl Lewis. Within three days he had been disqualified after testing positive for the steroid **stanozolol**. The gold medal went to Lewis, and Johnson went home without his record. Lewis had crossed the line in 9.92 seconds, which had suddenly become a winning time. A year later Johnson lost his 1987 world title and record as well, after admitting that he had been taking steroids since 1981.",
+      "wiki": "Athletics at the 1988 Summer Olympics – Men's 100 metres",
       "youtube": "Ben Johnson 1988 Seoul 100m final and doping scandal news report",
-      "source": "https://en.wikipedia.org/wiki/100_metres_at_the_1988_Summer_Olympics",
+      "source": "https://en.wikipedia.org/wiki/Athletics_at_the_1988_Summer_Olympics_–_Men's_100_metres",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -42,25 +42,13 @@
       "id": "1988-09-29-space-shuttle-discovery-return",
       "date": "1988-09-29",
       "topic": "science",
-      "text": "29 September saw NASA achieve a triumphant \"Return to Flight\" as Space Shuttle **Discovery** roared into orbit from Launch Complex 39B at Kennedy Space Center on mission STS-26. Marking the very first American crewed spaceflight since the tragic loss of *Challenger* thirty-two months earlier, the mission carried a veteran crew of five astronauts commanded by Frederick Hauck. Millions of anxious television viewers breathed a collective sigh of relief when the twin solid rocket boosters safely separated, restoring American confidence in its human spaceflight program.",
+      "text": "29 September saw NASA achieve a triumphant \"Return to Flight\" as Space Shuttle **Discovery** roared into orbit from Launch Complex 39B at Kennedy Space Center on mission STS-26. Marking the very first American crewed spaceflight since the tragic loss of *Challenger* thirty-two months earlier, the mission carried a veteran crew of five astronauts commanded by **Frederick Hauck**. The boosters had been redesigned after the accident, and engineers found no sign of leaks when they were recovered. The crew released a communications satellite and landed four days later in California. After two and a half years of waiting, an uneventful flight was exactly what everyone had wanted.",
       "wiki": "STS-26",
       "youtube": "Space Shuttle Discovery STS-26 launch 1988 NASA Return to Flight",
       "source": "https://en.wikipedia.org/wiki/STS-26",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
-    },
-    {
-      "id": "1988-09-30-daley-thompson-game",
-      "date": "1988-09-30",
-      "topic": "games",
-      "text": "30 September saw Ocean Software's decathlon title *Daley Thompson's Olympic Challenge* climb into the top tiers of the UK Gallup software charts, riding the wave of excitement surrounding the Seoul Games. Published for the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**, the multi-event sports title had players vigorously waggling joysticks to exhaustion in pursuit of gold medals in the 100m, long jump, shot put and pole vault. British micro owners happily wrecked cheap microswitch joysticks in their bedrooms to emulate their favourite Olympic decathlete.",
-      "wiki": "Daley Thompson's Olympic Challenge",
-      "youtube": "Daley Thompsons Olympic Challenge ZX Spectrum gameplay Ocean 1988",
-      "source": "https://en.wikipedia.org/wiki/Daley_Thompson%27s_Olympic_Challenge",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
@@ -81,95 +69,103 @@
         },
         {
           "pos": 3,
-          "title": "The Only Way Is Up",
-          "by": "Yazz and the Plastic Population"
-        },
-        {
-          "pos": 4,
-          "title": "One Moment in Time",
-          "by": "Whitney Houston"
-        },
-        {
-          "pos": 5,
           "title": "Teardrops",
           "by": "Womack & Womack"
-        }
-      ]
-    },
-    {
-      "section": "Computer Games (All Formats)",
-      "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Daley_Thompson%27s_Olympic_Challenge",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Daley Thompson's Olympic Challenge",
-          "by": "Ocean Software"
-        },
-        {
-          "pos": 2,
-          "title": "Target: Renegade",
-          "by": "Imagine / Ocean"
-        },
-        {
-          "pos": 3,
-          "title": "Bionic Commando",
-          "by": "Capcom / Go!"
         },
         {
           "pos": 4,
-          "title": "Track & Field",
-          "by": "Ocean Software"
+          "title": "Lovely Day (Sunshine Mix)",
+          "by": "Bill Withers"
         },
         {
           "pos": 5,
-          "title": "Double Dragon",
-          "by": "Melbourne House / Virgin"
+          "title": "Nothing Can Divide Us",
+          "by": "Jason Donovan"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
-      "kind": "film",
-      "source": "Screen International / BFI (September 1988)",
+      "section": "UK Computer Games Top 5 (week to 10 September, Gallup via Computer & Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1988-10-15_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Beetlejuice",
-          "by": "Warner Bros."
+          "title": "Bomb Jack",
+          "by": "Encore"
         },
         {
           "pos": 2,
-          "title": "The Running Man",
-          "by": "Braveworld"
+          "title": "Football Manager 2",
+          "by": "Addictive"
         },
         {
           "pos": 3,
-          "title": "Frantic",
-          "by": "Warner Bros."
+          "title": "Battle Ships",
+          "by": "Encore"
+        },
+        {
+          "pos": 4,
+          "title": "Gauntlet",
+          "by": "Kixx"
+        },
+        {
+          "pos": 5,
+          "title": "Airwolf",
+          "by": "Encore"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 September 1988)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 September 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880902&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rambo III",
+          "by": "£318,227, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Big Business",
+          "by": "£305,199, new"
+        },
+        {
+          "pos": 3,
+          "title": "Beetlejuice",
+          "by": "£300,595, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Coming to America",
+          "by": "£260,373, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "The Presidio",
+          "by": "£140,651, week 3"
         }
       ]
     }
   ],
   "gaming": {
-    "title": "Snatcher",
-    "developer": "Konami",
-    "publisher": "Konami",
+    "title": "R-Type",
+    "developer": "Irem",
+    "publisher": "Irem / Electric Dreams",
     "platforms": [
-      "PC-8801",
-      "MSX2"
+      "Arcade",
+      "Sega Master System",
+      "ZX Spectrum",
+      "Commodore 64"
     ],
-    "genre": "Cyberpunk Graphic Adventure / Visual Novel",
-    "director": "Hideo Kojima",
-    "reviewScore": "92%",
-    "reviewQuote": "A dark, mature interactive neo-noir detective thriller that elevates game storytelling into high cinematic art.",
-    "reviewSource": "MSX Magazine / Famitsu",
-    "headline": "Neo-Kobe Cyberpunk and Kojima's Cinematic Ambition",
-    "gameplay": "Conceived and scripted by Hideo Kojima, *Snatcher* took heavy inspiration from Ridley Scott's *Blade Runner* and James Cameron's *The Terminator*. Set in the neon-soaked, post-apocalyptic metropolis of **Neo Kobe City**, the game cast players as Gillian Seed, an amnesiac detective assigned to the anti-cyberoid taskforce JUNKER. Accompanied by his robotic support navigator Metal Gear Mk. II, Gillian investigated a string of gruesome murders committed by \"Snatchers\"—synthetic androids that killed VIP citizens and stole their skins to infiltrate human society.",
-    "reception": "Released in Japan across the PC-8801 and MSX2 formats in September 1988, *Snatcher* stunned critics with its unprecedented literary depth, moody chiptune jazz soundtrack, and sharp comedic banter. Kojima combined first-person graphic adventure deduction with fast-paced shooting gallery gunfights, creating a narrative pace far superior to conventional Japanese text adventures of the period.",
-    "impact": "Though initially restricted to Japanese personal computers before receiving a legendary Mega-CD translation in 1994, *Snatcher* is recognized as a pioneering triumph in interactive storytelling. It showcased Kojima's obsession with cinematic framing, adult themes, and existential science fiction, establishing themes he would explore for decades in the *Metal Gear* saga.",
-    "wiki": "Snatcher (video game)",
-    "youtube": "Snatcher PC-8801 original 1988 intro",
-    "source": "https://en.wikipedia.org/wiki/Snatcher_(video_game)"
+    "genre": "Horizontal Shoot 'em Up",
+    "headline": "One Ship, One Orb, One Large Alien",
+    "gameplay": "You fly the **R-9** against the Bydo, an alien race that means to wipe out mankind. It is slow going, and as much about memory as reflexes. Hold down the button to charge the **Wave Cannon**, or pick up the Force, a glowing orb that clips to the front or back of the ship, soaks up some of the fire, and can be sent off to fight on its own. The designers took ideas from *Gradius*, *Aliens* and the art of H. R. Giger.",
+    "reception": "The arcade game dates from 1987. Home versions reached the Spectrum and Commodore 64 in September 1988 and the Master System soon afterwards. *Crash* called the Spectrum conversion brilliant, and *Mean Machines* later gave the Sega one 92%.",
+    "impact": "It is often named among the best **shoot 'em ups** ever made, and led to a string of sequels. Nintendo distributed the arcade version in America.",
+    "wiki": "R-Type",
+    "youtube": "R-Type original arcade 1988 gameplay",
+    "source": "https://en.wikipedia.org/wiki/R-Type"
   }
 }

@@ -1,0 +1,221 @@
+{
+  "month": "1994-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-03-09-ira-heathrow-mortars",
+      "date": "1994-03-09",
+      "topic": "politics",
+      "text": "9 March saw the first of three **IRA mortar attacks** on **Heathrow Airport** in five days. The mortars were fired from a car parked outside a nearby hotel, with a roof that had been cut open, and more followed on 11 and 13 March, twelve in all. None of them exploded, but the airport had to be closed more than once, and there was particular alarm because the Queen was flying home on the 10th. The day before the first one, Gloucester police confirmed that they had found the bodies of **eight people** at 25 Cromwell Street.",
+      "wiki": "1994 Heathrow mortar attacks",
+      "youtube": "IRA Heathrow mortar attack 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-03-10-philadelphia-schindlers-list",
+      "date": "1994-03-10",
+      "topic": "film",
+      "text": "10 March saw *Philadelphia* reach No. 1 at the UK box office in its second week. **Tom Hanks** won an Oscar for his part as a lawyer sacked because he has AIDS. *Schindler's List* took over on 17 March in its fourth week of release, and stayed to the end of the month. **Steven Spielberg** filmed it in black and white, as though it were a documentary. It tells the true story of a German businessman who saved more than a thousand Jews by giving them jobs in his factory. It won seven Oscars on 21 March, including Best Picture.",
+      "wiki": "Schindler's List",
+      "youtube": "Schindler's List trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Philadelphia (film)"
+      ]
+    },
+    {
+      "id": "1994-03-12-first-women-priests",
+      "date": "1994-03-12",
+      "topic": "politics",
+      "text": "12 March saw the **Church of England** ordain its first women priests at **Bristol Cathedral**. There were 32 of them, and Angela Berners-Wilson was the very first, since they were taken in alphabetical order. The General Synod had voted for it in November 1992, after years of argument, and by the narrowest of margins. Several hundred clergy left over it, some of them to become Catholics. Elsewhere people got used to the idea quite quickly, with some help from **The Vicar of Dibley**, which began on the BBC that November. Bishops took another 20 years.",
+      "wiki": "Ordination of women in the Anglican Communion",
+      "youtube": "first women priests Bristol Cathedral 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Angela Berners-Wilson"
+      ]
+    },
+    {
+      "id": "1994-03-19-doop-number-one",
+      "date": "1994-03-19",
+      "topic": "music",
+      "text": "19 March saw **Doop** hit No. 1 with *Doop*. The words are \"doopi\", repeated, and then \"doop\", so there was no need to print them on the sleeve. It was the work of two Dutchmen, **Ferry Ridderhof** and Peter Garnefski, who had noticed that people at house parties waved their hands about like dancers of the 1920s. So they hired three local musicians to play a **Charleston** and put a fast house beat behind it. It stayed at the top for three weeks, and its second week sold **118,000** copies. Nothing else they did was noticed at all.",
+      "wiki": "Doop (song)",
+      "youtube": "Doop Doop video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-03-19-nemesis-alton-towers",
+      "date": "1994-03-19",
+      "topic": "business",
+      "text": "19 March saw **Nemesis**, Europe's first inverted roller coaster, open at **Alton Towers**, its riders dangling beneath the track. The park is not allowed to build anything taller than the trees, so the designer John Wardley went down instead of up, and had a pit blasted out of the rock. The ride is only 13 metres tall, but drops nearly 32, turns people upside down four times, and does 81 km/h past waterfalls that were dyed red to look like blood. It cost £10 million. More than 50 million have ridden it, and it was rebuilt in 2024.",
+      "wiki": "Nemesis (roller coaster)",
+      "youtube": "Nemesis Alton Towers 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-03-20-wrestlemania-x",
+      "date": "1994-03-20",
+      "topic": "wrestling",
+      "text": "20 March saw **Bret Hart** beat **Yokozuna** for the WWF Championship at *WrestleMania X* at Madison Square Garden in New York, with **Roddy Piper** as special guest referee. Yokozuna fell off the ropes at the wrong moment. Hart had already wrestled that evening, in the opening match, and had lost to his younger brother **Owen**, who came out to glare at him while he celebrated. The other match that people still talk about had Razor Ramon and Shawn Michaels fighting over two belts that hung above the ring, with a ladder to reach them.",
+      "wiki": "WrestleMania X",
+      "youtube": "WrestleMania X Bret Hart vs Yokozuna",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Owen Hart"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940320/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Doop",
+          "by": "Doop"
+        },
+        {
+          "pos": 2,
+          "title": "The Sign",
+          "by": "Ace of Base"
+        },
+        {
+          "pos": 3,
+          "title": "Streets of Philadelphia",
+          "by": "Bruce Springsteen"
+        },
+        {
+          "pos": 4,
+          "title": "Without You",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 5,
+          "title": "U R the Best Thing",
+          "by": "D:Ream"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Console Top 5 (19 March, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-03-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sonic the Hedgehog 3",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "NBA Jam",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "NBA Jam",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 4,
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Sensible Soccer",
+          "by": "Super Nintendo"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (March, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ridge Racer",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Super Street Fighter II Turbo",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 March 1994)",
+      "kind": "film",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict: https://www.25thframe.co.uk/box-office/box-office.php?chart=19940304&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Philadelphia",
+          "by": "£1,533,479 (full week), week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Mrs. Doubtfire",
+          "by": "week 6"
+        },
+        {
+          "pos": 3,
+          "title": "Schindler's List",
+          "by": "week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Shadowlands",
+          "by": "new"
+        },
+        {
+          "pos": 5,
+          "title": "Cool Runnings",
+          "by": "week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "NBA Jam",
+    "developer": "Midway",
+    "publisher": "Acclaim",
+    "platforms": [
+      "Mega Drive",
+      "SNES",
+      "Game Gear"
+    ],
+    "genre": "Sports (basketball)",
+    "reviewSource": "RePlay",
+    "headline": "He's On Fire",
+    "gameplay": "Midway's arcade hit is built around **two-on-two basketball**, mixing digitised graphics with the play of its earlier *Arch Rivals*. Players leap several times their own height to slam the ball home, and one who scores three times in a row is \"on fire\" and can hardly miss. Fouls are not a concern. It carried an official **NBA licence**, so the teams and faces were real, though the association was initially sceptical of Midway's arcade-first pitch.",
+    "reception": "*RePlay* named it America's top-grossing arcade game of summer 1993, and its US revenue that year beat the domestic box office of *Jurassic Park*. Individual machines earned up to $2,400 a week.",
+    "impact": "Acclaim's home ports followed, and in the UK it topped the HMV all-formats chart in March 1994.",
+    "wiki": "NBA Jam (1993 video game)",
+    "youtube": "NBA Jam Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)"
+  }
+}

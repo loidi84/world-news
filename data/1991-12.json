@@ -1,0 +1,188 @@
+{
+  "month": "1991-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1991-12-08-belovezha-accords-signed",
+      "date": "1991-12-08",
+      "topic": "politics",
+      "text": "8 December saw the leaders of Russia (Boris Yeltsin), Ukraine (Leonid Kravchuk), and Belarus (Stanislav Shushkevich) meet secretly at a hunting lodge in the Belovezhskaya Pushcha forest to sign the historic **Belovezha Accords**. Declaring that the Soviet Union as a subject of international law had 'ceased to exist', the three founding republics formed the **Commonwealth of Independent States (CIS)**, delivering the formal death blow to the **USSR**.",
+      "wiki": "Belovezha Accords",
+      "youtube": "Belovezha Accords signing December 1991 USSR dissolution",
+      "source": "https://en.wikipedia.org/wiki/Belovezha_Accords",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-12-09-maastricht-treaty-agreed",
+      "date": "1991-12-09",
+      "topic": "politics",
+      "text": "9 December saw the leaders of the twelve countries of the European Community meet in **Maastricht**, in the Netherlands, to settle a new treaty. It turned the Community into the **European Union**, made everybody a citizen of it, and laid down a timetable for a **single currency**, which didn't yet have a name. **John Major** had been prime minister for a year, and had a party that was already divided about Europe. He got Britain excused from the currency, and from the part about workers' rights, and his staff called it game, set and match. It was nothing of the kind. Getting the treaty through Parliament almost finished him off, and the arguments went on until Britain **left**, in 2020.",
+      "wiki": "Maastricht Treaty",
+      "youtube": "Maastricht Treaty summit negotiations December 1991 news",
+      "source": "https://en.wikipedia.org/wiki/Maastricht_Treaty",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "European Union"
+      ]
+    },
+    {
+      "id": "1991-12-15-bohemian-rhapsody-returns-number-one",
+      "date": "1991-12-15",
+      "topic": "music",
+      "text": "15 December saw Queen's operatic masterpiece ***Bohemian Rhapsody*** re-enter the UK Singles Chart at number one following the tragic death of frontman Freddie Mercury. Released as a double A-side with *These Are the Days of Our Lives* to raise funds for the Terrence Higgins Trust AIDS charity, the classic single spent five weeks at the summit, becoming the first song ever to top the **UK Christmas charts** in **two separate decades**.",
+      "wiki": "Bohemian Rhapsody",
+      "youtube": "Queen Bohemian Rhapsody official video",
+      "source": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-12-25-gorbachev-resigns-ussr-dissolution",
+      "date": "1991-12-25",
+      "topic": "politics",
+      "text": "25 December saw Soviet President **Mikhail Gorbachev** deliver a televised address resigning from office and declaring the formal dissolution of the **Union of Soviet Socialist Republics**. At 7:32 pm Moscow time, the iconic red Soviet hammer-and-sickle flag was lowered over the Kremlin for the final time, replaced by the white, blue, and red tricolour of the Russian Federation, formally ending the **Cold War**.",
+      "wiki": "Dissolution of the Soviet Union",
+      "youtube": "Mikhail Gorbachev resigns Soviet flag lowered Kremlin December 25 1991",
+      "source": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-12-29-wcw-starrcade-1991-battlebowl",
+      "date": "1991-12-29",
+      "topic": "wrestling",
+      "text": "29 December saw WCW give over its biggest show of the year, *Starrcade*, to an experiment called the **Lethal Lottery**, in Norfolk, Virginia. Forty wrestlers had their names drawn at random and were put into teams of two, so that sworn enemies had to help one another. The winners all went into the **Battlebowl**, a battle royal with 20 men in two rings at once. You had to be thrown from the first into the second, and from there on to the floor. It was hard to follow, even for the commentators. In the end it came down to **Sting** and Lex Luger, once good friends, and Sting won. He beat Luger for the world title two months later.",
+      "wiki": "Starrcade (1991)",
+      "youtube": "Sting wins Battlebowl Starrcade 1991 full match",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_(1991)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "SuperBrawl II"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19911222/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bohemian Rhapsody / These Are the Days of Our Lives",
+          "by": "Queen"
+        },
+        {
+          "pos": 2,
+          "title": "When You Tell Me That You Love Me",
+          "by": "Diana Ross"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Let the Sun Go Down on Me",
+          "by": "George Michael and Elton John"
+        },
+        {
+          "pos": 4,
+          "title": "Justified and Ancient",
+          "by": "The KLF featuring Tammy Wynette"
+        },
+        {
+          "pos": 5,
+          "title": "Don't Talk Just Kiss",
+          "by": "Right Said Fred"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5, Full Price (week to 14 December, Gallup via Games-X)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/games-x_1992-01-02_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "WWF WrestleMania",
+          "by": "Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "The Simpsons: Bart vs. the Space Mutants",
+          "by": "Ocean"
+        },
+        {
+          "pos": 3,
+          "title": "Terminator 2: Judgment Day",
+          "by": "Ocean"
+        },
+        {
+          "pos": 4,
+          "title": "Teenage Mutant Hero Turtles: The Coin-Op",
+          "by": "Image Works"
+        },
+        {
+          "pos": 5,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 December 1991)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 December 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19911206&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hot Shots!",
+          "by": "£1,852,988, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "An American Tail: Fievel Goes West",
+          "by": "£1,708,903, new"
+        },
+        {
+          "pos": 3,
+          "title": "All I Want for Christmas",
+          "by": "£680,261, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "What About Bob?",
+          "by": "£587,308, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Point Break",
+          "by": "£239,570, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Monkey Island 2: LeChuck's Revenge",
+    "developer": "LucasArts",
+    "publisher": "LucasArts",
+    "platforms": [
+      "MS-DOS",
+      "Amiga"
+    ],
+    "genre": "Point-and-Click Graphic Adventure",
+    "director": "Ron Gilbert",
+    "headline": "Guybrush Goes Looking for Trouble",
+    "gameplay": "**Guybrush Threepwood** is after the legendary treasure of Big Whoop. He is robbed almost at once, by the former first mate of the ghost pirate **LeChuck**, and has to make a voodoo doll of the man from odds and ends, some of them out of a grave. The search takes him between three islands. In some versions you can choose an easier game, **Monkey 2 Lite**, before you start.",
+    "reception": "It was released in December 1991 on six floppy disks, and five scenes had to be cut to fit. Critics loved it. **Tim Schafer** remembered that it sold about 25,000 copies, and that the management told them Monkey was a failure.",
+    "impact": "It was the first game to use **iMUSE**, which let the music change smoothly to suit what was happening. *The Curse of Monkey Island* followed in 1997, without Ron Gilbert.",
+    "wiki": "Monkey Island 2: LeChuck's Revenge",
+    "youtube": "Monkey Island 2 LeChucks Revenge PC DOS intro and gameplay 1991",
+    "source": "https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck%27s_Revenge"
+  }
+}

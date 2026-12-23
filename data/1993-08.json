@@ -1,0 +1,208 @@
+{
+  "month": "1993-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1993-08-04-new-den",
+      "date": "1993-08-04",
+      "topic": "sport",
+      "text": "4 August saw Labour leader **John Smith** open Millwall's **New Den** in Bermondsey, before a friendly against Sporting of Lisbon, who won 2–1. The £16 million ground replaced an older one nearby, a place that visiting teams had never much enjoyed. It had seats for everybody, as the law now required after the Hillsborough disaster, and was the first new stadium for a professional club in London since 1937. **Millwall** finished third in their first season there, but lost in the play-offs, and the Premier League has never got any closer.",
+      "wiki": "The Den",
+      "youtube": "Millwall New Den 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1993-08-08-living-on-my-own",
+      "date": "1993-08-08",
+      "topic": "music",
+      "text": "8 August saw **Freddie Mercury** back at No. 1 with *Living on My Own*, a song that had stalled at No. 50 in 1985. It was a year and a half since he had died. The words are full of nods to **Greta Garbo**, whom he admired, and who also said that she wanted to be left alone. Remixed by Belgian producers **No More Brothers**, it became a hit in dance clubs all over Europe. The video, filmed at his 39th birthday party in Munich, shows him anything but lonely. It ended Take That's four-week run with *Pray*, which fell to No. 3.",
+      "wiki": "Living on My Own",
+      "youtube": "Freddie Mercury Living on My Own 1993",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930808/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Freddie Mercury",
+        "Greta Garbo"
+      ]
+    },
+    {
+      "id": "1993-08-08-jurassic-park-record",
+      "date": "1993-08-08",
+      "topic": "film",
+      "text": "8 August saw *Jurassic Park* become the **highest-grossing film ever** at the UK box office, just three weeks after its record opening. The previous holder was *Ghost*, and by the end the dinosaurs had taken £47.9 million and doubled its score. Around the world it made $914 million, and overtook another of **Steven Spielberg**'s films, *E.T.*, as the biggest of all. He had finished it while he was already making *Schindler's List* in Poland, approving the dinosaurs by satellite in the evenings. It stayed No. 1 until early September.",
+      "wiki": "Jurassic Park",
+      "youtube": "Jurassic Park UK release",
+      "source": "https://en.wikipedia.org/wiki/List_of_1993_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Schindler's List"
+      ]
+    },
+    {
+      "id": "1993-08-11-waiting-lists",
+      "date": "1993-08-11",
+      "topic": "politics",
+      "text": "11 August saw the Department of Health admit that **hospital waiting lists** had passed **one million** for the first time. It was awkward for the Health Secretary, **Virginia Bottomley**, a brisk woman who had been saying how well the health service was doing under its new system, in which hospitals became trusts and competed for work. She pointed out that people were not having to wait for as long as they used to, and that more were being treated. Labour pointed out the million. In one form or another, the same argument has been going on ever since.",
+      "wiki": "Virginia Bottomley",
+      "youtube": "NHS waiting list 1993",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "NHS trust"
+      ]
+    },
+    {
+      "id": "1993-08-16-stewart-granger-dies",
+      "date": "1993-08-16",
+      "topic": "deaths",
+      "text": "16 August saw actor **Stewart Granger** die in California, aged 80. His real name was James Stewart, which somebody else was already using. He rose to fame in the Gainsborough melodramas of the 1940s, where he was forever being fought over by women in fine dresses, and then went to **Hollywood** to star in *King Solomon's Mines* and to fence at great length in *Scaramouche*. He never thought much of his own acting. Later he ran the ranch in *The Virginian* on television. Historian and peace campaigner **E. P. Thompson** followed on 28 August.",
+      "wiki": "Stewart Granger",
+      "youtube": "Stewart Granger",
+      "source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "The Virginian (TV series)"
+      ]
+    },
+    {
+      "id": "1993-08-30-summerslam",
+      "date": "1993-08-30",
+      "topic": "wrestling",
+      "text": "30 August saw **Lex Luger** challenge **Yokozuna** for the WWF Championship in the main event of *SummerSlam* at the Palace of Auburn Hills, Michigan, held on a Monday night. Luger had spent the summer touring America in a red, white and blue bus to drum up support. He won when the champion was counted out of the ring, balloons came down from the roof, and only then did people remember that the title does not change hands that way. The Steiner Brothers' tag title defence was praised, but the Undertaker's match with Giant Gonzalez was panned.",
+      "wiki": "SummerSlam (1993)",
+      "youtube": "SummerSlam 1993 Luger Yokozuna",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(1993)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Lex Luger"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19930808/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Living on My Own",
+          "by": "Freddie Mercury"
+        },
+        {
+          "pos": 2,
+          "title": "The Key the Secret",
+          "by": "Urban Cookie Collective"
+        },
+        {
+          "pos": 3,
+          "title": "Pray",
+          "by": "Take That"
+        },
+        {
+          "pos": 4,
+          "title": "What's Up",
+          "by": "4 Non Blondes"
+        },
+        {
+          "pos": 5,
+          "title": "It Keeps Rainin' (Tears from My Eyes)",
+          "by": "Bitty McLean"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Console Top 5 (28 August, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-08-28.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Striker",
+          "by": "SNES"
+        },
+        {
+          "pos": 2,
+          "title": "Jungle Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Micro Machines",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Bubsy the Bobcat",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Cool Spot",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 August 1993)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 August 1993 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19930806&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jurassic Park",
+          "by": "£5,502,909, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Teenage Mutant Ninja Turtles III",
+          "by": "£2,325,048, new"
+        },
+        {
+          "pos": 3,
+          "title": "Last Action Hero",
+          "by": "£1,037,866, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Dennis",
+          "by": "£594,099, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Super Mario Bros.",
+          "by": "£65,760, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Jurassic Park",
+    "developer": "BlueSky Software",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive / Genesis"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Clever Girl, Playable",
+    "gameplay": "A side-scrolling action game with a twist: play as **Dr. Alan Grant**, fighting through seven areas of Isla Nublar to reach the Visitors Center, or as a **Velociraptor** hunting park guards and cornering Grant. Its \"Artificial Dinosaur Intelligence\" made enemies behave differently on each attempt.",
+    "reception": "Released in the US on 10 August 1993, it sold about **250,000** copies in its first week and topped US Mega Drive sales in August. In the UK it was the eighth best-selling game of 1993.",
+    "impact": "It was the first film tie-in to let players choose between protagonist and antagonist, and Sega's first game built on **Silicon Graphics** machines, the same kind used for the film's dinosaurs. A sequel, *Rampage Edition*, followed in 1994.",
+    "wiki": "Jurassic Park (Genesis video game)",
+    "youtube": "Jurassic Park Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/Jurassic_Park_(Genesis_video_game)"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "month": "1991-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1991-11-05-robert-maxwell-dies-at-sea",
+      "date": "1991-11-05",
+      "topic": "business",
+      "text": "5 November saw 68-year-old British media mogul and former Labour MP **Robert Maxwell** disappear under mysterious circumstances from his luxury yacht, the *Lady Ghislaine*, off the Canary Islands. Following the recovery of his body from the Atlantic Ocean, investigations uncovered massive corporate debts and the shocking revelation that Maxwell had secretly plundered over **£400 million** from his employees' **Mirror Group pension funds**.",
+      "wiki": "Robert Maxwell",
+      "youtube": "Robert Maxwell death yacht Canary Islands November 1991 news",
+      "source": "https://en.wikipedia.org/wiki/Robert_Maxwell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-11-09-vic-reeves-wonder-stuff-dizzy",
+      "date": "1991-11-09",
+      "topic": "music",
+      "text": "9 November saw British comedian Vic Reeves team up with alternative rock group The Wonder Stuff to reach number one on the UK Singles Chart with their raucous cover of Tommy Roe's ***Dizzy***. Capturing the absurd comedic spirit of BBC television's *Vic Reeves Big Night Out*, the energetic track stayed at the summit for two weeks, accompanied by an iconic washboard and **frying pan music video**.",
+      "wiki": "Dizzy (Tommy Roe song)",
+      "youtube": "Vic Reeves and The Wonder Stuff Dizzy official music video 1991",
+      "source": "https://en.wikipedia.org/wiki/Dizzy_(Tommy_Roe_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1991-11-21-zelda-link-to-the-past-launch",
+      "date": "1991-11-21",
+      "topic": "games",
+      "text": "21 November saw Nintendo release ***The Legend of Zelda: A Link to the Past*** for the Super Famicom in Japan. Directed by Takashi Tezuka and produced by **Shigeru Miyamoto**, the 16-bit action-adventure masterpiece introduced the parallel **Light World and Dark World** dynamic, the Master Sword resting in the Lost Woods, and an intricate dungeon design that set an enduring gold standard for the **adventure genre**.",
+      "wiki": "The Legend of Zelda: A Link to the Past",
+      "youtube": "The Legend of Zelda A Link to the Past Super Famicom 1991 commercial",
+      "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-11-24-freddie-mercury-passes-away",
+      "date": "1991-11-24",
+      "topic": "deaths",
+      "text": "24 November saw **Freddie Mercury** die at his home in Kensington, aged 45, of pneumonia brought on by **AIDS**. Only the day before, he had put out a statement to say that he had it, after two years of reporters camping at the gate. He was born Farrokh Bulsara in **Zanzibar**, to a Parsi family, went to boarding school in India, and came to England as a teenager when there was a revolution at home. With **Queen** he wrote *Bohemian Rhapsody*, and could make a whole stadium do as he liked. *Bohemian Rhapsody* went back to No. 1 at Christmas, with the money going to an AIDS charity, and he was the first big rock star whose death made people face up to the disease.",
+      "wiki": "Freddie Mercury",
+      "youtube": "Freddie Mercury death announced November 24 1991 BBC news",
+      "source": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bohemian Rhapsody"
+      ]
+    },
+    {
+      "id": "1991-11-27-survivor-series-1991-undertaker-title",
+      "date": "1991-11-27",
+      "topic": "wrestling",
+      "text": "27 November saw **The Undertaker** beat **Hulk Hogan** to win the WWF Championship at *Survivor Series* in Detroit. He had arrived in the company only a year before, a pale giant in a black hat, who didn't appear to feel anything. The match had been advertised as Hogan's **Gravest Challenge**, and most people supposed that he would get out of it as usual. But **Ric Flair** came down and slid a chair into the ring, and the Undertaker dropped Hogan on to it head first. Hogan won the title back six days later, by cheating a little himself, and the president then declared it vacant. It was to be the prize in January's ***Royal Rumble***.",
+      "wiki": "Survivor Series (1991)",
+      "youtube": "Hulk Hogan vs Undertaker Survivor Series 1991 full match",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(1991)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Undertaker",
+        "This Tuesday in Texas"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19911117/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Black or White",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 2,
+          "title": "Dizzy",
+          "by": "Vic Reeves and The Wonder Stuff"
+        },
+        {
+          "pos": 3,
+          "title": "Get Ready for This",
+          "by": "2 Unlimited"
+        },
+        {
+          "pos": 4,
+          "title": "Activ 8 (Come with Me)",
+          "by": "Altern-8"
+        },
+        {
+          "pos": 5,
+          "title": "Is There Anybody Out There?",
+          "by": "Bassheads"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5, Full Price (week to 16 November, Gallup via Games-X)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/games-x_1991-11-28_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Terminator 2: Judgment Day",
+          "by": "Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "Mega Lo Mania",
+          "by": "Image Works"
+        },
+        {
+          "pos": 3,
+          "title": "Lotus Turbo Challenge 2",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 4,
+          "title": "Final Fight",
+          "by": "US Gold"
+        },
+        {
+          "pos": 5,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 November 1991)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 November 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19911101&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "City Slickers",
+          "by": "£1,055,965, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Dead Again",
+          "by": "£751,734, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Commitments",
+          "by": "£629,641, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Rambling Rose",
+          "by": "£622,770, new"
+        },
+        {
+          "pos": 5,
+          "title": "Homicide",
+          "by": "£449,539, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Legend of Zelda: A Link to the Past",
+    "developer": "Nintendo EAD",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Super Famicom / SNES"
+    ],
+    "genre": "Action-Adventure",
+    "director": "Takashi Tezuka",
+    "headline": "Two Hyrules for the Price of One",
+    "gameplay": "**Link** is back, seen from above again after a sequel that had tried something different. He has to rescue the descendants of the Seven Sages from the Demon King **Ganon**, and finds a famous weapon, the Master Sword, along the way. There are two worlds, laid out alike: the **Light World** and a ruined copy of it, the Dark World. Portals lead from one to the other, and what you find there is not the same.",
+    "reception": "It was released in Japan on 21 November 1991. America waited until the following April and Europe until September. *Famitsu* scored no other game higher that year.",
+    "impact": "The Super Nintendo version had sold **4.61 million** copies by 2004. Parallel worlds and the Master Sword have been in many of the *Zelda* games since. The cartridge was double the usual size, which made room for all of it.",
+    "wiki": "The Legend of Zelda: A Link to the Past",
+    "youtube": "Zelda A Link to the Past Super Famicom 1991 gameplay",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past"
+  }
+}

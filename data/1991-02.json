@@ -1,0 +1,193 @@
+{
+  "month": "1991-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1991-02-07-downing-street-mortar-attack",
+      "date": "1991-02-07",
+      "topic": "politics",
+      "text": "7 February saw the Provisional IRA launch an audacious mortar attack against **10 Downing Street** during a full cabinet meeting discussing the Gulf War. Firing three homemade projectiles from the rear of a parked Ford Transit van on Whitehall, one shell exploded in the rear garden mere yards from Prime Minister **John Major**, shattering windows and leaving a crater without causing **serious injury**.",
+      "wiki": "Downing Street mortar attack",
+      "youtube": "Downing Street mortar attack February 7 1991 BBC news",
+      "source": "https://en.wikipedia.org/wiki/Downing_Street_mortar_attack",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-02-14-lemmings-released-amiga",
+      "date": "1991-02-14",
+      "topic": "games",
+      "text": "14 February saw *Lemmings* come out on the **Commodore Amiga**. It was made by DMA Design, a small group of friends in **Dundee**, and began with one of them seeing how small he could draw a walking man. Dozens of little creatures with green hair and blue robes drop out of a trapdoor and march forward, over cliffs or into the fire, unless you give some of them jobs to do. They can dig, build, climb, block the way, or float down under an umbrella. If all goes wrong, you can blow up the lot. It is thought to have sold around **20 million copies** on every kind of machine, and the same company went on to make *Grand Theft Auto*.",
+      "wiki": "Lemmings (video game)",
+      "youtube": "Lemmings Amiga original 1991 intro and gameplay",
+      "source": "https://en.wikipedia.org/wiki/Lemmings_(video_game)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Rockstar North"
+      ]
+    },
+    {
+      "id": "1991-02-16-the-simpsons-do-the-bartman",
+      "date": "1991-02-16",
+      "topic": "music",
+      "text": "16 February saw **Bart Simpson** reach No. 1 with *Do the Bartman*, where he stayed for three weeks. It was an unusual hit, since hardly anybody in Britain had seen *The Simpsons*. It was only shown on **Sky**, which few people could get, though the T-shirts were everywhere. The voice belongs to a woman, **Nancy Cartwright**. There was talk for years that **Michael Jackson** had written it, and he was a great admirer of the show, but the credit went to Bryan Loren. Jackson helped to produce it, and can be heard in the background. It was Britain's seventh best-selling single of the year. Bart himself did not get on to the BBC until 1996.",
+      "wiki": "Do the Bartman",
+      "youtube": "The Simpsons Do The Bartman official music video 1991",
+      "source": "https://en.wikipedia.org/wiki/Do_the_Bartman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Simpsons",
+        "Nancy Cartwright"
+      ]
+    },
+    {
+      "id": "1991-02-24-wrestlewar-1991-wargames",
+      "date": "1991-02-24",
+      "topic": "wrestling",
+      "text": "24 February saw WCW hold *WrestleWar* in Phoenix, with a **WarGames** match as the main event, two rings side by side under one enormous cage. Ric Flair, Barry Windham, Sid Vicious and Larry Zbyszko, on behalf of the **Four Horsemen**, beat Sting, Brian Pillman and the Steiner Brothers. It is remembered chiefly for how it ended. Sid, who was over two metres tall, picked up **Pillman**, who wasn't, and dropped him on his neck, because the roof of the cage was too low to do it properly. The referee stopped the match. It was the first of the company's big shows not to use the old **NWA** name.",
+      "wiki": "WrestleWar (1991)",
+      "youtube": "WarGames WrestleWar 1991 Four Horsemen vs Sting team",
+      "source": "https://en.wikipedia.org/wiki/WrestleWar_(1991)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Brian Pillman"
+      ]
+    },
+    {
+      "id": "1991-02-28-liberation-of-kuwait-ceasefire",
+      "date": "1991-02-28",
+      "topic": "politics",
+      "text": "28 February saw the **Gulf War** come to an end, when President George Bush ordered a ceasefire, 100 hours after his troops had crossed the border. There had been more than five weeks of bombing before that, and the Iraqi army fell apart. **Kuwait** was free. Many of the Iraqis had tried to get home along Highway 80, in anything with wheels, and were destroyed from the air. They had set light to over 600 **oil wells**, which burned for most of the year and turned the sky black at midday. The coalition of 42 countries didn't go on to Baghdad, as this wasn't what it had been asked to do. **Saddam Hussein** was still there.",
+      "wiki": "Gulf War",
+      "youtube": "Liberation of Kuwait ceasefire declared February 28 1991 BBC",
+      "source": "https://en.wikipedia.org/wiki/Gulf_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910217/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Do the Bartman",
+          "by": "The Simpsons"
+        },
+        {
+          "pos": 2,
+          "title": "(I Wanna Give You) Devotion",
+          "by": "Nomad featuring MC Mikee Freedom"
+        },
+        {
+          "pos": 3,
+          "title": "3 a.m. Eternal",
+          "by": "The KLF featuring the Children of the Revolution"
+        },
+        {
+          "pos": 4,
+          "title": "Get Here",
+          "by": "Oleta Adams"
+        },
+        {
+          "pos": 5,
+          "title": "Only You",
+          "by": "Praise"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5, Full Price (week to 16 February, Gallup via Burton Mail)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/burton%20mail_1991-03-02_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Lemmings",
+          "by": "Psygnosis"
+        },
+        {
+          "pos": 2,
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
+        },
+        {
+          "pos": 3,
+          "title": "Speedball 2",
+          "by": "Image Works"
+        },
+        {
+          "pos": 4,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Golden Axe",
+          "by": "Virgin Games"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 February 1991)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 February 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910201&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Kindergarten Cop",
+          "by": "£1,995,320, new"
+        },
+        {
+          "pos": 2,
+          "title": "Rocky V",
+          "by": "£973,430, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Home Alone",
+          "by": "£664,625, week 9"
+        },
+        {
+          "pos": 4,
+          "title": "Arachnophobia",
+          "by": "£250,605, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Akira",
+          "by": "£219,673, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Lemmings",
+    "developer": "DMA Design",
+    "publisher": "Psygnosis",
+    "platforms": [
+      "Commodore Amiga",
+      "Atari ST",
+      "PC DOS"
+    ],
+    "genre": "Puzzle-Platformer",
+    "director": "David Jones",
+    "headline": "Mind the Drop",
+    "gameplay": "A stream of small creatures with **green hair** and blue robes falls into the level and starts walking. They will walk off cliffs, into water and into fire, and it is up to you to stop them. There are **eight skills** to give out, and only so many of each: some lemmings can climb, some dig or build, one can stand still and block the others, and one can blow up. Save enough and you go on to the next level.",
+    "reception": "DMA Design's game was released for the Amiga on 14 February 1991, and before long for almost everything else. It had begun with a tiny **animation** by Mike Dailly. A colleague looked at it and said, \"There's a game in that!\"",
+    "impact": "It is thought to have sold between 15 and 20 million copies in all its versions. There was a second set of levels the same year, and some special ones for **Christmas**.",
+    "wiki": "Lemmings (video game)",
+    "youtube": "Lemmings Amiga original 1991 intro and gameplay",
+    "source": "https://en.wikipedia.org/wiki/Lemmings_(video_game)"
+  }
+}

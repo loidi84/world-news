@@ -6,211 +6,191 @@
       "id": "1996-11-07-mgs",
       "date": "1996-11-07",
       "topic": "science",
-      "text": "7 November saw the launch of the **Mars Global Surveyor** from Cape Canaveral in Florida. The probe was sent to map the planet's surface features and work out what its rocks and soil are made of. It was due to circle Mars roughly every two hours at about 235 miles up, helping scientists pick landing sites for future rover missions, and it kept working for almost ten years before contact was lost.",
+      "text": "7 November saw the launch of the **Mars Global Surveyor** from Cape Canaveral in Florida. The probe was sent to map the planet's surface features and work out what its rocks and soil are made of. It circled Mars roughly every two hours at an average height of about 378 kilometres, helped scientists to pick landing sites for later rovers, and passed on messages from them once they had arrived. It kept working for almost ten years, until contact was lost in **November 2006**, and the fault was traced to an update to its own software.",
       "wiki": "Mars Global Surveyor",
       "youtube": "Mars Global Surveyor launch 1996",
-      "source": "Supplied page: C&VG, November 1996",
-      "status": "from_magazine"
+      "source": "https://en.wikipedia.org/wiki/Mars_Global_Surveyor",
+      "confidence": "high"
     },
     {
       "id": "1996-11-12-buzzcocks",
       "date": "1996-11-12",
       "topic": "film",
-      "text": "12 November saw the debut of the music-themed comedy panel show *Never Mind The Buzzcocks* on the BBC. Hosted by **Mark Lamarr**, with team captains **Phil Jupitus** and **Sean Hughes**, it quickly became must-watch television thanks to its sarcastic humour and habit of taunting its guests.",
+      "text": "12 November saw the debut on BBC2 of the comedy panel show *Never Mind the Buzzcocks*. It took its name from the **Sex Pistols**' album and the band Buzzcocks. **Mark Lamarr**, in a quiff and a very bad mood, was the host, and the team captains were **Phill Jupitus** and **Sean Hughes**. In one round the guests had to perform the opening of a song using only their mouths, while their colleague tried to guess what on earth it was. In another, a pop star from long ago stood in a line-up, waiting to be recognised. It was rude to its guests, which was why people watched. It ran until 2015, and was revived by Sky in 2021.",
       "wiki": "Never Mind the Buzzcocks",
       "youtube": "Never Mind the Buzzcocks 1996 first episode",
-      "source": "Supplied page: C&VG, November 1996",
-      "status": "from_magazine"
+      "source": "https://en.wikipedia.org/wiki/Never_Mind_the_Buzzcocks",
+      "confidence": "high"
     },
     {
       "id": "1996-11-18-first-contact",
       "date": "1996-11-18",
       "topic": "film",
-      "text": "18 November saw the worldwide premiere of the film *Star Trek: First Contact*. A Borg escape pod heads for Earth after the Borg cube is destroyed by a fleet led by **Picard**, and the new **USS Enterprise** follows it through a time distortion into the 21st century. To stop Earth being assimilated, the crew must help **Zefram Cochrane** build the first faster-than-light spacecraft.",
+      "text": "18 November saw the premiere in Hollywood of *Star Trek: First Contact*, four days before it opened in American cinemas. **Jonathan Frakes**, who plays Riker, was directing his first film. The **Borg** travel back to the 21st century to conquer Earth by changing its past, and Captain Picard and the new **USS Enterprise** go after them. To save the future, the crew must make sure that Zefram Cochrane gets humanity's first faster-than-light spacecraft off the ground. Critics liked the villains and the special effects, and it took $146 million worldwide.",
       "wiki": "Star Trek: First Contact",
       "youtube": "Star Trek First Contact trailer 1996",
-      "source": "Supplied page: C&VG, November 1996",
-      "status": "from_magazine"
+      "source": "https://en.wikipedia.org/wiki/Star_Trek:_First_Contact",
+      "confidence": "high"
     },
     {
       "id": "1996-11-26-bentine",
       "date": "1996-11-26",
       "topic": "deaths",
-      "text": "26 November saw the death of comedian, actor and writer **Michael Bentine** from prostate cancer, aged 74. He was best remembered as a founding member of *The Goons*, the radio comedy show that ran from 1951 to 1960.",
+      "text": "26 November saw **Michael Bentine** die of prostate cancer, aged 74. He was one of the four original members of *The Goons*, with Spike Milligan, Peter Sellers and Harry Secombe, though he left after a couple of years. Born in Watford to a Peruvian father, and sent to **Eton**, he worked in intelligence in the war, and was there at the liberation of **Belsen**, which he never forgot. On television he had a flea circus with no fleas, and in the 1970s he made *Potty Time*, for children, with small hairy puppets. The **Prince of Wales**, who adored the Goons, had visited him in hospital.",
       "wiki": "Michael Bentine",
       "youtube": "Michael Bentine The Goons",
-      "source": "Supplied page: C&VG, November 1996",
-      "status": "from_magazine"
+      "source": "https://en.wikipedia.org/wiki/Michael_Bentine",
+      "confidence": "high",
+      "also": [
+        "The Goon Show"
+      ]
     }
   ],
   "charts": [
     {
-      "section": "PlayStation",
-      "kind": "games",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Resident Evil",
-          "by": "Virgin Interactive"
-        },
-        {
-          "pos": 2,
-          "title": "Bust-A-Move 2: Arcade Edition",
-          "by": "Acclaim"
-        },
-        {
-          "pos": 3,
-          "title": "Alien Trilogy",
-          "by": "Acclaim"
-        },
-        {
-          "pos": 4,
-          "title": "Ridge Racer Evolution",
-          "by": "Namco"
-        },
-        {
-          "pos": 5,
-          "title": "Fade To Black",
-          "by": "Electronic Arts"
-        }
-      ]
-    },
-    {
-      "section": "PC",
-      "kind": "games",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Quake",
-          "by": "GT Interactive"
-        },
-        {
-          "pos": 2,
-          "title": "Z",
-          "by": "Virgin Interactive"
-        },
-        {
-          "pos": 3,
-          "title": "Grand Prix II",
-          "by": "MicroProse"
-        },
-        {
-          "pos": 4,
-          "title": "Championship Manager 2",
-          "by": "Domark"
-        },
-        {
-          "pos": 5,
-          "title": "Theme Park Classics",
-          "by": "Electronic Arts"
-        }
-      ]
-    },
-    {
-      "section": "Mega Drive",
-      "kind": "games",
-      "entries": [
-        {
-          "pos": 1,
-          "title": "Brian Lara Cricket '96",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 2,
-          "title": "Micro Machines 2",
-          "by": "Codemasters"
-        },
-        {
-          "pos": 3,
-          "title": "Worms",
-          "by": "Sega"
-        },
-        {
-          "pos": 4,
-          "title": "FIFA '96",
-          "by": "Electronic Arts"
-        },
-        {
-          "pos": 5,
-          "title": "Sonic And Knuckles",
-          "by": "Sega"
-        }
-      ]
-    },
-    {
       "section": "Music",
       "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19961117/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Say You'll Be There",
-          "by": "Spice Girls"
+          "title": "Breathe",
+          "by": "The Prodigy"
         },
         {
           "pos": 2,
-          "title": "If You Ever",
-          "by": "East 17 featuring Gabrielle"
+          "title": "What's Love Got to Do with It",
+          "by": "Warren G featuring Adina Howard"
         },
         {
           "pos": 3,
-          "title": "Words",
-          "by": "Boyzone"
+          "title": "What Becomes of the Brokenhearted",
+          "by": "Robson & Jerome"
         },
         {
           "pos": 4,
-          "title": "Un-break My Heart",
+          "title": "Un-Break My Heart",
           "by": "Toni Braxton"
         },
         {
           "pos": 5,
-          "title": "Insomnia",
-          "by": "Faithless"
+          "title": "Hillbilly Rock Hillbilly Roll",
+          "by": "The Woolpackers"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
-      "kind": "film",
-      "source": "Screen International / BFI (November 1996)",
+      "section": "UK CD Top 5, All Formats (23 November, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-11-23.htm",
       "entries": [
         {
           "pos": 1,
-          "title": "The First Wives Club",
-          "by": "UIP / Paramount"
+          "title": "Soviet Strike",
+          "by": "PlayStation"
         },
         {
           "pos": 2,
-          "title": "Michael Collins",
-          "by": "Warner Bros."
+          "title": "Crash Bandicoot",
+          "by": "PlayStation"
         },
         {
           "pos": 3,
+          "title": "Formula 1",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Flight Simulator 6.0",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Tekken 2",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (23 November, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1996-11-23.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Premier Manager 97",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Toy Story",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic 3D",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Mario & Yoshi",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "Worms",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 November 1996)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 November 1996 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19961101&full=true",
+      "entries": [
+        {
+          "pos": 1,
           "title": "Dragonheart",
-          "by": "UIP / Universal"
+          "by": "£722,106, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Brassed Off",
+          "by": "£708,790, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Nutty Professor",
+          "by": "£309,645, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Jack",
+          "by": "£293,223, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Fan",
+          "by": "£229,727, new"
         }
       ]
     }
   ],
-  "chartSource": "Supplied page: C&VG, November 1996",
   "gaming": {
-    "title": "Command & Conquer: Red Alert",
-    "developer": "Westwood Studios",
-    "publisher": "Virgin Interactive",
+    "title": "Crash Bandicoot",
+    "developer": "Naughty Dog",
+    "publisher": "Sony Computer Entertainment",
     "platforms": [
-      "MS-DOS PC",
-      "Windows 95"
+      "PlayStation"
     ],
-    "genre": "Real-Time Strategy (RTS)",
-    "director": "Brett Sperry / Eydie Laramore",
-    "reviewScore": "94%",
-    "reviewQuote": "Albert Einstein, Soviet Mammoth Tanks, and Hell March. Westwood has delivered the definitive PC strategy experience.",
-    "reviewSource": "PC Gamer (Issue 37)",
-    "headline": "Time Travel, Mammoth Tanks, and the Thumping Hell March",
-    "gameplay": "Developed by Westwood Studios in Las Vegas, *Command & Conquer: Red Alert* plunged players into an alternate timeline where Albert Einstein used a chrono-displacement device to assassinate Adolf Hitler in 1924, inadvertently unleashing an unchecked Soviet Union under Joseph Stalin to invade Western Europe. Players chose between the technologically cunning **Allies** (Chronospheres, GPS satellites, Tanya Adams) and the brute mechanized strength of the **Soviets** (Mammoth Tanks, Tesla Coils, Iron Curtain invulnerability).",
-    "reception": "Releasing in November 1996, *Red Alert* became an astronomical commercial smash on PC, shifting over 1.5 million copies in its first month alone. Critics praised its campy live-action FMV cutscenes starring Frank Klepacki's legendary industrial metal track **\"Hell March\"**, while local LAN and modem multiplayer turned dorm rooms and offices into late-night tank-rush warzones.",
-    "impact": "*Red Alert* cemented Westwood Studios alongside Blizzard as the twin rulers of the real-time strategy golden age. Its fast-paced base building, instant unit queues, and irresistible alternate-history swagger established it as one of the most beloved PC strategy games of all time.",
-    "wiki": "Command & Conquer: Red Alert",
-    "youtube": "Command and Conquer Red Alert 1 intro 1996",
-    "source": "https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert"
+    "genre": "Platform",
+    "reviewSource": "GameFan",
+    "headline": "Sony Gets a Mascot",
+    "gameplay": "Genetically enhanced bandicoot **Crash** sets out to foil **Doctor Neo Cortex**'s plans for world domination and rescue Tawna. The camera mostly trails **behind** Crash, with some side-scrolling stages, and others in which he runs towards you with a boulder at his heels. He jumps, he spins, he breaks crates to get at the fruit, and every now and then he rides a wild pig. It reached Europe on **8 November**, two months after North America.",
+    "reception": "*GameFan* gave it a perfect score and *Electronic Gaming Monthly* made it Game of the Month, though GameSpot called the gameplay \"flat as roadkill\". The **shifting perspectives** were widely liked.",
+    "impact": "It sold over **one million** copies worldwide by the end of 1996 and launched the *Crash Bandicoot* series.",
+    "wiki": "Crash Bandicoot (video game)",
+    "youtube": "Crash Bandicoot 1996 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)"
   }
 }

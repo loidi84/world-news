@@ -13882,33 +13882,33 @@ window.ALL_DATA['1993-01'] = {
       ]
     },
     {
-      "section": "UK Console Top 5 (20 January, Virgin Games Centre via Digitiser)",
+      "section": "UK Cartridge Top 5 (week to 16 January, ELSPA / Gallup via Retro Game Charts)",
       "kind": "games",
-      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-01-20.htm",
+      "source": "https://retrogamecharts.blogspot.com/2020/06/top-10-cartridge-individual-formats_84.html",
       "entries": [
         {
           "pos": 1,
-          "title": "Super Mario Land 2",
-          "by": "Game Boy"
-        },
-        {
-          "pos": 2,
-          "title": "Sonic the Hedgehog 2",
-          "by": "Mega Drive"
-        },
-        {
-          "pos": 3,
           "title": "Ecco the Dolphin",
           "by": "Mega Drive"
         },
         {
-          "pos": 4,
-          "title": "World of Illusion",
+          "pos": 2,
+          "title": "Super Mario Kart",
+          "by": "SNES"
+        },
+        {
+          "pos": 3,
+          "title": "Sonic the Hedgehog 2",
           "by": "Mega Drive"
         },
         {
+          "pos": 4,
+          "title": "Sonic the Hedgehog 2",
+          "by": "Master System"
+        },
+        {
           "pos": 5,
-          "title": "John Madden Football '93",
+          "title": "World of Illusion",
           "by": "Mega Drive"
         }
       ]

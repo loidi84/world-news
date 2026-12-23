@@ -1,0 +1,189 @@
+{
+  "month": "1991-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1991-10-11-anita-hill-clarence-thomas-hearings",
+      "date": "1991-10-11",
+      "topic": "politics",
+      "text": "11 October saw **Anita Hill**, a law professor, tell a committee of the US Senate that **Clarence Thomas** had sexually harassed her when he was her boss. President Bush had chosen him to be a judge on the **Supreme Court**, and he was about to be approved. She was questioned for hours, on live television, by fourteen senators, every one of them a white man, and some were plainly not on her side. Thomas denied all of it, and said that it was a high-tech lynching. He was confirmed by 52 votes to 48, and is still there. But women all over America had been watching. Complaints of **harassment** at work rose sharply, and the next year more women were elected to the Senate than ever before.",
+      "wiki": "Clarence Thomas Supreme Court nomination",
+      "youtube": "Anita Hill Clarence Thomas Senate hearing October 1991 archival footage",
+      "source": "https://en.wikipedia.org/wiki/Clarence_Thomas_Supreme_Court_nomination",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Anita Hill"
+      ]
+    },
+    {
+      "id": "1991-10-16-lubys-shooting-massacre-texas",
+      "date": "1991-10-16",
+      "topic": "deaths",
+      "text": "16 October saw 35-year-old George Hennard crash his pickup truck through the front window of **Luby's Cafeteria** in Killeen, Texas, before opening fire with semi-automatic pistols on lunchtime patrons. Murdering **23 innocent people** and wounding 27 others before taking his own life, the tragedy stood as the deadliest mass shooting in modern US history and spurred fierce debates over American **concealed-carry legislation**.",
+      "wiki": "Luby's shooting",
+      "youtube": "Lubys cafeteria shooting massacre Killeen Texas October 1991 news",
+      "source": "https://en.wikipedia.org/wiki/Luby%27s_shooting",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1991-10-27-halloween-havoc-chamber-of-horrors",
+      "date": "1991-10-27",
+      "topic": "wrestling",
+      "text": "27 October saw WCW stage ***Halloween Havoc 1991*** at the UTC Arena in Chattanooga, Tennessee. While Lex Luger retained the WCW World Title against Ron Simmons in a two-out-of-three falls match, the event was immortalized by the surreal **Chamber of Horrors match**, featuring an enclosed steel cage with an electric chair, culminating in Abdullah the Butcher accidentally being **electrocuted by Cactus Jack**.",
+      "wiki": "Halloween Havoc (1991)",
+      "youtube": "Chamber of Horrors match Halloween Havoc 1991 Abdullah electrocuted",
+      "source": "https://en.wikipedia.org/wiki/Halloween_Havoc_(1991)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1991-10-27-minnesota-twins-world-series-jack-morris",
+      "date": "1991-10-27",
+      "topic": "sport",
+      "text": "27 October saw the Minnesota Twins defeat the Atlanta Braves 1–0 in the tenth inning of Game 7 to win the **1991 World Series** at the Hubert H. Humphrey Metrodome. Often voted the greatest World Series ever played, 36-year-old pitching ace **Jack Morris** threw a legendary **10-inning complete-game shutout**, holding the Braves scoreless before Gene Larkin's walk-off single sealed victory.",
+      "wiki": "1991 World Series",
+      "youtube": "Jack Morris Game 7 1991 World Series Minnesota Twins final out",
+      "source": "https://en.wikipedia.org/wiki/1991_World_Series",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1991-10-30-madrid-peace-conference-opens",
+      "date": "1991-10-30",
+      "topic": "politics",
+      "text": "30 October saw the **Madrid conference** begin, with Israel sitting down in the same room as Syria, Lebanon, Jordan and the **Palestinians**, something that had never happened before. It was the work of the Americans, who wanted to make use of their victory in the Gulf, with the **Soviet Union** as joint host, in one of its last appearances on any stage. It hadn't been easy to arrange. The Israelis would not deal with the PLO, so the Palestinians had to come as part of the Jordanian team. There were three days of speeches, some of them very rude. Nothing was settled, but once they had begun to talk they went on, and it led in time to the **Oslo** agreement of 1993.",
+      "wiki": "Madrid Conference of 1991",
+      "youtube": "Madrid Peace Conference October 1991 Bush Gorbachev opening speech",
+      "source": "https://en.wikipedia.org/wiki/Madrid_Conference_of_1991",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Oslo Accords"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19911020/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "(Everything I Do) I Do It for You",
+          "by": "Bryan Adams"
+        },
+        {
+          "pos": 2,
+          "title": "Get Ready for This",
+          "by": "2 Unlimited"
+        },
+        {
+          "pos": 3,
+          "title": "Wind of Change",
+          "by": "Scorpions"
+        },
+        {
+          "pos": 4,
+          "title": "World in Union",
+          "by": "Kiri Te Kanawa"
+        },
+        {
+          "pos": 5,
+          "title": "Always Look on the Bright Side of Life",
+          "by": "Monty Python"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5, Full Price (week to 12 October, Gallup via Games-X)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/games-x_1991-10-24_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Terminator 2: Judgment Day",
+          "by": "Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "Final Fight",
+          "by": "US Gold"
+        },
+        {
+          "pos": 3,
+          "title": "Manchester United Europe",
+          "by": "Krisalis"
+        },
+        {
+          "pos": 4,
+          "title": "Magic Pockets",
+          "by": "Renegade Software"
+        },
+        {
+          "pos": 5,
+          "title": "Jimmy White's Whirlwind Snooker",
+          "by": "Virgin Games"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 October 1991)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 October 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19911004&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Robin Hood: Prince of Thieves",
+          "by": "£723,922, week 12"
+        },
+        {
+          "pos": 2,
+          "title": "Terminator 2: Judgment Day",
+          "by": "£606,384, week 8"
+        },
+        {
+          "pos": 3,
+          "title": "The Commitments",
+          "by": "£557,136, new"
+        },
+        {
+          "pos": 4,
+          "title": "Out for Justice",
+          "by": "£548,146, new"
+        },
+        {
+          "pos": 5,
+          "title": "Stepping Out",
+          "by": "£346,093, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Another World",
+    "developer": "Delphine Software",
+    "publisher": "Delphine Software",
+    "platforms": [
+      "Commodore Amiga",
+      "Atari ST",
+      "PC DOS"
+    ],
+    "genre": "Cinematic Platformer / Action-Adventure",
+    "director": "Éric Chahi",
+    "headline": "One Man, One Lightning Bolt",
+    "gameplay": "**Lester**, a young physicist, is running an experiment when lightning strikes his laboratory and he finds himself on another planet. Nothing explains what to do. There is no score, no text and no display of any kind, except for an **oxygen** bar when he swims, and the aliens speak their own language. He escapes from prison with one of them, known to players as Buddy, and the two help each other along. His gun works in three ways, and he will need all of them.",
+    "reception": "**Éric Chahi** made it almost alone over about two years, with Jean-François Freitas helping on the sound. Delphine published it for the Amiga and Atari ST in November 1991.",
+    "impact": "In America it was called *Out of This World*. The makers of *Ico* and *Metal Gear Solid* have been named among those it **influenced**.",
+    "wiki": "Another World (video game)",
+    "youtube": "Another World Amiga 1991 intro and gameplay",
+    "source": "https://en.wikipedia.org/wiki/Another_World_(video_game)"
+  }
+}

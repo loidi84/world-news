@@ -1,0 +1,189 @@
+{
+  "month": "1991-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1991-08-06-world-wide-web-public",
+      "date": "1991-08-06",
+      "topic": "tech",
+      "text": "6 August saw **Tim Berners-Lee** post a short message to an internet newsgroup, describing something he called the **World Wide Web**, and inviting anyone who was interested to join in. He was a British scientist at CERN, the physics laboratory near **Geneva**, and had thought of it as a way for people there to find each other's papers. When he first suggested it, his boss had written \"vague, but exciting\" on the top. The whole thing was running on one computer, with a label on it asking people not to switch it off. It wasn't in the news. In 1993 CERN let everybody use it for **nothing**, which is why it's everywhere, and why he isn't as rich as you'd expect.",
+      "wiki": "History of the World Wide Web",
+      "youtube": "Tim Berners Lee World Wide Web public announcement August 1991 CERN",
+      "source": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "World Wide Web",
+        "Tim Berners-Lee",
+        "List of websites founded before 1995"
+      ]
+    },
+    {
+      "id": "1991-08-19-soviet-coup-attempt-august",
+      "date": "1991-08-19",
+      "topic": "politics",
+      "text": "19 August saw hardline Soviet Communist Party, military, and KGB officials stage a dramatic coup d'état in Moscow, detaining President Mikhail Gorbachev at his Crimean dacha. Announcing a state of emergency under the State Emergency Committee, tanks rolled into Red Square, only to be met by thousands of defiant citizens rallying around Russian President **Boris Yeltsin** atop a tank outside the **Russian White House**.",
+      "wiki": "1991 Soviet coup d'état attempt",
+      "youtube": "Soviet coup attempt Boris Yeltsin tank speech Moscow August 19 1991",
+      "source": "https://en.wikipedia.org/wiki/1991_Soviet_coup_d%27%C3%A9tat_attempt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-08-21-collapse-of-august-coup",
+      "date": "1991-08-21",
+      "topic": "politics",
+      "text": "21 August saw the **Moscow coup** collapse, on its third day. A group of old-guard ministers and generals had shut **Mikhail Gorbachev** up in his holiday house in the Crimea, and announced that he was ill. They then gave a press conference, at which the hands of the man who was supposed to be taking over could be seen to shake. State television filled the time with *Swan Lake*. **Boris Yeltsin** climbed on to a tank outside the Russian parliament and called on people to resist, and they came in their thousands. Three young men were killed. In the end the army wouldn't fire on its own side. Gorbachev flew home, but the **Communist Party** was finished, and so, very nearly, was he.",
+      "wiki": "1991 Soviet coup d'état attempt",
+      "youtube": "August coup collapses Gorbachev returns Moscow August 1991 news",
+      "source": "https://en.wikipedia.org/wiki/1991_Soviet_coup_d%27%C3%A9tat_attempt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-08-24-ukraine-declares-independence",
+      "date": "1991-08-24",
+      "topic": "politics",
+      "text": "24 August saw the parliament of **Ukraine** vote to leave the **Soviet Union**, by 346 votes to 1, three days after the coup in Moscow had failed. It had sat for eleven hours. Many of those voting were Communists, who had worked out which way things were going, and insisted that the public should be asked as well. This was done on 1 December, and more than 90% said yes, with a majority in every region, **Crimea** included. With more than 50 million people, and a large part of the wheat, the coal and the nuclear weapons, Ukraine was not something that the Union could do without. By **Christmas** there wasn't one. 24 August is still the national day.",
+      "wiki": "Declaration of Independence of Ukraine",
+      "youtube": "Ukraine parliament declares independence August 24 1991 historic footage",
+      "source": "https://en.wikipedia.org/wiki/Declaration_of_Independence_of_Ukraine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Dissolution of the Soviet Union"
+      ]
+    },
+    {
+      "id": "1991-08-26-summerslam-1991-match-in-heaven",
+      "date": "1991-08-26",
+      "topic": "wrestling",
+      "text": "26 August saw the World Wrestling Federation pack 20,108 roaring fans into Madison Square Garden for ***SummerSlam 1991***. Promoted with the double-main event \"A Match Made in Heaven and A Match Made in Hell\", the show featured the emotional on-screen wedding of **\"Macho Man\" Randy Savage** and **Miss Elizabeth**, alongside Hulk Hogan and The Ultimate Warrior defeating Sgt. Slaughter, Col. Mustafa, and **Gen. Adnan**.",
+      "wiki": "SummerSlam (1991)",
+      "youtube": "Randy Savage Miss Elizabeth wedding SummerSlam 1991 full ceremony",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(1991)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910818/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "(Everything I Do) I Do It for You",
+          "by": "Bryan Adams"
+        },
+        {
+          "pos": 2,
+          "title": "I'm Too Sexy",
+          "by": "Right Said Fred"
+        },
+        {
+          "pos": 3,
+          "title": "Set Adrift on Memory Bliss",
+          "by": "P.M. Dawn"
+        },
+        {
+          "pos": 4,
+          "title": "More Than Words",
+          "by": "Extreme"
+        },
+        {
+          "pos": 5,
+          "title": "All 4 Love",
+          "by": "Color Me Badd"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5, Full Price (week to 17 August, Gallup via Games-X)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/games-x_1991-08-29_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Manchester United Europe",
+          "by": "Krisalis"
+        },
+        {
+          "pos": 2,
+          "title": "The Rainbow Collection",
+          "by": "Ocean"
+        },
+        {
+          "pos": 3,
+          "title": "Hero Quest",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 4,
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
+        },
+        {
+          "pos": 5,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 August 1991)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 August 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910802&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Robin Hood: Prince of Thieves",
+          "by": "£1,991,986, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "The Rocketeer",
+          "by": "£1,556,802, new"
+        },
+        {
+          "pos": 3,
+          "title": "Edward Scissorhands",
+          "by": "£1,137,375, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Backdraft",
+          "by": "£1,003,854, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Naked Gun 2½: The Smell of Fear",
+          "by": "£293,000, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Road Rash",
+    "developer": "Electronic Arts",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "Sega Mega Drive / Genesis"
+    ],
+    "genre": "Motorcycle Racing / Combat",
+    "director": "Carl Mey",
+    "headline": "Racing for People with a Grudge",
+    "gameplay": "You race a motorcycle down the public roads of **California**, through the Sierra Nevada, the Napa Valley and along the Pacific coast, against 14 others. Any of them can be punched or kicked as you go by, and if one swings a **club** at you, you can take it off him. Finish fourth or better to qualify, and spend your winnings on a faster bike. Crash near a policeman and you will be arrested.",
+    "reception": "Electronic Arts brought it out for the Mega Drive in September 1991. It began as a car racing game for the older Nintendo console, which was not up to the job. Reviewers liked its speed and its **violence**, and one was amused by the noises the riders made.",
+    "impact": "It was among the first games that EA thought up for itself. The fighting was inspired by the behaviour of real **Grand Prix** motorcyclists. Sequels appeared on several consoles.",
+    "wiki": "Road Rash (video game)",
+    "youtube": "Road Rash Sega Genesis 1991 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Road_Rash_(video_game)"
+  }
+}

@@ -6,7 +6,7 @@
       "id": "1988-03-06-operation-flavius",
       "date": "1988-03-06",
       "topic": "politics",
-      "text": "6 March saw British special forces carry out **Operation Flavius** in Gibraltar, shooting dead three unarmed members of a Provisional IRA active service unit in broad daylight. Military intelligence had suspected the trio were preparing to detonate a car bomb targeting the Royal Anglian Regiment during a ceremonial parade. The killings sparked fierce international controversy regarding an alleged British military \"shoot-to-kill\" policy, triggering an intensely volatile fortnight of funeral unrest and retaliatory bloodshed across Belfast.",
+      "text": "6 March saw British special forces carry out **Operation Flavius** in Gibraltar, shooting dead three unarmed members of a Provisional IRA active service unit in broad daylight. The three were believed to be planning a **car bomb** attack on British soldiers at a changing of the guard ceremony, but no bomb was found on them or in the car they had left in Gibraltar. The killings sparked fierce international controversy regarding an alleged British military \"shoot-to-kill\" policy, triggering an intensely volatile fortnight of funeral unrest and retaliatory bloodshed across Belfast.",
       "wiki": "Operation Flavius",
       "youtube": "Operation Flavius Gibraltar IRA shooting 1988 news report",
       "source": "https://en.wikipedia.org/wiki/Operation_Flavius",
@@ -18,7 +18,7 @@
       "id": "1988-03-16-milltown-cemetery-attack",
       "date": "1988-03-16",
       "topic": "politics",
-      "text": "16 March saw horrifying scenes broadcast on evening news bulletins when lone loyalist gunman Michael Stone launched a grenade and pistol assault on mourners at Belfast's **Milltown Cemetery**. Interrupting the funeral of the three IRA members killed in Gibraltar, Stone killed three people and wounded more than sixty as he retreated across gravestones while under pursuit by an enraged crowd. The attack was captured in astonishing detail by television news crews, shocking the public with its brazen, broad-daylight savagery.",
+      "text": "16 March saw horrifying scenes broadcast on evening news bulletins when lone loyalist gunman **Michael Stone** launched a grenade and pistol assault on mourners at Belfast's **Milltown Cemetery**. Interrupting the funeral of the three IRA members killed in Gibraltar, Stone killed three people and wounded about sixty. Mourners chased him on to the nearby motorway, where he was caught and beaten before police arrived. Television crews had been covering the funeral, so much of the attack was filmed. One of the dead was an IRA member, and his funeral three days later would lead to more killing.",
       "wiki": "Milltown Cemetery attack",
       "youtube": "Milltown Cemetery attack 1988 Michael Stone news footage",
       "source": "https://en.wikipedia.org/wiki/Milltown_Cemetery_attack",
@@ -30,7 +30,7 @@
       "id": "1988-03-19-corporals-killings",
       "date": "1988-03-19",
       "topic": "deaths",
-      "text": "19 March saw profound shock grip the United Kingdom following the horrific **Corporals killings** in West Belfast. Plainclothes British Army soldiers David Howes and Derek Wood inadvertently drove an unmarked car into the funeral cortege of an IRA member killed days earlier at Milltown Cemetery. Surrounding mourners, fearing a repeat loyalist gun attack, dragged the two soldiers from their vehicle before handing them over to IRA operatives who beat and fatally shot them in a nearby derelict lot.",
+      "text": "19 March saw profound shock grip the United Kingdom following the horrific **Corporals killings** in West Belfast. Plainclothes British Army soldiers David Howes and Derek Wood inadvertently drove an unmarked car into the funeral cortege of an IRA member killed days earlier at Milltown Cemetery. Surrounding mourners, fearing a repeat loyalist gun attack, dragged the two soldiers from their vehicle before handing them over to IRA operatives who beat them, drove them to waste ground and shot them dead. It was all filmed, by television crews and by an **army helicopter** overhead.",
       "wiki": "Corporals killings",
       "youtube": "Corporals killings Belfast 1988 news report",
       "source": "https://en.wikipedia.org/wiki/Corporals_killings",
@@ -42,31 +42,22 @@
       "id": "1988-03-20-aswad-dont-turn-around",
       "date": "1988-03-20",
       "topic": "music",
-      "text": "20 March saw British roots-reggae stalwarts **Aswad** score their first UK number-one single as their slick pop-reggae cover of *Don't Turn Around* reached the chart summit. Having performed on the London circuit for over a decade with uncompromising political dub, the trio struck commercial gold after reworking an obscure Tina Turner B-side with producer Chris Porter. The sunny track narrowly pushed teen heartthrobs Bros down to number two, proving that British listeners were eager for brassy Caribbean rhythms as spring approached.",
+      "text": "20 March saw British roots-reggae stalwarts **Aswad** score their first UK number-one single as their slick pop-reggae cover of *Don't Turn Around* reached the chart summit. Having performed on the London circuit for over a decade with uncompromising political dub, the trio struck commercial gold after reworking an obscure Tina Turner B-side with producer Chris Porter. It spent two weeks at the top, and held Bros and *Drop the Boy* at number two. Turner had tucked the song away on the back of a single, which must count as one of pop's more **generous oversights**.",
       "wiki": "Don't Turn Around",
       "youtube": "Aswad Dont Turn Around official music video 1988",
       "source": "https://www.officialcharts.com/charts/singles-chart/19880320/7501/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1988-03-25-target-renegade-software",
-      "date": "1988-03-25",
-      "topic": "games",
-      "text": "25 March saw Imagine Software's street-brawling sequel *Target: Renegade* make an explosive impact on UK retail sales, swiftly climbing into the upper reaches of the Gallup software charts across the **ZX Spectrum** and **Commodore 64**. Featuring gritty multi-level combat, weapon pick-ups like lead pipes, and a revolutionary two-player simultaneous cooperative mode, the title improved upon its predecessor in every mechanical respect. Micro gamers rejoiced at the ability to team up with a friend to kick leather-clad bikers and crooked cops off car park rooftops.",
-      "wiki": "Target: Renegade",
-      "youtube": "Target Renegade ZX Spectrum gameplay Imagine 1988",
-      "source": "https://en.wikipedia.org/wiki/Target:_Renegade",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
     },
     {
       "id": "1988-03-27-wrestlemania-iv-savage-champion",
       "date": "1988-03-27",
       "topic": "wrestling",
-      "text": "27 March saw **WrestleMania IV** take place before 18,000 fans at the historic Boardwalk Hall in Atlantic City, New Jersey, sponsored by real estate mogul Donald Trump. Headlined by a sprawling 14-man single-elimination tournament for the vacant WWF World Heavyweight Championship, the marathon event culminated in **\"Macho Man\" Randy Savage** defeating \"Million Dollar Man\" Ted DiBiase in the final. Assisted by a timely chair shot from ringside ally Hulk Hogan, Savage hoisted the championship belt with Miss Elizabeth perched on his shoulders, inaugurating the golden year of the Mega Powers.",
+      "text": "27 March saw **WrestleMania IV** take place before more than 19,000 fans in Atlantic City, New Jersey, sponsored by real estate mogul Donald Trump. Headlined by a sprawling 14-man single-elimination tournament for the vacant WWF World Heavyweight Championship, the marathon event culminated in **\"Macho Man\" Randy Savage** defeating \"Million Dollar Man\" Ted DiBiase in the final. Hulk Hogan came to ringside to even up the odds and hit DiBiase with a **steel chair** while the referee was looking elsewhere, which counted as helping. Savage then landed his flying elbow and celebrated with Miss Elizabeth.",
       "wiki": "WrestleMania IV",
       "youtube": "WrestleMania IV Randy Savage wins WWF Championship 1988",
       "source": "https://en.wikipedia.org/wiki/WrestleMania_IV",
@@ -93,78 +84,88 @@
         },
         {
           "pos": 3,
+          "title": "I Should Be So Lucky",
+          "by": "Kylie Minogue"
+        },
+        {
+          "pos": 4,
           "title": "Can I Play with Madness",
           "by": "Iron Maiden"
         },
         {
-          "pos": 4,
+          "pos": 5,
           "title": "Could've Been",
           "by": "Tiffany"
-        },
-        {
-          "pos": 5,
-          "title": "I Should Be So Lucky",
-          "by": "Kylie Minogue"
         }
       ]
     },
     {
-      "section": "Computer Games (All Formats)",
+      "section": "UK Computer Games Top 5 (week to 19 March, Gallup via Oracle teletext)",
       "kind": "games",
-      "source": "https://en.wikipedia.org/wiki/Target:_Renegade",
+      "source": "https://computerhits.org/archive/oracle_all_19880401/",
       "entries": [
         {
           "pos": 1,
-          "title": "Platoon",
-          "by": "Ocean Software"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 2,
-          "title": "Match Day II",
-          "by": "Ocean Software"
+          "title": "Predator",
+          "by": "Activision"
         },
         {
           "pos": 3,
-          "title": "Target: Renegade",
-          "by": "Imagine / Ocean"
+          "title": "Steve Davis Snooker",
+          "by": "Blue Ribbon"
         },
         {
           "pos": 4,
-          "title": "Grand Prix Simulator",
-          "by": "Codemasters"
+          "title": "Kikstart 2",
+          "by": "Mastertronic"
         },
         {
           "pos": 5,
-          "title": "Out Run",
-          "by": "U.S. Gold"
+          "title": "The Way of the Exploding Fist",
+          "by": "Ricochet"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 March 1988)",
       "kind": "film",
-      "source": "Screen International / BFI (March 1988)",
+      "source": "25thframe.co.uk, weekend of 4–6 March 1988 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19880304&full=true ; Screen International's own chart had Fatal Attraction at No. 1; figures this early are approximate",
       "entries": [
         {
           "pos": 1,
-          "title": "Empire of the Sun",
-          "by": "Warner Bros."
+          "title": "The Last Emperor",
+          "by": "£271,332, week 2"
         },
         {
           "pos": 2,
           "title": "Stakeout",
-          "by": "Touchstone / Warner Bros."
+          "by": "£263,914, week 2"
         },
         {
           "pos": 3,
           "title": "Fatal Attraction",
-          "by": "UIP / Paramount"
+          "by": "£241,267, week 8"
+        },
+        {
+          "pos": 4,
+          "title": "Switching Channels",
+          "by": "£167,383, new"
+        },
+        {
+          "pos": 5,
+          "title": "Planes, Trains & Automobiles",
+          "by": "£127,393, week 4"
         }
       ]
     }
   ],
   "gaming": {
-    "title": "Target; Renegade",
+    "title": "Target: Renegade",
     "developer": "Imagine Software",
     "publisher": "Ocean Software",
     "platforms": [
@@ -173,16 +174,12 @@
       "Amstrad CPC"
     ],
     "genre": "Side-Scrolling Beat 'em Up",
-    "director": "Mike Lamb",
-    "reviewScore": "95% Crash Smash",
-    "reviewQuote": "The best beat 'em up ever created on an 8-bit micro. Two-player simultaneous brawling perfection.",
-    "reviewSource": "Crash (Issue 51)",
-    "headline": "Two-Player Street Justice and Follin Chip Mastery",
-    "gameplay": "Following the roaring success of Taito's *Renegade*, Ocean Software bypassed the official Japanese coin-op sequel to craft their own ground-up sequel, *Target; Renegade*. Programmed by Mike Lamb with graphics by Ronnie Fowles, the game introduced simultaneous **two-player cooperative brawling** on home micros. Players battled through Scumbagville's multi-tier crime syndicate—from multi-storey car parks and greasy alleyways to seedy pool halls—wielding clubs, executing devastating flying jump-kicks, and pounding downed thugs to confront mob boss Mr. Big.",
-    "reception": "Released in March 1988, *Target; Renegade* took the UK by storm. *Crash* stamped it with a blistering 95% \"Crash Smash\", *Sinclair User* awarded it 93%, and *Your Sinclair* gave it 9/10. Reviewers singled out Tim Follin's astonishing title music on the 128K Spectrum—which squeezed rich progressive rock arpeggios out of the AY-3-8912 sound chip—and hailed its crunchy, responsive fist-fights as vastly superior to the arcade games it drew inspiration from.",
-    "impact": "*Target; Renegade* spent months at #1 across UK software charts and remains widely celebrated as the definitive 8-bit European beat 'em up. It proved that British home computer programmers could out-design major Japanese arcade studios on a fraction of the hardware budget.",
-    "wiki": "Target; Renegade",
+    "headline": "Two Hard Men and a Mr Big",
+    "gameplay": "Your brother Matt has been murdered by a crime boss called **Mr Big**, or on some computers merely kidnapped, and you intend to discuss it with him. There are five levels of street fighting to get through first, beginning outdoors, and after an early boss you stop at a **payphone** to report progress. Two people could play together on the Spectrum and Amstrad, though not on the Commodore 64.",
+    "reception": "Ocean's licence for the arcade game *Renegade* let it make its own sequels for home computers, and this was the first. *Your Sinclair* readers later voted the Spectrum version 13th in their top 100 games of all time.",
+    "impact": "Ocean followed it with *Renegade III*. Neither has anything to do with the sequels made by the Japanese company that created *Renegade*.",
+    "wiki": "Target: Renegade",
     "youtube": "Target Renegade ZX Spectrum 1988 gameplay",
-    "source": "https://en.wikipedia.org/wiki/Target;_Renegade"
+    "source": "https://en.wikipedia.org/wiki/Target:_Renegade"
   }
 }

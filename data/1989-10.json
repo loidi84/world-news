@@ -3,6 +3,18 @@
   "region": "UK",
   "news": [
     {
+      "id": "1989-10-09-leipzig-monday-demonstration",
+      "date": "1989-10-09",
+      "topic": "politics",
+      "text": "9 October saw the pivotal **Monday demonstration** in Leipzig, East Germany, swell to over **70,000 peaceful citizens** chanting *\"Wir sind das Volk!\"* (\"We are the people!\") outside the St. Nicholas Church. Despite intense fears of a bloody \"Tiananmen-style\" crackdown by heavily armed Stasi and military forces, security forces refrained from firing, demonstrating that the East German communist regime had lost the will to enforce rule by terror.",
+      "wiki": "Monday demonstrations in East Germany",
+      "youtube": "Leipzig Monday demonstration October 1989 news",
+      "source": "https://en.wikipedia.org/wiki/Monday_demonstrations_in_East_Germany",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
       "id": "1989-10-17-loma-prieta-earthquake",
       "date": "1989-10-17",
       "topic": "science",
@@ -27,6 +39,22 @@
       "importance": 5
     },
     {
+      "id": "1989-10-21-jive-bunny-thats-what-i-like",
+      "date": "1989-10-21",
+      "topic": "music",
+      "text": "21 October saw **Jive Bunny and the Mastermixers** return to No. 1 with *That's What I Like*, their second chart-topper in three months. It was the same recipe as before: snatches of old rock and roll records, including *Let's Twist Again*, *Great Balls of Fire* and *Johnny B. Goode*, all glued together with a drum machine, and this time the theme from ***Hawaii Five-O*** in between. Behind the cartoon rabbit were a father and son from **Rotherham**. It ended six weeks at the top for **Black Box** and *Ride on Time*, stayed for three weeks itself, and was played at every wedding for ten years.",
+      "wiki": "That's What I Like (Jive Bunny and the Mastermixers song)",
+      "youtube": "Jive Bunny That's What I Like",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19891022/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Jive Bunny and the Mastermixers",
+        "Ride on Time"
+      ]
+    },
+    {
       "id": "1989-10-28-halloween-havoc-thunderdome",
       "date": "1989-10-28",
       "topic": "wrestling",
@@ -37,132 +65,124 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1989-10-21-lisa-stansfield-all-around-the-world-number-one",
-      "date": "1989-10-21",
-      "topic": "music",
-      "text": "21 October saw Rochdale soul singer **Lisa Stansfield** reach number one on the UK Singles Chart with her breakout hit ***All Around the World***. Co-written with Ian Devaney and Andy Morris, the sophisticated blue-eyed soul groove, famous for Stansfield's distinctive kiss-curl hairstyle and passionate vocal delivery, remained at number one for two weeks and topped the US R&B charts, a rare feat for a British female artist.",
-      "wiki": "All Around the World (Lisa Stansfield song)",
-      "youtube": "Lisa Stansfield All Around The World Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/lisa-stansfield-all-around-the-world/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1989-10-09-leipzig-monday-demonstration",
-      "date": "1989-10-09",
-      "topic": "politics",
-      "text": "9 October saw the pivotal **Monday demonstration** in Leipzig, East Germany, swell to over **70,000 peaceful citizens** chanting *\"Wir sind das Volk!\"* (\"We are the people!\") outside the St. Nicholas Church. Despite intense fears of a bloody \"Tiananmen-style\" crackdown by heavily armed Stasi and military forces, security forces refrained from firing, demonstrating that the East German communist regime had lost the will to enforce rule by terror.",
-      "wiki": "Monday demonstrations in East Germany",
-      "youtube": "Leipzig Monday demonstration October 1989 news",
-      "source": "https://en.wikipedia.org/wiki/Monday_demonstrations_in_East_Germany",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (28 October 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19891022/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "All Around the World",
-          "by": "Lisa Stansfield"
+          "title": "That's What I Like",
+          "by": "Jive Bunny and the Mastermixers"
         },
         {
           "pos": 2,
-          "title": "Ride on Time",
-          "by": "Black Box"
+          "title": "Girl I'm Gonna Miss You",
+          "by": "Milli Vanilli"
         },
         {
           "pos": 3,
+          "title": "Street Tuff",
+          "by": "Rebel MC and Double Trouble"
+        },
+        {
+          "pos": 4,
           "title": "Leave a Light On",
           "by": "Belinda Carlisle"
         },
         {
-          "pos": 4,
-          "title": "That's What I Like",
-          "by": "Jive Bunny and the Mastermixers"
+          "pos": 5,
+          "title": "Ride on Time",
+          "by": "Black Box"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-October, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (October 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1989-11-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Crazy Cars",
+          "by": "The Hit Squad"
         },
         {
           "pos": 2,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "Indiana Jones and the Last Crusade",
+          "by": "US Gold"
         },
         {
           "pos": 3,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Ghostbusters II",
-          "by": "Activision"
+          "title": "Batman: The Movie",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Yie Ar Kung-Fu",
+          "by": "The Hit Squad"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (6–8 October 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (October 1989)",
+      "source": "25thframe.co.uk, weekend of 6–8 October 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19891006&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Dead Poets Society",
-          "by": "Touchstone / Warner Bros."
+          "by": "£862,990, week 3"
         },
         {
           "pos": 2,
-          "title": "Young Einstein",
-          "by": "Warner Bros."
+          "title": "K-9",
+          "by": "£478,180, new"
         },
         {
           "pos": 3,
-          "title": "Pet Sematary",
-          "by": "UIP / Paramount"
+          "title": "Henry V",
+          "by": "£326,278, new"
+        },
+        {
+          "pos": 4,
+          "title": "Erik the Viking",
+          "by": "£268,423, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Batman",
+          "by": "£128,176, week 9"
         }
       ]
     }
   ],
   "gaming": {
-    "title": "Batman: The Movie",
-    "developer": "Ocean Software",
-    "publisher": "Ocean Software",
+    "title": "Prince of Persia",
+    "developer": "Brøderbund",
+    "publisher": "Brøderbund",
     "platforms": [
-      "ZX Spectrum",
-      "Commodore 64",
-      "Amstrad CPC",
+      "Apple II",
+      "MS-DOS PC",
       "Amiga",
       "Atari ST"
     ],
-    "genre": "Multi-Genre Action / Platformer",
-    "director": "Mike Lamb / John O'Brien",
-    "reviewScore": "93% Crash Smash",
-    "reviewQuote": "Batmobile driving, Batwing gas balloon slicing, and grappling across Gotham. Ocean's greatest movie licence yet.",
-    "reviewSource": "Crash (Issue 70)",
-    "headline": "Batmania, Batrope Grappling, and Ocean's Christmas Champion",
-    "gameplay": "Securing the official video game licence to Tim Burton's Hollywood smash hit, Ocean Software crafted a multi-tier masterpiece spanning five diverse stages: grappling through the Axis Chemical Plant to confront Jack Napier, an adrenaline-pumping 3D **Batmobile driving sequence** navigating Gotham traffic with grappling-hook turns, chemical laboratory puzzle deduction, piloting the Batwing to slice Joker's poisonous parade balloons, and a climactic cathedral duel against The Joker atop the bell tower.",
-    "reception": "Released in October 1989 to coincide with the film's European theatrical premiere, *Batman: The Movie* was greeted with sensational praise. *Crash* stamped it with a 93% \"Crash Smash\", *Zzap!64* awarded it 91%, and *Computer & Video Games* praised its impeccable multi-genre variety. The game set unprecedented sales records across the UK, quickly surpassing even *RoboCop*.",
-    "impact": "*Batman: The Movie* won the prestigious **Golden Joystick Award for Game of the Year 1989**, becoming a legendary staple of British computing history and the definitive pack-in software title for the iconic Commodore 64 and Amiga 500 \"Batman Packs\" that dominated Christmas wish-lists for years.",
-    "wiki": "Batman: The Movie (video game)",
-    "youtube": "Batman The Movie Ocean 1989 Amiga Spectrum gameplay",
-    "source": "https://en.wikipedia.org/wiki/Batman:_The_Movie_(video_game)"
+    "genre": "Cinematic Platformer",
+    "director": "Jordan Mechner",
+    "headline": "One Hour to Save the Princess",
+    "gameplay": "The Grand Vizier Jaffar has locked up a princess, and you have **60 minutes** to escape from the dungeons and reach her. On the way there are guillotines, spikes, deep pits and swordsmen. Partway through you must jump through a mirror, and your own **double** climbs out of the other side to cause trouble later. The hero moves like a real person, because he was one: Jordan Mechner filmed his brother running and jumping in white clothes, and traced it.",
+    "reception": "It came out on the **Apple II** in America on 3 October 1989. Critics loved it, but it was slow to sell. Conversions changed that, and it had sold two million by the time of the sequel in 1993.",
+    "impact": "The sword fights were traced from Errol Flynn in *The Adventures of Robin Hood*. *Another World* and *Tomb Raider* both owe something to it.",
+    "wiki": "Prince of Persia (1989 video game)",
+    "youtube": "Prince of Persia Apple II 1989 original gameplay",
+    "source": "https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)"
   }
 }

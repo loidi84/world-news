@@ -3,16 +3,16 @@
   "region": "UK",
   "news": [
     {
-      "id": "1989-08-25-voyager-2-neptune-flyby",
-      "date": "1989-08-25",
-      "topic": "science",
-      "text": "25 August saw NASA's deep-space probe **Voyager 2** make its historic closest approach to **Neptune**, sweeping just 3,000 miles above the gas giant's north pole after a 12-year journey across the solar system. The spacecraft transmitted breathtaking, high-resolution photographs revealing vibrant azure clouds, five previously unknown moons, delicate planetary ring arcs, and the churning storm of the **Great Dark Spot**, alongside geysers of liquid nitrogen erupting from the frozen moon Triton.",
-      "wiki": "Voyager 2",
-      "youtube": "Voyager 2 Neptune flyby NASA live 1989",
-      "source": "https://en.wikipedia.org/wiki/Voyager_2",
+      "id": "1989-08-05-jive-bunny-swing-the-mood-number-one",
+      "date": "1989-08-05",
+      "topic": "music",
+      "text": "5 August saw novelty DJ outfit **Jive Bunny and the Mastermixers** hit number one on the UK Singles Chart with their 1950s rock-and-roll medley ***Swing the Mood***. Created in Rotherham by father-and-son producers John and Andy Pickles with DJ Les Hemstock, the infectious pastiche stitched together Bill Haley, Chuck Berry, and Little Richard, staying at number one for five straight weeks and sparking an unlikely international novelty craze.",
+      "wiki": "Swing the Mood",
+      "youtube": "Jive Bunny Swing The Mood Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/jive-bunny-and-the-mastermixers-swing-the-mood/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 3
     },
     {
       "id": "1989-08-19-pan-european-picnic-hungary",
@@ -39,6 +39,18 @@
       "importance": 4
     },
     {
+      "id": "1989-08-25-voyager-2-neptune-flyby",
+      "date": "1989-08-25",
+      "topic": "science",
+      "text": "25 August saw NASA's deep-space probe **Voyager 2** make its historic closest approach to **Neptune**, sweeping just 3,000 miles above the gas giant's north pole after a 12-year journey across the solar system. The spacecraft transmitted breathtaking, high-resolution photographs revealing vibrant azure clouds, five previously unknown moons, delicate planetary ring arcs, and the churning storm of the **Great Dark Spot**, alongside geysers of liquid nitrogen erupting from the frozen moon Triton.",
+      "wiki": "Voyager 2",
+      "youtube": "Voyager 2 Neptune flyby NASA live 1989",
+      "source": "https://en.wikipedia.org/wiki/Voyager_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
       "id": "1989-08-28-summerslam-1989-hogan-zeus",
       "date": "1989-08-28",
       "topic": "wrestling",
@@ -49,25 +61,13 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
-    },
-    {
-      "id": "1989-08-12-sonia-youll-never-stop-me-number-one",
-      "date": "1989-08-12",
-      "topic": "music",
-      "text": "12 August saw 18-year-old Liverpool pop starlet **Sonia** score a memorable UK number one single with her infectious debut ***You'll Never Stop Me Loving You***. Produced by the prolific Stock Aitken Waterman team, the effervescent dance-pop anthem spent three weeks at the summit, continuing PWL's total stranglehold over the British pop charts throughout the summer of 1989.",
-      "wiki": "You'll Never Stop Me Loving You",
-      "youtube": "Sonia Youll Never Stop Me Loving You Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/sonia-youll-never-stop-me-loving-you/",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 3
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (19 August 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890813/7501/",
       "entries": [
         {
           "pos": 1,
@@ -76,89 +76,108 @@
         },
         {
           "pos": 2,
-          "title": "You'll Never Stop Me Loving You",
-          "by": "Sonia"
+          "title": "French Kiss",
+          "by": "Lil Louis"
         },
         {
           "pos": 3,
+          "title": "Wouldn't Change a Thing",
+          "by": "Kylie Minogue"
+        },
+        {
+          "pos": 4,
           "title": "Poison",
           "by": "Alice Cooper"
         },
         {
-          "pos": 4,
-          "title": "Too Much",
-          "by": "Bros"
+          "pos": 5,
+          "title": "Toy Soldiers",
+          "by": "Martika"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 12 August, Gallup via Oracle teletext)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (August 1989)",
+      "source": "https://computerhits.org/archive/oracle_all_19890828/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Indiana Jones and the Last Crusade",
+          "by": "US Gold"
         },
         {
           "pos": 2,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "RoboCop",
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Ghostbusters II",
-          "by": "Activision"
+          "title": "Yie Ar Kung-Fu",
+          "by": "The Hit Squad"
         },
         {
           "pos": 4,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "Crazy Cars",
+          "by": "The Hit Squad"
+        },
+        {
+          "pos": 5,
+          "title": "Green Beret",
+          "by": "The Hit Squad"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (4–6 August 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (August 1989)",
+      "source": "25thframe.co.uk, weekend of 4–6 August 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890804&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Batman",
-          "by": "Warner Bros."
+          "title": "Indiana Jones and the Last Crusade",
+          "by": "£762,042, week 6"
         },
         {
           "pos": 2,
-          "title": "Indiana Jones and the Last Crusade",
-          "by": "UIP / Paramount"
+          "title": "The Karate Kid Part III",
+          "by": "£649,272, new"
         },
         {
           "pos": 3,
-          "title": "Lethal Weapon 2",
-          "by": "Warner Bros."
+          "title": "Licence to Kill",
+          "by": "£612,512, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Land Before Time",
+          "by": "£400,774, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Police Academy 6: City Under Siege",
+          "by": "£210,423, week 3"
         }
       ]
     }
   ],
   "gaming": {
-    "title": "The Revenge of Shinobi",
-    "developer": "Sega",
-    "publisher": "Sega",
+    "title": "Shadow of the Beast",
+    "developer": "Reflections",
+    "publisher": "Psygnosis",
     "platforms": [
-      "Sega Mega Drive / Genesis"
+      "Commodore Amiga",
+      "Atari ST",
+      "Sega Mega Drive"
     ],
-    "genre": "Action Platformer",
-    "director": "Noriyoshi Ohba",
-    "reviewScore": "94%",
-    "reviewQuote": "A staggering showcase of 16-bit console power. Yuzo Koshiro's club-ready soundtrack alone is worth buying a Mega Drive for.",
-    "reviewSource": "Mean Machines / Computer & Video Games",
-    "headline": "Shurikens, Shadow Ninjas, and Yuzo Koshiro's Techno Revolution",
-    "gameplay": "Directed by Noriyoshi Ohba for Sega's new 16-bit Mega Drive, *The Revenge of Shinobi* (released in Japan as *The Super Shinobi*) set modern ninja master **Joe Musashi** on a bloody vengeance quest against the resurrected Neo Zeed crime syndicate. Players executed somersaulting double-jumps to hurl eight-way shuriken spreads, blocked projectiles with defensive ninjutsu guard postures, and invoked four elemental spells: Fushin (super jumps), Ikazuchi (protective lightning), Karyu (roaring fire dragons), and Mijin (explosive self-sacrifice suicide).",
-    "reception": "Debuting in late 1989, *The Revenge of Shinobi* was universally hailed as the first true masterpiece of the 16-bit console era. Critics were particularly enraptured by 21-year-old composer **Yuzo Koshiro's** revolutionary, house- and techno-infused FM synthesized score, which pushed the Yamaha YM2612 sound chip into uncharted musical territory. Early print runs famously featured unauthorized boss cameos from Godzilla, Spider-Man, the Terminator, and Batman.",
-    "impact": "*The Revenge of Shinobi* became a marquee system-seller for the Sega Mega Drive / Genesis, proving that home consoles could deliver superior visual complexity, mature action, and club-calibre audio that rivalled dedicated arcade machines.",
-    "wiki": "The Revenge of Shinobi",
-    "youtube": "The Revenge of Shinobi Mega Drive 1989 intro gameplay",
-    "source": "https://en.wikipedia.org/wiki/The_Revenge_of_Shinobi"
+    "genre": "Side-Scrolling Action Platformer",
+    "director": "Martin Edmondson / Paul Howarth",
+    "headline": "Never Mind the Game, Look at the Scenery",
+    "gameplay": "Aarbron was kidnapped as a child and turned by magic into a monster that serves the beast lord **Maletoth**. One day he sees a man being executed, remembers that it is his father, and sets off for revenge. What follows is running, jumping and punching. It was made as **hard** as possible on purpose, because one of its designers, Martin Edmondson, found easy games frustrating.",
+    "reception": "It was the look of it on the **Amiga** that people noticed. It had up to 128 colours on the screen and a dozen layers of background sliding past at different speeds, with music by David Whittaker. It cost £35 and came with a T-shirt. Edmondson later called it a graphics showcase, and said no other thought had gone into it.",
+    "impact": "Reflections made it in nine months. Two sequels followed, and a new version for the PlayStation 4 in 2016. The cover was the work of **Roger Dean**.",
+    "wiki": "Shadow of the Beast (1989 video game)",
+    "youtube": "Shadow of the Beast Amiga 1989 original gameplay",
+    "source": "https://en.wikipedia.org/wiki/Shadow_of_the_Beast_(1989_video_game)"
   }
 }
