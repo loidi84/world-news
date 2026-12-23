@@ -252,3 +252,10 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s and grosses match Wikipedia's weekly list.
 - **News:** details were checked against opened source pages. Three points where sources differ: *Big Brother* began on 18 July (Wikipedia's British television list says 14 July), John Gielgud was 96 (its UK list says 94), and the AOL and Time Warner price is left out because figures vary.
 - **For human review:** no low-confidence items. 15 wrestling stories, at least one a month: Royal Rumble, No Way Out, Uncensored, WrestleMania 2000, Backlash, Insurrextion, Judgment Day, King of the Ring, Bash at the Beach, SummerSlam, Unforgiven, No Mercy, Survivor Series, Rebellion and Armageddon.
+
+## v3.8: articles lengthened, 1989 to 1997, 1999 and 2000 (23/12/2026)
+- **806 news stories** under 60 words were rewritten, from an average of 33 words to 96. January 1988 (76 to 84 words) was the yardstick. No news story in the archive is now under 60 words. 1987, 1988 and 1998 were already long enough and are unchanged.
+- **85 spotlights** had their gameplay paragraph lengthened. Charts are unchanged.
+- **Sources:** written mainly from the Wikipedia article each story links to, read from the Wikimedia dump. Names and numbers were then compared with those pages by script, and the ones not found there were reviewed by eye. Some linking details (who somebody was, what happened later) are general knowledge and are not on the linked page.
+- **Dates corrected:** Kevin Keegan left Newcastle on 8 January 1997 (was 5 January), the first Heathrow mortar attack was on 9 March 1994 (was 8 March), and the South East Staffordshire by-election was on 11 April 1996 (was 16 April). A saved copy of one of those three stories may need saving again.
+- **Facts corrected:** Armenia declared sovereignty, not independence, in August 1990; *Saviour's Day* was Cliff Richard's 13th No. 1, not his 14th; Edberg, not Becker, was the world No. 1 before the 1991 Wimbledon final. Twelve article links that went to the wrong page or a list of pages now go to the right one.
