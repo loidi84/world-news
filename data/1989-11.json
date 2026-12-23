@@ -15,6 +15,18 @@
       "importance": 5
     },
     {
+      "id": "1989-11-11-lisa-stansfield-all-around-the-world-number-one",
+      "date": "1989-11-11",
+      "topic": "music",
+      "text": "11 November saw Rochdale soul singer **Lisa Stansfield** reach number one on the UK Singles Chart with her breakout hit ***All Around the World***. Co-written with Ian Devaney and Andy Morris, the sophisticated blue-eyed soul groove, famous for Stansfield's distinctive kiss-curl hairstyle and passionate vocal delivery, remained at number one for two weeks and topped the US R&B charts, a rare feat for a British female artist.",
+      "wiki": "All Around the World (Lisa Stansfield song)",
+      "youtube": "Lisa Stansfield All Around The World Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/lisa-stansfield-all-around-the-world/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1989-11-17-velvet-revolution-prague",
       "date": "1989-11-17",
       "topic": "politics",
@@ -25,6 +37,18 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1989-11-18-cobe-satellite-launched",
+      "date": "1989-11-18",
+      "topic": "science",
+      "text": "18 November saw NASA launch the **Cosmic Background Explorer**, or COBE, from Vandenberg in California. It was meant to go up in the Space Shuttle, but after the *Challenger* disaster it had to be redesigned to fit on a Delta rocket. Its job was to measure the faint glow left over from the **Big Bang**, which fills the whole sky. In 1992 it was announced that it had found tiny ripples in it, from which all the galaxies grew. The news was on front pages everywhere. Two of the scientists, John Mather and George Smoot, won the **Nobel Prize** in 2006.",
+      "wiki": "Cosmic Background Explorer",
+      "youtube": "NASA COBE satellite launch November 1989",
+      "source": "https://en.wikipedia.org/wiki/Cosmic_Background_Explorer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1989-11-23-survivor-series-1989",
@@ -49,25 +73,13 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
-    },
-    {
-      "id": "1989-11-18-cobe-satellite-launched",
-      "date": "1989-11-18",
-      "topic": "science",
-      "text": "18 November saw NASA launch the **Cosmic Background Explorer (COBE)** satellite into orbit aboard a Delta rocket from Vandenberg Air Force Base in California. Designed to measure the cosmic microwave background radiation left over from the Big Bang, COBE's subsequent discoveries provided definitive, Nobel Prize-winning observational proof for the origin and structure of the universe.",
-      "wiki": "Cosmic Background Explorer",
-      "youtube": "NASA COBE satellite launch November 1989",
-      "source": "https://en.wikipedia.org/wiki/Cosmic_Background_Explorer",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (25 November 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19891119/7501/",
       "entries": [
         {
           "pos": 1,
@@ -81,62 +93,82 @@
         },
         {
           "pos": 3,
-          "title": "Girl I'm Gonna Miss You",
-          "by": "Milli Vanilli"
+          "title": "Don't Know Much",
+          "by": "Linda Ronstadt and Aaron Neville"
         },
         {
           "pos": 4,
-          "title": "Homely Girl",
-          "by": "UB40"
+          "title": "Another Day in Paradise",
+          "by": "Phil Collins"
+        },
+        {
+          "pos": 5,
+          "title": "Never Too Late",
+          "by": "Kylie Minogue"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to about 18 November, Gallup via South Wales Echo)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (November 1989)",
+      "source": "https://computerhits.org/archive/south%20wales%20echo_1989-12-02_all%20formats/",
       "entries": [
         {
           "pos": 1,
           "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 3,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "RoboCop",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Ghostbusters II",
-          "by": "Activision"
+          "title": "Shinobi",
+          "by": "Virgin Games"
+        },
+        {
+          "pos": 5,
+          "title": "Rampage",
+          "by": "The Hit Squad"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 November 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (November 1989)",
+      "source": "25thframe.co.uk, weekend of 3–5 November 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19891103&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Back to the Future Part II",
-          "by": "UIP / Universal"
+          "title": "Shirley Valentine",
+          "by": "£1,844,467, week 2"
         },
         {
           "pos": 2,
-          "title": "Shirley Valentine",
-          "by": "UIP / Paramount"
+          "title": "Oliver & Company",
+          "by": "£199,487, week 4"
         },
         {
           "pos": 3,
-          "title": "Wilt",
-          "by": "Rank Film Distributors"
+          "title": "The Abyss",
+          "by": "£185,696, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Star Trek V: The Final Frontier",
+          "by": "£171,024, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Shag",
+          "by": "£153,809, week 2"
         }
       ]
     }
@@ -153,14 +185,10 @@
       "Amiga"
     ],
     "genre": "Vehicular Combat / Racing",
-    "director": "Hiroyuki Sakamoto",
-    "reviewScore": "95% Crash Smash",
-    "reviewQuote": "This is Nancy at Chase HQ! Fast, furious, and utterly exhilarating. Ocean's greatest conversion of the year.",
-    "reviewSource": "Crash (Issue 71)",
-    "headline": "Nancy at Chase H.Q., Turbo Boosters, and High-Speed Ramming",
-    "gameplay": "Adapted from Taito's coin-op arcade sensation by Ocean Software's star programmer John O'Brien, *Chase H.Q.* cast players as undercover detectives Tony Gibson and Raymond Broady of the Special Investigation Department. Behind the wheel of a black **Porsche 928**, players sped down congested highways, listening for dispatcher Nancy's radio broadcasts: **\"This is Nancy at Chase H.Q. We've got an emergency here!\"** After catching the fleeing criminal's car before the timer expired, players fired emergency nitro boosters to physically ram the suspect's vehicle into a flaming wreck to make the arrest.",
-    "reception": "Hitting home computers in November 1989, *Chase H.Q.* was greeted with universal critical acclaim. *Crash* awarded the ZX Spectrum version an astonishing 95% \"Crash Smash\", hailing its blistering frame rate, textured roadside scenery, and digitized speech shouts as technical witchcraft on 8-bit hardware. *Zzap!64* awarded it 92%, calling it the most exciting driving game on home computers.",
-    "impact": "*Chase H.Q.* became a gigantic commercial triumph across Europe throughout late 1989, holding top spots on software charts for months. Its signature concept of using the player's vehicle as a physical weapon directly laid the design foundation for arcade racing franchises like *Burnout* and *Need for Speed: Hot Pursuit*.",
+    "headline": "A Porsche, a Radio and a Good Excuse",
+    "gameplay": "You are Tony Gibson of the Chase Special Investigation Department, and with your partner Raymond Broady you go after criminals in a black **Porsche 928**. A radio call from **Nancy** at headquarters tells you who it is and what they are driving. They have a long start. First you must catch up before the time runs out, and then you ram them, again and again, until they stop. Crash too often and they get away.",
+    "reception": "It was the highest-earning arcade game of its kind in Japan in 1989, and Taito's hit was well received elsewhere too. **Ocean** brought it to home computers in December 1989. *Computer and Video Games* put the Spectrum version at the top of its list of the year's best.",
+    "impact": "The home versions won Golden Joystick awards for best conversion and best soundtrack. *Driver* and *Burnout* have been seen as its descendants.",
     "wiki": "Chase H.Q.",
     "youtube": "Chase HQ Spectrum 1989 gameplay",
     "source": "https://en.wikipedia.org/wiki/Chase_H.Q."

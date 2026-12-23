@@ -1,0 +1,195 @@
+{
+  "month": "1995-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-08-06-sunday-pub-hours",
+      "date": "1995-08-06",
+      "topic": "business",
+      "text": "6 August saw pubs in **England** allowed to stay open through **Sunday afternoon** for the first time. The rest of the week had been free of the afternoon break since 1988, but on Sundays drinkers were still being sent home at three o'clock, and told to come back at seven. The rule had been brought in during the **First World War**, to keep the workers in munitions factories sober, and nobody had got round to removing all of it. It was one of those things about Britain that visitors could never understand. Fixed closing hours in general went in 2005.",
+      "wiki": "Alcohol licensing laws of the United Kingdom",
+      "youtube": "Sunday pub opening 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Defence of the Realm Act 1914"
+      ]
+    },
+    {
+      "id": "1995-08-13-waterworld-die-hard",
+      "date": "1995-08-13",
+      "topic": "film",
+      "text": "13 August saw *Waterworld* top the UK box office with **£1,636,857**. **Kevin Costner** plays a man with gills in a future where the ice has melted and there is no land left. It was the most expensive film ever made at the time, partly because the set sank, and the newspapers had been calling it a disaster for months, but in the end it got most of its money back. A week later *Die Hard with a Vengeance* opened with **£1,743,680** and held on for two weekends. In that one **Bruce Willis** and Samuel L. Jackson run around New York at the orders of Jeremy Irons.",
+      "wiki": "Die Hard with a Vengeance",
+      "youtube": "Die Hard with a Vengeance trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Waterworld"
+      ]
+    },
+    {
+      "id": "1995-08-20-blur-oasis-country-house",
+      "date": "1995-08-20",
+      "topic": "music",
+      "text": "20 August saw the **Britpop** chart battle settled. **Blur**'s *Country House* went in at No. 1 with **274,000 sales**, beating **Oasis**'s *Roll with It*, released the same day, with 216,000. The newspapers had presented it as south against north and art school against council estate, and it even got on to the *News at Ten*. It was the best week for singles in ten years. Neither side was very proud of the song afterwards. On *Top of the Pops* Blur's bass player wore an Oasis T-shirt. It ended Take That's three-week run with *Never Forget*.",
+      "wiki": "Britpop",
+      "youtube": "Blur Oasis chart battle 1995",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950820/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Alex James (bassist)"
+      ]
+    },
+    {
+      "id": "1995-08-26-riverside-stadium",
+      "date": "1995-08-26",
+      "topic": "sport",
+      "text": "26 August saw **Middlesbrough** play for the first time at their new 30,000-seat **Riverside Stadium**, and beat Chelsea 2–0 in front of 28,286 people. Craig Hignett scored the first goal. It replaced Ayresome Park, their home since 1903, where there had been no room to put in all the seats that the law now required. The new one stood on empty land beside the Tees, near the old **docks**. It was the largest club stadium built in England since the 1920s. Two months later the club filled it by signing **Juninho**, a tiny Brazilian, who took to the place at once.",
+      "wiki": "Riverside Stadium",
+      "youtube": "Riverside Stadium opening 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Juninho Paulista"
+      ]
+    },
+    {
+      "id": "1995-08-27-summerslam-1995",
+      "date": "1995-08-27",
+      "topic": "wrestling",
+      "text": "27 August saw **Diesel** keep the **WWF Championship** against **King Mabel** at *SummerSlam* in Pittsburgh. The challenger was a man in a purple robe who weighed well over 200 kilograms, and had been crowned *King of the Ring* in June, to the dismay of nearly everybody. It is not regarded as one of the great matches. The one that people remember came before it, when **Shawn Michaels** and **Razor Ramon** fought for a belt hung above the ring, with a pair of **ladders** to help them, as they had at *WrestleMania* the year before. Michaels won, after falling off at least once.",
+      "wiki": "SummerSlam (1995)",
+      "youtube": "SummerSlam 1995 Diesel King Mabel",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "WrestleMania X"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950820/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Country House",
+          "by": "Blur"
+        },
+        {
+          "pos": 2,
+          "title": "Roll with It",
+          "by": "Oasis"
+        },
+        {
+          "pos": 3,
+          "title": "I Luv U Baby",
+          "by": "The Original"
+        },
+        {
+          "pos": 4,
+          "title": "Never Forget",
+          "by": "Take That"
+        },
+        {
+          "pos": 5,
+          "title": "Waterfalls",
+          "by": "TLC"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Console Top 5 (19 August, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-08-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Brian Lara Cricket",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Theme Park",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "PGA Tour Golf 3",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "The Legend of Zelda: Link's Awakening",
+          "by": "Game Boy"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 August 1995)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 August 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950804&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Casper",
+          "by": "£2,896,093, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Batman Forever",
+          "by": "£2,280,769, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Free Willy 2: The Adventure Home",
+          "by": "£1,322,838, new"
+        },
+        {
+          "pos": 4,
+          "title": "Judge Dredd",
+          "by": "£771,263, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Mighty Morphin Power Rangers: The Movie",
+          "by": "£528,903, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Tekken 2",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Fighting",
+    "headline": "Heihachi Wants His Company Back",
+    "gameplay": "Released in arcades in August 1995, it brings back 17 fighters from the first game and adds eight newcomers, including **Jun Kazama** and **Lei Wulong**, a policeman whose style will be familiar to anyone who has seen a Jackie Chan film. Each of the four buttons works one arm or leg. Former boss **Heihachi Mishima**, who was thrown off a cliff by his son, is playable and out for revenge, with **Kazuya** now the villain.",
+    "reception": "Japan's *Game Machine* named it the month's most successful arcade game in September 1995, and it became a worldwide arcade hit of about 40,000 units. Critics praised its lighting, deep move lists and soundtrack.",
+    "impact": "The 1996 PlayStation port sold 5.7 million copies and earned more than £15 million in the UK.",
+    "wiki": "Tekken 2",
+    "youtube": "Tekken 2 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Tekken_2"
+  }
+}

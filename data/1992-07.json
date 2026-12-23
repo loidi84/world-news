@@ -1,0 +1,235 @@
+{
+  "month": "1992-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1992-07-12-aint-no-doubt-number-one",
+      "date": "1992-07-12",
+      "topic": "music",
+      "text": "12 July saw actor-singer **Jimmy Nail** sitting at No. 1 with *Ain't No Doubt*, a three-week run. The Geordie, best known as Oz in *Auf Wiedersehen, Pet*, talks his way through the verses as a man being told that it is not him but her, while **Sylvia Mason-James** sings the part of the woman. After each of her excuses he mutters that she is lying. He wrote it with three others, among them the bass player Guy Pratt. Below him, Smart E's rave novelty *Sesame's Treet* and Snap!'s *Rhythm Is a Dancer* were lining up their own challenges.",
+      "wiki": "Ain't No Doubt",
+      "youtube": "Jimmy Nail Ain't No Doubt video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920712/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Jimmy Nail"
+      ]
+    },
+    {
+      "id": "1992-07-12-vader-great-american-bash",
+      "date": "1992-07-12",
+      "topic": "wrestling",
+      "text": "12 July saw **Big Van Vader** beat **Sting** for the **WCW World Heavyweight Championship** at *The Great American Bash* in Albany, Georgia. The same night, **Terry Gordy and Steve Williams** beat Dustin Rhodes and Barry Windham in the tournament final to become the first champions of the newly created NWA World Tag Team title. It was the last Great American Bash until 1995.",
+      "wiki": "The Great American Bash (1992)",
+      "youtube": "Great American Bash 1992 Vader vs Sting",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1992)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-07-16-batman-returns-box-office",
+      "date": "1992-07-16",
+      "topic": "film",
+      "text": "16 July saw *Batman Returns* smash its way to the top of the UK box office with **£4,312,764** in a single week, the biggest figure of the year so far. Tim Burton's gothic sequel, set at Christmas and released in the summer, pitted **Michael Keaton** against Danny DeVito's Penguin and **Michelle Pfeiffer**'s Catwoman, with Christopher Walken as a wicked businessman. There were dozens of live penguins on set, as well as some mechanical ones. It was darker than the first, and there were complaints from parents who had bought the toys.",
+      "wiki": "Batman Returns",
+      "youtube": "Batman Returns 1992 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1992_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-07-17-john-smith-labour-leader",
+      "date": "1992-07-17",
+      "topic": "politics",
+      "text": "17 July saw **John Smith** elected leader of the **Labour Party**, succeeding Neil Kinnock after April's election defeat. The Scottish lawyer, a former cabinet minister and Shadow Chancellor, was quiet in manner and witty and scathing in debate. He promised to continue Kinnock's reforms, and the following year persuaded the party to give up the unions' block vote in favour of one member, one vote. The same day, **Manchester Metrolink** opened, the first modern light rail system in the British Isles to run on city streets.",
+      "wiki": "John Smith (Labour Party leader)",
+      "youtube": "John Smith elected Labour leader 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Manchester Metrolink"
+      ]
+    },
+    {
+      "id": "1992-07-25-barcelona-olympics-open",
+      "date": "1992-07-25",
+      "topic": "sport",
+      "text": "25 July saw the **Barcelona Olympics** open, the first Games since 1960 to include **South Africa** after its ban over apartheid, and the first since 1964 with a single German team. Most of the former Soviet republics competed as the **Unified Team** and topped the medal table with 45 golds. Great Britain came home with five golds, three silvers and twelve bronzes.",
+      "wiki": "1992 Summer Olympics",
+      "youtube": "Barcelona 1992 opening ceremony",
+      "source": "https://en.wikipedia.org/wiki/1992_Summer_Olympics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1992-07-27-shearer-blackburn",
+      "date": "1992-07-27",
+      "topic": "sport",
+      "text": "27 July saw **Alan Shearer** become England's most expensive footballer, joining Blackburn Rovers from Southampton for **£3.6 million**. Not yet 22, Shearer had scored on his England debut against France in February. Alex Ferguson of Manchester United wanted him too, but Blackburn, only just promoted, had the money of the steel magnate **Jack Walker** behind them. Southampton forgot to ask for a share of any future sale, which was to cost them dearly. He would win the title at Ewood Park, and he is still the Premier League's leading scorer, with 260.",
+      "wiki": "Alan Shearer",
+      "youtube": "Alan Shearer signs for Blackburn 1992",
+      "source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Jack Walker"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19920712/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ain't No Doubt",
+          "by": "Jimmy Nail"
+        },
+        {
+          "pos": 2,
+          "title": "Sesame's Treet",
+          "by": "Smart E's"
+        },
+        {
+          "pos": 3,
+          "title": "Rhythm Is a Dancer",
+          "by": "Snap!"
+        },
+        {
+          "pos": 4,
+          "title": "Abba-esque (EP)",
+          "by": "Erasure"
+        },
+        {
+          "pos": 5,
+          "title": "I'll Be There",
+          "by": "Mariah Carey"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5, Full Price (week to 25 July, Gallup via Computer Trade Weekly)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1992-08-03_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sensible Soccer",
+          "by": "Renegade"
+        },
+        {
+          "pos": 2,
+          "title": "Monkey Island 2: LeChuck's Revenge",
+          "by": "US Gold"
+        },
+        {
+          "pos": 3,
+          "title": "Civilization",
+          "by": "MicroProse"
+        },
+        {
+          "pos": 4,
+          "title": "Epic",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Formula One Grand Prix",
+          "by": "MicroProse"
+        }
+      ]
+    },
+    {
+      "section": "UK Cartridge Top 5 (week to 25 July, ELSPA / Gallup via Retro Game Charts)",
+      "kind": "games",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-20-cartridge-individual-formats_45.html",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Taz-Mania",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Olympic Gold",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Desert Strike",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "WWF Super WrestleMania",
+          "by": "SNES"
+        },
+        {
+          "pos": 5,
+          "title": "Olympic Gold",
+          "by": "Game Gear"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 July 1992)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 July 1992 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19920703&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sleepwalkers",
+          "by": "£691,617, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Player",
+          "by": "£632,697, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Ladybugs",
+          "by": "£411,014, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Lawnmower Man",
+          "by": "£168,890, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Basic Instinct",
+          "by": "£163,213, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Taz-Mania",
+    "developer": "Recreational Brainware",
+    "publisher": "Sega",
+    "platforms": [
+      "Mega Drive"
+    ],
+    "genre": "Platformer",
+    "reviewScore": "81%",
+    "reviewSource": "Mean Machines",
+    "headline": "The Devil Wants an Omelette",
+    "gameplay": "After hearing his father's tale of giant seabirds whose eggs could feed a family for a year, **Taz** sets off across Tasmania to find the Lost Valley. He can jump, **spin into a tornado** to flatten enemies, and eat almost anything, from health-restoring food to fire-breathing chilli peppers, though swallowing bombs and weed killer is a bad idea. There are jungles, mines and icy slopes to get through before he can have his omelette.",
+    "reception": "The Mega Drive version was a UK best seller for two months and the top-selling Mega Drive game in July 1992. *Mega* later placed it 19th in its Top Mega Drive Games of All Time. Its San Francisco developers built a sprite tool that gave Taz an unusually wide range of facial expressions.",
+    "impact": "Sega followed it with *Taz in Escape from Mars*, a semi-sequel in the same style.",
+    "wiki": "Taz-Mania (video game)",
+    "youtube": "Taz-Mania Mega Drive gameplay",
+    "source": "https://en.wikipedia.org/wiki/Taz-Mania_(video_game)"
+  }
+}

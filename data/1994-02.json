@@ -1,0 +1,253 @@
+{
+  "month": "1994-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-02-03-mrs-doubtfire-record",
+      "date": "1994-02-03",
+      "topic": "film",
+      "text": "3 February saw *Mrs. Doubtfire* go straight to No. 1 at the UK box office with **£4,308,602** in its first week, including a record opening weekend for 20th Century Fox of £2,633,285. **Robin Williams** plays an actor who is divorced, misses his children, and gets himself hired as their elderly housekeeper. It came from a book by the British writer **Anne Fine**. The censors gave it a 12 certificate, since the studio would not cut three lines, which kept out many of the children who wanted to see it. It stayed on top for five weeks.",
+      "wiki": "Mrs. Doubtfire",
+      "youtube": "Mrs Doubtfire 1993 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-02-04-four-more-pits-close",
+      "date": "1994-02-04",
+      "topic": "business",
+      "text": "4 February saw **British Coal** confirm the closure of four more pits, a move that would cost some **3,000 jobs**. There had been enormous protests when the first long list of closures was announced in October 1992, but by now they mostly passed with little more than a sigh. When the industry was nationalised in 1947 it had employed about 700,000 people. By the end of the year only a handful of mines was left, most of them in **Yorkshire** and Nottinghamshire, and these were sold to private owners. British Coal itself was wound up a few years after.",
+      "wiki": "British Coal",
+      "youtube": "British Coal pit closures 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "National Coal Board"
+      ]
+    },
+    {
+      "id": "1994-02-07-stephen-milligan-death",
+      "date": "1994-02-07",
+      "topic": "politics",
+      "text": "7 February saw **Stephen Milligan**, Conservative MP for Eastleigh, found dead aged 45 at his home in west London. His secretary had gone to look for him when he failed to turn up at the Commons. A former BBC correspondent, he had been in Parliament for less than two years, and was thought of as a rising star. Forensic tests later suggested an auto-erotic accident. The newspapers were not kind, and for John Major's government it was one more embarrassment. The resulting **by-election** in June would cost it another seat, which went to the Liberal Democrats.",
+      "wiki": "Stephen Milligan",
+      "youtube": "Stephen Milligan death 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1994-02-12-lillehammer-winter-olympics",
+      "date": "1994-02-12",
+      "topic": "sport",
+      "text": "12 February saw the **Lillehammer Winter Olympics** open in Norway, only two years after the last, because the Winter and Summer Games were being moved into separate years. A ski jumper brought in the flame through the air. Great Britain came home on 27 February with **two bronze medals**. One was for **Torvill and Dean**, whom much of the country thought should have had gold, and the other for Nicky Gooch in short-track skating. The Americans talked of little but Tonya Harding and Nancy Kerrigan, whose knee had been attacked the month before.",
+      "wiki": "1994 Winter Olympics",
+      "youtube": "Lillehammer 1994 opening ceremony",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Torvill and Dean"
+      ]
+    },
+    {
+      "id": "1994-02-19-mariah-without-you",
+      "date": "1994-02-19",
+      "topic": "music",
+      "text": "19 February saw **Mariah Carey** take *Without You* to No. 1, going straight in at the top. She had already had eight chart-toppers in America, but this was her first here. The song was written by Pete Ham and Tom Evans of the Welsh group **Badfinger**, who hardly anyone remembers doing it, and was made famous by **Harry Nilsson** in 1972. He died of a heart attack a month before her version reached No. 1. Neither of the writers lived to see it either. Its second week sold **109,000** copies and it held on for four weeks.",
+      "wiki": "Without You (Badfinger song)",
+      "youtube": "Mariah Carey Without You video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Badfinger",
+        "Mariah Carey"
+      ]
+    },
+    {
+      "id": "1994-02-20-superbrawl-iv-thundercage",
+      "date": "1994-02-20",
+      "topic": "wrestling",
+      "text": "20 February saw **Ric Flair** retain the WCW World Heavyweight Championship against **Vader** by submission in a *Thundercage* match at *SuperBrawl IV* in Albany, Georgia. The two had already fought over it at Christmas, when Flair took the title and saved his career, and the larger man had been looking for revenge ever since. The cage was there to prevent anybody from interfering. The special referee, a former prison guard known as **the Boss**, was there in case it did not. For some reason it was one of only two *SuperBrawls* that never came out on video.",
+      "wiki": "SuperBrawl IV",
+      "youtube": "SuperBrawl IV Flair vs Vader Thundercage",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Starrcade '93: 10th Anniversary",
+        "Big Boss Man"
+      ]
+    },
+    {
+      "id": "1994-02-21-honda-sells-rover-stake",
+      "date": "1994-02-21",
+      "topic": "business",
+      "text": "21 February saw **Honda** sell its 20% stake in the Rover Group, handing BMW full control and ending a partnership between the two carmakers that went back to 1980. It had begun with a Honda that was given a **Triumph** badge, and went on to produce most of the Rovers that people actually wanted to buy. Honda had hoped to buy more of the company itself, until British Aerospace sold out to the Germans over its head. Rover was still dependent on it for parts and licences, so the divorce was an awkward one, and **BMW** had a lot of designing to do.",
+      "wiki": "Rover Group",
+      "youtube": "Honda Rover partnership ends 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Honda"
+      ]
+    },
+    {
+      "id": "1994-02-24-cromwell-street-excavation",
+      "date": "1994-02-24",
+      "topic": "politics",
+      "text": "24 February saw Gloucester police begin digging at **25 Cromwell Street**, home of the builder **Fred West**, while investigating the disappearance of his daughter Heather. She had not been seen since 1987, and social workers had heard the other children speak of a family joke that she was under the patio. There was no record anywhere to show that she was still alive. On 28 February West was charged with her murder and that of Shirley Robinson, a lodger. The police had come to look for one body, and it soon became clear that there were many.",
+      "wiki": "Fred West",
+      "youtube": "Cromwell Street investigation 1994 news",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940213/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Without You",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 2,
+          "title": "Things Can Only Get Better",
+          "by": "D:Ream"
+        },
+        {
+          "pos": 3,
+          "title": "Breathe Again",
+          "by": "Toni Braxton"
+        },
+        {
+          "pos": 4,
+          "title": "Return to Innocence",
+          "by": "Enigma"
+        },
+        {
+          "pos": 5,
+          "title": "The Power of Love",
+          "by": "Celine Dion"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Console Top 5 (19 February, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-02-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Sensible Soccer",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 3,
+          "title": "Disney's Aladdin",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Sensible Soccer",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "The Legend of Zelda: Link's Awakening",
+          "by": "Game Boy"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (February, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ridge Racer",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Ridge Racer",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 February 1994)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 February 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940204&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mrs. Doubtfire",
+          "by": "£3,820,614, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Wayne's World 2",
+          "by": "£3,265,269, new"
+        },
+        {
+          "pos": 3,
+          "title": "Les Visiteurs",
+          "by": "£724,533, new"
+        },
+        {
+          "pos": 4,
+          "title": "Aladdin",
+          "by": "£607,829, week 12"
+        },
+        {
+          "pos": 5,
+          "title": "The Age of Innocence",
+          "by": "£537,591, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "SimCity 2000",
+    "developer": "Maxis",
+    "publisher": "Mindscape",
+    "platforms": [
+      "PC (DOS)",
+      "Mac"
+    ],
+    "genre": "City builder",
+    "reviewQuote": "watching the part in The Wizard of Oz where the color kicks in",
+    "reviewSource": "InfoWorld",
+    "headline": "Mayor in Three Dimensions",
+    "gameplay": "Will Wright and Fred Haslam's sequel switches the original's top-down map to an **isometric view**, with hills to flatten and tunnels to dig. Players zone residential and industrial land, lay on power and water, set taxes and try to raise living standards without running up a deficit, because **extreme deficit spending** ends the game. There are schools, prisons and a newspaper to tell you what the citizens think of you. If it all becomes too peaceful, you can send in a monster.",
+    "reception": "Critics praised its vibrant, detailed graphics. *InfoWorld* compared the jump from the first SimCity to the moment colour arrives in *The Wizard of Oz*.",
+    "impact": "It sold **3.4 million copies** across all platforms by January 2002, with later versions on Saturn, SNES and PlayStation.",
+    "wiki": "SimCity 2000",
+    "youtube": "SimCity 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/SimCity_2000"
+  }
+}

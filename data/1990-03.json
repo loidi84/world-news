@@ -3,16 +3,16 @@
   "region": "UK",
   "news": [
     {
-      "id": "1990-03-31-poll-tax-riot-london",
-      "date": "1990-03-31",
-      "topic": "politics",
-      "text": "31 March saw central London plunge into chaotic civil unrest during the **Trafalgar Square Poll Tax riot**. Over 200,000 demonstrators gathered in the capital to protest Margaret Thatcher's deeply unpopular Community Charge. When police blocked the entrance to Whitehall, violent street battles erupted throughout Trafalgar Square and the West End, leaving buildings looted, cars set ablaze, 541 police officers and civilians injured, and 339 arrested, fatally mortally wounding Thatcher's premiership.",
-      "wiki": "Poll tax riots",
-      "youtube": "Poll Tax riot Trafalgar Square 31 March 1990 ITN news",
-      "source": "https://en.wikipedia.org/wiki/Poll_tax_riots",
+      "id": "1990-03-03-beats-international-dub-be-good-to-me",
+      "date": "1990-03-03",
+      "topic": "music",
+      "text": "3 March saw Norman Cook's electronic collective **Beats International** climb to number one on the UK Singles Chart with ***Dub Be Good to Me***. Featuring lead vocals from Lindy Layton and borrowing the iconic bassline from The Clash's *The Guns of Brixton*, the breezy dub-reggae crossover held the top spot for four consecutive weeks and served as the international launchpad for Cook's subsequent mega-career as Fatboy Slim.",
+      "wiki": "Dub Be Good to Me",
+      "youtube": "Beats International Dub Be Good To Me Top of the Pops 1990",
+      "source": "https://www.officialcharts.com/songs/beats-international-dub-be-good-to-me/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 3
     },
     {
       "id": "1990-03-11-lithuania-declares-independence",
@@ -30,25 +30,40 @@
       "id": "1990-03-21-namibia-independence",
       "date": "1990-03-21",
       "topic": "politics",
-      "text": "21 March saw **Namibia** celebrate official national independence at midnight in Windhoek, ending 75 years of South African occupation and apartheid administration. In an emotional stadium ceremony attended by UN Secretary-General Javier Pérez de Cuéllar and Nelson Mandela, the South African flag was lowered and SWAPO leader **Sam Nujoma** was sworn in as the fledgling republic's first democratic President.",
+      "text": "21 March saw **Namibia** become independent, at midnight in Windhoek, after 75 years under South Africa. It had been a German colony first, and South African troops took it in 1915. They stayed on long after the **United Nations** had told them to go, and brought apartheid with them, and there was a long guerrilla war. The South African flag came down before a crowd that included **Nelson Mandela**, who had been out of prison for just over a month, and representatives of 147 countries. **Sam Nujoma**, who had led the fight from abroad for almost 30 years, was sworn in as president.",
       "wiki": "Namibia",
       "youtube": "Namibia independence celebration March 1990 news",
       "source": "https://en.wikipedia.org/wiki/Namibia",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "South African Border War"
+      ]
     },
     {
       "id": "1990-03-23-pretty-woman-premiere",
       "date": "1990-03-23",
       "topic": "film",
-      "text": "23 March saw Garry Marshall release the romantic comedy ***Pretty Woman*** in cinemas, starring Richard Gere as ruthless corporate raider Edward Lewis and **Julia Roberts** in an electrifying, star-making turn as Hollywood Boulevard escort Vivian Ward. Filled with iconic Rodeo Drive shopping montages and Roy Orbison songs, the Cinderella-inspired romance grossed over $463 million, making Roberts the undisputed box-office queen of the 1990s.",
+      "text": "23 March saw Garry Marshall release the romantic comedy ***Pretty Woman*** in North American cinemas, starring Richard Gere as ruthless corporate raider Edward Lewis and **Julia Roberts** in an electrifying, star-making turn as Hollywood Boulevard escort Vivian Ward. Filled with iconic Rodeo Drive shopping montages and Roy Orbison songs, the Cinderella-inspired romance grossed over $463 million, making Roberts the undisputed box-office queen of the 1990s.",
       "wiki": "Pretty Woman",
       "youtube": "Pretty Woman original theatrical trailer 1990",
       "source": "https://en.wikipedia.org/wiki/Pretty_Woman",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1990-03-31-poll-tax-riot-london",
+      "date": "1990-03-31",
+      "topic": "politics",
+      "text": "31 March saw central London plunge into chaotic civil unrest during the **Trafalgar Square Poll Tax riot**. Over 200,000 demonstrators gathered in the capital to protest Margaret Thatcher's deeply unpopular Community Charge. When police blocked the entrance to Whitehall, violent street battles erupted throughout Trafalgar Square and the West End, leaving buildings looted, cars set ablaze, 541 police officers and civilians injured, and 339 arrested, fatally mortally wounding Thatcher's premiership.",
+      "wiki": "Poll tax riots",
+      "youtube": "Poll Tax riot Trafalgar Square 31 March 1990 ITN news",
+      "source": "https://en.wikipedia.org/wiki/Poll_tax_riots",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
     },
     {
       "id": "1990-03-31-snap-the-power-number-one",
@@ -65,9 +80,9 @@
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (31 March 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900325/7501/",
       "entries": [
         {
           "pos": 1,
@@ -81,69 +96,89 @@
         },
         {
           "pos": 3,
-          "title": "Dub Be Good to Me",
-          "by": "Beats International"
+          "title": "Strawberry Fields Forever",
+          "by": "Candy Flip"
         },
         {
           "pos": 4,
           "title": "Blue Savannah",
           "by": "Erasure"
+        },
+        {
+          "pos": 5,
+          "title": "Dub Be Good to Me",
+          "by": "Beats International featuring Lindy Layton"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-March, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (March 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-04-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 2,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 3,
-          "title": "Rainbow Islands",
-          "by": "Ocean Software"
+          "title": "Ikari Warriors",
+          "by": "Encore"
         },
         {
           "pos": 4,
-          "title": "Puzznic",
-          "by": "Ocean Software"
+          "title": "Buggy Boy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Rainbow Islands",
+          "by": "Ocean"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (2–4 March 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (March 1990)",
+      "source": "25thframe.co.uk, weekend of 2–4 March 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900302&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Born on the Fourth of July",
-          "by": "UIP / Universal"
+          "by": "£1,153,894, new"
         },
         {
           "pos": 2,
-          "title": "The War of the Roses",
-          "by": "20th Century Fox"
+          "title": "Honey, I Shrunk the Kids",
+          "by": "£700,544, week 4"
         },
         {
           "pos": 3,
-          "title": "Honey, I Shrunk the Kids",
-          "by": "Walt Disney"
+          "title": "Glory",
+          "by": "£662,835, new"
+        },
+        {
+          "pos": 4,
+          "title": "Driving Miss Daisy",
+          "by": "£402,839, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Sea of Love",
+          "by": "£275,133, week 3"
         }
       ]
     }
   ],
   "gaming": {
     "title": "Turrican",
-    "developer": "Rainbow Arts",
+    "developer": "Rainbow Arts / Factor 5",
     "publisher": "Rainbow Arts",
     "platforms": [
       "Commodore 64",
@@ -152,13 +187,10 @@
     ],
     "genre": "Run and Gun / Action Platformer",
     "director": "Manfred Trenz",
-    "reviewScore": "96% Gold Medal",
-    "reviewQuote": "A technical triumph of astonishing magnitude. Huge sprawling levels, devastating weapons, and Chris Hülsbeck's god-tier soundtrack.",
-    "reviewSource": "Zzap!64 (Issue 62)",
-    "headline": "Sprawling Alien Mazes and Hülsbeck's Chiptune Symphony",
-    "gameplay": "Created by solo German programming genius Manfred Trenz on the Commodore 64, *Turrican* took the multi-directional action shooting of *Metroid* and married it with the blisteringly fast run-and-gun combat of *Contra*. Donning a bio-mechanical combat suit on the lost colony of Alterra, players navigated five massive, non-linear multi-screen worlds packed with secret alcoves, wielding multi-directional laser beams, bouncing smart mines, and morphing into an invulnerable **buzzsaw gyroscope wheel** to lay down carpet bombs.",
-    "reception": "Releasing in March 1990, *Turrican* blew European home computer gamers away. *Zzap!64* awarded it an astonishing 96% \"Gold Medal\", *The Games Machine* gave it 93%, and *Amiga Power* later named its 16-bit conversion one of the greatest shooters in history. Particular reverence was directed at composer **Chris Hülsbeck**, whose epic, prog-rock synth soundtrack pushed the C64 SID chip and Amiga Paula sound chip to their absolute outer limits.",
-    "impact": "*Turrican* established European home computer developers as masters of sprawling, exploratory action shooters. It launched a revered franchise across 16-bit systems, proving that Western microcomputer games could match and even exceed Japanese arcade titles in scale and mechanical depth.",
+    "headline": "Go Anywhere, Shoot Everything",
+    "gameplay": "Alterra is a man-made world whose computer, **MORGUL**, has turned on the people who built it. You go in to clear its five regions. Most action games of the time marched you from left to right, but here the levels are huge and you can **explore** them, looking for secrets. The hero can also roll himself into a ball. The size of the levels and the ball came from Nintendo's *Metroid*, and the weapons from an arcade game, *Psycho-Nics Oscar*.",
+    "reception": "**Manfred Trenz** designed it and programmed the Commodore 64 version, which did things that many had not thought possible on that machine. *Crash* gave the Spectrum conversion 94% and *Your Sinclair* 92%.",
+    "impact": "*Turrican II* followed in 1991. The title screen was modelled on the cover of an album by the heavy metal band **Manowar**.",
     "wiki": "Turrican",
     "youtube": "Turrican C64 1990 original gameplay Chris Hulsbeck",
     "source": "https://en.wikipedia.org/wiki/Turrican"

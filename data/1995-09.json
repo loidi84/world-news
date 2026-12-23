@@ -1,0 +1,203 @@
+{
+  "month": "1995-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-09-02-bruno-world-champion",
+      "date": "1995-09-02",
+      "topic": "sport",
+      "text": "2 September saw **Frank Bruno** finally win a world title, taking the **WBC heavyweight championship** from the American Oliver McCall at Wembley Stadium. It was his fourth attempt, and he was 33. The first three had all ended in defeat, one of them to **Mike Tyson**, but the public had never stopped liking him, for his booming laugh as much as for his boxing. He built up a good lead over the middle rounds, hung on through the last two, and won on points. Afterwards he was in tears. He lost the title to Tyson the following March, and never fought again.",
+      "wiki": "Frank Bruno",
+      "youtube": "Frank Bruno wins world title 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-09-17-boombastic-number-one",
+      "date": "1995-09-17",
+      "topic": "music",
+      "text": "17 September saw **Shaggy** go straight in at No. 1 with *Boombastic*, ending Michael Jackson's two-week run with *You Are Not Alone*. The song had been out in America since May, but what made it a hit here was an **advertisement for Levi's jeans**, made with plasticine figures. That sort of thing had worked for the company many times before. In it Shaggy, in a voice like a very contented lion, assures a lady that he is Mr. Lover-lover. It was his second No. 1, two years after *Oh Carolina*. **Mariah Carey**'s *Fantasy* also arrived, at No. 4.",
+      "wiki": "Boombastic (song)",
+      "youtube": "Shaggy Boombastic video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950917/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Fantasy (Mariah Carey song)",
+        "Shaggy (musician)"
+      ]
+    },
+    {
+      "id": "1995-09-17-fall-brawl-in-your-house-3",
+      "date": "1995-09-17",
+      "topic": "wrestling",
+      "text": "17 September saw **Hulk Hogan, Randy Savage, Lex Luger and Sting** beat the Dungeon of Doom in a *WarGames* match at WCW's *Fall Brawl* in Asheville. The Dungeon was a collection of monsters assembled to end Hogan's career, and as his reward he was given five minutes alone in the cage with their leader. A fortnight before, WCW had started *Monday Nitro*, opposite the WWF's *Raw*, and the **Monday Night War** was on. A week later at *In Your House 3*, **Diesel and Shawn Michaels** beat the British Bulldog and Yokozuna with three WWF titles at stake.",
+      "wiki": "Fall Brawl '95: War Games",
+      "youtube": "Fall Brawl 1995 WarGames",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Monday Night War"
+      ]
+    },
+    {
+      "id": "1995-09-24-apollo-13",
+      "date": "1995-09-24",
+      "topic": "film",
+      "text": "24 September saw *Apollo 13* blast off at the UK box office with **£2,358,966**, a record opening for September. It tells the true story of the Moon flight of 1970 that nearly ended in disaster when an oxygen tank blew up. **Tom Hanks** plays the captain, Jim Lovell, on whose book it was based. The director, **Ron Howard**, filmed some of it inside an aeroplane diving through the sky, so that the actors really are weightless. Everybody knows how it comes out, and it is still almost unbearable. It stayed on top for three weekends, after *Braveheart* had led for two.",
+      "wiki": "Apollo 13 (film)",
+      "youtube": "Apollo 13 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1995-09-27-bbc-dab",
+      "date": "1995-09-27",
+      "topic": "tech",
+      "text": "27 September saw the **BBC** start regular **Digital Audio Broadcasting** from the Crystal Palace transmitter in London, among the first such services in the world. There would be no more hiss, and room for a great many more stations. The one drawback was that there was hardly anything to hear it on. The earliest sets were made for cars, and came with a separate box that filled part of the **boot**. Commercial stations did not join in until November 1999, and it took cheaper kitchen radios, a few years after that, to persuade the public that any of it was necessary.",
+      "wiki": "Digital Audio Broadcasting",
+      "youtube": "BBC DAB launch 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Digital radio in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1995-09-29-playstation-europe",
+      "date": "1995-09-29",
+      "topic": "games",
+      "text": "29 September saw **Sony** release the **PlayStation** in Europe, at £299. It had begun as a joint project with **Nintendo**, which backed out, and Sony decided to go ahead by itself out of something like annoyance. Its games came on CDs, and looked and sounded like nothing at home before. Launch titles included Psygnosis's futuristic racer *Wipeout*. Sony spent £20 million on marketing in Britain that Christmas, against Sega's £4 million, and by November was outselling the Saturn by three to one. In the end more than 100 million were sold around the world.",
+      "wiki": "PlayStation (console)",
+      "youtube": "PlayStation launch Europe 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_video_games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950917/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Boombastic",
+          "by": "Shaggy"
+        },
+        {
+          "pos": 2,
+          "title": "You Are Not Alone",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 3,
+          "title": "Stayin' Alive",
+          "by": "N-Trance featuring Ricardo da Force"
+        },
+        {
+          "pos": 4,
+          "title": "Fantasy",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 5,
+          "title": "I'll Be There for You",
+          "by": "The Rembrandts"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Console Top 5 (16 September, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-09-16.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Brian Lara Cricket",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Theme Park",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "Primal Rage",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "PGA Tour Golf 3",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 September 1995)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 September 1995 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950901&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "While You Were Sleeping",
+          "by": "£1,333,729, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Die Hard with a Vengeance",
+          "by": "£1,115,040, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Waterworld",
+          "by": "£951,714, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Usual Suspects",
+          "by": "£932,918, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Casper",
+          "by": "£850,507, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Wipeout",
+    "developer": "Psygnosis",
+    "publisher": "Psygnosis",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Racing",
+    "reviewSource": "GamePro",
+    "headline": "Anti-Gravity, Pro-Techno",
+    "gameplay": "It is **2052**, and you pilot anti-gravity craft in the **F3600 league** on tracks around the world, collecting rockets, mines and shock waves to slow your rivals. The craft float, so that corners have to be taken well in advance, using the air brakes. The look came from **The Designers Republic**, and the soundtrack featured CoLD SToRAGE alongside **Leftfield**, **the Chemical Brothers** and **Orbital** on some versions. Two players needed two consoles and a cable.",
+    "reception": "Critics loved its originality and techno soundtrack. *Edge* praised how well it used the PlayStation's power but wondered about its longevity, and *GamePro* gave it a rave review, though some found the handling hard to master.",
+    "impact": "A European PlayStation launch title, it was followed by *Wipeout 2097* in 1996.",
+    "wiki": "Wipeout (video game)",
+    "youtube": "Wipeout PlayStation 1995 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Wipeout_(video_game)"
+  }
+}

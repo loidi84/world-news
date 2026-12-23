@@ -1,0 +1,193 @@
+{
+  "month": "1991-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1991-05-15-edith-cresson-french-pm",
+      "date": "1991-05-15",
+      "topic": "politics",
+      "text": "15 May saw **Édith Cresson** become prime minister of **France**, chosen by President Mitterrand. She was the first woman to do the job, and there wasn't another until 2022. She was a Socialist, and never short of an opinion. She compared the **Japanese**, whose trade she was worried about, to yellow ants trying to take over the world. She also said that homosexuality was more of an Anglo-Saxon habit than a French one, which went down badly across the Channel. She quickly became the most unpopular prime minister that France had had, and was gone in under **a year**.",
+      "wiki": "Édith Cresson",
+      "youtube": "Edith Cresson appointed French Prime Minister May 1991 news",
+      "source": "https://en.wikipedia.org/wiki/%C3%89dith_Cresson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Élisabeth Borne"
+      ]
+    },
+    {
+      "id": "1991-05-18-tottenham-win-1991-fa-cup",
+      "date": "1991-05-18",
+      "topic": "sport",
+      "text": "18 May saw Tottenham Hotspur lift the **FA Cup** for a record eighth time after overcoming Nottingham Forest 2–1 in extra time at Wembley Stadium. The dramatic final was marked by Paul Gascoigne suffering a torn cruciate ligament in an early reckless tackle, before an own goal by Forest defender Des Walker sealed a thrilling comeback for **manager Terry Venables**.",
+      "wiki": "1991 FA Cup Final",
+      "youtube": "Tottenham vs Nottingham Forest 1991 FA Cup Final highlights",
+      "source": "https://en.wikipedia.org/wiki/1991_FA_Cup_Final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1991-05-19-wcw-superbrawl-flair-fujinami",
+      "date": "1991-05-19",
+      "topic": "wrestling",
+      "text": "19 May saw WCW hold its first *SuperBrawl*, in St. Petersburg, Florida, where **Ric Flair** beat **Tatsumi Fujinami** of Japan to keep the WCW World Heavyweight Championship. It was more complicated than that. In March the two of them had met in Tokyo, and **Fujinami** had won. The Japanese therefore regarded him as the champion of the NWA, the older title, and Flair as champion only of WCW. In America they simply pretended that there was nothing to discuss, and sold it as Flair defending his belt against a challenger. He won with a roll-up, and both sides went home satisfied. Within two months he had been **sacked**, and had taken the belt with him.",
+      "wiki": "SuperBrawl I",
+      "youtube": "Ric Flair vs Tatsumi Fujinami SuperBrawl 1991 match",
+      "source": "https://en.wikipedia.org/wiki/SuperBrawl_I",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Tatsumi Fujinami"
+      ]
+    },
+    {
+      "id": "1991-05-21-rajiv-gandhi-assassinated",
+      "date": "1991-05-21",
+      "topic": "politics",
+      "text": "21 May saw **Rajiv Gandhi**, the former prime minister of India, assassinated at an election meeting near Madras. A young woman came forward from the crowd with a garland, bent down to touch his feet, and set off a bomb that was strapped under her dress. She was one of the **Tamil Tigers**, who were fighting for a state of their own in Sri Lanka, and could not forgive him for sending Indian soldiers there. At least fourteen other people died with them. One was a photographer, and the police were able to identify her from the pictures in his **camera**. His mother, **Indira**, had been murdered as prime minister in 1984, by her own bodyguards. He was 46.",
+      "wiki": "Assassination of Rajiv Gandhi",
+      "youtube": "Rajiv Gandhi assassinated May 1991 BBC news report",
+      "source": "https://en.wikipedia.org/wiki/Assassination_of_Rajiv_Gandhi",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Rajiv Gandhi",
+        "Assassination of Indira Gandhi"
+      ]
+    },
+    {
+      "id": "1991-05-29-red-star-belgrade-european-cup",
+      "date": "1991-05-29",
+      "topic": "sport",
+      "text": "29 May saw Yugoslavian champions **Red Star Belgrade** win the **European Cup** for the first time in their history, defeating Marseille 5–3 on penalties following a tense 0–0 draw in Bari, Italy. Led by Robert Prosinečki and Darko Pančev, Red Star became only the second Eastern European club ever to be crowned champions of Europe on the eve of the **Yugoslav Wars**.",
+      "wiki": "1991 European Cup Final",
+      "youtube": "Red Star Belgrade vs Marseille 1991 European Cup Final penalty shootout",
+      "source": "https://en.wikipedia.org/wiki/1991_European_Cup_Final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910519/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Shoop Shoop Song (It's in His Kiss)",
+          "by": "Cher"
+        },
+        {
+          "pos": 2,
+          "title": "Gypsy Woman (La Da Dee)",
+          "by": "Crystal Waters"
+        },
+        {
+          "pos": 3,
+          "title": "Promise Me",
+          "by": "Beverley Craven"
+        },
+        {
+          "pos": 4,
+          "title": "Last Train to Trancentral",
+          "by": "The KLF featuring the Children of the Revolution"
+        },
+        {
+          "pos": 5,
+          "title": "Tainted Love",
+          "by": "Soft Cell featuring Marc Almond"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5, Full Price (week to 18 May, Gallup via Games-X)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/games-x_1991-05-31_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Eye of the Beholder",
+          "by": "SSI"
+        },
+        {
+          "pos": 2,
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
+        },
+        {
+          "pos": 3,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 4,
+          "title": "Hero Quest",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 5,
+          "title": "The Secret of Monkey Island",
+          "by": "US Gold / Lucasfilm"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 May 1991)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 May 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910503&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sleeping with the Enemy",
+          "by": "£1,466,686, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Predator 2",
+          "by": "£1,403,505, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Doors",
+          "by": "£876,505, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Hard Way",
+          "by": "£367,731, new"
+        },
+        {
+          "pos": 5,
+          "title": "Dances with Wolves",
+          "by": "£193,820, week 13"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Turrican II: The Final Fight",
+    "developer": "Rainbow Arts / Factor 5",
+    "publisher": "Rainbow Arts",
+    "platforms": [
+      "Commodore Amiga",
+      "Commodore 64",
+      "Atari ST"
+    ],
+    "genre": "Run and Gun / Action-Platformer",
+    "director": "Manfred Trenz",
+    "headline": "Bigger Guns, Better Tunes",
+    "gameplay": "There are five worlds and eleven levels, and at the end of them a boss called **The Machine**. You can explore as you please, with three main weapons, which bounce, burn or spread out. You can also turn into an indestructible **wheel** as often as you want, where the first game had rationed it. **Chris Huelsbeck** wrote a different tune for each world, and a menu let you listen to them without all the shooting.",
+    "reception": "Factor 5 finished the Amiga version first, though the designer, Manfred Trenz, regarded the Commodore 64 one as the original. It managed around 120 colours on a screen meant for 16. Trenz found the name in a **phone book**.",
+    "impact": "The music was played by a live orchestra at a concert in 2004. Mega Drive owners got the game in disguise, as *Universal Soldier*, with **Dolph Lundgren** as one of the bosses.",
+    "wiki": "Turrican II: The Final Fight",
+    "youtube": "Turrican II Amiga 1991 intro and gameplay",
+    "source": "https://en.wikipedia.org/wiki/Turrican_II:_The_Final_Fight"
+  }
+}

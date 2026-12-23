@@ -1,0 +1,244 @@
+{
+  "month": "1999-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1999-03-02-dusty-springfield-dies",
+      "date": "1999-03-02",
+      "topic": "deaths",
+      "text": "2 March saw **Dusty Springfield** die of cancer at Henley-on-Thames, aged 59. Born Mary O'Brien in West Hampstead to Irish parents, she was one of the most successful British singers of the **1960s** on both sides of the Atlantic, at home with soul, pop and big dramatic ballads. The blonde beehive, the black eyeliner and the evening gowns made her an icon of the decade. Hundreds of fans came to her funeral, along with Elvis Costello, Lulu and the **Pet Shop Boys**, who had helped to bring her back to the charts in the 1980s.",
+      "wiki": "Dusty Springfield",
+      "youtube": "Dusty Springfield obituary 1999",
+      "source": "https://en.wikipedia.org/wiki/Dusty_Springfield",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-03-05-news-at-ten-ends",
+      "date": "1999-03-05",
+      "topic": "film",
+      "text": "5 March saw **ITV** broadcast *News at Ten* for the last time after nearly 32 years. When it began in July 1967 it was the first permanent half-hour news programme in the country, and had been given only thirteen weeks in case viewers got bored. ITV now wanted the slot for films and dramas. **Trevor McDonald** moved to a new bulletin at 6.30 pm, with a late one afterwards. The change did not suit everyone, and ITV's news lost about one viewer in seven. It would turn out to be less final than it sounded.",
+      "wiki": "ITV News at Ten",
+      "youtube": "News at Ten final edition March 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-03-07-stanley-kubrick-dies",
+      "date": "1999-03-07",
+      "topic": "deaths",
+      "text": "7 March saw **Stanley Kubrick** die of a heart attack in his sleep at his Hertfordshire manor house, aged 70. Born in New York, he was one of the most influential directors of all, famous for his attention to detail and his enormous sets. His films ranged from *2001: A Space Odyssey* to *The Shining*. Six days earlier he had shown his family and its stars, Tom Cruise and Nicole Kidman, the final cut of his last film, *Eyes Wide Shut*, which had still to reach cinemas. About 100 people attended his funeral.",
+      "wiki": "Stanley Kubrick",
+      "youtube": "Stanley Kubrick death news 1999",
+      "source": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-03-12-doctor-who-comic-relief",
+      "date": "1999-03-12",
+      "topic": "film",
+      "text": "12 March saw **Rowan Atkinson** play the Doctor in *The Curse of Fatal Death*, a four-part spoof written for **Comic Relief** on BBC One by a young sitcom writer named **Steven Moffat**. The real *Doctor Who* had been off the air, one television film aside, for almost ten years, so fans took what they could get. It was put out on video that September, with the opening titles remade to include Atkinson's face and the profits again going to charity. Moffat was eventually allowed to do it properly.",
+      "wiki": "Doctor Who and the Curse of Fatal Death",
+      "youtube": "Doctor Who Curse of Fatal Death Rowan Atkinson",
+      "source": "https://en.wikipedia.org/wiki/Doctor_Who_and_the_Curse_of_Fatal_Death",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Doctor Who",
+        "Steven Moffat"
+      ]
+    },
+    {
+      "id": "1999-03-17-rod-hull-dies",
+      "date": "1999-03-17",
+      "topic": "deaths",
+      "text": "17 March saw **Rod Hull** die at 63. He had climbed on to the roof of his bungalow to adjust the television aerial at half-time in Manchester United's match against Inter Milan, and fell. Born on the Isle of Sheppey, he found fame after moving to Australia, where he acquired **Emu**, a mute and very badly behaved bird. Few entertainers have been so thoroughly upstaged by their own arm. In 1972 Emu destroyed the **Queen Mother**'s bouquet at the Royal Variety Performance, and chat show hosts never felt entirely safe.",
+      "wiki": "Rod Hull",
+      "youtube": "Rod Hull and Emu Parkinson",
+      "source": "https://en.wikipedia.org/wiki/Rod_Hull",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-03-21-round-the-world-balloon",
+      "date": "1999-03-21",
+      "topic": "science",
+      "text": "21 March saw **Bertrand Piccard** and **Brian Jones** complete the first non-stop balloon flight **around the world**, landing in the Egyptian desert after 19 days, 21 hours and 55 minutes. They had taken off from the Swiss village of Château-d'Oex on 1 March and covered more than 40,000 km, climbing at times above the height of an airliner. *Breitling Orbiter 3*, 55 metres tall, was built in Bristol by Cameron Balloons. It was named after a watchmaker, and was the third of its kind to try.",
+      "wiki": "Breitling Orbiter 3",
+      "youtube": "Breitling Orbiter 3 round the world balloon 1999",
+      "source": "https://en.wikipedia.org/wiki/1999_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-03-21-shakespeare-in-love-oscars",
+      "date": "1999-03-21",
+      "topic": "film",
+      "text": "21 March saw *Shakespeare in Love* win **seven Oscars**, Best Picture among them, at the ceremony in Los Angeles. *Saving Private Ryan* went home with five, and had been many people's favourite; it had also earned more than five times as much at the American box office. The Italian film *Life Is Beautiful* won three, having been nominated for both Best Picture and Best Foreign Language Film. *Elizabeth*, which made two English queens in one evening, had to be content with a single award.",
+      "wiki": "71st Academy Awards",
+      "youtube": "Shakespeare in Love Best Picture Oscars 1999",
+      "source": "https://en.wikipedia.org/wiki/71st_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1999-03-21-ernie-wise-dies",
+      "date": "1999-03-21",
+      "topic": "deaths",
+      "text": "21 March saw **Ernie Wise** die at 73, nearly fifteen years after his partner **Eric Morecambe**. Born Ernest Wiseman in Leeds, the eldest of five children, he had spent more than twenty years on television as half of the best-loved double act in Britain, whose **Christmas specials** became a national institution. He was usually called the straight man, but that was never quite fair. Their writer Eddie Braben made him pompous and naive, a playwright with no idea how bad his plays were, and he was as funny as anyone.",
+      "wiki": "Ernie Wise",
+      "youtube": "Ernie Wise obituary Morecambe and Wise",
+      "source": "https://en.wikipedia.org/wiki/Ernie_Wise",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1999-03-24-nato-bombs-yugoslavia",
+      "date": "1999-03-24",
+      "topic": "politics",
+      "text": "24 March saw **NATO** begin air strikes on **Yugoslavia** over its actions in Kosovo, after its government refused to sign a peace agreement drawn up at Rambouillet. Cruise missiles were launched from ships and submarines in the Adriatic, including the Royal Navy's **HMS Splendid**. The alliance had no intention of sending in ground troops if it could be avoided, and hoped that President **Milošević** would soon give in. In the event the bombing went on until 10 June, when his army agreed to withdraw from Kosovo and a UN mission moved in.",
+      "wiki": "NATO bombing of Yugoslavia",
+      "youtube": "NATO bombing Yugoslavia March 1999 news",
+      "source": "https://en.wikipedia.org/wiki/NATO_bombing_of_Yugoslavia",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1999-03-28-wrestlemania-xv",
+      "date": "1999-03-28",
+      "topic": "wrestling",
+      "text": "28 March saw **Stone Cold Steve Austin** beat **The Rock** for the WWF Championship at *WrestleMania XV* in Philadelphia, in a match with no disqualifications. The two began by insulting each other and moved on from there. The Undertaker also met the Big Boss Man inside the Hell in a Cell cage. More than **20,000** tickets were sold, bringing in over $1.4 million. Austin was not completely satisfied: he still wanted back his personal belt with the smoking skull on it, which had gone missing the previous autumn.",
+      "wiki": "WrestleMania XV",
+      "youtube": "WrestleMania XV Austin vs The Rock",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_XV",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19990314/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "When the Going Gets Tough",
+          "by": "Boyzone"
+        },
+        {
+          "pos": 2,
+          "title": "Better Best Forgotten",
+          "by": "Steps"
+        },
+        {
+          "pos": 3,
+          "title": "...Baby One More Time",
+          "by": "Britney Spears"
+        },
+        {
+          "pos": 4,
+          "title": "We Like to Party! (The Vengabus)",
+          "by": "Vengaboys"
+        },
+        {
+          "pos": 5,
+          "title": "You Stole the Sun from My Heart",
+          "by": "Manic Street Preachers"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (20 March, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1999-03-20.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Metal Gear Solid",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 2,
+          "title": "South Park",
+          "by": "Nintendo 64 / PC"
+        },
+        {
+          "pos": 3,
+          "title": "A Bug's Life",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Premier Manager 99",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA 99",
+          "by": "PlayStation / PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 March 1999)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 March 1999: https://www.25thframe.co.uk/box-office/box-office.php?chart=19990305&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Bug's Life",
+          "by": "£1,509,076, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "The Thin Red Line",
+          "by": "£1,134,952, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "You've Got Mail",
+          "by": "£897,972, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Shakespeare in Love",
+          "by": "£820,286, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "This Year's Love",
+          "by": "£460,933, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Championship Manager 3",
+    "developer": "Sports Interactive",
+    "publisher": "Eidos Interactive",
+    "platforms": [
+      "Windows"
+    ],
+    "genre": "Football management",
+    "headline": "Spreadsheets at Three O'Clock on a Saturday",
+    "gameplay": "The first of a new generation of the series, with a rebuilt interface, a better **match engine** and proper reserve and youth squads. There are leagues from 15 countries to choose from, and more than 25,000 players and staff to buy, sell and fall out with. Up to **16 managers** could play over a network, or take turns at one machine. It was made for the PC alone, and came out on **26 March**.",
+    "reception": "*PC Zone* gave it **93%**, praising the depth of its database and its ease of use, but not its speed on older machines. Few reviewers went below 85%. The game softens the wait by letting you browse and scheme while it works out the other results.",
+    "impact": "It was No. 1 on the UK all-formats chart by 10 April and sold **170,000** copies in the UK. It confirmed the series as a national pastime, and as a reason for a good many abandoned weekends.",
+    "wiki": "Championship Manager 3",
+    "youtube": "Championship Manager 3 1999 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Championship_Manager_3"
+  }
+}

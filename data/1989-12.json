@@ -3,25 +3,13 @@
   "region": "UK",
   "news": [
     {
-      "id": "1989-12-25-romanian-revolution-execution-ceausescu",
-      "date": "1989-12-25",
-      "topic": "politics",
-      "text": "25 December saw the bloody climax of the **Romanian Revolution** as long-ruling dictator **Nicolae Ceaușescu** and his wife Elena were convicted of genocide and corruption by a secret military tribunal and immediately executed by a firing squad in Târgoviște. Days earlier, a hostile crowd had booed Ceaușescu during a televised speech in Bucharest, triggering mass street fighting that killed over 1,000 citizens, bringing a violent end to 42 years of communist rule in Romania.",
-      "wiki": "Romanian Revolution",
-      "youtube": "Romanian Revolution Nicolae Ceausescu execution news 1989",
-      "source": "https://en.wikipedia.org/wiki/Romanian_Revolution",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1989-12-20-operation-just-cause-panama",
-      "date": "1989-12-20",
-      "topic": "politics",
-      "text": "20 December saw the United States launch **Operation Just Cause**, deploying over 27,000 troops into Panama to overthrow de facto military dictator **Manuel Noriega**, who had been indicted on federal drug trafficking charges. Noriega sought asylum in the Vatican diplomatic mission in Panama City, where US military forces psychological warfare units blasted non-stop, blaring rock music—including The Clash and Guns N' Roses—until he surrendered on 3 January 1990.",
-      "wiki": "United States invasion of Panama",
-      "youtube": "US invasion of Panama Operation Just Cause December 1989",
-      "source": "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
+      "id": "1989-12-13-starrcade-1989-future-shock",
+      "date": "1989-12-13",
+      "topic": "wrestling",
+      "text": "13 December saw the NWA present **Starrcade 1989: Future Shock** at The Omni in Atlanta, Georgia, utilizing an innovative round-robin tournament structure across a single evening. **Sting** emerged triumphant in the Iron Man singles tournament, defeating Ric Flair in the final match with a small package pin, while The Steiner Brothers captured the Iron Team tournament, establishing Sting as the NWA's premiere rising star heading into the 1990s.",
+      "wiki": "Starrcade (1989)",
+      "youtube": "Sting vs Ric Flair Starrcade 1989 Iron Man tournament",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_(1989)",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -39,11 +27,23 @@
       "importance": 5
     },
     {
+      "id": "1989-12-20-operation-just-cause-panama",
+      "date": "1989-12-20",
+      "topic": "politics",
+      "text": "20 December saw the United States launch **Operation Just Cause**, deploying over 27,000 troops into Panama to overthrow de facto military dictator **Manuel Noriega**, who had been indicted on federal drug trafficking charges. Noriega sought asylum in the Vatican diplomatic mission in Panama City, where US military forces psychological warfare units blasted non-stop, blaring rock music—including The Clash and Guns N' Roses—until he surrendered on 3 January 1990.",
+      "wiki": "United States invasion of Panama",
+      "youtube": "US invasion of Panama Operation Just Cause December 1989",
+      "source": "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1989-12-23-band-aid-ii-christmas-number-one",
       "date": "1989-12-23",
       "topic": "music",
       "text": "23 December saw supergroup charity ensemble **Band Aid II** capture the prestigious UK Christmas number-one spot with a new version of ***Do They Know It's Christmas?***. Re-recorded at PWL studios by Stock Aitken Waterman at the behest of Bob Geldof, the remake featured pop heavyweights including Kylie Minogue, Jason Donovan, Bros, Bananarama, and Chris Rea, selling over half a million copies to aid ongoing famine relief in Ethiopia.",
-      "wiki": "Do They Know It's Christmas%3F#Band_Aid_II",
+      "wiki": "Band Aid (band)",
       "youtube": "Band Aid II Do They Know Its Christmas Top of the Pops 1989",
       "source": "https://www.officialcharts.com/songs/band-aid-ii-do-they-know-its-christmas/",
       "edition": "Researched",
@@ -51,23 +51,23 @@
       "importance": 4
     },
     {
-      "id": "1989-12-13-starrcade-1989-future-shock",
-      "date": "1989-12-13",
-      "topic": "wrestling",
-      "text": "13 December saw the NWA present **Starrcade 1989: Future Shock** at The Omni in Atlanta, Georgia, utilizing an innovative round-robin tournament structure across a single evening. **Sting** emerged triumphant in the Iron Man singles tournament, defeating Ric Flair in the final match with a small package pin, while The Steiner Brothers captured the Iron Team tournament, establishing Sting as the NWA's premiere rising star heading into the 1990s.",
-      "wiki": "Starrcade (1989)",
-      "youtube": "Sting vs Ric Flair Starrcade 1989 Iron Man tournament",
-      "source": "https://en.wikipedia.org/wiki/Starrcade_(1989)",
+      "id": "1989-12-25-romanian-revolution-execution-ceausescu",
+      "date": "1989-12-25",
+      "topic": "politics",
+      "text": "25 December saw the bloody climax of the **Romanian Revolution** as long-ruling dictator **Nicolae Ceaușescu** and his wife Elena were convicted of genocide and corruption by a secret military tribunal and immediately executed by a firing squad in Târgoviște. Days earlier, a hostile crowd had booed Ceaușescu during a televised speech in Bucharest, triggering mass street fighting that killed over 1,000 citizens, bringing a violent end to 42 years of communist rule in Romania.",
+      "wiki": "Romanian Revolution",
+      "youtube": "Romanian Revolution Nicolae Ceausescu execution news 1989",
+      "source": "https://en.wikipedia.org/wiki/Romanian_Revolution",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (23 December 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19891217/7501/",
       "entries": [
         {
           "pos": 1,
@@ -86,81 +86,96 @@
         },
         {
           "pos": 4,
-          "title": "Dear Jessie",
-          "by": "Madonna"
+          "title": "Get a Life",
+          "by": "Soul II Soul"
+        },
+        {
+          "pos": 5,
+          "title": "Lambada",
+          "by": "Kaoma"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to about 16 December, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (December 1989)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-02-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Chase H.Q.",
+          "by": "Ocean"
         },
         {
           "pos": 2,
-          "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "title": "Batman: The Movie",
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Ghouls 'n Ghosts",
-          "by": "US Gold"
+          "title": "Ghostbusters II",
+          "by": "Activision"
         },
         {
           "pos": 4,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Operation Thunderbolt",
+          "by": "Ocean"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (1–3 December 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (December 1989)",
+      "source": "25thframe.co.uk, weekend of 1–3 December 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19891201&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Back to the Future Part II",
-          "by": "UIP / Universal"
+          "by": "£1,529,600, week 2"
         },
         {
           "pos": 2,
-          "title": "Ghostbusters II",
-          "by": "Columbia Pictures"
+          "title": "When Harry Met Sally...",
+          "by": "£1,249,970, new"
         },
         {
           "pos": 3,
-          "title": "When Harry Met Sally...",
-          "by": "Palace Pictures"
+          "title": "Ghostbusters II",
+          "by": "£1,145,150, new"
+        },
+        {
+          "pos": 4,
+          "title": "Wilt",
+          "by": "£448,490, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Field of Dreams",
+          "by": "£351,799, week 2"
         }
       ]
     }
   ],
   "gaming": {
-    "title": "Shadow of the Beast",
-    "developer": "Reflections Interactive",
-    "publisher": "Psygnosis",
+    "title": "The Revenge of Shinobi",
+    "developer": "Sega",
+    "publisher": "Sega",
     "platforms": [
-      "Commodore Amiga",
-      "Atari ST",
-      "Sega Mega Drive"
+      "Sega Mega Drive / Genesis"
     ],
-    "genre": "Side-Scrolling Action Platformer",
-    "director": "Martin Edmondson / Paul Howarth",
-    "reviewScore": "90%",
-    "reviewQuote": "An unbelievable technical tour de force. Thirteen layers of parallax scrolling and Roger Dean artwork turn the Amiga into a 16-bit dream machine.",
-    "reviewSource": "The Games Machine (Issue 21)",
-    "headline": "Thirteen Layers of Parallax and 16-Bit Graphical Stunner",
-    "gameplay": "Developed by Newcastle-based Reflections Interactive (led by Martin Edmondson and Paul Howarth) and published by Liverpool's Psygnosis in their signature Roger Dean-illustrated packaging, *Shadow of the Beast* followed Aarbron, a human kidnapped as a child and mutated into a monstrous warrior-servant by the Beast Lord Maletoth. Escaping through eerie alien wastelands, underground caves, and mechanical castles, Aarbron fought to regain his humanity with brutal punches and ducking sweeps.",
-    "reception": "Releasing for the Commodore Amiga in late 1989, *Shadow of the Beast* blew the 16-bit gaming world away. The game utilized custom copper coprocessor coding to display up to **13 layers of multi-directional parallax scrolling** and 128 colours on screen simultaneously at a locked 50 frames per second, complemented by David Whittaker's haunting, pan-flute synthesized soundtrack.",
-    "impact": "*Shadow of the Beast* became the definitive graphical benchmark and system-seller for the Commodore Amiga across Europe, proving that 16-bit home computers could vastly surpass contemporary home consoles in sheer visual opulence. Reflections Interactive used their technical prowess to eventually create the multi-million-selling *Driver* franchise.",
-    "wiki": "Shadow of the Beast (1989 video game)",
-    "youtube": "Shadow of the Beast Amiga 1989 original gameplay",
-    "source": "https://en.wikipedia.org/wiki/Shadow_of_the_Beast_(1989_video_game)"
+    "genre": "Action Platformer",
+    "director": "Noriyoshi Ohba",
+    "headline": "A Ninja with Some Familiar Enemies",
+    "gameplay": "The criminals of Neo Zeed have killed **Joe Musashi's** master and kidnapped his bride, Naoko, so he travels the world to settle it. You run and jump sideways, throwing **shuriken**; a somersault releases eight at once. There are four kinds of ninja magic, for protection, for fire and for higher jumps, and one that blows you up at the cost of a life. A life bar replaced the arcade game's sudden death.",
+    "reception": "Sega released it in Japan on 2 December 1989 as *The Super Shinobi*, and in Europe the next October. Some of the bosses looked remarkably like Rambo, Batman, Spider-Man and **Godzilla**. The director, Noriyoshi Ohba, said his rough sketches had been used without the changes he expected, and Sega had to redraw several.",
+    "impact": "It was written specially for the Mega Drive, to show what the machine could do. **Yuzo Koshiro** wrote the music.",
+    "wiki": "The Revenge of Shinobi (1989 video game)",
+    "youtube": "The Revenge of Shinobi Mega Drive 1989 intro gameplay",
+    "source": "https://en.wikipedia.org/wiki/The_Revenge_of_Shinobi_(1989_video_game)"
   }
 }

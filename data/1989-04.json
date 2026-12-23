@@ -27,16 +27,16 @@
       "importance": 5
     },
     {
-      "id": "1989-04-21-game-boy-launch-japan",
-      "date": "1989-04-21",
-      "topic": "tech",
-      "text": "21 April saw Nintendo officially release the **Game Boy** handheld console in Japan, designed by legendary hardware engineer **Gunpei Yokoi**. Foregoing high-power battery-hungry colour screens in favour of a low-cost, durable grey-scale LCD screen powered by four AA batteries, the system launched alongside *Super Mario Land* and *Tetris*, selling out its initial 300,000 unit manufacturing run in a single day and creating the modern portable gaming industry.",
-      "wiki": "Game Boy",
-      "youtube": "Nintendo Game Boy Japan launch 1989 commercial",
-      "source": "https://en.wikipedia.org/wiki/Game_Boy",
+      "id": "1989-04-15-the-bangles-eternal-flame-number-one",
+      "date": "1989-04-15",
+      "topic": "music",
+      "text": "15 April saw American all-female pop-rock quartet **The Bangles** claim the UK number one spot with their tender acoustic ballad ***Eternal Flame***. Sung with impassioned vulnerability by frontwoman Susanna Hoffs, the single dethroned Madonna's *Like a Prayer* and remained at the top of the British charts for four weeks, becoming one of the most enduring power ballads of the late 1980s.",
+      "wiki": "Eternal Flame (song)",
+      "youtube": "The Bangles Eternal Flame Top of the Pops 1989",
+      "source": "https://www.officialcharts.com/songs/bangles-eternal-flame/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 3
     },
     {
       "id": "1989-04-18-tiananmen-protests-begin",
@@ -51,23 +51,23 @@
       "importance": 5
     },
     {
-      "id": "1989-04-15-the-bangles-eternal-flame-number-one",
-      "date": "1989-04-15",
-      "topic": "music",
-      "text": "15 April saw American all-female pop-rock quartet **The Bangles** claim the UK number one spot with their tender acoustic ballad ***Eternal Flame***. Sung with impassioned vulnerability by frontwoman Susanna Hoffs, the single dethroned Madonna's *Like a Prayer* and remained at the top of the British charts for four weeks, becoming one of the most enduring power ballads of the late 1980s.",
-      "wiki": "Eternal Flame (song)",
-      "youtube": "The Bangles Eternal Flame Top of the Pops 1989",
-      "source": "https://www.officialcharts.com/songs/bangles-eternal-flame/",
+      "id": "1989-04-21-game-boy-launch-japan",
+      "date": "1989-04-21",
+      "topic": "tech",
+      "text": "21 April saw Nintendo officially release the **Game Boy** handheld console in Japan, designed by legendary hardware engineer **Gunpei Yokoi**. Foregoing high-power battery-hungry colour screens in favour of a low-cost, durable grey-scale LCD screen powered by four AA batteries, the system launched alongside *Super Mario Land* and *Tetris*, selling out its initial 300,000 unit manufacturing run in a single day and creating the modern portable gaming industry.",
+      "wiki": "Game Boy",
+      "youtube": "Nintendo Game Boy Japan launch 1989 commercial",
+      "source": "https://en.wikipedia.org/wiki/Game_Boy",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (22 April 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890416/7501/",
       "entries": [
         {
           "pos": 1,
@@ -76,8 +76,8 @@
         },
         {
           "pos": 2,
-          "title": "Like a Prayer",
-          "by": "Madonna"
+          "title": "If You Don't Know Me by Now",
+          "by": "Simply Red"
         },
         {
           "pos": 3,
@@ -86,57 +86,77 @@
         },
         {
           "pos": 4,
-          "title": "If You Don't Know Me by Now",
-          "by": "Simply Red"
+          "title": "Americanos",
+          "by": "Holly Johnson"
+        },
+        {
+          "pos": 5,
+          "title": "I Beg Your Pardon",
+          "by": "Kon Kan"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5, Full Price (week to 15 April, Gallup via New Computer Express)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (April 1989)",
+      "source": "https://computerhits.org/archive/new%20computer%20express_1989-04-22_all%20formats%20full%20price/",
       "entries": [
         {
           "pos": 1,
           "title": "RoboCop",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 2,
           "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "Treasure Island Dizzy",
-          "by": "Codemasters"
+          "title": "Dragon Ninja",
+          "by": "Imagine / Ocean"
         },
         {
           "pos": 4,
-          "title": "MicroProse Soccer",
-          "by": "MicroProse"
+          "title": "Emlyn Hughes International Soccer",
+          "by": "Audiogenic"
+        },
+        {
+          "pos": 5,
+          "title": "War in Middle Earth",
+          "by": "Melbourne House"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 April 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (April 1989)",
+      "source": "25thframe.co.uk, weekend of 7–9 April 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890407&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Rain Man",
-          "by": "UIP / United Artists"
+          "by": "£381,618, week 6"
         },
         {
           "pos": 2,
           "title": "Working Girl",
-          "by": "20th Century Fox"
+          "by": "£378,772, week 2"
         },
         {
           "pos": 3,
           "title": "Twins",
-          "by": "UIP / Universal"
+          "by": "£327,669, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Alien Nation",
+          "by": "£320,271, new"
+        },
+        {
+          "pos": 5,
+          "title": "Tequila Sunrise",
+          "by": "£304,829, week 2"
         }
       ]
     }
@@ -149,14 +169,11 @@
       "Game Boy"
     ],
     "genre": "Platformer",
-    "director": "Hiroji Kiyotake / Gunpei Yokoi",
-    "reviewScore": "90%",
-    "reviewQuote": "Mario in the palm of your hand! A magical, surreal portable adventure that makes the Game Boy essential.",
-    "reviewSource": "Famitsu / Computer & Video Games",
-    "headline": "Sarasaland, Submarines, and Mario Goes Portable",
-    "gameplay": "Directed by Hiroji Kiyotake and produced by Game Boy creator Gunpei Yokoi, *Super Mario Land* served as the premier showcase launch title for Nintendo's new handheld. Diverging wildly from the Mushroom Kingdom, the game was set in the exotic, mythological realms of **Sarasaland** (Birabuto, Muda, Easton, and Chai). Mario dodged exploding Koopas, piloted a yellow submarine (the Marine Pop) and airplane (the Sky Pop) in scrolling shoot 'em up stages, and hurled bouncing Superballs to rescue Princess Daisy from the alien invader Tatanga.",
-    "reception": "Releasing alongside the Game Boy on 21 April 1989 in Japan, *Super Mario Land* was an instant triumph. Gamers were captivated by having full, responsive Mario platforming in the palm of their hand. Hirokazu Tanaka's infectious, jaunty chiptune score became an instant earworm, and the game drove massive hardware sales across Tokyo electronics districts.",
-    "impact": "Selling an eye-watering **18.14 million copies**, *Super Mario Land* established the Game Boy as a pop-culture juggernaut, introduced Princess Daisy to the Nintendo universe, and proved that full-fledged, top-tier platforming adventures could thrive on pocket-sized portable screens.",
+    "director": "Satoru Okada",
+    "headline": "Mario Goes Out for the Day",
+    "gameplay": "Mario visits a new country, Sarasaland, to rescue **Princess Daisy** from a spaceman called Tatanga. There are 12 levels, and things are not quite as usual: the fireballs are bouncing balls, the shells of the turtles explode, and in two levels he drives a **submarine** and an aeroplane and shoots at everything. Shigeru Miyamoto had no part in designing it, which may explain some of this.",
+    "reception": "It was launched in Japan with the **Game Boy** on 21 April 1989 and followed the machine to America that summer and to Europe in 1990. Reviewers were delighted to have Mario in their pockets, but noticed that it was short.",
+    "impact": "It sold more than **25 million** copies, more than *Super Mario Bros. 3*. Daisy has been in the series ever since.",
     "wiki": "Super Mario Land",
     "youtube": "Super Mario Land Game Boy 1989 gameplay",
     "source": "https://en.wikipedia.org/wiki/Super_Mario_Land"

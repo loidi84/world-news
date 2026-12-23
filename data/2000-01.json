@@ -1,0 +1,231 @@
+{
+  "month": "2000-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2000-01-01-millennium-bug-fizzles",
+      "date": "2000-01-01",
+      "topic": "tech",
+      "text": "1 January saw the **millennium bug** arrive and achieve very little. Many older programs stored only the last two figures of the year, to save space, and it was feared that they would mistake 2000 for 1900, with unhappy results for banks, power stations and aircraft. A great deal of time and money had gone on putting them right. Then midnight passed, and nearly everything went on **working as normal**. Whether this proved that the effort had been worth it or that there had never been much to fear is still argued over.",
+      "wiki": "Year 2000 problem",
+      "youtube": "Y2K millennium bug news January 2000",
+      "source": "https://en.wikipedia.org/wiki/2000",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-10-aol-time-warner",
+      "date": "2000-01-10",
+      "topic": "business",
+      "text": "10 January saw **America Online** announce that it was to merge with **Time Warner**, in a deal worth about $180 billion. Time Warner had far more assets and much more income, with its films, magazines and television channels, but investors were so taken with the internet that AOL counted as the buyer, and its shareholders would have 55 per cent. The timing could hardly have been worse. The bubble burst, people gave up dial-up for broadband, and it became one of the most infamous mergers in **corporate history**.",
+      "wiki": "Merger of AOL and Time Warner",
+      "youtube": "AOL Time Warner merger announced January 2000",
+      "source": "https://en.wikipedia.org/wiki/Merger_of_AOL_and_Time_Warner",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "AOL"
+      ]
+    },
+    {
+      "id": "2000-01-12-pinochet-unfit",
+      "date": "2000-01-12",
+      "topic": "politics",
+      "text": "12 January saw Home Secretary **Jack Straw** accept medical evidence that **Augusto Pinochet** was unfit to stand trial in Spain. The former Chilean dictator had been under house arrest in Surrey since 1998, when a Spanish magistrate, Baltasar Garzón, had him detained in London over the abuses committed under his rule. No former head of state had ever been arrested in that way before. Human rights groups were dismayed by the decision, and so was the government of Belgium, which complained to the International Court of Justice.",
+      "wiki": "Indictment and arrest of Augusto Pinochet",
+      "youtube": "Pinochet Jack Straw January 2000 news",
+      "source": "https://en.wikipedia.org/wiki/2000_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-14-trigger-happy-tv",
+      "date": "2000-01-14",
+      "topic": "film",
+      "text": "14 January saw *Trigger Happy TV* begin on **Channel 4**. **Dom Joly** and his cameraman, Sam Cadman, filmed deadpan pranks on the public from a distance. The passers-by were never let into the secret, and very often the joke was on Joly himself, whether he was creeping about dressed as a large animal or bellowing into an enormous **mobile phone** in a quiet place. People stopped, stared, and as a rule walked on, being British. There were three series in all, and a Christmas special brought it back in 2016.",
+      "wiki": "Trigger Happy TV",
+      "youtube": "Trigger Happy TV Dom Joly series 1",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-01-22-manics-number-one",
+      "date": "2000-01-22",
+      "topic": "music",
+      "text": "22 January saw the **Manic Street Preachers** at No. 1 with *The Masses Against the Classes*. It opens with a quotation from **Noam Chomsky** and ends with one from **Albert Camus**, a combination not much used by Westlife, whom it replaced. The sleeve showed the flag of Cuba without its star. It was not on any album, and was withdrawn from sale to shops on the very day of its release, so fans had to move fast. The Welsh group had seen in the New Year at Cardiff's Millennium Stadium, and this is often held to be the height of their career.",
+      "wiki": "The Masses Against the Classes",
+      "youtube": "Manic Street Preachers The Masses Against the Classes",
+      "source": "https://en.wikipedia.org/wiki/The_Masses_Against_the_Classes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-23-royal-rumble-2000",
+      "date": "2000-01-23",
+      "topic": "wrestling",
+      "text": "23 January saw **The Rock** win the *Royal Rumble* at Madison Square Garden in New York, throwing out **Big Show** last. Thirty men had entered at intervals, and the prize was a championship match at *WrestleMania*. It was the WWF's hundredth pay-per-view. Earlier **Triple H** kept the WWF Championship in a street fight with **Cactus Jack**, the most alarming of the characters played by Mick Foley. It was very violent, spilling out of the ring from the start, and people who saw it tend to remember it better than the Rumble.",
+      "wiki": "Royal Rumble (2000)",
+      "youtube": "Royal Rumble 2000 Triple H Cactus Jack",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(2000)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-27-dinnerladies-ends",
+      "date": "2000-01-27",
+      "topic": "film",
+      "text": "27 January saw the last *Dinnerladies* on **BBC One**. **Victoria Wood** wrote every word of the comedy, set in the canteen of a Manchester factory, and played the kindly Bren, who holds the place together. It had run to only sixteen episodes over two series, and 13 million people watched the ending. Bren's dreadful mother, played by **Julie Walters**, had left her some money, and she and Tony, the manager, made plans to move to Scotland. It won the British Comedy Award for best television comedy later that year.",
+      "wiki": "Dinnerladies (TV series)",
+      "youtube": "Dinnerladies final episode Victoria Wood",
+      "source": "https://en.wikipedia.org/wiki/2000_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2000-01-28-nigel-jones-attack",
+      "date": "2000-01-28",
+      "topic": "politics",
+      "text": "28 January saw Liberal Democrat MP **Nigel Jones** attacked with a sword at his constituency office in **Cheltenham**. He was badly hurt. His assistant, the county councillor **Andrew Pennington**, was killed trying to protect him, and was later awarded the **George Medal**. MPs had always taken pride in meeting anybody who cared to turn up, and it made many of them think again about their safety. Jones held the seat until 2005, and then went to the Lords.",
+      "wiki": "Nigel Jones, Baron Jones of Cheltenham",
+      "youtube": "Andrew Pennington Cheltenham George Medal",
+      "source": "https://en.wikipedia.org/wiki/Nigel_Jones,_Baron_Jones_of_Cheltenham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2000-01-31-harold-shipman-convicted",
+      "date": "2000-01-31",
+      "topic": "politics",
+      "text": "31 January saw GP **Harold Shipman** convicted of murdering **15 patients** and jailed for life, with a recommendation that he should never be released. The jury had been out for six days. He had come under suspicion after the death of Kathleen Grundy, a former mayoress of Hyde, whose will he had forged. A public inquiry led by Dame Janet Smith later identified **218 victims** and put the likely total at about 250, which makes him one of the worst serial killers ever known. He died in prison in 2004.",
+      "wiki": "Harold Shipman",
+      "youtube": "Harold Shipman guilty verdict January 2000 news",
+      "source": "https://en.wikipedia.org/wiki/Harold_Shipman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20000116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Masses Against the Classes",
+          "by": "Manic Street Preachers"
+        },
+        {
+          "pos": 2,
+          "title": "U Know What's Up",
+          "by": "Donell Jones"
+        },
+        {
+          "pos": 3,
+          "title": "Re-Rewind (The Crowd Say Bo Selecta)",
+          "by": "Artful Dodger ft. Craig David"
+        },
+        {
+          "pos": 4,
+          "title": "I Have a Dream / Seasons in the Sun",
+          "by": "Westlife"
+        },
+        {
+          "pos": 5,
+          "title": "More Than I Needed to Know",
+          "by": "Scooch"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (17 January, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2000-01-17.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 2000",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Tomorrow Never Dies",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 3,
+          "title": "Tomb Raider: The Last Revelation",
+          "by": "PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Championship Manager 99/00",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Medal of Honor",
+          "by": "PlayStation"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 January 2000)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 January 2000: https://www.25thframe.co.uk/box-office/box-office.php?chart=20000107&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sleepy Hollow",
+          "by": "£2,848,933, new"
+        },
+        {
+          "pos": 2,
+          "title": "The World Is Not Enough",
+          "by": "£981,999, week 7"
+        },
+        {
+          "pos": 3,
+          "title": "Inspector Gadget",
+          "by": "£626,564, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Sixth Sense",
+          "by": "£556,488, week 10"
+        },
+        {
+          "pos": 5,
+          "title": "Blue Streak",
+          "by": "£526,125, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gran Turismo 2",
+    "developer": "Polyphony Digital",
+    "publisher": "Sony Computer Entertainment",
+    "platforms": [
+      "PlayStation"
+    ],
+    "genre": "Racing simulation",
+    "headline": "Six Hundred and Fifty Cars and Nowhere to Park",
+    "gameplay": "Nearly **650 cars** and **27 tracks**, now including rally stages. You start with something modest and win your way up to something unwise. The handling is much as it was in the first game, though the brakes are less likely to lock up and send you sideways. The great change is the sheer amount of it, with far more races, which can be entered one at a time. It came out in Europe on **28 January**.",
+    "reception": "Critics admired it, but felt that it had been rushed. *NextGen* said that this had botched \"a near perfect sequel\", and in the same breath called it the best racer ever made. *GamePro* noted that both the game and the PlayStation were showing their age.",
+    "impact": "It sold **130,000** copies in its first UK weekend, beating *Ocarina of Time* to become Britain's fastest-selling game at that point, and stayed a bestseller for two months. The next one was made for the PlayStation 2.",
+    "wiki": "Gran Turismo 2",
+    "youtube": "Gran Turismo 2 2000 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Gran_Turismo_2"
+  }
+}

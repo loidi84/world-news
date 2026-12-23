@@ -15,6 +15,21 @@
       "importance": 4
     },
     {
+      "id": "1990-01-11-lithuania-independence-rally",
+      "date": "1990-01-11",
+      "topic": "politics",
+      "text": "11 January saw a crowd of about **250,000** fill the main square of Vilnius to demand independence for **Lithuania**. Mikhail Gorbachev had come in person to talk them out of it, and it did not work. The Soviet Union had taken over the three Baltic countries around 1940, as part of a bargain with Hitler. The previous August two million people had joined hands in a **human chain** from Vilnius to Tallinn, and singing the old national songs in public had been part of the campaign from the start. Exactly two months later, on 11 March, Lithuania declared itself free, the first of the Soviet republics to do it.",
+      "wiki": "Singing Revolution",
+      "youtube": "Gorbachev in Lithuania January 1990 news",
+      "source": "https://en.wikipedia.org/wiki/Singing_Revolution",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dissolution of the Soviet Union"
+      ]
+    },
+    {
       "id": "1990-01-21-royal-rumble-1990-hogan-warrior",
       "date": "1990-01-21",
       "topic": "wrestling",
@@ -39,40 +54,33 @@
       "importance": 4
     },
     {
-      "id": "1990-01-27-sinead-oconnor-nothing-compares-2-u",
+      "id": "1990-01-27-kylie-tears-on-my-pillow",
       "date": "1990-01-27",
       "topic": "music",
-      "text": "27 January saw Irish singer-songwriter **Sinéad O'Connor** ascend to number one on the UK Singles Chart with her heartbreaking interpretation of Prince's ***Nothing Compares 2 U***. Accompanied by John Maybury's iconic, tear-stained close-up music video filmed in Paris, the raw ballad dominated the UK summit for four consecutive weeks, transforming O'Connor into an international superstar.",
-      "wiki": "Nothing Compares 2 U",
-      "youtube": "Sinead OConnor Nothing Compares 2 U official video 1990",
-      "source": "https://www.officialcharts.com/songs/sinead-oconnor-nothing-compares-2-u/",
+      "text": "27 January saw **Kylie Minogue** at No. 1 with *Tears on My Pillow*. The original was a hit in 1958 for **Little Anthony and the Imperials**, whose first record it was, and who sold more than a million of it. Kylie's came from the film ***The Delinquents***, in which she played a runaway teenager in 1950s Australia. It was her first big part in the cinema, and meant to show that she was no longer Charlene from *Neighbours*. It was her fourth UK No. 1, but lasted only a single week. **Sinéad O'Connor** then took over with something a great deal sadder, and made it look like a lifetime ago.",
+      "wiki": "Tears on My Pillow",
+      "youtube": "Kylie Minogue Tears on My Pillow",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900121/7501/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
-    },
-    {
-      "id": "1990-01-11-lithuania-independence-rally",
-      "date": "1990-01-11",
-      "topic": "politics",
-      "text": "11 January saw over **250,000 citizens** rally in the central square of Vilnius, Lithuania, demanding full national independence from the Soviet Union. Confronted in person by visiting Soviet leader Mikhail Gorbachev, who desperately pleaded for political unity, the crowd waved pre-Soviet national flags and chanted for sovereign freedom, setting in motion the formal secession that shattered the USSR.",
-      "wiki": "Singing Revolution",
-      "youtube": "Gorbachev in Lithuania January 1990 news",
-      "source": "https://en.wikipedia.org/wiki/Singing_Revolution",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 4
+      "importance": 2,
+      "also": [
+        "Kylie Minogue",
+        "The Delinquents (1989 film)",
+        "Nothing Compares 2 U"
+      ]
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (27 January 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900121/7501/",
       "entries": [
         {
           "pos": 1,
-          "title": "Nothing Compares 2 U",
-          "by": "Sinéad O'Connor"
+          "title": "Tears on My Pillow",
+          "by": "Kylie Minogue"
         },
         {
           "pos": 2,
@@ -81,82 +89,99 @@
         },
         {
           "pos": 3,
-          "title": "Tears on My Pillow",
-          "by": "Kylie Minogue"
+          "title": "Nothing Compares 2 U",
+          "by": "Sinéad O'Connor"
         },
         {
           "pos": 4,
-          "title": "Going Doally",
-          "by": "Reeves and Mortimer"
+          "title": "Touch Me",
+          "by": "49ers"
+        },
+        {
+          "pos": 5,
+          "title": "Got to Have Your Love",
+          "by": "Mantronix featuring Wondress"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to about 13 January, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (January 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1990-03-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "Batman: The Movie",
-          "by": "Ocean Software"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 2,
           "title": "Chase H.Q.",
-          "by": "Ocean Software"
+          "by": "Ocean"
         },
         {
           "pos": 3,
-          "title": "The Untouchables",
-          "by": "Ocean Software"
+          "title": "Fantasy World Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Turbo Out Run",
+          "by": "US Gold"
+        },
+        {
+          "pos": 5,
+          "title": "Buggy Boy",
+          "by": "Encore"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (5–7 January 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (January 1990)",
+      "source": "25thframe.co.uk, weekend of 5–7 January 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900105&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Parenthood",
-          "by": "UIP / Universal"
+          "title": "When Harry Met Sally...",
+          "by": "£940,111, week 6"
         },
         {
           "pos": 2,
-          "title": "When Harry Met Sally...",
-          "by": "Palace Pictures"
+          "title": "Back to the Future Part II",
+          "by": "£870,957, week 7"
         },
         {
           "pos": 3,
-          "title": "Back to the Future Part II",
-          "by": "UIP / Universal"
+          "title": "The Delinquents",
+          "by": "£411,055, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Mystic Pizza",
+          "by": "£226,976, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Dream Team",
+          "by": "£107,806, week 4"
         }
       ]
     }
   ],
   "gaming": {
     "title": "Golden Axe (Mega Drive)",
-    "developer": "Sega",
+    "developer": "Team Shinobi (Sega)",
     "publisher": "Sega",
     "platforms": [
       "Sega Mega Drive / Genesis"
     ],
     "genre": "Hack and Slash / Beat 'em Up",
     "director": "Makoto Uchida",
-    "reviewScore": "91%",
-    "reviewQuote": "An unbelievable home arcade conversion. The Mega Drive has brought real coin-op fantasy into our living rooms.",
-    "reviewSource": "Mean Machines (Issue 1)",
-    "headline": "Barbaric Blades, Magic Potions, and 16-Bit Living Room Glory",
-    "gameplay": "Adapted directly from Sega's arcade hit by a dedicated internal console team, *Golden Axe* on the Mega Drive proved that Sega's 16-bit hardware could deliver uncompromising arcade experiences at home. Choosing between Ax Battler, Tyris Flare, and Gilius Thunderhead, players battled Death Adder's brutal army across the Turtle Village and the Eagle Island. Crucially, the home console version expanded upon the arcade coin-op by adding an **exclusive Duel Mode** and an entire extra final castle stage confronting Death Adder himself.",
-    "reception": "Hitting UK and European import shops in January 1990, *Golden Axe* was praised as a technological triumph. Critics marvelled that the Mega Drive's 68000 processor faithfully reproduced the massive character sprites, ground-shaking magic animations, and digitized death groans with almost zero slowdown. *Computer & Video Games* awarded it 91%, cementing it as an essential early purchase.",
-    "impact": "*Golden Axe* was a cornerstone software pillar in establishing the Sega Mega Drive / Genesis as a hip, mature alternative to the 8-bit Nintendo Entertainment System, demonstrating the immense gulf in power between 8-bit and 16-bit gaming eras.",
+    "headline": "The Arcade Comes Home, and Brings a Dwarf",
+    "gameplay": "The console version follows the arcade game closely. A dwarf, a barbarian and an Amazon cross the land of Yuria to deal with **Death Adder**, collecting magic potions and riding other people's animals. Ax casts earth spells and Tyris fire. Sega added an extra level, a new ending and a final opponent, Death Adder's mentor **Death Bringer**, as well as a duel mode, for people who would rather settle things with a friend.",
+    "reception": "It reached Japan just before Christmas 1989 and America in January 1990. Britain had to wait until **November**, when home computers got it too. *Computer and Video Games* gave the Mega Drive version 95%, and praised it for being so close to the original.",
+    "impact": "It was the best-selling **Mega Drive** game of 1990 in Sweden, according to the firm that distributed it there. *Golden Axe II* came out in 1991.",
     "wiki": "Golden Axe (video game)",
     "youtube": "Golden Axe Sega Genesis Mega Drive 1990 gameplay",
     "source": "https://en.wikipedia.org/wiki/Golden_Axe_(video_game)"

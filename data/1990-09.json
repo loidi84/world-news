@@ -6,13 +6,16 @@
       "id": "1990-09-10-fresh-prince-of-bel-air-premiere",
       "date": "1990-09-10",
       "topic": "film",
-      "text": "10 September saw NBC broadcast the series premiere of the groundbreaking sitcom ***The Fresh Prince of Bel-Air***. Starring 21-year-old Philadelphia hip-hop star **Will Smith** as a street-smart teenager sent to live with his wealthy relatives in California, the show became an immediate transatlantic hit, celebrated for addressing race, class, and family dynamics with infectious humour and **iconic 1990s fashion**.",
+      "text": "10 September saw the American network NBC show the first episode of *The Fresh Prince of Bel-Air*. **Will Smith**, a rapper of 21 who had never acted before, played a boy called Will Smith, from a rough part of **West Philadelphia**, who gets into one little fight and is sent to live with his rich uncle and aunt in Los Angeles. The song at the beginning explains all this, and most people of a certain age can recite it. A lot of the comedy came from his cousin **Carlton**, who liked Tom Jones, and danced accordingly. It ran for **148 episodes** over six years.",
       "wiki": "The Fresh Prince of Bel-Air",
       "youtube": "The Fresh Prince of Bel-Air original 1990 theme song and intro",
       "source": "https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Will Smith"
+      ]
     },
     {
       "id": "1990-09-12-two-plus-four-agreement-signed",
@@ -30,31 +33,37 @@
       "id": "1990-09-15-the-joker-number-one-levis",
       "date": "1990-09-15",
       "topic": "music",
-      "text": "15 September saw American rock group The Steve Miller Band soar to number one on the UK Singles Chart with ***The Joker***, sixteen years after its original 1973 release. Powered by Hugh Johnson's wildly stylish **Levi's 501 jeans television commercial** featuring motorcycle-riding star Peter Carey, the resurrected track spent two weeks atop the **British charts**.",
-      "wiki": "The Joker (song)",
+      "text": "15 September saw **the Steve Miller Band** reach No. 1 with *The Joker*, nearly 17 years after it came out in 1973. It had been used in an advertisement for **Levi's jeans**. There was a row about it. **Deee-Lite**'s *Groove Is in the Heart* had sold practically the same number, and under the rules of the time the one whose sales had risen more was put first. That was *The Joker*, and it stayed for a second week, so Deee-Lite never got there. As for **\"the pompatus of love\"**, it is not a real word. Miller had misheard a made-up one on an old record.",
+      "wiki": "The Joker (Steve Miller Band song)",
       "youtube": "Levis 501 The Joker commercial 1990 Steve Miller Band",
       "source": "https://en.wikipedia.org/wiki/The_Joker_(song)",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Groove Is in the Heart"
+      ]
     },
     {
-      "id": "1990-09-19-goodfellas-cinema-release",
-      "date": "1990-09-19",
+      "id": "1990-09-18-goodfellas-cinema-release",
+      "date": "1990-09-18",
       "topic": "film",
-      "text": "19 September saw Martin Scorsese's biographical crime drama ***Goodfellas*** open in North American cinemas before its international rollout. Starring Ray Liotta, Robert De Niro, and **Joe Pesci**, the visceral adaptation of Nicholas Pileggi's *Wiseguy* was hailed as an instant cinematic masterpiece for its kinetic camera movements, freeze frames, and unvarnished portrait of **American mafia life**.",
+      "text": "18 September saw *Goodfellas* open in the United States, shortly after **Martin Scorsese** had won the prize for best director at the Venice festival. It's the true story of **Henry Hill**, who joined the Mafia as a boy because it looked like fun, and for a long time it was. **Robert De Niro** and Ray Liotta are in it, but **Joe Pesci** steals it as Tommy, who can go from telling a joke to killing somebody in about a second. The scene in which he asks \"funny how?\" came from something that had really happened to him. It was nominated for six Oscars, and Pesci won the only one. It lost best picture to *Dances with Wolves*.",
       "wiki": "Goodfellas",
       "youtube": "Goodfellas original theatrical trailer 1990 Martin Scorsese",
       "source": "https://en.wikipedia.org/wiki/Goodfellas",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Dances With Wolves"
+      ]
     },
     {
       "id": "1990-09-29-washington-national-cathedral-complete",
       "date": "1990-09-29",
       "topic": "science",
-      "text": "29 September saw the final decorative finial placed on the **Washington National Cathedral**, marking the formal completion of the world's sixth-largest cathedral after **83 years of construction**. Initiated in 1907 with a foundation stone laid by President Theodore Roosevelt, the Neo-Gothic landmark was officially dedicated in the presence of President **George H.W. Bush**.",
+      "text": "29 September saw the last stone put in place on **Washington National Cathedral**, exactly 83 years after the first. President **Theodore Roosevelt** was there in 1907, and President George H. W. Bush was there for this. It is built in the English Gothic style of the 14th century, and is the sixth-largest cathedral in the world. The masons enjoyed themselves. In the 1980s children were invited to suggest carvings for one of the towers, and one of the winners was the head of **Darth Vader**, who is up there now, among the gargoyles. A stained-glass window contains a piece of rock from the **Moon**.",
       "wiki": "Washington National Cathedral",
       "youtube": "Washington National Cathedral completion September 1990 dedication",
       "source": "https://en.wikipedia.org/wiki/Washington_National_Cathedral",
@@ -65,78 +74,98 @@
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (22 September 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19900916/7501/",
       "entries": [
         {
           "pos": 1,
           "title": "The Joker",
-          "by": "The Steve Miller Band"
+          "by": "Steve Miller Band"
         },
         {
           "pos": 2,
-          "title": "Groove Is in the Heart",
+          "title": "Groove Is in the Heart / What Is Love?",
           "by": "Deee-Lite"
         },
         {
           "pos": 3,
-          "title": "Four Bacharach & David Songs (EP)",
-          "by": "Deacon Blue"
+          "title": "Holy Smoke",
+          "by": "Iron Maiden"
         },
         {
           "pos": 4,
-          "title": "I've Been Thinking About You",
-          "by": "Londonbeat"
+          "title": "Show Me Heaven",
+          "by": "Maria McKee"
+        },
+        {
+          "pos": 5,
+          "title": "Four Bacharach and David Songs (EP)",
+          "by": "Deacon Blue"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 1 September, Gallup via Oracle teletext)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (September 1990)",
+      "source": "https://computerhits.org/archive/oracle_all_19900917/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop 2",
-          "by": "Ocean Software"
+          "title": "Quattro Adventure",
+          "by": "Codemasters"
         },
         {
           "pos": 2,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "title": "Rastan",
+          "by": "The Hit Squad"
         },
         {
           "pos": 3,
-          "title": "Kick Off 2",
-          "by": "Anco Software"
+          "title": "Shadow Warriors",
+          "by": "Ocean"
         },
         {
           "pos": 4,
-          "title": "Shadow of the Beast II",
-          "by": "Psygnosis"
+          "title": "Paperboy",
+          "by": "Encore"
+        },
+        {
+          "pos": 5,
+          "title": "Quattro Sports",
+          "by": "Codemasters"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 September 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (September 1990)",
+      "source": "25thframe.co.uk, weekend of 7–9 September 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19900907&full=true",
       "entries": [
         {
           "pos": 1,
           "title": "Memphis Belle",
-          "by": "Warner Bros."
+          "by": "£1,174,250, new"
         },
         {
           "pos": 2,
           "title": "Die Hard 2",
-          "by": "20th Century Fox"
+          "by": "£435,337, week 4"
         },
         {
           "pos": 3,
-          "title": "Another 48 Hrs.",
-          "by": "UIP / Paramount"
+          "title": "Stella",
+          "by": "£362,144, new"
+        },
+        {
+          "pos": 4,
+          "title": "Days of Thunder",
+          "by": "£355,624, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "White Hunter Black Heart",
+          "by": "£298,909, week 2"
         }
       ]
     }
@@ -151,13 +180,10 @@
     ],
     "genre": "Space Combat Simulation",
     "director": "Chris Roberts",
-    "reviewScore": "96%",
-    "reviewQuote": "Wing Commander is a monumental leap forward in PC entertainment. The graphics are simply stunning and the cinematic atmosphere makes you feel like you are genuinely living inside a sci-fi blockbuster.",
-    "reviewSource": "Computer Gaming World",
-    "headline": "Dogfights in the Kilrathi Void, 256 VGA Colours, and Cinematic PC Greatness",
-    "gameplay": "Released on 26 September 1990 for MS-DOS computers, *Wing Commander* revolutionised space combat gaming. Designed and directed by **Chris Roberts**, the game cast players as a rookie starfighter pilot aboard the carrier *TCS Tiger's Claw*, battling the predatory feline Kilrathi empire. Roberts pioneered dynamic bitmap sprite scaling to simulate full 3D space dogfights, paired with interactive shipboard cockpit views, wingman tactical radio commands, and a **branching mission tree** where failure in battle redirected the campaign without ending the game.",
-    "reception": "Demanding state-of-the-art 386 processors, 256-colour VGA displays, and Sound Blaster audio cards, *Wing Commander* astonished contemporary critics. Publications hailed its living, breathing shipboard environment—where pilots gossiped in the officer's bar and attended military funeral ceremonies for fallen wingmen—as the pinnacle of computer gaming immersion.",
-    "impact": "The game sparked a legendary multi-million-selling franchise, accelerated PC hardware upgrades across the world, and established Origin Systems' famous studio motto: 'We Create Worlds'.",
+    "headline": "World War II in Space",
+    "gameplay": "It is 2654, and the Terran Confederation is at war with the **Kilrathi**, a race of large and bad-tempered cats. You fly fighters from a carrier, the *Tiger's Claw*, usually with a wingman who takes your orders, if not always very well. Do well and you get medals, promotion and better ships. Fail, and the story carries on, down a **different path**, with harder missions. If you are killed you get to watch your own funeral.",
+    "reception": "**Chris Roberts** described it as World War II in space. Origin released it for the PC on 26 September 1990, and *Computer Gaming World* made it its game of the year.",
+    "impact": "It had sold 290,000 copies by February 1995. Two sets of extra missions followed within six months, and later a whole series. The manual was written as the ship's own magazine, *Claw Marks*.",
     "wiki": "Wing Commander (video game)",
     "youtube": "Wing Commander 1990 PC DOS intro and gameplay",
     "source": "https://en.wikipedia.org/wiki/Wing_Commander_(video_game)"

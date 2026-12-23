@@ -9,10 +9,22 @@
       "text": "3 February saw professional wrestling history pivot dramatically on NBC's *The Main Event II* when **The Mega Powers exploded**. During a tag bout against The Twin Towers, Miss Elizabeth was knocked unconscious at ringside; when Hulk Hogan carried her to the backstage medical room, an enraged Randy Savage felt abandoned, slapped Hogan across the face, and attacked him with the WWF Championship belt, setting up the most lucrative feud in wrestling history.",
       "wiki": "The Main Event II",
       "youtube": "The Mega Powers Explode NBC The Main Event 1989",
-      "source": "https://en.wikipedia.org/wiki/The_Main_Event_(WWF_TV_series)#The_Main_Event_II",
+      "source": "https://en.wikipedia.org/wiki/The_Main_Event_II",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1989-02-04-marc-almond-gene-pitney-number-one",
+      "date": "1989-02-04",
+      "topic": "music",
+      "text": "4 February saw former Soft Cell frontman **Marc Almond** and American 1960s pop crooner **Gene Pitney** top the UK Singles Chart with their dramatic re-recording of ***Something's Gotten Hold of My Heart***. The unlikely duet became a runaway smash, topping the charts across Europe for four consecutive weeks and delivering Pitney his first-ever UK number-one single nearly three decades after his initial chart debut.",
+      "wiki": "Something's Gotten Hold of My Heart",
+      "youtube": "Marc Almond Gene Pitney Somethings Gotten Hold of My Heart TOTP 1989",
+      "source": "https://www.officialcharts.com/songs/marc-almond-feat-gene-pitney-somethings-gotten-hold-of-my-heart/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
     },
     {
       "id": "1989-02-14-salman-rushdie-fatwa",
@@ -22,18 +34,6 @@
       "wiki": "The Satanic Verses controversy",
       "youtube": "Salman Rushdie fatwa BBC news 1989",
       "source": "https://en.wikipedia.org/wiki/The_Satanic_Verses_controversy",
-      "edition": "Researched",
-      "confidence": "high",
-      "importance": 5
-    },
-    {
-      "id": "1989-02-15-soviet-afghan-withdrawal-complete",
-      "date": "1989-02-15",
-      "topic": "politics",
-      "text": "15 February saw the final column of Soviet troops, led by Lieutenant General Boris Gromov, cross the **Friendship Bridge** over the Amu Darya river into Uzbekistan, marking the official conclusion of the nine-year **Soviet–Afghan War**. The brutal conflict had cost over 14,000 Soviet lives and over one million Afghan lives, leaving the Soviet military deeply demoralized and contributing significantly to the economic and political collapse of the USSR.",
-      "wiki": "Soviet withdrawal from Afghanistan",
-      "youtube": "Soviet troops leave Afghanistan Friendship Bridge 1989",
-      "source": "https://en.wikipedia.org/wiki/Soviet_withdrawal_from_Afghanistan",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -51,92 +51,112 @@
       "importance": 4
     },
     {
-      "id": "1989-02-04-marc-almond-gene-pitney-number-one",
-      "date": "1989-02-04",
-      "topic": "music",
-      "text": "4 February saw former Soft Cell frontman **Marc Almond** and American 1960s pop crooner **Gene Pitney** top the UK Singles Chart with their dramatic re-recording of ***Something's Gotten Hold of My Heart***. The unlikely duet became a runaway smash, topping the charts across Europe for four consecutive weeks and delivering Pitney his first-ever UK number-one single nearly three decades after his initial chart debut.",
-      "wiki": "Something's Gotten Hold of My Heart",
-      "youtube": "Marc Almond Gene Pitney Somethings Gotten Hold of My Heart TOTP 1989",
-      "source": "https://www.officialcharts.com/songs/marc-almond-feat-gene-pitney-somethings-gotten-hold-of-my-heart/",
+      "id": "1989-02-15-soviet-afghan-withdrawal-complete",
+      "date": "1989-02-15",
+      "topic": "politics",
+      "text": "15 February saw the final column of Soviet troops, led by Lieutenant General Boris Gromov, cross the **Friendship Bridge** over the Amu Darya river into Uzbekistan, marking the official conclusion of the nine-year **Soviet–Afghan War**. The brutal conflict had cost over 14,000 Soviet lives and over one million Afghan lives, leaving the Soviet military deeply demoralized and contributing significantly to the economic and political collapse of the USSR.",
+      "wiki": "Soviet withdrawal from Afghanistan",
+      "youtube": "Soviet troops leave Afghanistan Friendship Bridge 1989",
+      "source": "https://en.wikipedia.org/wiki/Soviet_withdrawal_from_Afghanistan",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 5
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (11 February 1989)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19890205/7501/",
       "entries": [
         {
           "pos": 1,
           "title": "Something's Gotten Hold of My Heart",
-          "by": "Marc Almond & Gene Pitney"
+          "by": "Marc Almond featuring Gene Pitney"
         },
         {
           "pos": 2,
-          "title": "Belfast Child",
-          "by": "Simple Minds"
+          "title": "The Living Years",
+          "by": "Mike and the Mechanics"
         },
         {
           "pos": 3,
+          "title": "You Got It",
+          "by": "Roy Orbison"
+        },
+        {
+          "pos": 4,
           "title": "Love Train",
           "by": "Holly Johnson"
         },
         {
-          "pos": 4,
-          "title": "You Got It",
-          "by": "Roy Orbison"
+          "pos": 5,
+          "title": "Cuddly Toy",
+          "by": "Roachford"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (week to 18 February, Gallup via Computer Trade Weekly)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (February 1989)",
+      "source": "https://computerhits.org/archive/computer%20trade%20weekly_1989-03-06_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop",
-          "by": "Ocean Software"
+          "title": "Ghostbusters",
+          "by": "Ricochet"
         },
         {
           "pos": 2,
-          "title": "Operation Wolf",
-          "by": "Ocean Software"
+          "title": "Werewolves of London",
+          "by": "Mastertronic"
         },
         {
           "pos": 3,
-          "title": "After Burner",
-          "by": "Activision"
+          "title": "Treasure Island Dizzy",
+          "by": "Codemasters"
         },
         {
           "pos": 4,
-          "title": "R-Type",
-          "by": "Electric Dreams"
+          "title": "RoboCop",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Knightmare",
+          "by": "Ricochet"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (3–5 February 1989)",
       "kind": "film",
-      "source": "Screen International / BFI (February 1989)",
+      "source": "25thframe.co.uk, weekend of 3–5 February 1989 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19890203&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "The Naked Gun: From the Files of Police Squad!",
-          "by": "UIP / Paramount"
+          "title": "Die Hard",
+          "by": "£523,488, new"
         },
         {
           "pos": 2,
-          "title": "Die Hard",
-          "by": "20th Century Fox"
+          "title": "Cocktail",
+          "by": "£314,073, week 3"
         },
         {
           "pos": 3,
-          "title": "Dangerous Liaisons",
-          "by": "Warner Bros."
+          "title": "Red Heat",
+          "by": "£218,535, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Gorillas in the Mist",
+          "by": "£215,160, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Phantasm II",
+          "by": "£121,106, week 2"
         }
       ]
     }
@@ -152,13 +172,10 @@
     ],
     "genre": "Hack and Slash / Action Platformer",
     "director": "Kouichi Yotsui",
-    "reviewScore": "93%",
-    "reviewQuote": "Unbelievable acrobatic velocity, giant mechanical gorillas, and slicing through Soviet airships with a laser cypher.",
-    "reviewSource": "Computer & Video Games (Issue 89)",
-    "headline": "Acrobatic Ninja Sabotage in Neo-Soviet Moscow",
-    "gameplay": "Directed by Kouichi Yotsui on Capcom's mighty CP System arcade hardware, *Strider* dropped high-tech assassin **Strider Hiryu** into dystopian 2048 Kazakhstan to assassinate the Grandmaster Meio. Wielding his glowing plasma cypher sword **Falchion**, Hiryu defied gravity: vaulting over sheer cliffs with a climbing sickle, sliding beneath armed sentries, running up inverted ceiling ramps, and summoning robotic panther and hawk droids to dismantle mechanized Soviet warmachines.",
-    "reception": "Hitting arcades in February 1989, *Strider* dazzled players with its blistering scale and cinematic set-pieces, including an ascent up the sprawling flying fortress *Balrog* and an absurd battle against the giant robotic ouroboros *Ouroboros*. Critics lauded its peerless animation and dramatic synthesized score, hailing it as one of the most thrilling coin-op platformers ever built.",
-    "impact": "*Strider* became a signature Capcom masterpiece, establishing a benchmark for athletic traversal in action platformers that inspired games from *Ninja Gaiden* to *Shinobi*. Its 1990 conversion for the fledgling Sega Mega Drive was widely hailed as the definitive early showcase of 16-bit home console power.",
+    "headline": "A Ninja in the Soviet Union",
+    "gameplay": "It is 2048, and the world is ruled by the tyrannical Grandmaster Meio. **Strider Hiryu**, the youngest top-ranked agent in a league of high-tech ninjas, is sent alone to kill him. He carries a plasma sword called a **Cypher**, and can cartwheel, climb walls and hang from ceilings. The journey starts in the Kazakh Soviet Socialist Republic and goes by way of Siberia, a flying battleship and the Amazon to the Grandmaster's lair, the Third Moon.",
+    "reception": "It was shown at a London trade fair in January 1989, and was the **best-selling arcade game** in Britain from February to April. Critics praised its graphics, varied music and voices.",
+    "impact": "Capcom had created the character with a manga publisher, and he appeared in a comic first. Sega's Mega Drive version, in 1990, was a bestseller.",
     "wiki": "Strider (arcade game)",
     "youtube": "Strider arcade 1989 original gameplay",
     "source": "https://en.wikipedia.org/wiki/Strider_(arcade_game)"

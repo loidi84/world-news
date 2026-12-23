@@ -1,0 +1,205 @@
+{
+  "month": "1995-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1995-01-01-fred-west-found-dead",
+      "date": "1995-01-01",
+      "topic": "deaths",
+      "text": "1 January saw **Fred West**, the 53-year-old Gloucester builder charged with twelve murders, found hanged in his cell at Winson Green Prison in Birmingham. He had made a rope out of a blanket and some laundry tags. A strict watch had been kept on him in case he tried it, but it had been relaxed. For the families of the girls and young women whom he had killed, it meant that he would never have to answer for it in a court. It left his wife **Rosemary** to stand trial by herself. In November she was found guilty of ten murders, and jailed for life.",
+      "wiki": "Fred West",
+      "youtube": "Fred West found dead 1995 news",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-01-10-andy-cole-record-fee",
+      "date": "1995-01-10",
+      "topic": "sport",
+      "text": "10 January saw **Manchester United** break the British transfer record, signing striker **Andy Cole** from Newcastle United for **£7 million**, made up of £6 million in cash and the winger Keith Gillespie. Nobody had seen it coming. He had scored 41 goals the season before, and Newcastle's supporters were so upset that the manager, **Kevin Keegan**, came out at St James' Park to explain himself to them in person. Cole went on to win nearly everything there was to win. It would not stay a record for long, as two more were set before the summer was out.",
+      "wiki": "Andy Cole",
+      "youtube": "Andy Cole signs for Manchester United 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Kevin Keegan"
+      ]
+    },
+    {
+      "id": "1995-01-15-cotton-eye-joe-number-one",
+      "date": "1995-01-15",
+      "topic": "music",
+      "text": "15 January saw Swedish hoedown-techno outfit **Rednex** at No. 1 with *Cotton Eye Joe*, a three-week run. The song is far older than they were, since it is known to have been sung in the American South before the **Civil War**, and nobody is sure who Joe was or what was wrong with his eyes. They added a drum machine, a fiddle and a banjo, and dressed up in rags with blacked-out teeth. It was not for everyone, but it was hard to sit still to. Just behind sat **Celine Dion**'s *Think Twice*, which had been climbing since October and was about to take over.",
+      "wiki": "Cotton-Eyed Joe",
+      "youtube": "Rednex Cotton Eye Joe video",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950115/7501/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Cotton Eye Joe (Rednex song)"
+      ]
+    },
+    {
+      "id": "1995-01-15-stargate-interview-vampire",
+      "date": "1995-01-15",
+      "topic": "film",
+      "text": "15 January saw *Stargate* reach the top of the UK box office in its second week, taking **£2,143,495**, with Kurt Russell stepping through an ancient Egyptian ring to another planet. A week later it was knocked off by *Interview with the Vampire*, which opened with **£2,346,451**. **Anne Rice** had complained loudly when Tom Cruise was chosen to play her vampire Lestat, then saw the film and took it all back. **Brad Pitt** is the one who feels guilty about it all, and Kirsten Dunst, aged 12, stole the show. It held on for three weekends, ending the year as the sixth-biggest film in Britain.",
+      "wiki": "Interview with the Vampire (film)",
+      "youtube": "Interview with the Vampire 1994 trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Stargate (film)"
+      ]
+    },
+    {
+      "id": "1995-01-22-royal-rumble-1995",
+      "date": "1995-01-22",
+      "topic": "wrestling",
+      "text": "22 January saw **Shawn Michaels** win the *Royal Rumble* in Tampa, Florida, last eliminating **The British Bulldog** in the 30-man match. The two of them had been the first to enter, and no man had ever won from there. The Bulldog threw him over the top rope and started to celebrate, not noticing that only one of Michaels's feet had touched the floor. The rules say both. He climbed back in and pushed the winner out from behind. The prize was a WWF Championship match at *WrestleMania XI*, and for the evening the company of **Pamela Anderson**.",
+      "wiki": "Royal Rumble (1995)",
+      "youtube": "Royal Rumble 1995 Shawn Michaels British Bulldog",
+      "source": "https://en.wikipedia.org/wiki/1995_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1995-01-25-cantona-assaults-fan",
+      "date": "1995-01-25",
+      "topic": "sport",
+      "text": "25 January saw **Eric Cantona** launch himself feet first over the advertising boards at a spectator, after being sent off for Manchester United against **Crystal Palace** for kicking a defender. He followed the kick with several punches. The man, Matthew Simmons, had run down eleven rows of steps to give him his opinion. It was on the front of every newspaper for days. Two days later United fined him **£20,000** and dropped him from the first team for the rest of the season, with a police investigation still pending. Without him, they lost the league title by one point.",
+      "wiki": "Eric Cantona",
+      "youtube": "Eric Cantona Crystal Palace 1995",
+      "source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19950115/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Cotton-Eyed Joe",
+          "by": "Rednex"
+        },
+        {
+          "pos": 2,
+          "title": "Think Twice",
+          "by": "Celine Dion"
+        },
+        {
+          "pos": 3,
+          "title": "Set You Free",
+          "by": "N-Trance"
+        },
+        {
+          "pos": 4,
+          "title": "Here Comes the Hotstepper",
+          "by": "Ini Kamoze"
+        },
+        {
+          "pos": 5,
+          "title": "Love Me for a Reason",
+          "by": "Boyzone"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Console Top 5 (14 January, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1995-01-14.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA Soccer 95",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "Donkey Kong Country",
+          "by": "Super Nintendo"
+        },
+        {
+          "pos": 3,
+          "title": "Micro Machines 2",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 4,
+          "title": "The Lion King",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 5,
+          "title": "Jimmy White's Whirlwind Snooker",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 January 1995)",
+      "kind": "film",
+      "source": "No. 1 and its gross: trade press of the time, via https://en.wikipedia.org/wiki/List_of_1995_box_office_number-one_films_in_the_United_Kingdom ; positions 2 to 5: order from 25thframe.co.uk, grosses left out because they conflict; Shallow Grave removed (it opened ninth): https://www.25thframe.co.uk/box-office/box-office.php?chart=19950106&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Timecop",
+          "by": "£1,026,140, new"
+        },
+        {
+          "pos": 2,
+          "title": "Stargate",
+          "by": "new"
+        },
+        {
+          "pos": 3,
+          "title": "The Specialist",
+          "by": "week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Wes Craven's New Nightmare",
+          "by": "new"
+        },
+        {
+          "pos": 5,
+          "title": "D2: The Mighty Ducks",
+          "by": "week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Puzzle Bobble (Bust-a-Move)",
+    "developer": "Taito",
+    "publisher": "Taito",
+    "platforms": [
+      "Arcade",
+      "Neo Geo",
+      "SNES"
+    ],
+    "genre": "Puzzle",
+    "reviewQuote": "addictive as hell",
+    "reviewSource": "Next Generation",
+    "headline": "Bubble Trouble",
+    "gameplay": "A spin-off of *Bubble Bobble*, it hands you a **pointer** at the foot of the screen to fire coloured bubbles up into a pre-arranged pattern. Three or more of the same colour burst, and anything hanging from them falls down as well. Bank shots off the side walls, and clear the arena before anything crosses the bottom line. Dither too long and it fires for you. Against a friend, the bubbles that you drop turn up on their side.",
+    "reception": "Japan's *Game Machine* listed the Neo Geo version as the second most popular arcade game of February 1995, and it became Japan's second highest-grossing arcade board of the year behind *Virtua Fighter 2*. *Electronic Gaming Monthly* found the SNES version incredibly addictive, though *GamePro* thought it lacked longevity.",
+    "impact": "Its cute look and simple rules spawned a long run of sequels and home ports.",
+    "wiki": "Puzzle Bobble",
+    "youtube": "Puzzle Bobble arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Puzzle_Bobble"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "month": "1991-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1991-01-05-iron-maiden-number-one",
+      "date": "1991-01-05",
+      "topic": "music",
+      "text": "5 January saw heavy metal pioneers Iron Maiden achieve their first and only number-one single on the UK Singles Chart with ***Bring Your Daughter... to the Slaughter***. Written by frontman Bruce Dickinson for the soundtrack to *A Nightmare on Elm Street 5*, the raw hard rock track spent a historic week atop the summit despite virtually zero daytime **BBC radio airplay**.",
+      "wiki": "Bring Your Daughter... to the Slaughter",
+      "youtube": "Iron Maiden Bring Your Daughter to the Slaughter official video",
+      "source": "https://www.officialcharts.com/songs/iron-maiden-bring-your-daughter-to-the-slaughter/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1991-01-13-vilnius-tv-tower-crackdown",
+      "date": "1991-01-13",
+      "topic": "politics",
+      "text": "13 January saw Soviet military forces and KGB Alpha Group commandos storm the state television broadcasting tower in **Vilnius, Lithuania**, in an attempt to crush the Baltic nation's restoration of independence. Known as the **January Events**, peaceful Lithuanian civilians formed human shields around the transmitter, tragically resulting in **14 deaths** and over 700 injuries while galvanising international support for Baltic sovereignty.",
+      "wiki": "January Events",
+      "youtube": "Vilnius Lithuania TV tower Soviet crackdown January 1991 news",
+      "source": "https://en.wikipedia.org/wiki/January_Events",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-01-17-operation-desert-storm-begins",
+      "date": "1991-01-17",
+      "topic": "politics",
+      "text": "17 January saw coalition forces led by the United States and the United Kingdom initiate **Operation Desert Storm** with a devastating midnight aerial bombardment of military targets across Iraq and occupied Kuwait. Following the expiration of UN Resolution 678's withdrawal deadline, thousands of sorties featuring F-117 Nighthawk stealth fighters and **Tomahawk cruise missiles** were broadcast live across **global news networks**.",
+      "wiki": "Gulf War",
+      "youtube": "Operation Desert Storm air campaign Baghdad January 17 1991 CNN",
+      "source": "https://en.wikipedia.org/wiki/Gulf_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1991-01-19-royal-rumble-1991-slaughter",
+      "date": "1991-01-19",
+      "topic": "wrestling",
+      "text": "19 January saw the WWF hold its fourth *Royal Rumble*, in Miami, two days after the bombing of **Iraq** had begun. **Sgt. Slaughter**, once an all-American marine, had gone over to Saddam Hussein's side, and he beat **the Ultimate Warrior** to win the WWF Championship. He had help from **Randy Savage**, who was cross at being refused a match of his own, and who broke a sceptre over the Warrior's head. Many people thought it in very bad taste, with real troops in the Gulf. **Hulk Hogan** won the 30-man Rumble for the second year in a row, and lost no time in challenging Slaughter on behalf of his country.",
+      "wiki": "Royal Rumble (1991)",
+      "youtube": "Sgt Slaughter vs Ultimate Warrior Royal Rumble 1991 full match",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(1991)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Gulf War",
+        "Sgt. Slaughter"
+      ]
+    },
+    {
+      "id": "1991-01-26-siad-barre-overthrown-somalia",
+      "date": "1991-01-26",
+      "topic": "politics",
+      "text": "26 January saw **Siad Barre**, the dictator of **Somalia**, flee from his capital, Mogadishu, as rebels closed in on his palace. He had seized power as a general in 1969, and been a friend of the Soviet Union first and of America afterwards. Towards the end he controlled so little of the country that he was called the mayor of Mogadishu. The rebels had come from different **clans**, and with him gone they turned on each other. There was civil war, then a terrible famine, and American and United Nations troops had to leave without putting an end to either. Barre died in exile in **Nigeria** in 1995. For more than 20 years there was no proper government.",
+      "wiki": "Siad Barre",
+      "youtube": "Somalia civil war Siad Barre ousted January 1991 news",
+      "source": "https://en.wikipedia.org/wiki/Siad_Barre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Somali Civil War"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19910106/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bring Your Daughter... to the Slaughter",
+          "by": "Iron Maiden"
+        },
+        {
+          "pos": 2,
+          "title": "Sadeness Part 1",
+          "by": "Enigma"
+        },
+        {
+          "pos": 3,
+          "title": "The Grease Megamix",
+          "by": "John Travolta and Olivia Newton-John"
+        },
+        {
+          "pos": 4,
+          "title": "Crazy",
+          "by": "Seal"
+        },
+        {
+          "pos": 5,
+          "title": "Ice Ice Baby",
+          "by": "Vanilla Ice"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5, Full Price (week to 12 January, Gallup via South Wales Echo)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/south%20wales%20echo_1991-01-26_all%20formats%20full%20price/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
+        },
+        {
+          "pos": 2,
+          "title": "Dizzy Collection",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 3,
+          "title": "Golden Axe",
+          "by": "Virgin Games"
+        },
+        {
+          "pos": 4,
+          "title": "Hollywood Collection",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "RoboCop 2",
+          "by": "Ocean"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 January 1991)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 January 1991 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19910104&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Arachnophobia",
+          "by": "£1,305,699, new"
+        },
+        {
+          "pos": 2,
+          "title": "Home Alone",
+          "by": "£1,239,898, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Almost an Angel",
+          "by": "£109,753, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Ghost",
+          "by": "£71,128, week 14"
+        },
+        {
+          "pos": 5,
+          "title": "Teenage Mutant Ninja Turtles",
+          "by": "£50,500, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Speedball 2: Brutal Deluxe",
+    "developer": "The Bitmap Brothers",
+    "publisher": "Image Works",
+    "platforms": [
+      "Commodore Amiga",
+      "Atari ST",
+      "Sega Mega Drive"
+    ],
+    "genre": "Sports / Cyberpunk Action",
+    "director": "Eric Matthews",
+    "headline": "Ice Cream! Ice Cream!",
+    "gameplay": "The year is 2105, and you are in charge of a new team called **Brutal Deluxe**. There are nine players a side, up from five in the first game, on a court with targets on the walls and floor that earn extra points. Injuring an opponent is worth as much as a **goal**, and he is replaced by one of three substitutes. Matches last three minutes. You can play a cup, a league or a friend.",
+    "reception": "The **Bitmap Brothers** released it for the Amiga and Atari ST in 1990. It won the Golden Joystick for best soundtrack in 1991. The voices, including that of the man in the crowd selling **ice cream**, were by Michael Burdett, who was credited as Jams O'Donnell.",
+    "impact": "It has sold more than two million copies, and has been remade several times, though not always well. It was voted the **third** best game of all time in *Amiga Power*.",
+    "wiki": "Speedball 2: Brutal Deluxe",
+    "youtube": "Speedball 2 Brutal Deluxe Amiga gameplay 1991",
+    "source": "https://en.wikipedia.org/wiki/Speedball_2:_Brutal_Deluxe"
+  }
+}

@@ -18,13 +18,17 @@
       "id": "1990-12-07-home-alone-uk-release",
       "date": "1990-12-07",
       "topic": "film",
-      "text": "7 December saw director Chris Columbus and writer John Hughes' festive comedy ***Home Alone*** open across British cinemas. Starring eight-year-old **Macaulay Culkin** as Kevin McCallister, an accidental castaway defending his Chicago suburban home from bumbling burglars with elaborate booby traps, the film became an unprecedented global box office phenomenon and an enduring **Christmas holiday classic**.",
+      "text": "7 December saw *Home Alone* open in British cinemas. A family from Chicago goes to **Paris** for Christmas, in such a rush that they leave one of the children behind. **Macaulay Culkin**, who was ten and playing eight, eats ice cream, jumps on the beds, and then has to defend the house against two burglars, with paint tins, a blowtorch, a hot iron and somebody's **pet spider**. One of them is Joe Pesci, who had been terrifying people in *Goodfellas* a few weeks before. Another studio had dropped it for being too expensive. It took $476 million, more than any other film that year except *Ghost*.",
       "wiki": "Home Alone",
       "youtube": "Home Alone original 1990 cinema trailer Macaulay Culkin",
       "source": "https://en.wikipedia.org/wiki/Home_Alone",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Goodfellas",
+        "1990 in film"
+      ]
     },
     {
       "id": "1990-12-09-lech-walesa-elected-president",
@@ -42,7 +46,7 @@
       "id": "1990-12-16-starrcade-1990-black-scorpion",
       "date": "1990-12-16",
       "topic": "wrestling",
-      "text": "16 December saw the NWA stage ***Starrcade 1990: Collision Course*** at the Kiel Auditorium in St. Louis, Missouri. In a climactic steel cage confrontation, NWA World Heavyweight Champion **Sting** defended his belt against his mysterious, cloaked tormentor **The Black Scorpion**. After trapping him with a diving flying bodypress, Sting unmasked the villain to reveal his eternal nemesis, **Ric Flair**.",
+      "text": "16 December saw *Starrcade* at the Kiel Auditorium in St. Louis, where **Sting** finally faced the **Black Scorpion** inside a steel cage. For months this masked figure had been following him about, claiming to know him from long ago, and performing conjuring tricks on the audience. Nobody in charge seemed to have decided who he was. On the night there were four of them, all dressed the same, one of whom arrived in a sort of **spaceship**. Sting beat the right one, tore off one mask and found another underneath, and under that was **Ric Flair**, whom he had already been fighting all year. He was still the world champion.",
       "wiki": "Starrcade (1990)",
       "youtube": "Sting unmasks the Black Scorpion Starrcade 1990 steel cage match",
       "source": "https://en.wikipedia.org/wiki/Starrcade_(1990)",
@@ -55,9 +59,9 @@
       "date": "1990-12-20",
       "topic": "tech",
       "text": "20 December saw British computer scientist **Tim Berners-Lee** put the world's first website and hypertext server into live operation on a NeXT workstation at CERN in Switzerland. Located at the URL `info.cern.ch`, the historic site described the fundamentals of the **World Wide Web**, explaining how users could access hypertext documents, search for information, and set up their own **web servers**.",
-      "wiki": "World Wide Web",
+      "wiki": "History of the World Wide Web",
       "youtube": "Tim Berners-Lee invents World Wide Web 1990 archive CERN",
-      "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
+      "source": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -66,20 +70,23 @@
       "id": "1990-12-23-cliff-richard-saviours-day-christmas-number-one",
       "date": "1990-12-23",
       "topic": "music",
-      "text": "23 December saw veteran pop icon **Cliff Richard** clinch the prestigious UK Christmas number-one spot with his festive gospel ballad ***Saviour's Day***. Overcoming fierce competition from Vanilla Ice's hip-hop anthem *Ice Ice Baby*, Richard secured his third solo Christmas chart-topper and the fourteenth UK number-one single of his storied **four-decade recording career**.",
-      "wiki": "Saviour's Day",
+      "text": "23 December saw **Cliff Richard** take the Christmas No. 1 with *Saviour's Day*, his **13th UK chart-topper**, more than 30 years after the first. The songwriter, Chris Eaton, had turned up at Cliff's Christmas party the year before with a tape of it, and played it to him outside, in the Rolls-Royce. The video was made at **Durdle Door** in Dorset, where Cliff stands on top of the cliff, which was no doubt pointed out at the time, in a long coat, swaying. It was his second Christmas No. 1 in three years, after *Mistletoe and Wine*. It took over from **Vanilla Ice**'s *Ice Ice Baby*, which could hardly have been more different.",
+      "wiki": "Saviour's Day (song)",
       "youtube": "Cliff Richard Saviours Day official Christmas video 1990",
       "source": "https://en.wikipedia.org/wiki/Saviour%27s_Day",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Cliff Richard"
+      ]
     }
   ],
   "charts": [
     {
-      "section": "UK Singles Chart",
+      "section": "Music",
       "kind": "music",
-      "source": "Official Charts Company (29 December 1990)",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19901223/7501/",
       "entries": [
         {
           "pos": 1,
@@ -93,62 +100,82 @@
         },
         {
           "pos": 3,
-          "title": "All Together Now",
-          "by": "The Farm"
+          "title": "You've Lost That Lovin' Feelin'",
+          "by": "The Righteous Brothers"
         },
         {
           "pos": 4,
-          "title": "Unchained Melody",
-          "by": "The Righteous Brothers"
+          "title": "Sadeness Part 1",
+          "by": "Enigma"
+        },
+        {
+          "pos": 5,
+          "title": "The Grease Megamix",
+          "by": "John Travolta and Olivia Newton-John"
         }
       ]
     },
     {
-      "section": "Gallup UK Top Computer Games",
+      "section": "UK Computer Games Top 5 (month to about mid-December, Gallup via Computer & Video Games)",
       "kind": "games",
-      "source": "Computer & Video Games / Gallup (December 1990)",
+      "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1991-01-16_all%20formats/",
       "entries": [
         {
           "pos": 1,
-          "title": "RoboCop 2",
-          "by": "Ocean Software"
+          "title": "Teenage Mutant Hero Turtles",
+          "by": "Image Works"
         },
         {
           "pos": 2,
-          "title": "Teenage Mutant Hero Turtles",
-          "by": "Mirrorsoft"
+          "title": "Paperboy",
+          "by": "Encore"
         },
         {
           "pos": 3,
-          "title": "Lotus Esprit Turbo Challenge",
-          "by": "Gremlin Graphics"
+          "title": "Out Run",
+          "by": "Kixx"
         },
         {
           "pos": 4,
-          "title": "Manchester United",
-          "by": "Krisalis Software"
+          "title": "Guardian Angel",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 5,
+          "title": "Quattro Adventure",
+          "by": "Codemasters"
         }
       ]
     },
     {
-      "section": "UK Cinema Box Office Top 3",
+      "section": "UK Cinema Box Office Top 5 (7–9 December 1990)",
       "kind": "film",
-      "source": "Screen International / BFI (December 1990)",
+      "source": "25thframe.co.uk, weekend of 7–9 December 1990 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19901207&full=true",
       "entries": [
         {
           "pos": 1,
-          "title": "Home Alone",
-          "by": "20th Century Fox"
+          "title": "Teenage Mutant Ninja Turtles",
+          "by": "£1,131,231, week 3"
         },
         {
           "pos": 2,
           "title": "Ghost",
-          "by": "UIP / Paramount"
+          "by": "£417,886, week 10"
         },
         {
           "pos": 3,
-          "title": "Teenage Mutant Ninja Turtles",
-          "by": "Virgin / 20th Century Fox"
+          "title": "The Sheltering Sky",
+          "by": "£170,870, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Staying Together",
+          "by": "£163,051, new"
+        },
+        {
+          "pos": 5,
+          "title": "Repossessed",
+          "by": "£122,978, week 2"
         }
       ]
     }
@@ -162,13 +189,10 @@
     ],
     "genre": "Platformer",
     "director": "Tom Hall",
-    "reviewScore": "90%",
-    "reviewQuote": "Smooth scrolling on an IBM PC that rivals the Nintendo Entertainment System! Commander Keen is a landmark achievement for shareware computer gaming.",
-    "reviewSource": "PC Gamer / Apogee Newsletter",
-    "headline": "Pogo Sticks, Vorticons, and Carmack's Engine that Birthed id Software",
-    "gameplay": "Released on 14 December 1990 for MS-DOS as shareware by Apogee Software, *Commander Keen in Invasion of the Vorticons* was developed by Ideas from the Deep—a team comprising **John Carmack**, **John Romero**, Tom Hall, and Adrian Carmack. Players guided eight-year-old boy genius Billy Blaze (Commander Keen) across Mars to recover stolen ship parts using a trusty raygun and high-bouncing **pogo stick**, evading alien Vorticons and hazard spikes. Carmack achieved what the industry believed impossible on PC hardware: silky-smooth 16-colour EGA **adaptive tile refresh** scrolling matching the responsiveness of console platformers.",
-    "reception": "Distributing Episode 1 *Marooned on Mars* as free shareware while selling Episodes 2 and 3 by mail order, *Commander Keen* became an unprecedented commercial sensation. Apogee generated tens of thousands of dollars in monthly orders, proving the viability of PC shareware and astonishing computer players accustomed to sluggish, jerky PC action titles.",
-    "impact": "The enormous success of *Commander Keen* provided the founding capital and technical confidence for the team to formally establish **id Software** in February 1991, laying the groundwork for *Wolfenstein 3D*, *Doom*, and the 3D first-person shooter revolution.",
+    "headline": "A Genius in a Football Helmet",
+    "gameplay": "Billy Blaze, who is eight and a genius, builds a spaceship, borrows his brother's football helmet and flies to **Mars** while his parents are out. The Vorticons steal four parts of the ship, and he has to get them back. He runs, jumps, shoots and, once he has found it, bounces about on a **pogo stick**. It scrolled smoothly, as console games did. That was a real novelty on a PC, and it was worked out by John Carmack.",
+    "reception": "The first episode was put on bulletin boards on 14 December 1990, free to copy. The other two cost **$30** by post. Apogee, which had been taking about $7,000 a month, made $30,000 from it in two weeks.",
+    "impact": "Carmack's team had first made a demo of *Super Mario Bros. 3* for the PC, and Nintendo turned it down. They went on to found **id Software**.",
     "wiki": "Commander Keen in Invasion of the Vorticons",
     "youtube": "Commander Keen Invasion of the Vorticons 1990 DOS gameplay",
     "source": "https://en.wikipedia.org/wiki/Commander_Keen_in_Invasion_of_the_Vorticons"

@@ -1,0 +1,221 @@
+{
+  "month": "1994-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1994-09-02-roy-castle-dies",
+      "date": "1994-09-02",
+      "topic": "deaths",
+      "text": "2 September saw entertainer **Roy Castle** die from lung cancer, two days after his 62nd birthday. He was best known to British viewers as the long-running presenter of the BBC's *Record Breakers*, for which he set several himself, but he could also dance, sing, act and play nearly any instrument that he was handed. He had never smoked, and blamed the smoky clubs in which he had spent years playing the **trumpet**. In his last months he toured the country by train to raise money for a research centre in Liverpool, and the **lung cancer charity** still bears his name.",
+      "wiki": "Roy Castle",
+      "youtube": "Roy Castle Record Breakers",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-09-02-whitby-goth-weekend",
+      "date": "1994-09-02",
+      "topic": "music",
+      "text": "2 September saw the first **Whitby Goth Weekend** in North Yorkshire, featuring **Inkubus Sukkubus**, 13 Candles, Nightmoves and All Living Fear. It was organised by Jo Hampshire, who had been writing to other goths by post and thought that they might like to meet. The town was the obvious choice, since it is where **Count Dracula** comes ashore in Bram Stoker's novel. That connection meant that the people of Whitby were already used to visitors in black, and made them welcome. It became a regular event, held twice a year.",
+      "wiki": "Whitby Goth Weekend",
+      "youtube": "Whitby Goth Weekend history",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Dracula"
+      ]
+    },
+    {
+      "id": "1994-09-17-whigfield-saturday-night",
+      "date": "1994-09-17",
+      "topic": "music",
+      "text": "17 September saw **Whigfield** at No. 1 with *Saturday Night*, having finally ended Wet Wet Wet's 15-week run. No one had ever before gone straight in at the top with a first single. Whigfield was an Italian project, fronted by **Sannie Carlson** from Denmark, and the record had been out in Italy since 1992. British holidaymakers had heard it in Spain that summer, and came home with a **dance** that went with it, which involved a good deal of arm rolling. It sold **220,000** copies in its second week and held the top spot for four weeks.",
+      "wiki": "Saturday Night (Whigfield song)",
+      "youtube": "Whigfield Saturday Night video",
+      "source": "https://en.wikipedia.org/wiki/1994_in_British_music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1994-09-18-fall-brawl-austin-duggan",
+      "date": "1994-09-18",
+      "topic": "wrestling",
+      "text": "18 September saw **Ricky Steamboat**, too badly injured to wrestle, forfeit the WCW United States title to **Steve Austin** at *Fall Brawl* in Roanoke. Austin did not have long to enjoy it. **Hacksaw Jim Duggan**, a large man who carries a plank, came out to take Steamboat's place, and beat him in 35 seconds. Steamboat, one of the best there has ever been, was sacked soon afterwards and retired. Austin would be sacked the next year, and do rather better. The main event was a *WarGames* match won by the Rhodes family and the Nasty Boys.",
+      "wiki": "Fall Brawl (1994)",
+      "youtube": "Fall Brawl 1994 Steve Austin Jim Duggan",
+      "source": "https://en.wikipedia.org/wiki/1994_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Stone Cold Steve Austin",
+        "Ricky Steamboat"
+      ]
+    },
+    {
+      "id": "1994-09-22-clear-and-present-danger",
+      "date": "1994-09-22",
+      "topic": "film",
+      "text": "22 September saw *Clear and Present Danger* end *The Mask*'s run at the top of the UK box office with **£1,908,206**. **Harrison Ford** plays Jack Ryan, the CIA man from the novels of Tom Clancy, for the second and last time. He finds that people in the White House are running a secret war against drug dealers in Colombia, and have not mentioned it to him. Most of it was filmed in Mexico, as Colombia itself was thought too dangerous. One critic complained that it was all plot and no characters. It made $216 million worldwide.",
+      "wiki": "Clear and Present Danger (film)",
+      "youtube": "Clear and Present Danger trailer",
+      "source": "https://en.wikipedia.org/wiki/List_of_1994_box_office_number-one_films_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1994-09-30-aldwych-station-closes",
+      "date": "1994-09-30",
+      "topic": "tech",
+      "text": "30 September saw **Aldwych**, North Weald and Ongar stations on the London Underground close permanently after their last trains ran. Aldwych opened in 1907, at the end of a short branch from Holborn that was left over from a change of plan, and had never been busy. By the end it was open only in the rush hour, and the lifts, which dated from the beginning, would have cost more to replace than it could ever earn. In the war it had sheltered people from the bombs, and treasures from the **British Museum**. It has been used in a great many **films** since.",
+      "wiki": "Aldwych tube station",
+      "youtube": "Aldwych station closure 1994",
+      "source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19940918/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Saturday Night",
+          "by": "Whigfield"
+        },
+        {
+          "pos": 2,
+          "title": "The Rhythm of the Night",
+          "by": "Corona"
+        },
+        {
+          "pos": 3,
+          "title": "Endless Love",
+          "by": "Luther Vandross & Mariah Carey"
+        },
+        {
+          "pos": 4,
+          "title": "Love Is All Around",
+          "by": "Wet Wet Wet"
+        },
+        {
+          "pos": 5,
+          "title": "Always",
+          "by": "Bon Jovi"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Console Top 5 (10 September, ELSPA / Gallup via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1994-09-10.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Super Street Fighter II",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 2,
+          "title": "The Jungle Book",
+          "by": "Mega Drive"
+        },
+        {
+          "pos": 3,
+          "title": "Tetris 2",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 4,
+          "title": "Wario Land",
+          "by": "Game Boy"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA International Soccer",
+          "by": "Mega Drive"
+        }
+      ]
+    },
+    {
+      "section": "UK Arcade No. 1s (September, Edge / CVG)",
+      "kind": "games",
+      "source": "https://en.wikipedia.org/wiki/1994_in_video_games",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Dedicated cabinet"
+        },
+        {
+          "pos": 1,
+          "title": "Daytona USA",
+          "by": "Circuit board (PCB)"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 September 1994)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 September 1994 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19940902&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Mask",
+          "by": "£2,236,809, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "The Flintstones",
+          "by": "£1,096,580, week 7"
+        },
+        {
+          "pos": 3,
+          "title": "True Lies",
+          "by": "£1,002,005, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Wolf",
+          "by": "£946,248, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "When a Man Loves a Woman",
+          "by": "£817,125, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mortal Kombat II",
+    "developer": "Midway / Probe / Sculptured Software",
+    "publisher": "Acclaim",
+    "platforms": [
+      "SNES",
+      "Mega Drive",
+      "Master System",
+      "Game Gear",
+      "Game Boy"
+    ],
+    "genre": "Fighting",
+    "reviewSource": "AMOA",
+    "headline": "Babality",
+    "gameplay": "The sequel takes the tournament to the realm of **Outworld** and adds Kitana, Mileena, Kung Lao, hidden fighter Noob Saibot and the villain **Shao Kahn**, who enjoys insulting you during the fight. Alongside several Fatalities per character came new finishers, including the **Babality**, which turns the loser into an infant, and the Friendship, which is a joke at the expense of those who complained about the first game. The backgrounds have traps of their own.",
+    "reception": "It was a cultural phenomenon and America's highest-grossing arcade game of 1994, according to the AMOA. The arcade version sold 27,000 units at a time when 5,000 was considered strong.",
+    "impact": "Acclaim's home ports, by Probe and Sculptured Software, topped the UK HMV chart in September 1994.",
+    "wiki": "Mortal Kombat II",
+    "youtube": "Mortal Kombat II SNES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Mortal_Kombat_II"
+  }
+}
