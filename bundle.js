@@ -495,7 +495,7 @@ window.ALL_DATA['1987-08'] = {
       "id": "1987-08-30-street-fighter-arcade",
       "date": "1987-08-30",
       "topic": "games",
-      "text": "30 August saw Japanese coin-op developer Capcom introduce arcade players to *Street Fighter*, quietly establishing the foundations of competitive video gaming. Directed by Takashi Nishiyama, the arcade title introduced wandering martial artists **Ryu** and **Ken**, pioneering directional button combos to unleash special attacks like the fiery Hadoken and rising Shoryuken. A deluxe cabinet had pressure-sensitive pads that players had to thump, which proved hard on both hands and machines, so a six-button version followed. The game set out the basic rules for the genre that its 1991 sequel would conquer.",
+      "text": "30 August saw Japanese coin-op developer Capcom introduce arcade players to *Street Fighter*, quietly establishing the foundations of competitive video gaming. Directed by Takashi Nishiyama, the arcade title introduced wandering martial artists **Ryu** and **Ken**, pioneering directional button combos to unleash special attacks like the fiery Hadoken and rising Shoryuken. A deluxe cabinet had pressure-sensitive pads that players had to thump; one reviewer complained that it made his hands hurt. There was a six-button version too. The game set out the basic rules for the genre that its 1991 sequel would conquer.",
       "wiki": "Street Fighter (video game)",
       "youtube": "Street Fighter original arcade gameplay Capcom 1987",
       "source": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
@@ -667,7 +667,7 @@ window.ALL_DATA['1987-09'] = {
       "id": "1987-09-16-montreal-protocol-signed",
       "date": "1987-09-16",
       "topic": "science",
-      "text": "16 September saw countries begin signing the landmark **Montreal Protocol** in Canada, committing themselves to phase out production of chlorofluorocarbons (CFCs) that were depleting the Earth's **ozone layer**. Motivated by scientific alarm over an expanding atmospheric hole above Antarctica, the treaty proved to be an unprecedented diplomatic triumph of international environmental cooperation. It came into force in 1989 and was later ratified by every member of the United Nations, something almost no other treaty has managed. The ozone layer has been slowly recovering since.",
+      "text": "16 September saw countries begin signing the landmark **Montreal Protocol** in Canada, committing themselves to phase out production of chlorofluorocarbons (CFCs) that were depleting the Earth's **ozone layer**. Motivated by scientific alarm over an expanding atmospheric hole above Antarctica, the treaty proved to be an unprecedented diplomatic triumph of international environmental cooperation. It came into force in 1989 and was later ratified by every member of the United Nations, something almost no other treaty has managed. The hole over Antarctica is now slowly recovering.",
       "wiki": "Montreal Protocol",
       "youtube": "Montreal Protocol signed 1987 news report ozone layer",
       "source": "https://en.wikipedia.org/wiki/Montreal_Protocol",
@@ -857,7 +857,11 @@ window.ALL_DATA['1987-10'] = {
       "source": "https://www.officialcharts.com/charts/singles-chart/19871018/7501/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Bee Gees",
+        "List of UK singles chart number ones of the 1980s"
+      ]
     },
     {
       "id": "1987-10-19-black-monday-crash",
@@ -875,7 +879,7 @@ window.ALL_DATA['1987-10'] = {
       "id": "1987-10-30-pc-engine-launch",
       "date": "1987-10-30",
       "topic": "tech",
-      "text": "30 October saw Japanese electronics manufacturer NEC team up with game publisher Hudson Soft to release the **PC Engine** home console in Japan. It paired an 8-bit processor with 16-bit graphics chips, squeezed them into one of the smallest consoles ever made, and took games on credit-card-sized \"HuCard\" cartridges. It did very well at home, where it became a serious rival to Nintendo's Famicom, but had a harder time when it reached America two years later as the larger and less charming **TurboGrafx-16**.",
+      "text": "30 October saw Japanese electronics manufacturer NEC team up with game publisher Hudson Soft to release the **PC Engine** home console in Japan. It paired an 8-bit processor with 16-bit graphics chips, squeezed them into one of the smallest consoles ever made, and took games on credit-card-sized \"HuCard\" cartridges. It was a commercial success at home, but struggled when it reached America two years later as the larger and less charming **TurboGrafx-16**.",
       "wiki": "TurboGrafx-16",
       "youtube": "PC Engine Japanese launch commercial 1987 NEC Hudson",
       "source": "https://en.wikipedia.org/wiki/TurboGrafx-16",
@@ -1892,13 +1896,16 @@ window.ALL_DATA['1988-03'] = {
       "source": "https://www.officialcharts.com/charts/singles-chart/19880320/7501/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
     },
     {
       "id": "1988-03-27-wrestlemania-iv-savage-champion",
       "date": "1988-03-27",
       "topic": "wrestling",
-      "text": "27 March saw **WrestleMania IV** take place before more than 19,000 fans in Atlantic City, New Jersey, sponsored by real estate mogul Donald Trump. Headlined by a sprawling 14-man single-elimination tournament for the vacant WWF World Heavyweight Championship, the marathon event culminated in **\"Macho Man\" Randy Savage** defeating \"Million Dollar Man\" Ted DiBiase in the final. Hulk Hogan came to ringside to even up the odds and hit DiBiase with a **steel chair** while the referee was looking elsewhere, which counted as helping. Savage then landed his flying elbow and celebrated with Miss Elizabeth. It was his fourth match of the evening.",
+      "text": "27 March saw **WrestleMania IV** take place before more than 19,000 fans in Atlantic City, New Jersey, sponsored by real estate mogul Donald Trump. Headlined by a sprawling 14-man single-elimination tournament for the vacant WWF World Heavyweight Championship, the marathon event culminated in **\"Macho Man\" Randy Savage** defeating \"Million Dollar Man\" Ted DiBiase in the final. Hulk Hogan came to ringside to even up the odds and hit DiBiase with a **steel chair** while the referee was looking elsewhere, which counted as helping. Savage then landed his flying elbow and celebrated with Miss Elizabeth.",
       "wiki": "WrestleMania IV",
       "youtube": "WrestleMania IV Randy Savage wins WWF Championship 1988",
       "source": "https://en.wikipedia.org/wiki/WrestleMania_IV",
@@ -2047,7 +2054,7 @@ window.ALL_DATA['1988-04'] = {
       "id": "1988-04-16-totoro-fireflies-ghibli",
       "date": "1988-04-16",
       "topic": "film",
-      "text": "16 April saw Japanese animation powerhouse Studio Ghibli take an unusual gamble by releasing a theatrical double bill of **Hayao Miyazaki's** *My Neighbor Totoro* and **Isao Takahata's** *Grave of the Fireflies*. While Miyazaki's whimsical rural fantasy about giant forest spirits was as gentle as cinema gets, Takahata's devastating, unflinching tragedy depicting two war orphans struggling during the firebombing of Kobe was the opposite. Families who came for the furry creature were in for quite an afternoon. The double bill was not a great success at the box office, but *Totoro* found its audience on home video and through its toys, and both films are now regarded as classics.",
+      "text": "16 April saw Japanese animation powerhouse Studio Ghibli take an unusual gamble by releasing a theatrical double bill of **Hayao Miyazaki's** *My Neighbor Totoro* and **Isao Takahata's** *Grave of the Fireflies*. While Miyazaki's whimsical rural fantasy about giant forest spirits was as gentle as cinema gets, Takahata's devastating, unflinching tragedy depicting two war orphans struggling during the firebombing of Kobe was the opposite. Families who came for the furry creature were in for quite an afternoon. *Totoro* went on to earn far more from home video and merchandise than it ever did in cinemas, and both are now ranked among the greatest animated films.",
       "wiki": "My Neighbor Totoro",
       "youtube": "My Neighbor Totoro 1988 original Japanese theatrical trailer",
       "source": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
@@ -2071,7 +2078,7 @@ window.ALL_DATA['1988-04'] = {
       "id": "1988-04-28-aloha-flight-243",
       "date": "1988-04-28",
       "topic": "science",
-      "text": "28 April saw one of the most astonishing feats of emergency airmanship in aviation history occur when Aloha Airlines Flight 243 suffered explosive decompression at 24,000 feet between Hilo and Honolulu, Hawaii. An 18-foot section of the Boeing 737's upper fuselage tore completely away due to metal fatigue and corrosion, leaving passengers strapped into their seats in the open air. Captain Robert Schornstheimer brought the aircraft down safely on **Maui**. Flight attendant **Clarabelle Lansing**, who had been standing in the aisle, was lost, and 65 other people were hurt. The accident changed the way ageing airliners are inspected.",
+      "text": "28 April saw one of the most astonishing feats of emergency airmanship in aviation history occur when Aloha Airlines Flight 243 suffered explosive decompression at 24,000 feet between Hilo and Honolulu, Hawaii. An 18-foot section of the Boeing 737's upper fuselage tore completely away due to metal fatigue and corrosion, leaving passengers strapped into their seats in the open air. Captain Robert Schornstheimer brought the aircraft down safely on **Maui**. Flight attendant **Clarabelle Lansing**, who had been standing in the aisle, was lost, and 65 other people were hurt. The accident had far-reaching effects on aviation safety.",
       "wiki": "Aloha Airlines Flight 243",
       "youtube": "Aloha Flight 243 emergency landing news report 1988",
       "source": "https://en.wikipedia.org/wiki/Aloha_Airlines_Flight_243",
@@ -2255,7 +2262,7 @@ window.ALL_DATA['1988-05'] = {
       "id": "1988-05-24-section-28-passed",
       "date": "1988-05-24",
       "topic": "politics",
-      "text": "24 May saw the British Parliament enact the controversial **Section 28** of the Local Government Act 1988, barring local authorities from \"intentionally promoting homosexuality\" or teaching the \"acceptability of homosexuality as a pretended family relationship\" in state schools. Lesbian activists had protested by **abseiling into Parliament**, and a group invaded the BBC's *Six O'Clock News*, where one of them chained herself to Sue Lawley's desk. No council was ever prosecuted under it, but many schools and councils shut down support groups for fear of it. It was repealed in Scotland in 2000 and in the rest of Britain in 2003.",
+      "text": "24 May saw the British Parliament enact the controversial **Section 28** of the Local Government Act 1988, barring local authorities from \"intentionally promoting homosexuality\" or teaching the \"acceptability of homosexuality as a pretended family relationship\" in state schools. Lesbian activists had protested by **abseiling into Parliament**, and a group invaded the BBC's *Six O'Clock News*, where one of them chained herself to Sue Lawley's desk. No council was ever prosecuted under it, but some student support groups closed and many teachers avoided the subject altogether. It was repealed in Scotland in 2000 and in the rest of Britain in 2003.",
       "wiki": "Section 28",
       "youtube": "Section 28 protests London 1988 news report",
       "source": "https://en.wikipedia.org/wiki/Section_28",
@@ -2406,7 +2413,7 @@ window.ALL_DATA['1988-06'] = {
       "id": "1988-06-11-mandela-tribute-concert",
       "date": "1988-06-11",
       "topic": "music",
-      "text": "11 June saw Wembley Stadium host the monumental **Nelson Mandela 70th Birthday Tribute** concert, broadcast live to sixty-seven nations and an estimated global television audience of **600 million** people. Organised to demand the unconditional release of the imprisoned African National Congress leader, the eleven-hour musical marathon featured electrifying sets from Dire Straits, Simple Minds, Sting, George Michael, and Whitney Houston. It was as much a party as a protest, though American television heavily trimmed the politics. Mandela was still in prison. He was released in February 1990, and came to Wembley in person that April for a second concert.",
+      "text": "11 June saw Wembley Stadium host the monumental **Nelson Mandela 70th Birthday Tribute** concert, broadcast live to sixty-seven nations and an estimated global television audience of **600 million** people. Organised to demand the unconditional release of the imprisoned African National Congress leader, the eleven-hour musical marathon featured electrifying sets from Dire Straits, Simple Minds, Sting, George Michael, and Whitney Houston. It was as much a party as a protest, though American television heavily trimmed the politics. Mandela was still in prison. He was released in 1990, and came to Wembley in person that April for a second concert.",
       "wiki": "Nelson Mandela 70th Birthday Tribute",
       "youtube": "Nelson Mandela 70th Birthday Tribute Wembley 1988 highlights",
       "source": "https://en.wikipedia.org/wiki/Nelson_Mandela_70th_Birthday_Tribute",
@@ -2579,7 +2586,7 @@ window.ALL_DATA['1988-07'] = {
       "id": "1988-07-03-iran-air-655",
       "date": "1988-07-03",
       "topic": "deaths",
-      "text": "3 July saw a horrific military disaster in the Persian Gulf when the guided-missile cruiser USS Vincennes shot down civilian airliner **Iran Air Flight 655**, killing all 290 passengers and crew aboard. Operating inside Iranian territorial waters amidst skirmishes with Iranian gunboats, American naval operators catastrophically misidentified the climbing Airbus A300 as an attacking Iranian F-14 Tomcat fighter. There were 66 children among the dead. The United States expressed deep regret but never formally apologised, and in 1996 agreed to pay **$61.8 million** in compensation to the victims' families.",
+      "text": "3 July saw a horrific military disaster in the Persian Gulf when the guided-missile cruiser USS Vincennes shot down civilian airliner **Iran Air Flight 655**, killing all 290 passengers and crew aboard. Operating inside Iranian territorial waters amidst skirmishes with Iranian gunboats, American naval operators catastrophically misidentified the climbing Airbus A300 as an attacking Iranian F-14 Tomcat fighter. There were 65 children among the dead. The United States expressed deep regret but never formally apologised, and in 1996 agreed to pay **$61.8 million** in compensation to the victims' families.",
       "wiki": "Iran Air Flight 655",
       "youtube": "Iran Air Flight 655 shot down 1988 news report",
       "source": "https://en.wikipedia.org/wiki/Iran_Air_Flight_655",
@@ -2615,7 +2622,7 @@ window.ALL_DATA['1988-07'] = {
       "id": "1988-07-15-die-hard-premiere",
       "date": "1988-07-15",
       "topic": "film",
-      "text": "15 July saw John McTiernan's explosive masterclass *Die Hard* open in a small number of American cinemas ahead of a wider release, on its way to redefining the modern action movie landscape. Starring television sitcom actor **Bruce Willis** as barefoot, vest-wearing NYPD detective John McClane opposite British theatre veteran **Alan Rickman** as urbane German terrorist Hans Gruber, the film replaced invincible eighties musclemen with a vulnerable, bloodied everyman trapped inside Los Angeles' Nakatomi Plaza. Reviews were mixed at first, and some complained about the violence and the plot. Audiences knew better, and it became one of the summer's biggest hits. It also started the annual argument about whether it is a **Christmas film**.",
+      "text": "15 July saw John McTiernan's explosive masterclass *Die Hard* open in a small number of American cinemas ahead of a wider release, on its way to redefining the modern action movie landscape. Starring television sitcom actor **Bruce Willis** as barefoot, vest-wearing NYPD detective John McClane opposite British theatre veteran **Alan Rickman** as urbane German terrorist Hans Gruber, the film replaced invincible eighties musclemen with a vulnerable, bloodied everyman trapped inside Los Angeles' Nakatomi Plaza. Reviews were mixed at first, and some complained about the violence and the plot. Audiences knew better, and it became the year's highest-grossing action film. Whether it is a **Christmas film** is still disputed.",
       "wiki": "Die Hard",
       "youtube": "Die Hard 1988 original theatrical trailer Bruce Willis Alan Rickman",
       "source": "https://en.wikipedia.org/wiki/Die_Hard",
@@ -2633,7 +2640,10 @@ window.ALL_DATA['1988-07'] = {
       "source": "https://www.officialcharts.com/charts/singles-chart/19880717/7501/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
     }
   ],
   "charts": [
@@ -2786,7 +2796,7 @@ window.ALL_DATA['1988-08'] = {
       "id": "1988-08-20-iran-iraq-war-ceasefire",
       "date": "1988-08-20",
       "topic": "politics",
-      "text": "20 August saw the guns fall silent across the Persian Gulf as the catastrophic **Iran-Iraq War** officially terminated with a UN-brokered ceasefire under United Nations Security Council Resolution 598. Spanning nearly eight years of brutal trench warfare, ballistic missile attacks against civilian cities and widespread chemical weapons usage, the conflict killed hundreds of thousands of people, with some estimates reaching a million, and left the border where it had been. **Ayatollah Khomeini** compared accepting the ceasefire to drinking from a poisoned chalice. Both governments claimed victory all the same, and each was left with enormous debts and ruined cities.",
+      "text": "20 August saw the guns fall silent across the Persian Gulf as the catastrophic **Iran-Iraq War** officially terminated with a UN-brokered ceasefire under United Nations Security Council Resolution 598. Spanning nearly eight years of brutal trench warfare, ballistic missile attacks against civilian cities and widespread chemical weapons usage, the conflict killed hundreds of thousands of people, with some estimates reaching a million, and left the border where it had been. **Ayatollah Khomeini** compared accepting the ceasefire to drinking from a poisoned chalice. Both governments claimed victory all the same, though cities on both sides were badly damaged and Iraq was left deep in debt.",
       "wiki": "Iran–Iraq War",
       "youtube": "Iran Iraq War ends 1988 news report ceasefire",
       "source": "https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War",
@@ -3137,7 +3147,10 @@ window.ALL_DATA['1988-10'] = {
       "source": "https://en.wikipedia.org/wiki/1988_Chilean_national_plebiscite",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Augusto Pinochet"
+      ]
     },
     {
       "id": "1988-10-08-operation-wolf-release",
@@ -3155,7 +3168,7 @@ window.ALL_DATA['1988-10'] = {
       "id": "1988-10-08-daley-thompson-game",
       "date": "1988-10-08",
       "topic": "games",
-      "text": "8 October saw Ocean Software's decathlon title *Daley Thompson's Olympic Challenge* reach No. 1 on the UK Gallup software charts, riding the wave of excitement surrounding the Seoul Games. Published for the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**, the multi-event sports title had players vigorously waggling joysticks to exhaustion in pursuit of gold medals in the 100m, long jump, shot put and pole vault. Thompson himself, champion in 1980 and 1984, was hampered by injury in Seoul and finished fourth. His digital version had no such trouble, although the same could not be said for the nation's joysticks.",
+      "text": "8 October saw Ocean Software's decathlon title *Daley Thompson's Olympic Challenge* reach No. 1 on the UK Gallup software charts, riding the wave of excitement surrounding the Seoul Games. Published for the **ZX Spectrum**, **Commodore 64** and **Amstrad CPC**, the multi-event sports title had players vigorously waggling joysticks to exhaustion in pursuit of gold medals in the 100m, long jump, shot put and pole vault. Thompson himself, champion in 1980 and 1984, finished fourth in Seoul. His digital version had no such trouble, although the same could not be said for the nation's joysticks.",
       "wiki": "Daley Thompson",
       "youtube": "Daley Thompsons Olympic Challenge ZX Spectrum gameplay Ocean 1988",
       "source": "https://computerhits.org/archive/computer%20%26%20video%20games_1988-11-15_all%20formats/",
@@ -3191,7 +3204,7 @@ window.ALL_DATA['1988-10'] = {
       "id": "1988-10-29-sega-mega-drive-japan",
       "date": "1988-10-29",
       "topic": "tech",
-      "text": "29 October saw Sega officially launch the **Mega Drive** 16-bit home video game console in Japan, marking a pivotal milestone in gaming history. Powered by the formidable Motorola 68000 processor and a Yamaha FM sound chip, the sleek black console was designed to bring genuine arcade-quality audio and visuals directly into domestic living rooms. The launch was rather overshadowed by Nintendo, which had released *Super Mario Bros. 3* a week earlier, and the console fared poorly in Japan against its Nintendo and NEC rivals. It did far better abroad. In America, where it was called the **Genesis**, and in Europe it became Nintendo's most serious rival.",
+      "text": "29 October saw Sega officially launch the **Mega Drive** 16-bit home video game console in Japan, marking a pivotal milestone in gaming history. Powered by the formidable Motorola 68000 processor and a Yamaha FM sound chip, the sleek black console was designed to bring genuine arcade-quality audio and visuals directly into domestic living rooms. The launch was rather overshadowed by Nintendo, which had released *Super Mario Bros. 3* a week earlier, and the console fared poorly in Japan against its Nintendo and NEC rivals. Abroad, where it was called the **Genesis** in America, it did far better, and its fight with Nintendo became known as the \"console war\".",
       "wiki": "Sega Genesis",
       "youtube": "Sega Mega Drive Japanese launch commercial 1988",
       "source": "https://en.wikipedia.org/wiki/Sega_Genesis",
@@ -3342,7 +3355,10 @@ window.ALL_DATA['1988-11'] = {
       "source": "https://en.wikipedia.org/wiki/1988_United_States_presidential_election",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "George H. W. Bush"
+      ]
     },
     {
       "id": "1988-11-15-buran-space-shuttle-launch",
@@ -27139,7 +27155,11 @@ window.ALL_DATA['1998-01'] = {
       "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(1998)",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Mike Tyson",
+        "Royal Rumble (1997)"
+      ]
     },
     {
       "id": "1998-01-21-resident-evil-2",
@@ -27157,7 +27177,7 @@ window.ALL_DATA['1998-01'] = {
       "id": "1998-01-23-titanic-uk-release",
       "date": "1998-01-23",
       "topic": "film",
-      "text": "23 January saw James Cameron's cinematic juggernaut *Titanic* dock in British cinemas. Starring **Leonardo DiCaprio** and **Kate Winslet** as lovers from opposite ends of the passenger list, it had cost about $200 million, more than any film before it, and there had been plenty of predictions that it would sink the studio as well. Instead it became the highest-grossing film ever made. Nobody can have gone in hoping to be surprised by the ending.",
+      "text": "23 January saw James Cameron's cinematic juggernaut *Titanic* dock in British cinemas. Starring **Leonardo DiCaprio** and **Kate Winslet** as lovers from opposite ends of the passenger list, it had cost about $200 million, more than any film before it, and two studios had to share the bill. Instead it became the highest-grossing film ever made. Nobody can have gone in hoping to be surprised by the ending.",
       "wiki": "Titanic (1997 film)",
       "youtube": "Titanic 1997 original theatrical trailer",
       "source": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
@@ -27175,13 +27195,16 @@ window.ALL_DATA['1998-01'] = {
       "source": "https://www.officialcharts.com/songs/oasis-all-around-the-world/",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1990s"
+      ]
     },
     {
       "id": "1998-01-26-clinton-lewinsky-denial",
       "date": "1998-01-26",
       "topic": "politics",
-      "text": "26 January saw US President **Bill Clinton** forcefully deny allegations of an extramarital affair with former White House intern Monica Lewinsky during a televised press conference. \"I did not have **sexual relations** with that woman, Miss Lewinsky,\" he said, wagging a finger for emphasis. The clip went round the world and would be replayed constantly for the rest of the year. By August he was telling a rather different story.",
+      "text": "26 January saw US President **Bill Clinton** forcefully deny allegations of an extramarital affair with former White House intern Monica Lewinsky during a televised press conference. \"I did not have **sexual relations** with that woman, Miss Lewinsky,\" he said. By August he was telling a rather different story, going on television again to admit to a relationship that was \"not appropriate\" and to say that he had misled people, \"including even my wife\".",
       "wiki": "Clinton–Lewinsky scandal",
       "youtube": "Bill Clinton I did not have sexual relations with that woman 1998",
       "source": "https://en.wikipedia.org/wiki/Clinton%E2%80%93Lewinsky_scandal",
@@ -27329,7 +27352,7 @@ window.ALL_DATA['1998-02'] = {
       "id": "1998-02-09-chumbawamba-prescott",
       "date": "1998-02-09",
       "topic": "music",
-      "text": "9 February saw punk collective **Chumbawamba** inject anarchy into the 18th Brit Awards when vocalist Danbert Nobacon poured a jug of iced water over Deputy Prime Minister **John Prescott**. \"This is for the Liverpool dockers,\" he said, referring to a long dispute in which hundreds of men had lost their jobs. The band had just performed *Tubthumping* with an extra line saying that New Labour had sold out the dockers, and would now be selling out the rest of us. Prescott got a soaking, and Chumbawamba, for once, got a great deal of attention.",
+      "text": "9 February saw punk collective **Chumbawamba** inject anarchy into the 18th Brit Awards when vocalist Danbert Nobacon poured a jug of iced water over Deputy Prime Minister **John Prescott**. \"This is for the Liverpool dockers,\" he said, referring to a two-year dispute that had ended only weeks earlier. The band had just performed *Tubthumping* with an extra line saying that New Labour had sold out the dockers, and would now be selling out the rest of us. Prescott got a soaking, and Chumbawamba, for once, got a great deal of attention.",
       "wiki": "1998 Brit Awards",
       "youtube": "Chumbawamba iced water John Prescott Brit Awards 1998",
       "source": "https://en.wikipedia.org/wiki/1998_Brit_Awards",
@@ -27556,7 +27579,7 @@ window.ALL_DATA['1998-03'] = {
       "text": "23 March saw *Titanic* conquer the **70th Academy Awards** at the Shrine Auditorium in Los Angeles, matching the historic benchmark of eleven Oscar statuettes set by *Ben-Hur*. Taking the stage to collect Best Director, film-maker **James Cameron** famously quoted his own screenplay by shouting to the star-studded audience that he was the king of the world. He was also the first person to win for producing, directing and editing in one night. The show ran for **three hours and 47 minutes**, which was longer than the film, and drew a record American audience.",
       "wiki": "70th Academy Awards",
       "youtube": "James Cameron Im the king of the world Oscar speech 1998",
-      "source": "https://en.wikipedia.org/wiki/70th_Academy_Awards",
+      "source": "https://www.history.com/this-day-in-history/March-23/james-camerons-titanic-wins-11-academy-awards",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -27722,7 +27745,7 @@ window.ALL_DATA['1998-04'] = {
       "id": "1998-04-07-george-michael-arrest",
       "date": "1998-04-07",
       "topic": "music",
-      "text": "7 April saw British pop icon **George Michael** arrested by an undercover police officer in a Beverly Hills public restroom for engaging in a lewd act. Rather than issuing a standard remorseful celebrity apology, Michael gave frank television interviews publicly coming out as gay and boldly skewered the Beverly Hills police department with his hit single *Outside*. The song had a disco beat, and in the video Michael danced in a public toilet dressed as a **police officer**. It reached **number two** in Britain that autumn. As responses to embarrassment go, it was a good deal more fun than a written statement.",
+      "text": "7 April saw British pop icon **George Michael** arrested by an undercover police officer in a Beverly Hills public restroom for engaging in a lewd act. Rather than issuing a standard remorseful celebrity apology, Michael came out publicly as gay and boldly skewered the Beverly Hills police department with his hit single *Outside*. The song had a disco beat, and in the video Michael danced in a public toilet dressed as a **police officer**. It reached **number two** in Britain that autumn. As responses to embarrassment go, it was a good deal more fun than a written statement.",
       "wiki": "George Michael",
       "youtube": "George Michael Outside official music video 1998",
       "source": "https://en.wikipedia.org/wiki/George_Michael",
@@ -27755,7 +27778,10 @@ window.ALL_DATA['1998-04'] = {
       "source": "https://en.wikipedia.org/wiki/Pol_Pot",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Khmer Rouge"
+      ]
     },
     {
       "id": "1998-04-26-unforgiven-inferno-match",
@@ -27960,7 +27986,10 @@ window.ALL_DATA['1998-05'] = {
       "source": "https://en.wikipedia.org/wiki/The_Finale_(Seinfeld)",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Seinfeld"
+      ]
     },
     {
       "id": "1998-05-22-good-friday-referendum",
@@ -28135,7 +28164,7 @@ window.ALL_DATA['1998-06'] = {
       "id": "1998-06-28-hell-in-a-cell-mankind",
       "date": "1998-06-28",
       "topic": "wrestling",
-      "text": "28 June saw professional wrestling history etched in blood and steel at *King of the Ring* in Pittsburgh during the legendary **Hell in a Cell** match. In a moment that stunned the arena, **The Undertaker** hurled Mankind (Mick Foley) from the roof of the 16-foot steel cage, sending him crashing through the Spanish announce table. Commentator Jim Ross sounded genuinely horrified. Foley astonishingly climbed back up, only to be chokeslammed through the cage roof and knocked unconscious, cementing his reputation as the sport's immortal stuntman.",
+      "text": "28 June saw professional wrestling history etched in blood and steel at *King of the Ring* in Pittsburgh during the legendary **Hell in a Cell** match. In a moment that stunned the arena, **The Undertaker** hurled Mankind (Mick Foley) from the roof of the 16-foot steel cage, sending him crashing through the Spanish announce table. Foley astonishingly climbed back up, only to be chokeslammed through the cage roof and knocked unconscious, cementing his reputation as the sport's immortal stuntman.",
       "wiki": "King of the Ring (1998)",
       "youtube": "Undertaker vs Mankind Hell in a Cell 1998 Mick Foley fall",
       "source": "https://en.wikipedia.org/wiki/King_of_the_Ring_(1998)",
@@ -28147,7 +28176,7 @@ window.ALL_DATA['1998-06'] = {
       "id": "1998-06-29-banjo-kazooie-n64",
       "date": "1998-06-29",
       "topic": "games",
-      "text": "29 June saw British studio Rare and Nintendo launch 3D platformer *Banjo-Kazooie* on the **Nintendo 64** in North America, raising the bar for colourful collect-a-thons. Pairing an easy-going honey bear with a gloriously ill-mannered red-crested breegull stuffed inside his backpack, the game dazzled players with nine worlds to explore. The aim was to rescue Banjo's sister Tooty from the witch **Gruntilda**. It took most of the summer to find every golden jigsaw piece, and it was widely felt to be time well spent.",
+      "text": "29 June saw British studio Rare and Nintendo launch 3D platformer *Banjo-Kazooie* on the **Nintendo 64** in North America, raising the bar for colourful collect-a-thons. Pairing an easy-going honey bear with a gloriously ill-mannered red-crested breegull stuffed inside his backpack, the game dazzled players with nine worlds to explore. The aim was to rescue Banjo's sister Tooty from the witch **Gruntilda**. There were 100 golden jigsaw pieces to find along the way, plus a great many musical notes.",
       "wiki": "Banjo-Kazooie",
       "youtube": "Banjo Kazooie original N64 trailer 1998 Rare",
       "source": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
@@ -28355,7 +28384,10 @@ window.ALL_DATA['1998-07'] = {
       "source": "https://en.wikipedia.org/wiki/Saving_Private_Ryan",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Shakespeare in Love"
+      ]
     },
     {
       "id": "1998-07-26-fully-loaded-austin-undertaker",
@@ -28506,7 +28538,7 @@ window.ALL_DATA['1998-08'] = {
       "id": "1998-08-15-imac-g3-launch",
       "date": "1998-08-15",
       "topic": "tech",
-      "text": "15 August saw Apple unleash the **iMac G3** onto computer store shelves in its eye-catching translucent \"Bondi Blue\" teardrop casing. Championed by newly returned chief executive **Steve Jobs** and British industrial designer Jony Ive, the all-in-one machine brazenly abandoned legacy serial ports and 3.5-inch floppy drives in favour of futuristic USB ports and an integrated dial-up modem. Reviewers were not sure about the missing floppy drive. Buyers did not seem to mind: **278,000** were sold in six weeks and 800,000 within twenty. It gave a troubled company its first big hit in years, and for a while everything from kettles to irons came in see-through plastic.",
+      "text": "15 August saw Apple unleash the **iMac G3** onto computer store shelves in its eye-catching translucent \"Bondi Blue\" teardrop casing. Championed by newly returned chief executive **Steve Jobs** and British industrial designer Jony Ive, the all-in-one machine brazenly abandoned legacy serial ports and 3.5-inch floppy drives in favour of futuristic USB ports and an integrated dial-up modem. Reviewers were not sure about the missing floppy drive. Buyers did not seem to mind: **278,000** were sold in six weeks and 800,000 within twenty. It was the first major product since Jobs came back to a financially troubled Apple, and it became the company's fastest-selling computer.",
       "wiki": "IMac G3",
       "youtube": "Steve Jobs introduces original iMac 1998",
       "source": "https://en.wikipedia.org/wiki/IMac_G3",
@@ -28530,10 +28562,10 @@ window.ALL_DATA['1998-08'] = {
       "id": "1998-08-17-clinton-grand-jury-speech",
       "date": "1998-08-17",
       "topic": "politics",
-      "text": "17 August saw US President **Bill Clinton** address the American public on television to admit that he had had a relationship with Monica Lewinsky that was \"not appropriate\". He had spent the afternoon giving evidence to a **grand jury** by video link. In January he had flatly denied any such thing. He still insisted that he had not lied under oath, because of how the question had been worded, and the argument over that would take up the rest of the year and lead to his **impeachment** in December.",
+      "text": "17 August saw US President **Bill Clinton** address the American public on television to admit that he had had a relationship with Monica Lewinsky that was \"not appropriate\". He had spent the afternoon giving evidence to a **grand jury** by video link. In January he had flatly denied any such thing. He now said he had misled people, \"including even my wife\", but insisted that his earlier evidence under oath had been \"**legally accurate**\". The House of Representatives did not agree, and impeached him in December.",
       "wiki": "Clinton–Lewinsky scandal",
       "youtube": "Bill Clinton address to nation August 17 1998 Lewinsky",
-      "source": "https://en.wikipedia.org/wiki/Clinton–Lewinsky_scandal",
+      "source": "https://clintonwhitehouse6.archives.gov/1998/08/1998-08-17-statement-by-the-president.html",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
@@ -28898,7 +28930,10 @@ window.ALL_DATA['1998-10'] = {
       "source": "https://en.wikipedia.org/wiki/Augusto_Pinochet%27s_arrest_and_trial",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Augusto Pinochet"
+      ]
     },
     {
       "id": "1998-10-18-judgment-day-austin-ref",
@@ -29094,19 +29129,25 @@ window.ALL_DATA['1998-11'] = {
       "source": "https://en.wikipedia.org/wiki/Survivor_Series_(1998)",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Dwayne Johnson"
+      ]
     },
     {
       "id": "1998-11-19-half-life-launch",
       "date": "1998-11-19",
       "topic": "games",
-      "text": "19 November saw debut studio Valve and publisher Sierra release first-person shooter masterpiece *Half-Life* for the PC, shattering existing conventions of action game design. Placing gamers into the hazardous-environment suit of crowbar-wielding physicist **Gordon Freeman** after a catastrophic resonance cascade at the subterranean **Black Mesa** facility, the game dispensed with traditional pre-rendered cutscenes in favour of real-time scripted narrative. It won more than **50** game of the year awards. Players enlarged it too: a home-made add-on called *Counter-Strike* became one of the most popular online games in the world. Physicists have seldom been given such a good part.",
+      "text": "19 November saw debut studio Valve and publisher Sierra release first-person shooter masterpiece *Half-Life* for the PC, shattering existing conventions of action game design. Placing gamers into the hazardous-environment suit of crowbar-wielding physicist **Gordon Freeman** after a catastrophic resonance cascade at the subterranean **Black Mesa** facility, the game dispensed with traditional pre-rendered cutscenes in favour of real-time scripted narrative. It won more than **50** game of the year awards. Players enlarged it too: a home-made add-on called *Counter-Strike* grew into a series that has sold more than 25 million copies. Physicists have seldom been given such a good part.",
       "wiki": "Half-Life (video game)",
       "youtube": "Half-Life 1 original PC release trailer 1998 Valve",
       "source": "https://en.wikipedia.org/wiki/Half-Life_(video_game)",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Counter-Strike"
+      ]
     },
     {
       "id": "1998-11-20-iss-zarya-launch",
@@ -29118,13 +29159,16 @@ window.ALL_DATA['1998-11'] = {
       "source": "https://en.wikipedia.org/wiki/Zarya_(ISS_module)",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Unity (ISS module)"
+      ]
     },
     {
       "id": "1998-11-21-zelda-ocarina-of-time",
       "date": "1998-11-21",
       "topic": "games",
-      "text": "21 November saw Nintendo unleash *The Legend of Zelda: Ocarina of Time* for the **Nintendo 64** in Japan, creating an instant interactive masterpiece that set the gold standard for three-dimensional adventure games. Introducing the ingenious lock-on \"Z-targeting\" mechanic and an enchanting musical ocarina that manipulated time and weather across the realm of **Hyrule**, Shigeru Miyamoto's epic drew ecstatic reviews from gaming critics worldwide. It got a perfect score from *Famitsu* and a long list of other magazines, and its average is still the joint highest of any game on the review site **Metacritic**. Its water level has never been quite so popular.",
+      "text": "21 November saw Nintendo unleash *The Legend of Zelda: Ocarina of Time* for the **Nintendo 64** in Japan, creating an instant interactive masterpiece that set the gold standard for three-dimensional adventure games. Introducing the ingenious lock-on \"Z-targeting\" mechanic and an enchanting musical ocarina that manipulated time and weather across the realm of **Hyrule**, Shigeru Miyamoto's epic drew ecstatic reviews from gaming critics worldwide. It got a perfect score from *Famitsu* and a long list of other magazines, and its average is still the joint highest of any game on the review site **Metacritic**. Its Water Temple was hard enough that Nintendo toned it down for a later remake.",
       "wiki": "The Legend of Zelda: Ocarina of Time",
       "youtube": "Zelda Ocarina of Time original N64 launch commercial 1998",
       "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
@@ -29142,7 +29186,10 @@ window.ALL_DATA['1998-11'] = {
       "source": "https://en.wikipedia.org/wiki/Dreamcast",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "PlayStation 2"
+      ]
     }
   ],
   "charts": [
@@ -29268,7 +29315,7 @@ window.ALL_DATA['1998-12'] = {
       "id": "1998-12-11-crash-bandicoot-3-warped",
       "date": "1998-12-11",
       "topic": "games",
-      "text": "11 December saw Naughty Dog and Sony release platforming triumph *Crash Bandicoot: Warped* for the **PlayStation** across Europe. Sending the spinning marsupial hopping through time-bending portals from prehistoric swamps to medieval castles, the sequel added tiger-riding dashes along the Great Wall of China and plane dogfights against biplanes. Naughty Dog made it in under a year. It sold more than **five million** copies and did unusually well in Japan, where foreign games often struggled. Bandicoots, on the other hand, remained as endangered as ever.",
+      "text": "11 December saw Naughty Dog and Sony release platforming triumph *Crash Bandicoot: Warped* for the **PlayStation** across Europe. Sending the spinning marsupial hopping through time-bending portals from prehistoric swamps to medieval castles, the sequel added tiger-riding dashes along the Great Wall of China and plane dogfights against biplanes. Naughty Dog made it in under a year. It sold more than **five million** copies and was the first PlayStation game from outside Japan to sell over a million there.",
       "wiki": "Crash Bandicoot: Warped",
       "youtube": "Crash Bandicoot 3 Warped original PS1 commercial 1998",
       "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped",
