@@ -218,7 +218,7 @@ select{flex:1;min-width:0}button{cursor:pointer;white-space:nowrap}
 </div></div>
 <script src="bundle.js"></script>
 <script>
-const APP_VERSION="3.8 (2026-12-23)";
+const APP_VERSION="3.9 (2026-12-23)";
 const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const TOPICS=[
   {key:"business",name:"Business and economy"},
@@ -384,6 +384,21 @@ const TOPIC_TAGS={
   wrestling:"Wrestling"
 };
 
+// Further Wikipedia pages behind a story: its subject's own article when the source is a list or year page, then any listed in "also".
+function alsoLinks(item){
+  const norm=t=>t.replace(/_/g," ").replace(/#.*$/,"").replace(/\s*\([^)]*\)\s*$/,"").trim().toLowerCase();
+  const m=/wikipedia\.org\/wiki\/(.+)$/i.exec(item.source||"");
+  let page="";
+  if(m){ try{ page=decodeURIComponent(m[1]); }catch(e){ page=m[1]; } }
+  const seen=new Set([norm(page||item.wiki||"")]);
+  return (page&&item.wiki?[item.wiki]:[]).concat(item.also||[]).filter(t=>{
+    const k=norm(t);
+    if(!k||seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  }).map(t=>A(W(t),esc(t.replace(/\s*\([^)]*\)\s*$/,"")))).join("");
+}
+
 function formatLinks(item){
   const tag=item.topic?(TOPIC_TAGS[item.topic]||item.topic):"";
   const hasWikiSrc=item.source&&/wikipedia\.org/i.test(item.source);
@@ -395,7 +410,7 @@ function formatLinks(item){
   const tagHtml=tag?'<span class="tag '+(isWrestle?'tag-wrestle':'')+'" '+(isWrestle?'onclick="window.toggleWrestlingFilter()" title="Click to filter wrestling stories"':'')+'>'+esc(tag)+'</span>':'';
   const isSaved=getScrapbook().some(x=>x.id===item.id);
   const starBtn='<button class="star-btn '+(isSaved?'starred':'')+'" onclick="window.toggleStarStory(\''+esc(item.id)+'\', event)" title="'+(isSaved?'Remove from Scrapbook':'Save to Scrapbook')+'">'+(isSaved?'&#9733; Saved':'&#9734; Save')+'</button>';
-  return '<div class="lk">'+wikiLink+ytLink+srcLink+tagHtml+starBtn+'</div>';
+  return '<div class="lk">'+wikiLink+alsoLinks(item)+ytLink+srcLink+tagHtml+starBtn+'</div>';
 }
 
 function getVisiblePool(){
