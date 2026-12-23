@@ -14123,13 +14123,13 @@ window.ALL_DATA['1993-02'] = {
       ]
     },
     {
-      "section": "UK Console Top 5 (17 February, Virgin Games Centre via Digitiser)",
+      "section": "UK Cartridge Top 5 (week to 20 February, ELSPA / Gallup via Retro Game Charts)",
       "kind": "games",
-      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-1993-02-17.htm",
+      "source": "https://retrogamecharts.blogspot.com/2020/08/top-10-cartridge-individual-formats.html",
       "entries": [
         {
           "pos": 1,
-          "title": "Streets of Rage 2",
+          "title": "PGA Tour Golf II",
           "by": "Mega Drive"
         },
         {
@@ -14139,17 +14139,17 @@ window.ALL_DATA['1993-02'] = {
         },
         {
           "pos": 3,
-          "title": "Road Rash II",
+          "title": "Sonic the Hedgehog 2",
           "by": "Mega Drive"
         },
         {
           "pos": 4,
-          "title": "Super Mario Land 2",
-          "by": "Game Boy"
+          "title": "Road Rash II",
+          "by": "Mega Drive"
         },
         {
           "pos": 5,
-          "title": "Desert Strike",
+          "title": "Streets of Rage 2",
           "by": "Mega Drive"
         }
       ]

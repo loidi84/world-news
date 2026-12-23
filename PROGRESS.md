@@ -281,3 +281,6 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 ## v3.11: January 1993 games chart and refreshed monthly files (23/12/2026)
 - **January 1993:** the games chart is now the Gallup cartridge top 5 for the week to 16 January, from retrogamecharts.blogspot.com, in place of one shop's list (Virgin Games Centre). It was checked against *Mega*'s printed Gallup Mega Drive chart (April 1993 issue), which has the same three Mega Drive games in the same order. February 1993 still uses the Virgin list.
 - **Monthly files:** all 163 files in `data/` were rewritten from `bundle.js`, so the two match again and `scripts/validate.ps1` is safe to run. Any later change to `bundle.js` must be made in `data/` too.
+
+## v3.12: February 1993 games chart (23/12/2026)
+- **February 1993:** the games chart is now the Gallup cartridge top 5 for the week to 20 February, from retrogamecharts.blogspot.com, in place of one shop's list (Virgin Games Centre). It agrees with the blog's separate Mega Drive and SNES charts for that week and with the "last week" columns of the charts for 27 February. *Mega*'s printed Gallup chart (May 1993 issue, monthly) also has *PGA Tour Golf II* new at No. 1 and the same other Mega Drive games in its top 5, in a different order.
