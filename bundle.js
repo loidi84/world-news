@@ -1,5 +1,2481 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1972-01'] = {
+  "month": "1972-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-01-04-rose-heilbron-old-bailey",
+      "date": "1972-01-04",
+      "topic": "politics",
+      "text": "4 January saw **Rose Heilbron** become the first woman to sit as a judge at the **Old Bailey**. She was 57, came from **Liverpool**, and was used to being first. She had been the first woman to get a **first-class** law degree at Liverpool University, the first to win a scholarship to **Gray's Inn**, the first to lead in a murder case, and one of the first two to be made King's Counsel. When she became a High Court judge in **1974** she was only the second, after **Elizabeth Lane**. She had spent her career in criminal cases, so she was put in the **Family Division**.",
+      "wiki": "Rose Heilbron",
+      "youtube": "Rose Heilbron judge barrister documentary",
+      "source": "https://en.wikipedia.org/wiki/Rose_Heilbron",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-01-09-miners-strike-begins",
+      "date": "1972-01-09",
+      "topic": "business",
+      "text": "9 January saw Britain's **coal miners** go on strike. It was their first official national strike since **1926**. Their wages had fallen behind those of other industrial workers since 1960, and in the ballot **58.8 per cent** had voted for action. Few gave them much chance. **Woodrow Wyatt**, in the *Daily Mirror*, wrote that they had more stacked against them than the **Light Brigade**. With every pit shut, the union went after the **stockpiles**, so that no fuel could be moved. Railway workers would not carry coal, and power station workers would not handle it. It took **seven weeks**. The Light Brigade had been quicker, but it had not got a **pay rise**.",
+      "wiki": "1972 United Kingdom miners' strike",
+      "youtube": "1972 miners strike news Britain",
+      "source": "https://en.wikipedia.org/wiki/1972_United_Kingdom_miners'_strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Battle of Saltley Gate",
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-01-09-queen-elizabeth-burns",
+      "date": "1972-01-09",
+      "topic": "business",
+      "text": "9 January saw the liner ***Queen Elizabeth*** catch fire in **Hong Kong** harbour. She had been bought by the Hong Kong shipowner **Tung Chao-yung**, who had renamed her ***Seawise University*** and was turning her into a floating college. The work had cost **£5 million** and was nearly done. Fires broke out in several places at once, and a court of inquiry decided that it was **arson**, by a person or persons unknown. Fireboats poured on so much water that she rolled over and settled on the bottom. Tung had paid **$3.5 million** for her and insured her for **$8 million**, which was remarked on. The wreck was the secret headquarters of **MI6** in *The Man with the Golden Gun*, in 1974, and was then cut up for **scrap**.",
+      "wiki": "RMS Queen Elizabeth",
+      "youtube": "RMS Queen Elizabeth fire Hong Kong 1972 Seawise University",
+      "source": "https://en.wikipedia.org/wiki/RMS_Queen_Elizabeth",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Man with the Golden Gun (film)"
+      ]
+    },
+    {
+      "id": "1972-01-13-clockwork-orange-uk",
+      "date": "1972-01-13",
+      "topic": "film",
+      "text": "13 January saw ***A Clockwork Orange*** released in Britain. **Stanley Kubrick** had made it from the novel by **Anthony Burgess**, published in 1962. **Malcolm McDowell** plays **Alex**, who likes Beethoven, theft and violence, and leads a gang that includes **Dim**, played by **Warren Clarke**. The censor passed it **uncut**. By March it was being mentioned in court, at the trial of a **14-year-old**, and other cases followed. In the end Kubrick had it withdrawn from British cinemas **himself**. No authority had told him to. The British then spent years unable to see, in the country where it had been set, one of the most talked-about **films** they had.",
+      "wiki": "A Clockwork Orange (film)",
+      "youtube": "A Clockwork Orange 1971 trailer Stanley Kubrick",
+      "source": "https://en.wikipedia.org/wiki/A_Clockwork_Orange_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1972-01-13-new-japan-founded",
+      "date": "1972-01-13",
+      "topic": "wrestling",
+      "text": "13 January saw **Antonio Inoki** found **New Japan Pro-Wrestling**, in Tokyo. He had been sacked by the **Japan Pro Wrestling Alliance** at the end of 1971, on the ground that he was planning to take it over. He now had a company that he did not need to **take over**. It put on its first show on **6 March**, at the **Ota Ward Gymnasium**, before **5,000** people. Inoki's first opponent there was **Karl Gotch**, a Belgian whose real name was **Charles Istaz**, and who went on to train many of the best wrestlers in Japan. A television deal followed in **1973**. Inoki kept his controlling share until **2005**, and his company became the largest in the country.",
+      "wiki": "New Japan Pro-Wrestling",
+      "youtube": "Antonio Inoki New Japan Pro Wrestling 1972",
+      "source": "https://en.wikipedia.org/wiki/New_Japan_Pro-Wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Antonio Inoki",
+        "Karl Gotch"
+      ]
+    },
+    {
+      "id": "1972-01-20-one-million-unemployed",
+      "date": "1972-01-20",
+      "topic": "business",
+      "text": "20 January saw the number of people **out of work** in Britain pass **one million**, for the first time since the 1930s. When **Edward Heath's** Conservatives had come to power, less than two years before, it had been **582,000**. The miners were on strike at the same time, and are not in the figure, as a man on strike has a job, and is declining to do it. On **21 March** the Chancellor, **Anthony Barber**, answered with a Budget that cut taxes by **£1,200 million**. He wanted people to spend it. There was a short burst of growth, known as the **Barber Boom**, and then high inflation. The boom has his name on it. The **inflation** has been left for others to claim.",
+      "wiki": "1972 in the United Kingdom",
+      "youtube": "1972 unemployment one million Edward Heath news",
+      "source": "https://en.wikipedia.org/wiki/1972_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Anthony Barber"
+      ]
+    },
+    {
+      "id": "1972-01-20-dark-side-in-brighton",
+      "date": "1972-01-20",
+      "topic": "music",
+      "text": "20 January saw **Pink Floyd** give the first performance of ***The Dark Side of the Moon***, at the **Dome** in Brighton, and not finish it. The equipment broke down. The next night they got through to the end. On **17 February** they played it to the press at the **Rainbow Theatre** in London, under the title *A Piece for Assorted Lunatics*. **Michael Wale**, in *The Times*, was close to **tears**. *Melody Maker* liked the ideas, but found that the sound effects made it wonder whether it was in a **bird-cage** at London Zoo. The record itself did not come out for more than a **year**. Anyone who went to Brighton could say that they had heard it first, or at any rate some of it.",
+      "wiki": "The Dark Side of the Moon",
+      "youtube": "Pink Floyd 1972 Dark Side of the Moon live Rainbow Theatre",
+      "source": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-01-20-stevens-bockwinkel-awa",
+      "date": "1972-01-20",
+      "topic": "wrestling",
+      "text": "20 January saw **Ray Stevens** and **Nick Bockwinkel** win the **AWA** tag team championship in **Denver**. They beat **The Crusher**, who was **Reggie Lisowski**, and **Red Bastien**, by two falls to one. The last fall turned on a simple misfortune. Bastien was about to drop Stevens across his knee, and Bockwinkel **kicked** him in the stomach. They had been feuding with Bastien and The Crusher for some time, and went on with it afterwards in a series of **rematches**, and kept the titles. They held off **Billy Robinson** and the **Vachon Brothers** as well. It was a partnership that always seemed to have a **foot** free.",
+      "wiki": "Nick Bockwinkel",
+      "youtube": "Nick Bockwinkel Ray Stevens AWA tag team",
+      "source": "https://en.wikipedia.org/wiki/Nick_Bockwinkel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Ray Stevens (wrestler)",
+        "Red Bastien"
+      ]
+    },
+    {
+      "id": "1972-01-30-bloody-sunday",
+      "date": "1972-01-30",
+      "topic": "politics",
+      "text": "30 January saw soldiers of the **Parachute Regiment** open fire on people at a civil rights march in the **Bogside**, in **Derry**. They shot **26** unarmed civilians. **Thirteen** died that day, and a fourteenth man died four months later. The march had been against **internment**, the holding of suspects without trial. Many were hit as they ran away, and some while they were helping the **wounded**. An inquiry under **Lord Widgery**, the Lord Chief Justice, reported in April and largely cleared the soldiers. A second, under **Lord Saville**, was set up in 1998 and took twelve years. It found that none of the dead had been a threat. In **2010** the Prime Minister, **David Cameron**, told the Commons that what happened should **never** have happened.",
+      "wiki": "Bloody Sunday (1972)",
+      "youtube": "Bloody Sunday Derry 1972 documentary",
+      "source": "https://en.wikipedia.org/wiki/Bloody_Sunday_(1972)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bloody Sunday Inquiry"
+      ]
+    },
+    {
+      "id": "1972-01-30-monkhouse-golden-shot",
+      "date": "1972-01-30",
+      "topic": "film",
+      "text": "30 January saw **Bob Monkhouse** present ***The Golden Shot*** for the last time, or so it appeared. It was a live ITV game show in which contestants fired a **crossbow**, fixed to a television camera, at a target. It drew up to **17 million** viewers. **ATV** had dismissed him over a claim that he had taken **bribes** to put branded goods among the prizes, which he denied. **Norman Vaughan** took over, and found a live show hard going; **Charlie Williams**, a comedian who had been a footballer, lasted **six months**. In **July 1974** the company asked Monkhouse to come back. It had had two and a half years to look for someone else who could do it, and a live crossbow is a good test of a **presenter**.",
+      "wiki": "Bob Monkhouse",
+      "youtube": "Bob Monkhouse The Golden Shot ATV crossbow",
+      "source": "https://en.wikipedia.org/wiki/Bob_Monkhouse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "The Golden Shot",
+        "1972 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19720116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I'd Like to Teach the World to Sing (In Perfect Harmony)",
+          "by": "The New Seekers"
+        },
+        {
+          "pos": 2,
+          "title": "Mother of Mine",
+          "by": "Neil Reid"
+        },
+        {
+          "pos": 3,
+          "title": "A Horse with No Name",
+          "by": "America"
+        },
+        {
+          "pos": 4,
+          "title": "Brand New Key",
+          "by": "Melanie"
+        },
+        {
+          "pos": 5,
+          "title": "Softly Whispering I Love You",
+          "by": "Congregation"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mastermind",
+    "developer": "Mordecai Meirowitz",
+    "publisher": "Invicta Plastics",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Code-breaking",
+    "headline": "Four hidden pegs, and a plastics firm that took a chance",
+    "gameplay": "***Mastermind*** is a contest between two people and **six colours** of plastic peg. One player, the codemaker, chooses **four** and hides them behind a shield at the end of the board. The other tries to guess the colours and the order. After each guess the codemaker puts in small key pegs: a red or black one for each peg that is the right colour in the right place, and a white one for each that is the right colour in the wrong place. Nothing is said about which peg is which, and that is the game. The board has room for up to **twelve** guesses. **Invicta Plastics** has held the rights since **1971**, and always spelled it as two words, *Master Mind*.",
+    "reception": "The idea was older than the plastic. **Frank King** and others had already written a version for computers.",
+    "impact": "The box with the seated man in a suit and the woman standing behind him came in **1973**. The two models, **Bill Woodward** and **Cecilia Fung**, posed again in 2003.",
+    "wiki": "Mastermind (board game)",
+    "youtube": "Mastermind board game Invicta 1970s how to play",
+    "source": "https://en.wikipedia.org/wiki/Mastermind_(board_game)"
+  }
+};
+window.ALL_DATA['1972-02'] = {
+  "month": "1972-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-02-02-dublin-embassy-burned",
+      "date": "1972-02-02",
+      "topic": "politics",
+      "text": "2 February saw the **British Embassy** in **Dublin** burned down. It was three days after Bloody Sunday, and there had been a large march through the city, with black flags and black **coffins**. Some reached **Merrion Square**, where eight to ten thousand people were packed in front of the building. The staff had been taken out by the afternoon. From about **four o'clock** petrol bombs were thrown, without much result, until a man climbed across from the house next door and set light to an **upper floor**. The **fire brigade** could not get through the crowd. An insurance office in **Dún Laoghaire** and a number of British-owned shops were attacked as well. The **Electricity Supply Board** bought what was left of the embassy in 1973, and **restored** it.",
+      "wiki": "Burning of the British Embassy in Dublin",
+      "youtube": "British Embassy Dublin burning 1972 news",
+      "source": "https://en.wikipedia.org/wiki/Burning_of_the_British_Embassy_in_Dublin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bloody Sunday (1972)"
+      ]
+    },
+    {
+      "id": "1972-02-05-hereford-beat-newcastle",
+      "date": "1972-02-05",
+      "topic": "sport",
+      "text": "5 February saw **Hereford United**, of the Southern League, knock **Newcastle United** out of the **FA Cup**. No non-league side had beaten one from the First Division since **1949**. The first match had been drawn 2–2. In the replay, at **Edgar Street**, **Malcolm Macdonald** put Newcastle ahead with **eight minutes** to go. Then **Ronnie Radford**, a part-time **carpenter**, played a one-two on a pitch that was mostly mud, and hit the ball in from **30 yards**. Spectators in **parkas** ran on to the pitch. **Ricky George**, a substitute, got the winner in extra time. The BBC's man at the match was **John Motson**. Hereford lost to West Ham in the next round, and were voted into the **Football League** that summer.",
+      "wiki": "Hereford United 2–1 Newcastle United",
+      "youtube": "Hereford Newcastle 1972 Ronnie Radford goal Motson",
+      "source": "https://en.wikipedia.org/wiki/Hereford_United_2–1_Newcastle_United",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "John Motson",
+        "Ronnie Radford"
+      ]
+    },
+    {
+      "id": "1972-02-09-wings-nottingham",
+      "date": "1972-02-09",
+      "topic": "music",
+      "text": "9 February saw **Paul McCartney's** new group, **Wings**, play in public for the first time, at the **University of Nottingham**. It was his first public concert since the **Beatles'** American tour in 1966. It was the start of an impromptu tour of **universities**, with the band, among them his wife **Linda** and the guitarist **Henry McCullough**, driving themselves about in a **van**. They did **no Beatles songs**, so that no one should think they were trying to be the Beatles. Students who had come out for an ordinary evening therefore saw one of the most famous men in the world, and did not get a note of anything they **knew**.",
+      "wiki": "Paul McCartney and Wings",
+      "youtube": "Wings 1972 university tour Paul McCartney",
+      "source": "https://en.wikipedia.org/wiki/Paul_McCartney_and_Wings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-02-10-ziggy-at-the-toby-jug",
+      "date": "1972-02-10",
+      "topic": "music",
+      "text": "10 February saw **David Bowie** appear as **Ziggy Stardust** for the first time, in a pub in **Tolworth**. It was the **Toby Jug**, and about **60** people were there. A hairdresser, **Suzi Fussey**, had cut off his long fair hair, and later dyed it **red**. The Spiders from Mars were **Mick Ronson**, **Trevor Bolder** and **Mick Woodmansey**, and some of them had doubts about the clothes, until they found out what female fans thought. The mime artist **Lindsay Kemp** worked on the movement. For a while the crowds stayed small, and then they did not. The tour lasted until **July 1973**, and reached America and Japan. It is a long way to come from the **Kingston bypass**.",
+      "wiki": "Ziggy Stardust Tour",
+      "youtube": "David Bowie Ziggy Stardust 1972 first show",
+      "source": "https://en.wikipedia.org/wiki/Ziggy_Stardust_Tour",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ziggy Stardust (character)",
+        "Tolworth"
+      ]
+    },
+    {
+      "id": "1972-02-10-saltley-gate",
+      "date": "1972-02-10",
+      "topic": "business",
+      "text": "10 February saw the gates of a fuel depot at **Saltley**, in Birmingham, closed by order of the **chief constable**. Tens of thousands of tons of **coke** had been going out of it to the rest of the country, and miners from Yorkshire and South Wales had come to stop the lorries. On the last day workers from other Birmingham factories **joined** them, and there were upwards of **15,000** people in the road. **Sir Derrick Capper** shut the place \"in the interests of public safety\". A state of **emergency** had been declared the day before. The strike was as good as won, and the miners went back on **28 February**, with a better offer than an inquiry under **Lord Wilberforce** had recommended. It made the name of **Arthur Scargill**, until then an obscure official, who was not obscure **again**.",
+      "wiki": "Battle of Saltley Gate",
+      "youtube": "Saltley Gate 1972 miners pickets Arthur Scargill",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saltley_Gate",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 United Kingdom miners' strike"
+      ]
+    },
+    {
+      "id": "1972-02-13-sapporo-winter-olympics",
+      "date": "1972-02-13",
+      "topic": "sport",
+      "text": "13 February saw the end of the **Winter Olympics** in **Sapporo**, the first to be held outside Europe and North America. **Yukio Kasaya**, **Akitsugu Konno** and **Seiji Aochi** came first, second and third in the **70-metre ski jump**, for Japan. The country won three medals at its own Games, and that was all of them. **Ard Schenk**, of the Netherlands, took **three** golds in speed skating, and **Galina Kulakova**, of the Soviet Union, won all three of the women's cross-country races. Sapporo had been given the Games once before, for **1940**, and had lost them because of the **war**. **Great Britain** sent a team, and brought it all home again, without any **medals** to weigh it down.",
+      "wiki": "1972 Winter Olympics",
+      "youtube": "1972 Winter Olympics Sapporo highlights",
+      "source": "https://en.wikipedia.org/wiki/1972_Winter_Olympics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-02-14-fingerbobs",
+      "date": "1972-02-14",
+      "topic": "film",
+      "text": "14 February saw the first ***Fingerbobs***, on BBC1. **Yoffy**, played by the Canadian actor **Rick Jones**, makes animals out of **paper**, a glove and his own hand. **Fingermouse** is a grey paper cone with ears. **Gulliver**, a seagull, has a **ping-pong ball** for a head. In each ten-minute story they go off to collect things, such as pebbles or feathers, and at the end the things are made into something else. **Joanne and Michael Cole** thought of it, and also created ***Bod***. There were only **thirteen** episodes, and the BBC went on showing them until **December 1984**. Few programmes have been made with less, or got more out of a **ping-pong ball**.",
+      "wiki": "Fingerbobs",
+      "youtube": "Fingerbobs 1972 BBC Yoffy Fingermouse",
+      "source": "https://en.wikipedia.org/wiki/Fingerbobs",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in British television"
+      ]
+    },
+    {
+      "id": "1972-02-19-chicory-tip-synthesiser",
+      "date": "1972-02-19",
+      "topic": "music",
+      "text": "19 February saw **Chicory Tip**, a group from Kent, get to No. 1 with ***Son of My Father***. It is remembered as the first British chart-topper to be led by a **synthesiser**. **Giorgio Moroder** had written the song, and it had been a German one, about the sun shining at **night**. **Pete Bellotte** wrote English words, and Moroder's own version sold nothing in Britain. Chicory Tip recorded theirs on **Christmas Eve**, in **George Martin's** studio, where **Chris Thomas** worked the **Moog**. They seem to have had trouble hearing the words, as theirs are not the same. It stayed for **three weeks**. Football crowds then took the tune, and put in words of their **own**.",
+      "wiki": "Son of My Father",
+      "youtube": "Chicory Tip Son of My Father 1972 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Son_of_My_Father",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British music",
+        "Chicory Tip"
+      ]
+    },
+    {
+      "id": "1972-02-19-give-ireland-back",
+      "date": "1972-02-19",
+      "topic": "music",
+      "text": "19 February saw the **BBC** ban ***Give Ireland Back to the Irish***, the first single by **Wings**. **Paul and Linda McCartney** had written it at once after **Bloody Sunday**, and it was recorded on **1 February**, two days later, at Abbey Road. McCartney had never put out a plainly **political** song before. He guessed that disc jockeys might be told not to play it, so he put another version on the **back**, without any words. Other broadcasters banned it as well. It reached **No. 16** in Britain all the same, and **No. 1** in Ireland and in Spain. The group's next single was ***Mary Had a Little Lamb***, to which the authorities had no **objection**.",
+      "wiki": "Give Ireland Back to the Irish",
+      "youtube": "Wings Give Ireland Back to the Irish 1972",
+      "source": "https://en.wikipedia.org/wiki/Give_Ireland_Back_to_the_Irish",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Paul McCartney and Wings",
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-02-21-nixon-in-china",
+      "date": "1972-02-21",
+      "topic": "politics",
+      "text": "21 February saw **Richard Nixon** arrive in **Beijing**, the first American president to visit the People's Republic of **China**. The two countries had not been on official terms for **23 years**. **Mao Zedong** sent for him almost at once. He was much more ill than the Americans knew, and the meeting was short. The talking was done with **Zhou Enlai**, the premier. Nixon saw the **Great Wall**, and said that it was a great wall. His wife, **Pat**, went to the zoo and admired the **pandas**, and Zhou gave the United States two, **Ling-Ling** and **Hsing-Hsing**. He stayed a **week**. Full diplomatic relations were not agreed until **1979**, when Nixon had been out of office for more than four years, and the pandas were still there.",
+      "wiki": "1972 visit by Richard Nixon to China",
+      "youtube": "Nixon in China 1972 Mao handshake news",
+      "source": "https://en.wikipedia.org/wiki/1972_visit_by_Richard_Nixon_to_China",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Richard Nixon"
+      ]
+    },
+    {
+      "id": "1972-02-22-aldershot-bomb",
+      "date": "1972-02-22",
+      "topic": "politics",
+      "text": "22 February saw a car bomb go off at the headquarters of the **16th Parachute Brigade**, in **Aldershot**. The **Official IRA** said that it was revenge for Bloody Sunday. The car had been left outside the **officers' mess**, with 280 pounds of explosive in it, and it went up at **12.40**. The regiment was **abroad**. Those who were killed were five women who worked there, a **gardener**, and **Father Gerard Weston**, a Catholic priest who was an army chaplain. Another **19** people were hurt. **Noel Jenkinson** was convicted for his part in it. In May the Official IRA declared a **ceasefire**, and kept to it, and the campaign of bombs in England was carried on by the other one.",
+      "wiki": "1972 Aldershot bombing",
+      "youtube": "Aldershot bombing 1972 news",
+      "source": "https://en.wikipedia.org/wiki/1972_Aldershot_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19720220/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Son of My Father",
+          "by": "Chicory Tip"
+        },
+        {
+          "pos": 2,
+          "title": "Telegram Sam",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 3,
+          "title": "American Pie",
+          "by": "Don McLean"
+        },
+        {
+          "pos": 4,
+          "title": "Look Wot You Dun",
+          "by": "Slade"
+        },
+        {
+          "pos": 5,
+          "title": "Without You",
+          "by": "Nilsson"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Fireball",
+    "developer": "Ted Zale",
+    "publisher": "Bally",
+    "platforms": [
+      "Pinball"
+    ],
+    "genre": "Pinball",
+    "headline": "A god of fire, and a floor that will not keep still",
+    "gameplay": "***Fireball*** has a disc in the middle of the table that never stops **spinning**, and sends the ball off in whatever direction it pleases. **Ted Zale** designed it. The flippers are odd as well. Hit the blue mushroom bumper and they close up, until the gap between them is **smaller** than the ball; hit a yellow one and they move apart again. There are two pits, named after **Odin** and **Wotan**, and each can hold a ball prisoner. Another, the \"messenger\", waits in a channel. Knock it against its target and the prisoners are let go, so that several balls are in play at **once**. **Dave Christensen** painted the backglass, with a burning man taken from a comic book.",
+    "reception": "*Playboy* called it **\"perfect pinball\"**. Others thought it possibly the finest electro-mechanical table ever made.",
+    "impact": "Bally used the name on **three** more machines, among them *Fireball II* in **1981**.",
+    "wiki": "Fireball (pinball)",
+    "youtube": "Bally Fireball 1972 pinball gameplay",
+    "source": "https://en.wikipedia.org/wiki/Fireball_(pinball)"
+  }
+};
+window.ALL_DATA['1972-03'] = {
+  "month": "1972-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-03-03-pioneer-10",
+      "date": "1972-03-03",
+      "topic": "science",
+      "text": "3 March, by London time, saw **Pioneer 10** launched from **Cape Canaveral**, bound for **Jupiter**. In Florida it was still the evening of the 2nd. No spacecraft had crossed the **asteroid belt** before, and it was not certain that one could. Pioneer went in during July and came out in **February 1973**, undamaged. It passed Jupiter that December, and sent back more than **500** pictures. After that it was going too fast to be held by the **Sun**. **Carl Sagan** had asked for it to carry a message, so there is a gold-coloured **plaque** on board, with drawings of a man and a woman, and a set of diagrams showing where they **live**.",
+      "wiki": "Pioneer 10",
+      "youtube": "Pioneer 10 launch 1972 NASA Jupiter plaque",
+      "source": "https://en.wikipedia.org/wiki/Pioneer_10",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1972-03-04-stoke-league-cup",
+      "date": "1972-03-04",
+      "topic": "sport",
+      "text": "4 March saw **Stoke City** win the **League Cup**, their first major trophy in **109 years**. They beat **Chelsea** 2–1 at Wembley, before **97,852** people, about 35,000 of whom had come from Stoke. Chelsea had won a cup in each of the last two seasons, and were expected to win this one. **Terry Conroy** scored for Stoke after five minutes. **Peter Osgood** equalised just before half-time. The winner came after **73 minutes** from **George Eastham**, who was a veteran, and **Gordon Banks** made sure of it at the other end. The cup went round the town on an **open-top bus**. Stoke have not won another, so it may be as well that they did it **properly**.",
+      "wiki": "1972 Football League Cup final",
+      "youtube": "Stoke City Chelsea 1972 League Cup Final George Eastham",
+      "source": "https://en.wikipedia.org/wiki/1972_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-03-06-new-japan-first-show",
+      "date": "1972-03-06",
+      "topic": "wrestling",
+      "text": "6 March saw the first show by **New Japan Pro-Wrestling**, at the **Ota Ward Gymnasium** in Tokyo. **5,000** people came. It was called the *Opening Series*, which was accurate. **Antonio Inoki**, the founder, met **Karl Gotch** in his first match for the company. Gotch taught a hard, plain way of wrestling, with holds that hurt, and with his pupils it grew into what the Japanese call **strong style**. New Japan had no television contract yet; that came the next **year**. Its biggest show is now held every **4 January**, at the Tokyo Dome, and it is by some way the largest promotion in the country. In March 1972 it was a **gymnasium** and an idea.",
+      "wiki": "New Japan Pro-Wrestling",
+      "youtube": "New Japan Pro Wrestling 1972 Inoki Karl Gotch",
+      "source": "https://en.wikipedia.org/wiki/New_Japan_Pro-Wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Karl Gotch",
+        "Antonio Inoki"
+      ]
+    },
+    {
+      "id": "1972-03-11-nilsson-without-you",
+      "date": "1972-03-11",
+      "topic": "music",
+      "text": "11 March saw **Nilsson** get to No. 1 with ***Without You***, and stay for **five weeks**. The song was by **Pete Ham** and **Tom Evans**, of **Badfinger**. Ham had the verse and Evans had the chorus, from two songs that neither could finish. **Harry Nilsson** heard it and took it for one by the **Beatles**. He wanted to sing it alone at a piano. The producer, **Richard Perry**, talked him into an **orchestra**. It was No. 1 in America as well. **Paul McCartney** has called it \"the killer song of all time\". Badfinger had left it on an LP, in **1970**, and never made a single of it. Of the money that it earned, its two writers saw very **little**, and both later took their own lives.",
+      "wiki": "Without You (Badfinger song)",
+      "youtube": "Harry Nilsson Without You 1972",
+      "source": "https://en.wikipedia.org/wiki/Without_You_(Badfinger_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-03-24-the-godfather",
+      "date": "1972-03-24",
+      "topic": "film",
+      "text": "24 March saw ***The Godfather*** go on general release in the United States. **Francis Ford Coppola** directed it, and wrote it with **Mario Puzo**, whose novel had come out in 1969. **Marlon Brando** is **Vito Corleone**, the head of a family in the Mafia, and **Al Pacino** is **Michael**, the son who means to have nothing to do with it. **Paramount** had bought the book for **$80,000** before it was popular. Several directors turned the film down before Coppola was asked, and the studio then argued with him about **Brando** and about **Pacino**. **Nino Rota** wrote the music. It was the year's biggest film, and for a while the biggest there had ever been. The studio did not turn down the **sequel**.",
+      "wiki": "The Godfather",
+      "youtube": "The Godfather 1972 trailer Marlon Brando",
+      "source": "https://en.wikipedia.org/wiki/The_Godfather",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Godfather"
+      ]
+    },
+    {
+      "id": "1972-03-24-direct-rule",
+      "date": "1972-03-24",
+      "topic": "politics",
+      "text": "24 March saw **Edward Heath** announce that **Northern Ireland** would be governed from London. It had had a parliament of its own, at **Stormont**, for half a century. Heath wanted control of **security** moved to Westminster, and the Unionist government of **Brian Faulkner** would not hand it over, so he suspended the parliament. A new minister was appointed, the **Secretary of State for Northern Ireland**, and the job went to **William Whitelaw**. It was called a **temporary** measure, and the word was in the title of the Act. It lasted for **26 years** running. It stopped in **1998**, came back when needed, and finished in May **2007**.",
+      "wiki": "Direct rule (Northern Ireland)",
+      "youtube": "Stormont suspended 1972 direct rule Heath Whitelaw",
+      "source": "https://en.wikipedia.org/wiki/Direct_rule_(Northern_Ireland)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "William Whitelaw, 1st Viscount Whitelaw",
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-03-25-eurovision-edinburgh",
+      "date": "1972-03-25",
+      "topic": "music",
+      "text": "25 March saw the **Eurovision Song Contest** held in **Edinburgh**, which had not won it. **Monaco** had, in 1971, and had no suitable hall. The Spanish and German broadcasters were asked next, and declined, and the **BBC** took it on. The former ballerina **Moira Shearer** presented it, at the **Usher Hall**. **Vicky Leandros**, who was Greek, won it for **Luxembourg**, in French, with a song written partly by her **father**. **The New Seekers** were second for Britain, with ***Beg, Steal or Borrow***. It was the **eighth** time that the United Kingdom had finished second. **Ireland** sang in Irish, for the only time in the contest, and the votes were shown on a giant **screen**.",
+      "wiki": "Eurovision Song Contest 1972",
+      "youtube": "Eurovision 1972 Vicky Leandros Apres toi",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1972",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Beg, Steal or Borrow"
+      ]
+    },
+    {
+      "id": "1972-03-26-bradford-trolleybuses",
+      "date": "1972-03-26",
+      "topic": "business",
+      "text": "26 March saw the last **trolleybuses** in Britain run, in **Bradford**. They were buses that took their power from **overhead wires**, so they were quiet, made no smoke, and could not go anywhere without wires. Bradford and **Leeds** had opened the first two systems in the country on the same day, **20 June 1911**, though in Bradford the public had to wait four days to get on. The city had even built the bodies of some of them itself. By the end its system was the **oldest in the world** still running, and that honour then passed to **Shanghai**. Fifty years later cities all over Britain were buying electric **buses** again, and were very pleased with the idea.",
+      "wiki": "Trolleybuses in Bradford",
+      "youtube": "Bradford trolleybus last day 1972",
+      "source": "https://en.wikipedia.org/wiki/Trolleybuses_in_Bradford",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-03-29-tutankhamun-exhibition",
+      "date": "1972-03-29",
+      "topic": "science",
+      "text": "29 March saw the **Queen** open an exhibition of the treasures of **Tutankhamun** at the **British Museum**. It had taken a year to negotiate. **Fifty** objects were chosen, seventeen of which had never left Egypt before, and they came on two civil flights and one by the **Royal Air Force**. One of them was the gold **death mask**. The insurance was for **£9.06 million**. More than **30,000** people came in the first week, and it was kept open for an extra **three months**. By the time it closed, at the end of the year, **1.6 million** had been round. The profit, **£600,000**, went to save the temples at **Philae** from the water. The king himself had been left at **home**.",
+      "wiki": "Exhibitions of artifacts from the tomb of Tutankhamun",
+      "youtube": "Tutankhamun exhibition British Museum 1972 queue",
+      "source": "https://en.wikipedia.org/wiki/Exhibitions_of_artifacts_from_the_tomb_of_Tutankhamun",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Tutankhamun"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19720319/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Without You",
+          "by": "Nilsson"
+        },
+        {
+          "pos": 2,
+          "title": "Beg, Steal or Borrow",
+          "by": "The New Seekers"
+        },
+        {
+          "pos": 3,
+          "title": "American Pie",
+          "by": "Don McLean"
+        },
+        {
+          "pos": 4,
+          "title": "Alone Again (Naturally)",
+          "by": "Gilbert O'Sullivan"
+        },
+        {
+          "pos": 5,
+          "title": "Meet Me on the Corner",
+          "by": "Lindisfarne"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Killer Shark",
+    "developer": "Sega",
+    "publisher": "Sega",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooting",
+    "headline": "One shark, one harpoon gun, several turns",
+    "gameplay": "***Killer Shark*** gives the player a light gun made to look like a **harpoon**, and a view of the sea with one shark in it. The shark moves about, and then comes straight at the player, who has to shoot it. A hit makes it **thrash**. None of this is video. The shark is a set of **drawings** on a turning disc, thrown on to a mirror and from there on to a sheet of **frosted glass**, so that it swims by means of a motor. The sound comes from an **eight-track cartridge**, of the kind made for playing music in cars. On the outside of the machine are another shark and a scuba **diver**, who does not come into the game, and may be glad of it.",
+    "reception": "It is said to have been the first arcade game about a **shark**. It did not become widely known at the time.",
+    "impact": "In ***Jaws***, in **1975**, a man plays it near the beach, when everyone wrongly believes that the shark is dead. It was much more popular **afterwards**.",
+    "wiki": "Killer Shark (arcade game)",
+    "youtube": "Sega Killer Shark 1972 arcade Jaws",
+    "source": "https://en.wikipedia.org/wiki/Killer_Shark_(arcade_game)",
+    "also": [
+      "Jaws (film)"
+    ]
+  }
+};
+window.ALL_DATA['1972-04'] = {
+  "month": "1972-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-04-04-newsround",
+      "date": "1972-04-04",
+      "topic": "film",
+      "text": "4 April saw the first ***John Craven's Newsround***, on BBC1. It was a news programme for **children**, one of the first in the world, and was meant to be a short series. **Edward Barnes** created it with **John Craven**, who came from Leeds, had left school at **16**, and had learned journalism on the magazine of a copper works. The BBC's news department supplied the pictures and the correspondents, and the children's department decided what went in. Craven stayed until **1989**. In **1986** it was the first programme in Britain to report the loss of the space shuttle ***Challenger***, so a great many **adults** were told by children what had happened. It is still going, and has long since stopped being a **short series**.",
+      "wiki": "Newsround",
+      "youtube": "John Craven's Newsround 1970s BBC",
+      "source": "https://en.wikipedia.org/wiki/Newsround",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British television",
+        "John Craven"
+      ]
+    },
+    {
+      "id": "1972-04-06-ford-granada",
+      "date": "1972-04-06",
+      "topic": "business",
+      "text": "6 April saw **Ford** put the **Granada** on sale in Britain, in place of the **Zephyr**. It was a large car for people with a position to keep up, and could be had as a saloon, a coupé or an estate. The British and German branches of the company had always designed their own. Now one car did for both, and was built at **Dagenham** and at **Cologne**. **Granada**, the television company, went to court to keep the name to itself, and lost. The cheaper versions were called **Consul** until 1975. It was a success with **taxi** firms and with the police, and other companies cut it up to make limousines and **hearses**, so that a career could begin and end in a **Granada**.",
+      "wiki": "Ford Granada (Europe)",
+      "youtube": "Ford Granada Mark 1 1972 advert",
+      "source": "https://en.wikipedia.org/wiki/Ford_Granada_(Europe)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-04-11-sorry-i-havent-a-clue",
+      "date": "1972-04-11",
+      "topic": "film",
+      "text": "11 April saw **BBC Radio 4** broadcast the first ***I'm Sorry I Haven't a Clue***, which called itself \"the antidote to **panel games**\". **Graeme Garden** thought of it. He was one of the writers of ***I'm Sorry, I'll Read That Again***, a sketch show, and what he wanted was a programme with no **script**. Two teams of comedians were given silly things to do, and there was no way of winning. In the pilot **Bill Oddie** and **Tim Brooke-Taylor** sang the words of one song to the **tune** of another. The jazz trumpeter **Humphrey Lyttelton** became the chairman, and stayed until his death in **2008**. **Jack Dee** took over the next year. No points have ever been **awarded**, so no one knows who is ahead.",
+      "wiki": "I'm Sorry I Haven't a Clue",
+      "youtube": "I'm Sorry I Haven't a Clue Humphrey Lyttelton early episode",
+      "source": "https://en.wikipedia.org/wiki/I'm_Sorry_I_Haven't_a_Clue",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom",
+        "Humphrey Lyttelton"
+      ]
+    },
+    {
+      "id": "1972-04-15-amazing-grace-pipes",
+      "date": "1972-04-15",
+      "topic": "music",
+      "text": "15 April saw the **Royal Scots Dragoon Guards** get to No. 1 with ***Amazing Grace***, and hold the position for **five weeks**. They were a regiment of the British Army, and the record was made by their **pipes and drums** and their military band. The hymn had been in the charts already, sung by **Judy Collins** with only a chorus behind her. The regiment took its arrangement from hers, with a single **bagpipe** in place of the single voice, and slowed it down, because of what bagpipes are. It was No. 1 in Australia, Canada and South Africa as well, and had sold over **seven million** by 1977. No other hit of the year came from people who could, if necessary, have **invaded**.",
+      "wiki": "Amazing Grace",
+      "youtube": "Royal Scots Dragoon Guards Amazing Grace 1972",
+      "source": "https://en.wikipedia.org/wiki/Amazing_Grace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Royal Scots Dragoon Guards",
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-04-16-elo-first-concert",
+      "date": "1972-04-16",
+      "topic": "music",
+      "text": "16 April saw the **Electric Light Orchestra** play their first concert, at the **Greyhound** in Croydon. **Roy Wood** and **Jeff Lynne** came from the **Move**, who had plenty of hits, and wanted a group that could do rock music with **cellos** in it. They had kept the Move going for another album to pay for it. There were **nine** people on the stage, among them three cellists, a violinist and a **French horn**. It did not last. One cellist left, and then Wood himself did, with two of the others, to start **Wizzard**. The papers thought that ELO would fold without him. Lynne carried on for another **fourteen years**, and sold a very large number of records, with the **strings** left in.",
+      "wiki": "Electric Light Orchestra",
+      "youtube": "Electric Light Orchestra 1972 live Roy Wood Jeff Lynne",
+      "source": "https://en.wikipedia.org/wiki/Electric_Light_Orchestra",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-04-21-apollo-16",
+      "date": "1972-04-21",
+      "topic": "science",
+      "text": "21 April saw **John Young** and **Charles Duke** land on the **Moon**, in *Orion*. It was the last landing but one. They were **six hours** late, because the engine of the other spacecraft, with **Ken Mattingly** in it, had given trouble, and NASA had thought of bringing everybody home. They stayed for **71 hours**. The place had been chosen because scientists believed that it had been made by **volcanoes**. They found no sign of any, and brought back the largest rock of the whole **Apollo** programme, called **Big Muley**, after a geologist. Young also drove the lunar car about as hard as it would go, for a film camera, in what NASA called the **\"Grand Prix\"**. There were no other **entrants**.",
+      "wiki": "Apollo 16",
+      "youtube": "Apollo 16 1972 lunar rover Grand Prix John Young",
+      "source": "https://en.wikipedia.org/wiki/Apollo_16",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1972-04-21-ray-mendoza-fifth",
+      "date": "1972-04-21",
+      "topic": "wrestling",
+      "text": "21 April saw **Ray Mendoza** win the **NWA world light heavyweight** title in Mexico City, for the **fifth** time. **El Solitario** had held it for more than a year, until **David Morgan** took it on **17 March**, and Morgan had it for five weeks. Mendoza was 42, and really called **José Díaz Velázquez**. He had been a baker and then a boxer, until some wrestlers with whom he was **sparring** hurt his back and ended that. In 1959 he had been the first **Mexican** to win this title. On **13 June** he lost it again, to **Alfonso Dantés**, in Tijuana. He would hold it once more, for a record **six**. All five of his sons became wrestlers too, and were known as **Los Villanos**, or the Villains.",
+      "wiki": "Ray Mendoza",
+      "youtube": "Ray Mendoza luchador",
+      "source": "https://en.wikipedia.org/wiki/Ray_Mendoza",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "NWA World Light Heavyweight Championship",
+        "1972 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1972-04-22-rowing-the-pacific",
+      "date": "1972-04-22",
+      "topic": "sport",
+      "text": "22 April saw **John Fairfax** and **Sylvia Cook** arrive in **Australia** in a rowing boat. They had set out from **San Francisco** almost exactly a year before, on **26 April 1971**, and were the first people to row across the **Pacific**. She was the first woman to row any ocean. Fairfax had already done the **Atlantic**, alone, in 1969. He had been a smuggler for some pirates, and had once planned to be killed by a **jaguar**, but changed his mind and shot it. She had answered an advertisement that he put in ***The Times***. **Uffa Fox** designed the boat, *Britannia II*. Cook later worked for **B&Q**, in Surrey, where most of the people she worked with had no idea that she had done anything of the **sort**.",
+      "wiki": "Sylvia Cook",
+      "youtube": "John Fairfax Sylvia Cook row Pacific 1972 Britannia II",
+      "source": "https://en.wikipedia.org/wiki/Sylvia_Cook",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "John Fairfax (rower)",
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-04-30-brighton-belle",
+      "date": "1972-04-30",
+      "topic": "business",
+      "text": "30 April saw the last journey of the ***Brighton Belle***, from London to Brighton. It had begun in **1933**, and was the only electric train in the world made up entirely of **Pullman** cars. The carriages had last been overhauled in **1955**, and gave a poor ride by the standards of the day. There were **protests**, but British Rail did not think that they were worth replacing. Every one of them was saved. Most were bought by **breweries**, to be fixed to the side of a pub and used as a restaurant, until someone found out what it cost to look after them. The **Orient Express** company collected some later. A group has been trying since **2009** to put the train back on the line.",
+      "wiki": "Brighton Belle",
+      "youtube": "Brighton Belle last run 1972",
+      "source": "https://en.wikipedia.org/wiki/Brighton_Belle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19720416/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Amazing Grace",
+          "by": "The Pipes and Drums and the Military Band of the Royal Scots Dragoon Guards"
+        },
+        {
+          "pos": 2,
+          "title": "Without You",
+          "by": "Nilsson"
+        },
+        {
+          "pos": 3,
+          "title": "Back Off Boogaloo",
+          "by": "Ringo Starr"
+        },
+        {
+          "pos": 4,
+          "title": "Sweet Talking Guy",
+          "by": "The Chiffons"
+        },
+        {
+          "pos": 5,
+          "title": "Until It's Time for You to Go",
+          "by": "Elvis Presley"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Empire",
+    "developer": "Peter Langston",
+    "publisher": "Evergreen State College",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Strategy",
+    "headline": "World conquest, one order at a time",
+    "gameplay": "***Empire*** is a war game for a room full of people who need never be in the **room**. The world is divided into **sectors**, some good for farming and some for industry, and each player has a country in it. What the land produces is used to build armies and ships. Orders are typed in whenever it suits, and the computer carries them out in rounds, which may last a few hours or a whole **day**. A short game takes an evening. An ordinary one takes **months**, and a big one a **year**. **Peter Langston** wrote it in BASIC, on a Hewlett-Packard computer at **Evergreen State College**, and took the name from a board game played at **Reed College**. Others soon joined in and added to it.",
+    "reception": "When the college's computer was retired the game was **lost** with it. Two people who missed it each wrote a new one from **scratch**.",
+    "impact": "Langston rewrote it later, at **Harvard**, and shared it, and then regretted what others did to it. Many versions have been made since, on every kind of **machine**.",
+    "wiki": "Empire (1972 video game)",
+    "youtube": "Empire 1972 Peter Langston mainframe wargame",
+    "source": "https://en.wikipedia.org/wiki/Empire_(1972_video_game)"
+  }
+};
+window.ALL_DATA['1972-05'] = {
+  "month": "1972-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-05-06-leeds-win-fa-cup",
+      "date": "1972-05-06",
+      "topic": "sport",
+      "text": "6 May saw **Leeds United** win the **FA Cup** for the first time, by beating **Arsenal**, the holders, 1–0. It was the centenary of the first final. **Mick Jones** crossed the ball in the **53rd minute**, and **Allan Clarke**, whose nickname was **Sniffer**, headed it in from fifteen yards. It had begun badly. Clarke fouled **Alan Ball** within five seconds, and the first booking came in the **second minute**. Two days later Leeds could have won the League as well, but lost to **Wolves**. The song ***Leeds! Leeds! Leeds!*** was made for the final and is still sung. It has not had to be **rewritten**, as they have not won the FA Cup since.",
+      "wiki": "1972 FA Cup final",
+      "youtube": "Leeds Arsenal 1972 FA Cup Final Allan Clarke goal",
+      "source": "https://en.wikipedia.org/wiki/1972_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-05-08-derby-champions",
+      "date": "1972-05-08",
+      "topic": "sport",
+      "text": "8 May saw **Derby County** win the League for the first time in their **88 years**, without playing. They had finished their matches, and were top by a **point**, but **Leeds** and **Liverpool** each had one left, and either could overtake them. **Peter Taylor**, the assistant manager, took the players to **Majorca**. **Brian Clough**, the manager, took his parents to the **Isles of Scilly**. Leeds lost to Wolves, Liverpool drew at Arsenal, and Derby heard on their holidays that they were champions. Less than two weeks earlier Clough and Taylor had **resigned**, to go to **Coventry**, and had come back a few hours later for more money. The team got the title for doing nothing, which is not how Clough usually described his **methods**.",
+      "wiki": "Brian Clough",
+      "youtube": "Derby County 1972 champions Brian Clough",
+      "source": "https://en.wikipedia.org/wiki/Brian_Clough",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971–72 Football League",
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-05-17-spurs-first-uefa-cup",
+      "date": "1972-05-17",
+      "topic": "sport",
+      "text": "17 May saw **Tottenham Hotspur** win the first **UEFA Cup**, a competition for clubs from all over Europe, by beating **Wolverhampton Wanderers**. No European final had been between two teams from the same country before. It was over two matches. In the first, at **Molineux** on 3 May, Spurs won **2–1**, and **Martin Chivers** got the winner near the end with a shot from **25 yards**. The second, at White Hart Lane, was drawn **1–1**, so it finished 3–2. Both clubs had travelled a long way to get there. They could have settled it more **cheaply**, as they had been playing each other in the First Division all year for **nothing**.",
+      "wiki": "1972 UEFA Cup final",
+      "youtube": "Tottenham Wolves 1972 UEFA Cup Final Martin Chivers",
+      "source": "https://en.wikipedia.org/wiki/1972_UEFA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-05-18-qe2-bomb-threat",
+      "date": "1972-05-18",
+      "topic": "politics",
+      "text": "18 May saw four men from the **Special Air Service** and the **Special Boat Service** parachute into the **Atlantic**, to look for a bomb on the ***Queen Elizabeth 2***. She was on her way from New York to **Southampton**. Someone had demanded a **ransom**, and said that there were explosives on board. The crew had already searched, and had found nothing. The four were picked up out of the sea and searched the ship again, and they found nothing **either**. There had never been a bomb. The **FBI** arrested the man who had made it up. The passengers could go home and tell people that soldiers had dropped out of the **sky** to join them, which is not something that the brochure had **promised**.",
+      "wiki": "Queen Elizabeth 2",
+      "youtube": "QE2 bomb threat 1972 SAS parachute",
+      "source": "https://en.wikipedia.org/wiki/Queen_Elizabeth_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-05-20-metal-guru",
+      "date": "1972-05-20",
+      "topic": "music",
+      "text": "20 May saw **T. Rex** get to No. 1 with ***Metal Guru***, for the first of **four** weeks. It was their fourth chart-topper in little more than a year, and the craze was called **\"T. Rextasy\"**. **Marc Bolan** had recorded the basic track in March, at a **château** in France, and the guitars, the orchestra and the high voices were added a few weeks later. The high voices belonged to two Americans, **Flo and Eddie**. The appetite for anything by Bolan was so great that his old record company put out two sets of **old** recordings, and both of them topped the album chart. It was also his **last** No. 1. He had no way of knowing it, and nothing in the record suggests that he **did**.",
+      "wiki": "Metal Guru",
+      "youtube": "T. Rex Metal Guru 1972 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Metal_Guru",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-05-22-cecil-day-lewis",
+      "date": "1972-05-22",
+      "topic": "deaths",
+      "text": "22 May saw the death of **Cecil Day-Lewis**, the Poet Laureate, at **68**. He had cancer, and died at **Lemmons**, the house north of London where he and his wife were staying with **Kingsley Amis** and his family. He had been appointed in **1968**. Opinions had been asked for first. One professor said that he wrote \"run of the mill poetry\", while the chairman of the Poetry Society called him \"a good **administrative** poet\" and \"a **safe bet**\". He also wrote detective stories, as **Nicholas Blake**. The detective was **Nigel Strangeways**. His son **Daniel**, who was fifteen, became an actor, and would not have been called a safe bet by **anyone**.",
+      "wiki": "Cecil Day-Lewis",
+      "youtube": "Cecil Day-Lewis poet laureate reading",
+      "source": "https://en.wikipedia.org/wiki/Cecil_Day-Lewis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-05-22-strongbow-and-king",
+      "date": "1972-05-22",
+      "topic": "wrestling",
+      "text": "22 May saw **Chief Jay Strongbow** and **Sonny King** win the **WWWF** tag team title from **Baron Mikel Scicluna** and **King Curtis Iaukea**. King, whose real name was **Larry Johnson**, had been a professional **boxer**, and was one of the first black wrestlers to hold a championship in the company. He had turned the job down when it was first offered. King Curtis had won his share of the title in February, and had royal connections of a sort, as his great-grandfather had been a **chamberlain** to the King of Hawaii. The new champions lasted five weeks. On **27 June** they lost to **Mr. Fuji** and **Professor Toru Tanaka**. Strongbow won it again in **1976**, with a different partner, named **Billy White Wolf**.",
+      "wiki": "Chief Jay Strongbow",
+      "youtube": "Chief Jay Strongbow Sonny King WWWF 1972",
+      "source": "https://en.wikipedia.org/wiki/Chief_Jay_Strongbow",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Sonny King (wrestler)",
+        "King Curtis Iaukea"
+      ]
+    },
+    {
+      "id": "1972-05-24-spaghetti-junction",
+      "date": "1972-05-24",
+      "topic": "business",
+      "text": "24 May saw the opening of the **Gravelly Hill Interchange**, in Birmingham, which had been known for seven years as **Spaghetti Junction**. **Roy Smith**, of the *Birmingham Evening Mail*, had seen the plans in **1965**. He wrote that it looked like a cross between a plate of spaghetti and a failed attempt at a **Staffordshire knot**, and **Alan Eaglesfield** wrote the headline. It has five levels, **559** concrete columns, and room below for two railways, three canals and two rivers. It joined up the last piece of the **M6**, so that a driver could go from **Rugby** to **Carlisle**, more than 200 miles, without leaving the motorway. He could also do so without meaning to, if he took the wrong **strand**.",
+      "wiki": "Spaghetti Junction, Birmingham",
+      "youtube": "Spaghetti Junction opening 1972 Birmingham M6",
+      "source": "https://en.wikipedia.org/wiki/Spaghetti_Junction,_Birmingham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-05-24-rangers-barcelona",
+      "date": "1972-05-24",
+      "topic": "sport",
+      "text": "24 May saw **Rangers** win the **European Cup Winners' Cup**, by beating **Dynamo Moscow** 3–2 in **Barcelona**. They had lost two European finals before. They were three goals up soon after half-time, and Dynamo, the first Soviet team to reach a **final**, got two back. A minute from the end hundreds of Rangers supporters ran on to the pitch, and had to be cleared off so that it could **end**. When it did, they came back. **John Greig**, the captain, was given the cup **indoors**. The team are known as the **Barcelona Bears**. They were not allowed to defend the trophy, which was as near as they got to a **parade**.",
+      "wiki": "1972 European Cup Winners' Cup final",
+      "youtube": "Rangers Dynamo Moscow 1972 Cup Winners Cup Final",
+      "source": "https://en.wikipedia.org/wiki/1972_European_Cup_Winners'_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-05-28-duke-of-windsor",
+      "date": "1972-05-28",
+      "topic": "deaths",
+      "text": "28 May saw the death of the **Duke of Windsor**, at **77**, at his house in **Paris**. He had been **King Edward VIII** for less than a year, in 1936, and gave it up to marry **Wallis Simpson**, an American who was getting her second **divorce**. They had lived in France for most of the time since. The **Queen**, his niece, was on a state visit to Paris, and went to see him **ten days** before. He was buried at **Windsor**, on **5 June**. He had been king of the United Kingdom, Canada, Australia and several other places, and Emperor of **India**, and had then spent 35 years without any particular **occupation**.",
+      "wiki": "Edward VIII",
+      "youtube": "Duke of Windsor death 1972 funeral Edward VIII",
+      "source": "https://en.wikipedia.org/wiki/Edward_VIII",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-05-30-battersea-big-dipper",
+      "date": "1972-05-30",
+      "topic": "business",
+      "text": "30 May saw an accident on the **Big Dipper** at the **Battersea Park** funfair, in which **five** children were killed and **thirteen** people hurt. A train came off the rope that was hauling it up, and the brake that should have stopped it from running back **failed**, so it rolled back to the station and hit the other train. The Big Dipper was made of **wood**, had been there since the **Festival of Britain** in 1951, and had been badly damaged by a fire in **1970**. It was closed, and never ran again. Another of the rides, the **Jetstream**, was sold to Belle Vue, in Manchester. The site of the fair was later **levelled**, and used for exhibitions.",
+      "wiki": "Battersea Park",
+      "youtube": "Battersea Park funfair Big Dipper 1972 accident",
+      "source": "https://en.wikipedia.org/wiki/Battersea_Park",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19720521/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Metal Guru",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 2,
+          "title": "Could It Be Forever / Cherish",
+          "by": "David Cassidy"
+        },
+        {
+          "pos": 3,
+          "title": "Amazing Grace",
+          "by": "The Pipes and Drums and the Military Band of the Royal Scots Dragoon Guards"
+        },
+        {
+          "pos": 4,
+          "title": "Come What May",
+          "by": "Vicky Leandros"
+        },
+        {
+          "pos": 5,
+          "title": "Rocket Man",
+          "by": "Elton John"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Table Tennis",
+    "developer": "Ralph Baer and team",
+    "publisher": "Magnavox",
+    "platforms": [
+      "Odyssey"
+    ],
+    "genre": "Sports",
+    "headline": "The game that was seen by the wrong man, or the right one",
+    "gameplay": "***Table Tennis*** is played on a television set, with two boxes attached by **wires**. Each player has a white square for a bat, and turns knobs to move it. A third square is the **ball**. The machine can also draw one line, which does for a **net**, and that is everything it can draw. There is no sound, and it does not keep the **score**. The players do. Plastic sheets were laid over the screen in most of the other games, to supply the **scenery**. **Ralph Baer** had worked it out at **Sanders Associates**, with **Bill Harrison** and **Bill Rusch**, and Magnavox put it into a machine called the **Odyssey**. The company showed it to its dealers in May, on a tour that began in **Phoenix**.",
+    "reception": "On **24 May**, in **Burlingame**, California, three men from another company tried it. One was **Nolan Bushnell**.",
+    "impact": "Bushnell soon had an engineer making a tennis game of his own, called ***Pong***. In **1974** Magnavox took him to court.",
+    "wiki": "Magnavox Odyssey",
+    "youtube": "Magnavox Odyssey Table Tennis 1972 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+    "also": [
+      "1972 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1972-06'] = {
+  "month": "1972-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-06-08-napalm-photograph",
+      "date": "1972-06-08",
+      "topic": "politics",
+      "text": "8 June saw a photograph taken on a road at **Trảng Bàng**, in South **Vietnam**. A nine-year-old girl, **Phan Thị Kim Phúc**, is running towards the camera, with other children, and has no clothes, because they have been burned off by **napalm**. South Vietnamese aircraft had dropped it. The Associated Press credited the picture to **Nick Ut**, who took her to hospital; whether he took it has been **disputed** since 2025. The ***New York Times*** hesitated, and then printed it on the front page. It won a **Pulitzer Prize**. She had **17** operations before she could go home, and more in Germany in 1982. She lives in **Canada**, and started a foundation for children hurt in **wars**.",
+      "wiki": "Phan Thi Kim Phuc",
+      "youtube": "Kim Phuc napalm photograph 1972 interview",
+      "source": "https://en.wikipedia.org/wiki/Phan_Thi_Kim_Phuc",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1972-06-11-eltham-rail-crash",
+      "date": "1972-06-11",
+      "topic": "business",
+      "text": "11 June saw a train come off the rails at **Eltham Well Hall**, in south-east London, and kill **six** people. **126** were hurt. It was bringing a party of day-trippers back from **Margate** to Kentish Town. The curve at the station had a limit of **20 miles an hour**, and the train took it at about **65**. The engine and nine of the ten carriages left the line. The driver, **Robert Wilsdon**, was one of the dead, and the public inquiry found that he had been **drunk**. He had been sacked for drinking once before, in 1961, and taken back after his union spoke for him, and made a driver a week **later**. The inquiry thought that they had had good reason to **believe** him.",
+      "wiki": "Eltham Well Hall rail crash",
+      "youtube": "Eltham Well Hall rail crash 1972",
+      "source": "https://en.wikipedia.org/wiki/Eltham_Well_Hall_rail_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-06-16-ziggy-stardust-album",
+      "date": "1972-06-16",
+      "topic": "music",
+      "text": "16 June saw **David Bowie** release ***The Rise and Fall of Ziggy Stardust and the Spiders from Mars***. It is about a rock star who is sent to Earth to save it, and becomes too pleased with himself to manage it. Most of the plot was thought of **after** the songs had been recorded. The sleeve was photographed in **Heddon Street**, in London, in black and white, and coloured by hand afterwards. The sign over his head, **\"K. West\"**, belonged to a furrier. The single was ***Starman***, and in July he sang it on ***Top of the Pops***. It was his **fifth** album. After that evening a large part of the country had an opinion about him, and a smaller part had his **haircut**.",
+      "wiki": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "youtube": "David Bowie Starman Top of the Pops 1972",
+      "source": "https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_Ziggy_Stardust_and_the_Spiders_from_Mars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 in British music",
+        "David Bowie"
+      ]
+    },
+    {
+      "id": "1972-06-17-watergate-break-in",
+      "date": "1972-06-17",
+      "topic": "politics",
+      "text": "17 June saw **five** men arrested in the offices of the Democratic Party, at the **Watergate** building in Washington, in the middle of the night. They had come to see to some **listening devices**. One of them, **James McCord**, had put tape across the locks, so that the doors would not shut. He put it on sideways, so that it showed. A guard, **Frank Wills**, took it off, and went for something to eat. When he came back there was **new** tape. He rang the police. McCord was in charge of **security** for **Richard Nixon's** re-election campaign. The White House said that it had nothing to do with it, and spent two years proving otherwise. Nixon **resigned** in August 1974.",
+      "wiki": "Watergate scandal",
+      "youtube": "Watergate break-in 1972 news documentary",
+      "source": "https://en.wikipedia.org/wiki/Watergate_scandal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Richard Nixon"
+      ]
+    },
+    {
+      "id": "1972-06-17-don-mclean-vincent",
+      "date": "1972-06-17",
+      "topic": "music",
+      "text": "17 June saw **Don McLean** get to No. 1 with ***Vincent***, for two weeks. It is about **Vincent van Gogh**, and begins with the title of one of his paintings, ***The Starry Night***. McLean had read a book about him in **1970**. He had already been at No. 2 this year, with ***American Pie***, which lasts eight and a half minutes and is about the death of **Buddy Holly**, so he had found that the British were willing to be sad for as long as he **liked**. America was less sure about this one, and it got only to **No. 12** there. In **2020** the sheet of paper on which he wrote the words was offered for sale at **$1.5 million**. Van Gogh's own prices took longer to **recover**.",
+      "wiki": "Vincent (Don McLean song)",
+      "youtube": "Don McLean Vincent Starry Starry Night 1972",
+      "source": "https://en.wikipedia.org/wiki/Vincent_(Don_McLean_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British music",
+        "American Pie (song)"
+      ]
+    },
+    {
+      "id": "1972-06-18-staines-air-disaster",
+      "date": "1972-06-18",
+      "topic": "business",
+      "text": "18 June saw a **British European Airways** Trident crash in a field near **Staines**, three minutes after it left **Heathrow** for Brussels. All **118** people on board died. Two were found alive, but did not survive. It is still the worst air **accident** that Britain has had. The flaps at the front of the wing had been pulled in too **early**, the aircraft lost speed, and it dropped almost straight down. The captain, **Stanley Key**, had a heart condition that no one knew about, and had been in a furious argument about a pilots' **strike** an hour and a half before. The co-pilot had very little experience. After the inquiry British airliners had to carry **cockpit voice recorders**, as there was no record of what anyone had **said**.",
+      "wiki": "British European Airways Flight 548",
+      "youtube": "Staines air disaster 1972 BEA Trident news",
+      "source": "https://en.wikipedia.org/wiki/British_European_Airways_Flight_548",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-06-18-west-germany-euro-72",
+      "date": "1972-06-18",
+      "topic": "sport",
+      "text": "18 June saw **West Germany** win the **European Championship**, by beating the **Soviet Union** 3–0 in Brussels. **Gerd Müller** scored two, and **Herbert Wimmer** the other. Only **four** countries were at the finals, and the whole thing was over in **five days**. England had offered to stage it, and so had Italy, but the place went to **Belgium**, which had got through to the last four. England and Italy **had not**. ITV showed the matches, the first time that it had covered a European Championship, though there was no **British** team to watch. Their supporters had at least been spared the **journey**.",
+      "wiki": "UEFA Euro 1972",
+      "youtube": "Euro 1972 final West Germany Soviet Union Gerd Muller",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1972",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British television"
+      ]
+    },
+    {
+      "id": "1972-06-23-pound-floats",
+      "date": "1972-06-23",
+      "topic": "business",
+      "text": "23 June saw the Chancellor, **Anthony Barber**, let the **pound** float. Until then its value had been fixed, and Barber said that he had to stop **money** from pouring out of the country. Now it would be worth whatever people would **pay** for it. Barber said that this was a **temporary** measure. It has been one for more than half a century. Controls on moving money were brought in at the same time for most of the **sterling area**, the group of countries that kept their savings in **pounds**.",
+      "wiki": "1972 in the United Kingdom",
+      "youtube": "Pound floats 1972 Anthony Barber sterling news",
+      "source": "https://en.wikipedia.org/wiki/1972_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Anthony Barber",
+        "Sterling area"
+      ]
+    },
+    {
+      "id": "1972-06-24-funk-von-erich-texas-stadium",
+      "date": "1972-06-24",
+      "topic": "wrestling",
+      "text": "24 June saw **Dory Funk Jr.** defend the **NWA** world title against **Fritz Von Erich** at **Texas Stadium**, outside Dallas. **26,339** people came, a record for wrestling in Texas that stood until **1984**. Funk was 31, came from **Amarillo**, had been champion since 1969, and liked a long contest. Von Erich's name was **Jack Adkisson**. He had begun by playing a German villain, and by now he was a local hero, who also ran the **promotion**. His finishing hold was the **Iron Claw**, which was a large hand applied to the front of the opponent's **head**. Funk kept the title, as champions usually did when they were visiting. The crowd had at least seen the **Claw**.",
+      "wiki": "Dory Funk Jr.",
+      "youtube": "Dory Funk Jr Fritz Von Erich 1972 Texas Stadium",
+      "source": "https://en.wikipedia.org/wiki/Dory_Funk_Jr.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Fritz Von Erich"
+      ]
+    },
+    {
+      "id": "1972-06-27-atari-founded",
+      "date": "1972-06-27",
+      "topic": "tech",
+      "text": "27 June saw **Atari** set up as a company in California, by **Nolan Bushnell** and **Ted Dabney**. They had made one arcade game already, ***Computer Space***, for another firm. They had wanted to be called **Syzygy**, a word for three heavenly bodies in a line, but somebody else had it. Bushnell has said that it was a **candle** company run by hippies, and at other times that it was a **roofing** company. *Atari* comes from **Go**, the Japanese board game, his favourite, and is what is said when some of the other player's stones are about to be **captured**. Their second employee was an engineer, **Allan Alcorn**. Bushnell gave him a simple tennis game to make, as an **exercise**.",
+      "wiki": "Atari, Inc.",
+      "youtube": "Atari founding 1972 Nolan Bushnell Ted Dabney",
+      "source": "https://en.wikipedia.org/wiki/Atari,_Inc.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Nolan Bushnell",
+        "1972 in video games"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19720618/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Vincent",
+          "by": "Don McLean"
+        },
+        {
+          "pos": 2,
+          "title": "Take Me Bak 'Ome",
+          "by": "Slade"
+        },
+        {
+          "pos": 3,
+          "title": "Rockin' Robin",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 4,
+          "title": "Metal Guru",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 5,
+          "title": "At the Club / Saturday Night at the Movies",
+          "by": "The Drifters"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "4000 A.D.",
+    "developer": "Earl Doherty",
+    "publisher": "Waddingtons",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Strategy",
+    "headline": "War among the stars, with nothing left to luck",
+    "gameplay": "***4000 A.D.*** is a war in space for two to four players, played with several dozen small plastic ships, and without **dice**. Nothing in it depends on chance. A fleet that leaves a star goes into **\"space warp\"**, and the others can see when it left and how far it has gone, but not where it is **going**. It may come out at any star within reach, whenever its owner likes. When two fleets meet there is no battle to speak of: the **larger** wins, and the smaller is removed, down to the last ship. Hold two stars of opposite kinds and you can build **more**. The last player left is the winner. **Earl Doherty** designed it, and **Waddingtons** made it, with a strategy book in the box.",
+    "reception": "**Jon Freeman** called it \"a tense contest\" for people who like games without chance, but not without **surprises**. *The Space Gamer* admired the pieces more than the **rules**.",
+    "impact": "The magazine *Games* put it among its hundred best in **1986**. **Parker Brothers** sold it in Germany, as *Anno 4000*.",
+    "wiki": "4000 A.D.",
+    "youtube": "4000 AD board game Waddingtons 1972",
+    "source": "https://en.wikipedia.org/wiki/4000_A.D."
+  }
+};
+window.ALL_DATA['1972-07'] = {
+  "month": "1972-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-07-01-first-gay-pride-march",
+      "date": "1972-07-01",
+      "topic": "politics",
+      "text": "1 July saw the first official **Gay Pride** march in London. It was the nearest Saturday to the anniversary of the **Stonewall** riots of 1969, when customers of a bar in New York had fought back against the police. About 150 men had walked through **Highbury Fields** in 1970, and there had been a rally about the age of **consent** in 1971. This time there were roughly **200** people. Sex between men had been legal in England and Wales since **1967**, provided that both were over 21 and that it was in private, so doing anything at all about it in public was a **novelty**. In **1985** a group of **miners** joined the march, to thank it for support during their strike.",
+      "wiki": "Pride in London",
+      "youtube": "First Gay Pride march London 1972",
+      "source": "https://en.wikipedia.org/wiki/Pride_in_London",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Sexual Offences Act 1967",
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-07-01-women-at-the-garden",
+      "date": "1972-07-01",
+      "topic": "wrestling",
+      "text": "1 July saw women wrestle at **Madison Square Garden** for the first time. **The Fabulous Moolah**, the world champion, met **Vicki Williams**. The state of **New York** had banned women from wrestling anywhere in it, and lifted the ban only in **June**. Moolah had campaigned against it. On ***The Mike Douglas Show***, a television chat show, she had thrown **Rosey Grier**, a very large American footballer, on to his back. Williams was **16**. The two had met for the title in Baltimore in May, and did so again in August, and Moolah won. She went on as champion without a break until **1976**, and later bought the **title** itself, which is one way of making sure of keeping it.",
+      "wiki": "The Fabulous Moolah",
+      "youtube": "Fabulous Moolah Vicki Williams 1972 Madison Square Garden",
+      "source": "https://en.wikipedia.org/wiki/The_Fabulous_Moolah",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Vicki Williams",
+        "1972 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1972-07-08-donny-osmond-puppy-love",
+      "date": "1972-07-08",
+      "topic": "music",
+      "text": "8 July saw **Donny Osmond** get to No. 1 with ***Puppy Love***, and stay for **five weeks**. He was 14, came from **Utah**, and was one of a family of singing brothers. **Paul Anka** had written the song in 1960, about a crush on **Annette Funicello**, a television Mouseketeer. In March a disc jockey in Los Angeles, **Robert W. Morgan**, had played Donny's version for **90 minutes** without stopping. Listeners rang up, and the police **raided** the station. They left without arresting anyone. Osmond came to hate the record, and by the 1980s he was making fun of it in his own **concerts**. British girls had bought it in enormous numbers, and had not found anything **funny** in it.",
+      "wiki": "Puppy Love (Paul Anka song)",
+      "youtube": "Donny Osmond Puppy Love 1972",
+      "source": "https://en.wikipedia.org/wiki/Puppy_Love_(Paul_Anka_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-07-09-wimbledon-sunday",
+      "date": "1972-07-09",
+      "topic": "sport",
+      "text": "9 July saw **Stan Smith** beat **Ilie Năstase** in the men's final at **Wimbledon**, on a **Sunday**. That had never happened before. It had rained all through the Saturday, so there was no choice. Smith was a tall American and Năstase a Romanian with a temper, and it took **five sets**: 4–6, 6–3, 6–3, 4–6, 7–5. The champion of the last two years, **John Newcombe**, was not allowed to play, and nor were **Rod Laver**, **Ken Rosewall** and **Arthur Ashe**. They had signed contracts with a rival circuit, and had been banned. **Billie Jean King** won the women's title. Smith got **£5,000** and she got **£2,400**. The men's final was moved to Sundays on purpose in **1982**.",
+      "wiki": "1972 Wimbledon Championships – Men's singles",
+      "youtube": "Stan Smith Ilie Nastase 1972 Wimbledon final",
+      "source": "https://en.wikipedia.org/wiki/1972_Wimbledon_Championships_–_Men's_singles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 Wimbledon Championships"
+      ]
+    },
+    {
+      "id": "1972-07-15-trevino-muirfield",
+      "date": "1972-07-15",
+      "topic": "sport",
+      "text": "15 July saw **Lee Trevino** win the **Open** at **Muirfield**, for the second year running. **Jack Nicklaus** had won the first two big championships of the year and wanted all four. He started the last day **six** strokes behind, and went round in **66**, but it was not enough. The man who had his hopes broken in public was **Tony Jacklin**, of Britain, who was level with Trevino at the **17th**. Trevino was in the rough behind the green, and chipped the ball straight into the **hole**. Jacklin was fifteen feet away, and took **three** putts. Trevino won by a single stroke from Nicklaus, with Jacklin third. He had already sunk a bunker shot and another long chip the day **before**.",
+      "wiki": "1972 Open Championship",
+      "youtube": "Lee Trevino 1972 Open Muirfield chip Tony Jacklin",
+      "source": "https://en.wikipedia.org/wiki/1972_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Lee Trevino"
+      ]
+    },
+    {
+      "id": "1972-07-21-bloody-friday",
+      "date": "1972-07-21",
+      "topic": "politics",
+      "text": "21 July saw the **Provisional IRA** set off at least **twenty** bombs in **Belfast** in 80 minutes. **Nine** people were killed, and **130** hurt. Most were in cars, and many were aimed at the city's **transport**. The IRA said that it had given warning of each by telephone, and that some of the warnings had been ignored on purpose. The police and the army said that there had been too **many**, some of them false. Two weeks earlier IRA leaders had been in London for secret talks with **William Whitelaw**, which had come to **nothing**. The bombs turned a great many people against the organisation. It apologised in **2002**, on the thirtieth **anniversary**.",
+      "wiki": "Bloody Friday (1972)",
+      "youtube": "Bloody Friday Belfast 1972 news",
+      "source": "https://en.wikipedia.org/wiki/Bloody_Friday_(1972)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-07-21-pentonville-five",
+      "date": "1972-07-21",
+      "topic": "business",
+      "text": "21 July saw five London **dockers** sent to **Pentonville** prison. **Conny Clancy**, **Tony Merrick**, **Bernie Steer**, **Vic Turner** and **Derek Watkins** were shop stewards, and had carried on picketing a container depot after the government's new **industrial court** had told them to stop. A private detective had supplied the names. Strikes spread across the country, thousands marched to the prison, and the Trades Union Congress called a **general strike** for the 31st. Within a week they were out. The **Official Solicitor**, whose job is to look after people who cannot speak for themselves, had gone to the Court of Appeal, which decided that the evidence was not good **enough**. The dockers had not been short of things to **say**.",
+      "wiki": "Pentonville Five",
+      "youtube": "Pentonville Five dockers 1972 released",
+      "source": "https://en.wikipedia.org/wiki/Pentonville_Five",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-07-31-operation-motorman",
+      "date": "1972-07-31",
+      "topic": "politics",
+      "text": "31 July saw almost **22,000** soldiers go into the parts of **Belfast** and **Derry** that the IRA had closed off. Since 1969 people had built **barricades** round them, and there were 29 of those in Derry alone. It was Britain's biggest military operation since **Suez**. It began at four in the morning, with tanks fitted with **bulldozer** blades. The IRA had left. At ten o'clock three car bombs went off in the village of **Claudy**, not far from Derry, and killed **nine** people. The telephones were out of order, and the warning came too late. A report in **2010** said that the police had believed at the time that a priest, **Father James Chesney**, was involved, and that this had been kept **quiet**.",
+      "wiki": "Operation Motorman",
+      "youtube": "Operation Motorman 1972 Derry Belfast news",
+      "source": "https://en.wikipedia.org/wiki/Operation_Motorman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Claudy bombing",
+        "1972 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19720716/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Puppy Love",
+          "by": "Donny Osmond"
+        },
+        {
+          "pos": 2,
+          "title": "Rock and Roll Parts 1 and 2",
+          "by": "Gary Glitter"
+        },
+        {
+          "pos": 3,
+          "title": "Sylvia's Mother",
+          "by": "Dr. Hook and the Medicine Show"
+        },
+        {
+          "pos": 4,
+          "title": "Circles",
+          "by": "The New Seekers"
+        },
+        {
+          "pos": 5,
+          "title": "I Can See Clearly Now",
+          "by": "Johnny Nash"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Outdoor Survival",
+    "developer": "Jim Dunnigan",
+    "publisher": "Avalon Hill",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Simulation",
+    "headline": "Lost in the woods, and the woods are winning",
+    "gameplay": "***Outdoor Survival*** puts one to four people in **13,200 square miles** of wild country, and asks them to get out. The map is divided into **hexagons**. Trails and open ground are easy; mountains, forest and especially **swamp** are not. Each player has a life level that starts at **six** and falls whenever there is no food or water, until at one the character cannot move at all. A throw of the dice decides which way you go, and on a **one** you walk off in a direction that you did not choose. There are four versions: in one you are **lost**, in another you race across, and in the others you look for a missing person, or chase someone who has escaped. **Jim Dunnigan**, who was known for war games, designed it.",
+    "reception": "It was sold in **camping** shops, and became one of its publisher's steadiest sellers. A French magazine called it \"a pleasant game, nothing **more**\".",
+    "impact": "**Gary Gygax** told players of the first ***Dungeons & Dragons*** to buy one, so that they could use the **map**.",
+    "wiki": "Outdoor Survival",
+    "youtube": "Outdoor Survival Avalon Hill 1972 board game",
+    "source": "https://en.wikipedia.org/wiki/Outdoor_Survival",
+    "also": [
+      "Dungeons & Dragons"
+    ]
+  }
+};
+window.ALL_DATA['1972-08'] = {
+  "month": "1972-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-08-04-ugandan-asians-expelled",
+      "date": "1972-08-04",
+      "topic": "politics",
+      "text": "4 August saw **Idi Amin**, the President of **Uganda**, announce that Asians with British passports must leave the country. They were given **90 days**. Their families had come to build the **railway** in the 1890s and had stayed to run most of the shops and businesses. A few days later he extended the order to citizens of India, Pakistan and Bangladesh. He said that he was giving Uganda back to the **Ugandans**. Britain took in about **27,000** people. They began to arrive in **September**, and were put at first into empty army camps, among them one near **Honiton**, in Devon. Uganda's own **economy** was badly damaged, having lost most of the people who had been running it.",
+      "wiki": "Expulsion of Asians from Uganda",
+      "youtube": "Ugandan Asians 1972 Idi Amin expulsion Stansted",
+      "source": "https://en.wikipedia.org/wiki/Expulsion_of_Asians_from_Uganda",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-08-09-superstar-west-end",
+      "date": "1972-08-09",
+      "topic": "music",
+      "text": "9 August saw ***Jesus Christ Superstar*** open at the **Palace Theatre**, in London. **Andrew Lloyd Webber** wrote the music and **Tim Rice** the words. It had started as a record, in **1970**, because no one would put it on a stage. The Broadway production had been large and elaborate. This one, by the Australian director **Jim Sharman**, was much plainer, and did a good deal better. **Paul Nicholas** was **Jesus**, **Stephen Tate** was **Judas**, and **Dana Gillespie** was **Mary Magdalene**. It ran for **eight** years, longer than any musical in Britain up to then. The composer **Shostakovich** saw it, shortly before he died, and was sorry that he could not have written something of the **kind**.",
+      "wiki": "Jesus Christ Superstar",
+      "youtube": "Jesus Christ Superstar 1972 London Palace Theatre Paul Nicholas",
+      "source": "https://en.wikipedia.org/wiki/Jesus_Christ_Superstar",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-08-12-schools-out",
+      "date": "1972-08-12",
+      "topic": "music",
+      "text": "12 August saw **Alice Cooper** get to No. 1 with ***School's Out***, in the middle of the **holidays**. Alice Cooper was the name of the singer and also of the band. He said that the two best moments of the year were Christmas morning and the last **three minutes** of the last day of school, and that a song which caught the second would be enormous. **Glen Buxton** supplied the opening on the guitar. There are **children** on it, singing the rhyme about no more pencils, and a school bell at the end. In the song the school is not only shut but **blown up**. It was at No. 1 for **three weeks**, which is as long as a school **bell** has lasted there.",
+      "wiki": "School's Out (song)",
+      "youtube": "Alice Cooper School's Out 1972 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/School's_Out_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-08-25-dino-bravo-grand-prix",
+      "date": "1972-08-25",
+      "topic": "wrestling",
+      "text": "25 August saw **Dino Bravo** wrestle for the first time for **Grand Prix Wrestling**, in **Quebec City**. He beat **Frenchy Martin**. His real name was **Adolfo Bresciano**, and he had taken the new one from a wrestler of the 1960s who had been half of a team called the **Bravo Brothers**. He was trained by **Gino Brito**, and was introduced as his **cousin**, and the two began to wrestle as a team in **November**. He became well known in the **WWF** in the 1980s, as a strong man with fair hair. So he was neither a Bravo, nor a cousin, nor for most of his life a **blond**.",
+      "wiki": "Dino Bravo",
+      "youtube": "Dino Bravo wrestler 1970s Montreal Gino Brito",
+      "source": "https://en.wikipedia.org/wiki/Dino_Bravo",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Gino Brito"
+      ]
+    },
+    {
+      "id": "1972-08-28-prince-william-gloucester",
+      "date": "1972-08-28",
+      "topic": "deaths",
+      "text": "28 August saw **Prince William of Gloucester** killed in an air race, at **Halfpenny Green**, near Wolverhampton. He was **30**, a cousin of the Queen, and **ninth** in line to the throne. He had been a **diplomat**, in Lagos and Tokyo, and often took part in air races. The wind had changed just before the start, and another **runway** was used, which meant that the aircraft had to turn sharply as soon as they were off the ground. His was too low. The wing hit a **tree**. **Vyrell Mitchell**, who was with him, was killed as well, and some **30,000** people saw it. His younger brother **Richard** became heir to their father, the **Duke of Gloucester**.",
+      "wiki": "Prince William of Gloucester",
+      "youtube": "Prince William of Gloucester 1972 air crash news",
+      "source": "https://en.wikipedia.org/wiki/Prince_William_of_Gloucester",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-08-30-olga-korbut",
+      "date": "1972-08-30",
+      "topic": "sport",
+      "text": "30 August saw **Olga Korbut**, a very small Soviet **gymnast** of 17, fail at the bars. She had been the favourite for the main title in **Munich**, after the team event. She missed her mount **three** times, and the title went to her team-mate **Lyudmila Turishcheva**. The next day, in the final for the bars alone, she did the same routine again, without a mistake. She had been the first woman to do a **backward** release on the bars, in 1969. The judges gave her **9.8**, and the crowd whistled at them for several minutes. It came to a **silver**. She won gold for the beam, for the floor and with the **team**. Few people had watched the sport before, and after her a great many **did**.",
+      "wiki": "Olga Korbut",
+      "youtube": "Olga Korbut 1972 Munich uneven bars",
+      "source": "https://en.wikipedia.org/wiki/Olga_Korbut",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Gymnastics at the 1972 Summer Olympics – Women's artistic individual all-around"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19720820/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "School's Out",
+          "by": "Alice Cooper"
+        },
+        {
+          "pos": 2,
+          "title": "You Wear It Well",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 3,
+          "title": "Silver Machine",
+          "by": "Hawkwind"
+        },
+        {
+          "pos": 4,
+          "title": "All the Young Dudes",
+          "by": "Mott the Hoople"
+        },
+        {
+          "pos": 5,
+          "title": "Seaside Shuffle",
+          "by": "Terry Dactyl and the Dinosaurs"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Chess 3.0",
+    "developer": "Larry Atkin, David Slate and Keith Gorlen",
+    "publisher": "Northwestern University",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Board game",
+    "headline": "Undefeated at home, and not yet ready for people",
+    "gameplay": "***Chess 3.0*** plays chess, on one of **Control Data's** very large computers. **Larry Atkin**, **David Slate** and **Keith Gorlen** had begun it in **1968**, as students at **Northwestern University**, in Illinois. At this stage it did not look at every move. It picked out the ones that seemed **promising**, and followed those, which is roughly what a **person** does. From **13 to 15 August** it played in the third American championship for **computers**, in Boston. It won, as it had won the first two. The other entrants were machines as well, so there was no one there who could be **embarrassed**.",
+    "reception": "It went on to win **eight** of the ten championships held between 1970 and **1979**.",
+    "impact": "The authors rewrote it to look at everything instead. In **1976** the new version became the first computer to win a tournament against **people**.",
+    "wiki": "Chess (Northwestern University)",
+    "youtube": "Northwestern Chess program 1970s computer chess",
+    "source": "https://en.wikipedia.org/wiki/Chess_(Northwestern_University)",
+    "also": [
+      "1972 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1972-09'] = {
+  "month": "1972-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-09-01-fischer-beats-spassky",
+      "date": "1972-09-01",
+      "topic": "sport",
+      "text": "1 September saw **Bobby Fischer** become the world **chess** champion, over the telephone. The last game, in **Reykjavík**, had been stopped overnight with **Boris Spassky** in trouble, and he rang up to say that he would not go on. It was **12½–8½**. The Soviet Union had held the title for **24 years**. Fischer, an American of 29, had nearly not come. He wanted more money, so the London financier **Jim Slater** doubled the prize, and **Henry Kissinger** telephoned to ask him to go. He lost the first game, and did not turn up for the **second**. Then he began to win. He never defended the title, and did not play a public game again for **twenty years**.",
+      "wiki": "World Chess Championship 1972",
+      "youtube": "Bobby Fischer Boris Spassky 1972 Reykjavik",
+      "source": "https://en.wikipedia.org/wiki/World_Chess_Championship_1972",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bobby Fischer"
+      ]
+    },
+    {
+      "id": "1972-09-01-school-leaving-age",
+      "date": "1972-09-01",
+      "topic": "politics",
+      "text": "1 September saw the **school leaving age** in England and Wales go up from 15 to **16**. It had been planned since **1964**. It had been 12 at the start of the century, 14 after the First World War and 15 since **1947**. Pupils who would have left the next summer found that they had another **year** to do, and schools had nowhere to put them. The usual answer was a prefabricated hut, known from the initials of the policy as a **ROSLA block**, which was cheap and went up quickly. The secondary schools now had a **fifth year**, and it was in the hut.",
+      "wiki": "Raising of school leaving age in England and Wales",
+      "youtube": "ROSLA 1972 raising school leaving age documentary",
+      "source": "https://en.wikipedia.org/wiki/Raising_of_school_leaving_age_in_England_and_Wales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-09-03-mary-peters-gold",
+      "date": "1972-09-03",
+      "topic": "sport",
+      "text": "3 September saw **Mary Peters** win the **pentathlon** in Munich, by **ten points**. She was 33, was born near Liverpool, and had lived in **Belfast** since she was a girl. She had been fourth in the 1964 Games and ninth in 1968. **Heide Rosendahl**, of West Germany, was second, in front of her own crowd, and Peters had a **world record**. A man rang the BBC to say that she was a Protestant and would be killed if she went home. She went **home**. There was a band at the airport and a parade through the streets, though the police would not let her back into her flat for **three months**. She was offered jobs in America and Australia, and stayed where she **was**.",
+      "wiki": "Mary Peters (athlete)",
+      "youtube": "Mary Peters 1972 Munich pentathlon gold",
+      "source": "https://en.wikipedia.org/wiki/Mary_Peters_(athlete)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Athletics at the 1972 Summer Olympics – Women's pentathlon"
+      ]
+    },
+    {
+      "id": "1972-09-04-spitz-seven-golds",
+      "date": "1972-09-04",
+      "topic": "sport",
+      "text": "4 September saw **Mark Spitz**, an American swimmer of 22, win his **seventh** gold medal in Munich, in the medley relay. He had entered for seven events, had won them all, and had broken the **world record** in every one. He had nearly left out the 100 metres freestyle. He told a television reporter by the pool that if he swam six and won six he would be a **hero**, but if he swam seven and won six he would be a **failure**. He won by half a stroke. In 1968 he had said that he would get six, and had got **two**. The record stood until **2008**, when **Michael Phelps** won eight. Spitz did it all with a **moustache**.",
+      "wiki": "Mark Spitz",
+      "youtube": "Mark Spitz 1972 Munich seven gold medals",
+      "source": "https://en.wikipedia.org/wiki/Mark_Spitz",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Swimming at the 1972 Summer Olympics – Men's 4 × 100 metre medley relay"
+      ]
+    },
+    {
+      "id": "1972-09-05-munich-massacre",
+      "date": "1972-09-05",
+      "topic": "politics",
+      "text": "5 September saw eight armed men from the Palestinian group **Black September** break into the **Olympic Village** in Munich, where the Israeli team was asleep. They killed **Moshe Weinberg**, a wrestling coach, and **Yossef Romano**, a weightlifter, and took **nine** others hostage. They wanted more than **300** prisoners released. That night they and the hostages were flown to an airfield, on the way, as they thought, to **Egypt**. The Bavarian police had set an ambush there, and it **failed**. All nine hostages died, with five of the gunmen and a policeman. The Games stopped for a day and then went **on**. The three gunmen who were caught were freed the next month, in exchange for a hijacked **airliner**.",
+      "wiki": "Munich massacre",
+      "youtube": "Munich massacre 1972 news Olympic Village",
+      "source": "https://en.wikipedia.org/wiki/Munich_massacre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 Summer Olympics"
+      ]
+    },
+    {
+      "id": "1972-09-08-grace-brothers-pilot",
+      "date": "1972-09-08",
+      "topic": "film",
+      "text": "8 September saw the pilot of ***Are You Being Served?*** shown on BBC1, because of what had happened in **Munich**. The BBC had made it for ***Comedy Playhouse***, and had decided not to use it. When the Olympic coverage was interrupted there was half an hour to **fill**, and it was the thing on the shelf. It was set in **Grace Brothers**, a department store. **David Croft** and **Jeremy Lloyd** wrote it. The critics did not like it. Croft was already known for ***Dad's Army***, so the BBC's head of light entertainment, **Bill Cotton**, let him have five more, on a small budget. The series began in **March 1973**, and lasted until **1985**.",
+      "wiki": "Are You Being Served?",
+      "youtube": "Are You Being Served 1972 pilot BBC",
+      "source": "https://en.wikipedia.org/wiki/Are_You_Being_Served?",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in British television"
+      ]
+    },
+    {
+      "id": "1972-09-09-mama-weer-all-crazee-now",
+      "date": "1972-09-09",
+      "topic": "music",
+      "text": "9 September saw **Slade** get to No. 1 with ***Mama Weer All Crazee Now***, for three weeks. It was their third. **Noddy Holder** got the idea for the words after a concert at **Wembley**, when he looked at the broken seats, and thought that everyone must have been **crazy** that night. He and **Jim Lea** called it *My My We're All Crazy Now*. When they played it to their manager, **Chas Chandler**, he misheard it as *Mama*, and they agreed that his was **better**. It had gone in at **No. 2**. That persuaded the record company that they might one day go straight in at the top, and in **March 1973** they did. The spelling was, as usual, their **own**.",
+      "wiki": "Mama Weer All Crazee Now",
+      "youtube": "Slade Mama Weer All Crazee Now 1972",
+      "source": "https://en.wikipedia.org/wiki/Mama_Weer_All_Crazee_Now",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-09-11-mastermind-begins",
+      "date": "1972-09-11",
+      "topic": "film",
+      "text": "11 September saw the first ***Mastermind***, on BBC1. Four people take turns to sit in a black **chair**, with one light on them, and answer questions, first on a subject of their own and then on anything. **Bill Wright** invented it. He had been a prisoner in the war, and had been questioned by the **Gestapo**, and he took that as his model. The music is called ***Approaching Menace***. **Magnus Magnusson**, who was born in Iceland and lived in Scotland, asked the questions for **25 years**, and gave the language **\"I've started, so I'll finish\"**. It was put on late, as the sort of thing that few people would want. It became one of the most **watched** programmes in the country, which said something about the viewers, or about the chair.",
+      "wiki": "Mastermind (British game show)",
+      "youtube": "Mastermind 1972 BBC Magnus Magnusson first series",
+      "source": "https://en.wikipedia.org/wiki/Mastermind_(British_game_show)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Magnus Magnusson",
+        "1972 in British television"
+      ]
+    },
+    {
+      "id": "1972-09-12-second-cod-war",
+      "date": "1972-09-12",
+      "topic": "politics",
+      "text": "12 September saw an Icelandic gunboat clash with British **trawlers**, in the second **Cod War**. Iceland had told foreign ships to keep out of the sea for **50 miles** round its coast from the start of the month. The limit had been 12. Britain and West Germany did not accept it, and their boats went on fishing. The coastguard had a new weapon, which was a **cutter** towed behind the ship, to slice through the wires of a trawl so that the net went to the bottom. On the **5th** it was used for the first time, on a trawler that would not give its name, and had answered by playing ***Rule, Britannia!*** over the radio. The quarrel lasted until **November 1973**. It was settled by an agreement that was described as **temporary**, and was. The third Cod War began when it ran **out**.",
+      "wiki": "Cod Wars",
+      "youtube": "Cod War 1972 Iceland trawler net cutters",
+      "source": "https://en.wikipedia.org/wiki/Cod_Wars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-09-13-carrefour-caerphilly",
+      "date": "1972-09-13",
+      "topic": "business",
+      "text": "13 September saw Britain's first **hypermarket** open, at **Caerphilly**, in South Wales. A hypermarket is a very large shop with a very large **car park**, which sells food, clothes and most other things under one roof. The company was **Carrefour**, which was French, and had a British partner. Others followed at **Telford**, **Swindon** and Chandler's Ford. The French had been doing this for years. Carrefour sold its British shops in the early **1980s**, to the Dee Corporation, and they passed to **Asda** later. By then a very large shop with a very large car park was no longer thought of as **French**.",
+      "wiki": "Carrefour",
+      "youtube": "Carrefour Caerphilly hypermarket 1972",
+      "source": "https://en.wikipedia.org/wiki/Carrefour",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-09-14-pimlico-station",
+      "date": "1972-09-14",
+      "topic": "business",
+      "text": "14 September saw the opening of **Pimlico** station, the last on the **Victoria line**. The line itself had been running south of the river since **1971**, and the trains had gone **slowly** through the place without stopping, as it was not finished. It had not been in the original plan at all. The **Lord Mayor of Westminster** opened it. It is the only station on the line at which it is not possible to change to **anything**. It is also the deepest of them below sea level. It is the stop for the **Tate** gallery, and has some art of its own on the platforms. Passengers can go in either direction, which is all the choice there **is**.",
+      "wiki": "Pimlico tube station",
+      "youtube": "Pimlico tube station Victoria line 1970s",
+      "source": "https://en.wikipedia.org/wiki/Pimlico_tube_station",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-09-17-mash-begins",
+      "date": "1972-09-17",
+      "topic": "film",
+      "text": "17 September saw ***M*A*S*H*** begin on American television. It is a comedy about army doctors in the **Korean War**, developed by **Larry Gelbart** from the film of 1970 and a novel of 1968. **Alan Alda** is **Hawkeye Pierce** and **Wayne Rogers** is **Trapper John**, two surgeons who drink, chase nurses and are good at their job. **Loretta Swit** is the head nurse, **Margaret Houlihan**. The real war had lasted **three** years. The programme lasted **eleven**, until **28 February 1983**, and everyone in the audience understood that it was mainly about **Vietnam**. In Britain the **BBC** showed it without the recorded laughter, on the principle that people could be trusted to notice the **jokes**.",
+      "wiki": "M*A*S*H (TV series)",
+      "youtube": "MASH 1972 pilot Alan Alda",
+      "source": "https://en.wikipedia.org/wiki/M*A*S*H_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1972-09-28-summit-series",
+      "date": "1972-09-28",
+      "topic": "sport",
+      "text": "28 September saw **Canada** beat the **Soviet Union** 6–5 in Moscow, in the last of eight **ice hockey** matches. The Soviets had been winning the world championship for years, and Canada said that this was because its **professionals** were not allowed to play. Now they were. The newspapers forecast an easy victory. Canada lost the first match **7–3**, and by the fifth was two behind. It then won three in a row. In the last, it was two goals down with a period to go. **Paul Henderson** got the winner with **34 seconds** left. Canadian schools had stopped lessons so that the children could watch it in the **gymnasium**. Four wins to three, with one drawn: it had been closer than either side had been led to **expect**.",
+      "wiki": "Summit Series",
+      "youtube": "Summit Series 1972 Paul Henderson goal",
+      "source": "https://en.wikipedia.org/wiki/Summit_Series",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Paul Henderson"
+      ]
+    },
+    {
+      "id": "1972-09-30-showdown-at-shea",
+      "date": "1972-09-30",
+      "topic": "wrestling",
+      "text": "30 September saw **Bruno Sammartino** and **Pedro Morales** wrestle for **75 minutes** at **Shea Stadium**, in New York, and settle nothing. Morales was the **WWWF** champion. Sammartino had been, for more than seven years, and the crowds loved them both, and they had never met. Then **Professor Toru Tanaka** threw salt in their eyes on television, and they hit **each other** by mistake. After an hour and a quarter the city's **curfew** came into force, and it was declared a draw. The two men embraced. The spectators were not in the mood, and some climbed into the dugouts to shake their **fists**. Sammartino got the title back in December **1973**, from someone else.",
+      "wiki": "Pedro Morales",
+      "youtube": "Bruno Sammartino Pedro Morales 1972 Shea Stadium",
+      "source": "https://en.wikipedia.org/wiki/Pedro_Morales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bruno Sammartino",
+        "Showdown at Shea"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19720917/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mama Weer All Crazee Now",
+          "by": "Slade"
+        },
+        {
+          "pos": 2,
+          "title": "Children of the Revolution",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 3,
+          "title": "How Can I Be Sure",
+          "by": "David Cassidy"
+        },
+        {
+          "pos": 4,
+          "title": "You Wear It Well",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 5,
+          "title": "Sugar Me",
+          "by": "Lynsey de Paul"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Magnavox Odyssey",
+    "developer": "Sanders Associates",
+    "publisher": "Magnavox",
+    "platforms": [
+      "Odyssey"
+    ],
+    "genre": "Console",
+    "headline": "The first of them all, and it came with playing cards",
+    "gameplay": "The ***Odyssey*** is a box that is joined to a **television** set, and it was the first thing of its kind that anyone could buy. It shows up to three white squares and a line, on a black screen, with **no sound**. The rest is done with plastic sheets that cling to the glass, one for each game: a **tennis** court, a volleyball court, a haunted house. A set of circuit cards decides how the squares behave. The players have two knobs each. The box also held dice, poker chips and **paper money**, because Magnavox thought that people would expect them. **Ralph Baer**, who had thought of the machine in **1966**, did not, and considered that they put up the **price**.",
+    "reception": "It was sold only by Magnavox's own dealers, and many people believed that it needed a Magnavox **television**. The company sold **69,000** by the end of the year.",
+    "impact": "About **350,000** had gone by **1975**. Britain got it in 1973. Every console since is descended from it.",
+    "wiki": "Magnavox Odyssey",
+    "youtube": "Magnavox Odyssey 1972 commercial",
+    "source": "https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+    "also": [
+      "Ralph H. Baer"
+    ]
+  }
+};
+window.ALL_DATA['1972-10'] = {
+  "month": "1972-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-10-02-pebble-mill-at-one",
+      "date": "1972-10-02",
+      "topic": "film",
+      "text": "2 October saw the first ***Pebble Mill at One***, on BBC1. Until this year the government had limited the number of **hours** that television could broadcast, and the middle of the day was mostly blank. Now it could be filled. The BBC chose a live magazine programme from its **Pebble Mill** studios in Birmingham. A studio that should have been built there never was, and the others were taken, so it was done from the entrance **hall**, with visitors arriving behind the presenters. As it became more popular the hall turned into a studio, and visitors had to use another **door**. **Marian Foster**, **Donny MacLeod** and **Bob Langley** were among the presenters. It ran until **1986**, and for some years more in the 1990s. **ITV** started its own daytime programmes a fortnight after it.",
+      "wiki": "Pebble Mill at One",
+      "youtube": "Pebble Mill at One 1970s BBC",
+      "source": "https://en.wikipedia.org/wiki/Pebble_Mill_at_One",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British television",
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-10-10-betjeman-laureate",
+      "date": "1972-10-10",
+      "topic": "politics",
+      "text": "10 October saw **Sir John Betjeman** named as **Poet Laureate**. He was 66, and well known from television, and as a defender of **Victorian** buildings. He had helped to save **St Pancras** station from being pulled down. He had been considered for the post in 1967. The official who advised the Prime Minister asked a professor, who thought him \"lightweight, amusing but rather trivial\", and the chairman of the Poetry Society, who recalled that Betjeman had called himself a **hack** and thought that there was some truth in it. The official described him as \"the songster of **tennis lawns** and cathedral cloisters\". So **Cecil Day-Lewis** got it. This time the public's favourite was allowed to have it, and he kept it until he died, in **1984**.",
+      "wiki": "John Betjeman",
+      "youtube": "John Betjeman Poet Laureate BBC",
+      "source": "https://en.wikipedia.org/wiki/John_Betjeman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom",
+        "Cecil Day-Lewis"
+      ]
+    },
+    {
+      "id": "1972-10-13-andes-crash",
+      "date": "1972-10-13",
+      "topic": "business",
+      "text": "13 October saw an aircraft carrying a **Uruguayan** rugby team and their friends hit a mountain in the **Andes**. There were **45** people on board. The co-pilot thought that they had already crossed the range, and began to go down. The wings and the tail came off, and the rest slid down a **glacier**. Twelve people died at once. The search was called off after **eight days**, as a white aircraft could not be seen against snow. Those who were left had almost no food, and ate the bodies of the **dead**. In December **Nando Parrado** and **Roberto Canessa** walked for more than a week, and met a man on a **horse**. On **22 and 23 December**, after 72 days, the last **14** were lifted out, which made sixteen survivors with the two who had walked.",
+      "wiki": "Uruguayan Air Force Flight 571",
+      "youtube": "Andes flight disaster 1972 survivors documentary",
+      "source": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1972-10-14-mouldy-old-dough",
+      "date": "1972-10-14",
+      "topic": "music",
+      "text": "14 October saw **Lieutenant Pigeon** get to No. 1 with ***Mouldy Old Dough***, for four weeks. It was recorded in the front room of a semi-detached house in **Coventry**, which belonged to the family of **Rob Woodward**. His mother, **Hilda**, played the piano. **Nigel Fletcher** growled the title, and he asked Woodward, who had written it, what it **meant**. Woodward said that he had no idea. It failed when it came out. Then a current affairs programme in **Belgium** used it, and it got to No. 1 there, so **Decca** put it out in Britain again. It sold **790,000**. It is the only British chart-topper by a mother and her **son**. The rest of the words are *Dirty Old Man*, and he does not seem to have been asked about **those**.",
+      "wiki": "Mouldy Old Dough",
+      "youtube": "Lieutenant Pigeon Mouldy Old Dough 1972 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Mouldy_Old_Dough",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-10-16-emmerdale-farm",
+      "date": "1972-10-16",
+      "topic": "film",
+      "text": "16 October saw ***Emmerdale Farm*** begin on ITV, in the afternoon. **Kevin Laffan** created it, and **Yorkshire Television** ordered it for **three months**. It was about the **Sugden** family and their farm, in a village then called **Beckindale**, which had a pub, the **Woolpack**, kept by **Amos Brearly**. The scenes out of doors were shot at **Arncliffe**, in the Yorkshire Dales. In 1978 most regions moved it to the evening. In 1989 the word *Farm* was taken out of the name, and more **dramatic** things began to happen. It is still running. The farmhouse was written out in the early 1990s, so the programme has lost the family's farm, the word for it and the **afternoon**, and carried on.",
+      "wiki": "Emmerdale",
+      "youtube": "Emmerdale Farm 1972 first episode",
+      "source": "https://en.wikipedia.org/wiki/Emmerdale",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British television",
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-10-16-rainbow-begins",
+      "date": "1972-10-16",
+      "topic": "film",
+      "text": "16 October saw ***Rainbow*** begin, also on ITV, as the lunchtime programme for children under school age. **Pamela Lonsdale** created it for **Thames Television**, as a British answer to ***Sesame Street***. The idea was to help small children with **words**, and with getting on with other people. **David Cook** presented it at first, and **Geoffrey Hayes** from 1974. The puppets, **Zippy** and **George**, and **Bungle** the bear asked the questions that a child would ask, and in later years **quarrelled**. It won an award for the best children's programme in 1975, and ran for **twenty** years. Getting on with other people was still being worked on when it **ended**.",
+      "wiki": "Rainbow (TV series)",
+      "youtube": "Rainbow 1972 Thames Television Zippy George Bungle",
+      "source": "https://en.wikipedia.org/wiki/Rainbow_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British television"
+      ]
+    },
+    {
+      "id": "1972-10-21-all-japan-founded",
+      "date": "1972-10-21",
+      "topic": "wrestling",
+      "text": "21 October saw **Giant Baba** found **All Japan Pro Wrestling**. His real name was **Shohei Baba**, and he had been a professional **baseball** player. He was the biggest star of the **Japanese Wrestling Association**, and had decided not to renew his contract. **Antonio Inoki**, the other star, had been dismissed the year before and already had a company, ***New Japan***. So there were three. **Rikidōzan**, who had made wrestling popular in Japan, had been Baba's teacher, and two of his **sons** helped to start the new firm. **Nippon Television** supported it. The old association closed in **1973**, with neither of its stars. *New Japan* and *All Japan* then spent decades trying to be the **largest**, and the country was given a good deal of wrestling.",
+      "wiki": "All Japan Pro Wrestling",
+      "youtube": "Giant Baba All Japan Pro Wrestling 1972",
+      "source": "https://en.wikipedia.org/wiki/All_Japan_Pro_Wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Giant Baba",
+        "New Japan Pro-Wrestling",
+        "1972 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1972-10-22-gordon-banks-crash",
+      "date": "1972-10-22",
+      "topic": "sport",
+      "text": "22 October saw **Gordon Banks**, the England and **Stoke City** goalkeeper, lose the sight of his right **eye** in a car crash. He was on his way home from having treatment for a shoulder. He tried to overtake on a sharp **bend**, and hit a van coming the other way. He had **200** stitches in his face, and more than 100 very small ones round the eye, and the doctors thought that there was an even chance of saving it. He was **34**. He had played **73** times for England, and won the **World Cup** in 1966, and this spring he had been voted **Footballer of the Year**. He retired the following summer. In **1977** he went to Florida and played for the **Fort Lauderdale Strikers**, with one eye. He was named the best goalkeeper in the **league**.",
+      "wiki": "Gordon Banks",
+      "youtube": "Gordon Banks goalkeeper career documentary",
+      "source": "https://en.wikipedia.org/wiki/Gordon_Banks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-10-23-access-card",
+      "date": "1972-10-23",
+      "topic": "business",
+      "text": "23 October saw the launch of **Access**, a **credit card** belonging to Lloyds, Midland and National Westminster banks. There was already one in Britain, **Barclaycard**, which had been going since **1966**, so its rivals joined together to make another. **Williams & Glyn's** had a small share. It was run from **Southend-on-Sea**, in a building where **Ekco** had made radios. The card allowed people to buy things that they could not yet **pay** for. The timing was interesting. Two weeks later the government announced a freeze on wages and **prices**, in an effort to stop people from spending. The name disappeared in the **1990s**. The debts, on the whole, did **not**.",
+      "wiki": "Access (credit card)",
+      "youtube": "Access credit card 1970s advert your flexible friend",
+      "source": "https://en.wikipedia.org/wiki/Access_(credit_card)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in the United Kingdom",
+        "Barclaycard"
+      ]
+    },
+    {
+      "id": "1972-10-23-ceefax-announced",
+      "date": "1972-10-23",
+      "topic": "tech",
+      "text": "23 October saw the BBC announce that it was working on **Ceefax**. The television picture was sent with a few lines at the top that no one could see, and its engineers had found that **words** could be put into them. A viewer with the right set would type a number of three figures, wait for several seconds, and read a page of news or weather. The first purpose was **subtitles**, for people who could not hear, which could be turned on or off. The service began in **1974**, the first of its kind in the world. It was closed on **23 October 2012**, exactly **forty years** after it had been announced. For years the BBC filled empty hours by showing the pages in turn, to **stock music**, and called it a programme.",
+      "wiki": "Ceefax",
+      "youtube": "Ceefax BBC teletext 1970s demonstration",
+      "source": "https://en.wikipedia.org/wiki/Ceefax",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19721015/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mouldy Old Dough",
+          "by": "Lieutenant Pigeon"
+        },
+        {
+          "pos": 2,
+          "title": "Donna",
+          "by": "10cc"
+        },
+        {
+          "pos": 3,
+          "title": "You're a Lady",
+          "by": "Peter Skellern"
+        },
+        {
+          "pos": 4,
+          "title": "How Can I Be Sure",
+          "by": "David Cassidy"
+        },
+        {
+          "pos": 5,
+          "title": "I Didn't Know I Loved You (Till I Saw You Rock and Roll)",
+          "by": "Gary Glitter"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Spacewar!",
+    "developer": "Steve Russell and others",
+    "publisher": "Massachusetts Institute of Technology",
+    "platforms": [
+      "PDP-10"
+    ],
+    "genre": "Shooting",
+    "headline": "Ten years old, and holding its own Olympics",
+    "gameplay": "***Spacewar!*** has two spaceships, **\"the needle\"** and **\"the wedge\"**, which try to shoot each other while a star between them pulls both in. Fuel and torpedoes are limited. A ship keeps moving when the engine is off, so stopping has to be planned. Fly close to the **star** and it will fling you round faster, or swallow you. In an emergency there is **hyperspace**, which puts the ship somewhere else, without saying where. **Steve Russell** and his friends had written it in **1962**, at the Massachusetts Institute of Technology. In **October 1972** players met at **Stanford** University, in California, for the *Intergalactic Spacewar Olympics*, with a version for **five** at once. It is thought to have been the first video game **tournament**.",
+    "reception": "***Rolling Stone*** sponsored it, and printed a long report on **7 December**, about what it called **\"computer bums\"**.",
+    "impact": "Two coin-operated machines of **1971** were copied from it. One of them, ***Computer Space***, was by the men who then founded **Atari**.",
+    "wiki": "Spacewar!",
+    "youtube": "Spacewar 1962 PDP-1 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Spacewar!",
+    "also": [
+      "1972 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1972-11'] = {
+  "month": "1972-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-11-01-ezra-pound",
+      "date": "1972-11-01",
+      "topic": "deaths",
+      "text": "1 November saw the death of **Ezra Pound**, the American poet, two days after his 87th birthday. Working in London before the First World War, he found magazines to print **James Joyce**, **Robert Frost** and **T. S. Eliot**, whose *Love Song of J. Alfred Prufrock* he got published in **1915**. His own long poem, ***The Cantos***, was never finished. He moved to Italy in **1924**, admired **Mussolini**, and during the Second World War was paid to make hundreds of broadcasts for the Fascists, attacking the Allies and the Jews. The Americans charged him with **treason** and kept him for three weeks in a steel **cage** near Pisa, where he may have begun the *Pisan Cantos*. He was ruled unfit for trial, and spent more than twelve years in a hospital in Washington. He had been a better judge of other people's poems than of **governments**.",
+      "wiki": "Ezra Pound",
+      "youtube": "Ezra Pound documentary poet",
+      "source": "https://en.wikipedia.org/wiki/Ezra_Pound",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1972-11-06-wage-freeze",
+      "date": "1972-11-06",
+      "topic": "politics",
+      "text": "6 November saw **Edward Heath's** government freeze wages, prices, rents and dividends, by law. **Harold Wilson's** Labour government had set up a **National Board for Prices and Incomes** in 1965, to manage both, and Heath had abolished it in **1970**. He had hoped that his new law on trade unions would slow down pay claims without any need for controls. In February the **miners** had struck and won 21 per cent. In March the Chancellor, **Anthony Barber**, had delivered a Budget meant to get the economy growing in time for the next election, and it did so, along with prices. Two weeks before the freeze a new **credit card** had been launched, which was poor timing. A **Price Commission** and a **Pay Board** followed in 1973, so the board that had been abolished was replaced by **two**.",
+      "wiki": "1972 in the United Kingdom",
+      "youtube": "Edward Heath 1972 prices and incomes freeze broadcast",
+      "source": "https://en.wikipedia.org/wiki/1972_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Edward Heath",
+        "Incomes policy",
+        "Winter of Discontent",
+        "Anthony Barber"
+      ]
+    },
+    {
+      "id": "1972-11-07-nixon-landslide",
+      "date": "1972-11-07",
+      "topic": "politics",
+      "text": "7 November saw **Richard Nixon** re-elected as American president, with **60.7 per cent** of the vote. **George McGovern**, the Democrat, had promised to end the war in **Vietnam** at once, and to give everyone a minimum income. Nixon called attention to the economy and to his travels. McGovern had also lost the man who was running with him. **Thomas Eagleton** had been treated for depression with electric shocks, which had not been mentioned, and he left after **nineteen days**. In June five men had been caught in the Democrats' offices, at the **Watergate** building. It had little effect on the voting. Nixon would have won easily without any help from burglars, and in **1974** he had to resign because of **them**.",
+      "wiki": "1972 United States presidential election",
+      "youtube": "1972 election night Nixon McGovern landslide",
+      "source": "https://en.wikipedia.org/wiki/1972_United_States_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Richard Nixon",
+        "Watergate scandal"
+      ]
+    },
+    {
+      "id": "1972-11-11-clair",
+      "date": "1972-11-11",
+      "topic": "music",
+      "text": "11 November saw **Gilbert O'Sullivan** get to No. 1 with ***Clair***, for two weeks. It begins like a **love song** to a grown woman, and turns out to be about looking after a child of **three**. She was the daughter of his manager and producer, **Gordon Mills**, and it is her **laugh** at the end. O'Sullivan whistles the opening. Mills played the mouth organ. The \"Uncle **Ray**\" in the words is the singer, whose real name is **Raymond**. It was No. 1 in Canada, and No. 2 in America, where ***Alone Again (Naturally)*** had spent six weeks at the top in the **summer**. Later he and Mills fell out over money, and went to **court**, and O'Sullivan won. The song makes no mention of **contracts**.",
+      "wiki": "Clair (song)",
+      "youtube": "Gilbert O'Sullivan Clair 1972",
+      "source": "https://en.wikipedia.org/wiki/Clair_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in British music",
+        "Gilbert O'Sullivan",
+        "Alone Again (Naturally)"
+      ]
+    },
+    {
+      "id": "1972-11-18-first-england-womens-match",
+      "date": "1972-11-18",
+      "topic": "sport",
+      "text": "18 November saw **England's women** play their first official football international, against **Scotland** in **Greenock**. It was almost exactly a hundred years after the first between the men. The **Football Association** had banned women from its members' grounds in 1921, and gave way only about now. **Eric Worthington** picked the team. England were two goals down, and won **3–2**. **Sylvia Gore** scored their first goal. Scotland's association had been the only one in Europe to vote against taking charge of the women's **game**, by 39 to 1, and did not lift its own ban until **1974**. There had been matches between the two countries as early as **1881**. One of those, in Glasgow, ended in a **riot**.",
+      "wiki": "1972 Scotland v England women's football match",
+      "youtube": "England women's football first international 1972 Greenock",
+      "source": "https://en.wikipedia.org/wiki/1972_Scotland_v_England_women's_football_match",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "England women's national football team",
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-11-20-brito-bravo-title",
+      "date": "1972-11-20",
+      "topic": "wrestling",
+      "text": "20 November saw **Gino Brito** and **Dino Bravo** win the **Grand Prix** tag team title, in Quebec. They beat **Gilles Poisson** and **Killer Kowalski**. Bravo had been trained by Brito, and had been in the company since **August**. It was his first championship. Kowalski was 46, and had been a villain for most of his career. In **1952** he had taken off part of **Yukon Eric's** ear with his knee, in Montreal. It was an accident. He went to the hospital to say so, saw the bandages, and **laughed**. Eric did too, but the newspaper left that out, and it made Kowalski's name. The two losers wanted another match, and got several. **Brito's** father was a wrestler and promoter, **Jack Britton**, whose name was not really that **either**.",
+      "wiki": "Gino Brito",
+      "youtube": "Gino Brito Dino Bravo Grand Prix Wrestling 1970s",
+      "source": "https://en.wikipedia.org/wiki/Gino_Brito",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dino Bravo",
+        "Killer Kowalski"
+      ]
+    },
+    {
+      "id": "1972-11-25-my-ding-a-ling",
+      "date": "1972-11-25",
+      "topic": "music",
+      "text": "25 November saw **Chuck Berry** get to No. 1 with ***My Ding-a-Ling***, for four weeks. He had written *Johnny B. Goode* and *Roll Over Beethoven*, and had never had a No. 1 in Britain or in America, until this. It is about a toy with **bells** on, and no one thought so for a moment. **Dave Bartholomew** had first recorded it in **1952**. Berry's was taped in **Coventry** in February, at an arts festival, with the audience singing the chorus. **Mary Whitehouse** wrote to the BBC to have it banned. She reported that a teacher had come upon a class of small boys singing it with their trousers **undone**. The ban did not come. The song stayed where it was until just before **Christmas**, when a nine-year-old **Osmond** replaced it.",
+      "wiki": "My Ding-a-Ling",
+      "youtube": "Chuck Berry My Ding-a-Ling 1972 live",
+      "source": "https://en.wikipedia.org/wiki/My_Ding-a-Ling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Mary Whitehouse",
+        "Chuck Berry"
+      ]
+    },
+    {
+      "id": "1972-11-30-people-party",
+      "date": "1972-11-30",
+      "topic": "politics",
+      "text": "November saw a party called **PEOPLE** founded in **Coventry**. It was the first in Europe to be mainly about the **environment**. **Tony and Lesley Whittaker**, who were solicitors, had read an interview about overpopulation in **1970** with the biologist **Paul Ehrlich**. It was in ***Playboy***. They met some others in a pub at **Napton**, and were asked to go somewhere else, as there were too many of them. So overpopulation was a difficulty from the **start**. The new party had seven candidates in the election of February 1974, and got **4,576** votes. In 1975 it changed its name to the **Ecology Party**, and later to the **Green Party**.",
+      "wiki": "Green Party (UK)",
+      "youtube": "Green Party history PEOPLE Party Coventry 1970s Ecology Party",
+      "source": "https://en.wikipedia.org/wiki/Green_Party_(UK)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19721119/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "My Ding-a-Ling",
+          "by": "Chuck Berry"
+        },
+        {
+          "pos": 2,
+          "title": "Crazy Horses",
+          "by": "The Osmonds"
+        },
+        {
+          "pos": 3,
+          "title": "Clair",
+          "by": "Gilbert O'Sullivan"
+        },
+        {
+          "pos": 4,
+          "title": "Why",
+          "by": "Donny Osmond"
+        },
+        {
+          "pos": 5,
+          "title": "Crocodile Rock",
+          "by": "Elton John"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Pong",
+    "developer": "Allan Alcorn",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Sports",
+    "headline": "One ball, two bats, and a milk carton full of quarters",
+    "gameplay": "***Pong*** is tennis reduced to a ball and two short lines. Each player has a knob, which moves a bat up and down one side of the screen. Miss the ball and the other player scores. The first to **eleven** wins. **Allan Alcorn** had never made a video game before. **Nolan Bushnell**, who had hired him, told him that it was for **General Electric**. It was not for anyone. It was an **exercise**. But Alcorn did it so well that Bushnell decided to sell it. In August they had put one in **Andy Capp's Tavern**, in Sunnyvale. After less than two weeks the manager rang up to say that it had stopped working. Alcorn opened it, and found that the coin box was so full of **quarters** that nothing more would go in. It went on sale on **29 November**.",
+    "reception": "Banks thought of it as a kind of pinball, and pinball as something to do with the **Mafia**. **Wells Fargo** agreed to lend.",
+    "impact": "It was the first video game to make **money**, and was copied at once, and by nearly everyone. The idea itself had come from the **Magnavox** machine.",
+    "wiki": "Pong",
+    "youtube": "Pong 1972 Atari arcade original gameplay",
+    "source": "https://en.wikipedia.org/wiki/Pong",
+    "also": [
+      "Atari, Inc."
+    ]
+  }
+};
+window.ALL_DATA['1972-12'] = {
+  "month": "1972-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1972-12-06-angry-brigade-verdict",
+      "date": "1972-12-06",
+      "topic": "politics",
+      "text": "6 December saw the end of the trial of the **Angry Brigade**, one of the longest in English history. It had begun on **30 May**. The police put **25** bombs down to the group, which had been left since 1970 at banks, embassies and the homes of Conservative politicians. They were small, and only one person was slightly **hurt**. There were eight in the dock, known as the **Stoke Newington Eight**. **John Barker**, **Jim Greenfield**, **Hilary Creek** and **Anna Mendelssohn** were given **ten years** each, and the other four were found not guilty. One of those, **Angela Mason**, later ran the campaign group **Stonewall**, and was given an **OBE**. Barker said long afterwards that the police had \"framed a guilty **man**\".",
+      "wiki": "The Angry Brigade",
+      "youtube": "The Angry Brigade 1972 documentary trial",
+      "source": "https://en.wikipedia.org/wiki/The_Angry_Brigade",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-12-07-apollo-17",
+      "date": "1972-12-07",
+      "topic": "science",
+      "text": "7 December saw **Apollo 17** launched, at night, on the last journey to the **Moon**. **Gene Cernan** and **Harrison Schmitt** landed, and **Ronald Evans** stayed in orbit, with five **mice**. Schmitt was a **geologist**, the only professional one to go. NASA had been under pressure to send a **scientist**, and this was the last chance. He found **orange** soil, to great excitement, and it turned out to be tiny beads of glass from a fountain of lava, more than **3.5 billion** years old. On the way out one of the three took a picture of the whole **Earth**, lit by the Sun. It is called ***The Blue Marble***, and has been reproduced as often as almost any photograph. They came home on the **19th**. The Moon had been visited six times in a little over three **years**, and has not been trodden on since.",
+      "wiki": "Apollo 17",
+      "youtube": "Apollo 17 launch 1972 Cernan Schmitt moon",
+      "source": "https://en.wikipedia.org/wiki/Apollo_17",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Blue Marble"
+      ]
+    },
+    {
+      "id": "1972-12-07-jean-mcconville",
+      "date": "1972-12-07",
+      "topic": "politics",
+      "text": "7 December saw the kidnapping of **Jean McConville**, in **Belfast**. She was 38, and a **widow**, with ten children. The **Provisional IRA** took her from her home in the **Divis** flats at gunpoint, shot her, and buried her in secret across the border, in **County Louth**. It said that she had been giving information to the army. An investigation by the **Police Ombudsman** found no evidence of that, and also found that the police had not looked into her disappearance properly until **1995**. The IRA admitted in **1999** that it had killed her and eight others, who are known as **the Disappeared**. Her body was found in **2003**. No one has been convicted of the **murder**.",
+      "wiki": "Murder of Jean McConville",
+      "youtube": "Jean McConville disappeared documentary",
+      "source": "https://en.wikipedia.org/wiki/Murder_of_Jean_McConville",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1972-12-10-ric-flair-debut",
+      "date": "1972-12-10",
+      "topic": "wrestling",
+      "text": "10 December saw the first match of **Ric Flair**, in **Rice Lake**, Wisconsin. He was 23, and his name was **Richard Fliehr**. His opponent was **George Gadaski**, called \"Scrap Iron\", and they wrestled for **ten minutes** to a draw. Flair had learned the business at a camp held by **Verne Gagne**, the owner of the **AWA**, in a barn outside **Minneapolis**, in the middle of winter. **Ken Patera** and the **Iron Sheik** were there as well. In **1974** he moved to the Mid-Atlantic territory of the **NWA**. The fur-lined robes with sequins came later in the decade. He was a world champion many times over, and did not have what was announced as his last match until **2022**. The first had given no sign of how long it would all **take**.",
+      "wiki": "Ric Flair",
+      "youtube": "Ric Flair early career AWA 1970s",
+      "source": "https://en.wikipedia.org/wiki/Ric_Flair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1972-12-12-poseidon-adventure",
+      "date": "1972-12-12",
+      "topic": "film",
+      "text": "12 December saw ***The Poseidon Adventure*** open, in a new cinema in **Times Square**, New York. An old **liner** on her last voyage, from New York to Athens, is hit by a wave on New Year's Day and turns **upside down**. **Gene Hackman**, as a clergyman with firm views, leads a small party up to the bottom. **Ernest Borgnine**, **Shelley Winters**, **Red Buttons** and **Jack Albertson** are among them, so that with Hackman there were **five** winners of Oscars in the same wreck. **Irwin Allen** produced it, **Ronald Neame** directed it, and **Paul Gallico** had written the novel. It took more money than any other film of the year but one, and there was then a run of films in which famous people were trapped in **buildings**.",
+      "wiki": "The Poseidon Adventure (1972 film)",
+      "youtube": "The Poseidon Adventure 1972 trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Poseidon_Adventure_(1972_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1972-12-15-record-breakers",
+      "date": "1972-12-15",
+      "topic": "film",
+      "text": "15 December saw the first ***Record Breakers***, on BBC1. **Roy Castle** presented it, with the twins **Norris and Ross McWhirter**, who had founded the ***Guinness Book of Records***. Each week someone tried to break a record in the studio. The children in the audience were allowed to ask the brothers about any **record** in the book, and they almost always knew. It had grown out of ***Blue Peter***. Ross McWhirter was shot dead by the IRA in **1975**, and his brother carried on until 1985. Castle, a tap dancer and jazz **trumpeter**, presented it until shortly before he died, in **1994**. The programme lasted until **2001**, which was not a record, but was not **bad**.",
+      "wiki": "Record Breakers",
+      "youtube": "Record Breakers BBC Roy Castle Norris McWhirter",
+      "source": "https://en.wikipedia.org/wiki/Record_Breakers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in British television",
+        "Roy Castle"
+      ]
+    },
+    {
+      "id": "1972-12-23-managua-earthquake",
+      "date": "1972-12-23",
+      "topic": "politics",
+      "text": "23 December saw an **earthquake** destroy most of **Managua**, the capital of Nicaragua, at half past midnight. Somewhere between **4,000** and **11,000** people died, and over **300,000** lost their homes. Help came from many countries. Some of it was winter clothing, which is not much use in Managua, and some of it was stolen: the president, **Anastasio Somoza**, was accused of keeping supplies back. **Roberto Clemente**, a famous **baseball** player from Puerto Rico, had been sending aircraft with aid. When he heard that it was not reaching anyone he went with the **fourth** one himself, on **31 December**, to see that it did. It crashed, and he was **killed**.",
+      "wiki": "1972 Nicaragua earthquake",
+      "youtube": "Managua earthquake 1972 news Roberto Clemente",
+      "source": "https://en.wikipedia.org/wiki/1972_Nicaragua_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1972-12-23-long-haired-lover",
+      "date": "1972-12-23",
+      "topic": "music",
+      "text": "23 December saw **Little Jimmy Osmond** at No. 1 for Christmas, with ***Long Haired Lover from Liverpool***. He was **nine** years and eight months old, came from the same large family as Donny, and is still the youngest person to have had a British No. 1. He was not a lover, had never lived in **Liverpool**. **Christopher Kingsley** had written it, and his own version had done nothing in 1969. It stayed for **five weeks**, and has sold more than a **million**. America, which was closer to the Osmonds, sent it no further than **No. 38**. British record buyers had put a hymn on the **bagpipes** at the top earlier in the year, and had already shown that they were capable of **anything**.",
+      "wiki": "Long Haired Lover from Liverpool",
+      "youtube": "Little Jimmy Osmond Long Haired Lover from Liverpool 1972",
+      "source": "https://en.wikipedia.org/wiki/Long_Haired_Lover_from_Liverpool",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British music"
+      ]
+    },
+    {
+      "id": "1972-12-25-the-stone-tape",
+      "date": "1972-12-25",
+      "topic": "film",
+      "text": "25 December saw BBC2 show ***The Stone Tape***, as a ghost story for **Christmas** night. **Nigel Kneale**, who had written ***Quatermass***, was the author. A team from an electrical company moves into an old **mansion**, to invent something better than tape before the **Japanese** do. One of the rooms is haunted. **Michael Bryant**, who is in charge, decides that the ghost is a **recording**, made by the stone itself, and that he could sell it. **Jane Asher** is the one who can see it. It is not wise to **meddle**, and they do. Kneale had got the idea partly from a visit to the BBC's own research department, which was in a Victorian house in **Surrey**. People who believe in ghosts have since taken up the theory in earnest, and named it after the **play**.",
+      "wiki": "The Stone Tape",
+      "youtube": "The Stone Tape 1972 BBC Nigel Kneale trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Stone_Tape",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1972 in British television"
+      ]
+    },
+    {
+      "id": "1972-12-26-harry-truman",
+      "date": "1972-12-26",
+      "topic": "deaths",
+      "text": "26 December saw the death of **Harry S. Truman**, the American president from 1945 to **1953**, at **88**. He had been a captain of artillery in the First World War, and then kept a **hat and shirt** shop in Kansas City. He became vice-president in **January 1945**. In April **Franklin D. Roosevelt** died, and only then was Truman told about the **atomic bomb**. He used it in August. He set up the **Marshall Plan**, which paid to rebuild western Europe, helped to found **NATO**, and sent troops to **Korea**. **Lyndon Johnson**, the only other former president who was still alive, died **four weeks** later.",
+      "wiki": "Harry S. Truman",
+      "youtube": "Harry Truman death 1972 news",
+      "source": "https://en.wikipedia.org/wiki/Harry_S._Truman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Lyndon B. Johnson"
+      ]
+    },
+    {
+      "id": "1972-12-29-eastern-401",
+      "date": "1972-12-29",
+      "topic": "business",
+      "text": "29 December saw an American airliner fly slowly into a **swamp**, near Miami, while its crew were looking at a light **bulb**. A lamp that should have shown that the front wheel was down had not come on. The captain put the aircraft on **autopilot**, and all three men worked on it. One of them seems to have **leaned** on the controls, which was enough to turn off the part of the autopilot that kept the height. The **Lockheed TriStar** went down so gently that no one felt it. There were **176** people on board, and **101** died. Parts of the wreck were used again in other aircraft, and staff said that they had seen the dead men sitting in **them**.",
+      "wiki": "Eastern Air Lines Flight 401",
+      "youtube": "Eastern Air Lines Flight 401 1972 documentary",
+      "source": "https://en.wikipedia.org/wiki/Eastern_Air_Lines_Flight_401",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1972-12-30-the-three-doctors",
+      "date": "1972-12-30",
+      "topic": "film",
+      "text": "30 December saw ***Doctor Who*** open its tenth season with ***The Three Doctors***, on BBC1. The **Time Lords** are in trouble, and send for the hero three times over, in the form of **William Hartnell**, **Patrick Troughton** and **Jon Pertwee**. No earlier Doctor had ever come back before. Hartnell was too ill to do what had been written for him, so he speaks from a **screen**, and the three were together only for the photographs. It was his last part. He died in **1975**. **Omega**, the villain, lives in a universe made of **antimatter**, and has a grievance, as his friends left him there. At the end Pertwee is allowed to use the **TARDIS** again, after spending three seasons in exile on **Earth**.",
+      "wiki": "The Three Doctors (Doctor Who)",
+      "youtube": "Doctor Who The Three Doctors 1972 clip",
+      "source": "https://en.wikipedia.org/wiki/The_Three_Doctors_(Doctor_Who)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19721217/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Long Haired Lover from Liverpool",
+          "by": "Little Jimmy Osmond"
+        },
+        {
+          "pos": 2,
+          "title": "My Ding-a-Ling",
+          "by": "Chuck Berry"
+        },
+        {
+          "pos": 3,
+          "title": "Solid Gold Easy Action",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 4,
+          "title": "Happy Xmas (War Is Over)",
+          "by": "John and Yoko and the Plastic Ono Band with the Harlem Community Choir"
+        },
+        {
+          "pos": 5,
+          "title": "Crazy Horses",
+          "by": "The Osmonds"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Blackmoor",
+    "developer": "Dave Arneson",
+    "publisher": "Dave Arneson",
+    "platforms": [
+      "Pen and paper"
+    ],
+    "genre": "Role-playing",
+    "headline": "A castle, a cellar, and only a referee in charge",
+    "gameplay": "***Blackmoor*** was not sold in any shop. It was played in and around **Minneapolis**, by the friends of **Dave Arneson**. He had been the referee of their war games. In this one each person had not an army but a single **character**, who could be killed, and who grew stronger by surviving. They were people in a medieval **barony**. One became a priest and then a bishop, and another joined the forces of evil as a **wizard**. A plastic model of a castle stood for the baron's home, and underneath it Arneson drew **dungeons**, with monsters and gold in them. By **1972** the players hardly wanted to go anywhere else. He used hit points, which had come from a game about **ironclad** ships.",
+    "reception": "In the summer he described it in ***Domesday Book***, a magazine for people who played medieval war games. One of the readers was **Gary Gygax**.",
+    "impact": "Arneson showed it to **Gygax**, who at once began a dungeon of his own. In **1974** the two published ***Dungeons & Dragons***.",
+    "wiki": "Blackmoor (campaign setting)",
+    "youtube": "Dave Arneson Blackmoor history Dungeons and Dragons",
+    "source": "https://en.wikipedia.org/wiki/Blackmoor_(campaign_setting)",
+    "also": [
+      "Dave Arneson",
+      "Dungeons & Dragons"
+    ]
+  }
+};
 window.ALL_DATA['1973-01'] = {
   "month": "1973-01",
   "region": "UK",
