@@ -1,5 +1,2691 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1975-01'] = {
+  "month": "1975-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-01-01-altair-8800",
+      "date": "1975-01-01",
+      "topic": "tech",
+      "text": "January saw the **Altair 8800** on the cover of an American magazine, ***Popular Electronics***. It was a computer that a person could buy, and came by post, in pieces. It had no screen and no keyboard. There was a row of switches on the front, and some lights. The one in the picture was an empty **box**, as the real one was not ready. The makers, **MITS**, of Albuquerque, had a thousand orders in February, and had to hire people to answer the telephone. They promised delivery in 60 days, and it took months. **Bill Gates** and **Paul Allen** wrote to offer them a version of the language BASIC, which they had not yet **written**.",
+      "wiki": "Altair 8800",
+      "youtube": "Altair 8800 computer 1975 demonstration",
+      "source": "https://en.wikipedia.org/wiki/Altair_8800",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "1975-01-02-the-sweeney",
+      "date": "1975-01-02",
+      "topic": "film",
+      "text": "2 January saw ***The Sweeney*** begin on ITV. The Flying Squad is the part of the police that deals with armed robbery, and *Sweeney Todd* is rhyming slang for it. **John Thaw** played Detective Inspector **Regan**, and **Dennis Waterman** played Sergeant **Carter**. They drove about London in a bronze **Ford Consul**, and were not much more polite than the people they were after. It was made while the real Flying Squad was in trouble. Its commander, **Kenneth Drury**, was sent to prison for eight years, for taking bribes, and twelve other officers were convicted. There were two films. It ended in 1978, and Thaw went on to be a quieter **policeman**.",
+      "wiki": "The Sweeney",
+      "youtube": "The Sweeney 1975 John Thaw Dennis Waterman titles",
+      "source": "https://en.wikipedia.org/wiki/The_Sweeney",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in British television"
+      ]
+    },
+    {
+      "id": "1975-01-06-clough-forest",
+      "date": "1975-01-06",
+      "topic": "sport",
+      "text": "6 January saw **Brian Clough** made the manager of **Nottingham Forest**, who were in the Second Division and not doing well. Sixteen weeks before, he had been dismissed by **Leeds United**, after 44 days. In one of his first training sessions there he is said to have told the players to throw their medals in the bin, because they had won them by cheating. They did not take to him. He had made **Derby County** champions in 1972, but his reputation was now in some doubt. By 1980 Forest had been champions of England once, and had won the **European Cup** twice. He stayed until **1993**, which was rather longer than 44 **days**.",
+      "wiki": "Brian Clough",
+      "youtube": "Brian Clough Nottingham Forest 1975 appointed",
+      "source": "https://en.wikipedia.org/wiki/Brian_Clough",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom",
+        "Nottingham Forest F.C."
+      ]
+    },
+    {
+      "id": "1975-01-14-lesley-whittle",
+      "date": "1975-01-14",
+      "topic": "politics",
+      "text": "14 January saw **Lesley Whittle**, who was 17, taken from her home in **Shropshire** by a man with a gun. Her family ran a bus company, and it had been in the newspapers that she had inherited some of the money. A message asked for **£50,000**. Her brother set off with it, and there was confusion about the place. She was found in March, in a drain beneath a park in **Staffordshire**, and had been dead for weeks. The man was **Donald Neilson**, whom the papers called the **Black Panther**. He had robbed post offices, and killed three of the people in them. He was caught in **December**, by accident, and never let **out**.",
+      "wiki": "Kidnapping and murder of Lesley Whittle",
+      "youtube": "Black Panther Donald Neilson Lesley Whittle case",
+      "source": "https://en.wikipedia.org/wiki/Kidnapping_and_murder_of_Lesley_Whittle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Donald Neilson",
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-01-15-space-mountain",
+      "date": "1975-01-15",
+      "topic": "business",
+      "text": "15 January saw **Space Mountain** open at **Walt Disney World**, in Florida. It is a roller coaster, in the dark, inside a white hill, so that no one can see what is about to happen. **RCA** had offered ten million dollars towards it. Six of America's first seven **astronauts** came to the opening, and one of them, **John Glenn**, was by then a senator. The seventh, **Gus Grissom**, had been killed in 1967. On the way out people were shown the home of the future, and it had a machine in it for playing films on a **disc**. This was more or less right, but it was a long time coming. There have been others since, in **California**, Tokyo and Paris.",
+      "wiki": "Space Mountain",
+      "youtube": "Space Mountain Walt Disney World 1975 opening",
+      "source": "https://en.wikipedia.org/wiki/Space_Mountain",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1975-01-17-eskimo-nell",
+      "date": "1975-01-17",
+      "topic": "film",
+      "text": "17 January saw a new film, ***Eskimo Nell***, at the top of the box office in Britain, above **James Bond**. It is about three young people who are hired to make a film of a rude poem. Each of the backers wants something different, and then the producer goes off with the money. So they have to make **four** films: a Western, a musical with kung fu in it, a very dirty one, and one for the family. **Christopher Timothy** is in it, and **Roy Kinnear**. It took £345,538 in its first weekend, about twice as much as ***The Man with the Golden Gun***. The director was **Martin Campbell**. In 1995 he was given James **Bond**, and in 2006 he was given him **again**.",
+      "wiki": "Eskimo Nell (film)",
+      "youtube": "Eskimo Nell 1975 film trailer",
+      "source": "https://en.wikipedia.org/wiki/Eskimo_Nell_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1975-01-20-channel-tunnel-cancelled",
+      "date": "1975-01-20",
+      "topic": "business",
+      "text": "20 January saw the government give up the **Channel Tunnel**. Digging had begun in 1974 on both sides. The cost had doubled, the country was short of money, and it was not certain that it would even stay in the **Common Market**. The British had their boring machine ready, and 300 metres of tunnel to try it in. The French were dismayed. They had already put their own machine underground, and it stayed there for **fourteen years**. Stopping cost £17 million. When they all began again, in 1988, the old British piece was found useful as a way **in**. The French machine was sold to **Turkey**, to dig a sewer in **Istanbul**.",
+      "wiki": "Channel Tunnel",
+      "youtube": "Channel Tunnel cancelled 1975 history",
+      "source": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-01-20-blood-on-the-tracks",
+      "date": "1975-01-20",
+      "topic": "music",
+      "text": "20 January saw ***Blood on the Tracks***, by **Bob Dylan**. He had finished it in New York, and it was about to be sent to the shops, when his brother told him that he did not think much of it. So in the last week of December he recorded half of it again, in **Minneapolis**, with musicians whom his brother had found, in two days. The reviews were mixed. It is now generally put among his very best. His wife, **Sara**, was leaving him at the time, and his son **Jakob** has said that the songs are his parents talking. Dylan says that they are not about his life at all. It reached number four in **Britain**, and number one in **America**.",
+      "wiki": "Blood on the Tracks",
+      "youtube": "Bob Dylan Tangled Up in Blue 1975",
+      "source": "https://en.wikipedia.org/wiki/Blood_on_the_Tracks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-01-25-heenan-shot-at",
+      "date": "1975-01-25",
+      "topic": "wrestling",
+      "text": "25 January saw a man in the audience fire a gun at **Bobby Heenan**, in **Chicago**. Heenan was a manager, and it was his job to be disliked. He had climbed in and interfered while **Nick Bockwinkel**, whom he looked after, was wrestling the champion, **Verne Gagne**. This was usual, and people generally shouted. The man missed him, and missed Bockwinkel, and hit **five** people sitting near the ring, one of them critically. Heenan was known as the **Brain**, and called his own men a family. He carried on for another 25 years. No one can have been so good at being unpopular, and it had very nearly **worked**.",
+      "wiki": "Bobby Heenan",
+      "youtube": "Bobby Heenan 1970s Chicago Nick Bockwinkel AWA",
+      "source": "https://en.wikipedia.org/wiki/Bobby_Heenan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Nick Bockwinkel"
+      ]
+    },
+    {
+      "id": "1975-01-29-uwa-first-show",
+      "date": "1975-01-29",
+      "topic": "wrestling",
+      "text": "29 January saw a new wrestling company, the **UWA**, hold its first show, at **Naucalpan**, outside Mexico City. Until then **EMLL** had had the country to itself, for forty years. **Francisco Flores**, who promoted for it, and **Ray Mendoza**, who wrestled for it, had left together, with an investor named **Benjamín Mora**. Several wrestlers went with them, chiefly young ones who were not being given a chance. They used a **bullring**, which was the right shape. The name had belonged to an American company run by **Lou Thesz**. It was the first real rival that EMLL had had in decades, and it lasted until **1995**.",
+      "wiki": "Universal Wrestling Association",
+      "youtube": "UWA El Toreo de Naucalpan lucha libre history",
+      "source": "https://en.wikipedia.org/wiki/Universal_Wrestling_Association",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in professional wrestling"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19750119/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ms Grace",
+          "by": "The Tymes"
+        },
+        {
+          "pos": 2,
+          "title": "Never Can Say Goodbye",
+          "by": "Gloria Gaynor"
+        },
+        {
+          "pos": 3,
+          "title": "The Bump",
+          "by": "Kenny"
+        },
+        {
+          "pos": 4,
+          "title": "Streets of London",
+          "by": "Ralph McTell"
+        },
+        {
+          "pos": 5,
+          "title": "Down Down",
+          "by": "Status Quo"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (17–19 January 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 January 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19750117&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Eskimo Nell",
+          "by": "£345,538, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Man with the Golden Gun",
+          "by": "£168,271, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "The Island at the Top of the World",
+          "by": "£14,982, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Man About the House",
+          "by": "£11,409, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Earthquake",
+          "by": "£8,866, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Anti-Aircraft",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooting",
+    "headline": "Atari puts a gun in each corner, and sends over some aeroplanes",
+    "gameplay": "There are two guns, one in the bottom left-hand corner of the screen and one in the bottom right, and each belongs to a player. Aeroplanes go across above them, singly or in pairs, in either direction. The player has three buttons. One moves the gun up, one moves it down, and one fires it. The gun will point in only three directions, so there is no question of following anything. It must be decided where the aeroplane is going to be, and when. Whoever has brought down more of them when the time runs out has won. The aeroplanes do not fire back.",
+    "reception": "No critics' reviews survive that we could find. The machine was also sold as *Anti-Aircraft II*, so that people would know it was for two.",
+    "impact": "Two years later it was one of the games in ***Air-Sea Battle***, which was among the first cartridges for Atari's home **console**.",
+    "wiki": "Anti-Aircraft (video game)",
+    "youtube": "Anti-Aircraft 1975 Atari arcade",
+    "source": "https://en.wikipedia.org/wiki/Anti-Aircraft_(video_game)",
+    "also": [
+      "Air-Sea Battle"
+    ]
+  }
+};
+window.ALL_DATA['1975-02'] = {
+  "month": "1975-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-02-01-pilot-january",
+      "date": "1975-02-01",
+      "topic": "music",
+      "text": "1 February saw **Pilot** at number one with ***January***, a day late. They were from **Edinburgh**. **David Paton**, who wrote it and sang it, says that it has nothing to do with the month. It is about a girl named January, who was in a book that his wife was reading. The rest of the words are about how well their last record had done. The producer was **Alan Parsons**. It was number one for three weeks, and in **Australia** too, where January is the middle of the summer. They never had another. The next number one, by **Cockney Rebel**, was produced by Alan Parsons as **well**.",
+      "wiki": "January (song)",
+      "youtube": "Pilot January 1975",
+      "source": "https://en.wikipedia.org/wiki/January_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in British music"
+      ]
+    },
+    {
+      "id": "1975-02-11-thatcher-leader",
+      "date": "1975-02-11",
+      "topic": "politics",
+      "text": "11 February saw **Margaret Thatcher** elected leader of the **Conservative Party**. **Edward Heath** had lost three elections out of four, and had been persuaded to put himself up for the post again, on the understanding that he would get it. All the Conservative daily newspapers were for him. On the morning of the first vote a paper reported that there was no doubt that he was ahead. She beat him. He resigned, and she then beat **William Whitelaw** and three others. **Airey Neave** had run her campaign. She was 49, and had been Education Secretary, and was the first woman to lead a large British party. Heath never got over **it**, and she did not greatly **mind**.",
+      "wiki": "1975 Conservative Party leadership election",
+      "youtube": "Margaret Thatcher elected Conservative leader 1975",
+      "source": "https://en.wikipedia.org/wiki/1975_Conservative_Party_leadership_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Margaret Thatcher",
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-02-13-slade-in-flame",
+      "date": "1975-02-13",
+      "topic": "music",
+      "text": "13 February saw the first night of ***Slade in Flame***, in London. **Slade** were extremely popular, and their manager, **Chas Chandler**, thought that they should be in a film. Everyone expected them to run about and be funny. One idea had been about a monster, in which **Dave Hill** was to be eaten. Instead they made a rather gloomy story about a group in the sixties, called **Flame**, which is bought by some businessmen, becomes famous, and falls to pieces. Their admirers were puzzled. The reviews were mixed. Years later the critic **Mark Kermode** called it the ***Citizen Kane*** of rock musicals, and people went back and had another **look**.",
+      "wiki": "Slade in Flame",
+      "youtube": "Slade in Flame 1975 film trailer",
+      "source": "https://en.wikipedia.org/wiki/Slade_in_Flame",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in British music"
+      ]
+    },
+    {
+      "id": "1975-02-14-pg-wodehouse",
+      "date": "1975-02-14",
+      "topic": "deaths",
+      "text": "14 February saw the death of **P. G. Wodehouse**, on Long Island, aged 93. He wrote more than ninety books, and **Bertie Wooster** and **Jeeves** are in a good many of them. In 1940 he was living in France. An aeroplane had a seat for him, but not for his wife or the dog, so he stayed, and the Germans locked him up. Afterwards he made five funny broadcasts from **Berlin**, about being a prisoner. People at home were being bombed at the time, and did not laugh. He never came back. Twice he was put down for a **knighthood**, and twice it was stopped. It was given to him at last six weeks before he **died**.",
+      "wiki": "P. G. Wodehouse",
+      "youtube": "P. G. Wodehouse interview Jeeves and Wooster",
+      "source": "https://en.wikipedia.org/wiki/P._G._Wodehouse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-02-14-towering-inferno",
+      "date": "1975-02-14",
+      "topic": "film",
+      "text": "14 February saw ***The Towering Inferno*** at the top of the box office in Britain, where it stayed until June. It is about a skyscraper that catches fire on the night of its opening party. Two film companies had each bought a novel about this, called ***The Tower*** and ***The Glass Inferno***, and rather than race they shared the cost, and the title. **Steve McQueen** is the fireman, and **Paul Newman** the architect, who warned them. The guests include **Fred Astaire**, **Faye Dunaway**, **Richard Chamberlain** and **O. J. Simpson**. **Irwin Allen** produced it. He had already turned a ship upside **down**, and was running out of things to **destroy**.",
+      "wiki": "The Towering Inferno",
+      "youtube": "The Towering Inferno 1974 trailer McQueen Newman",
+      "source": "https://en.wikipedia.org/wiki/The_Towering_Inferno",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-02-20-tampa-plane-crash",
+      "date": "1975-02-20",
+      "topic": "wrestling",
+      "text": "20 February saw a small aeroplane come down in **Tampa Bay**, in Florida, with four wrestlers in it. **Buddy Colt** was flying it, and had been trying to land. **Gary Hart** was thrown into the water. He had broken an arm, his back, a knee and several other things, and could hardly see. He found **Austin Idol**, and got him to the shore, and then swam out again and fetched Colt. He could not find **Bobby Shane**, who was still strapped into his seat, and had drowned. Hart was a manager, and on television he was always the villain. He wondered for the rest of his life whether he could have done anything **more**.",
+      "wiki": "Gary Hart (wrestler)",
+      "youtube": "Gary Hart Bobby Shane Buddy Colt plane crash 1975",
+      "source": "https://en.wikipedia.org/wiki/Gary_Hart_(wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1975-02-22-make-me-smile",
+      "date": "1975-02-22",
+      "topic": "music",
+      "text": "22 February saw **Steve Harley and Cockney Rebel** at number one with ***Make Me Smile (Come Up and See Me)***. It sounds friendly. The year before, three of the group had gone to Harley and told him that they would like to write some of the songs. He reminded them of what had been agreed, and they left. The words are addressed to them, and he has called them vindictive. Only the drummer had stayed. It is one of the most played songs that there have ever been on British radio, and more than **120** other people have recorded it. The three of them, whom it was meant to annoy, must have heard it a great **deal**.",
+      "wiki": "Make Me Smile (Come Up and See Me)",
+      "youtube": "Steve Harley Cockney Rebel Make Me Smile 1975",
+      "source": "https://en.wikipedia.org/wiki/Make_Me_Smile_(Come_Up_and_See_Me)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in British music"
+      ]
+    },
+    {
+      "id": "1975-02-28-moorgate",
+      "date": "1975-02-28",
+      "topic": "business",
+      "text": "28 February saw an Underground train run into the wall at the end of the line at **Moorgate**, at 8.46 in the morning. It did not slow down. The first carriage, which was 52 feet long, was crushed to 20. **43** people died, and it took more than four days to reach them all. The driver, **Leslie Newson**, was 56, and known to be careful. He had a bottle of milk with him, and £270 in his jacket, to buy a car for his daughter after work. Nothing was wrong with the train, or with him, that anyone could find. It has never been explained. Trains are now stopped **automatically** if they come into a dead end too **fast**.",
+      "wiki": "Moorgate tube crash",
+      "youtube": "Moorgate tube crash 1975 documentary",
+      "source": "https://en.wikipedia.org/wiki/Moorgate_tube_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-02-28-physical-graffiti",
+      "date": "1975-02-28",
+      "topic": "music",
+      "text": "28 February saw ***Physical Graffiti***, by **Led Zeppelin**, reach the shops in Britain. They had recorded eight new songs at **Headley Grange**, a country house in Hampshire, and found that these came to just under three sides. So they put in seven more that they had left out of earlier records, and made it four. The longest are the best known, and one of them is ***Kashmir***, a place that none of them had been to. The sleeve shows a block of flats in **New York**, and has holes for the windows, so that different people can be looking **out**. It was the first record for their own company, called **Swan Song**.",
+      "wiki": "Physical Graffiti",
+      "youtube": "Led Zeppelin Kashmir 1975 live Earls Court",
+      "source": "https://en.wikipedia.org/wiki/Physical_Graffiti",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19750216/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Make Me Smile (Come Up and See Me)",
+          "by": "Steve Harley and Cockney Rebel"
+        },
+        {
+          "pos": 2,
+          "title": "January",
+          "by": "Pilot"
+        },
+        {
+          "pos": 3,
+          "title": "Please Mr Postman",
+          "by": "The Carpenters"
+        },
+        {
+          "pos": 4,
+          "title": "Sugar Candy Kisses",
+          "by": "Mac and Katie Kissoon"
+        },
+        {
+          "pos": 5,
+          "title": "The Secrets That You Keep",
+          "by": "Mud"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (14–16 February 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 February 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19750214&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Towering Inferno",
+          "by": "£547,535, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Death Wish",
+          "by": "£302,245, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Eskimo Nell",
+          "by": "£23,320, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "The Man with the Golden Gun",
+          "by": "£8,905, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Pedit5",
+    "developer": "Rusty Rutherford",
+    "publisher": "PLATO network",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Role-playing",
+    "headline": "A student hides a dungeon in a file about population",
+    "gameplay": "The player is a fighter, a magician and a priest, all at once, and is let loose in a dungeon. It is one floor, seen from above, of forty or fifty rooms, and always the same. What is in the rooms is not. There may be treasure, or there may be a monster, and in that case one may fight it, cast a spell at it, or run. If the choice is to fight, the computer settles the matter by itself, until one of them is dead. A character who comes through can be saved, and will be there tomorrow. The idea came from ***Dungeons & Dragons***, which was a year old, and was played with dice.",
+    "reception": "It was made for the **University of Illinois**, whose computers were meant for lessons. It was wiped from them more than once.",
+    "impact": "It is thought to be the first game of its kind. *Pedit5* was simply the name of the **file** that it was hidden **in**.",
+    "wiki": "Pedit5",
+    "youtube": "pedit5 1975 PLATO dungeon game",
+    "source": "https://en.wikipedia.org/wiki/Pedit5"
+  }
+};
+window.ALL_DATA['1975-03'] = {
+  "month": "1975-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-03-01-morales-leaves",
+      "date": "1975-03-01",
+      "topic": "wrestling",
+      "text": "1 March saw **Pedro Morales** wrestle for the **WWWF** for the last time in this period, and beat **Butcher Vachon**. He came from **Puerto Rico**, and had been the champion from 1971 to 1973. He was particularly popular with Puerto Ricans and other Latin Americans, who had not had a champion before. Four days later he was at work in **San Francisco**, for another company, where he had to begin at the bottom like anyone else. It is a feature of the profession. He was teamed with several people, among them **Pat Patterson** and **Cowboy Lang**. In the eighties he returned to the company, by then the **WWF**, and became the first man to have held all three of its main **titles**.",
+      "wiki": "Pedro Morales",
+      "youtube": "Pedro Morales WWWF champion 1970s",
+      "source": "https://en.wikipedia.org/wiki/Pedro_Morales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1975-03-04-chaplin-knighted",
+      "date": "1975-03-04",
+      "topic": "film",
+      "text": "4 March saw **Charlie Chaplin** knighted by the Queen. He was **85**, and could not kneel, so it was done in his **wheelchair**. He had been born in London, and very poor, and went to America before the First World War. By 1918 he was one of the best-known people in the world, without having said anything. In **1952**, while he was at sea, on his way to a first night in London, the Americans told him that he could not come back. They thought that he was a Communist. He settled in **Switzerland**. They changed their minds in 1972, gave him an Oscar, and clapped for **twelve minutes**. The British had taken a little **longer**.",
+      "wiki": "Charlie Chaplin",
+      "youtube": "Charlie Chaplin knighted 1975 Buckingham Palace",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-03-08-genesis-daleks",
+      "date": "1975-03-08",
+      "topic": "film",
+      "text": "8 March saw the first part of ***Genesis of the Daleks***, in ***Doctor Who***. **Tom Baker** is sent back to stop the Daleks from being invented. They are being invented by **Davros**, who is half a Dalek himself, below the waist, and has one hand and a third eye. **Michael Wisher** played him, in a rubber mask, which he could eat in. Two children who came to the studio thought that he was a statue, until he moved. In the last part the Doctor has the means to destroy them before they have begun. He asks whether he has the **right**. It was watched by **ten million** people, and the Daleks were **back** in 1979.",
+      "wiki": "Genesis of the Daleks",
+      "youtube": "Genesis of the Daleks 1975 Davros Tom Baker",
+      "source": "https://en.wikipedia.org/wiki/Genesis_of_the_Daleks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Davros",
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-03-15-onassis",
+      "date": "1975-03-15",
+      "topic": "deaths",
+      "text": "15 March saw the death of **Aristotle Onassis**, in Paris, aged **69**. He was a Greek, from **Smyrna**, and had lost everything when the Turks took it. He went to **Argentina**, and made a fortune out of tobacco, and then a much larger one out of ships. He had more of them than anyone else in the world. His yacht was named after his daughter, **Christina**. He was for years the companion of **Maria Callas**, the singer, and it was a surprise to her, among others, when in 1968 he married **Jacqueline Kennedy**. His son, **Alexander**, had been killed in an aeroplane in 1973, and he did not recover from it. He is buried on his own **island**.",
+      "wiki": "Aristotle Onassis",
+      "youtube": "Aristotle Onassis documentary Jackie Kennedy Maria Callas",
+      "source": "https://en.wikipedia.org/wiki/Aristotle_Onassis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1975-03-22-shadows-eurovision",
+      "date": "1975-03-22",
+      "topic": "music",
+      "text": "22 March saw **the Shadows** come second in the **Eurovision Song Contest**, in **Stockholm**. They had been famous for fifteen years for playing guitars without singing, and were now asked to sing. The winners were **Teach-In**, from the Netherlands, with ***Ding-a-dong***. It was the first song of the evening, and no first song had won before. There were nineteen countries, which was the most so far. There was also a new way of voting, in which each country gave **twelve** points to the one that it liked best, and has gone on doing so since. Britain had now come second **nine** times, which was a **record**.",
+      "wiki": "Eurovision Song Contest 1975",
+      "youtube": "Eurovision 1975 The Shadows Let Me Be the One",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1975",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "The Shadows",
+        "1975 in British music"
+      ]
+    },
+    {
+      "id": "1975-03-22-bye-bye-baby",
+      "date": "1975-03-22",
+      "topic": "music",
+      "text": "22 March saw the **Bay City Rollers** at number one with ***Bye Bye Baby***, where they stayed for six weeks. It sold nearly a million, and was the best-selling record of the year. The Rollers were from **Edinburgh**, and wore trousers that stopped at the calf, trimmed with **tartan**. Girls all over the country did the same, with a scarf at each wrist. In April they were given a television programme, called ***Shang-a-Lang***. The song had been done by **the Four Seasons**, ten years earlier, and is about a man who must go home, as he is married. **Nick Lowe** wrote a song to make fun of them. It sold very well in **Japan**.",
+      "wiki": "Bay City Rollers",
+      "youtube": "Bay City Rollers Bye Bye Baby 1975",
+      "source": "https://en.wikipedia.org/wiki/Bay_City_Rollers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in British music"
+      ]
+    },
+    {
+      "id": "1975-03-25-king-faisal",
+      "date": "1975-03-25",
+      "topic": "politics",
+      "text": "25 March saw **King Faisal** of Saudi Arabia shot dead in **Riyadh**, by his nephew, at a reception. The nephew was also named **Faisal**. The King leaned forward to kiss him, as is the custom, and the nephew took out a pistol. He had come to the throne in 1964, when the family decided that his brother spent too much. He abolished **slavery**, and developed schools for girls, and founded the first television station. In **1973** he led the embargo on oil for countries that supported Israel, and the price rose by about 300 per cent. His half-brother, **Khalid**, succeeded him. The nephew was found guilty of regicide, and publicly **beheaded**.",
+      "wiki": "Faisal of Saudi Arabia",
+      "youtube": "King Faisal of Saudi Arabia assassination 1975",
+      "source": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-03-26-tommy",
+      "date": "1975-03-26",
+      "topic": "film",
+      "text": "26 March saw ***Tommy*** open in London. It was made by **Ken Russell**, from the record by **the Who**. **Roger Daltrey** plays Tommy, who cannot see, hear or speak, but becomes the champion of the world at **pinball**, and then a kind of saint. **Elton John** is the one he beats, on very tall boots. **Tina Turner** is the Acid Queen, and **Jack Nicholson** is a doctor, who sings, though not often. In one scene **Ann-Margret** is covered in baked beans, which come out of a television set. It came from an idea that Russell had been keeping for another film. Few people have said that he did too **little**.",
+      "wiki": "Tommy (1975 film)",
+      "youtube": "Tommy 1975 film trailer Pinball Wizard Elton John",
+      "source": "https://en.wikipedia.org/wiki/Tommy_(1975_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in British music"
+      ]
+    },
+    {
+      "id": "1975-03-26-the-wedge",
+      "date": "1975-03-26",
+      "topic": "business",
+      "text": "26 March saw **British Leyland** introduce the **18–22**, a large family car in the shape of a wedge. **Harris Mann** had drawn it. It came in three kinds, an **Austin**, a **Morris** and a **Wolseley**, which were the same but for the noses. By the Motor Show in **October** the company had thought again. It took off all three names, and called it the **Princess**, so there was no longer a Wolseley. There was a great deal of room inside. Within the firm it was known as the **Anteater**. It looked as if the back would open, and it did not. Mann had meant it to, but the management had decided that only the **Austin Maxi** should have a **hatchback**.",
+      "wiki": "Princess (car)",
+      "youtube": "Leyland Princess wedge 1975 car Harris Mann",
+      "source": "https://en.wikipedia.org/wiki/Princess_(car)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19750316/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bye Bye Baby",
+          "by": "Bay City Rollers"
+        },
+        {
+          "pos": 2,
+          "title": "If",
+          "by": "Telly Savalas"
+        },
+        {
+          "pos": 3,
+          "title": "Only You Can",
+          "by": "Fox"
+        },
+        {
+          "pos": 4,
+          "title": "There's a Whole Lot of Loving",
+          "by": "Guys 'n' Dolls"
+        },
+        {
+          "pos": 5,
+          "title": "What Am I Gonna Do with You",
+          "by": "Barry White"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (14–16 March 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 March 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19750314&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Towering Inferno",
+          "by": "£238,415, week 7"
+        },
+        {
+          "pos": 2,
+          "title": "Eskimo Nell",
+          "by": "£3,558, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "Death Wish",
+          "by": "£2,188, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "The Man with the Golden Gun",
+          "by": "£1,222, week 13"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Indy 800",
+    "developer": "Kee Games",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "Eight people drive on one table, and need sixteen square feet",
+    "gameplay": "It is a large square table, with a screen let into the top. There are two steering wheels on each side, which makes eight, and two pedals for each. Everyone stands round and looks down on the same small track. The cars are purple, peach, yellow, green, light blue, white, red and dark blue, and are more or less oblong. The one that goes round most often in the time has won. It is not difficult to understand. What makes it difficult is the seven other people. There are mirrors overhead, tilted, so that those who are waiting for a turn can see what is going on without leaning on anyone.",
+    "reception": "American operators put it fourth among the video games of 1975, and fourth again in 1976.",
+    "impact": "Each car had its own circuit board, and two spare ones came with the **machine**. It was hardly ever stopped by a **breakdown**.",
+    "wiki": "Indy 800",
+    "youtube": "Indy 800 1975 Atari Kee Games arcade eight player",
+    "source": "https://en.wikipedia.org/wiki/Indy_800"
+  }
+};
+window.ALL_DATA['1975-04'] = {
+  "month": "1975-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-04-03-holy-grail",
+      "date": "1975-04-03",
+      "topic": "film",
+      "text": "3 April saw ***Monty Python and the Holy Grail*** released in Britain. No studio would pay for it, so the money came from **Led Zeppelin**, **Pink Floyd**, **Ian Anderson** of Jethro Tull and three record companies. **Terry Gilliam** says they regarded it as a good way of avoiding tax, which then ran as high as 90 per cent. **Graham Chapman** plays King Arthur, who has no horse, and a servant who follows him banging two halves of a coconut together. Most of the castles in it are **Doune Castle**, in Scotland, seen from different sides. The heroes are opposed by the Black Knight, the Knights Who Say **\"Ni!\"**, and a **rabbit**, which wins.",
+      "wiki": "Monty Python and the Holy Grail",
+      "youtube": "Monty Python and the Holy Grail trailer Black Knight",
+      "source": "https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-04-03-crossroads-wedding",
+      "date": "1975-04-03",
+      "topic": "film",
+      "text": "3 April saw **Meg Richardson**, played by **Noele Gordon**, marry **Hugh Mortimer**, played by **John Bentley**, in ITV's ***Crossroads***. The ceremony was at **Birmingham Cathedral**. She was the owner of a motel in the Midlands, with sixteen chalets, a bar and an office, which she had set up with the compensation for a motorway and her late husband's insurance. She and Hugh had first met eight years earlier, and lost touch. It was not to be a long marriage. In 1978 he was kidnapped by Australian terrorists, and died of a heart attack. Her daughter **Jill** had already been married to a man who turned out to have a wife in **Switzerland**. The motel was otherwise fairly **quiet**.",
+      "wiki": "Crossroads (British TV series)",
+      "youtube": "Crossroads Meg Richardson Hugh Mortimer wedding 1975",
+      "source": "https://en.wikipedia.org/wiki/Crossroads_(British_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1975 in British television"
+      ]
+    },
+    {
+      "id": "1975-04-04-the-good-life",
+      "date": "1975-04-04",
+      "topic": "film",
+      "text": "4 April saw ***The Good Life*** begin on BBC1. **Richard Briers** plays **Tom Good**, who turns 40, gives up designing plastics, and decides with his wife **Barbara** to live off the land. The land is their garden in **Surbiton**. **John Esmonde** and **Bob Larbey** wrote it for Briers, the only one of the cast who was well known. They found **Felicity Kendal** and **Penelope Keith** together in a play, ***The Norman Conquests***. It was filmed in **Northwood**, on the other side of London, where the garden was restored after each series and the livestock taken home every evening. In 2004 it came **ninth** in a vote for Britain's best **sitcom**.",
+      "wiki": "The Good Life (1975 TV series)",
+      "youtube": "The Good Life 1975 Richard Briers Felicity Kendal BBC",
+      "source": "https://en.wikipedia.org/wiki/The_Good_Life_(1975_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in British television"
+      ]
+    },
+    {
+      "id": "1975-04-04-japan-world-league",
+      "date": "1975-04-04",
+      "topic": "wrestling",
+      "text": "4 April saw New Japan Pro-Wrestling begin the **1975 World League**, a tournament that went on for six weeks, until 16 May. Sixteen men took part. The year before they had been divided into Japanese and foreigners, and this year all of them met. The best five went on to a knockout, and whoever had come top had the advantage of going straight to the final. The company was three years old, and had been founded by **Antonio Inoki**. He won it, as he had won it in **1974**. The competition changed its name several times. It is still held, every summer, as the **G1 Climax**, and remains one of the most **exhausting** ways of earning a **title** match.",
+      "wiki": "G1 Climax",
+      "youtube": "New Japan Pro-Wrestling 1975 Antonio Inoki World League",
+      "source": "https://en.wikipedia.org/wiki/G1_Climax",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Antonio Inoki"
+      ]
+    },
+    {
+      "id": "1975-04-04-micro-soft",
+      "date": "1975-04-04",
+      "topic": "tech",
+      "text": "4 April saw **Bill Gates** and **Paul Allen** set up a company in **Albuquerque**, New Mexico. Its one product was a version of the language **BASIC** for the **Altair 8800**, the kit computer whose picture they had seen on a magazine in January. The Altair's makers, MITS, sold it for them. Gates was the head of the firm. Allen thought of the name, which was short for *micro-computer software*, and was spelt **Micro-Soft**. In 1980 **IBM** asked them for an operating system. In 2019 the company was valued at more than a **trillion** dollars, by which time it had lost the **hyphen**.",
+      "wiki": "Microsoft",
+      "youtube": "Bill Gates Paul Allen Altair BASIC 1975 Microsoft history",
+      "source": "https://en.wikipedia.org/wiki/Microsoft",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Altair 8800"
+      ]
+    },
+    {
+      "id": "1975-04-05-chiang-kai-shek",
+      "date": "1975-04-05",
+      "topic": "deaths",
+      "text": "5 April saw the death of **Chiang Kai-shek**, in **Taipei**, aged **87**. He had led the Nationalist government of China from 1928, fought the Japanese, and then the Communists, who beat him in 1949. He withdrew to **Taiwan** with his army and carried on as president of the Republic of China, which he regarded as the whole of it. He had been on the island for 26 years, under martial law throughout. A month of mourning was declared. His son, **Chiang Ching-kuo**, was already prime minister. He was put in a copper coffin at **Cihu**, his favourite country house, for the time being. He is still **there**.",
+      "wiki": "Chiang Kai-shek",
+      "youtube": "Chiang Kai-shek death 1975 Taiwan",
+      "source": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1975-04-12-josephine-baker",
+      "date": "1975-04-12",
+      "topic": "deaths",
+      "text": "12 April saw the death of **Josephine Baker**, in Paris, aged **68**. Four days earlier she had opened in a new show at the **Bobino**, celebrating fifty years on the stage, before an audience that included **Sophia Loren**, **Mick Jagger** and **Diana Ross**. The reviews were excellent. She had come to Paris from America in the twenties, and made her name in a skirt of artificial **bananas**. In the war she spied for the French Resistance. Later she adopted children from many countries, and called them her Rainbow Tribe. More than **20,000** people came to the funeral, at the Madeleine, and she was given French military **honours**. She was the first American-born woman to have **them**.",
+      "wiki": "Josephine Baker",
+      "youtube": "Josephine Baker 1975 Bobino last performance",
+      "source": "https://en.wikipedia.org/wiki/Josephine_Baker",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-04-13-golden-shot-ends",
+      "date": "1975-04-13",
+      "topic": "film",
+      "text": "13 April saw the last of ***The Golden Shot***, on ITV, after nearly eight years. It was a game show, broadcast live, with a crossbow. The crossbow was fixed to a television camera, and a viewer at home, on the telephone, told a blindfolded cameraman to go up, down, left or right, and when to fire. The target was an apple, set in front of a cartoon by the host, **Bob Monkhouse**. **Anne Aston** read out the scores. A man named only as **Bernie** loaded the weapon, and \"**Bernie, the bolt**\" became a national catchphrase. Monkhouse had been replaced for a time, and brought back in 1974. By July he had another show, ***Celebrity Squares***, with no **arrows**.",
+      "wiki": "The Golden Shot",
+      "youtube": "The Golden Shot Bob Monkhouse Bernie the bolt",
+      "source": "https://en.wikipedia.org/wiki/The_Golden_Shot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in British television"
+      ]
+    },
+    {
+      "id": "1975-04-17-phnom-penh",
+      "date": "1975-04-17",
+      "topic": "politics",
+      "text": "17 April saw the **Khmer Rouge** take **Phnom Penh**, the capital of Cambodia, after five years of civil war. The city was surrounded, and lived on what could be flown in. One group drove about welcoming the new arrivals. Its members were later shot. The soldiers who surrendered were marched to the Olympic Stadium and shot. Then everyone else was ordered to leave, including about **20,000** wounded from the hospitals, who were not expected to survive the journey. About 800 foreigners sheltered in the French embassy. The Khmer Rouge had only **68,000** men, and an empty city is easier to **hold**. By 1979 about two million people had died, which was a quarter of the **country**.",
+      "wiki": "Fall of Phnom Penh",
+      "youtube": "Fall of Phnom Penh 1975 Khmer Rouge documentary",
+      "source": "https://en.wikipedia.org/wiki/Fall_of_Phnom_Penh",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Cambodian genocide"
+      ]
+    },
+    {
+      "id": "1975-04-26-derby-champions",
+      "date": "1975-04-26",
+      "topic": "sport",
+      "text": "26 April saw **Derby County** become champions of England for the second time in four seasons. The first had been under **Brian Clough**, who had since left. This one was under **Dave Mackay**, who had captained Clough's side when they were promoted in 1969. The previous champions were **Leeds United**, who had begun the season by engaging Clough, and dismissed him after 44 days. Mackay was dismissed in **November 1976**, after a poor start. Derby went down in **1980**, and have not won it **since**.",
+      "wiki": "Derby County F.C.",
+      "youtube": "Derby County 1975 champions Dave Mackay",
+      "source": "https://en.wikipedia.org/wiki/Derby_County_F.C.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in the United Kingdom",
+        "Dave Mackay"
+      ]
+    },
+    {
+      "id": "1975-04-30-fall-of-saigon",
+      "date": "1975-04-30",
+      "topic": "politics",
+      "text": "30 April saw North Vietnamese troops enter **Saigon**, and the end of the **Vietnam War**. The day before, the American radio station had played **\"White Christmas\"**, which was the signal for the last Americans to go. Helicopters took about **7,000** people out to ships in the South China Sea, in the largest evacuation of its kind there has been. Thousands of Vietnamese climbed the walls of the American embassy, and many were left. President **Minh**, who had been in the post for two days, surrendered. The country was united for the first time since 1954, and in 1976 the city was renamed after **Ho Chi Minh**. American ground troops had left two years **earlier**.",
+      "wiki": "Fall of Saigon",
+      "youtube": "Fall of Saigon 1975 helicopter evacuation",
+      "source": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Duong Van Minh"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19750420/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bye Bye Baby",
+          "by": "Bay City Rollers"
+        },
+        {
+          "pos": 2,
+          "title": "Honey",
+          "by": "Bobby Goldsboro"
+        },
+        {
+          "pos": 3,
+          "title": "Fox on the Run",
+          "by": "Sweet"
+        },
+        {
+          "pos": 4,
+          "title": "Love Me Love My Dog",
+          "by": "Peter Shelley"
+        },
+        {
+          "pos": 5,
+          "title": "Swing Your Daddy",
+          "by": "Jim Gilstrap"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 April 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 April 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19750418&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Towering Inferno",
+          "by": "£119,498, week 12"
+        },
+        {
+          "pos": 2,
+          "title": "Funny Lady",
+          "by": "£105,428, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Escape to Witch Mountain",
+          "by": "£81,098, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Tommy",
+          "by": "£58,847, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Steeplechase",
+    "developer": "Kee Games",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Sports",
+    "headline": "Six players, seven horses, and one button each",
+    "gameplay": "***Steeplechase*** is a race over fences for up to six people, standing side by side at one very wide cabinet. Each has a single coloured button, lit from within, and a horse in a lane of the same colour. The horses gallop by themselves. The button makes them jump, and that is the whole of the player's part in it. Clear every fence smoothly and the horse gains speed. Mistime it and the horse loses ground. The computer rides a seventh, at the bottom of the screen, and does not get bored or look round to see who is laughing. There is a bugle at the start, and hoofbeats, and a crowd that cheers.",
+    "reception": "No reviews from the time have turned up. **Namco** distributed the machine in Japan in 1976.",
+    "impact": "The Soviet Union produced its own copy, called ***Skachki***, or \"horse race\". A cartridge version for Atari's home console followed in **1981**.",
+    "wiki": "Steeplechase (video game)",
+    "youtube": "Steeplechase 1975 Atari Kee Games arcade",
+    "source": "https://en.wikipedia.org/wiki/Steeplechase_(video_game)"
+  }
+};
+window.ALL_DATA['1975-05'] = {
+  "month": "1975-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-05-01-vauxhall-chevette",
+      "date": "1975-05-01",
+      "topic": "business",
+      "text": "1 May saw **Vauxhall** launch the **Chevette**, which it could fairly call the first small hatchback to be built in Britain. The **Fiat 127** and **Renault 5** had got there first abroad, and the Ford Fiesta was a year away. Underneath it was an **Opel Kadett**, one of a family of cars that General Motors was making all over the world, but with a new sloping nose in the style of a Pontiac. Most buyers took it for a new car altogether. The name means a small **Chevrolet**. It started at Luton, moved to **Ellesmere Port**, and stayed on sale until **1984**, by which time everyone else made **one**.",
+      "wiki": "Vauxhall Chevette",
+      "youtube": "Vauxhall Chevette 1975 advert",
+      "source": "https://en.wikipedia.org/wiki/Vauxhall_Chevette",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-05-01-stones-truck",
+      "date": "1975-05-01",
+      "topic": "music",
+      "text": "1 May saw **the Rolling Stones** announce an American tour. Reporters were asked to a hotel on **Fifth Avenue**, in New York, where a comedian called **Professor Irwin Corey** talked nonsense to them for some time. While he did so the Stones came down the street on the back of a lorry, playing ***Brown Sugar***. By the time the press had noticed and run outside they had nearly finished. It was the first tour with **Ronnie Wood** in place of Mick Taylor. He was said to be only helping out, and was not made a member until December. South America was in the title, but they never got **there**.",
+      "wiki": "The Rolling Stones' Tour of the Americas '75",
+      "youtube": "Rolling Stones flatbed truck Fifth Avenue 1975 Brown Sugar",
+      "source": "https://en.wikipedia.org/wiki/The_Rolling_Stones'_Tour_of_the_Americas_'75",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1975-05-03-west-ham-fulham",
+      "date": "1975-05-03",
+      "topic": "sport",
+      "text": "3 May saw **West Ham United** win the FA Cup, beating **Fulham** 2–0 at Wembley. Both goals came from **Alan Taylor**, four minutes apart, and both after the goalkeeper, **Peter Mellor**, had failed to hold the ball. Fulham had never been in a final before, and have not been in one since. Their side included two former captains of England, **Alan Mullery** and **Bobby Moore**. Moore had spent sixteen years at West Ham, and lifted the same Cup for them in 1964, so he was at Wembley for the last time and on the wrong side. West Ham's team was entirely **English**. No winners since have been able to say **that**.",
+      "wiki": "1975 FA Cup final",
+      "youtube": "1975 FA Cup Final West Ham Fulham Alan Taylor",
+      "source": "https://en.wikipedia.org/wiki/1975_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom",
+        "Bobby Moore (footballer)"
+      ]
+    },
+    {
+      "id": "1975-05-10-betamax",
+      "date": "1975-05-10",
+      "topic": "tech",
+      "text": "10 May saw **Sony** begin to sell **Betamax** in Japan. It was a video recorder for the home, and it was generally said to give the better picture, not least by Sony. Its fault was that the tape lasted for **60 minutes**, and films do not. A second kind managed two hours, but lost some of the picture. Then came **VHS**, from **JVC**, which allowed other companies to make it. Sony at first preferred not to share. By the late eighties the matter was settled, and in **1988** Sony started selling VHS machines of its own. It went on making the Betamax tapes until **2016**.",
+      "wiki": "Betamax",
+      "youtube": "Betamax Sony 1975 advert SL-6300",
+      "source": "https://en.wikipedia.org/wiki/Betamax",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-05-13-valiants-lose",
+      "date": "1975-05-13",
+      "topic": "wrestling",
+      "text": "13 May saw the **Valiant Brothers** lose the WWWF tag team titles to **Dominic DeNucci** and **Victor Rivera**. **Jimmy** and **Johnny Valiant** were known as Handsome and Luscious, and were not brothers. They had held the belts for **370** days, which was longer than anyone before them. That record stood for fourteen years, until **Demolition** beat it. The new champions did not have as much time to enjoy it. Rivera left the company in June, and rather than start again DeNucci was simply given another partner, **Pat Barrett**. It is one of the few sports in which half a **championship** can be passed to a **colleague**.",
+      "wiki": "Valiant Brothers",
+      "youtube": "Valiant Brothers Jimmy Johnny Valiant WWWF tag team",
+      "source": "https://en.wikipedia.org/wiki/Valiant_Brothers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dominic DeNucci",
+        "Víctor Rivera (wrestler)"
+      ]
+    },
+    {
+      "id": "1975-05-16-junko-tabei",
+      "date": "1975-05-16",
+      "topic": "sport",
+      "text": "16 May saw **Junko Tabei**, of Japan, become the first woman to climb **Mount Everest**. Twelve days before, an avalanche had buried the camp. She was dug out unconscious by the Sherpas, could hardly walk for two days, and then went on. Two women were to have gone to the top, but there was only enough oxygen for one. Just below the summit was a narrow ridge of ice, which none of the earlier expeditions had mentioned, and she crawled along it sideways, furious. In 1992 she became the first woman to have climbed the highest mountain on every **continent**.",
+      "wiki": "Junko Tabei",
+      "youtube": "Junko Tabei Everest 1975 first woman",
+      "source": "https://en.wikipedia.org/wiki/Junko_Tabei",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-05-17-stand-by-your-man",
+      "date": "1975-05-17",
+      "topic": "music",
+      "text": "17 May saw **Tammy Wynette** at number one with ***Stand by Your Man***, nearly seven years after she had recorded it. She wrote it with her producer, **Billy Sherrill**, in 1968, and it was America's leading country record then. Britain had taken its time. The advice is to forgive one's husband, since after all he is only a man. Not everyone thought it was good advice, and she was often asked about it. She had herself lately parted from **George Jones**, the third of her husbands. In November **Billy Connolly** also went to number one, with a parody of her other famous record, ***D-I-V-O-R-C-E***.",
+      "wiki": "Stand by Your Man",
+      "youtube": "Tammy Wynette Stand by Your Man live",
+      "source": "https://en.wikipedia.org/wiki/Stand_by_Your_Man",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Tammy Wynette",
+        "D-I-V-O-R-C-E"
+      ]
+    },
+    {
+      "id": "1975-05-20-barbara-hepworth",
+      "date": "1975-05-20",
+      "topic": "deaths",
+      "text": "20 May saw the death of **Barbara Hepworth**, the sculptor, in a fire at her studio in **St Ives**, in Cornwall. She was **72**. Born in **Wakefield**, she studied at Leeds and then at the Royal College of Art, and met **Henry Moore** at the first of them. They were friends, and rivals, for the rest of their lives. She went to St Ives with the painter **Ben Nicholson**, her second husband, when the war broke out, and stayed. In 1931 she was the first to put a hole through a figure, and Moore did so after **her**. Her ***Single Form***, of 1964, was made as a memorial to **Dag Hammarskjöld**, at the **United Nations** in New **York**.",
+      "wiki": "Barbara Hepworth",
+      "youtube": "Barbara Hepworth sculptor St Ives documentary",
+      "source": "https://en.wikipedia.org/wiki/Barbara_Hepworth",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-05-27-dibbles-bridge",
+      "date": "1975-05-27",
+      "topic": "business",
+      "text": "27 May saw a coach full of pensioners run away down a steep hill in **Yorkshire** and go through the side of **Dibble's Bridge**, near **Hebden**. Thirty-three people died, one of them the driver, and thirteen were hurt. No road accident in Britain has killed more. They were women from **Thornaby-on-Tees**, going to **Grassington** for the day, on an outing arranged by the Lady Mayoress. The driver, **Roger Marriott**, was standing in for someone else, and had missed a gear at the top. The brakes had been serviced the week before, but one of them did not work at **all**, and the others were not enough.",
+      "wiki": "1975 Dibbles Bridge coach crash",
+      "youtube": "Dibbles Bridge coach crash 1975 Yorkshire",
+      "source": "https://en.wikipedia.org/wiki/1975_Dibbles_Bridge_coach_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-05-28-bayern-leeds",
+      "date": "1975-05-28",
+      "topic": "sport",
+      "text": "28 May saw **Leeds United** lose the European Cup final 2–0 to **Bayern Munich**, in Paris. They had begun the better. The French referee, **Michel Kitabdjian**, turned down two appeals for a penalty, one of them after **Franz Beckenbauer** had brought down **Allan Clarke**. Then **Peter Lorimer** scored, and it was disallowed, as **Billy Bremner** was judged to be offside. Leeds supporters tore out seats and invaded the pitch. **Franz Roth** and **Gerd Müller** scored for Bayern in the last twenty minutes. UEFA banned Leeds from its competitions for several years, and then relented a little. Bayern had finished **tenth** in their own league that **season**.",
+      "wiki": "1975 European Cup final",
+      "youtube": "1975 European Cup Final Bayern Munich Leeds United Lorimer",
+      "source": "https://en.wikipedia.org/wiki/1975_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19750518/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Stand by Your Man",
+          "by": "Tammy Wynette"
+        },
+        {
+          "pos": 2,
+          "title": "Whispering Grass",
+          "by": "Windsor Davies and Don Estelle"
+        },
+        {
+          "pos": 3,
+          "title": "Oh Boy",
+          "by": "Mud"
+        },
+        {
+          "pos": 4,
+          "title": "Lovin' You",
+          "by": "Minnie Riperton"
+        },
+        {
+          "pos": 5,
+          "title": "The Way We Were",
+          "by": "Gladys Knight and the Pips"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (16–18 May 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 May 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19750516&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Towering Inferno",
+          "by": "£123,241, week 16"
+        },
+        {
+          "pos": 2,
+          "title": "Funny Lady",
+          "by": "£12,477, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "Escape to Witch Mountain",
+          "by": "£4,055, week 9"
+        },
+        {
+          "pos": 4,
+          "title": "Tommy",
+          "by": "£3,622, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Crash 'N Score",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Driving",
+    "headline": "Atari holds a demolition derby, and keeps the score",
+    "gameplay": "***Crash 'N Score*** gives two people a car each and puts them in a pen together. Flags with numbers on them appear here and there, and are worth that many points to whoever drives over them first. As there is seldom room for two, the other way of getting on is to ram the opponent, who is then facing in the wrong direction. This is the demolition derby, a sport in which Americans had for years been destroying real cars on purpose. The machine will also put barriers in the pen, for those who find it too peaceful without. Nothing is ever won for good. The clock stops, and the higher score goes home.",
+    "reception": "No reviews from the time have come to light, and it has never been released for any home **machine**.",
+    "impact": "In Europe it was altered slightly, and went under the name of ***Stock Car***, which is much the same thing with **manners**.",
+    "wiki": "Crash 'N Score",
+    "youtube": "Crash N Score 1975 Atari arcade",
+    "source": "https://en.wikipedia.org/wiki/Crash_'N_Score"
+  }
+};
+window.ALL_DATA['1975-06'] = {
+  "month": "1975-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-06-02-snow-in-june",
+      "date": "1975-06-02",
+      "topic": "science",
+      "text": "2 June saw it **snow**, from Scotland down to London. The last time that had happened in London in June was in **1761**. It was a Monday, and three days before the country was due to vote on Europe. Those who wanted an omen could have it either way. On the following Saturday the first **Cricket World Cup** began, at Lord's and three other grounds, and by then it was **summer**. It was a dry one, as it turned out, and so was the next, which is the one that people **remember**.",
+      "wiki": "1975 in the United Kingdom",
+      "youtube": "June 1975 snow cricket Buxton",
+      "source": "https://en.wikipedia.org/wiki/1975_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1975-06-05-eec-referendum",
+      "date": "1975-06-05",
+      "topic": "politics",
+      "text": "5 June saw Britain vote on whether to stay in the **Common Market**, which it had joined two and a half years before. It was the first referendum the whole country had been given. The Prime Minister, **Harold Wilson**, had seven ministers out of twenty-three who disagreed with him, and let them say so in public. Most of the Conservatives were in favour, and their new leader, **Margaret Thatcher**, campaigned for it. The answer was **Yes**, by 67.2 per cent to 32.8. Yes was strongest in the richer counties. Labour's poorer areas, and Scotland and Northern Ireland, were less keen. It was agreed on all sides that this had settled the **matter**.",
+      "wiki": "1975 United Kingdom European Communities membership referendum",
+      "youtube": "1975 EEC referendum Common Market Yes campaign",
+      "source": "https://en.wikipedia.org/wiki/1975_United_Kingdom_European_Communities_membership_referendum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-06-05-suez-reopens",
+      "date": "1975-06-05",
+      "topic": "business",
+      "text": "5 June saw the **Suez Canal** opened again, by President **Anwar Sadat** of Egypt, who led the first convoy through it on a destroyer. It had been shut since the **Six-Day War** of 1967, eight years before, to the day. Fifteen ships had been caught in it when it closed, and were kept there. Their crews held a small Olympic Games of their own, and issued stamps. The canal had first to be cleared of mines, and was pronounced **99 per cent** clear. Sadat, very properly, went in **front**.",
+      "wiki": "Suez Canal",
+      "youtube": "Suez Canal reopening 1975 Sadat",
+      "source": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Yellow Fleet"
+      ]
+    },
+    {
+      "id": "1975-06-07-whispering-grass",
+      "date": "1975-06-07",
+      "topic": "music",
+      "text": "7 June saw **Windsor Davies** and **Don Estelle** at number one with ***Whispering Grass***, for three weeks. They were two actors from ***It Ain't Half Hot Mum***, a BBC comedy about a concert party in Burma in the war. Davies was the sergeant major, who shouted, and Estelle was **Lofty**, who was small, and was a trained singer. The song was from **1940**, and had been a success for the **Ink Spots**. The album it came from was made in a single day at **Abbey Road**. In the middle Davies speaks the words, as if to a private who has not cleaned his **boots**.",
+      "wiki": "Whispering Grass",
+      "youtube": "Windsor Davies Don Estelle Whispering Grass 1975",
+      "source": "https://en.wikipedia.org/wiki/Whispering_Grass",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1975-06-19-lucan-inquest",
+      "date": "1975-06-19",
+      "topic": "politics",
+      "text": "19 June saw an inquest jury in London name **Lord Lucan** as the murderer of **Sandra Rivett**. She was the nanny to his children, and had been beaten to death in the basement of his wife's house in **Belgravia** the November before. His wife was attacked as well, and ran to a public house, the **Plumbers Arms**, for help. Lucan was a gambler, had lost a fight for the children. He telephoned his mother, wrote letters saying that he had fought with an intruder, and drove away. The car was found at **Newhaven**. He was declared dead in **1999**. People have been seeing him ever **since**.",
+      "wiki": "John Bingham, 7th Earl of Lucan",
+      "youtube": "Lord Lucan inquest 1975 documentary",
+      "source": "https://en.wikipedia.org/wiki/John_Bingham,_7th_Earl_of_Lucan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-06-20-jaws",
+      "date": "1975-06-20",
+      "topic": "film",
+      "text": "20 June saw ***Jaws*** open in America, at more than 400 cinemas on the same day. **Steven Spielberg**, who was 26 when he was given the job, had insisted on filming it at sea, off **Martha's Vineyard**. It should have taken 55 days, and took **159**. There were three mechanical sharks, all called **Bruce**, after his lawyer, and they kept breaking down. So for much of the film there is no shark, only **John Williams**'s music to say that it is coming. In 78 days it had taken more than any film before it. It did not reach other countries until **December**, when fewer people were thinking of going for a **swim**.",
+      "wiki": "Jaws (film)",
+      "youtube": "Jaws 1975 trailer Spielberg",
+      "source": "https://en.wikipedia.org/wiki/Jaws_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1975-06-21-cricket-world-cup",
+      "date": "1975-06-21",
+      "topic": "sport",
+      "text": "21 June saw the **West Indies** win the first **Cricket World Cup**, beating Australia by 17 runs at Lord's. Eight teams had taken part, over a fortnight, with 60 overs for each side. In the final **Clive Lloyd** came in at 50 for three, was dropped on 26, and made **102**. **Viv Richards** failed with the bat, and then ran out three Australians. In the opening match England had made **334** against India, and **Sunil Gavaskar** batted through all sixty overs for **36**. It took him 174 balls. One theory was that he was treating it as **practice**.",
+      "wiki": "1975 Cricket World Cup final",
+      "youtube": "1975 Cricket World Cup Final West Indies Australia Clive Lloyd",
+      "source": "https://en.wikipedia.org/wiki/1975_Cricket_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 Cricket World Cup"
+      ]
+    },
+    {
+      "id": "1975-06-28-im-not-in-love",
+      "date": "1975-06-28",
+      "topic": "music",
+      "text": "28 June saw **10cc** at number one with ***I'm Not in Love***. **Eric Stewart** had begun it because his wife complained that he did not tell her often enough that he loved her. The song is a list of **excuses**. At first it was a bossa nova, and the others hated it. Then **Kevin Godley** suggested doing it again with nothing but voices. Stewart spent three weeks recording the other three singing \"ahhh\", sixteen times for each note, which made a choir of **48**. The whispering is **Cathy Redfern**, the studio's secretary, who had put her head round the door to say that Stewart was wanted on the **telephone**. It was number one for two **weeks**.",
+      "wiki": "I'm Not in Love",
+      "youtube": "10cc I'm Not in Love 1975",
+      "source": "https://en.wikipedia.org/wiki/I'm_Not_in_Love",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-06-29-mcdaniel-valentine",
+      "date": "1975-06-29",
+      "topic": "wrestling",
+      "text": "29 June saw **Wahoo McDaniel** take the Mid-Atlantic title from **Johnny Valentine**. McDaniel belonged to the **Choctaw Nation** of Oklahoma. Valentine believed that wrestling should look real, and asked the men he faced to hit him as hard as they could. McDaniel was happy to, and the two of them punched and chopped each other for a year or more, all over the **Mid-Atlantic** states. In October Valentine broke his back when a small aeroplane crashed, and never wrestled again. His son **Greg** took up the quarrel for him, and in 1977 broke McDaniel's **leg**.",
+      "wiki": "Wahoo McDaniel",
+      "youtube": "Wahoo McDaniel Johnny Valentine 1975 Mid-Atlantic",
+      "source": "https://en.wikipedia.org/wiki/Wahoo_McDaniel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Johnny Valentine",
+        "Ric Flair"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19750615/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Whispering Grass",
+          "by": "Windsor Davies and Don Estelle"
+        },
+        {
+          "pos": 2,
+          "title": "I'm Not in Love",
+          "by": "10cc"
+        },
+        {
+          "pos": 3,
+          "title": "Three Steps to Heaven",
+          "by": "Showaddywaddy"
+        },
+        {
+          "pos": 4,
+          "title": "The Hustle",
+          "by": "Van McCoy"
+        },
+        {
+          "pos": 5,
+          "title": "The Proud One",
+          "by": "The Osmonds"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (13–15 June 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 June 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19750613&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Towering Inferno",
+          "by": "£93,740, week 20"
+        },
+        {
+          "pos": 2,
+          "title": "Funny Lady",
+          "by": "£1,181, week 13"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Panther",
+    "developer": "John Edo Haefeli and Nelson Bridwell",
+    "publisher": "Northwestern University",
+    "platforms": [
+      "PLATO"
+    ],
+    "genre": "Tank simulation",
+    "headline": "A university acquires a tank",
+    "gameplay": "***Panther*** puts the player inside a tank and shows what can be seen from it. That was a new idea. Most games in 1975 looked down on things from above, and showed them flat. This one drew the ground ahead in lines, with the horizon where it should be, and any other tank grew larger as it came nearer. It ran on **PLATO**, a network of terminals linked to one large computer, so the other tank might well be a student in another building. PLATO had been built for lessons. It was written at **Northwestern University**, by **John Edo Haefeli** and **Nelson Bridwell**, in the language that the teachers used.",
+    "reception": "It was never sold, so no one was asked to review it. A sharper version in 1977 was named ***Panzer***.",
+    "impact": "It comes five years before Atari's ***Battlezone***, which looks rather like it. With its author's permission it can still be **played** today.",
+    "wiki": "Panther (1975 video game)",
+    "youtube": "Panther PLATO 1975 tank game",
+    "source": "https://en.wikipedia.org/wiki/Panther_(1975_video_game)"
+  }
+};
+window.ALL_DATA['1975-07'] = {
+  "month": "1975-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-07-04-valentine-us-title",
+      "date": "1975-07-04",
+      "topic": "wrestling",
+      "text": "4 July saw **Johnny Valentine** beat **Harley Race** at **Greensboro**, in North Carolina, for the United States title. He had been wrestling since 1947, when he began in Buenos Aires, and believed that a match should look as if it hurt. His method was to make sure that it did, and he expected to be hit just as hard in return. He was also a tireless player of practical jokes on his fellow wrestlers, some of whom would have preferred the matches. He was still the champion on **4 October**, when he took his seat in a small aeroplane. It crashed, and he broke his back. His last match had been six days **earlier**, against **Wahoo McDaniel**.",
+      "wiki": "Johnny Valentine",
+      "youtube": "Johnny Valentine wrestler 1975 US title Harley Race",
+      "source": "https://en.wikipedia.org/wiki/Johnny_Valentine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Harley Race"
+      ]
+    },
+    {
+      "id": "1975-07-05-ashe-wimbledon",
+      "date": "1975-07-05",
+      "topic": "sport",
+      "text": "5 July saw **Arthur Ashe** win Wimbledon, beating **Jimmy Connors** 6–1, 6–1, 5–7, 6–4. He was nearly 32, had been trying for nine years, and had lost to Connors every time they met. Connors was the champion, and had not dropped a set on the way to the final. It was generally thought that Ashe would be lucky to get one. His play was so well thought out that it is still described as a tactical masterpiece. He was the first black man to win the title. **Althea Gibson** had been the first black champion of all. Two days before Wimbledon began, Connors had announced that he was **suing** Ashe for five million **dollars**.",
+      "wiki": "1975 Wimbledon Championships – Men's singles",
+      "youtube": "Arthur Ashe Jimmy Connors Wimbledon 1975 final",
+      "source": "https://en.wikipedia.org/wiki/1975_Wimbledon_Championships_–_Men's_singles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Arthur Ashe"
+      ]
+    },
+    {
+      "id": "1975-07-15-this-is-ceefax",
+      "date": "1975-07-15",
+      "topic": "tech",
+      "text": "15 July saw **Angela Rippon** present a programme on BBC1 called ***This Is Ceefax***, to explain what it was. **Ceefax** was the first teletext service in the world. It had begun the September before, with thirty pages of news, weather and so on, sent out with the ordinary television signal. The viewer pressed a three-figure number and waited, for several seconds, until the page came round. It worked only on a set made to receive it, so a programme was one way of showing everyone else what they were missing. It was planned to grow to a hundred pages. It lasted until **2012**, by which time people had become unwilling to **wait**.",
+      "wiki": "Ceefax",
+      "youtube": "Ceefax 1975 BBC teletext Angela Rippon",
+      "source": "https://en.wikipedia.org/wiki/Ceefax",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in British television"
+      ]
+    },
+    {
+      "id": "1975-07-17-apollo-soyuz",
+      "date": "1975-07-17",
+      "topic": "science",
+      "text": "17 July saw an American **Apollo** and a Russian **Soyuz** join together in orbit. Three hours later **Tom Stafford** and **Alexei Leonov** opened the hatch and shook hands. It ought to have happened over **Bognor Regis**, according to NASA, but they were late, and it took place above **Metz**, in France. Each crew spoke the other's language. Leonov said afterwards that there had been three on board: Russian, English, and what Stafford spoke, which was Oklahomski. They received a message from **Brezhnev** and a telephone call from President **Ford**. It was the last time that an Apollo flew, and the Americans did not go up again until **1981**.",
+      "wiki": "Apollo–Soyuz",
+      "youtube": "Apollo Soyuz 1975 handshake in space",
+      "source": "https://en.wikipedia.org/wiki/Apollo–Soyuz",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1975-07-19-give-a-little-love",
+      "date": "1975-07-19",
+      "topic": "music",
+      "text": "19 July saw the **Bay City Rollers** at number one with ***Give a Little Love***, for three weeks. It was their second of the year, and their last. ***Bye Bye Baby*** had been there for six weeks in the spring. This one was written by **Johnny Goodison** and **Phil Wainman**, and Wainman produced it. The five of them were from Edinburgh, and were called the biggest group since **the Beatles**, chiefly by people whose job it was to say so. Their next object was America, where ***Saturday Night*** got to number one the following January. They were still asking about the **royalties** decades **later**.",
+      "wiki": "Give a Little Love (Bay City Rollers song)",
+      "youtube": "Bay City Rollers Give a Little Love 1975",
+      "source": "https://en.wikipedia.org/wiki/Give_a_Little_Love_(Bay_City_Rollers_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Bay City Rollers",
+        "1975 in British music"
+      ]
+    },
+    {
+      "id": "1975-07-19-hatton-cross",
+      "date": "1975-07-19",
+      "topic": "business",
+      "text": "19 July saw the Underground reach **Hatton Cross**, on the edge of **Heathrow Airport**. It was the first part of an extension of the **Piccadilly line** from Hounslow West. The terminals themselves had to wait until 16 December 1977, when the Queen opened **Heathrow Central**. The station is named after a crossroads, and stands between the **Great South West Road** and the airport's southern perimeter. It serves **Feltham** and **Bedfont**, some warehouses, and a hamlet called **Hatton**. Much of its custom comes from people who like to watch **aeroplanes**, and stand outside with a **notebook**.",
+      "wiki": "Hatton Cross tube station",
+      "youtube": "Piccadilly line Heathrow extension 1975 Hatton Cross",
+      "source": "https://en.wikipedia.org/wiki/Hatton_Cross_tube_station",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1975 in the United Kingdom",
+        "Heathrow Terminals 2 & 3 tube station",
+        "Piccadilly line"
+      ]
+    },
+    {
+      "id": "1975-07-20-celebrity-squares",
+      "date": "1975-07-20",
+      "topic": "film",
+      "text": "20 July saw ***Celebrity Squares*** begin on ITV, with **Bob Monkhouse**, whose last programme, ***The Golden Shot***, had ended in April. It was noughts and crosses. Nine well-known people sat in nine boxes and were asked questions. The contestant had only to say whether the answer was right. Get that correct, and the nought or the cross was theirs. The celebrities were expected to be funny first. It was an American game, called ***Hollywood Squares*** there, and was brought over with little changed but the faces. It ran until 1979, and Monkhouse brought it back in 1993. No one was in any danger from a **crossbow**.",
+      "wiki": "1975 in British television",
+      "youtube": "Celebrity Squares Bob Monkhouse ITV 1975",
+      "source": "https://en.wikipedia.org/wiki/1975_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Hollywood Squares"
+      ]
+    },
+    {
+      "id": "1975-07-30-jimmy-hoffa",
+      "date": "1975-07-30",
+      "topic": "politics",
+      "text": "30 July saw **Jimmy Hoffa** vanish from the car park of a restaurant, the **Machus Red Fox**, near Detroit. He had run the **Teamsters**, the American lorry drivers' union, until he was sent to prison in 1967 for bribery, fraud and tampering with a jury. President **Nixon** let him out in 1971, on condition that he left the union alone until **1980**. He was trying to get it back. He had gone to the restaurant expecting to meet two men from the Mafia, and telephoned his wife to say that they were late. His car was found there, unlocked. He was declared dead in **1982**. Theories are still being put **forward**.",
+      "wiki": "Jimmy Hoffa",
+      "youtube": "Jimmy Hoffa disappearance 1975 documentary",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Hoffa",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-07-31-miami-showband",
+      "date": "1975-07-31",
+      "topic": "politics",
+      "text": "31 July saw the **Miami Showband**, one of Ireland's most popular groups, stopped on the road home to Dublin after playing in **Banbridge**. The men with guns wore British Army uniforms, and several really were soldiers, in the Ulster Defence Regiment. All belonged to the **Ulster Volunteer Force**. While the band stood at the roadside, two of the men hid a bomb in the minibus, meaning it to go off later, so that the musicians would seem to have been smuggling it. It exploded at once, and killed them both. The others then opened fire. **Fran O'Toole**, **Tony Geraghty** and **Brian McCoy** were killed. Three men were given life **sentences**. The band had both Catholics and Protestants in **it**.",
+      "wiki": "Miami Showband killings",
+      "youtube": "Miami Showband killings 1975 documentary",
+      "source": "https://en.wikipedia.org/wiki/Miami_Showband_killings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19750720/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Give a Little Love",
+          "by": "Bay City Rollers"
+        },
+        {
+          "pos": 2,
+          "title": "Barbados",
+          "by": "Typically Tropical"
+        },
+        {
+          "pos": 3,
+          "title": "Tears on My Pillow",
+          "by": "Johnny Nash"
+        },
+        {
+          "pos": 4,
+          "title": "Misty",
+          "by": "Ray Stevens"
+        },
+        {
+          "pos": 5,
+          "title": "Rollin' Stone",
+          "by": "David Essex"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 July 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 July 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19750718&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Julia",
+          "by": "£9,709, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "The Towering Inferno",
+          "by": "£1,500, week 25"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Dungeon",
+    "developer": "Don Daglow",
+    "publisher": "Digital Equipment users' society",
+    "platforms": [
+      "PDP-10"
+    ],
+    "genre": "Role-playing",
+    "headline": "A student puts Dungeons & Dragons into a very large computer",
+    "gameplay": "***Dungeon*** is ***Dungeons & Dragons*** with the arguing removed. The player commands a whole party, chooses where each member goes and what each does in a fight, and the computer throws the dice. Characters gain experience, and rise from one level to the next. Almost everything happens in words. The exception is the map, drawn from above, which shows only what the party has seen. It allows for whether there is any light, and whether the one looking is a human, an elf or a dwarf. That is common now, and is thought not to have been done before. **Don Daglow** wrote it as a student in California. Moving everyone takes a while.",
+    "reception": "It was offered to universities everywhere, but needed **36K** of memory, and most would not spare that much for a **game**.",
+    "impact": "It was never licensed. Daglow later worked for **Mattel**, and made the first graphical role-playing game to be played online, ***Neverwinter Nights***.",
+    "wiki": "Dungeon (video game)",
+    "youtube": "Dungeon 1975 Don Daglow PDP-10",
+    "source": "https://en.wikipedia.org/wiki/Dungeon_(video_game)",
+    "also": [
+      "Don Daglow"
+    ]
+  }
+};
+window.ALL_DATA['1975-08'] = {
+  "month": "1975-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-08-01-inflation-white-paper",
+      "date": "1975-08-01",
+      "topic": "politics",
+      "text": "1 August saw the government's plan to stop **inflation** come into force. Prices rose by **24.2 per cent** in the year. That was the second-highest figure since records began, in 1750, and nothing like it had been seen since 1800. The unions agreed that for twelve months no one should have a rise of more than a fixed amount in cash, which was **£6** a week, and people who earned a lot should have none. A pamphlet explaining this, ***Attack on Inflation***, was put through every letter box in the country. By the end of the month one and a quarter million people were out of **work**. The rate did come down, for a **while**.",
+      "wiki": "1975 in the United Kingdom",
+      "youtube": "1975 inflation Britain Harold Wilson pay limit",
+      "source": "https://en.wikipedia.org/wiki/1975_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-08-08-moondog-mayne",
+      "date": "1975-08-08",
+      "topic": "wrestling",
+      "text": "8 August saw **Moondog Mayne** and **Pat Patterson** win the tag team title in **San Francisco**, from a pair called **the Invaders**. The two of them had until then been fighting each other. **Lonnie Mayne** was the son of a wrestler, and had played football at college in Utah. **Vince McMahon** senior called him Moondog, because he looked like a blind musician and poet, **Louis Hardin**, who lived in New York and used that name. In **Oregon** he and **Tony Borne** began as villains, and ended as two of the most popular wrestlers in the north-west. He was killed in a car crash in California in **1978**, with a match booked for that **day**.",
+      "wiki": "Lonnie Mayne",
+      "youtube": "Moondog Lonnie Mayne wrestler 1970s Pat Patterson",
+      "source": "https://en.wikipedia.org/wiki/Lonnie_Mayne",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1975-08-09-shostakovich",
+      "date": "1975-08-09",
+      "topic": "deaths",
+      "text": "9 August saw the death of **Dmitri Shostakovich**, in Moscow, aged **68**. He was the Soviet Union's most famous composer, and spent much of his life in fear of it. His First Symphony made his name abroad in 1926. His opera ***Lady Macbeth of Mtsensk*** was a success for two years, and then in January 1936 **Stalin** began to take an interest in the theatre. ***Pravda*** printed an article headed *Muddle Instead of Music*, which complained that it quacked, hooted, panted and gasped. In 1948 he was denounced again. The Tenth Symphony, which came out after Stalin was dead, is said to contain a **portrait** of him. It is not a kind **one**.",
+      "wiki": "Dmitri Shostakovich",
+      "youtube": "Shostakovich documentary Symphony No 5 Leningrad",
+      "source": "https://en.wikipedia.org/wiki/Dmitri_Shostakovich",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-08-09-barbados",
+      "date": "1975-08-09",
+      "topic": "music",
+      "text": "9 August saw **Typically Tropical** at number one for a week with ***Barbados***. **Jeff Calvert** and **Geraint Hughes** were sound engineers at a London studio used by **Trojan Records**, and made the record there in the evenings, after everyone else had gone home. Calvert's father had taken him on a cruise of the Caribbean, where the father was playing. The song has four chords, and those were the only four that Calvert knew. Calvert also sings it, in what he took to be a West Indian accent, picked up from the reggae musicians whom they recorded. In 1999 the **Vengaboys** changed the island to **Ibiza**, and it went to number one **again**.",
+      "wiki": "Barbados (Typically Tropical song)",
+      "youtube": "Typically Tropical Barbados 1975",
+      "source": "https://en.wikipedia.org/wiki/Barbados_(Typically_Tropical_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "We're Going to Ibiza"
+      ]
+    },
+    {
+      "id": "1975-08-11-leyland-nationalised",
+      "date": "1975-08-11",
+      "topic": "business",
+      "text": "11 August saw the government take over **British Leyland**, which made nearly all the cars that were still British: Austin, Morris, Mini, Triumph, Rover and Jaguar. It had run out of money. **Sir Don Ryder** was asked to look into it, and in April reported that a great deal should be spent, over several years, and that the company would then prosper. The public became the main shareholder. Many of its models competed chiefly with one another. The factories depended on each other for parts, so a **strike** at one would stop the rest. **Michael Edwardes** was brought in in 1977 to see what could be saved, and closed some of **them**.",
+      "wiki": "British Leyland",
+      "youtube": "British Leyland nationalised 1975 Ryder report",
+      "source": "https://en.wikipedia.org/wiki/British_Leyland",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom",
+        "Michael Edwardes"
+      ]
+    },
+    {
+      "id": "1975-08-12-john-walker-mile",
+      "date": "1975-08-12",
+      "topic": "sport",
+      "text": "12 August saw **John Walker**, of New Zealand, run a mile in **3 minutes 49.4 seconds**, at **Gothenburg**, in Sweden. No one had been under 3:50 before. The old record belonged to **Filbert Bayi**, of Tanzania, and dated from earlier that year. It was exactly ten seconds faster than **Roger Bannister** had managed twenty-one years before, when he was the first man under four minutes. In 1974 Walker had run second to Bayi in the 1,500 metres at the **Commonwealth Games**, and that had been a world record too, for the man in front. An American magazine named him the athlete of the year. He won the Olympic 1,500 metres in **1976**. Bayi was not there, as his country had stayed **away**.",
+      "wiki": "John Walker (runner)",
+      "youtube": "John Walker 1975 mile world record 3:49.4 Gothenburg",
+      "source": "https://en.wikipedia.org/wiki/John_Walker_(runner)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1975-08-14-rocky-horror",
+      "date": "1975-08-14",
+      "topic": "film",
+      "text": "14 August saw ***The Rocky Horror Picture Show*** open in London, as a film. It had been a musical there since 1973, by **Richard O'Brien**, who is also in it. **Susan Sarandon** and **Barry Bostwick** are a young couple whose car breaks down in the rain. They knock at a castle, where **Tim Curry**, in a corset, is making himself a man with muscles. It was filmed at **Oakley Court**, near Maidenhead, where many a **Hammer** film had been made, and which was in poor repair. The critics took little notice. Then in 1976 a cinema in New York began to show it at midnight, and the audience took to dressing up and answering back. It has never quite stopped **since**.",
+      "wiki": "The Rocky Horror Picture Show",
+      "youtube": "The Rocky Horror Picture Show 1975 trailer Time Warp",
+      "source": "https://en.wikipedia.org/wiki/The_Rocky_Horror_Picture_Show",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-08-15-birmingham-six",
+      "date": "1975-08-15",
+      "topic": "politics",
+      "text": "15 August saw six men sent to prison for life for the **Birmingham** pub bombings, in which 21 people had been killed the November before. They were **Hugh Callaghan**, **Paddy Hill**, **Gerry Hunter**, **Richard McIlkenny**, **Billy Power** and **Johnny Walker**. Four had signed confessions, and all of them said that they had been beaten. The case rested on those, and on a test which was said to show that two of them had handled explosives. They had not. It took until March **1991** for the Court of Appeal to agree, by which time they had been inside for sixteen years. They were paid compensation in 2001, ten years after they were **released**, of between £840,000 and £1.2 **million**.",
+      "wiki": "Birmingham Six",
+      "youtube": "Birmingham Six documentary 1975 trial",
+      "source": "https://en.wikipedia.org/wiki/Birmingham_Six",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom",
+        "Birmingham pub bombings"
+      ]
+    },
+    {
+      "id": "1975-08-19-headingley-george-davis",
+      "date": "1975-08-19",
+      "topic": "sport",
+      "text": "19 August saw the last day of the Test match at **Headingley** called off, because in the night someone had dug up the wicket and poured oil on it. England were playing **Australia**. The words on the wall outside were *George Davis Is Innocent*, and also that they were sorry it had to be done. **Davis** was in prison for robbing a payroll office in **Ilford**. The blood found there was not his. **Peter Chappell** got 18 months for the cricket. Davis was let out in 1976. In 1977 he was caught outside a **bank**, at the wheel of the getaway van, and pleaded **guilty**.",
+      "wiki": "George Davis (robber)",
+      "youtube": "George Davis is Innocent Headingley 1975 Test pitch",
+      "source": "https://en.wikipedia.org/wiki/George_Davis_(robber)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-08-19-jim-londos",
+      "date": "1975-08-19",
+      "topic": "wrestling",
+      "text": "19 August saw the death of **Jim Londos**, in California, aged **81**. He was born near **Argos**, in Greece, as Christos Theofilou, one of thirteen children. He went to America with a cousin at **15**, in the cheapest part of the ship, and crossed the country by riding on goods trains. In July **1930** he won a world championship in Philadelphia, and defended it more than 120 times a year, before the largest crowds that the sport had known. A Greek audience of about **70,000** once filled a stadium to see him, with thousands more on the hill outside. His favourite charity was Greek war **orphans**. He retired to grow **avocados**.",
+      "wiki": "Jim Londos",
+      "youtube": "Jim Londos wrestler 1930s Golden Greek",
+      "source": "https://en.wikipedia.org/wiki/Jim_Londos",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1975-08-25-born-to-run",
+      "date": "1975-08-25",
+      "topic": "music",
+      "text": "25 August saw ***Born to Run***, by **Bruce Springsteen**, released in America. It was his third record. The song *Born to Run* took **six months** to record. He wanted it to sound like **Phil Spector**, and kept adding instruments. It is all about young people in cars, trying to get away, in the course of one long summer day and night. On the sleeve he leans on **Clarence Clemons**, his saxophone player. The company spent **$250,000** on advertising it, and some critics began to suspect that he had been invented. When he played in London, at the **Hammersmith Odeon**, he was so annoyed by the posters in the lobby that he tore them **down**. It got to number three in **America**.",
+      "wiki": "Born to Run",
+      "youtube": "Bruce Springsteen Born to Run 1975 live",
+      "source": "https://en.wikipedia.org/wiki/Born_to_Run",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-08-27-haile-selassie",
+      "date": "1975-08-27",
+      "topic": "deaths",
+      "text": "27 August saw the death of **Haile Selassie**, who had been Emperor of **Ethiopia** for 44 years. He was **83**. The soldiers who had deposed him the year before said that it was the result of an operation on his prostate. It was nearly twenty years before it came out that they had had him **murdered**. In 1936, when **Mussolini's** army drove him out, he took his country's case to the League of Nations in **Geneva**, and got nowhere. He lived in **Bath** until 1941, in a house that he bought there. He gave Ethiopia a constitution, and abolished **slavery**. The **Rastafarians** of Jamaica hold him to be divine, and some of them do not accept that he **died**. His remains were not properly buried until **2000**.",
+      "wiki": "Haile Selassie",
+      "youtube": "Haile Selassie documentary emperor Ethiopia",
+      "source": "https://en.wikipedia.org/wiki/Haile_Selassie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-08-29-de-valera",
+      "date": "1975-08-29",
+      "topic": "deaths",
+      "text": "29 August saw the death of **Éamon de Valera**, in Dublin, aged **92**. He was born in New York, which was among the reasons that the British did not shoot him, with the others, after the **Easter Rising** of 1916. He opposed the treaty with Britain in 1921, and lost, and then came to power by election and undid most of it. The constitution of **1937** was largely his. He kept Ireland out of the Second World War. He was President until 1973, when he was **90**. His wife, **Sinéad**, had died in January, the day before they would have been married for **65 years**.",
+      "wiki": "Éamon de Valera",
+      "youtube": "Eamon de Valera documentary",
+      "source": "https://en.wikipedia.org/wiki/Éamon_de_Valera",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19750817/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Can't Give You Anything (But My Love)",
+          "by": "The Stylistics"
+        },
+        {
+          "pos": 2,
+          "title": "Sailing",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 3,
+          "title": "The Last Farewell",
+          "by": "Roger Whittaker"
+        },
+        {
+          "pos": 4,
+          "title": "Barbados",
+          "by": "Typically Tropical"
+        },
+        {
+          "pos": 5,
+          "title": "If You Think You Know How to Love Me",
+          "by": "Smokie"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (15–17 August 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 August 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19750815&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "French Connection II",
+          "by": "£98,716, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Julia",
+          "by": "£800, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Shark Jaws",
+    "developer": "Atari",
+    "publisher": "Horror Games",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Action",
+    "headline": "Atari has no permission, and prints the word Shark very small",
+    "gameplay": "The player is a diver, trying to catch little fish, and a great white shark is trying to catch the diver. Every fish run into is a point. The shark never loses interest. There is one stick and no weapon, so it is a matter of darting in for a fish and out again before the teeth close. The number caught is shown at the top of the screen, and stays there afterwards for others to admire. The cabinet has swimming sharks painted round it, in blue and green, and one person among them, by himself. It is meant to put people in mind of a particular film, and it does.",
+    "reception": "**Nolan Bushnell** said that Atari sold about **2,000** of them.",
+    "impact": "Universal had refused Atari the name. So the game was called ***Shark JAWS***, with \"Shark\" hardly visible, and issued by a firm that did not exist. It was probably the first game of a **film**.",
+    "wiki": "Shark Jaws",
+    "youtube": "Shark Jaws 1975 arcade Horror Games Atari",
+    "source": "https://en.wikipedia.org/wiki/Shark_Jaws"
+  }
+};
+window.ALL_DATA['1975-09'] = {
+  "month": "1975-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-09-04-space-1999",
+      "date": "1975-09-04",
+      "topic": "film",
+      "text": "4 September saw ***Space: 1999*** begin on ITV. It was by **Gerry and Sylvia Anderson**, who had made ***Thunderbirds***, and this time the actors were real. **Martin Landau** and **Barbara Bain** are in charge of a base on the **Moon**, where the world has been keeping its nuclear waste. On 13 September 1999 the waste blows up, and the Moon is knocked out of its orbit and flies away, with 311 people on it. They then pass a different planet each week, which is a good deal more than one could **expect**. It was the most expensive series that British television had made, and cost **£6.8 million** for two years. It was the last that the Andersons made **together**.",
+      "wiki": "Space: 1999",
+      "youtube": "Space 1999 1975 opening titles Martin Landau",
+      "source": "https://en.wikipedia.org/wiki/Space:_1999",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in British television"
+      ]
+    },
+    {
+      "id": "1975-09-05-hilton-bomb",
+      "date": "1975-09-05",
+      "topic": "politics",
+      "text": "5 September saw a bomb go off in the lobby of the **Hilton Hotel**, in **Park Lane**, at 12.18 in the afternoon. Two people were killed and 63 hurt. The ***Daily Mail*** had been telephoned ten minutes before. Scotland Yard sent three officers, who arrived with about five minutes to spare. The police said that they had rung the hotel. The hotel said that they had not, and that a policeman was just advising the assistant manager to clear the building when it happened. The **Provisional IRA** admitted to it. There were more bombs in London in October, at **Green Park** and elsewhere, one of which killed a leading cancer doctor, **Gordon Hamilton Fairley**. It had been meant for his neighbour, an **MP**.",
+      "wiki": "London Hilton bombing",
+      "youtube": "London Hilton bombing 1975 news",
+      "source": "https://en.wikipedia.org/wiki/London_Hilton_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-09-06-sailing",
+      "date": "1975-09-06",
+      "topic": "music",
+      "text": "6 September saw **Rod Stewart** at number one with ***Sailing***, where he stayed for four weeks. **Gavin Sutherland** wrote it, and he and his brother **Iain** had recorded it themselves in 1972, with a harmonium. It got to number 54. Stewart did it at **Muscle Shoals**, for ***Atlantic Crossing***, his first album made in America. The Americans did not take to it, and it never reached their top forty. It is his biggest success in Britain. The next year the BBC used it for ***Sailor***, a series about life in the Navy, and it got to number **three**. Sutherland says that it has nothing to do with **ships**. It is about mankind's journey towards the Supreme **Being**.",
+      "wiki": "Sailing (Sutherland Brothers song)",
+      "youtube": "Rod Stewart Sailing 1975",
+      "source": "https://en.wikipedia.org/wiki/Sailing_(Sutherland_Brothers_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1975-09-12-wish-you-were-here",
+      "date": "1975-09-12",
+      "topic": "music",
+      "text": "12 September saw ***Wish You Were Here***, by **Pink Floyd**. Most of it is one long piece, in nine parts, ***Shine On You Crazy Diamond***, about **Syd Barrett**. He had started the group with them, and left seven years earlier, when his mind gave way. On a day in June, as they were finishing that very song, a fat man with no hair and no eyebrows walked into the studio, holding a plastic bag. **David Gilmour** took him for one of the staff. It was some time before they realised that it was **Barrett**. Two or three of them wept. He sat for a little, and talked, and went away. The record went to number **one**.",
+      "wiki": "Wish You Were Here (Pink Floyd album)",
+      "youtube": "Pink Floyd Shine On You Crazy Diamond Wish You Were Here",
+      "source": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_(Pink_Floyd_album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1975-09-19-fawlty-towers",
+      "date": "1975-09-19",
+      "topic": "film",
+      "text": "19 September saw ***Fawlty Towers*** begin on BBC2. **John Cleese** wrote it with his wife, **Connie Booth**, who plays **Polly**. In 1970 the Monty Python team had stayed at the **Gleneagles Hotel**, in Torquay. The owner, **Donald Sinclair**, criticised **Terry Gilliam's** table manners, and threw **Eric Idle's** case out of the window in case there was a bomb in it. Asked who would want to bomb his hotel, he said that they had had a lot of trouble with the staff. Cleese thought him the rudest man he had ever met, and stayed on, with Booth, to study him. They wrote only two series of **six**, four years apart.",
+      "wiki": "Fawlty Towers",
+      "youtube": "Fawlty Towers 1975 A Touch of Class John Cleese",
+      "source": "https://en.wikipedia.org/wiki/Fawlty_Towers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in British television"
+      ]
+    },
+    {
+      "id": "1975-09-20-flair-mcdaniel-hair",
+      "date": "1975-09-20",
+      "topic": "wrestling",
+      "text": "20 September saw **Ric Flair** beat **Wahoo McDaniel** for the Mid-Atlantic title, at **Hampton Roads**, in Virginia. If he had lost he would have had his head shaved, and he thought a great deal of his hair. He was 26, had been wrestling for less than three years, and had failed against McDaniel several times. A fortnight later he was in the aeroplane that crashed in North Carolina. The pilot died. Flair broke his back in **three places**, and doctors told him that he would not wrestle again. He was back in **January**. He had been a heavy brawler until then, and now took up a more skilful style, and the name of **Nature Boy**.",
+      "wiki": "Ric Flair",
+      "youtube": "Ric Flair Wahoo McDaniel 1975 title vs hair",
+      "source": "https://en.wikipedia.org/wiki/Ric_Flair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Wahoo McDaniel"
+      ]
+    },
+    {
+      "id": "1975-09-24-haston-scott-everest",
+      "date": "1975-09-24",
+      "topic": "sport",
+      "text": "24 September saw **Dougal Haston** and **Doug Scott** reach the top of **Mount Everest**, at six in the evening. They were the first Britons to do so, and the first people to climb it by one of its faces instead of a ridge. **Chris Bonington** led the expedition, and **Barclays Bank** paid for it, to the annoyance of some customers. It was too late to come down. The two men spent the night near the South Summit, higher than anyone had ever done, without oxygen or sleeping bags, and did not even get **frostbite**. Two days later **Peter Boardman** and **Pertemba** got up as well. **Mick Burke** followed, and is thought to have reached the top and fallen on the way **down**.",
+      "wiki": "1975 British Mount Everest Southwest Face expedition",
+      "youtube": "Everest the Hard Way 1975 Dougal Haston Doug Scott Bonington",
+      "source": "https://en.wikipedia.org/wiki/1975_British_Mount_Everest_Southwest_Face_expedition",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom",
+        "Doug Scott"
+      ]
+    },
+    {
+      "id": "1975-09-27-railway-museum",
+      "date": "1975-09-27",
+      "topic": "business",
+      "text": "27 September saw the **National Railway Museum** opened, in **York**, by **Prince Philip**. It was the first national museum to be outside London. It put together British Railways' old collection from **Clapham** and another that was in York already. **Mallard** is there, which is the fastest steam engine there has ever been. Another, ***Ellerman Lines***, had been cut open along its side, so that visitors could see how it worked. The opening was timed for the 150th anniversary of the **Stockton and Darlington Railway**, which had also been marked at the end of August with a procession of engines from **Shildon**, led by a replica of ***Locomotion***. Entry has been **free** since **2001**.",
+      "wiki": "National Railway Museum",
+      "youtube": "National Railway Museum York 1975 opening",
+      "source": "https://en.wikipedia.org/wiki/National_Railway_Museum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in the United Kingdom",
+        "Stockton and Darlington Railway"
+      ]
+    },
+    {
+      "id": "1975-09-28-spaghetti-house",
+      "date": "1975-09-28",
+      "topic": "politics",
+      "text": "28 September saw three men with guns try to rob the **Spaghetti House** restaurant, in **Knightsbridge**, where the managers of the whole chain met every Saturday to hand in the week's takings. The police were there quickly. The robbers took the staff down to a storeroom, and stayed there for **six days**. Their leader, **Franklin Davies**, said that it was political. The police said that it was a robbery. They pushed a tiny camera through the wall, and had a psychiatrist watch. The Italian consul acted as a go-between. On 3 October everyone came out unharmed, but for Davies, who had shot himself in the **stomach**. He lived, and got 22 **years**. The restaurant was open again within a **week**.",
+      "wiki": "Spaghetti House siege",
+      "youtube": "Spaghetti House siege 1975 Knightsbridge",
+      "source": "https://en.wikipedia.org/wiki/Spaghetti_House_siege",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19750921/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sailing",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 2,
+          "title": "Hold Me Close",
+          "by": "David Essex"
+        },
+        {
+          "pos": 3,
+          "title": "Moonlighting",
+          "by": "Leo Sayer"
+        },
+        {
+          "pos": 4,
+          "title": "I'm on Fire",
+          "by": "5000 Volts"
+        },
+        {
+          "pos": 5,
+          "title": "Funky Moped/Magic Roundabout",
+          "by": "Jasper Carrott"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (19–21 September 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 September 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19750919&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Nashville",
+          "by": "£334,493, week NEW"
+        },
+        {
+          "pos": 2,
+          "title": "Shampoo",
+          "by": "£275,881, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Rollerball",
+          "by": "£164,467, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "French Connection II",
+          "by": "£3,038, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Moria",
+    "developer": "Kevet Duncombe and Jim Battin",
+    "publisher": "PLATO network",
+    "platforms": [
+      "PLATO"
+    ],
+    "genre": "Role-playing",
+    "headline": "Ten people explore Moria, one of whose authors has not read the book",
+    "gameplay": "***Moria*** lets up to ten people go down into a dungeon together, each at a different terminal, and possibly in a different city. They can see the passages ahead of them, drawn in lines, as if they were standing in them. That was very unusual. The passages are not laid out beforehand. The computer makes them up as the party goes along, so there is always more. Those in the group send each other messages, and a few took to speaking in character, which the rest put up with. It was begun as a flat map seen from above. **Jim Battin** suggested making it solid, having seen what others on the network had done with **tanks**.",
+    "reception": "It was written on a system meant for university courses, and no one reviewed such things. It was still being improved in **1984**.",
+    "impact": "The name is from **Tolkien**, and was suggested by a friend. **Kevet Duncombe** had not read him, and had never played ***Dungeons & Dragons*** **either**.",
+    "wiki": "Moria (1975 video game)",
+    "youtube": "Moria PLATO 1975 dungeon crawl",
+    "source": "https://en.wikipedia.org/wiki/Moria_(1975_video_game)"
+  }
+};
+window.ALL_DATA['1975-10'] = {
+  "month": "1975-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-10-01-thrilla-in-manila",
+      "date": "1975-10-01",
+      "topic": "sport",
+      "text": "1 October saw **Muhammad Ali** beat **Joe Frazier** in the Philippines, in the third and last of their fights. Ali had promised \"a killa and a thrilla and a chilla\". It was held under an aluminium roof, in extreme heat. As it went on, Frazier's eyes began to close. After the fourteenth his trainer, **Eddie Futch**, would not let him go out again. \"I want him, boss,\" said Frazier. Futch told him that no one would ever forget what he had done there, and stopped it. Ali had told his own corner that it was the closest he had been to dying. It is generally held to be one of the greatest fights, and one of the most **brutal**.",
+      "wiki": "Thrilla in Manila",
+      "youtube": "Thrilla in Manila 1975 Ali Frazier highlights",
+      "source": "https://en.wikipedia.org/wiki/Thrilla_in_Manila",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1975-10-04-flair-plane-crash",
+      "date": "1975-10-04",
+      "topic": "wrestling",
+      "text": "4 October saw a small aeroplane crash at **Wilmington**, North Carolina, with five people from the wrestling business in it. The twin-engined **Cessna** was too heavy to take off with a full tank, so the pilot had left with less in it, and it ran out. He was killed. **Johnny Valentine**, who was the United States champion, broke his back and was paralysed. **Ric Flair**, who was 26, broke his in three places. **Bob Bruggers**, the promoter **David Crockett** and **Tim Woods**, known as Mr. Wrestling, were also on board. Doctors told Flair that he would not wrestle again. He was back in three **months**. Valentine managed other wrestlers, for a **time**.",
+      "wiki": "Johnny Valentine",
+      "youtube": "Ric Flair Johnny Valentine 1975 plane crash Wilmington",
+      "source": "https://en.wikipedia.org/wiki/Johnny_Valentine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Ric Flair"
+      ]
+    },
+    {
+      "id": "1975-10-09-lennon-sean",
+      "date": "1975-10-09",
+      "topic": "music",
+      "text": "9 October saw **Sean Lennon** born, in New York, on his father's **35th** birthday. **Elton John** was the godfather. President **Nixon's** government had been trying to deport **John Lennon** for almost four years, chiefly because of his opinions about the war in Vietnam, and he was not given the right to stay until **1976**. He then gave up music to look after the baby. He rose at six, planned the meals, and baked **bread**. He had seen little of his first son, **Julian**, at that age, as he had been in **the Beatles**. He did not make another record until **1980**.",
+      "wiki": "John Lennon",
+      "youtube": "John Lennon Sean Lennon 1975 househusband",
+      "source": "https://en.wikipedia.org/wiki/John_Lennon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sean Lennon"
+      ]
+    },
+    {
+      "id": "1975-10-11-saturday-night-live",
+      "date": "1975-10-11",
+      "topic": "film",
+      "text": "11 October saw the first ***Saturday Night Live***, in America, with **George Carlin** as the host. It was not called that yet. Another channel had a programme of the same name, with **Howard Cosell**, and so for its first two years it had to be ***NBC's Saturday Night***. When Cosell's was dropped, NBC bought the title. **Lorne Michaels** ran it. The first cast included **Dan Aykroyd**, **John Belushi**, **Chevy Chase** and **Gilda Radner**, who were paid **$750** a show and more or less lived at the office. **Andy Kaufman** came on and mimed to a record of the tune from ***Mighty Mouse***, or to some of it. The programme is still going, more than fifty years **later**.",
+      "wiki": "Saturday Night Live",
+      "youtube": "Saturday Night Live first episode 1975 George Carlin",
+      "source": "https://en.wikipedia.org/wiki/Saturday_Night_Live",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Andy Kaufman"
+      ]
+    },
+    {
+      "id": "1975-10-13-norton-villiers",
+      "date": "1975-10-13",
+      "topic": "business",
+      "text": "13 October saw the **Norton Villiers** motorcycle factory in **Wolverhampton** closed, with the loss of **1,600** jobs. The government had arranged a merger in 1973, to join Norton with **Triumph** and make a firm large enough to stand up to the Japanese. The new company proposed to shut Triumph's factory at **Meriden**, whose workers occupied it and would let nothing out. In July 1975 the minister, **Eric Varley**, asked for a loan of £4 million to be paid back, and the company collapsed. The factory at **Small Heath**, in Birmingham, finished an order for the Saudi police and followed. Meriden, which had been marked down to close, was the one that stayed **open**.",
+      "wiki": "Norton Villiers Triumph",
+      "youtube": "Norton Villiers Triumph 1975 Wolverhampton closure",
+      "source": "https://en.wikipedia.org/wiki/Norton_Villiers_Triumph",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-10-22-guildford-four",
+      "date": "1975-10-22",
+      "topic": "politics",
+      "text": "22 October saw **Gerry Conlon**, **Paul Hill**, **Paddy Armstrong** and **Carole Richardson** sent to prison for life, for the bombs in **Guildford** and **Woolwich** the year before. There was almost nothing against them but their confessions. They said that these had been got out of them by threats and violence. In 1977 four real members of the IRA, who had been arrested in **Balcombe Street**, told their lawyers to say that the wrong people were in prison. It made no difference. The convictions were quashed in **1989**, when typed notes of a police interview were found to have been altered. Conlon's father, **Giuseppe**, had come from Belfast to help him, been convicted as well, and died in prison in **1980**.",
+      "wiki": "Guildford Four and Maguire Seven",
+      "youtube": "Guildford Four documentary 1975 trial",
+      "source": "https://en.wikipedia.org/wiki/Guildford_Four_and_Maguire_Seven",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1975-10-24-the-germans",
+      "date": "1975-10-24",
+      "topic": "film",
+      "text": "24 October saw \"**The Germans**\", the sixth ***Fawlty Towers***, on BBC2. **Basil Fawlty** has had a bang on the head, and there are Germans staying at the hotel. He warns everyone not to mention the **war**. He then mentions little else, and finishes by goose-stepping about in front of them as **Hitler**. The elderly **Major** says that German women are good at cards, which is as far as he will go. There was no second series until **1979**. In 2020 the episode was taken down from a streaming service, because of some words that the Major uses about other people, and **John Cleese** was not **pleased**. The line about the war is still quoted, usually by someone who has just mentioned **it**.",
+      "wiki": "Fawlty Towers",
+      "youtube": "Fawlty Towers The Germans John Cleese",
+      "source": "https://en.wikipedia.org/wiki/Fawlty_Towers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in British television"
+      ]
+    },
+    {
+      "id": "1975-10-28-bond-on-television",
+      "date": "1975-10-28",
+      "topic": "film",
+      "text": "28 October saw a **James Bond** film shown on British television for the first time. It was ***Dr. No***, on ITV, with **Sean Connery**. It had been in the cinemas in **1962**. There had been eight more since. Bond goes to **Jamaica** to find out who has killed another agent, and discovers **Ursula Andress** on a beach, and then a scientist with metal **hands**. It was made for about a million dollars, which was not a great deal even then. **Ian Fleming** had first written the story as an outline for **television**, for a producer named Henry Morgenthau. Seventeen years after the book it had finally got **there**.",
+      "wiki": "1975 in British television",
+      "youtube": "Dr No 1962 trailer Sean Connery",
+      "source": "https://en.wikipedia.org/wiki/1975_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dr. No (film)"
+      ]
+    },
+    {
+      "id": "1975-10-30-sutcliffe-first-murder",
+      "date": "1975-10-30",
+      "topic": "politics",
+      "text": "30 October saw the police in **Leeds** begin an inquiry into the murder of **Wilma McCann**, who was 28 and had four children. She had been found near her home that morning. She turned out to be the first person killed by **Peter Sutcliffe**, who had just trained as a lorry driver, and had already attacked three others that summer, among them a girl of **14**. He murdered thirteen women in five years. The inquiry became the biggest that Britain had known. The police interviewed him **nine** times, and let him go. He was caught in January 1981, because of a false **number plate**. He died in prison in **2020**.",
+      "wiki": "Peter Sutcliffe",
+      "youtube": "Yorkshire Ripper Wilma McCann 1975 investigation",
+      "source": "https://en.wikipedia.org/wiki/Peter_Sutcliffe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-10-31-bohemian-rhapsody",
+      "date": "1975-10-31",
+      "topic": "music",
+      "text": "31 October saw **Queen** release ***Bohemian Rhapsody***. It lasts five minutes 55 seconds, has no chorus, and turns into an opera in the middle. **Freddie Mercury** wrote it, and would not explain it. Three of them sang the operatic part over and over, until there were **180** layers. Executives said that it was too long to be a hit. So a copy was given to **Kenny Everett**, at **Capital Radio**, on condition that he did not play it. He played it 14 times in two days. It was number one for nine weeks, and again after Mercury died in **1991**. The film that they made for it did much to start the pop **video**.",
+      "wiki": "Bohemian Rhapsody",
+      "youtube": "Queen Bohemian Rhapsody official video",
+      "source": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19751019/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Only Have Eyes for You",
+          "by": "Art Garfunkel"
+        },
+        {
+          "pos": 2,
+          "title": "Hold Me Close",
+          "by": "David Essex"
+        },
+        {
+          "pos": 3,
+          "title": "There Goes My First Love",
+          "by": "The Drifters"
+        },
+        {
+          "pos": 4,
+          "title": "Space Oddity",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 5,
+          "title": "Feelings",
+          "by": "Morris Albert"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (17–19 October 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 October 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19751017&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rollerball",
+          "by": "£57,585, week 7"
+        },
+        {
+          "pos": 2,
+          "title": "Shampoo",
+          "by": "£21,222, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "Nashville",
+          "by": "£20,584, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gun Fight",
+    "developer": "Taito and Midway",
+    "publisher": "Midway",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooting",
+    "headline": "Two cowboys shoot each other, and a microprocessor keeps count",
+    "gameplay": "***Gun Fight*** is a duel in the **Old West** for two players, with a cowboy each. One stick walks the cowboy about, and another points his gun, so it is possible to retreat and fire at once. Between them stand cactuses, and later a stagecoach, which stop bullets. The bullets also bounce off the top and bottom of the screen, and a shot that has missed may yet arrive. Each man has six. When both have run out the round is over and nothing is settled. Whoever is hit falls down, with the words **GOT ME!** above him. No video game had shown one human being fighting another before. This one was polite enough to take turns at falling over.",
+    "reception": "It sold **8,600** machines in America, and was the third-biggest earner in the arcades there in 1975, and second in 1976.",
+    "impact": "**Tomohiro Nishikado** made it for Taito, as ***Western Gun***. Midway rebuilt it round a **microprocessor**, the first in any video game. Nishikado went on to make ***Space Invaders***.",
+    "wiki": "Gun Fight",
+    "youtube": "Gun Fight 1975 Midway arcade",
+    "source": "https://en.wikipedia.org/wiki/Gun_Fight",
+    "also": [
+      "Tomohiro Nishikado"
+    ]
+  }
+};
+window.ALL_DATA['1975-11'] = {
+  "month": "1975-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-11-03-forties-oil",
+      "date": "1975-11-03",
+      "topic": "business",
+      "text": "3 November saw **the Queen** open the pipeline from the **Forties** oil field, which was the first large one that Britain had found in the **North Sea**. BP had struck it in **1970**, 110 miles east of Aberdeen, in 350 feet of water. The oil came ashore at **Cruden Bay**, and went on overland to **Grangemouth**. It was expected before long to supply a fifth of all that the country used. This was very welcome, as the price had gone up so much in **1973**. The field was at its height in **1979**. BP sold it in **2003**. The pipe has been replaced, and is still in **use**.",
+      "wiki": "Forties oil field",
+      "youtube": "Forties oil field 1975 Queen BP North Sea oil opening",
+      "source": "https://en.wikipedia.org/wiki/Forties_oil_field",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom",
+        "Forties pipeline system"
+      ]
+    },
+    {
+      "id": "1975-11-06-sex-pistols-first-gig",
+      "date": "1975-11-06",
+      "topic": "music",
+      "text": "6 November saw the **Sex Pistols** play in public for the first time, at **Saint Martin's School of Art**, in London. The bass player, **Glen Matlock**, was a student there, and arranged it. They were on before a group called **Bazooka Joe**, whose bass player, **Stuart Goddard**, later became **Adam Ant**. They played songs by **the Who**, the **Small Faces** and **the Monkees**. **John Lydon** had been found in August, by **Bernard Rhodes**, in a Pink Floyd T-shirt on which he had written *I Hate*. He was asked to sing along to the jukebox in **Malcolm McLaren's** clothes shop. He was renamed **Johnny Rotten**, because of his **teeth**.",
+      "wiki": "Sex Pistols",
+      "youtube": "Sex Pistols early 1975 1976 live",
+      "source": "https://en.wikipedia.org/wiki/Sex_Pistols",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom",
+        "Adam Ant"
+      ]
+    },
+    {
+      "id": "1975-11-08-bockwinkel-champion",
+      "date": "1975-11-08",
+      "topic": "wrestling",
+      "text": "8 November saw **Nick Bockwinkel** beat **Verne Gagne** for the AWA world title, at **St Paul**, Minnesota. Gagne had held it for seven years, and owned the company. Bockwinkel was 40, the son of a wrestler, and had been a professional for twenty years. He was a villain of an unusual kind, who dressed well, and used long words without raising his voice. He won because **Bobby Duncum** interfered. **Bobby Heenan** was his manager. In **January**, when they had last tried it, in Chicago, a man in the crowd had fired a **gun**. Bockwinkel kept the title until July **1980**, when he lost it to a man aged 54. It was **Gagne**.",
+      "wiki": "Nick Bockwinkel",
+      "youtube": "Nick Bockwinkel Verne Gagne 1975 AWA title",
+      "source": "https://en.wikipedia.org/wiki/Nick_Bockwinkel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Verne Gagne",
+        "Bobby Heenan"
+      ]
+    },
+    {
+      "id": "1975-11-11-whitlam-dismissed",
+      "date": "1975-11-11",
+      "topic": "politics",
+      "text": "11 November saw the Prime Minister of Australia, **Gough Whitlam**, dismissed by the Governor-General, **Sir John Kerr**, whom he had chosen himself. The opposition controlled the Senate, and for weeks had refused to vote the government its money. Whitlam went to ask Kerr for an election to the Senate. He was told that he was no longer Prime Minister, and that **Malcolm Fraser**, the leader of the opposition, had been given his job. A proclamation was read out in front of Parliament, over a good deal of booing, and ended with the traditional \"God save the Queen\". Whitlam was standing behind the man who read it, and spoke next. A general election followed in December, and **Fraser** won **it**.",
+      "wiki": "1975 Australian constitutional crisis",
+      "youtube": "Gough Whitlam dismissal 1975 speech steps Parliament",
+      "source": "https://en.wikipedia.org/wiki/1975_Australian_constitutional_crisis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 Australian federal election"
+      ]
+    },
+    {
+      "id": "1975-11-11-angola-independent",
+      "date": "1975-11-11",
+      "topic": "politics",
+      "text": "11 November saw **Angola** become independent, after a long war against the **Portuguese**. There were rival armies, and Portugal, which had had a revolution of its own the year before, did not hand over to any of them, but simply left. The **MPLA**, who were communists, held the capital, **Luanda**, and had help from the Soviet Union and Cuba. **UNITA**, who were not, held much of the south, and were helped by South Africa and the United States. Most of the 500,000 or so Portuguese who lived there had gone home. The fighting began at once, and went on, with pauses, until **2002**. Between 500,000 and 800,000 people were **killed**.",
+      "wiki": "Angolan Civil War",
+      "youtube": "Angola independence 1975 civil war documentary",
+      "source": "https://en.wikipedia.org/wiki/Angolan_Civil_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1975-11-15-g6-rambouillet",
+      "date": "1975-11-15",
+      "topic": "politics",
+      "text": "15 November saw the leaders of the six richest industrial countries meet for a weekend at **Rambouillet**, a château outside Paris. President **Giscard d'Estaing** of France was the host. He and the West German Chancellor, **Helmut Schmidt**, were tired of stiff international meetings with officials at them, and wanted something informal. **Harold Wilson** went for Britain, **Gerald Ford** for the United States, and **Takeo Miki** for Japan. **Aldo Moro** went for Italy. All six of them had come to office in the previous year or so. They gave each other what was called mutual encouragement, as times were hard. Later there were seven of them, and for a while **eight**, and it has gone on **since**. It is no longer very **informal**.",
+      "wiki": "1st G6 summit",
+      "youtube": "Rambouillet summit 1975 G6 Harold Wilson",
+      "source": "https://en.wikipedia.org/wiki/1st_G6_summit",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-11-16-third-cod-war",
+      "date": "1975-11-16",
+      "topic": "politics",
+      "text": "16 November saw the beginning of the third **Cod War**. **Iceland** lives by fish, and had declared that no one else might catch any within **200 miles** of its coast. British trawlers went on doing so. The Icelandic coast guard went up behind them and cut their nets. Britain sent tugs, and then the **Royal Navy**, and ships of the two sides rammed one another a good many times. Both countries were in **NATO**, and the Icelanders said that they might leave it. That settled the matter. In June 1976 Britain gave way. Thousands of jobs were lost in the fishing ports. Britain then declared 200 miles of its **own**.",
+      "wiki": "Cod Wars",
+      "youtube": "Third Cod War 1975 1976 Iceland Royal Navy",
+      "source": "https://en.wikipedia.org/wiki/Cod_Wars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-11-20-franco",
+      "date": "1975-11-20",
+      "topic": "deaths",
+      "text": "20 November saw the death of **General Franco**, in Madrid, aged **82**. He had ruled Spain since he won the Civil War in **1939**, and at least 30,000 people were executed, or died in camps, after it was over. He was ill for a long time, and it is possible that he died the evening before. Two days later **Juan Carlos**, a grandson of the last king, was proclaimed King. Franco had picked him in 1969, over his father, whom he considered too liberal. Franco expected things to go on as before. There were free elections in **1977**, and a constitution in 1978. When some officers tried to put the clock back in **1981**, the King stopped **them**.",
+      "wiki": "Francisco Franco",
+      "youtube": "Franco death 1975 Spain Juan Carlos king",
+      "source": "https://en.wikipedia.org/wiki/Francisco_Franco",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Juan Carlos I"
+      ]
+    },
+    {
+      "id": "1975-11-22-divorce-connolly",
+      "date": "1975-11-22",
+      "topic": "music",
+      "text": "22 November saw **Billy Connolly** at number one with ***D.I.V.O.R.C.E.***. It is a parody of **Tammy Wynette's** ***D-I-V-O-R-C-E***, in which a mother spells out the hard words so that her little boy will not understand. In Connolly's the child has become a dog, and the words are to do with the **vet**. He was a boilermaker from the **Glasgow** shipyards, and then a folk singer, who found that he was talking more and more between the songs. Earlier in the year he had been on ***Parkinson***, and told a joke about a man who buried his wife with part of her sticking out, to park his bicycle. His manager had asked him not **to**. He went on it fourteen times **more**.",
+      "wiki": "Billy Connolly",
+      "youtube": "Billy Connolly D.I.V.O.R.C.E. 1975",
+      "source": "https://en.wikipedia.org/wiki/Billy_Connolly",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "D-I-V-O-R-C-E",
+        "1975 in British music"
+      ]
+    },
+    {
+      "id": "1975-11-27-ross-mcwhirter",
+      "date": "1975-11-27",
+      "topic": "politics",
+      "text": "27 November saw **Ross McWhirter** shot dead outside his house in **Bush Hill Park**, in north London, by the IRA. He was **50**. With his twin brother, **Norris**, he had put together the first ***Guinness Book of Records***, in 1955. On ***Record Breakers***, on the BBC, they answered questions about it from the audience, and seemed to know the whole of it by heart. He was also a campaigner, on the right of politics, and had offered a reward of **£50,000** for help in catching the people who were leaving bombs in London. The two men who killed him were caught within three weeks, in **Balcombe Street**. Norris went on alone, both with the book and the **programme**.",
+      "wiki": "Ross McWhirter",
+      "youtube": "Ross McWhirter Norris McWhirter Record Breakers 1975",
+      "source": "https://en.wikipedia.org/wiki/Ross_McWhirter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom",
+        "Balcombe Street siege",
+        "Norris McWhirter"
+      ]
+    },
+    {
+      "id": "1975-11-29-graham-hill",
+      "date": "1975-11-29",
+      "topic": "deaths",
+      "text": "29 November saw **Graham Hill** killed, when the aeroplane that he was flying crashed near **Elstree**, at night, in thick fog. He was **46**. He had been the world motor racing champion twice, won at **Monaco** five times, and is the only man to have won the world title, the **Indianapolis 500** and **Le Mans**. He had stopped racing that summer, to run a team of his own. Five of its members were with him, on the way back from France. They included **Tony Brise**, who was 23, and was his **protégé**. His son **Damon** was 15, and won the title in **1996**.",
+      "wiki": "Graham Hill",
+      "youtube": "Graham Hill documentary 1975 Formula One",
+      "source": "https://en.wikipedia.org/wiki/Graham_Hill",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom",
+        "Damon Hill"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19751116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "D.I.V.O.R.C.E.",
+          "by": "Billy Connolly"
+        },
+        {
+          "pos": 2,
+          "title": "Space Oddity",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 3,
+          "title": "You Sexy Thing",
+          "by": "Hot Chocolate"
+        },
+        {
+          "pos": 4,
+          "title": "Love Is the Drug",
+          "by": "Roxy Music"
+        },
+        {
+          "pos": 5,
+          "title": "Love Hurts",
+          "by": "Jim Capaldi"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (14–16 November 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 November 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19751114&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Shampoo",
+          "by": "£2,512, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Home Pong",
+    "developer": "Allan Alcorn and Harold Lee",
+    "publisher": "Sears and Atari",
+    "platforms": [
+      "Home console"
+    ],
+    "genre": "Sports",
+    "headline": "Pong comes home, and is sold in the sports department",
+    "gameplay": "The home ***Pong*** is the one that people had been putting coins into since 1972, in a box that plugs into the television. A square ball goes to and fro. There is a bat at each side, worked by a knob, and where the ball strikes the bat decides the angle at which it leaves. It gets faster. Both knobs are on the same box, so the two players must sit close together, which adds a good deal. The score is shown at the top. That is everything. It has no cartridges, and nothing else can be played on it. The whole of the game is on a single chip, which at the time was the cleverest thing about it.",
+    "reception": "Toy shops thought it too dear, at **$98.95**. **Sears**, the American mail-order firm, asked for **150,000**.",
+    "impact": "Atari did not have a factory that could make that many, and said yes. It got one. Dozens of companies then copied the **idea**.",
+    "wiki": "Pong",
+    "youtube": "Atari Home Pong 1975 Sears Tele-Games",
+    "source": "https://en.wikipedia.org/wiki/Pong"
+  }
+};
+window.ALL_DATA['1975-12'] = {
+  "month": "1975-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1975-12-06-balcombe-street",
+      "date": "1975-12-06",
+      "topic": "politics",
+      "text": "6 December saw four members of the **IRA** chased through London by the police, and take refuge in a flat in **Balcombe Street**, in Marylebone. They had fired at **Scott's** restaurant, in Mayfair, from a stolen Ford Cortina. The police had noticed that they liked to attack the same place twice, and were waiting. Two unarmed officers followed them in a **taxi**. The flat belonged to **John and Sheila Matthews**. The men asked for an aeroplane to Ireland. For six days the police talked to them, and allowed them to hear on the radio that the **SAS** were on their way. They then gave up, and the Matthewses came out unhurt. Millions had watched it on **television**.",
+      "wiki": "Balcombe Street siege",
+      "youtube": "Balcombe Street siege 1975 news",
+      "source": "https://en.wikipedia.org/wiki/Balcombe_Street_siege",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-12-10-funk-beats-brisco",
+      "date": "1975-12-10",
+      "topic": "wrestling",
+      "text": "10 December saw **Terry Funk** beat **Jack Brisco**, in Miami, for the NWA world title. It was his brother **Dory** who was supposed to be fighting, but Dory had not turned up, so Terry offered to do it. The two families had been at odds for years. Dory had held the same title himself. Terry defended it for **14 months**, in America, Japan, Australia and Singapore, and lost it in Toronto to **Harley Race**. He was 31. He announced his retirement in **1983**, in Japan, very movingly. He was wrestling again in **1984**. There were several more **retirements**.",
+      "wiki": "Terry Funk",
+      "youtube": "Terry Funk Jack Brisco 1975 NWA title Miami",
+      "source": "https://en.wikipedia.org/wiki/Terry_Funk",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jack Brisco"
+      ]
+    },
+    {
+      "id": "1975-12-11-black-panther-caught",
+      "date": "1975-12-11",
+      "topic": "politics",
+      "text": "11 December saw two policemen in **Mansfield**, **Tony White** and **Stuart Mackenzie**, stop a man with a holdall. He took out a sawn-off **shotgun**, and made them drive him away in their own car. At a junction Mackenzie swerved, White pushed the gun aside, and it went off, and hurt his hand. They had stopped outside the **Junction Chip Shop**, in Rainworth. Two men there, **Roy Morris** and **Keith Wood**, helped to hold him down. He was **Donald Neilson**, whom the whole country had been looking for since **January**, when he kidnapped Lesley Whittle. The officers then had to protect him from the **crowd**. He died in **2011**.",
+      "wiki": "Donald Neilson",
+      "youtube": "Black Panther Donald Neilson arrest 1975 Mansfield",
+      "source": "https://en.wikipedia.org/wiki/Donald_Neilson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-12-14-villano-iii",
+      "date": "1975-12-14",
+      "topic": "wrestling",
+      "text": "14 December saw **Villano III** win a tournament in Mexico, and become the first welterweight champion of the **UWA**, the company that had started in January. He was one of five wrestling sons of **Ray Mendoza**, who had helped to found it. The father had wanted them to be lawyers and doctors. They all wore masks, and were numbered, from one to **five**. The third was thought to be the best of them. He held the title until **May 1977**. He kept the mask on until **2000**, when he lost it to **Atlantis**.",
+      "wiki": "Villano III",
+      "youtube": "Villano III lucha libre UWA",
+      "source": "https://en.wikipedia.org/wiki/Villano_III",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Ray Mendoza"
+      ]
+    },
+    {
+      "id": "1975-12-16-rumpole",
+      "date": "1975-12-16",
+      "topic": "film",
+      "text": "16 December saw **Horace Rumpole** appear for the first time, in a ***Play for Today*** on BBC1. **John Mortimer**, who wrote it, was himself a barrister. He was first called Horace **Rumbold**, until it was found that there was a real one. **Leo McKern** plays him, defending all sorts of people at the **Old Bailey**. Rumpole recites **Wordsworth**, smokes cheap cigars, and calls his wife, though not to her face, **She Who Must Be Obeyed**. McKern was an Australian, who had lost an eye at **15**. ITV began a series in **1978**, and he made 44 of them, up to **1992**.",
+      "wiki": "Rumpole of the Bailey",
+      "youtube": "Rumpole of the Bailey 1975 Play for Today Leo McKern",
+      "source": "https://en.wikipedia.org/wiki/Rumpole_of_the_Bailey",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in British television",
+        "Leo McKern"
+      ]
+    },
+    {
+      "id": "1975-12-17-naked-civil-servant",
+      "date": "1975-12-17",
+      "topic": "film",
+      "text": "17 December saw ***The Naked Civil Servant*** on ITV, with **John Hurt** as **Quentin Crisp**. Crisp had never made any secret of being homosexual, when it was against the law, and was constantly beaten up for it. The title comes from his job, which was to sit without clothes for students at art schools, and was paid for by the government. He introduces the film himself, and says that any actor would do him better than he does. **Jack Gold** directed it, and **Verity Lambert** was the producer. Hurt won a **BAFTA**, and in 2000 it was put fourth in a list of the best television programmes that Britain has **made**.",
+      "wiki": "The Naked Civil Servant (film)",
+      "youtube": "The Naked Civil Servant 1975 John Hurt Quentin Crisp",
+      "source": "https://en.wikipedia.org/wiki/The_Naked_Civil_Servant_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1975 in British television"
+      ]
+    },
+    {
+      "id": "1975-12-20-queen-christmas-number-one",
+      "date": "1975-12-20",
+      "topic": "music",
+      "text": "20 December saw **Queen** at number one for Christmas with ***Bohemian Rhapsody***, and with the album it came from, ***A Night at the Opera***. This was said to be the most expensive record that anyone had yet made. The name is from a film by the **Marx Brothers**, which they had been watching while they made it. They had just parted from their manager, who had refused **John Deacon** £4,000 to put down on a house. The first song on it, ***Death on Two Legs***, is about **him**. **Greg Lake** was second in the chart with ***I Believe in Father Christmas***. He said that he had been beaten by one of the greatest records ever **made**.",
+      "wiki": "A Night at the Opera (Queen album)",
+      "youtube": "Queen A Night at the Opera 1975 Christmas Eve Hammersmith Odeon",
+      "source": "https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bohemian Rhapsody",
+        "1975 in British music"
+      ]
+    },
+    {
+      "id": "1975-12-25-wizard-of-oz-tv",
+      "date": "1975-12-25",
+      "topic": "film",
+      "text": "25 December saw ***The Wizard of Oz*** shown on British television for the first time, on BBC1. It was made in **1939**, with **Judy Garland**. Americans had first had it at home in **1956**, and it became a yearly event. Oz is in colour, and Kansas is brown, so in houses with a black-and-white set there was no great **difference**. The film had cost so much that it did not make a profit until it was shown again in **1949**. About **20 million** people are thought to have watched it in Britain that **afternoon**.",
+      "wiki": "1975 in the United Kingdom",
+      "youtube": "The Wizard of Oz 1939 trailer Judy Garland",
+      "source": "https://en.wikipedia.org/wiki/1975_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "The Wizard of Oz"
+      ]
+    },
+    {
+      "id": "1975-12-25-iron-maiden",
+      "date": "1975-12-25",
+      "topic": "music",
+      "text": "25 December saw **Steve Harris**, a bass player from **Leyton**, in East London, start a group called **Iron Maiden**. He took the name from a film of ***The Man in the Iron Mask***, which had reminded him of an instrument of **torture**. The group had first been going to be Ash Mountain. They played their first concert in **Poplar** the following May, and then regularly at the **Cart and Horses**, in Stratford. The first singer did not last, and a guitarist was dismissed for pretending to play with his **teeth**. Harris is still in it. They have sold more than **130 million** albums, with very little help from the **radio**.",
+      "wiki": "Iron Maiden",
+      "youtube": "Iron Maiden early years documentary",
+      "source": "https://en.wikipedia.org/wiki/Iron_Maiden",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1975 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1975-12-29-equal-pay",
+      "date": "1975-12-29",
+      "topic": "politics",
+      "text": "29 December saw two laws come into force together. The **Equal Pay Act** said that a woman must have the same wage as a man for the same work. It had been passed in **1970**, after the women sewing machinists at **Ford** had gone on strike in 1968, and employers had been given five years to get **ready**. The **Sex Discrimination Act** made it illegal to turn someone down for a job, a course or a house because of their sex, or because they were married. It set up the **Equal Opportunities Commission** to see that this was obeyed. Both laws applied to men as **well**. They were replaced by a single one in **2010**.",
+      "wiki": "Sex Discrimination Act 1975",
+      "youtube": "Equal Pay Act Sex Discrimination Act 1975 Barbara Castle",
+      "source": "https://en.wikipedia.org/wiki/Sex_Discrimination_Act_1975",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 in the United Kingdom",
+        "Equal Pay Act 1970"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19751221/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bohemian Rhapsody",
+          "by": "Queen"
+        },
+        {
+          "pos": 2,
+          "title": "I Believe in Father Christmas",
+          "by": "Greg Lake"
+        },
+        {
+          "pos": 3,
+          "title": "The Trail of the Lonesome Pine",
+          "by": "Laurel and Hardy with the Avalon Boys"
+        },
+        {
+          "pos": 4,
+          "title": "It's Gonna Be a Cold Cold Christmas",
+          "by": "Dana"
+        },
+        {
+          "pos": 5,
+          "title": "Let's Twist Again/The Twist",
+          "by": "Chubby Checker"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (19–21 December 1975)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 December 1975 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19751219&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Man Who Would Be King",
+          "by": "£371,066, week NEW"
+        },
+        {
+          "pos": 2,
+          "title": "Dog Day Afternoon",
+          "by": "£100,252, week NEW"
+        },
+        {
+          "pos": 3,
+          "title": "Once Is Not Enough",
+          "by": "£59,206, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Shampoo",
+          "by": "£500, week 15"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Jet Fighter",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooting",
+    "headline": "Atari sends two aeroplanes round and round each other",
+    "gameplay": "***Jet Fighter*** puts two players in the sky with one object, which is to shoot the other. Each has a stick made to look like the control column of an old-fashioned aeroplane, with a button on the top for the gun. The jets fly about the screen, and the art of it is to get behind the enemy before he gets behind you. A jet that is hit spins round, to the sound of an explosion, and for a few seconds can do nothing. Then it recovers, and finds itself pointing in some direction that no one has chosen. It is quite likely to be the wrong one. Whoever has scored more hits when the time is up has won.",
+    "reception": "It was sold as an **Atari** game and as a **Kee Games** one, and in Japan by **Namco**. The two firms were the same.",
+    "impact": "It was later one of the games on ***Combat***, the cartridge that came with Atari's **console**, where far more people **met** it.",
+    "wiki": "Jet Fighter (video game)",
+    "youtube": "Jet Fighter 1975 Atari arcade",
+    "source": "https://en.wikipedia.org/wiki/Jet_Fighter_(video_game)",
+    "also": [
+      "Combat (video game)",
+      "Combat (1977 video game)"
+    ]
+  }
+};
 window.ALL_DATA['1976-01'] = {
   "month": "1976-01",
   "region": "UK",
