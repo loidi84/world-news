@@ -2,7 +2,7 @@
 
 ## Status
 - **Completed Eras:**
-  - **1987:** June to December (all 7 months complete)
+  - **1987:** January to December (all 12 months complete; January to May added 24/12/2026)
   - **1988:** January to December (all 12 months complete)
   - **1989:** January to December (all 12 months complete)
   - **1990:** January to December (all 12 months complete)
@@ -26,8 +26,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 283 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 283 months.
+- **Total Archive Size:** 288 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 288 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -46,9 +46,14 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (283 total)
+## Completed Months (288 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1987-01 | Done | 11 | 3 | *Zelda II: The Adventure of Link* | inspector morse, filthy rich and catflap, the last resort, big freeze 1987, jack your body, hart foundation win tag titles |
+| 1987-02 | Done | 13 | 3 | *Contra* | liberace, princess anne question of sport, cynthia payne acquitted, andy warhol, stand by me levis, supernova 1987a |
+| 1987-03 | Done | 10 | 3 | *Feud* | tutti frutti, danny kaye, the joshua tree, french and saunders, boat race mutiny, wrestlemania iii |
+| 1987-04 | Done | 12 | 3 | *Head over Heels* | through the keyhole, maori venture grand national, arsenal league cup 1987, hagler leonard, diana broderip ward, the simpsons first short |
+| 1987-05 | Done | 13 | 3 | *BMX Simulator* | curt hennig awa champion, davis johnson 1987, johnny logan hold me now, rita hayworth, coventry win fa cup, mathias rust |
 | 1987-06 | Done | 7 | 3 | *Barbarian: The Ultimate Warrior* | thatcher third election, reagan tear down this wall, honky tonk man title, predator release, barbarian c64 top |
 | 1987-07 | Done | 7 | 3 | *Metal Gear* | First WarGames, 5 Billion Day, Taiwan martial law, RoboCop, Madonna #1 |
 | 1987-08 | Done | 7 | 3 | *Street Fighter* | Flight 255 survivor, Rudolf Hess death, Hungerford, Rick Astley debut, Bad |
@@ -495,3 +500,11 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s match Wikipedia's weekly list.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 15 wrestling stories: Royal Rumble (2010), Jack Brisco, Elimination Chamber (2010), WrestleMania XXVI, Chris Kanyon, Extreme Rules (2010), Over the Limit (2010), The Nexus (professional wrestling), Money in the Bank (2010), Lance Cade, SummerSlam (2010), Night of Champions (2010), Hell in a Cell (2010), Survivor Series (2010), TLC: Tables, Ladders & Chairs (2010).
+
+## v3.22: January to May 1987 added (24/12/2026)
+- **1987:** 59 stories, 5 spotlights and 15 charts for January to May, so the year is now complete. The other 283 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** Gallup computer top 5 from computerhits.org, as printed in Commodore User (January) and Popular Computing Weekly (February to May).
+- **Cinema:** 25thframe top 5 (approximate figures). The weekends of 2–4 and 9–11 January and 1–3 May disagree with Wikipedia's weekly No. 1s, so 16–18 January and 8–10 May are used instead. All five No. 1s shown match.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 5 wrestling stories: Hart Foundation, Randy Savage, WrestleMania III, Crockett Cup, SuperClash II.
