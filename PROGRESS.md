@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1979:** all 12 months complete, added 24/12/2026
   - **1980:** all 12 months complete, added 24/12/2026
   - **1981:** all 12 months complete, added 24/12/2026
   - **1982:** all 12 months complete, added 24/12/2026
@@ -33,8 +34,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 372 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 372 months.
+- **Total Archive Size:** 384 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 384 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -53,9 +54,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (372 total)
+## Completed Months (384 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1979-01 | Done | 10 | 2 | *Pirate Adventure* | ymca, phnom penh, crisis what crisis, the shah goes, life on earth, superman at number one |
+| 1979-02 | Done | 8 | 2 | *The Count* | khomeini comes back, sid vicious, heart of glass, the first million pound footballer, halloween, worzel gummidge |
+| 1979-03 | Done | 12 | 2 | *Space Invaders Part II* | voyager at jupiter, i will survive, richard beckinsale, egypt and israel, one vote, three mile island |
+| 1979-04 | Done | 7 | 2 | *Head On* | the last rt, idi amin goes, bright eyes, battlestar galactica, blair peach, terry griffiths |
+| 1979-05 | Done | 8 | 2 | *Microsoft Adventure* | mrs thatcher wins, the five minute final, the warriors, elton in russia, flight 191, forest win in munich |
+| 1979-06 | Done | 9 | 2 | *Superman* | the 200th derby, paul daniels, john wayne, the muppet movie, jeremy thorpe, are friends electric |
+| 1979-07 | Done | 11 | 2 | *Lunar Lander* | walkman, skylab falls, disco demolition night, coe mile, seve, i dont like mondays |
+| 1979-08 | Done | 10 | 2 | *Temple of Apshai* | itv strike, fastnet, john stonehouse, moonraker, porridge film, mountbatten |
+| 1979-09 | Done | 13 | 2 | *Galaxian* | pioneer 11, tinker tailor, balloon escape, alien, cars, message in a bottle |
+| 1979-10 | Done | 14 | 2 | *Warrior* | the pope in ireland, hounsfield, hitchhikers guide, video killed the radio star, fawlty towers, minder |
+| 1979-11 | Done | 11 | 2 | *Monaco GP* | iran hostages, to the manor born, anthony blunt, life of brian, monkey, erebus |
+| 1979-12 | Done | 12 | 2 | *Lunar Rescue* | the who cincinnati, mother teresa, london calling, another brick in the wall, right to buy, afghanistan |
 | 1980-01 | Done | 11 | 2 | *Computer Bismarck* | hi de hi, steel strike, paul mccartney in prison, brass in pocket, zbyszko turns on bruno, the zx80 |
 | 1980-02 | Done | 8 | 2 | *Rogue* | the specials ep, coward of the county, bon scott, robin cousins, miracle on ice, yes minister |
 | 1980-03 | Done | 10 | 2 | *Space Invaders* | dixie dean, radio caroline sinks, kramer vs kramer, going underground, archbishop romero, kielland oil rig |
@@ -659,3 +672,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for July, August and December, so those charts are shorter.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 7 wrestling stories: Larry Zbyszko, Ken Patera, Verne Gagne, Bruno Sammartino, Hercules (bear), Rick Martel, Pedro Morales.
+
+
+## v3.30: all of 1979 added (24/12/2026)
+- **1979:** 125 stories, 12 spotlights and 24 charts. The other 372 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1979, so there are none.
+- **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for May, June, July and August, so those charts are shorter.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 9 wrestling stories: Harley Race, The Valiant Brothers, Verne Gagne, Ric Flair, Dusty Rhodes (wrestler), Jimmy Snuka, Tito Santana, Giant Baba, Bob Backlund.
