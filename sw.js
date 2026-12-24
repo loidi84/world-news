@@ -1,5 +1,5 @@
 // World News Offline Service Worker
-const CACHE_NAME = 'world-news-pwa-v24';
+const CACHE_NAME = 'world-news-pwa-v25';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
