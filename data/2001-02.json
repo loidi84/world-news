@@ -6,7 +6,7 @@
       "id": "2001-02-01-corus-cuts",
       "date": "2001-02-01",
       "topic": "business",
-      "text": "1 February saw the steel company **Corus** announce more than **6,000 job losses** over two years. Wales had the worst of it. The works at **Ebbw Vale** would close altogether, with 780 jobs, and steel would no longer be made at **Llanwern**, where 1,300 went. Corus had only existed since 1999, when British Steel merged with a Dutch company, Hoogovens. Its customers for tinplate were moving to Asia. Ebbw Vale shut in July 2002, and the few who stayed on took down the machinery that had been sold and saw the last of the stock out of the gate.",
+      "text": "1 February saw the steel company **Corus** announce more than **6,000 job losses** over two years. In Wales, the works at **Ebbw Vale** would close altogether, with 780 jobs, and steel would no longer be made at **Llanwern**, where 1,300 went. Corus had only existed since 1999, when British Steel merged with a Dutch company, Hoogovens. Its customers for tinplate were moving to Asia. Ebbw Vale shut in July 2002, and the few who stayed on took down the machinery that had been sold and saw the last of the stock out of the gate.",
       "wiki": "Tata Steel Europe",
       "youtube": "Corus Llanwern Ebbw Vale steel job cuts 2001",
       "source": "https://en.wikipedia.org/wiki/Tata_Steel_Europe",
@@ -37,7 +37,7 @@
       "id": "2001-02-12-near-lands-on-eros",
       "date": "2001-02-12",
       "topic": "science",
-      "text": "12 February saw a spacecraft land on an **asteroid** for the first time. **NEAR Shoemaker** had spent a year going round **Eros**, a lump of rock named after the god of love, and had not been built to land on anything. With the job finished, its controllers lowered it to the surface to see what would happen. It touched down at about the speed of a person walking, and to their surprise it went on working. It sent back data for another two weeks before it was switched off on 28 February. It is still there, and has not been disturbed.",
+      "text": "12 February saw a spacecraft land on an **asteroid** for the first time. **NEAR Shoemaker** had spent a year going round **Eros**, a lump of rock named after the god of love. It was designed to study the place from orbit. With the job finished, its controllers lowered it to the surface. It touched down at about the speed of a person walking, and to their surprise it went on working. It sent back data for another two weeks before it was switched off on 28 February.",
       "wiki": "NEAR Shoemaker",
       "youtube": "NEAR Shoemaker landing Eros 2001",
       "source": "https://en.wikipedia.org/wiki/NEAR_Shoemaker",
@@ -73,7 +73,10 @@
       "source": "https://en.wikipedia.org/wiki/Manic_Street_Preachers",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 3,
+      "also": [
+        "Louder Than War (video)"
+      ]
     },
     {
       "id": "2001-02-19-foot-and-mouth",
@@ -125,13 +128,17 @@
       "source": "https://en.wikipedia.org/wiki/54th_British_Academy_Film_Awards",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 3,
+      "also": [
+        "Billy Elliot",
+        "Jamie Bell"
+      ]
     },
     {
       "id": "2001-02-25-no-way-out-2001",
       "date": "2001-02-25",
       "topic": "wrestling",
-      "text": "25 February saw **The Rock** take the WWF title from **Kurt Angle** at No Way Out, just outside Las Vegas. The Big Show interfered on nobody's behalf in particular, and it took a second Rock Bottom to settle it. The match that people remember was the other one. **Triple H** and Steve Austin had been quarrelling since 1999, and met in three separate bouts, one straight, one with weapons and one in a **cage**. Triple H won the last by falling on top of Austin when both of them were unconscious. Austin and The Rock were left facing each other for WrestleMania.",
+      "text": "25 February saw **The Rock** take the WWF title from **Kurt Angle** at No Way Out, just outside Las Vegas. The Big Show interfered on nobody's behalf in particular, and it took a second Rock Bottom to settle it. The match that people remember was the other one. **Triple H** and Steve Austin had been quarrelling since 1999, and met in three separate bouts, one straight, one with weapons and one in a **cage**. In the last each hit the other with a weapon, and Triple H won by falling on top of Austin. Austin and The Rock were left facing each other for WrestleMania.",
       "wiki": "No Way Out (2001)",
       "youtube": "No Way Out 2001 The Rock Kurt Angle",
       "source": "https://en.wikipedia.org/wiki/No_Way_Out_(2001)",
@@ -146,7 +153,7 @@
       "id": "2001-02-26-brit-awards-2001",
       "date": "2001-02-26",
       "topic": "music",
-      "text": "26 February saw **Robbie Williams** win three prizes at the **Brit Awards**, two of them for *Rock DJ*, a song whose video showed him taking off his own skin. **Coldplay** won best group and best album at their first attempt, for *Parachutes*. **U2** were given the award for outstanding contribution by Noel Gallagher, and played three songs. **Hear'Say**, who had been a group for just over three weeks, sang their first single and handed somebody else a prize for best newcomer abroad. The British one went to A1. They were a boy band, and there was surprise in some quarters.",
+      "text": "26 February saw **Robbie Williams** win three prizes at the **Brit Awards**, two of them for *Rock DJ*, a song whose video showed him taking off his own skin. **Coldplay** won best group and best album at their first attempt, for *Parachutes*. **U2** were given the award for outstanding contribution by Noel Gallagher, and played three songs. **Hear'Say**, who had been a group for just over three weeks, sang their first single and handed somebody else a prize for best newcomer abroad. The British one went to A1. They were a boy band.",
       "wiki": "Brit Awards 2001",
       "youtube": "Brit Awards 2001 Robbie Williams Coldplay U2",
       "source": "https://en.wikipedia.org/wiki/Brit_Awards_2001",
@@ -154,7 +161,8 @@
       "confidence": "high",
       "importance": 3,
       "also": [
-        "Hear'Say"
+        "Hear'Say",
+        "Rock DJ"
       ]
     },
     {

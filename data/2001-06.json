@@ -6,7 +6,7 @@
       "id": "2001-06-01-nepal-royal-massacre",
       "date": "2001-06-01",
       "topic": "politics",
-      "text": "1 June saw nine members of the royal family of **Nepal** shot dead at the palace in Kathmandu, among them King **Birendra** and Queen Aishwarya. An inquiry found that it had been done by their son, Crown Prince **Dipendra**, at a family dinner, and that he had then shot himself. He was thought to have quarrelled with them about the woman he wanted to marry. He did not die at once, and for three days he was king, in a coma. His uncle **Gyanendra** followed him. None of Gyanendra's own family had been killed, and many people in Nepal never believed the official account.",
+      "text": "1 June saw nine members of the royal family of **Nepal** shot dead at the palace in Kathmandu, among them King **Birendra** and Queen Aishwarya. An inquiry found that it had been done by their son, Crown Prince **Dipendra**, at a family dinner, and that he had then shot himself. He was thought to have quarrelled with them about the woman he wanted to marry. He did not die at once, and for three days he was king, in a coma. His uncle **Gyanendra** followed him. None of Gyanendra's own family had been killed, and there have been other theories about it ever since.",
       "wiki": "Nepalese royal massacre",
       "youtube": "Nepal royal massacre 2001 Crown Prince Dipendra",
       "source": "https://en.wikipedia.org/wiki/Nepalese_royal_massacre",
@@ -33,7 +33,7 @@
       "id": "2001-06-03-dj-pied-piper",
       "date": "2001-06-03",
       "topic": "music",
-      "text": "3 June saw **DJ Pied Piper and the Masters of Ceremonies** at number one with ***Do You Really Like It?***, a question that the record went on to answer itself, several times. It came out of the clubs that played **UK garage**, and could soon be heard a good way outside them. More than 600,000 copies have been sold in Britain. The *Guardian* spoke of its terrifying success in June, and by December had settled on calling it irritating. The record had nothing more to say than the title suggests, and the group did not trouble the charts in the same way again.",
+      "text": "3 June saw **DJ Pied Piper and the Masters of Ceremonies** at number one with ***Do You Really Like It?***, a question that the record went on to answer itself, several times. It came out of the clubs that played **UK garage**, and could soon be heard a good way outside them. More than 600,000 copies have been sold in Britain. The *Guardian* spoke of its terrifying success in June, and by December had settled on calling it irritating. It is not clear that the record had changed in the meantime.",
       "wiki": "Do You Really Like It?",
       "youtube": "DJ Pied Piper Do You Really Like It 2001",
       "source": "https://en.wikipedia.org/wiki/Do_You_Really_Like_It?",
@@ -81,7 +81,7 @@
       "id": "2001-06-22-bulger-killers-release",
       "date": "2001-06-22",
       "topic": "politics",
-      "text": "22 June saw the announcement that **Robert Thompson** and **Jon Venables** were to be released. They had murdered two-year-old **James Bulger** in 1993, when they were ten. The Parole Board had taken six months to decide that they were no longer a danger to the public, and they were now 18. They would be on licence for the rest of their lives, with new identities. A court forbade anyone to publish what they looked like or where they were, because the judge believed they would be killed. Venables was later sent back to prison.",
+      "text": "22 June saw the announcement that **Robert Thompson** and **Jon Venables** were to be released. They had murdered two-year-old **James Bulger** in 1993, when they were ten. The Parole Board had taken six months to decide that they were no longer a danger to the public, and they were now 18. They would be on licence for the rest of their lives, with new identities. A court forbade anyone to publish what they looked like or where they were, because the judge saw a real and strong possibility that their lives would be at risk. Venables was later sent back to prison.",
       "wiki": "Murder of James Bulger",
       "youtube": "James Bulger Venables Thompson parole June 2001",
       "source": "https://en.wikipedia.org/wiki/Murder_of_James_Bulger",
@@ -123,7 +123,12 @@
       "source": "https://en.wikipedia.org/wiki/Jack_Lemmon",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 3,
+      "also": [
+        "The Apartment",
+        "Some Like It Hot",
+        "Walter Matthau"
+      ]
     },
     {
       "id": "2001-06-29-shrek",

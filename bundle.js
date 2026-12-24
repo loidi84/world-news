@@ -35803,7 +35803,8 @@ window.ALL_DATA['2001-01'] = {
       "confidence": "high",
       "importance": 4,
       "also": [
-        "2001 in the United Kingdom"
+        "2001 in the United Kingdom",
+        "S. P. Hinduja"
       ]
     },
     {
@@ -35973,7 +35974,7 @@ window.ALL_DATA['2001-02'] = {
       "id": "2001-02-01-corus-cuts",
       "date": "2001-02-01",
       "topic": "business",
-      "text": "1 February saw the steel company **Corus** announce more than **6,000 job losses** over two years. Wales had the worst of it. The works at **Ebbw Vale** would close altogether, with 780 jobs, and steel would no longer be made at **Llanwern**, where 1,300 went. Corus had only existed since 1999, when British Steel merged with a Dutch company, Hoogovens. Its customers for tinplate were moving to Asia. Ebbw Vale shut in July 2002, and the few who stayed on took down the machinery that had been sold and saw the last of the stock out of the gate.",
+      "text": "1 February saw the steel company **Corus** announce more than **6,000 job losses** over two years. In Wales, the works at **Ebbw Vale** would close altogether, with 780 jobs, and steel would no longer be made at **Llanwern**, where 1,300 went. Corus had only existed since 1999, when British Steel merged with a Dutch company, Hoogovens. Its customers for tinplate were moving to Asia. Ebbw Vale shut in July 2002, and the few who stayed on took down the machinery that had been sold and saw the last of the stock out of the gate.",
       "wiki": "Tata Steel Europe",
       "youtube": "Corus Llanwern Ebbw Vale steel job cuts 2001",
       "source": "https://en.wikipedia.org/wiki/Tata_Steel_Europe",
@@ -36004,7 +36005,7 @@ window.ALL_DATA['2001-02'] = {
       "id": "2001-02-12-near-lands-on-eros",
       "date": "2001-02-12",
       "topic": "science",
-      "text": "12 February saw a spacecraft land on an **asteroid** for the first time. **NEAR Shoemaker** had spent a year going round **Eros**, a lump of rock named after the god of love, and had not been built to land on anything. With the job finished, its controllers lowered it to the surface to see what would happen. It touched down at about the speed of a person walking, and to their surprise it went on working. It sent back data for another two weeks before it was switched off on 28 February. It is still there, and has not been disturbed.",
+      "text": "12 February saw a spacecraft land on an **asteroid** for the first time. **NEAR Shoemaker** had spent a year going round **Eros**, a lump of rock named after the god of love. It was designed to study the place from orbit. With the job finished, its controllers lowered it to the surface. It touched down at about the speed of a person walking, and to their surprise it went on working. It sent back data for another two weeks before it was switched off on 28 February.",
       "wiki": "NEAR Shoemaker",
       "youtube": "NEAR Shoemaker landing Eros 2001",
       "source": "https://en.wikipedia.org/wiki/NEAR_Shoemaker",
@@ -36040,7 +36041,10 @@ window.ALL_DATA['2001-02'] = {
       "source": "https://en.wikipedia.org/wiki/Manic_Street_Preachers",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 3,
+      "also": [
+        "Louder Than War (video)"
+      ]
     },
     {
       "id": "2001-02-19-foot-and-mouth",
@@ -36092,13 +36096,17 @@ window.ALL_DATA['2001-02'] = {
       "source": "https://en.wikipedia.org/wiki/54th_British_Academy_Film_Awards",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 3,
+      "also": [
+        "Billy Elliot",
+        "Jamie Bell"
+      ]
     },
     {
       "id": "2001-02-25-no-way-out-2001",
       "date": "2001-02-25",
       "topic": "wrestling",
-      "text": "25 February saw **The Rock** take the WWF title from **Kurt Angle** at No Way Out, just outside Las Vegas. The Big Show interfered on nobody's behalf in particular, and it took a second Rock Bottom to settle it. The match that people remember was the other one. **Triple H** and Steve Austin had been quarrelling since 1999, and met in three separate bouts, one straight, one with weapons and one in a **cage**. Triple H won the last by falling on top of Austin when both of them were unconscious. Austin and The Rock were left facing each other for WrestleMania.",
+      "text": "25 February saw **The Rock** take the WWF title from **Kurt Angle** at No Way Out, just outside Las Vegas. The Big Show interfered on nobody's behalf in particular, and it took a second Rock Bottom to settle it. The match that people remember was the other one. **Triple H** and Steve Austin had been quarrelling since 1999, and met in three separate bouts, one straight, one with weapons and one in a **cage**. In the last each hit the other with a weapon, and Triple H won by falling on top of Austin. Austin and The Rock were left facing each other for WrestleMania.",
       "wiki": "No Way Out (2001)",
       "youtube": "No Way Out 2001 The Rock Kurt Angle",
       "source": "https://en.wikipedia.org/wiki/No_Way_Out_(2001)",
@@ -36113,7 +36121,7 @@ window.ALL_DATA['2001-02'] = {
       "id": "2001-02-26-brit-awards-2001",
       "date": "2001-02-26",
       "topic": "music",
-      "text": "26 February saw **Robbie Williams** win three prizes at the **Brit Awards**, two of them for *Rock DJ*, a song whose video showed him taking off his own skin. **Coldplay** won best group and best album at their first attempt, for *Parachutes*. **U2** were given the award for outstanding contribution by Noel Gallagher, and played three songs. **Hear'Say**, who had been a group for just over three weeks, sang their first single and handed somebody else a prize for best newcomer abroad. The British one went to A1. They were a boy band, and there was surprise in some quarters.",
+      "text": "26 February saw **Robbie Williams** win three prizes at the **Brit Awards**, two of them for *Rock DJ*, a song whose video showed him taking off his own skin. **Coldplay** won best group and best album at their first attempt, for *Parachutes*. **U2** were given the award for outstanding contribution by Noel Gallagher, and played three songs. **Hear'Say**, who had been a group for just over three weeks, sang their first single and handed somebody else a prize for best newcomer abroad. The British one went to A1. They were a boy band.",
       "wiki": "Brit Awards 2001",
       "youtube": "Brit Awards 2001 Robbie Williams Coldplay U2",
       "source": "https://en.wikipedia.org/wiki/Brit_Awards_2001",
@@ -36121,7 +36129,8 @@ window.ALL_DATA['2001-02'] = {
       "confidence": "high",
       "importance": 3,
       "also": [
-        "Hear'Say"
+        "Hear'Say",
+        "Rock DJ"
       ]
     },
     {
@@ -36287,7 +36296,7 @@ window.ALL_DATA['2001-03'] = {
       "id": "2001-03-04-bbc-bomb",
       "date": "2001-03-04",
       "topic": "politics",
-      "text": "4 March saw a **car bomb** go off outside BBC Television Centre in west London at 27 minutes past midnight. The **Real IRA** had bought a red taxi that morning, filled it with up to 20 pounds of explosive, and left it a few yards from the front door. A warning gave the police an hour to clear the building, and a **robot** was trying to make the bomb safe when it went off. One person was hurt and a great many windows were broken. A BBC cameraman was already in position, so the news had pictures of an attack on the news.",
+      "text": "4 March saw a **car bomb** go off outside BBC Television Centre in west London at 27 minutes past midnight. The **Real IRA** had bought a red taxi that morning, filled it with up to 20 pounds of explosive, and left it a few yards from the front door. A warning gave the police an hour to clear the building, and a **robot** was trying to make the bomb safe when it went off. One person was hurt and a great many windows were broken. A BBC cameraman caught the moment, so the news had pictures of an attack on the news.",
       "wiki": "2001 BBC bombing",
       "youtube": "BBC Television Centre bomb March 2001",
       "source": "https://en.wikipedia.org/wiki/2001_BBC_bombing",
@@ -36314,7 +36323,7 @@ window.ALL_DATA['2001-03'] = {
       "id": "2001-03-16-celebrity-big-brother",
       "date": "2001-03-16",
       "topic": "film",
-      "text": "16 March saw the comedian **Jack Dee** win the first **Celebrity Big Brother**, after eight days of looking as if he would rather be elsewhere. It was held for **Comic Relief**, and it went out on both the BBC and Channel 4. The others were Claire Sweeney, Keith Duffy of Boyzone, Anthea Turner, Vanessa Feltz and **Chris Eubank**, who was out of the door first. At one point Westlife's charity single was played into the house as a treat. It was meant to be a single event for a good cause. It turned out to be a format that could manage perfectly well without one.",
+      "text": "16 March saw the comedian **Jack Dee** win the first **Celebrity Big Brother**, after eight days in the house. It was held for **Comic Relief**, and it went out on both the BBC and Channel 4. The others were Claire Sweeney, Keith Duffy of Boyzone, Anthea Turner, Vanessa Feltz and **Chris Eubank**, who was out of the door first. At one point Westlife's charity single was played into the house as a treat. It was meant to be a single event for a good cause. It turned out to be a format that could manage perfectly well without one.",
       "wiki": "Celebrity Big Brother (British TV series) series 1",
       "youtube": "Celebrity Big Brother 2001 Jack Dee wins",
       "source": "https://en.wikipedia.org/wiki/Celebrity_Big_Brother_(British_TV_series)_series_1",
@@ -36338,7 +36347,7 @@ window.ALL_DATA['2001-03'] = {
       "id": "2001-03-18-hearsay-number-one",
       "date": "2001-03-18",
       "topic": "music",
-      "text": "18 March saw **Hear'Say** go straight to number one with ***Pure and Simple***, six weeks after the public learned who they were. The makers of *Popstars* had filmed the whole thing, and the series ended on the night of the chart. It sold nearly **550,000** copies in a week. The album then did the same, which no British group had managed before with its first single and first album at once. A tour was announced and then a much longer one, for which many tickets went unsold. They broke up in October 2002, blaming abuse from the public, who had voted for none of them.",
+      "text": "18 March saw **Hear'Say** go straight to number one with ***Pure and Simple***, six weeks after the public learned who they were. The makers of *Popstars* had filmed the whole thing, and the series ended on the night of the chart. It sold nearly **550,000** copies in a week. The album then went to number one as well, and they were the first act to top both British charts at the same time with their first single and first album. A tour was announced and then a much longer one, for which many tickets went unsold. They broke up in October 2002, blaming abuse from the public, who had voted for none of them.",
       "wiki": "Hear'Say",
       "youtube": "Hear'Say Pure and Simple number one 2001",
       "source": "https://en.wikipedia.org/wiki/Hear'Say",
@@ -36385,7 +36394,7 @@ window.ALL_DATA['2001-03'] = {
       "id": "2001-03-24-mac-os-x",
       "date": "2001-03-24",
       "topic": "tech",
-      "text": "24 March saw Apple release **Mac OS X**, the biggest change to its computers since the first Macintosh. It was called Cheetah inside the company, although being slow was one of the complaints. The new look was named **Aqua**, with shiny buttons and a row of icons along the bottom. Underneath was **Unix**, by way of Steve Jobs's old firm NeXT, and one program could now fall over without taking all the others with it. It would not play DVDs or burn CDs. The old system was included for anyone who needed to get some work done.",
+      "text": "24 March saw Apple release **Mac OS X**, the successor to Mac OS 9 and to the classic system as a whole. Its code name was **Cheetah**, although being slow was one of the complaints. The new look was named **Aqua**, with shiny buttons and a row of icons along the bottom. Underneath was **Unix**, by way of Steve Jobs's old firm NeXT, and one program could now fall over without taking all the others with it. It would not play DVDs or burn CDs. The old system was included for anyone who needed to get some work done.",
       "wiki": "Mac OS X 10.0",
       "youtube": "Mac OS X 10.0 Cheetah Aqua 2001",
       "source": "https://en.wikipedia.org/wiki/Mac_OS_X_10.0",
@@ -36397,7 +36406,7 @@ window.ALL_DATA['2001-03'] = {
       "id": "2001-03-25-oscars-2001",
       "date": "2001-03-25",
       "topic": "film",
-      "text": "25 March saw ***Gladiator*** win five **Oscars** out of 12 nominations, including best picture, and best actor for **Russell Crowe**. Julia Roberts was best actress for *Erin Brockovich*, and was in no hurry to leave the stage. **Steven Soderbergh** had been nominated twice as best director, for that and for *Traffic*, and managed to win, with *Traffic*, rather than be beaten by himself. *Crouching Tiger, Hidden Dragon* took four. Steve Martin presented it for the first time. It was among the shorter ceremonies of recent years, although one critic said that it did not feel like it.",
+      "text": "25 March saw ***Gladiator*** win five **Oscars** out of 12 nominations, including best picture, and best actor for **Russell Crowe**. Julia Roberts was best actress for *Erin Brockovich*. **Steven Soderbergh** had been nominated twice as best director, for that and for *Traffic*, and managed to win, with *Traffic*, rather than be beaten by himself. *Crouching Tiger, Hidden Dragon* took four. Steve Martin presented it for the first time. It was among the shorter ceremonies of recent years, although one critic said that it did not feel like it.",
       "wiki": "73rd Academy Awards",
       "youtube": "Oscars 2001 Julia Roberts acceptance speech Gladiator",
       "source": "https://en.wikipedia.org/wiki/73rd_Academy_Awards",
@@ -36409,7 +36418,7 @@ window.ALL_DATA['2001-03'] = {
       "id": "2001-03-26-gorillaz-album",
       "date": "2001-03-26",
       "topic": "music",
-      "text": "26 March saw the first album by **Gorillaz**, a group who did not exist. They were four cartoons drawn by **Jamie Hewlett**, who had shared a flat with **Damon Albarn** of Blur. One evening the two of them had been watching MTV and thought that they might as well make up a band, since others seemed to have done so. When they toured, Albarn and the musicians played behind a screen and the drawings had the front of the stage. The single, *Clint Eastwood*, reached number four. The album sold about seven million, and Guinness named them the most successful **virtual band**.",
+      "text": "26 March saw the first album by **Gorillaz**, a group who did not exist. They were four cartoons drawn by **Jamie Hewlett**, who had shared a flat with **Damon Albarn** of Blur. The two of them had been watching MTV, found nothing of substance in it, and thought of a made-up band as a comment on it. When they toured, Albarn and the musicians played behind a screen and the drawings had the front of the stage. The single, *Clint Eastwood*, reached number four. The album sold about seven million, and Guinness named them the most successful **virtual band**.",
       "wiki": "Gorillaz (album)",
       "youtube": "Gorillaz Clint Eastwood 2001 video",
       "source": "https://en.wikipedia.org/wiki/Gorillaz_(album)",
@@ -36536,7 +36545,10 @@ window.ALL_DATA['2001-03'] = {
     "impact": "It was the only game from **Bungie's** western studio. Microsoft had bought Bungie in 2000 to have *Halo* for its new console, and *Oni* was left behind with Take-Two. No sequel came, and Konoko's doubts about her employers were never fully resolved.",
     "wiki": "Oni (video game)",
     "youtube": "Oni PS2 2001 gameplay",
-    "source": "https://en.wikipedia.org/wiki/Oni_(video_game)"
+    "source": "https://en.wikipedia.org/wiki/Oni_(video_game)",
+    "also": [
+      "Bungie"
+    ]
   }
 };
 window.ALL_DATA['2001-04'] = {
@@ -36547,7 +36559,7 @@ window.ALL_DATA['2001-04'] = {
       "id": "2001-04-01-wrestlemania-x-seven",
       "date": "2001-04-01",
       "topic": "wrestling",
-      "text": "1 April saw **WrestleMania** fill the Astrodome in Houston, with a record 67,925 people. **Steve Austin** met The Rock for the title in front of a Texas crowd, who were delighted until **Vince McMahon** walked out. The two had been enemies for years. Now McMahon passed him a steel chair, and Austin hit The Rock with it 16 times before pinning him, and then shook the hand of his employer. The crowd were not sure what to do. Earlier there had been ladders, tables and more chairs, and an appearance by the chairman's wife in a wheelchair.",
+      "text": "1 April saw **WrestleMania** fill the Astrodome in Houston, with a record 67,925 people. **Steve Austin** met The Rock for the title in front of a Texas crowd, and then **Vince McMahon** walked out. The two had been enemies for years. Now McMahon passed him a steel chair, and Austin hit The Rock with it 16 times before pinning him, and then shook the hand of his employer. Earlier there had been ladders, tables and more chairs, and an appearance by the chairman's wife in a wheelchair.",
       "wiki": "WrestleMania X-Seven",
       "youtube": "WrestleMania 17 Austin vs The Rock McMahon handshake",
       "source": "https://en.wikipedia.org/wiki/WrestleMania_X-Seven",
@@ -36559,7 +36571,7 @@ window.ALL_DATA['2001-04'] = {
       "id": "2001-04-01-milosevic-arrested",
       "date": "2001-04-01",
       "topic": "politics",
-      "text": "1 April saw **Slobodan Milošević** arrested at his villa in Belgrade, after a **36-hour** stand-off between the police and his bodyguards. He had led Serbia and then Yugoslavia through a decade of war, and had been thrown out by his own people the previous October. The Americans made it plain that there would be no more loans unless he was handed over. On 28 June he was put in a helicopter and flown to **The Hague**. The trial began the following February, and he conducted his own defence. It was still going on when he was found dead in his cell in 2006.",
+      "text": "1 April saw **Slobodan Milošević** arrested at his villa in Belgrade, after a **36-hour** stand-off between the police and his bodyguards. He had led Serbia and then Yugoslavia through a decade of war, and had been thrown out by his own people the previous October. On 28 June he was put in a helicopter and flown to **The Hague**. The trial began the following February, and he conducted his own defence. It was still going on when he was found dead in his cell in 2006.",
       "wiki": "Slobodan Milošević",
       "youtube": "Slobodan Milosevic arrested April 2001 Belgrade",
       "source": "https://en.wikipedia.org/wiki/Slobodan_Milošević",
@@ -36610,13 +36622,17 @@ window.ALL_DATA['2001-04'] = {
       "id": "2001-04-11-harry-secombe",
       "date": "2001-04-11",
       "topic": "deaths",
-      "text": "11 April saw the death of Sir **Harry Secombe**, aged 79. He came from Swansea and met **Spike Milligan** in North Africa during the war. From 1951 the two of them, with Peter Sellers and Michael Bentine, made ***The Goon Show***, in which he was Neddie Seagoon, a cheerful idiot with a very high voice. The lower one was a serious tenor, which sold a great many records and got him cast as Mr Bumble in *Oliver!* In later life he presented *Highway* on Sunday evenings. When the doctors told him to lose weight, he lost five stone in two years.",
+      "text": "11 April saw the death of Sir **Harry Secombe**, aged 79. He came from Swansea and met **Spike Milligan** in North Africa during the war. From 1951 the two of them, with Peter Sellers and Michael Bentine, made ***The Goon Show***, in which he played many parts, and Neddie Seagoon above all. He was also a trained tenor, who sold a great many records and was Mr Bumble in the film of *Oliver!* In later life he presented *Highway* on Sunday evenings. When the doctors told him to lose weight, he lost five stone in two years.",
       "wiki": "Harry Secombe",
       "youtube": "Harry Secombe Goon Show Neddie Seagoon",
       "source": "https://en.wikipedia.org/wiki/Harry_Secombe",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Highway (TV series)",
+        "The Goon Show"
+      ]
     },
     {
       "id": "2001-04-13-bridget-jones",
@@ -36630,7 +36646,9 @@ window.ALL_DATA['2001-04'] = {
       "confidence": "high",
       "importance": 4,
       "also": [
-        "List of 2001 box office number-one films in the United Kingdom"
+        "List of 2001 box office number-one films in the United Kingdom",
+        "Colin Firth",
+        "Renée Zellweger"
       ]
     },
     {
@@ -36643,7 +36661,10 @@ window.ALL_DATA['2001-04'] = {
       "source": "https://en.wikipedia.org/wiki/Joey_Ramone",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 3,
+      "also": [
+        "Ramones"
+      ]
     },
     {
       "id": "2001-04-22-rahman-beats-lewis",
@@ -36793,7 +36814,7 @@ window.ALL_DATA['2001-04'] = {
     "genre": "God game",
     "headline": "Thou Shalt Not Throw the Villagers",
     "gameplay": "You are a **god**, seen only as a large hand. With it you pick up trees and people, tap on roofs to wake the occupants, and cast **miracles** by drawing shapes in the air. Your villagers need food and houses, and you may win their faith by kindness or terror. You also have a **creature**, which grows as big as a hill and learns from whatever you stroke or slap it for. Teach it to stock the village store, or it will find its own amusements. It came out here on **6 April**.",
-    "reception": "It was the best-selling PC game in the country within a week, and third in the chart for all machines. It won a **BAFTA** and praise for the cleverness of the creatures. In 2003, however, GameSpy put it top of a list of the most **overrated** games ever made.",
+    "reception": "It was third in the British chart for all machines, which is a good deal for a game that needed a PC. It won a **BAFTA** and praise for the cleverness of the creatures. In 2003, however, GameSpy put it top of a list of the most **overrated** games ever made.",
     "impact": "It was the first game from **Peter Molyneux's** new studio, Lionhead. It had sold more than two million copies by 2006, and Guinness gave it a record for the intelligence of its animals. There was an expansion and then a sequel, and no shortage of gods to go round.",
     "wiki": "Black & White (video game)",
     "youtube": "Black and White 2001 PC gameplay creature",
@@ -36808,7 +36829,7 @@ window.ALL_DATA['2001-05'] = {
       "id": "2001-05-05-insurrextion-2001",
       "date": "2001-05-05",
       "topic": "wrestling",
-      "text": "5 May saw the WWF come to **Earls Court** for **Insurrextion**, a show broadcast only in Britain. There were 16,284 people there. **The Undertaker** took on Steve Austin and Triple H at the same time, for Austin's title, on the condition that he had to pin Austin to win it. He pinned Triple H, so he won the match and went home with nothing. Chris Jericho beat **William Regal**, an Englishman, for something called the Queen's Cup, of which the Queen had very likely not been informed. It was the seventh such event, and nothing important was ever allowed to happen at them.",
+      "text": "5 May saw the WWF come to **Earls Court** for **Insurrextion**, a show broadcast only in Britain. There were 16,284 people there. **The Undertaker** took on Steve Austin and Triple H at the same time, for Austin's title, on the condition that he had to pin Austin to win it. He pinned Triple H, so he won the match and went home with nothing. Chris Jericho beat **William Regal**, an Englishman, for something called the Queen's Cup, of which the Queen had very likely not been informed. It was the seventh such event.",
       "wiki": "Insurrextion (2001)",
       "youtube": "WWF Insurrextion 2001 Earls Court",
       "source": "https://en.wikipedia.org/wiki/Insurrextion_(2001)",
@@ -36914,7 +36935,7 @@ window.ALL_DATA['2001-05'] = {
       "id": "2001-05-25-weihenmayer-everest",
       "date": "2001-05-25",
       "topic": "sport",
-      "text": "25 May saw **Erik Weihenmayer** become the first **blind** person to stand on top of **Everest**. He was 32, an American, and had been told as a small child that a disease of the eyes would take his sight by the time he was 13. He had climbed Denali in 1995 and never really stopped. *Time* magazine put him on its cover. He went on to finish the highest mountain on each of the seven continents in September 2002, something only 150 people had done at the time. Three years after Everest he took a party of blind Tibetan teenagers up to 21,500 feet on the other side.",
+      "text": "25 May saw **Erik Weihenmayer** become the first **blind** person to stand on top of **Everest**. He was 32, an American, and had been told as a small child that a disease of the eyes would take his sight by the time he was 13. He had climbed Denali in 1995, and the Nose of El Capitan the year after. *Time* magazine put him on its cover. He went on to finish the highest mountain on each of the seven continents in September 2002, something only 150 people had done at the time. Three years after Everest he took a party of blind Tibetan teenagers up to 21,500 feet on the other side.",
       "wiki": "Erik Weihenmayer",
       "youtube": "Erik Weihenmayer blind Everest 2001",
       "source": "https://en.wikipedia.org/wiki/Erik_Weihenmayer",
@@ -36926,7 +36947,7 @@ window.ALL_DATA['2001-05'] = {
       "id": "2001-05-26-oldham-riots",
       "date": "2001-05-26",
       "topic": "politics",
-      "text": "26 May saw serious **rioting** in **Oldham**, between white and Asian residents and then between Asian youths and the police. It was the worst disorder in the country since the poll tax. Up to 500 people threw bricks, bottles and **petrol bombs**, and a pub called the Live and Let Live was attacked with customers inside it. At least 20 people were hurt, 15 of them police officers, and 37 were arrested. Two days later the offices of the local newspaper were attacked too. Nobody was killed. Later in the summer there was similar trouble in Burnley and Bradford.",
+      "text": "26 May saw serious **rioting** in **Oldham**, between white and Asian residents and then between Asian youths and the police. It was the worst disorder in the country since the poll tax. Up to 500 people threw bricks, bottles and **petrol bombs**, and a pub called the Live and Let Live was attacked with customers inside it. At least 20 people were hurt, 15 of them police officers, and 37 were arrested. Two days later the offices of the local newspaper were attacked too. There were no deaths. Later in the summer there was similar trouble in Burnley and Bradford.",
       "wiki": "2001 Oldham riots",
       "youtube": "Oldham riots May 2001",
       "source": "https://en.wikipedia.org/wiki/2001_Oldham_riots",
@@ -37050,10 +37071,13 @@ window.ALL_DATA['2001-05'] = {
     "headline": "Bring a Torch",
     "gameplay": "You go to **Shadow Island**, off the coast of Massachusetts, to find out who killed your best friend. You may be Edward Carnby, who has a double-barrelled revolver, or **Aline Cedrac**, a professor, who gets more of the puzzles. Either way you have a **torch**, and it is the cleverest thing in the game. It lights up whatever you point it at, throws proper shadows, and drives off creatures that prefer the dark. The PlayStation and Game Boy Color versions came out here on **18 May**.",
     "reception": "Reviews were generally favourable on the PlayStation and Dreamcast, and only middling on the PC. *GamesMaster* gave the little **Game Boy Color** version 90 per cent, which was brave of it and braver of the people who had made the thing fit.",
-    "impact": "It was fifth in the British chart in June, and had sold almost **1.4 million** copies by 2005. It revived a series that had been one of the first of its kind, in 1992. There was also a film, by Uwe Boll, which did not get its money back.",
+    "impact": "It was fifth in the British chart in June, and had sold almost **1.4 million** copies by 2005. It belonged to a series that is often credited with starting this kind of game. There was also a film, by Uwe Boll, which did not get its money back.",
     "wiki": "Alone in the Dark: The New Nightmare",
     "youtube": "Alone in the Dark The New Nightmare PlayStation gameplay",
-    "source": "https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare"
+    "source": "https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare",
+    "also": [
+      "Alone in the Dark"
+    ]
   }
 };
 window.ALL_DATA['2001-06'] = {
@@ -37064,7 +37088,7 @@ window.ALL_DATA['2001-06'] = {
       "id": "2001-06-01-nepal-royal-massacre",
       "date": "2001-06-01",
       "topic": "politics",
-      "text": "1 June saw nine members of the royal family of **Nepal** shot dead at the palace in Kathmandu, among them King **Birendra** and Queen Aishwarya. An inquiry found that it had been done by their son, Crown Prince **Dipendra**, at a family dinner, and that he had then shot himself. He was thought to have quarrelled with them about the woman he wanted to marry. He did not die at once, and for three days he was king, in a coma. His uncle **Gyanendra** followed him. None of Gyanendra's own family had been killed, and many people in Nepal never believed the official account.",
+      "text": "1 June saw nine members of the royal family of **Nepal** shot dead at the palace in Kathmandu, among them King **Birendra** and Queen Aishwarya. An inquiry found that it had been done by their son, Crown Prince **Dipendra**, at a family dinner, and that he had then shot himself. He was thought to have quarrelled with them about the woman he wanted to marry. He did not die at once, and for three days he was king, in a coma. His uncle **Gyanendra** followed him. None of Gyanendra's own family had been killed, and there have been other theories about it ever since.",
       "wiki": "Nepalese royal massacre",
       "youtube": "Nepal royal massacre 2001 Crown Prince Dipendra",
       "source": "https://en.wikipedia.org/wiki/Nepalese_royal_massacre",
@@ -37091,7 +37115,7 @@ window.ALL_DATA['2001-06'] = {
       "id": "2001-06-03-dj-pied-piper",
       "date": "2001-06-03",
       "topic": "music",
-      "text": "3 June saw **DJ Pied Piper and the Masters of Ceremonies** at number one with ***Do You Really Like It?***, a question that the record went on to answer itself, several times. It came out of the clubs that played **UK garage**, and could soon be heard a good way outside them. More than 600,000 copies have been sold in Britain. The *Guardian* spoke of its terrifying success in June, and by December had settled on calling it irritating. The record had nothing more to say than the title suggests, and the group did not trouble the charts in the same way again.",
+      "text": "3 June saw **DJ Pied Piper and the Masters of Ceremonies** at number one with ***Do You Really Like It?***, a question that the record went on to answer itself, several times. It came out of the clubs that played **UK garage**, and could soon be heard a good way outside them. More than 600,000 copies have been sold in Britain. The *Guardian* spoke of its terrifying success in June, and by December had settled on calling it irritating. It is not clear that the record had changed in the meantime.",
       "wiki": "Do You Really Like It?",
       "youtube": "DJ Pied Piper Do You Really Like It 2001",
       "source": "https://en.wikipedia.org/wiki/Do_You_Really_Like_It?",
@@ -37139,7 +37163,7 @@ window.ALL_DATA['2001-06'] = {
       "id": "2001-06-22-bulger-killers-release",
       "date": "2001-06-22",
       "topic": "politics",
-      "text": "22 June saw the announcement that **Robert Thompson** and **Jon Venables** were to be released. They had murdered two-year-old **James Bulger** in 1993, when they were ten. The Parole Board had taken six months to decide that they were no longer a danger to the public, and they were now 18. They would be on licence for the rest of their lives, with new identities. A court forbade anyone to publish what they looked like or where they were, because the judge believed they would be killed. Venables was later sent back to prison.",
+      "text": "22 June saw the announcement that **Robert Thompson** and **Jon Venables** were to be released. They had murdered two-year-old **James Bulger** in 1993, when they were ten. The Parole Board had taken six months to decide that they were no longer a danger to the public, and they were now 18. They would be on licence for the rest of their lives, with new identities. A court forbade anyone to publish what they looked like or where they were, because the judge saw a real and strong possibility that their lives would be at risk. Venables was later sent back to prison.",
       "wiki": "Murder of James Bulger",
       "youtube": "James Bulger Venables Thompson parole June 2001",
       "source": "https://en.wikipedia.org/wiki/Murder_of_James_Bulger",
@@ -37181,7 +37205,12 @@ window.ALL_DATA['2001-06'] = {
       "source": "https://en.wikipedia.org/wiki/Jack_Lemmon",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 3,
+      "also": [
+        "The Apartment",
+        "Some Like It Hot",
+        "Walter Matthau"
+      ]
     },
     {
       "id": "2001-06-29-shrek",
@@ -37334,7 +37363,7 @@ window.ALL_DATA['2001-07'] = {
       "id": "2001-07-02-artificial-heart",
       "date": "2001-07-02",
       "topic": "science",
-      "text": "2 July saw **Robert Tools** become the first person to have a complete **artificial heart** put inside him, with no wires coming out. Earlier ones had kept the patient tied to a machine. This one, called the AbioCor, ran on a battery that was charged through the skin, so that he could sit up, go out and meet people. One of those he met was **Muhammad Ali**, and he was given the nickname of Number One Champ. He was 58, and too ill for a transplant. He lived for **151 days**, and died after a stroke on 30 November.",
+      "text": "2 July saw **Robert Tools** become the first person to have a complete **artificial heart** put inside him, with no wires coming out. It was called the **AbioCor**, and ran on a battery that was charged through the skin, which lowered the risk of infection. He was able to go fishing, eat out and meet people. One of those he met was **Muhammad Ali**, and he was given the nickname of Number One Champ. He was 58. The trial was only for people likely to die within two weeks without a transplant. He lived for **151 days**, and died after a stroke on 30 November.",
       "wiki": "Robert Tools",
       "youtube": "Robert Tools AbioCor artificial heart 2001",
       "source": "https://en.wikipedia.org/wiki/Robert_Tools",
@@ -37361,7 +37390,7 @@ window.ALL_DATA['2001-07'] = {
       "id": "2001-07-06-tomb-raider-film",
       "date": "2001-07-06",
       "topic": "film",
-      "text": "6 July saw ***Lara Croft: Tomb Raider*** open in Britain and take £3.8 million in three days, which pushed *Shrek* off the top. **Angelina Jolie** played the heroine of the video game, in a very acceptable English accent. In return an Englishman, **Daniel Craig**, was given an American one. Her father was played by her father, Jon Voight. The critics did not think much of it. Films of video games had seldom done well before, however, and this one did. There was a second in 2003, without Craig, who found other work.",
+      "text": "6 July saw ***Lara Croft: Tomb Raider*** open in Britain and take £3.8 million in three days, which pushed *Shrek* off the top. **Angelina Jolie** played the heroine of the video game, in a very acceptable English accent. In return an Englishman, **Daniel Craig**, was given an American one. Her father was played by her father, Jon Voight. The critics did not think much of it. It took $274.7 million around the world all the same, and held the record for a film of a video game until 2010. There was a second in 2003, without Craig, who found other work.",
       "wiki": "Lara Croft: Tomb Raider",
       "youtube": "Lara Croft Tomb Raider 2001 trailer Angelina Jolie",
       "source": "https://en.wikipedia.org/wiki/Lara_Croft:_Tomb_Raider",
@@ -37369,7 +37398,8 @@ window.ALL_DATA['2001-07'] = {
       "confidence": "high",
       "importance": 4,
       "also": [
-        "List of 2001 box office number-one films in the United Kingdom"
+        "List of 2001 box office number-one films in the United Kingdom",
+        "Lara Croft: Tomb Raider – The Cradle of Life"
       ]
     },
     {
@@ -37403,7 +37433,7 @@ window.ALL_DATA['2001-07'] = {
       "id": "2001-07-09-the-office",
       "date": "2001-07-09",
       "topic": "film",
-      "text": "9 July saw ***The Office*** begin on BBC Two, in the middle of summer, without much fuss. It was got up as a documentary about the Slough branch of a paper company called **Wernham Hogg**, whose manager, **David Brent**, believed himself to be a friend first and an entertainer second. **Ricky Gervais** played him, and wrote it with **Stephen Merchant**, whom he had met when he hired him as an assistant at a radio station. It began as a short film that Merchant made for a BBC training course. Later it won a Golden Globe, and was remade in a number of other countries.",
+      "text": "9 July saw ***The Office*** begin on BBC Two, in the middle of summer. It was got up as a documentary about the Slough branch of a paper company called **Wernham Hogg**, whose manager, **David Brent**, believed himself to be a friend first and an entertainer second. **Ricky Gervais** played him, and wrote it with **Stephen Merchant**, whom he had met when he hired him as an assistant at a radio station. It began as a short film that Merchant made for a BBC training course. Later it won a Golden Globe, and was remade in a number of other countries.",
       "wiki": "The Office (British TV series)",
       "youtube": "The Office series 1 Ricky Gervais dance",
       "source": "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
@@ -37435,7 +37465,8 @@ window.ALL_DATA['2001-07'] = {
       "confidence": "high",
       "importance": 4,
       "also": [
-        "2008 Summer Olympics"
+        "2008 Summer Olympics",
+        "Paris bid for the 2012 Summer Olympics"
       ]
     },
     {
@@ -37478,7 +37509,7 @@ window.ALL_DATA['2001-07'] = {
       "id": "2001-07-26-brass-eye",
       "date": "2001-07-26",
       "topic": "film",
-      "text": "26 July saw Channel 4 show a special edition of ***Brass Eye***, in which **Chris Morris** made fun of the way television and the newspapers dealt with child abuse. He had persuaded several celebrities to read out nonsense to the camera. One disc jockey explained that offenders had more genes in common with **crabs** than with you or me, and that there was no real evidence for it but it was scientific fact. About **3,000** people complained, said to be a record. The culture secretary, Tessa Jowell, had watched it. A good many of those who were appalled, it emerged, had not.",
+      "text": "26 July saw Channel 4 show a special edition of ***Brass Eye***, in which **Chris Morris** made fun of the way television and the newspapers dealt with child abuse. He had persuaded several celebrities to read out nonsense to the camera. One disc jockey explained that offenders had more genes in common with **crabs** than with you or me, and that there was no real evidence for it but it was scientific fact. About **3,000** people complained, said to be a record. The culture secretary, Tessa Jowell, had watched it. Two of the politicians who condemned it admitted that they had not.",
       "wiki": "Brass Eye",
       "youtube": "Brass Eye special 2001 Chris Morris",
       "source": "https://en.wikipedia.org/wiki/Brass_Eye",
@@ -37486,7 +37517,8 @@ window.ALL_DATA['2001-07'] = {
       "confidence": "high",
       "importance": 4,
       "also": [
-        "2001 in British television"
+        "2001 in British television",
+        "Paedogeddon"
       ]
     }
   ],
@@ -37698,7 +37730,7 @@ window.ALL_DATA['2001-08'] = {
       "id": "2001-08-20-butcher-173",
       "date": "2001-08-20",
       "topic": "sport",
-      "text": "20 August saw **Mark Butcher** make **173 not out** at Headingley and beat Australia. At the start of the summer he had been in Surrey's second team. Australia had already won the Ashes, and Adam Gilchrist, their captain for the match, felt able to declare and leave England 315 to get on the last day. Butcher got more than half of them himself, against Warne, McGrath and Gillespie, and England won by six **wickets**. Gilchrist called it one of the great Ashes innings, and he had provided the opportunity. It was the only Test that England won. They lost the series 4–1.",
+      "text": "20 August saw **Mark Butcher** make **173 not out** at Headingley and beat Australia. At the start of the summer he had been in Surrey's second team. Australia had already won the Ashes, and Adam Gilchrist, their captain for the match, felt able to declare and leave England 315 to get on the last day. Butcher got more than half of them himself, and England won by six **wickets**. Gilchrist called it one of the great Ashes innings, and he had provided the opportunity. It was the only Test that England won. They lost the series 4–1.",
       "wiki": "Mark Butcher",
       "youtube": "Mark Butcher 173 Headingley 2001 Ashes",
       "source": "https://en.wikipedia.org/wiki/Mark_Butcher",
@@ -37869,7 +37901,7 @@ window.ALL_DATA['2001-08'] = {
     "genre": "Third-person shooter",
     "headline": "A Bad Winter for the NYPD",
     "gameplay": "You are **Max Payne**, a New York policeman whose family has been murdered, and who takes it up with those concerned. It is snowing, and he describes everything as if he were being paid by the metaphor. The great trick is **bullet time**, which slows everyone down while you leap sideways through a doorway with a pistol in each hand. An hourglass shows how much of it you have left, and shooting people brings more. It came out on the PC on **25 July**.",
-    "reception": "It was second in the British chart for all machines in mid-August, which is unusual for a PC game, and won the **BAFTA** for the best of the year on the PC. Its makers were soon pointing out that they had been working on slow motion before ***The Matrix***.",
+    "reception": "It was second in the British chart for all machines in mid-August, and won the **BAFTA** for the best of the year on the PC. Comparisons with ***The Matrix*** were inevitable, and the makers had put in several nods to the film to be helpful.",
     "impact": "It sold four million copies in all, and made the name of a small company in **Finland**. The designers had gone to New York to take photographs of it, with two former policemen to look after them. There were two sequels, and a film that is best left alone.",
     "wiki": "Max Payne (video game)",
     "youtube": "Max Payne 2001 PC gameplay",
@@ -37884,7 +37916,7 @@ window.ALL_DATA['2001-09'] = {
       "id": "2001-09-01-germany-1-england-5",
       "date": "2001-09-01",
       "topic": "sport",
-      "text": "1 September saw **England** beat Germany **5–1** in Munich. Germany had lost only one World Cup qualifying match in their history, and scored first, after six minutes. Then **Michael Owen** got one, Steven Gerrard hit another from a long way out just before half-time, and Owen scored twice more. Emile Heskey added the fifth. It was the first hat-trick against Germany by an Englishman since Geoff Hurst's. England still had to qualify, which took rather longer. The Germans, for the record, reached the **final** the next summer.",
+      "text": "1 September saw **England** beat Germany **5–1** in Munich. Germany had lost only one of their previous 60 World Cup qualifying matches, and scored first, after six minutes. Then **Michael Owen** got one, Steven Gerrard hit another from a long way out just before half-time, and Owen scored twice more. Emile Heskey added the fifth. It was the first hat-trick against Germany by an Englishman since Geoff Hurst's. England still had to qualify, which took rather longer. The Germans, for the record, reached the **final** the next summer.",
       "wiki": "2001 Germany v England football match",
       "youtube": "Germany 1-5 England 2001 Munich Owen hat-trick",
       "source": "https://en.wikipedia.org/wiki/2001_Germany_v_England_football_match",
@@ -37908,7 +37940,7 @@ window.ALL_DATA['2001-09'] = {
       "id": "2001-09-03-holy-cross-dispute",
       "date": "2001-09-03",
       "topic": "politics",
-      "text": "3 September saw small girls walk to **Holy Cross** primary school in north Belfast between lines of riot police, while grown men and women screamed at them. The school was Catholic and the road ran through a Protestant district, where the residents said that they were being driven out. Two days later a **blast bomb** was thrown towards the children and their parents. It went on every school day until late **November**. Pictures of it went round the world, and did nobody's cause any good. The troubles were supposed to have been settled by then.",
+      "text": "3 September saw small girls walk to **Holy Cross** primary school in north Belfast between lines of riot police, while grown men and women screamed at them. The school was Catholic and the road ran through a Protestant district, where the residents said that they were being driven out. Two days later a **blast bomb** was thrown towards the children and their parents. It went on every school day until late **November**. The Good Friday Agreement, under which the two sides were to share power, had been signed three years before.",
       "wiki": "Holy Cross dispute",
       "youtube": "Holy Cross school dispute Ardoyne 2001",
       "source": "https://en.wikipedia.org/wiki/Holy_Cross_dispute",
@@ -37920,7 +37952,7 @@ window.ALL_DATA['2001-09'] = {
       "id": "2001-09-07-moulin-rouge",
       "date": "2001-09-07",
       "topic": "film",
-      "text": "7 September saw ***Moulin Rouge!*** open in Britain, and go to the top with £2.4 million. **Baz Luhrmann** set it in Paris in 1900 and filled it with songs from the wrong end of the century, so that a poor poet courts a courtesan with Elton John. **Nicole Kidman** and Ewan McGregor did their own singing. Nothing stays on the screen for longer than it takes to notice it. Some people came out with a headache and some went straight back in. It was number one again in October, a month later. **Jim Broadbent** did *Like a Virgin*, and it has not been the same since.",
+      "text": "7 September saw ***Moulin Rouge!*** open in Britain, and go to the top with £2.4 million. **Baz Luhrmann** set it in Paris in 1900 and filled it with songs from the wrong end of the century, so that a poor poet courts a courtesan with Elton John. The courtesan was **Nicole Kidman** and the poet was Ewan McGregor. It was number one again in October, a month later. **Jim Broadbent** did *Like a Virgin*, and it has not been the same since.",
       "wiki": "Moulin Rouge!",
       "youtube": "Moulin Rouge 2001 trailer Nicole Kidman Ewan McGregor",
       "source": "https://en.wikipedia.org/wiki/Moulin_Rouge!",
@@ -37947,7 +37979,7 @@ window.ALL_DATA['2001-09'] = {
       "id": "2001-09-11-september-11",
       "date": "2001-09-11",
       "topic": "politics",
-      "text": "11 September saw 19 men from **al-Qaeda** take over four airliners in America. Two were flown into the towers of the **World Trade Center** in New York, at 8.46 and 9.03 in the morning, and a third into the Pentagon. On the fourth, the passengers fought back, and it crashed in a field in Pennsylvania. Both towers fell within two hours. Nearly **3,000** people were killed, among them 343 firefighters who had gone up as others were coming down. Much of the world watched it happen. Tony Blair said that Britain stood shoulder to shoulder with the United States. Two wars followed from it.",
+      "text": "11 September saw 19 men from **al-Qaeda** take over four airliners in America. Two were flown into the towers of the **World Trade Center** in New York, at 8.46 and 9.03 in the morning, and a third into the Pentagon. On the fourth, the passengers fought back, and it crashed in a field in Pennsylvania. Both towers fell within two hours. Nearly **3,000** people were killed, among them 343 firefighters who had gone up as others were coming down. Tony Blair said that Britain stood shoulder to shoulder with the United States. Two wars followed from it.",
       "wiki": "September 11 attacks",
       "youtube": "September 11 attacks 2001 news coverage",
       "source": "https://en.wikipedia.org/wiki/September_11_attacks",
@@ -37974,7 +38006,7 @@ window.ALL_DATA['2001-09'] = {
       "id": "2001-09-13-duncan-smith-elected",
       "date": "2001-09-13",
       "topic": "politics",
-      "text": "13 September saw **Iain Duncan Smith** become leader of the **Conservative Party**. The result had been held back for two days because of the attacks in America, and few people were in a mood to notice it. The members had been given a vote for the first time, and they preferred him to **Kenneth Clarke** by 155,933 to 100,864. Michael Portillo, who had begun as the favourite, had been knocked out by a single vote among the MPs. Clarke was liked by the public and kept saying agreeable things about Europe. The new leader lasted until **2003**.",
+      "text": "13 September saw **Iain Duncan Smith** become leader of the **Conservative Party**. The result had been held back for two days because of the attacks in America, and few people were in a mood to notice it. The members had been given a vote for the first time, and they preferred him to **Kenneth Clarke** by 155,933 to 100,864. Michael Portillo, who had led the first two rounds among the MPs, was knocked out of the third by a single vote. Clarke was a strong supporter of the European Union, and much of his party was not. The new leader lasted until **2003**.",
       "wiki": "2001 Conservative Party leadership election",
       "youtube": "Iain Duncan Smith elected Conservative leader 2001",
       "source": "https://en.wikipedia.org/wiki/2001_Conservative_Party_leadership_election",
@@ -37989,7 +38021,7 @@ window.ALL_DATA['2001-09'] = {
       "id": "2001-09-14-gamecube-japan",
       "date": "2001-09-14",
       "topic": "games",
-      "text": "14 September saw Nintendo bring out the **GameCube** in Japan. It was a cube, near enough, and had a handle on the back. The games came on tiny **discs**, a first for a Nintendo console, and not one that could be mixed up with anybody else's. That also meant that it could not play films, as the PlayStation 2 could. Panasonic made a smart steel version that did. America had it in November, and Europe waited until May 2002. It sold more slowly than Nintendo had hoped, and finished **third** to Sony and Microsoft. There was no Mario ready for it, only his brother.",
+      "text": "14 September saw Nintendo bring out the **GameCube** in Japan. It was a cube, near enough, and had a handle on the back. The games came on tiny **discs**, a first for a Nintendo console, and not one that could be mixed up with anybody else's. That also meant that it could not play films, as the PlayStation 2 could. Panasonic made a smart steel version that did. America had it in November, and Europe waited until May 2002. It sold about **21.7 million**, far fewer than Nintendo had expected, and finished behind Sony and Microsoft. There was no Mario ready for it, only his brother.",
       "wiki": "GameCube",
       "youtube": "Nintendo GameCube Japan launch 2001",
       "source": "https://en.wikipedia.org/wiki/GameCube",
@@ -38007,19 +38039,25 @@ window.ALL_DATA['2001-09'] = {
       "source": "https://en.wikipedia.org/wiki/Gateshead_Millennium_Bridge",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Millennium Bridge, London"
+      ]
     },
     {
       "id": "2001-09-23-unforgiven-2001",
       "date": "2001-09-23",
       "topic": "wrestling",
-      "text": "23 September saw **Kurt Angle** win the WWF title in **Pittsburgh**, his home town. The two weeks before had been sombre ones, and nobody objected to seeing an Olympic champion come out in red, white and blue. **Steve Austin** had lately stolen his gold medals. He tried to finish it with his usual move, but Angle turned it into an **ankle lock**, and Austin gave up, which he almost never did. Angle's family came into the ring. He had the title for 15 days. Earlier The Rock kept the WCW one against Booker T and Shane McMahon together.",
+      "text": "23 September saw **Kurt Angle** win the WWF title in **Pittsburgh**, his home town. He had also won an Olympic gold medal, in 1996. **Steve Austin** had lately stolen his medals. Austin tried to finish it with his usual move, but Angle turned it into an **ankle lock**, and Austin gave up. Angle's family came into the ring. He had the title for 15 days. Earlier The Rock kept the WCW one against Booker T and Shane McMahon together.",
       "wiki": "Unforgiven (2001)",
       "youtube": "Unforgiven 2001 Kurt Angle Steve Austin Pittsburgh",
       "source": "https://en.wikipedia.org/wiki/Unforgiven_(2001)",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 3,
+      "also": [
+        "Kurt Angle"
+      ]
     },
     {
       "id": "2001-09-23-kylie-number-one",
@@ -38169,7 +38207,7 @@ window.ALL_DATA['2001-10'] = {
       "id": "2001-10-05-amelie",
       "date": "2001-10-05",
       "topic": "film",
-      "text": "5 October saw ***Amélie*** open in Britain, and get into the top five in French. **Audrey Tautou** played a waitress in Montmartre who puts other people's lives right in secret, and has a good deal more trouble with her own. **Jean-Pierre Jeunet** had written it for the English actress **Emily Watson**, but her French was not up to it. The man who chose films for the Cannes festival called it uninteresting, having seen it without the music. Some people complained that it left out most of what Paris is really like. The café is there, however, and has not been short of customers.",
+      "text": "5 October saw ***Amélie*** open in Britain, and get into the top five in French. **Audrey Tautou** played a waitress in Montmartre who puts other people's lives right in secret, and has a good deal more trouble with her own. **Jean-Pierre Jeunet** had written it for the English actress **Emily Watson**, but her French was not up to it. The man who chose films for the Cannes festival called it uninteresting, having seen it without the music. A French critic complained that its Paris was unrealistic and had few ethnic minorities in it, and Jeunet did not agree.",
       "wiki": "Amélie",
       "youtube": "Amelie 2001 trailer Audrey Tautou",
       "source": "https://en.wikipedia.org/wiki/Amélie",
@@ -38181,19 +38219,22 @@ window.ALL_DATA['2001-10'] = {
       "id": "2001-10-06-beckham-greece",
       "date": "2001-10-06",
       "topic": "sport",
-      "text": "6 October saw **David Beckham** put England into the **World Cup** with almost the last kick of the match. They had only to match what Germany did the same afternoon, and found themselves losing to **Greece** at Old Trafford. Beckham ran about as if there were three of him. He had taken one free kick after another without luck, until in stoppage time, with the score at 2–1, he bent one over the wall and in. Three years earlier he had been sent off against Argentina and blamed for everything. That was now **forgotten**.",
+      "text": "6 October saw **David Beckham** put England into the **World Cup** with almost the last kick of the match. They had only to match what Germany did the same afternoon, and found themselves losing to **Greece** at Old Trafford. In stoppage time, with the score at 2–1, there was a free kick, and he scored from it. Three years earlier he had been sent off against Argentina and blamed for everything. That was now **forgotten**.",
       "wiki": "David Beckham",
       "youtube": "David Beckham free kick v Greece 2001",
       "source": "https://en.wikipedia.org/wiki/David_Beckham",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "2002 FIFA World Cup qualification – UEFA Group 9"
+      ]
     },
     {
       "id": "2001-10-06-pop-idol",
       "date": "2001-10-06",
       "topic": "film",
-      "text": "6 October saw ***Pop Idol*** begin on ITV. *Popstars* had shown a group being chosen by experts, and **Simon Fuller**'s idea was to look for one singer and let the public do the choosing, by telephone, at the public's expense. There were four judges: Pete Waterman, Nicki Chapman, the disc jockey Neil Fox, and a record company man called **Simon Cowell**, who said what he thought. The final in February broke the record for the number of votes. **Will Young** beat Gareth Gates, and Darius Danesh, back from *Popstars*, was third. Fuller sold it to a great many other countries.",
+      "text": "6 October saw ***Pop Idol*** begin on ITV. *Popstars* had shown a group being chosen by experts, and **Simon Fuller**'s idea was to look for one singer and let the public do the choosing, by telephone, at the public's expense. There were four judges: Pete Waterman, Nicki Chapman, the disc jockey Neil Fox, and a record company man called **Simon Cowell**, who said what he thought. **Will Young** won the final in February with 4.6 million votes, about 500,000 more than Gareth Gates, and Darius Danesh, back from *Popstars*, was third. Fuller sold it to a great many other countries.",
       "wiki": "Pop Idol",
       "youtube": "Pop Idol 2001 auditions Simon Cowell",
       "source": "https://en.wikipedia.org/wiki/Pop_Idol",
@@ -38202,7 +38243,8 @@ window.ALL_DATA['2001-10'] = {
       "importance": 4,
       "also": [
         "Popstars (British TV series)",
-        "2001 in British television"
+        "2001 in British television",
+        "Will Young"
       ]
     },
     {
@@ -38215,7 +38257,11 @@ window.ALL_DATA['2001-10'] = {
       "source": "https://en.wikipedia.org/wiki/United_States_invasion_of_Afghanistan",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "War in Afghanistan (2001–2021)",
+        "Osama bin Laden"
+      ]
     },
     {
       "id": "2001-10-07-railtrack-administration",
@@ -38245,7 +38291,7 @@ window.ALL_DATA['2001-10'] = {
       "id": "2001-10-21-no-mercy-2001",
       "date": "2001-10-21",
       "topic": "wrestling",
-      "text": "21 October saw **Chris Jericho** win a world title at last, at **No Mercy** in St Louis. He had been told for years that he could not win the big one. He beat **The Rock** for the WCW championship by driving his face into a steel chair, which had been brought into the ring by the chairman's daughter. They were supposed to be on the same side. Afterwards The Rock picked up the chair, thought about it, and handed it to him. Steve Austin kept the other title against Kurt Angle and **Rob Van Dam**, a newcomer from ECW whom the crowd had started to like very much.",
+      "text": "21 October saw **Chris Jericho** win a world title at last, at **No Mercy** in St Louis. He beat **The Rock** for the WCW championship by driving his face into a steel chair, which had been brought into the ring by the chairman's daughter. They were supposed to be on the same side. Afterwards The Rock picked up the chair, thought about it, and handed it to him. Steve Austin kept the other title against Kurt Angle and **Rob Van Dam**, a newcomer from ECW whom the crowd had started to like very much.",
       "wiki": "No Mercy (2001)",
       "youtube": "No Mercy 2001 Chris Jericho The Rock",
       "source": "https://en.wikipedia.org/wiki/No_Mercy_(2001)",
@@ -38257,7 +38303,7 @@ window.ALL_DATA['2001-10'] = {
       "id": "2001-10-23-ipod",
       "date": "2001-10-23",
       "topic": "tech",
-      "text": "23 October saw **Steve Jobs** show a small white box and say that it would put **1,000 songs** in your pocket. The **iPod** had been developed in less than a year, by a small team under **Tony Fadell**. There were other players on sale already, but they were awkward, and this one had a wheel and worked with iTunes. It would only talk to a **Mac**, and not many people had one. The name was suggested by a copywriter who thought of *2001: A Space Odyssey* and its pod bay doors. Apple went on to sell about 450 million.",
+      "text": "23 October saw **Steve Jobs** show a small white box and say that it would put **1,000 songs** in your pocket. The **iPod** had been developed in less than a year, by a small team under **Tony Fadell**. There were other players on sale already, but they were awkward, and this one had a wheel and worked with iTunes. To begin with it would only talk to a **Mac**. The name was suggested by a copywriter who thought of *2001: A Space Odyssey* and its pod bay doors. Apple went on to sell about 450 million.",
       "wiki": "iPod",
       "youtube": "Steve Jobs introduces iPod October 2001",
       "source": "https://en.wikipedia.org/wiki/IPod",
@@ -38269,7 +38315,7 @@ window.ALL_DATA['2001-10'] = {
       "id": "2001-10-23-ira-decommissioning",
       "date": "2001-10-23",
       "topic": "politics",
-      "text": "23 October saw the **IRA** put some of its weapons **beyond use**. It was the first time that an Irish republican army had ever done so of its own accord. General **John de Chastelain**, a Canadian, had been waiting since 1997 to see it, and reported that he now had. He was not able to say how many, or what they were, or where, which did not satisfy everybody. It was enough to get the government at **Stormont** going again. There was more in 2002 and 2003, and in September 2005 he announced that the last of it had gone, including a Bren gun from the Second World War.",
+      "text": "23 October saw the **IRA** put some of its weapons **beyond use**. It was the first time that an Irish republican army had ever done so of its own accord. General **John de Chastelain**, a Canadian, had been waiting since 1997 to see it, and reported that he now had. He was not able to say how many, or what they were, or where, which did not satisfy everybody. **David Trimble**, who had resigned as first minister in July over the delay, was later elected again. There was more in 2002 and 2003, and in September 2005 he announced that the last of it had gone, including a Bren gun from the Second World War.",
       "wiki": "Provisional Irish Republican Army",
       "youtube": "IRA decommissioning October 2001 de Chastelain",
       "source": "https://en.wikipedia.org/wiki/Provisional_Irish_Republican_Army",
@@ -38277,7 +38323,8 @@ window.ALL_DATA['2001-10'] = {
       "confidence": "high",
       "importance": 5,
       "also": [
-        "Independent International Commission on Decommissioning"
+        "Independent International Commission on Decommissioning",
+        "Decommissioning in Northern Ireland"
       ]
     },
     {
@@ -38290,13 +38337,16 @@ window.ALL_DATA['2001-10'] = {
       "source": "https://en.wikipedia.org/wiki/Windows_XP",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Windows Me"
+      ]
     },
     {
       "id": "2001-10-30-invincible",
       "date": "2001-10-30",
       "topic": "music",
-      "text": "30 October saw **Michael Jackson** release *Invincible*, his first complete album of new songs for ten years. It was reported to have cost **$30 million**, which would make it the most expensive ever recorded. It went to number one in Britain and America, and the reviews were the worst that he had had. It did not sell as Jackson's records were supposed to. He blamed **Sony**, whose support stopped rather suddenly, and in July 2002 he called the head of its music division, Tommy Mottola, a devil. It was the last album that he completed. He died in **2009**.",
+      "text": "30 October saw **Michael Jackson** release *Invincible*, his first complete album of new songs for ten years. It was reported to have cost **$30 million**, which would make it the most expensive ever recorded. It went to number one in Britain and America, and the reviews were mixed. It did not sell as Jackson's records were supposed to. He blamed **Sony**, whose support stopped rather suddenly, and in July 2002 he called the head of its music division, Tommy Mottola, a devil. It was the last album that he completed. He died in **2009**.",
       "wiki": "Invincible (Michael Jackson album)",
       "youtube": "Michael Jackson You Rock My World 2001 video",
       "source": "https://en.wikipedia.org/wiki/Invincible_(Michael_Jackson_album)",
@@ -38412,7 +38462,7 @@ window.ALL_DATA['2001-10'] = {
     ],
     "genre": "Action-adventure",
     "headline": "Edinburgh Invents New York",
-    "gameplay": "You are a **criminal** who never speaks, let loose in Liberty City, which is New York with the names changed. You may do the jobs that various gangsters give you, or steal a taxi and pick up fares, or an ambulance and save lives, or merely drive about listening to the **radio**. If you behave badly enough the police take an interest, and then a greater interest, and finally send the army. It was put back three weeks after the attacks in America, and reached Britain on **26 October**.",
+    "gameplay": "You are a **criminal** who never speaks, let loose in Liberty City, which is New York with the names changed. You may do the jobs that various gangsters give you, or steal a taxi and pick up fares, or an ambulance and save lives, or merely drive about listening to the **radio**. If you behave badly enough the police take an interest, and then a greater interest, up to six stars' worth. It was put back three weeks after the attacks in America, and reached Britain on **26 October**.",
     "reception": "Critics gave it an average of **97 out of 100**, and it was number one in the British chart in mid-November. Others were shocked by it. A mission about terrorists had been taken out, and an aeroplane's course altered, before it was released.",
     "impact": "About 23 people in **Edinburgh** made it, with help from New York. It did more than any other game to make the **open world** popular, and for years anything like it was called a Grand Theft Auto clone. Its successors became some of the best-selling games ever made.",
     "wiki": "Grand Theft Auto III",
@@ -38440,7 +38490,7 @@ window.ALL_DATA['2001-11'] = {
       "id": "2001-11-07-concorde-returns",
       "date": "2001-11-07",
       "topic": "business",
-      "text": "7 November saw **Concorde** carry passengers again, for the first time since one had crashed outside Paris in July 2000. The fuel tanks had been lined with **Kevlar** and there were new tyres that did not burst. One flew from London and one from Paris, and in New York they were met by the mayor, **Rudy Giuliani**, who was glad to see anybody arrive at all. But fewer people wanted to fly, and the cost of looking after the machines was rising. Both airlines gave up in 2003. Nothing has since taken paying passengers across the Atlantic faster than sound.",
+      "text": "7 November saw **Concorde** carry passengers again, for the first time since one had crashed outside Paris in July 2000. The fuel tanks had been lined with **Kevlar** and there were new tyres that did not burst. One flew from London and one from Paris, and in New York they were met by the mayor, **Rudy Giuliani**, who was glad to see anybody arrive at all. But fewer people wanted to fly, and the cost of looking after the machines was rising. Both airlines gave up in 2003. The last paying passengers flew on 24 October that year.",
       "wiki": "Concorde",
       "youtube": "Concorde returns to service November 2001",
       "source": "https://en.wikipedia.org/wiki/Concorde",
@@ -38499,14 +38549,15 @@ window.ALL_DATA['2001-11'] = {
       "confidence": "high",
       "importance": 4,
       "also": [
-        "Oni (video game)"
+        "Oni (video game)",
+        "Bungie"
       ]
     },
     {
       "id": "2001-11-15-walking-with-beasts",
       "date": "2001-11-15",
       "topic": "science",
-      "text": "15 November saw the BBC follow *Walking with Dinosaurs* with ***Walking with Beasts***, about what happened after the dinosaurs had gone. The mammals took over, though not at once, and in the first programme they were still being eaten by a large **bird**. Kenneth Branagh read the story with a straight face. The animals were partly computer drawings and partly **puppets**. The mammoths were given the voices of elephants, and the sabre-toothed cats those of lions and tigers. It had 8.5 million viewers. There were six episodes, and in the last few of them there were people.",
+      "text": "15 November saw the BBC follow *Walking with Dinosaurs* with ***Walking with Beasts***, about what happened after the dinosaurs had gone. The mammals took over, though not at once, and in the first programme they were still being eaten by a large **bird**. Kenneth Branagh read the story with a straight face. The animals were partly computer drawings and partly **puppets**. The mammoths were given the voices of elephants, and the sabre-toothed cats those of lions and tigers. It had 8.5 million viewers. There were six episodes. Our own relations turned up in the fourth, and people in the sixth.",
       "wiki": "Walking with Beasts",
       "youtube": "Walking with Beasts BBC 2001",
       "source": "https://en.wikipedia.org/wiki/Walking_with_Beasts",
@@ -38557,7 +38608,7 @@ window.ALL_DATA['2001-11'] = {
       "id": "2001-11-23-mary-whitehouse",
       "date": "2001-11-23",
       "topic": "deaths",
-      "text": "23 November saw the death of **Mary Whitehouse**, aged 91. She was a teacher who started the Clean Up TV campaign in 1964, collected 500,000 signatures, and became the best-known viewer in Britain. The head of the BBC, Sir **Hugh Greene**, would not meet her. She disapproved of Dennis Potter, Benny Hill and *A Clockwork Orange*. She took ***Gay News*** to court for blasphemy and won, and the director of *The Romans in Britain* for something that he had put on at the National Theatre, which came to nothing. Her enemies used to say that she should turn it off. She never saw why she should.",
+      "text": "23 November saw the death of **Mary Whitehouse**, aged 91. She was a teacher who started the Clean Up TV campaign in 1964, collected 500,000 signatures, and became the best-known viewer in Britain. The head of the BBC, Sir **Hugh Greene**, would not meet her. She disapproved of Dennis Potter, Benny Hill and *A Clockwork Orange*. She took ***Gay News*** to court for blasphemy and won, and the director of *The Romans in Britain* for something that he had put on at the National Theatre, which came to nothing. *The Goodies* put a version of her in an episode, and she was not discouraged.",
       "wiki": "Mary Whitehouse",
       "youtube": "Mary Whitehouse Clean Up TV campaign",
       "source": "https://en.wikipedia.org/wiki/Mary_Whitehouse",
@@ -38687,7 +38738,7 @@ window.ALL_DATA['2001-11'] = {
     "headline": "A Letter from the Late Mrs Sunderland",
     "gameplay": "**James Sunderland** has had a letter from his wife, asking him to meet her in Silent Hill. She has been dead for three years. The town is full of fog and of things that are nearly people, and he is not much use in a fight. A pocket **radio** hisses when something is close, which is a help and is also much worse than silence. There are puzzles, and there is a large person with a **pyramid** for a head. It came out in Europe on **23 November**.",
     "reception": "Reviews came to an average of **89 out of 100**, and over 1.3 million copies were sold. It was praised for its story, in which the monsters have a good deal to do with the man who is looking at them.",
-    "impact": "It is regularly held up as proof that video games can be **art**. *Wired* put it 11th among the most influential games of the decade, for its interest in what people are afraid of rather than in blood. There is more than one ending, and none of them is cheerful.",
+    "impact": "It is regularly held up as proof that video games can be **art**. *Wired* put it 11th among the most influential games of the decade, for its interest in what people are afraid of rather than in blood. There are **six endings**, and which one you get depends on how you have behaved.",
     "wiki": "Silent Hill 2",
     "youtube": "Silent Hill 2 PS2 2001 gameplay",
     "source": "https://en.wikipedia.org/wiki/Silent_Hill_2"
@@ -38716,7 +38767,7 @@ window.ALL_DATA['2001-12'] = {
       "id": "2001-12-03-segway",
       "date": "2001-12-03",
       "topic": "tech",
-      "text": "3 December saw the inventor **Dean Kamen** show the **Segway** on American breakfast television. There had been months of rumours about it. **Steve Jobs** was quoted as saying that it was as big a deal as the PC, and people had wondered whether it could fly. It was a platform with two wheels and a handle, which went forwards if you leaned forwards. It was a remarkable piece of engineering, cost about **$5,000**, and made anyone who stood on it look like a tour guide. About 140,000 were sold before it was stopped in 2020. Cities were not, in the end, rebuilt around it.",
+      "text": "3 December saw the inventor **Dean Kamen** show the **Segway** on American breakfast television. There had been months of rumours about it. **Steve Jobs** was quoted as saying that it was as big a deal as the PC. It was a platform with two wheels and a handle, which kept its balance by means of tilt sensors and gyroscopes. It was a remarkable piece of engineering, cost about **$5,000**, and made anyone who stood on it look like a tour guide. About 140,000 were sold before it was stopped in 2020. Cities were not, in the end, rebuilt around it.",
       "wiki": "Segway",
       "youtube": "Segway unveiled Good Morning America 2001 Dean Kamen",
       "source": "https://en.wikipedia.org/wiki/Segway",
@@ -38731,13 +38782,16 @@ window.ALL_DATA['2001-12'] = {
       "id": "2001-12-09-undisputed-champion",
       "date": "2001-12-09",
       "topic": "wrestling",
-      "text": "9 December saw **Chris Jericho** become the first **undisputed champion** of professional wrestling, at Vengeance in San Diego. Since WCW had been bought there had been two world titles in one company, and it was settled in a single night. **Steve Austin** beat Kurt Angle, Jericho beat **The Rock**, and then Jericho, who had not had time to sit down, beat Austin. He had some help from Booker T and from the chairman. He was not the man whom most people had expected. He was to remind them of it, several times an evening, for something like the next 20 years.",
+      "text": "9 December saw **Chris Jericho** become the first **undisputed champion** of professional wrestling, at Vengeance in San Diego. Since WCW had been bought there had been two world titles in one company, and it was settled in a single night. **Steve Austin** beat Kurt Angle, Jericho beat **The Rock**, and then Jericho, who had not had time to sit down, beat Austin. He had some help from Booker T and from the chairman. The old WCW title was then retired, and he carried both belts about as the champion of everything.",
       "wiki": "Vengeance (2001)",
       "youtube": "Chris Jericho undisputed champion Vengeance 2001",
       "source": "https://en.wikipedia.org/wiki/Vengeance_(2001)",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Chris Jericho"
+      ]
     },
     {
       "id": "2001-12-10-nobel-prizes-2001",
@@ -38829,7 +38883,7 @@ window.ALL_DATA['2001-12'] = {
       "id": "2001-12-25-only-fools-returns",
       "date": "2001-12-25",
       "topic": "film",
-      "text": "25 December saw ***Only Fools and Horses*** come back, five years after the Trotters had become millionaires and walked off into the sunset. It seemed that they had lost it all again. More than **21 million** people watched, and it was among the biggest audiences of the year. **David Jason** and Nicholas Lyndhurst were 20 years older than when they began. Buster Merryfield, who played Uncle Albert, had died in 1999, and the old sailor was given a send-off in the story. Many thought it should have been left at the **sunset**. **John Sullivan** wrote two more.",
+      "text": "25 December saw ***Only Fools and Horses*** come back, five years after the Trotters had become millionaires. It seemed that they had lost it all again. More than **21 million** people watched, and it was among the biggest audiences of the year. **David Jason** and Nicholas Lyndhurst were 20 years older than when they began. Buster Merryfield, who played Uncle Albert, had died in 1999, and the old sailor was given a send-off in the story. **John Sullivan** wrote two more.",
       "wiki": "Only Fools and Horses",
       "youtube": "Only Fools and Horses 2001 Christmas special If They Could See Us Now",
       "source": "https://en.wikipedia.org/wiki/Only_Fools_and_Horses",

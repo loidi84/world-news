@@ -21,7 +21,7 @@
       "id": "2001-12-03-segway",
       "date": "2001-12-03",
       "topic": "tech",
-      "text": "3 December saw the inventor **Dean Kamen** show the **Segway** on American breakfast television. There had been months of rumours about it. **Steve Jobs** was quoted as saying that it was as big a deal as the PC, and people had wondered whether it could fly. It was a platform with two wheels and a handle, which went forwards if you leaned forwards. It was a remarkable piece of engineering, cost about **$5,000**, and made anyone who stood on it look like a tour guide. About 140,000 were sold before it was stopped in 2020. Cities were not, in the end, rebuilt around it.",
+      "text": "3 December saw the inventor **Dean Kamen** show the **Segway** on American breakfast television. There had been months of rumours about it. **Steve Jobs** was quoted as saying that it was as big a deal as the PC. It was a platform with two wheels and a handle, which kept its balance by means of tilt sensors and gyroscopes. It was a remarkable piece of engineering, cost about **$5,000**, and made anyone who stood on it look like a tour guide. About 140,000 were sold before it was stopped in 2020. Cities were not, in the end, rebuilt around it.",
       "wiki": "Segway",
       "youtube": "Segway unveiled Good Morning America 2001 Dean Kamen",
       "source": "https://en.wikipedia.org/wiki/Segway",
@@ -36,13 +36,16 @@
       "id": "2001-12-09-undisputed-champion",
       "date": "2001-12-09",
       "topic": "wrestling",
-      "text": "9 December saw **Chris Jericho** become the first **undisputed champion** of professional wrestling, at Vengeance in San Diego. Since WCW had been bought there had been two world titles in one company, and it was settled in a single night. **Steve Austin** beat Kurt Angle, Jericho beat **The Rock**, and then Jericho, who had not had time to sit down, beat Austin. He had some help from Booker T and from the chairman. He was not the man whom most people had expected. He was to remind them of it, several times an evening, for something like the next 20 years.",
+      "text": "9 December saw **Chris Jericho** become the first **undisputed champion** of professional wrestling, at Vengeance in San Diego. Since WCW had been bought there had been two world titles in one company, and it was settled in a single night. **Steve Austin** beat Kurt Angle, Jericho beat **The Rock**, and then Jericho, who had not had time to sit down, beat Austin. He had some help from Booker T and from the chairman. The old WCW title was then retired, and he carried both belts about as the champion of everything.",
       "wiki": "Vengeance (2001)",
       "youtube": "Chris Jericho undisputed champion Vengeance 2001",
       "source": "https://en.wikipedia.org/wiki/Vengeance_(2001)",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "Chris Jericho"
+      ]
     },
     {
       "id": "2001-12-10-nobel-prizes-2001",
@@ -134,7 +137,7 @@
       "id": "2001-12-25-only-fools-returns",
       "date": "2001-12-25",
       "topic": "film",
-      "text": "25 December saw ***Only Fools and Horses*** come back, five years after the Trotters had become millionaires and walked off into the sunset. It seemed that they had lost it all again. More than **21 million** people watched, and it was among the biggest audiences of the year. **David Jason** and Nicholas Lyndhurst were 20 years older than when they began. Buster Merryfield, who played Uncle Albert, had died in 1999, and the old sailor was given a send-off in the story. Many thought it should have been left at the **sunset**. **John Sullivan** wrote two more.",
+      "text": "25 December saw ***Only Fools and Horses*** come back, five years after the Trotters had become millionaires. It seemed that they had lost it all again. More than **21 million** people watched, and it was among the biggest audiences of the year. **David Jason** and Nicholas Lyndhurst were 20 years older than when they began. Buster Merryfield, who played Uncle Albert, had died in 1999, and the old sailor was given a send-off in the story. **John Sullivan** wrote two more.",
       "wiki": "Only Fools and Horses",
       "youtube": "Only Fools and Horses 2001 Christmas special If They Could See Us Now",
       "source": "https://en.wikipedia.org/wiki/Only_Fools_and_Horses",

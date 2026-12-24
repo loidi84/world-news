@@ -6,7 +6,7 @@
       "id": "2001-04-01-wrestlemania-x-seven",
       "date": "2001-04-01",
       "topic": "wrestling",
-      "text": "1 April saw **WrestleMania** fill the Astrodome in Houston, with a record 67,925 people. **Steve Austin** met The Rock for the title in front of a Texas crowd, who were delighted until **Vince McMahon** walked out. The two had been enemies for years. Now McMahon passed him a steel chair, and Austin hit The Rock with it 16 times before pinning him, and then shook the hand of his employer. The crowd were not sure what to do. Earlier there had been ladders, tables and more chairs, and an appearance by the chairman's wife in a wheelchair.",
+      "text": "1 April saw **WrestleMania** fill the Astrodome in Houston, with a record 67,925 people. **Steve Austin** met The Rock for the title in front of a Texas crowd, and then **Vince McMahon** walked out. The two had been enemies for years. Now McMahon passed him a steel chair, and Austin hit The Rock with it 16 times before pinning him, and then shook the hand of his employer. Earlier there had been ladders, tables and more chairs, and an appearance by the chairman's wife in a wheelchair.",
       "wiki": "WrestleMania X-Seven",
       "youtube": "WrestleMania 17 Austin vs The Rock McMahon handshake",
       "source": "https://en.wikipedia.org/wiki/WrestleMania_X-Seven",
@@ -18,7 +18,7 @@
       "id": "2001-04-01-milosevic-arrested",
       "date": "2001-04-01",
       "topic": "politics",
-      "text": "1 April saw **Slobodan Milošević** arrested at his villa in Belgrade, after a **36-hour** stand-off between the police and his bodyguards. He had led Serbia and then Yugoslavia through a decade of war, and had been thrown out by his own people the previous October. The Americans made it plain that there would be no more loans unless he was handed over. On 28 June he was put in a helicopter and flown to **The Hague**. The trial began the following February, and he conducted his own defence. It was still going on when he was found dead in his cell in 2006.",
+      "text": "1 April saw **Slobodan Milošević** arrested at his villa in Belgrade, after a **36-hour** stand-off between the police and his bodyguards. He had led Serbia and then Yugoslavia through a decade of war, and had been thrown out by his own people the previous October. On 28 June he was put in a helicopter and flown to **The Hague**. The trial began the following February, and he conducted his own defence. It was still going on when he was found dead in his cell in 2006.",
       "wiki": "Slobodan Milošević",
       "youtube": "Slobodan Milosevic arrested April 2001 Belgrade",
       "source": "https://en.wikipedia.org/wiki/Slobodan_Milošević",
@@ -69,13 +69,17 @@
       "id": "2001-04-11-harry-secombe",
       "date": "2001-04-11",
       "topic": "deaths",
-      "text": "11 April saw the death of Sir **Harry Secombe**, aged 79. He came from Swansea and met **Spike Milligan** in North Africa during the war. From 1951 the two of them, with Peter Sellers and Michael Bentine, made ***The Goon Show***, in which he was Neddie Seagoon, a cheerful idiot with a very high voice. The lower one was a serious tenor, which sold a great many records and got him cast as Mr Bumble in *Oliver!* In later life he presented *Highway* on Sunday evenings. When the doctors told him to lose weight, he lost five stone in two years.",
+      "text": "11 April saw the death of Sir **Harry Secombe**, aged 79. He came from Swansea and met **Spike Milligan** in North Africa during the war. From 1951 the two of them, with Peter Sellers and Michael Bentine, made ***The Goon Show***, in which he played many parts, and Neddie Seagoon above all. He was also a trained tenor, who sold a great many records and was Mr Bumble in the film of *Oliver!* In later life he presented *Highway* on Sunday evenings. When the doctors told him to lose weight, he lost five stone in two years.",
       "wiki": "Harry Secombe",
       "youtube": "Harry Secombe Goon Show Neddie Seagoon",
       "source": "https://en.wikipedia.org/wiki/Harry_Secombe",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Highway (TV series)",
+        "The Goon Show"
+      ]
     },
     {
       "id": "2001-04-13-bridget-jones",
@@ -89,7 +93,9 @@
       "confidence": "high",
       "importance": 4,
       "also": [
-        "List of 2001 box office number-one films in the United Kingdom"
+        "List of 2001 box office number-one films in the United Kingdom",
+        "Colin Firth",
+        "Renée Zellweger"
       ]
     },
     {
@@ -102,7 +108,10 @@
       "source": "https://en.wikipedia.org/wiki/Joey_Ramone",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 3
+      "importance": 3,
+      "also": [
+        "Ramones"
+      ]
     },
     {
       "id": "2001-04-22-rahman-beats-lewis",
@@ -252,7 +261,7 @@
     "genre": "God game",
     "headline": "Thou Shalt Not Throw the Villagers",
     "gameplay": "You are a **god**, seen only as a large hand. With it you pick up trees and people, tap on roofs to wake the occupants, and cast **miracles** by drawing shapes in the air. Your villagers need food and houses, and you may win their faith by kindness or terror. You also have a **creature**, which grows as big as a hill and learns from whatever you stroke or slap it for. Teach it to stock the village store, or it will find its own amusements. It came out here on **6 April**.",
-    "reception": "It was the best-selling PC game in the country within a week, and third in the chart for all machines. It won a **BAFTA** and praise for the cleverness of the creatures. In 2003, however, GameSpy put it top of a list of the most **overrated** games ever made.",
+    "reception": "It was third in the British chart for all machines, which is a good deal for a game that needed a PC. It won a **BAFTA** and praise for the cleverness of the creatures. In 2003, however, GameSpy put it top of a list of the most **overrated** games ever made.",
     "impact": "It was the first game from **Peter Molyneux's** new studio, Lionhead. It had sold more than two million copies by 2006, and Guinness gave it a record for the intelligence of its animals. There was an expansion and then a sequel, and no shortage of gods to go round.",
     "wiki": "Black & White (video game)",
     "youtube": "Black and White 2001 PC gameplay creature",

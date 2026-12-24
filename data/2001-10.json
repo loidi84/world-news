@@ -18,7 +18,7 @@
       "id": "2001-10-05-amelie",
       "date": "2001-10-05",
       "topic": "film",
-      "text": "5 October saw ***Amélie*** open in Britain, and get into the top five in French. **Audrey Tautou** played a waitress in Montmartre who puts other people's lives right in secret, and has a good deal more trouble with her own. **Jean-Pierre Jeunet** had written it for the English actress **Emily Watson**, but her French was not up to it. The man who chose films for the Cannes festival called it uninteresting, having seen it without the music. Some people complained that it left out most of what Paris is really like. The café is there, however, and has not been short of customers.",
+      "text": "5 October saw ***Amélie*** open in Britain, and get into the top five in French. **Audrey Tautou** played a waitress in Montmartre who puts other people's lives right in secret, and has a good deal more trouble with her own. **Jean-Pierre Jeunet** had written it for the English actress **Emily Watson**, but her French was not up to it. The man who chose films for the Cannes festival called it uninteresting, having seen it without the music. A French critic complained that its Paris was unrealistic and had few ethnic minorities in it, and Jeunet did not agree.",
       "wiki": "Amélie",
       "youtube": "Amelie 2001 trailer Audrey Tautou",
       "source": "https://en.wikipedia.org/wiki/Amélie",
@@ -30,19 +30,22 @@
       "id": "2001-10-06-beckham-greece",
       "date": "2001-10-06",
       "topic": "sport",
-      "text": "6 October saw **David Beckham** put England into the **World Cup** with almost the last kick of the match. They had only to match what Germany did the same afternoon, and found themselves losing to **Greece** at Old Trafford. Beckham ran about as if there were three of him. He had taken one free kick after another without luck, until in stoppage time, with the score at 2–1, he bent one over the wall and in. Three years earlier he had been sent off against Argentina and blamed for everything. That was now **forgotten**.",
+      "text": "6 October saw **David Beckham** put England into the **World Cup** with almost the last kick of the match. They had only to match what Germany did the same afternoon, and found themselves losing to **Greece** at Old Trafford. In stoppage time, with the score at 2–1, there was a free kick, and he scored from it. Three years earlier he had been sent off against Argentina and blamed for everything. That was now **forgotten**.",
       "wiki": "David Beckham",
       "youtube": "David Beckham free kick v Greece 2001",
       "source": "https://en.wikipedia.org/wiki/David_Beckham",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "2002 FIFA World Cup qualification – UEFA Group 9"
+      ]
     },
     {
       "id": "2001-10-06-pop-idol",
       "date": "2001-10-06",
       "topic": "film",
-      "text": "6 October saw ***Pop Idol*** begin on ITV. *Popstars* had shown a group being chosen by experts, and **Simon Fuller**'s idea was to look for one singer and let the public do the choosing, by telephone, at the public's expense. There were four judges: Pete Waterman, Nicki Chapman, the disc jockey Neil Fox, and a record company man called **Simon Cowell**, who said what he thought. The final in February broke the record for the number of votes. **Will Young** beat Gareth Gates, and Darius Danesh, back from *Popstars*, was third. Fuller sold it to a great many other countries.",
+      "text": "6 October saw ***Pop Idol*** begin on ITV. *Popstars* had shown a group being chosen by experts, and **Simon Fuller**'s idea was to look for one singer and let the public do the choosing, by telephone, at the public's expense. There were four judges: Pete Waterman, Nicki Chapman, the disc jockey Neil Fox, and a record company man called **Simon Cowell**, who said what he thought. **Will Young** won the final in February with 4.6 million votes, about 500,000 more than Gareth Gates, and Darius Danesh, back from *Popstars*, was third. Fuller sold it to a great many other countries.",
       "wiki": "Pop Idol",
       "youtube": "Pop Idol 2001 auditions Simon Cowell",
       "source": "https://en.wikipedia.org/wiki/Pop_Idol",
@@ -51,7 +54,8 @@
       "importance": 4,
       "also": [
         "Popstars (British TV series)",
-        "2001 in British television"
+        "2001 in British television",
+        "Will Young"
       ]
     },
     {
@@ -64,7 +68,11 @@
       "source": "https://en.wikipedia.org/wiki/United_States_invasion_of_Afghanistan",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 5
+      "importance": 5,
+      "also": [
+        "War in Afghanistan (2001–2021)",
+        "Osama bin Laden"
+      ]
     },
     {
       "id": "2001-10-07-railtrack-administration",
@@ -94,7 +102,7 @@
       "id": "2001-10-21-no-mercy-2001",
       "date": "2001-10-21",
       "topic": "wrestling",
-      "text": "21 October saw **Chris Jericho** win a world title at last, at **No Mercy** in St Louis. He had been told for years that he could not win the big one. He beat **The Rock** for the WCW championship by driving his face into a steel chair, which had been brought into the ring by the chairman's daughter. They were supposed to be on the same side. Afterwards The Rock picked up the chair, thought about it, and handed it to him. Steve Austin kept the other title against Kurt Angle and **Rob Van Dam**, a newcomer from ECW whom the crowd had started to like very much.",
+      "text": "21 October saw **Chris Jericho** win a world title at last, at **No Mercy** in St Louis. He beat **The Rock** for the WCW championship by driving his face into a steel chair, which had been brought into the ring by the chairman's daughter. They were supposed to be on the same side. Afterwards The Rock picked up the chair, thought about it, and handed it to him. Steve Austin kept the other title against Kurt Angle and **Rob Van Dam**, a newcomer from ECW whom the crowd had started to like very much.",
       "wiki": "No Mercy (2001)",
       "youtube": "No Mercy 2001 Chris Jericho The Rock",
       "source": "https://en.wikipedia.org/wiki/No_Mercy_(2001)",
@@ -106,7 +114,7 @@
       "id": "2001-10-23-ipod",
       "date": "2001-10-23",
       "topic": "tech",
-      "text": "23 October saw **Steve Jobs** show a small white box and say that it would put **1,000 songs** in your pocket. The **iPod** had been developed in less than a year, by a small team under **Tony Fadell**. There were other players on sale already, but they were awkward, and this one had a wheel and worked with iTunes. It would only talk to a **Mac**, and not many people had one. The name was suggested by a copywriter who thought of *2001: A Space Odyssey* and its pod bay doors. Apple went on to sell about 450 million.",
+      "text": "23 October saw **Steve Jobs** show a small white box and say that it would put **1,000 songs** in your pocket. The **iPod** had been developed in less than a year, by a small team under **Tony Fadell**. There were other players on sale already, but they were awkward, and this one had a wheel and worked with iTunes. To begin with it would only talk to a **Mac**. The name was suggested by a copywriter who thought of *2001: A Space Odyssey* and its pod bay doors. Apple went on to sell about 450 million.",
       "wiki": "iPod",
       "youtube": "Steve Jobs introduces iPod October 2001",
       "source": "https://en.wikipedia.org/wiki/IPod",
@@ -118,7 +126,7 @@
       "id": "2001-10-23-ira-decommissioning",
       "date": "2001-10-23",
       "topic": "politics",
-      "text": "23 October saw the **IRA** put some of its weapons **beyond use**. It was the first time that an Irish republican army had ever done so of its own accord. General **John de Chastelain**, a Canadian, had been waiting since 1997 to see it, and reported that he now had. He was not able to say how many, or what they were, or where, which did not satisfy everybody. It was enough to get the government at **Stormont** going again. There was more in 2002 and 2003, and in September 2005 he announced that the last of it had gone, including a Bren gun from the Second World War.",
+      "text": "23 October saw the **IRA** put some of its weapons **beyond use**. It was the first time that an Irish republican army had ever done so of its own accord. General **John de Chastelain**, a Canadian, had been waiting since 1997 to see it, and reported that he now had. He was not able to say how many, or what they were, or where, which did not satisfy everybody. **David Trimble**, who had resigned as first minister in July over the delay, was later elected again. There was more in 2002 and 2003, and in September 2005 he announced that the last of it had gone, including a Bren gun from the Second World War.",
       "wiki": "Provisional Irish Republican Army",
       "youtube": "IRA decommissioning October 2001 de Chastelain",
       "source": "https://en.wikipedia.org/wiki/Provisional_Irish_Republican_Army",
@@ -126,7 +134,8 @@
       "confidence": "high",
       "importance": 5,
       "also": [
-        "Independent International Commission on Decommissioning"
+        "Independent International Commission on Decommissioning",
+        "Decommissioning in Northern Ireland"
       ]
     },
     {
@@ -139,13 +148,16 @@
       "source": "https://en.wikipedia.org/wiki/Windows_XP",
       "edition": "Researched",
       "confidence": "high",
-      "importance": 4
+      "importance": 4,
+      "also": [
+        "Windows Me"
+      ]
     },
     {
       "id": "2001-10-30-invincible",
       "date": "2001-10-30",
       "topic": "music",
-      "text": "30 October saw **Michael Jackson** release *Invincible*, his first complete album of new songs for ten years. It was reported to have cost **$30 million**, which would make it the most expensive ever recorded. It went to number one in Britain and America, and the reviews were the worst that he had had. It did not sell as Jackson's records were supposed to. He blamed **Sony**, whose support stopped rather suddenly, and in July 2002 he called the head of its music division, Tommy Mottola, a devil. It was the last album that he completed. He died in **2009**.",
+      "text": "30 October saw **Michael Jackson** release *Invincible*, his first complete album of new songs for ten years. It was reported to have cost **$30 million**, which would make it the most expensive ever recorded. It went to number one in Britain and America, and the reviews were mixed. It did not sell as Jackson's records were supposed to. He blamed **Sony**, whose support stopped rather suddenly, and in July 2002 he called the head of its music division, Tommy Mottola, a devil. It was the last album that he completed. He died in **2009**.",
       "wiki": "Invincible (Michael Jackson album)",
       "youtube": "Michael Jackson You Rock My World 2001 video",
       "source": "https://en.wikipedia.org/wiki/Invincible_(Michael_Jackson_album)",
@@ -261,7 +273,7 @@
     ],
     "genre": "Action-adventure",
     "headline": "Edinburgh Invents New York",
-    "gameplay": "You are a **criminal** who never speaks, let loose in Liberty City, which is New York with the names changed. You may do the jobs that various gangsters give you, or steal a taxi and pick up fares, or an ambulance and save lives, or merely drive about listening to the **radio**. If you behave badly enough the police take an interest, and then a greater interest, and finally send the army. It was put back three weeks after the attacks in America, and reached Britain on **26 October**.",
+    "gameplay": "You are a **criminal** who never speaks, let loose in Liberty City, which is New York with the names changed. You may do the jobs that various gangsters give you, or steal a taxi and pick up fares, or an ambulance and save lives, or merely drive about listening to the **radio**. If you behave badly enough the police take an interest, and then a greater interest, up to six stars' worth. It was put back three weeks after the attacks in America, and reached Britain on **26 October**.",
     "reception": "Critics gave it an average of **97 out of 100**, and it was number one in the British chart in mid-November. Others were shocked by it. A mission about terrorists had been taken out, and an aeroplane's course altered, before it was released.",
     "impact": "About 23 people in **Edinburgh** made it, with help from New York. It did more than any other game to make the **open world** popular, and for years anything like it was called a Grand Theft Auto clone. Its successors became some of the best-selling games ever made.",
     "wiki": "Grand Theft Auto III",
