@@ -1,5 +1,2609 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1974-01'] = {
+  "month": "1974-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-01-01-three-day-week",
+      "date": "1974-01-01",
+      "topic": "politics",
+      "text": "1 January saw Britain begin the **Three-Day Week**. The coal miners were refusing to work overtime, coal made most of the electricity, and **Edward Heath's** government was trying to make it last. Shops, offices and factories could use power on three days in a row and no more, and were not allowed to work longer hours to make up. Hospitals, supermarkets and newspapers were excused. Television had to stop at **10.30** at night, by law, until an election was called. The miners wanted more money, because prices were rising, and the government had set a limit on wages. The restrictions ended on **7 March**, and so, by then, had the **government**. It had also been the first New Year's Day to be a public **holiday**.",
+      "wiki": "Three-Day Week",
+      "youtube": "Three-Day Week 1974 Britain news",
+      "source": "https://en.wikipedia.org/wiki/Three-Day_Week",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-01-03-it-aint-half-hot-mum",
+      "date": "1974-01-03",
+      "topic": "film",
+      "text": "3 January saw ***It Ain't Half Hot Mum*** begin on BBC1. **Jimmy Perry** and **David Croft**, who had written ***Dad's Army***, had both been in concert parties with the army in India in the war, and it is about one. The soldiers put on shows, some of them in frocks. **Windsor Davies**, as the Sergeant Major, would like them to be sent up the jungle. **Don Estelle** plays the smallest of them, **Lofty**. It ran for 56 episodes, until **1981**. The war lasted for about thirteen weeks of that. The BBC no longer repeats it, as some of the Indians are played by a white man, **Michael Bates**, though he was born in India and spoke Urdu.",
+      "wiki": "It Ain't Half Hot Mum",
+      "youtube": "It Ain't Half Hot Mum 1974 opening titles",
+      "source": "https://en.wikipedia.org/wiki/It_Ain't_Half_Hot_Mum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British television",
+        "Michael Bates (actor)"
+      ]
+    },
+    {
+      "id": "1974-01-05-tiswas",
+      "date": "1974-01-05",
+      "topic": "film",
+      "text": "5 January saw the first ***Tiswas***, on Saturday morning, in the Midlands only. It was meant to be a few competitions, to join up some cartoons and old films. The presenters turned out to be more popular than what they were presenting, and it became a programme in itself. **Peter Tomlinson**, who read the announcements for **ATV**, thought of it, and **Chris Tarrant** became its best-known face. The name stood for *Today Is Saturday: Watch and Smile*. Later there was a masked man, the **Phantom Flan Flinger**, who threw custard pies at children, the crew and visiting pop stars. The rest of the country did not get it properly until **1979**. It ended in **1982**.",
+      "wiki": "Tiswas",
+      "youtube": "Tiswas 1970s Chris Tarrant Phantom Flan Flinger",
+      "source": "https://en.wikipedia.org/wiki/Tiswas",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British television"
+      ]
+    },
+    {
+      "id": "1974-01-05-valiants-first-title",
+      "date": "1974-01-05",
+      "topic": "wrestling",
+      "text": "5 January saw **Jimmy** and **Johnny Valiant** appear together for the first time, in the WWA, and beat **Dick the Bruiser** and **Bruno Sammartino** for its tag team title. Dick the Bruiser owned part of the company, so this was a good beginning. There was an argument about the return match on 25 January, and the belts were taken back. The Valiants won them again on **7 February**. They were presented as brothers, which they were not, and as villains, but the crowd cheered them. By **May** they were in the northeast, working for the **WWWF**, and had its tag team title as well. They kept that one for over a **year**.",
+      "wiki": "Valiant Brothers",
+      "youtube": "Valiant Brothers Jimmy Johnny Valiant 1974",
+      "source": "https://en.wikipedia.org/wiki/Valiant_Brothers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dick the Bruiser"
+      ]
+    },
+    {
+      "id": "1974-01-18-the-sting",
+      "date": "1974-01-18",
+      "topic": "film",
+      "text": "18 January saw ***The Sting*** in the British cinema chart, behind ***Magnum Force***. **Paul Newman** and **Robert Redford** are swindlers in **1936**, and set out to rob a gangster, **Robert Shaw**, by means of a betting shop that does not exist. **George Roy Hill** directed it. He had already put the two of them together in ***Butch Cassidy and the Sundance Kid***. The story came from a book by a professor of language, **David Maurer**, about how such things were really done. It won **seven** Oscars, among them best film. The piano music is by **Scott Joplin**, who had been dead since 1917, and had a record in the American top **ten**.",
+      "wiki": "The Sting",
+      "youtube": "The Sting 1973 trailer Newman Redford",
+      "source": "https://en.wikipedia.org/wiki/The_Sting",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Scott Joplin"
+      ]
+    },
+    {
+      "id": "1974-01-24-commonwealth-games",
+      "date": "1974-01-24",
+      "topic": "sport",
+      "text": "24 January saw the **Commonwealth Games** open, at **Christchurch**, in New Zealand. They lasted until 2 February. **Prince Philip** read the Queen's message. The last person to carry her baton was **Sylvia Potts**, a New Zealander, who had fallen over just short of the line in the 1,500 metres four years earlier, when she was winning. The great race this time was also over 1,500 metres. **Filbert Bayi**, of Tanzania, went to the front at the start, and stayed there, which one is told never to do. He won in world record time. He was 20 metres ahead at the halfway mark. **John Walker**, of New Zealand, was **second**.",
+      "wiki": "1974 British Commonwealth Games",
+      "youtube": "1974 Commonwealth Games Christchurch Filbert Bayi 1500m",
+      "source": "https://en.wikipedia.org/wiki/1974_British_Commonwealth_Games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "John Walker (runner)",
+        "Filbert Bayi"
+      ]
+    },
+    {
+      "id": "1974-01-26-tiger-feet",
+      "date": "1974-01-26",
+      "topic": "music",
+      "text": "26 January saw **Mud** at number one with ***Tiger Feet***, where it stayed for four weeks. It sold more than **700,000** in Britain, and was the best-selling single of the year. **Nicky Chinn** and **Mike Chapman** wrote and produced it, as they did for **the Sweet**, who were second, and **Suzi Quatro**, who was next. **Mickie Most**, whose company put it out, is said to have accepted it when he had heard only the title. The group wore slippers in a tiger-skin pattern on ***Top of the Pops***, for those who had missed the **point**. They ended the year at number one as well, with ***Lonely This Christmas***.",
+      "wiki": "Tiger Feet",
+      "youtube": "Mud Tiger Feet 1974 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Tiger_Feet",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in British music",
+        "Mud (band)"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19740120/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tiger Feet",
+          "by": "Mud"
+        },
+        {
+          "pos": 2,
+          "title": "Teenage Rampage",
+          "by": "The Sweet"
+        },
+        {
+          "pos": 3,
+          "title": "The Show Must Go On",
+          "by": "Leo Sayer"
+        },
+        {
+          "pos": 4,
+          "title": "Dance with the Devil",
+          "by": "Cozy Powell"
+        },
+        {
+          "pos": 5,
+          "title": "You Won't Find Another Fool Like Me",
+          "by": "The New Seekers featuring Lyn Paul"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (18–20 January 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 January 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19740118&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Magnum Force",
+          "by": "£260,769, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "The Sting",
+          "by": "£185,594, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "The Satanic Rites of Dracula",
+          "by": "£89,380, week NEW"
+        },
+        {
+          "pos": 4,
+          "title": "The Golden Voyage of Sinbad",
+          "by": "£6,000, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Holiday on the Buses",
+          "by": "£2,900, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Dungeons & Dragons",
+    "developer": "Gary Gygax and Dave Arneson",
+    "publisher": "Tactical Studies Rules",
+    "platforms": [
+      "Tabletop"
+    ],
+    "genre": "Role-playing",
+    "headline": "A game appears with rules, dice, and no way of winning",
+    "gameplay": "***Dungeons & Dragons*** is played sitting round a table, with paper, pencils and dice that have an odd number of sides. It grew out of war games, in which one commands an army of model soldiers. Here each player is one person, with strengths and weaknesses written on a sheet. One of the company, the **Dungeon Master**, describes where they are, plays everyone they meet, and decides what comes of what they do. They explore, solve problems, collect treasure and hit things. Those who live gain experience, and become stronger the next time. The players are on the same side, more or less, and nothing ever brings the game to an end but the need to go home.",
+    "reception": "About **1,000** copies were sold in the first year, mostly to people who already played war games. In 1975 it was **3,000**.",
+    "impact": "It is not a video game, but few things have had more effect on them. Experience points and levels all come from **here**.",
+    "wiki": "Dungeons & Dragons",
+    "youtube": "Dungeons and Dragons 1974 original edition history",
+    "source": "https://en.wikipedia.org/wiki/Dungeons_&_Dragons"
+  }
+};
+window.ALL_DATA['1974-02'] = {
+  "month": "1974-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-02-01-ronnie-biggs-found",
+      "date": "1974-02-01",
+      "topic": "politics",
+      "text": "1 February saw Detective Chief Superintendent **Jack Slipper**, of Scotland Yard, arrest **Ronnie Biggs** in **Rio de Janeiro**. Biggs had been one of the Great Train Robbers of **1963**, and had escaped from **Wandsworth** prison in 1965. The ***Daily Express*** had been told where he was, and sent a reporter, **Colin MacKenzie**, who got the story first. What settled it was that Biggs's girlfriend, **Raimunda de Castro**, was going to have a baby, and Brazilian law did not allow the parent of a Brazilian child to be sent abroad for trial. Slipper, who had greeted him with \"Long time no see, Ronnie\", went home without him. Biggs stayed until **2001**, when he came back of his own accord, and was put in **prison**.",
+      "wiki": "Ronnie Biggs",
+      "youtube": "Ronnie Biggs 1974 Rio de Janeiro Jack Slipper",
+      "source": "https://en.wikipedia.org/wiki/Ronnie_Biggs",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Great Train Robbery (1963)",
+        "Jack Slipper"
+      ]
+    },
+    {
+      "id": "1974-02-04-m62-coach-bomb",
+      "date": "1974-02-04",
+      "topic": "politics",
+      "text": "4 February saw a bomb explode on a coach on the **M62**, near Hartshead Moor, in Yorkshire, shortly after midnight. It was carrying soldiers and their families back from weekend leave. Twelve people died: nine soldiers, and a corporal's wife with their two children, who were five and two. The **IRA** had put it in the luggage locker. Ten days later the police arrested **Judith Ward**, who was 25, and she confessed to it, and to much else. She was sentenced to life. It came out in the end that the government's scientists had kept back evidence that would have helped her, and she was freed in **1992**, after more than 17 **years**.",
+      "wiki": "M62 coach bombing",
+      "youtube": "M62 coach bombing 1974 documentary",
+      "source": "https://en.wikipedia.org/wiki/M62_coach_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-02-04-patty-hearst",
+      "date": "1974-02-04",
+      "topic": "politics",
+      "text": "4 February saw **Patty Hearst**, who was 19, carried off from her flat in **Berkeley**, California, by a small group called the **Symbionese Liberation Army**. Her grandfather was **William Randolph Hearst**, the newspaper owner. They demanded that her family give $70 of food to every poor person in the state, and some was given out. In **April** a bank in San Francisco was robbed, and she was seen on the film, with a carbine, giving her name as **Tania**. She was caught in September 1975. She said that she had been shut in a cupboard and threatened with death. The jury did not believe her. **Jimmy Carter** let her out early, and **Bill Clinton** pardoned **her**.",
+      "wiki": "Patty Hearst",
+      "youtube": "Patty Hearst kidnapping 1974 documentary Hibernia Bank",
+      "source": "https://en.wikipedia.org/wiki/Patty_Hearst",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1974-02-08-skylab-4",
+      "date": "1974-02-08",
+      "topic": "science",
+      "text": "8 February saw **Gerald Carr**, **Edward Gibson** and **William Pogue** come home from **Skylab**, the American space station, after **84 days**. No one had been in space for so long. They were the third crew there, and the last. They took pictures of the sun and of the comet **Kohoutek**, and measured themselves. They had been given too much to do, fell behind, and told the ground so. There was a discussion, the timetable was made easier, and they then got through more than the crew before. Later it was written that they had gone on **strike**, and it became a case study in **management**. NASA and the astronauts say that nothing of the kind took place. The station fell down in **1979**, partly on **Australia**.",
+      "wiki": "Skylab 4",
+      "youtube": "Skylab 4 1974 crew splashdown",
+      "source": "https://en.wikipedia.org/wiki/Skylab_4",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Skylab"
+      ]
+    },
+    {
+      "id": "1974-02-12-bagpuss",
+      "date": "1974-02-12",
+      "topic": "film",
+      "text": "12 February saw ***Bagpuss***, on BBC1. **Oliver Postgate** and **Peter Firmin** made it. **Bagpuss** is a cloth cat, in a shop belonging to a girl named **Emily**, which sells nothing. She brings in something broken. He wakes up, and so do six mice, a rag doll, a toad with a banjo, and **Professor Yaffle**, a wooden woodpecker based on **Bertrand Russell**. They argue over what it is, mend it, and put it in the window in case the owner comes past. The cat was to have been ginger, but the firm that dyed the cloth made a mistake, and he came out **pink**. There were only **13** episodes. In 1999 it was voted the best children's programme that the BBC had **made**.",
+      "wiki": "Bagpuss",
+      "youtube": "Bagpuss 1974 opening titles Oliver Postgate",
+      "source": "https://en.wikipedia.org/wiki/Bagpuss",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in British television"
+      ]
+    },
+    {
+      "id": "1974-02-13-solzhenitsyn-expelled",
+      "date": "1974-02-13",
+      "topic": "politics",
+      "text": "13 February saw **Aleksandr Solzhenitsyn** put on an aeroplane in Moscow and sent to **Frankfurt**, without being told where he was going. He had been arrested the day before. The KGB had found the manuscript of ***The Gulag Archipelago***, his history of the Soviet prison camps. He had been in them himself. He had won the **Nobel Prize** in 1970. Now he lost his nationality. The novelist **Heinrich Böll** put him up. From 1976 he lived in **Vermont**, in America, and went on writing. He got his citizenship back in 1990, and went home in **1994**.",
+      "wiki": "Aleksandr Solzhenitsyn",
+      "youtube": "Solzhenitsyn expelled 1974 Gulag Archipelago",
+      "source": "https://en.wikipedia.org/wiki/Aleksandr_Solzhenitsyn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1974-02-16-wombling-song",
+      "date": "1974-02-16",
+      "topic": "music",
+      "text": "16 February saw **the Wombles** in the top five for the first time, with ***The Wombling Song***. They were small furry creatures who lived under **Wimbledon Common** and picked up litter. **Elisabeth Beresford** had written about them since 1968, and in 1973 the BBC had made some films, for which **Mike Batt** wrote the tune. His mother made him a costume, and he wore it for most of a week, about London, to get it noticed. It worked. In April they filled the interval at the **Eurovision Song Contest**.",
+      "wiki": "The Wombles",
+      "youtube": "The Wombles Wombling Song 1974 Mike Batt",
+      "source": "https://en.wikipedia.org/wiki/The_Wombles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Eurovision Song Contest 1974"
+      ]
+    },
+    {
+      "id": "1974-02-23-devil-gate-drive",
+      "date": "1974-02-23",
+      "topic": "music",
+      "text": "23 February saw **Suzi Quatro** at number one with ***Devil Gate Drive***, for two weeks. She came from **Detroit**, played the bass guitar, and wore a leather suit. She had been in a group with her sisters when **Mickie Most** saw her and brought her to London. **Nicky Chinn** and **Mike Chapman** wrote this one, and it took over at number one from ***Tiger Feet***, which was also theirs. It was her second in Britain, after ***Can the Can***, and her last. America took little notice of her until she went into ***Happy Days*** in 1977, as **Leather Tuscadero**. The part was that of a singer who played the **bass**.",
+      "wiki": "Devil Gate Drive",
+      "youtube": "Suzi Quatro Devil Gate Drive 1974",
+      "source": "https://en.wikipedia.org/wiki/Devil_Gate_Drive",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Suzi Quatro"
+      ]
+    },
+    {
+      "id": "1974-02-28-february-election",
+      "date": "1974-02-28",
+      "topic": "politics",
+      "text": "28 February saw a general election that no one won. **Edward Heath** had called it over the miners, and asked who governed Britain. The Conservatives got the most votes, 11.87 million, but only **297** seats. **Labour** had 301, and there were 635. It was the first such Parliament since **1929**. The **Liberals**, under **Jeremy Thorpe**, had two and a half times the vote they had got in 1970, and very few seats to show for it. Heath stayed in Downing Street over the weekend and tried to come to terms with them. On 4 March he gave up, and **Harold Wilson** was Prime Minister again. The miners were paid. Everyone knew that there would be another election before **long**, and it came in **October**.",
+      "wiki": "February 1974 United Kingdom general election",
+      "youtube": "February 1974 general election night BBC Heath Wilson",
+      "source": "https://en.wikipedia.org/wiki/February_1974_United_Kingdom_general_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom",
+        "Edward Heath"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19740217/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Devil Gate Drive",
+          "by": "Suzi Quatro"
+        },
+        {
+          "pos": 2,
+          "title": "Tiger Feet",
+          "by": "Mud"
+        },
+        {
+          "pos": 3,
+          "title": "Jealous Mind",
+          "by": "Alvin Stardust"
+        },
+        {
+          "pos": 4,
+          "title": "The Wombling Song",
+          "by": "The Wombles"
+        },
+        {
+          "pos": 5,
+          "title": "The Man Who Sold the World",
+          "by": "Lulu"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 February 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 February 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19740215&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Holiday on the Buses",
+          "by": "£39,683, week 8"
+        },
+        {
+          "pos": 2,
+          "title": "Magnum Force",
+          "by": "£30,798, week 10"
+        },
+        {
+          "pos": 3,
+          "title": "The Sting",
+          "by": "£21,919, week 8"
+        },
+        {
+          "pos": 4,
+          "title": "The Golden Voyage of Sinbad",
+          "by": "£20,243, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "The Satanic Rites of Dracula",
+          "by": "£9,008, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Rebound",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Sports",
+    "headline": "Atari turns Pong on its side and calls it volleyball",
+    "gameplay": "***Rebound*** is ***Pong*** with a net across the middle and the bats at the bottom. A ball falls from the top of the screen, and the two players keep it in the air, sending it over to each other like a volleyball. Which part of the bat it lands on decides where it goes. A point is lost when it reaches the floor on one's own side, or runs off the edge. The first to eleven has won, or to fifteen, if the owner of the machine has set it so. Unlike the ball in *Pong*, this one falls, and most people found that they had been relying on it not to.",
+    "reception": "***Pong*** had been so successful that Atari produced a series of variations on it in 1974. This was one of the first.",
+    "impact": "Atari also sold a kit that would turn an old **Pong** machine into *Rebound*. It came home in 1977, on a cartridge called ***Video Olympics***.",
+    "wiki": "Rebound (video game)",
+    "youtube": "Rebound 1974 Atari arcade volleyball",
+    "source": "https://en.wikipedia.org/wiki/Rebound_(video_game)"
+  }
+};
+window.ALL_DATA['1974-03'] = {
+  "month": "1974-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-03-03-turkish-airlines-981",
+      "date": "1974-03-03",
+      "topic": "business",
+      "text": "3 March saw a Turkish **DC-10** crash into a forest outside **Paris**, on its way to London. All 346 people on it were killed. No accident had ever killed so many. A cargo door at the back had come open in the air. The floor of the cabin gave way, and with it the cables by which the aeroplane was steered. The same thing had happened over **Windsor**, Ontario, in 1972, and that time the pilot had managed to land. The door was known to be a poor one, and had not been put right. It was not usually a full flight. But **British European Airways** was on strike, and many people had changed to it at the last **moment**. About **180** of them were British.",
+      "wiki": "Turkish Airlines Flight 981",
+      "youtube": "Turkish Airlines Flight 981 documentary DC-10 cargo door",
+      "source": "https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_981",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom",
+        "American Airlines Flight 96"
+      ]
+    },
+    {
+      "id": "1974-03-09-hiroo-onoda",
+      "date": "1974-03-09",
+      "topic": "politics",
+      "text": "9 March saw Lieutenant **Hiroo Onoda** surrender, on the island of **Lubang**, in the Philippines. The war had been over for **29 years**. He had been told never to give himself up, and thought that the leaflets saying it had ended were a trick. He had begun with three men. The last was shot in 1972. He lived on stolen rice, and is thought to have killed up to **30** islanders. In February a young traveller, **Norio Suzuki**, had found him. Suzuki had told his friends that he was looking for Lieutenant Onoda, a panda and the abominable snowman, in that order. Onoda would not come without an order, so his old commander, now a **bookseller**, was sent for to give him one.",
+      "wiki": "Hiroo Onoda",
+      "youtube": "Hiroo Onoda surrender 1974 Lubang",
+      "source": "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1974-03-12-abdullah-new-zealand",
+      "date": "1974-03-12",
+      "topic": "wrestling",
+      "text": "12 March saw **Abdullah the Butcher** beat **John da Silva**, in New Zealand, for the British Empire and Commonwealth title. He was billed as the Madman from the Sudan, and never spoke. In fact he was **Larry Shreve**, from **Windsor**, Ontario, one of a large and very poor family. Da Silva was a real wrestler, and the local champion. Abdullah was a large man who hit people with whatever was to hand, and once broke a chair over an opponent and then went on with the leg. He never stayed in one country for long, and was one of the great attractions in **Japan**. English was his native tongue, but the part did not allow him to speak it, so he had a series of managers to do it for **him**.",
+      "wiki": "Abdullah the Butcher",
+      "youtube": "Abdullah the Butcher 1970s wrestling",
+      "source": "https://en.wikipedia.org/wiki/Abdullah_the_Butcher",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1974-03-15-the-exorcist",
+      "date": "1974-03-15",
+      "topic": "film",
+      "text": "15 March saw ***The Exorcist*** in its first weekend in the British cinema chart. **Linda Blair** plays a girl of 12 who is possessed by a devil, and **Max von Sydow** the priest who is sent for. **William Friedkin** directed it, from a book by **William Peter Blatty**. In America there had been long queues in the cold, and reports of people fainting and being sick. One of the scenes that upset them most was not of the devil but of an ordinary medical test. In Britain the **Festival of Light** and local clergy protested against it, which did business no harm. It was the first horror film to be put up for the best picture **Oscar**. ***The Sting*** **won**.",
+      "wiki": "The Exorcist",
+      "youtube": "The Exorcist 1973 trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Exorcist",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Sting"
+      ]
+    },
+    {
+      "id": "1974-03-16-billy-dont-be-a-hero",
+      "date": "1974-03-16",
+      "topic": "music",
+      "text": "16 March saw **Paper Lace** at number one with ***Billy, Don't Be a Hero***, for three weeks. They came from **Nottingham**, and had been on ***Opportunity Knocks***. The writers, **Mitch Murray** and **Peter Callander**, saw them there and offered it to them. A young man goes off to war, and his girl asks him to keep his head down. He does not, and is killed. She is sent a letter to say how proud she should be, and throws it away. Many people took it to be about **Vietnam**, though it has a marching band, soldiers in blue and cavalry, which suggest the American **Civil War**. In America another group, **Bo Donaldson and the Heywoods**, got there **first**.",
+      "wiki": "Billy—Don't Be a Hero",
+      "youtube": "Paper Lace Billy Don't Be a Hero 1974",
+      "source": "https://en.wikipedia.org/wiki/Billy—Don't_Be_a_Hero",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Paper Lace"
+      ]
+    },
+    {
+      "id": "1974-03-20-princess-anne-kidnap",
+      "date": "1974-03-20",
+      "topic": "politics",
+      "text": "20 March saw a man try to kidnap **Princess Anne** in **Pall Mall**, near Buckingham Palace. She was going home with her husband, **Mark Phillips**. **Ian Ball** stopped their car with his own, and shot her bodyguard, **James Beaton**, whose pistol had jammed. He also shot the chauffeur, a journalist who tried to help, and a policeman. He told the Princess that he wanted her to come with him, and meant to ask for two or three million pounds. \"Not bloody **likely**,\" she said. A passing boxer, **Ron Russell**, hit him, and led her away. Everyone lived. Beaton was given the **George Cross**. Ball said that he had wanted the money for the **Health Service**.",
+      "wiki": "Anne, Princess Royal",
+      "youtube": "Princess Anne kidnap attempt 1974 The Mall Ian Ball",
+      "source": "https://en.wikipedia.org/wiki/Anne,_Princess_Royal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-03-29-mariner-10-mercury",
+      "date": "1974-03-29",
+      "topic": "science",
+      "text": "29 March saw **Mariner 10** pass within 703 kilometres of the planet **Mercury**. Nothing had been there before. Mercury is so near the sun that it is hard to look at from here, and hardly anything was known of it. The pictures showed craters all over, very like the **Moon**. The spacecraft had gone by way of **Venus**, and had used the pull of that planet to swing itself towards the next, which had also not been done before. An Italian, **Giuseppe Colombo**, worked out that it could be made to go by again, and it did so twice. By then it had photographed not quite half of the surface. The other half had to wait until **2008**.",
+      "wiki": "Mariner 10",
+      "youtube": "Mariner 10 Mercury 1974 images",
+      "source": "https://en.wikipedia.org/wiki/Mariner_10",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Mercury (planet)"
+      ]
+    },
+    {
+      "id": "1974-03-29-terracotta-army",
+      "date": "1974-03-29",
+      "topic": "science",
+      "text": "29 March saw a farmer named **Yang Zhifa**, his five brothers and a neighbour start to dig a well near **Xi'an**, in China. They came upon pieces of a man, made of baked clay, life size. He turned out to be one of an **army**. It had been buried in about 210 BC with **Qin Shi Huang**, the first emperor, to look after him once he was dead. There are thought to be more than **8,000** soldiers, with horses and chariots, and most are still in the ground. The faces all seem to be different. The tomb itself is under a hill near by, and no one has yet liked to open **it**. The farmers did not get their **well**.",
+      "wiki": "Terracotta Army",
+      "youtube": "Terracotta Army discovery 1974 documentary",
+      "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1974-03-31-british-airways",
+      "date": "1974-03-31",
+      "topic": "business",
+      "text": "31 March saw **BOAC** and **BEA** disappear, and become **British Airways**. BOAC had flown to far places since 1939, and BEA to near ones since 1947. The government owned both, and had been trying to join them up for some years, against the wishes of each. Two small airlines, **Cambrian**, in Cardiff, and **Northeast**, in Newcastle, went in as well. The new airline began to fly **Concorde** in January 1976. It was sold to the public in **1987**. In 2019 one aeroplane was painted in BOAC's colours again, for the **anniversary**.",
+      "wiki": "British Airways",
+      "youtube": "British Airways history 1974 BOAC BEA merger",
+      "source": "https://en.wikipedia.org/wiki/British_Airways",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19740317/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Billy, Don't Be a Hero",
+          "by": "Paper Lace"
+        },
+        {
+          "pos": 2,
+          "title": "The Air That I Breathe",
+          "by": "The Hollies"
+        },
+        {
+          "pos": 3,
+          "title": "The Most Beautiful Girl",
+          "by": "Charlie Rich"
+        },
+        {
+          "pos": 4,
+          "title": "You're Sixteen",
+          "by": "Ringo Starr"
+        },
+        {
+          "pos": 5,
+          "title": "Jealous Mind",
+          "by": "Alvin Stardust"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 March 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 March 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19740315&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ghost Story",
+          "by": "£212,572, week NEW"
+        },
+        {
+          "pos": 2,
+          "title": "The Exorcist",
+          "by": "£24,975, week NEW"
+        },
+        {
+          "pos": 3,
+          "title": "Zardoz",
+          "by": "£10,510, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Magnum Force",
+          "by": "£6,366, week 14"
+        },
+        {
+          "pos": 5,
+          "title": "Holiday on the Buses",
+          "by": "£6,249, week 12"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Spasim",
+    "developer": "Jim Bowery",
+    "publisher": "PLATO network",
+    "platforms": [
+      "PLATO"
+    ],
+    "genre": "Space shooter",
+    "headline": "Thirty-two students share a universe, in three dimensions",
+    "gameplay": "***Spasim*** is short for \"space simulation\". Thirty-two people can play it at once, at terminals joined to one computer, in four teams of eight. Each team has a planetary system. Each player has a spaceship, and sees out of the front of it, with the other ships as outlines in the distance. The position is given in numbers, and to turn one types in an angle. It is not quick. Finding someone is a matter of arithmetic, and by the time it is done they may have left. A second version had teams looking after their own planets, sharing out what there was to live on, and seeing that the people did not revolt. That one rewarded those who helped each other.",
+    "reception": "**Jim Bowery**, who wrote it at the **University of Illinois**, offered a reward to anyone who could prove that it was not the first of its kind.",
+    "impact": "There was one a little earlier, called ***Maze***. The two are generally named together as the start of the first-person **game**.",
+    "wiki": "Spasim",
+    "youtube": "Spasim 1974 PLATO",
+    "source": "https://en.wikipedia.org/wiki/Spasim"
+  }
+};
+window.ALL_DATA['1974-04'] = {
+  "month": "1974-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-04-01-new-counties",
+      "date": "1974-04-01",
+      "topic": "politics",
+      "text": "1 April saw the map of England and Wales redrawn. The **Local Government Act** of 1972 came into force, and the number of councils in England fell from **1,245** to 412. Six new metropolitan counties appeared round the big cities, among them **Merseyside**, **Greater Manchester** and the **West Midlands**. **Rutland** had escaped an earlier plan to abolish it, with the help of a noisy campaign, and did not escape this one. People went to bed in one county and woke in **another**. The new metropolitan councils were abolished in **1986**. Rutland became independent again in **1997**, having been part of Leicestershire for **23 years**.",
+      "wiki": "Local Government Act 1972",
+      "youtube": "1974 local government reorganisation counties Avon Humberside",
+      "source": "https://en.wikipedia.org/wiki/Local_Government_Act_1972",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom",
+        "Rutland"
+      ]
+    },
+    {
+      "id": "1974-04-02-pompidou-dies",
+      "date": "1974-04-02",
+      "topic": "politics",
+      "text": "2 April saw the death, in office, of **Georges Pompidou**, the President of France. He had been ill for some time, and the public had not been told how ill. He had been a schoolmaster and a banker before he became Prime Minister under **Charles de Gaulle**, whom he followed as President in **1969**. He is often held up as an example of how far one can rise in France by doing well at school. He had asked for a centre for modern art to be built in the middle of Paris. It opened in 1977, with its pipes on the outside, and was named after him. **Valéry Giscard d'Estaing** was elected to replace him, and opened **it**.",
+      "wiki": "Georges Pompidou",
+      "youtube": "Georges Pompidou death 1974 news",
+      "source": "https://en.wikipedia.org/wiki/Georges_Pompidou",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Valéry Giscard d'Estaing",
+        "Centre Pompidou"
+      ]
+    },
+    {
+      "id": "1974-04-05-world-league-1974",
+      "date": "1974-04-05",
+      "topic": "wrestling",
+      "text": "5 April saw **New Japan Pro-Wrestling** open its first **World League**, which went on until 8 May. Sixteen men took part: eight Japanese and eight foreigners. In the first round each of the Japanese met each of the visitors, and the best four on either side went through to a second. **Antonio Inoki** won, as he was to do the next year. It was his own company, which he had founded in **1972**. The tournament was dropped and renamed several times, and since 1991 it has been the **G1 Climax**, which still takes up most of every summer. Inoki also did well in those that came **between**.",
+      "wiki": "G1 Climax",
+      "youtube": "Antonio Inoki 1974 World League New Japan",
+      "source": "https://en.wikipedia.org/wiki/G1_Climax",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Antonio Inoki",
+        "New Japan Pro-Wrestling"
+      ]
+    },
+    {
+      "id": "1974-04-05-carrie-novel",
+      "date": "1974-04-05",
+      "topic": "film",
+      "text": "5 April saw the publication of ***Carrie***, the first novel by **Stephen King**. A schoolgirl who is bullied, and has a mother with strong views, finds that she can move things by thinking about them. It does not end well for the school. King had given up after three pages and thrown them away. His wife, **Tabitha**, took them out of the bin and told him to go on. The girl was put together from two he had known at school, and the reports and cuttings that interrupt the story were the part that he enjoyed inventing. **30,000** copies were printed. The paperback did much better, above all after the film of **1976**, and reached four **million**.",
+      "wiki": "Carrie (novel)",
+      "youtube": "Stephen King Carrie novel story behind 1974",
+      "source": "https://en.wikipedia.org/wiki/Carrie_(novel)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1974-04-06-abba-eurovision",
+      "date": "1974-04-06",
+      "topic": "music",
+      "text": "6 April saw **ABBA** win the **Eurovision Song Contest** for Sweden, at the **Dome** in Brighton, with ***Waterloo***. **Katie Boyle** presented it, for the fourth time. Britain was represented by **Olivia Newton-John**, who came fourth, equal with two others. ABBA had tried to get into the contest the year before, with ***Ring Ring***, and had not been chosen. This time they sang in English, and had been listening to British glam rock. Afterwards they had a party in the **Napoleon** suite of the Grand Hotel. The record was number one in Britain in May, and in eight other **countries**. It was Sweden's first win.",
+      "wiki": "Eurovision Song Contest 1974",
+      "youtube": "ABBA Waterloo Eurovision 1974 Brighton",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1974",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "ABBA",
+        "Waterloo (ABBA song)",
+        "1974 in British music"
+      ]
+    },
+    {
+      "id": "1974-04-06-seasons-in-the-sun",
+      "date": "1974-04-06",
+      "topic": "music",
+      "text": "6 April saw **Terry Jacks**, a Canadian, at number one with ***Seasons in the Sun***, for four weeks. A dying man says goodbye to his friend, his father and his daughter. It had begun as a Belgian song by **Jacques Brel**, in 1961, and was a good deal more bitter. In that one the man also has something to say to his wife, and to the friend she had been seeing. An American poet, **Rod McKuen**, put it into English. Jacks thought that it was too macabre, and changed it, with a friend in mind who had leukaemia. He came to say that all the words were his own. About five in six of them were **not**. **Westlife** took it to number one again at Christmas **1999**.",
+      "wiki": "Seasons in the Sun",
+      "youtube": "Terry Jacks Seasons in the Sun 1974",
+      "source": "https://en.wikipedia.org/wiki/Seasons_in_the_Sun",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British music"
+      ]
+    },
+    {
+      "id": "1974-04-08-hank-aaron-715",
+      "date": "1974-04-08",
+      "topic": "sport",
+      "text": "8 April saw **Hank Aaron** hit the 715th home run of his career, in Atlanta, in front of 53,775 people. It was one more than **Babe Ruth**, who had held the record since before the war. Some Americans did not want it broken by a black man, and Aaron and his family had been sent a great many **threats**. The ball, from **Al Downing** of the Dodgers, came down among his own side's relief pitchers, and **Tom House** caught it. Two students ran on to the field and ran part of the way round with him. He retired in 1976 with **755**. The record lasted until **2007**.",
+      "wiki": "Hank Aaron",
+      "youtube": "Hank Aaron 715th home run 1974 Vin Scully",
+      "source": "https://en.wikipedia.org/wiki/Hank_Aaron",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1974-04-24-leeds-champions",
+      "date": "1974-04-24",
+      "topic": "sport",
+      "text": "24 April saw **Leeds United** become champions of England for the second time. The first had been in **1969**. **Don Revie** had taken them over in 1961, when they were in the second division and not doing well in that. He dressed them in white, after **Real Madrid**, and **Billy Bremner** was the captain. They came second in their first season back in the First Division, and were second a good many times after that. It was Revie's last season with them. In July he went to manage **England**, and Leeds appointed **Brian Clough**, who had said for years what he thought of them. It lasted 44 **days**.",
+      "wiki": "Leeds United F.C.",
+      "youtube": "Leeds United 1974 champions Don Revie",
+      "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in the United Kingdom",
+        "Don Revie",
+        "Brian Clough"
+      ]
+    },
+    {
+      "id": "1974-04-25-carnation-revolution",
+      "date": "1974-04-25",
+      "topic": "politics",
+      "text": "25 April saw army officers overthrow the government of **Portugal**, which had been a dictatorship since the time of **António Salazar**. They were weary of fighting in Africa to keep the colonies. The signal was given on the radio, with two songs. The first was ***E Depois do Adeus***, which had just been Portugal's entry in **Eurovision**, and had got three points. It did better this time. The prime minister, **Marcelo Caetano**, gave in within the day. The army asked people to stay indoors, and thousands came out instead. It was the season for carnations, and the soldiers put them in their **guns**. Most of the African colonies were independent by the end of **1975**.",
+      "wiki": "Carnation Revolution",
+      "youtube": "Carnation Revolution Portugal 1974 documentary",
+      "source": "https://en.wikipedia.org/wiki/Carnation_Revolution",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Eurovision Song Contest 1974",
+        "Marcelo Caetano"
+      ]
+    },
+    {
+      "id": "1974-04-27-denis-law-backheel",
+      "date": "1974-04-27",
+      "topic": "sport",
+      "text": "27 April saw **Manchester United** relegated, six years after they had won the European Cup. They were at home to **Manchester City**, for whom **Denis Law** was now playing. He had been one of United's great **forwards**. With nine minutes left the ball reached him in front of the goal, with his back to it, and he put it in with his heel. He did not celebrate, and walked off with his head down. The crowd came on to the pitch and the match was stopped, but the result stood. As it turned out, the other scores that day would have sent United down in **any** case. It was **Birmingham City** and **West Ham** who had really done it, but no one remembers **them**.",
+      "wiki": "Denis Law",
+      "youtube": "Denis Law backheel Manchester City United 1974",
+      "source": "https://en.wikipedia.org/wiki/Denis_Law",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom",
+        "1973–74 Manchester United F.C. season"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19740421/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Seasons in the Sun",
+          "by": "Terry Jacks"
+        },
+        {
+          "pos": 2,
+          "title": "Waterloo",
+          "by": "ABBA"
+        },
+        {
+          "pos": 3,
+          "title": "The Cat Crept In",
+          "by": "Mud"
+        },
+        {
+          "pos": 4,
+          "title": "Remember You're a Womble",
+          "by": "The Wombles"
+        },
+        {
+          "pos": 5,
+          "title": "Angel Face",
+          "by": "The Glitter Band"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (19–21 April 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 April 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19740419&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Herbie Rides Again",
+          "by": "£202,530, week 10"
+        },
+        {
+          "pos": 2,
+          "title": "Captain Kronos – Vampire Hunter",
+          "by": "£60,990, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "American Graffiti",
+          "by": "£30,129, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Ghost Story",
+          "by": "£26,877, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "The Exorcist",
+          "by": "£2,300, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "TV Basketball",
+    "developer": "Taito",
+    "publisher": "Taito / Midway",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Sports",
+    "headline": "Two players a side, and for the first time they have arms",
+    "gameplay": "***TV Basketball*** was designed by **Tomohiro Nishikado**, who was tired of rectangles. Until now the players in a video game had been bats, lines or dots. He took what he called a typical game of ***Pong*** and rearranged the shapes until they looked like objects: a basket, and people. The play is not very different from what had gone before. The ball still went back and forth, and the score still went up. What had changed was that one could see at a glance which sport it was, without having to read the name on the side of the cabinet. Characters made out of pictures, and not out of blocks, were what every later game would use.",
+    "reception": "**Taito** sold it in Japan, and in Europe as plain *Basketball*. **Midway** took it on in America, as ***TV Basketball***.",
+    "impact": "It was the first video game to show human figures. **Nishikado** went on to ***Space Invaders***, where he went back to shooting at things that were **not**.",
+    "wiki": "Tomohiro Nishikado",
+    "youtube": "Taito Basketball 1974 arcade TV Basketball Midway",
+    "source": "https://en.wikipedia.org/wiki/Tomohiro_Nishikado",
+    "also": [
+      "1974 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1974-05'] = {
+  "month": "1974-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-05-01-ramsey-sacked",
+      "date": "1974-05-01",
+      "topic": "sport",
+      "text": "1 May saw Sir **Alf Ramsey** dismissed as manager of England, after 11 years. In **1966** he had won the World Cup. In October 1973 England had needed to beat **Poland** at Wembley to reach the next one, attacked for most of the night, and drew. He never forgave the Football Association. **Joe Mercer** looked after the team until a new man could be found. Before England asked for him, Ramsey had taken **Ipswich Town** from the third division to the championship. He is the only person to have been put into the English Football Hall of Fame **twice**, once as a manager and once as a player. By the second time he had been dead for eleven **years**.",
+      "wiki": "Alf Ramsey",
+      "youtube": "Alf Ramsey sacked 1974 England manager",
+      "source": "https://en.wikipedia.org/wiki/Alf_Ramsey",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom",
+        "Joe Mercer"
+      ]
+    },
+    {
+      "id": "1974-05-04-fa-cup-final",
+      "date": "1974-05-04",
+      "topic": "sport",
+      "text": "4 May saw **Liverpool** beat **Newcastle United** 3–0 in the FA Cup final. **Kevin Keegan** scored twice, and **Steve Heighway** once. Newcastle's forwards, **Malcolm Macdonald** and **John Tudor**, had told the newspapers how easily they would win. They hardly touched the ball. **David Coleman**, on the BBC, said that their defence had been stripped naked. Newcastle were fortunate to be there at all. In the quarter-final their supporters had run on to the pitch while they were losing 3–1 to **Nottingham Forest**, and after the delay they had won 4–3. The match was ordered to be played again. **Bill Shankly** retired from Liverpool in **July**.",
+      "wiki": "1974 FA Cup final",
+      "youtube": "1974 FA Cup final Liverpool Newcastle Keegan",
+      "source": "https://en.wikipedia.org/wiki/1974_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Kevin Keegan",
+        "Bill Shankly"
+      ]
+    },
+    {
+      "id": "1974-05-06-willy-brandt-resigns",
+      "date": "1974-05-06",
+      "topic": "politics",
+      "text": "6 May saw **Willy Brandt** resign as Chancellor of West Germany. One of his closest assistants, **Günter Guillaume**, had been arrested twelve days earlier as an East German spy. The security service had suspected him for about a year, and had asked Brandt to carry on as though nothing were the matter, so he had taken Guillaume on **holiday** with him. Brandt had won the Nobel Peace Prize in 1971 for his work for peace in Europe. The East Germans said later that they had not wished to bring him down, and that it was one of the worst mistakes they had made. Guillaume got 13 years, and was exchanged in **1981**. **Helmut Schmidt** became **Chancellor**.",
+      "wiki": "Willy Brandt",
+      "youtube": "Willy Brandt resignation 1974 Guillaume affair",
+      "source": "https://en.wikipedia.org/wiki/Willy_Brandt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Günter Guillaume",
+        "Helmut Schmidt"
+      ]
+    },
+    {
+      "id": "1974-05-06-west-coast-electric",
+      "date": "1974-05-06",
+      "topic": "business",
+      "text": "6 May saw electric trains begin to run all the way from London to **Glasgow**. The wires had reached **Manchester** and **Liverpool** in the sixties, and had now been put up over the hills from **Weaver Junction**, near Crewe. British Rail built 36 new engines for it, of a class called the **87**. The line has more bends than is convenient for going fast. British Rail's next plan was a train that would lean over at the **corners**. This took somewhat **longer**.",
+      "wiki": "West Coast Main Line",
+      "youtube": "West Coast Main Line electrification 1974 Electric Scots",
+      "source": "https://en.wikipedia.org/wiki/West_Coast_Main_Line",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1974 in the United Kingdom",
+        "Advanced Passenger Train"
+      ]
+    },
+    {
+      "id": "1974-05-08-valiants-wwwf",
+      "date": "1974-05-08",
+      "topic": "wrestling",
+      "text": "8 May saw **Jimmy** and **Johnny Valiant** beat **Tony Garea** and **Dean Ho** for the WWWF tag team title, on ***All-Star Wrestling***. Garea was from New Zealand. He and Ho had held it for five and a half months. The Valiants were the villains, and very good at it. They held the title for 370 days, and lost it to **Dominic DeNucci** and **Victor Rivera** in May 1975. It was a record that lasted for **fourteen** years, until **Demolition**. Johnny won the title again in 1979, with a third brother, **Jerry**. He was not a relation **either**.",
+      "wiki": "Valiant Brothers",
+      "youtube": "Valiant Brothers WWWF tag team champions 1974 Garea Ho",
+      "source": "https://en.wikipedia.org/wiki/Valiant_Brothers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Tony Garea",
+        "Johnny Valiant",
+        "1974 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1974-05-13-flair-crockett-debut",
+      "date": "1974-05-13",
+      "topic": "wrestling",
+      "text": "13 May saw **Ric Flair**, who was 25, wrestle for the first time for **Jim Crockett**, in the south-east of America, and beat **Abe Jacobs**. **Verne Gagne** had trained him. Shortly afterwards he and **Rip Hawk** won the Mid-Atlantic tag team title in **Greensboro**, from **Bob Bruggers** and **Paul Jones**. They lost it in December. In 1975 he was in an aeroplane that crashed, broke his back in three places, and was told that he would not wrestle again. He was soon back, and calling himself the **Nature Boy**. He was world champion 16 times, by one way of counting, and went on wrestling for about fifty **years**.",
+      "wiki": "Ric Flair",
+      "youtube": "Ric Flair 1974 Mid-Atlantic wrestling young",
+      "source": "https://en.wikipedia.org/wiki/Ric_Flair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1974-05-17-dublin-monaghan-bombs",
+      "date": "1974-05-17",
+      "topic": "politics",
+      "text": "17 May saw three car bombs go off in **Dublin**, in the Friday rush hour, and a fourth an hour and a half later in **Monaghan**. They killed 34 people, and injured almost 300. It was the worst day of the Troubles, north or south. Most of the dead were young women on their way home. The youngest was four and a half months old, and the oldest **80**. There had been no warning. The bombs were the work of loyalists from the North, the **Ulster Volunteer Force**, though it did not say so until **1993**. An Irish inquiry looked into whether members of the British security forces had helped, and complained that Britain would not hand over all its **papers**. No one has ever been **charged**.",
+      "wiki": "Dublin and Monaghan bombings",
+      "youtube": "Dublin and Monaghan bombings 1974 documentary",
+      "source": "https://en.wikipedia.org/wiki/Dublin_and_Monaghan_bombings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-05-18-smiling-buddha",
+      "date": "1974-05-18",
+      "topic": "science",
+      "text": "18 May saw **India** explode a nuclear bomb, under the desert of **Rajasthan**, at Pokhran. The code name was **Smiling Buddha**. **Indira Gandhi**, the prime minister, had kept it so secret that the defence minister heard of it only a few days before. India said that it was a peaceful nuclear explosion. The plutonium came from a reactor that **Canada** had given, with heavy water from the **United States**. India was the first country to do it outside the permanent members of the Security Council. It waited 24 years before setting off **another**. No one called those **peaceful**.",
+      "wiki": "Smiling Buddha",
+      "youtube": "Smiling Buddha 1974 India nuclear test Pokhran",
+      "source": "https://en.wikipedia.org/wiki/Smiling_Buddha",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Pokhran-II"
+      ]
+    },
+    {
+      "id": "1974-05-18-sugar-baby-love",
+      "date": "1974-05-18",
+      "topic": "music",
+      "text": "18 May saw **the Rubettes** at number one with ***Sugar Baby Love***, for four weeks. When it was recorded they did not exist. **Wayne Bickerton** and **Tony Waddington**, who had once been in a group with **Pete Best**, wrote it, and used session musicians. **Showaddywaddy** turned it down. It was then offered to the men who had played on it, if they would become a group. Three of them **did**. **Paul Da Vinci**, whose voice is the very high one at the beginning, did not, as he had signed to make records by himself. The song had been meant for the **Eurovision Song Contest**. That year Eurovision managed quite well without **it**.",
+      "wiki": "Sugar Baby Love",
+      "youtube": "The Rubettes Sugar Baby Love 1974 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Sugar_Baby_Love",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British music"
+      ]
+    },
+    {
+      "id": "1974-05-24-duke-ellington-dies",
+      "date": "1974-05-24",
+      "topic": "music",
+      "text": "24 May saw the death of **Duke Ellington**, in New York, at 75. He had led a band since **1924**, and had never let it stop. Many leaders wrote tunes and gave them to the players. Ellington listened to how each of his men played, and wrote for that. **Johnny Hodges**, on the saxophone, had ***Jeep's Blues***. He became known through the radio, from the **Cotton Club** in Harlem. Among his pieces were ***Mood Indigo*** and ***Sophisticated Lady***. **Billy Strayhorn** wrote with him for nearly thirty years. His son, **Mercer**, who had been managing the business, took over, and kept the band going for another **twenty**.",
+      "wiki": "Duke Ellington",
+      "youtube": "Duke Ellington Take the A Train",
+      "source": "https://en.wikipedia.org/wiki/Duke_Ellington",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1974-05-28-ulster-workers-strike",
+      "date": "1974-05-28",
+      "topic": "politics",
+      "text": "28 May saw the end of the government of Northern Ireland, after five months. It had been the first in which Protestants and Catholics shared power. A body called the **Ulster Workers' Council** had called a general strike against it, and against giving **Dublin** a say. Its supporters blocked the roads. What counted was the power station at **Ballylumford**, as those who worked there could turn the lights off. **Harold Wilson** went on television and called the strikers **spongers**, and the next day people wore small pieces of sponge in their lapels. **Brian Faulkner**, who led the government, gave **up**. It took another 24 years to agree on something of the kind, and **Seamus Mallon** called that Sunningdale for slow **learners**.",
+      "wiki": "Ulster Workers' Council strike",
+      "youtube": "Ulster Workers' Council strike 1974 documentary",
+      "source": "https://en.wikipedia.org/wiki/Ulster_Workers'_Council_strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom",
+        "Sunningdale Agreement"
+      ]
+    },
+    {
+      "id": "1974-05-28-muraco-brisco",
+      "date": "1974-05-28",
+      "topic": "wrestling",
+      "text": "28 May saw **Don Muraco**, who was 24, wrestle the world champion, **Jack Brisco**, in Florida. The two looked very much alike. Brisco's way of finishing a match was the **figure-four leglock**, in which the other man's legs are crossed over one another and pulled. Muraco managed to turn it over, so that it was Brisco who was being hurt. He was then disqualified, and Brisco kept the title, but everyone remembered the hold and not the result. Muraco had been a champion wrestler at school in **Hawaii**. In the 1980s he was one of the leading villains of the **WWF**, and once ate a sandwich while beating **someone**.",
+      "wiki": "Don Muraco",
+      "youtube": "Jack Brisco NWA champion 1974 Florida wrestling",
+      "source": "https://en.wikipedia.org/wiki/Don_Muraco",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19740519/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sugar Baby Love",
+          "by": "The Rubettes"
+        },
+        {
+          "pos": 2,
+          "title": "Shang-a-Lang",
+          "by": "Bay City Rollers"
+        },
+        {
+          "pos": 3,
+          "title": "This Town Ain't Big Enough for Both of Us",
+          "by": "Sparks"
+        },
+        {
+          "pos": 4,
+          "title": "Don't Stay Away Too Long",
+          "by": "Peters and Lee"
+        },
+        {
+          "pos": 5,
+          "title": "The Night Chicago Died",
+          "by": "Paper Lace"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (17–19 May 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 May 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19740517&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Herbie Rides Again",
+          "by": "£60,176, week 14"
+        },
+        {
+          "pos": 2,
+          "title": "Captain Kronos – Vampire Hunter",
+          "by": "£6,516, week 7"
+        },
+        {
+          "pos": 3,
+          "title": "The Exorcist",
+          "by": "£2,500, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gran Trak 10",
+    "developer": "Cyan Engineering",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "A steering wheel, a gear stick, and no one else on the road",
+    "gameplay": "***Gran Trak 10*** shows a racing track from above, marked out in white dots. The player drives round it alone, against the clock, and tries to pass as many checkpoints as possible before the time runs out. It has a steering wheel, two pedals and a gear stick. Hitting one of the pylons sends the car into a spin, and wastes a second or two. There is also a patch of **oil**, on which the steering does nothing at all. There is no one else in the race, but there is quite enough to do. **Nolan Bushnell** had wanted to make a driving game when he founded Atari, and had been advised to begin with something simpler. That was ***Pong***.",
+    "reception": "It sold well. Unhappily, someone at **Atari** had got the sums wrong, and at first each one was sold for **$100** less than it had cost.",
+    "impact": "The pictures were kept in a chip, instead of being built out of dozens of diodes, and other games soon did the **same**.",
+    "wiki": "Gran Trak 10",
+    "youtube": "Gran Trak 10 1974 Atari arcade",
+    "source": "https://en.wikipedia.org/wiki/Gran_Trak_10"
+  }
+};
+window.ALL_DATA['1974-06'] = {
+  "month": "1974-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-06-01-flixborough",
+      "date": "1974-06-01",
+      "topic": "politics",
+      "text": "1 June saw a chemical works blow up at **Flixborough**, near Scunthorpe. It killed 28 people, and badly injured 36. The works made a chemical for **nylon**. One of its reactors had cracked and been taken out, and a temporary pipe was put in to fill the gap, so that work could go on. No one who understood the matter had been asked, as the post of works **engineer** had been empty since January. A cloud of gas escaped on the Saturday afternoon, and caught **fire**. All 18 people in the control room died. About a **thousand** buildings were damaged. The offices, which on a weekday would have been full, were **empty**.",
+      "wiki": "Flixborough disaster",
+      "youtube": "Flixborough disaster 1974 news",
+      "source": "https://en.wikipedia.org/wiki/Flixborough_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-06-05-snow-knight-derby",
+      "date": "1974-06-05",
+      "topic": "sport",
+      "text": "5 June saw **Snow Knight** win the **Derby**, at 50 to 1. **Brian Taylor** rode him. He was an excitable horse, and had thrown Taylor off in the paddock and fought with the men at the starting gate. He went to the front at **Tattenham Corner**, and won by two lengths. He had been bred by **Claude Lilley**, a cloth manufacturer in Derbyshire. In the autumn he was sold to Canada, for a reported million dollars, and lost his first three races there. **MacKenzie Miller**, in America, then spent some months calming him down, and in 1975 he was champion turf horse of the United **States**. They had perhaps not been told about the **paddock**.",
+      "wiki": "Snow Knight",
+      "youtube": "Snow Knight 1974 Epsom Derby",
+      "source": "https://en.wikipedia.org/wiki/Snow_Knight",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-06-08-pertwee-leaves",
+      "date": "1974-06-08",
+      "topic": "film",
+      "text": "8 June saw **Jon Pertwee** leave ***Doctor Who***, at the end of ***Planet of the Spiders***, and turn into **Tom Baker**. He had been the third Doctor since 1970. His was a man of action, with a frilled shirt and an old yellow car called **Bessie**. His friend **Roger Delgado**, who played the **Master**, had been killed in a car accident the year before, and others were going. He also had a bad back, and had asked for more money, which was refused. Two weeks later he was presenting a game show, ***Whodunnit?*** In 1979 he became **Worzel Gummidge**, a scarecrow. Baker, who had been working on a building site, stayed for seven **years**.",
+      "wiki": "Jon Pertwee",
+      "youtube": "Doctor Who 1974 Planet of the Spiders regeneration Pertwee Tom Baker",
+      "source": "https://en.wikipedia.org/wiki/Jon_Pertwee",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in British television",
+        "Tom Baker",
+        "Third Doctor"
+      ]
+    },
+    {
+      "id": "1974-06-10-duke-of-gloucester",
+      "date": "1974-06-10",
+      "topic": "deaths",
+      "text": "10 June saw the death of **Prince Henry, Duke of Gloucester**, at 74, at Barnwell Manor in Northamptonshire. He was the last of the sons of **George V**. Two of his brothers had been kings, and a third, the **Duke of Kent**, had been killed in the war. He had wanted to spend his life in the army, and had been allowed to until 1936, when **Edward VIII** abdicated and there was suddenly a shortage of princes. He was **Governor-General** of Australia from 1945 to 1947. He had not been seen in public for seven years, after a number of strokes. His elder son, **William**, had been killed in an air race in 1972, so the title went to the younger, **Richard**, who was an **architect**.",
+      "wiki": "Prince Henry, Duke of Gloucester",
+      "youtube": "Prince Henry Duke of Gloucester 1974",
+      "source": "https://en.wikipedia.org/wiki/Prince_Henry,_Duke_of_Gloucester",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1974 in the United Kingdom",
+        "Prince William of Gloucester",
+        "Prince Richard, Duke of Gloucester"
+      ]
+    },
+    {
+      "id": "1974-06-13-world-cup-opens",
+      "date": "1974-06-13",
+      "topic": "sport",
+      "text": "13 June saw the **World Cup** begin, in West Germany, without England. **Scotland** were there, for the first time in 16 years. They beat **Zaire** 2–0 and drew with **Brazil** and **Yugoslavia**, and went home without having lost a match, because the others had scored more against Zaire. Yugoslavia had scored **nine**. The Zairean players had not been paid, and against Brazil were threatened with exile if they lost by four. They lost by three. There was a new trophy, by an Italian, **Silvio Gazzaniga**, since Brazil had won the old one for the third time in 1970 and been allowed to **keep** it. **West Germany** won the new **one**.",
+      "wiki": "1974 FIFA World Cup",
+      "youtube": "1974 World Cup Scotland Brazil Zaire highlights",
+      "source": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Scotland national football team"
+      ]
+    },
+    {
+      "id": "1974-06-15-red-lion-square",
+      "date": "1974-06-15",
+      "topic": "politics",
+      "text": "15 June saw **Kevin Gately**, who was 20, die after a demonstration in **Red Lion Square**, in London. The **National Front** was marching to a meeting at Conway Hall, to demand that immigrants be sent home. Another march was held against it. Some of those on this one tried to break through the police, and there was fighting. Gately was a student at **Warwick**, and very tall. He belonged to no party, and had never been on a march before. He had been hit on the head, and it has never been settled by what. He was the first person to die at a demonstration in Britain for at least 55 years. **Lord Scarman**, who held the inquiry, found that one of the left-wing **groups** had started it.",
+      "wiki": "Death of Kevin Gately",
+      "youtube": "Red Lion Square 1974 Kevin Gately",
+      "source": "https://en.wikipedia.org/wiki/Death_of_Kevin_Gately",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-06-15-the-streak",
+      "date": "1974-06-15",
+      "topic": "music",
+      "text": "15 June saw **Ray Stevens** at number one with ***The Streak***, for one week. Running through public places with nothing on had become a fashion. A man did it at the **Oscars**, behind **David Niven**. Stevens had read a short piece about it in a magazine on an aeroplane, and made some notes. Before he had finished, the whole country was doing it, and by the time that his record was out there were fifteen others on the subject. In his a reporter tries to interview a witness, who keeps telling his wife, **Ethel**, not to look. She looks. It was number one in America as **well**. Stevens never explained what had become of the other **fifteen**.",
+      "wiki": "The Streak (song)",
+      "youtube": "Ray Stevens The Streak 1974",
+      "source": "https://en.wikipedia.org/wiki/The_Streak_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1974 in British music",
+        "46th Academy Awards"
+      ]
+    },
+    {
+      "id": "1974-06-17-parliament-bomb",
+      "date": "1974-06-17",
+      "topic": "politics",
+      "text": "17 June saw a bomb go off in the **Houses of Parliament**, in a corner of **Westminster Hall**, at half past eight in the morning. The **IRA** had rung the Press Association six minutes before, and used a code word. The bomb weighed about 20 pounds, and seems to have broken a gas main, as there was a large fire. **Eleven** people were hurt. A canteen and some offices were destroyed. The hall itself, which was begun in **1097** and is known for its wooden roof, was hardly touched. It was the beginning of a new campaign of bombs in England, which lasted until the end of **1975**. By the end of 1974 it had killed 28 people, 21 of them in **Birmingham**.",
+      "wiki": "1974 Houses of Parliament bombing",
+      "youtube": "Westminster Hall bomb 1974 news",
+      "source": "https://en.wikipedia.org/wiki/1974_Houses_of_Parliament_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom",
+        "Westminster Hall"
+      ]
+    },
+    {
+      "id": "1974-06-26-first-barcode",
+      "date": "1974-06-26",
+      "topic": "tech",
+      "text": "26 June saw a **barcode** read at the till of a shop for the first time. It was at **Marsh's** supermarket in Troy, Ohio, at a minute past eight in the morning, and it was on ten packets of **Wrigley's Juicy Fruit** chewing gum. They cost **67 cents**. There were other things in the basket, and the gum was simply what came out first. The American grocers had wanted something of the sort for years, and in 1973 had chosen a design by **George Laurer**, of IBM. The idea of black lines went back to 1949, when **Norman Woodland** drew some in the sand on a beach, thinking about Morse code. The gum is in the **Smithsonian**. Or rather a copy is. History does not say who **chewed** the other.",
+      "wiki": "Universal Product Code",
+      "youtube": "first barcode scanned Wrigley Juicy Fruit 1974 Marsh supermarket",
+      "source": "https://en.wikipedia.org/wiki/Universal_Product_Code",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Barcode"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19740616/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Always Yours",
+          "by": "Gary Glitter"
+        },
+        {
+          "pos": 2,
+          "title": "The Streak",
+          "by": "Ray Stevens"
+        },
+        {
+          "pos": 3,
+          "title": "Hey Rock and Roll",
+          "by": "Showaddywaddy"
+        },
+        {
+          "pos": 4,
+          "title": "There's a Ghost in My House",
+          "by": "R. Dean Taylor"
+        },
+        {
+          "pos": 5,
+          "title": "Judy Teen",
+          "by": "Cockney Rebel"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (14–16 June 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 June 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19740614&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Herbie Rides Again",
+          "by": "£5,127, week 18"
+        },
+        {
+          "pos": 2,
+          "title": "The Exorcist",
+          "by": "£2,600, week 14"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Trader",
+    "developer": "Dave Kaufman",
+    "publisher": "People's Computer Company",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Trading",
+    "headline": "Buy uranium here, sell it there, and argue about the price",
+    "gameplay": "***Star Trader*** has a map of the galaxy, which it prints out, and nothing else to look at. Each player goes from star to star buying and selling. There are six things to trade: uranium, metals, gems, software, heavy equipment and medicines. The planets are not all equally advanced, and what they make, and what they want, depends on that. The price is not fixed. Haggling over it is a large part of the game, and the computer is never in a hurry. As time goes on the planets develop, and want different things, and new ones are found. There is nothing to shoot, and no one to shoot **at**. The winner is whoever has made the most by the end.",
+    "reception": "**Dave Kaufman** wrote it in 1973, in BASIC. The program was printed in the company's newsletter in January 1974, for people to type in themselves.",
+    "impact": "Later games in which one trades between the stars, from ***Trade Wars*** to ***Elite***, owe something to it. Most of them added **guns**.",
+    "wiki": "Star Trader",
+    "youtube": "Star Trader 1974 BASIC game",
+    "source": "https://en.wikipedia.org/wiki/Star_Trader"
+  }
+};
+window.ALL_DATA['1974-07'] = {
+  "month": "1974-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-07-03-revie-england",
+      "date": "1974-07-03",
+      "topic": "sport",
+      "text": "3 July saw **Don Revie** agree to become manager of **England**, for £200,000 a year. He had been at **Leeds United** for 13 years, and had just won the League. His team was growing old, and he would have had to break it up. He was loved at the club, but not by all of its directors, who appointed his fiercest critic, **Brian Clough**, to replace him. Revie did not take England to a World Cup or to the finals of anything. In **1977** he left, without telling the Football Association, to manage the United Arab Emirates for a good deal of money. He sold the story to the ***Daily Mail***, which is how his employers found **out**.",
+      "wiki": "Don Revie",
+      "youtube": "Don Revie appointed England manager 1974",
+      "source": "https://en.wikipedia.org/wiki/Don_Revie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-07-06-wimbledon",
+      "date": "1974-07-06",
+      "topic": "sport",
+      "text": "6 July saw **Jimmy Connors**, who was 21, win Wimbledon, beating **Ken Rosewall**, who was 39, by 6–1, 6–1, 6–4. Rosewall had first been in the final in **1954**, when Connors was a year old. **Chris Evert**, who was 19, won the women's title the day before. She and Connors were engaged to be married, and this was thought very suitable. The wedding was to be in **November**, and did not take place. He got **£10,000** for it, and she got £7,000. Connors won three of the four great championships in 1974. He had not been allowed into the other one, the **French**, which was the only one missing. He did not give up playing until **1996**.",
+      "wiki": "1974 Wimbledon Championships",
+      "youtube": "Jimmy Connors Ken Rosewall 1974 Wimbledon final",
+      "source": "https://en.wikipedia.org/wiki/1974_Wimbledon_Championships",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Jimmy Connors",
+        "Chris Evert",
+        "Ken Rosewall"
+      ]
+    },
+    {
+      "id": "1974-07-07-world-cup-final",
+      "date": "1974-07-07",
+      "topic": "sport",
+      "text": "7 July saw **West Germany** win the World Cup, in Munich, beating the **Netherlands** 2–1. The Dutch had been much the best team to watch. They were given a penalty in the second minute, for a foul on **Johan Cruyff**, and **Johan Neeskens** scored it. The referee, **Jack Taylor**, was an Englishman who had left school at 14 to work in his father's butcher's **shop**. **Franz Beckenbauer**, the German captain, reminded him that he was an Englishman. In the 25th minute he gave a penalty to the Germans as well, and **Paul Breitner** scored. **Gerd Müller** got the winning goal just before half-time. Five of the Germans now had a bronze, a silver and a gold medal from three World Cups in a row. The Dutch lost the next final **too**.",
+      "wiki": "1974 FIFA World Cup final",
+      "youtube": "1974 World Cup final West Germany Netherlands Cruyff",
+      "source": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Jack Taylor (referee)"
+      ]
+    },
+    {
+      "id": "1974-07-12-shankly-retires",
+      "date": "1974-07-12",
+      "topic": "sport",
+      "text": "12 July saw **Bill Shankly** retire as manager of **Liverpool**, after 15 years. He had found them in the second division, and had been there long enough to win nearly everything. Hardly anyone had expected it. The club's secretary, **Peter Robinson**, had heard him talk of retiring before and thought little of it, and then tried to talk him out of it. His wife, **Nessie**, had asked him to stop a year earlier. He had felt tired in the dressing room after the Cup final, though Liverpool had won it 3–0. His assistant, **Bob Paisley**, took over on 26 July, not very willingly, and won the **European Cup** three times. That was the one thing Shankly was sorry not to have **done**.",
+      "wiki": "Bill Shankly",
+      "youtube": "Bill Shankly retirement 1974 Liverpool press conference",
+      "source": "https://en.wikipedia.org/wiki/Bill_Shankly",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom",
+        "Bob Paisley"
+      ]
+    },
+    {
+      "id": "1974-07-17-tower-bomb",
+      "date": "1974-07-17",
+      "topic": "politics",
+      "text": "17 July saw a bomb go off in the **Tower of London**, which was full of summer visitors. It had been put beside the wooden carriage of an old bronze cannon, in the Mortar Room of the **White Tower**. One person was killed, **Dorothy Household**, and 41 were hurt, a dozen of them children. Several lost arms or legs. Some men who were putting up **scaffolding** near by got people out. No one ever said that they had done it, but it was taken to be the **IRA**, which had bombed Parliament a month earlier. Another bomb had gone off the same day outside a government building in south London. Irish bombers had been to the Tower before, in the **1880s**, and that time no one was **killed**.",
+      "wiki": "1974 Tower of London bombing",
+      "youtube": "Tower of London bomb 1974 news",
+      "source": "https://en.wikipedia.org/wiki/1974_Tower_of_London_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom",
+        "Fenian dynamite campaign"
+      ]
+    },
+    {
+      "id": "1974-07-20-cyprus-invasion",
+      "date": "1974-07-20",
+      "topic": "politics",
+      "text": "20 July saw **Turkey** land troops in **Cyprus**. Five days before, officers who wanted the island to be part of Greece had overthrown the president, **Archbishop Makarios**, and put in **Nikos Sampson**. The generals who ruled Greece had arranged it. Turkey said that a treaty gave it the right to step in. The generals in **Athens** fell within days, and Greece had an elected government again. That might have been the end. But in **August** the Turkish army moved forward, and took more than a third of the island. About **150,000** Greek Cypriots had to leave the north, and later 60,000 Turkish Cypriots the south. The line where the fighting stopped is still **there**.",
+      "wiki": "Turkish invasion of Cyprus",
+      "youtube": "Turkish invasion of Cyprus 1974 documentary",
+      "source": "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 Cypriot coup d'état",
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-07-24-lawler-king",
+      "date": "1974-07-24",
+      "topic": "wrestling",
+      "text": "24 July saw **Jerry Lawler**, who was 24, beat **Jackie Fargo** for the Southern title, and call himself the **King** from then on. Fargo had taught him the business. He was the great favourite in **Memphis**, with blond hair and a walk of his own, the Fargo Strut, and had won 45 tag team titles in his time. Lawler had been a disc jockey, and came to the notice of the promoters because he could **draw**. He went on to win dozens of titles, in one place or another. In **1982** he was better known for having slapped a **comedian**, Andy Kaufman, on television.",
+      "wiki": "Jerry Lawler",
+      "youtube": "Jerry Lawler Jackie Fargo 1974 Memphis wrestling",
+      "source": "https://en.wikipedia.org/wiki/Jerry_Lawler",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jackie Fargo",
+        "Andy Kaufman"
+      ]
+    },
+    {
+      "id": "1974-07-27-rock-your-baby",
+      "date": "1974-07-27",
+      "topic": "music",
+      "text": "27 July saw **George McCrae** at number one with ***Rock Your Baby***, for three weeks. It had taken over from ***She***, by **Charles Aznavour**, which had been written for a television series and had never been much of a hit in France. This was one of the first **disco** records to do so well. **Harry Casey** and **Richard Finch**, of **KC and the Sunshine Band**, wrote and produced it in Florida, with a **drum machine**. McCrae's wife, **Gwen**, was to have sung it, and was late, so he did it by himself. It sold more than 11 million copies. He never had another like it, but Casey **did**.",
+      "wiki": "Rock Your Baby",
+      "youtube": "George McCrae Rock Your Baby 1974",
+      "source": "https://en.wikipedia.org/wiki/Rock_Your_Baby",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British music",
+        "She (Charles Aznavour song)",
+        "George McCrae"
+      ]
+    },
+    {
+      "id": "1974-07-29-mama-cass",
+      "date": "1974-07-29",
+      "topic": "deaths",
+      "text": "29 July saw the death of **Cass Elliot**, in London, at 32. She had been **Mama Cass** in the **Mamas & the Papas**. She had just finished two weeks by herself at the **Palladium**, and had been so well received on the last night, 27 July, that she rang **Michelle Phillips** in tears of joy. She then went to **Mick Jagger's** birthday party, and to two more parties after that. She died that night in a flat in Mayfair that **Harry Nilsson** had lent her. The newspapers said that she had choked on a ham sandwich. In **2020** a journalist who had been her friend, **Sue Cameron**, said that she had made that up, because the manager had asked her **to**.",
+      "wiki": "Cass Elliot",
+      "youtube": "Cass Elliot Dream a Little Dream of Me",
+      "source": "https://en.wikipedia.org/wiki/Cass_Elliot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1974-07-29-gail-coronation-street",
+      "date": "1974-07-29",
+      "topic": "film",
+      "text": "29 July saw **Gail Potter** arrive in ***Coronation Street***, played by **Helen Worth**. She was a friend of **Tricia Hopkins**, and was not meant to matter much. Tricia's family did not last. Gail stayed for **fifty years**. She has been, in turn, Potter, Tilsley, Platt, Hillman, McIntyre, Rodwell and Chadwick, and has married **seven** times. **Richard Hillman** drove her and the children into a canal. **Vera Duckworth**, played by **Liz Dawn**, came into the serial the same year. Helen Worth finally left at the end of **2024**. The audience had known her for longer than most of their own **families**.",
+      "wiki": "Gail Platt",
+      "youtube": "Coronation Street 1974 Gail Potter first appearance",
+      "source": "https://en.wikipedia.org/wiki/Gail_Platt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1974 in British television",
+        "Coronation Street",
+        "Helen Worth"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19740721/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rock Your Baby",
+          "by": "George McCrae"
+        },
+        {
+          "pos": 2,
+          "title": "She",
+          "by": "Charles Aznavour"
+        },
+        {
+          "pos": 3,
+          "title": "Born with a Smile on My Face",
+          "by": "Stephanie de Sykes with Rain"
+        },
+        {
+          "pos": 4,
+          "title": "Kissin' in the Back Row of the Movies",
+          "by": "The Drifters"
+        },
+        {
+          "pos": 5,
+          "title": "Band on the Run",
+          "by": "Paul McCartney and Wings"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (19–21 July 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 July 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19740719&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Papillon",
+          "by": "£213,068, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Blazing Saddles",
+          "by": "£85,341, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "The Exorcist",
+          "by": "£2,500, week 19"
+        },
+        {
+          "pos": 4,
+          "title": "Herbie Rides Again",
+          "by": "£962, week 23"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Airfight",
+    "developer": "Brand Fortner and Kevin Gorey",
+    "publisher": "PLATO network",
+    "platforms": [
+      "PLATO"
+    ],
+    "genre": "Flight simulation",
+    "headline": "Students take off, stall, and shoot each other down",
+    "gameplay": "***Airfight*** seats the player in the cockpit of an aeroplane, at a terminal of the PLATO computer. There is a choice of two sides, **Circle Squadron** and Triangle Squadron. The instruments are drawn on the screen: height, pitch, roll, and a radar that shows where the enemy is. The aim is to find one and fire a missile at him. The other pilots are real people, sitting at other terminals, some of them a long way off. A hit adds to the score of the player and of the team. The aeroplane behaves something like a real one, which is to say that it will stall if it is asked to do too much, and the first enemy that most people met was the ground.",
+    "reception": "**Brand Fortner** was a physics student at the University of Illinois. He had been impressed by an earlier flying program, ***Airace***, in which no one was allowed to shoot.",
+    "impact": "It was among the first games to let people fly against each other over a **network**, and one of the first to show the instruments on the screen.",
+    "wiki": "Airfight",
+    "youtube": "Airfight PLATO 1974 flight simulator",
+    "source": "https://en.wikipedia.org/wiki/Airfight"
+  }
+};
+window.ALL_DATA['1974-08'] = {
+  "month": "1974-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-08-05-pipkins",
+      "date": "1974-08-05",
+      "topic": "film",
+      "text": "5 August saw ***Pipkins*** tell children under five that someone had died. The programme had been called ***Inigo Pipkin***, after a man who made puppets. **George Woodbridge**, who played him, had died the year before while they were recording, and it was decided not to pretend that he had gone away. The puppets he had made were left to carry on without him. They were **Hartley Hare**, a tortoise, **Topov** the monkey, who was a Cockney, a pig from Birmingham, and a French ostrich called **Octavia**. No other programme for children so young had done such a thing. It was one of the first in Britain, too, where the characters talked in regional **accents**. It ran until the end of **1981**.",
+      "wiki": "Pipkins",
+      "youtube": "Pipkins Hartley Hare 1970s ITV",
+      "source": "https://en.wikipedia.org/wiki/Pipkins",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1974 in British television"
+      ]
+    },
+    {
+      "id": "1974-08-07-philippe-petit",
+      "date": "1974-08-07",
+      "topic": "science",
+      "text": "7 August saw **Philippe Petit**, who was 24 and French, walk between the two towers of the **World Trade Center** in New York on a wire. There was nothing under him for 1,350 feet. He had been planning it for six years, since he saw a picture in a magazine at the **dentist's**. The night before, he and his friends had got into a goods lift with their equipment. They sent the line across with a bow and arrow. Just after eight in the morning he stepped out, and went to and fro **eight** times. He danced, knelt, and lay down. The police came up both towers and asked him to stop, and threatened to pluck him off with a **helicopter**. It took 45 minutes, and it was the rain that ended it. The charges were **dropped**.",
+      "wiki": "Philippe Petit",
+      "youtube": "Philippe Petit World Trade Center 1974 Man on Wire",
+      "source": "https://en.wikipedia.org/wiki/Philippe_Petit",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1974-08-08-nixon-resigns",
+      "date": "1974-08-08",
+      "topic": "politics",
+      "text": "8 August saw **Richard Nixon** say on television that he was going to resign. He went the next day. No President of the United States had done it before, and none has since. Two years earlier some men who worked for him had been caught breaking into the offices of the Democrats, in the **Watergate** building. He had always said that he knew nothing of the cover-up. He had also recorded everything that was said in his office. On 5 August he was made to give up the tape that showed him, six days after the burglary, trying to stop the **FBI** from looking into it. **Barry Goldwater** told him that he had about 15 votes left in the Senate. **Gerald Ford** took over, and in September **pardoned** him.",
+      "wiki": "Richard Nixon",
+      "youtube": "Nixon resignation speech 8 August 1974",
+      "source": "https://en.wikipedia.org/wiki/Richard_Nixon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Watergate scandal",
+        "Gerald Ford"
+      ]
+    },
+    {
+      "id": "1974-08-15-court-line",
+      "date": "1974-08-15",
+      "topic": "business",
+      "text": "15 August saw **Court Line** go out of business, in the middle of the holidays. It owned an airline, at Luton, and **Clarksons** and **Horizon**, which sold cheap holidays in Spain. It owed 100,000 people at least **£7 million**, and 49,000 or so were abroad at the time. The aeroplanes were painted pink, orange, mauve or green, and the stewardesses had uniforms by **Mary Quant**. For many passengers it had been the first time in the air. The company had bought two large **TriStars**. Then the rivals began to cut their prices, and it did the same. All 1,150 people who worked for the airline lost their **jobs**. It had begun in 1905, with one **steamer**.",
+      "wiki": "Court Line",
+      "youtube": "Court Line collapse 1974 Clarksons holidays news",
+      "source": "https://en.wikipedia.org/wiki/Court_Line",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom",
+        "Clarksons Travel Group"
+      ]
+    },
+    {
+      "id": "1974-08-17-three-degrees",
+      "date": "1974-08-17",
+      "topic": "music",
+      "text": "17 August saw **the Three Degrees** at number one with ***When Will I See You Again***, for two weeks. They came from **Philadelphia**, and were **Sheila Ferguson**, **Valerie Holiday** and **Fayette Pinkney**. **Kenny Gamble** and **Leon Huff** wrote it. When Gamble first played it to her, on the piano, Ferguson lost her temper, and told him that she would never sing it. She thought it was insulting to be given a song which took no singing. Several million copies later, she said, she realised that he knew more than she did. Every sentence in it is a question, and none of them is answered. In **1978** they sang at **Prince Charles's** thirtieth **birthday**.",
+      "wiki": "When Will I See You Again",
+      "youtube": "The Three Degrees When Will I See You Again 1974",
+      "source": "https://en.wikipedia.org/wiki/When_Will_I_See_You_Again",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British music",
+        "The Three Degrees"
+      ]
+    },
+    {
+      "id": "1974-08-24-kojak",
+      "date": "1974-08-24",
+      "topic": "film",
+      "text": "24 August saw ***Kojak*** begin in Britain, on BBC1, a year after America. **Telly Savalas** plays a New York policeman, Lieutenant **Theo Kojak**, who is bald, and eats lollipops. He had been trying to smoke less, and took to them half-way through one episode. He says \"Who loves ya, baby?\" It has gone down as his catchphrase, though he said the whole of it only **three** times in 118 episodes. One of the detectives, **Stavros**, is played by the actor's own brother, **George**. It ran until 1978. In **1975** Savalas had a number one record in Britain, with a song called ***If***, which he did not sing so much as **say**.",
+      "wiki": "Kojak",
+      "youtube": "Kojak Telly Savalas who loves ya baby",
+      "source": "https://en.wikipedia.org/wiki/Kojak",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British television",
+        "Telly Savalas",
+        "If (Bread song)"
+      ]
+    },
+    {
+      "id": "1974-08-26-lindbergh",
+      "date": "1974-08-26",
+      "topic": "deaths",
+      "text": "26 August saw the death of **Charles Lindbergh**, in Hawaii, at 72. In May **1927** he had flown alone from New York to Paris, in 33 and a half hours, in an aeroplane called the *Spirit of St. Louis*. He was 25, and had been carrying the post. In 1932 his baby son was stolen and murdered, and he and his wife, **Anne**, went to live in **Kent** to get away. Before the war he admired the German air force, and spoke against America joining in, and was much less liked. In later life he campaigned for **whales** and eagles. In **2003** tests showed that he had also had three children in **Germany**, who had not known who he **was**.",
+      "wiki": "Charles Lindbergh",
+      "youtube": "Charles Lindbergh 1927 Atlantic flight",
+      "source": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1974-08-28-windsor-festival",
+      "date": "1974-08-28",
+      "topic": "politics",
+      "text": "28 August saw several hundred policemen break up the **Windsor Free Festival**. It was held in **Windsor Great Park**, without anyone's permission, and was in its third year. **Ubi Dwyer** and **Sid Rawle**, who lived in communes in London, had picked the Queen's back garden on purpose. The police arrived early on the sixth morning, with truncheons drawn, and gave everyone ten minutes to go. Seven national newspapers asked for an inquiry. **Heathcote Williams**, the playwright, and two others sued the Chief Constable, and won. The next year the government provided an unused airfield, at **Watchfield**, so that they would go there instead. Dwyer and Rawle, who had tried to advertise another one at Windsor, were in **prison** by then.",
+      "wiki": "Windsor Free Festival",
+      "youtube": "Windsor Free Festival 1974 police",
+      "source": "https://en.wikipedia.org/wiki/Windsor_Free_Festival",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-08-31-osmonds",
+      "date": "1974-08-31",
+      "topic": "music",
+      "text": "31 August saw **the Osmonds** at number one with ***Love Me for a Reason***, for three weeks. There were five of them on it, brothers, from **Utah**. They had begun as a barbershop quartet. **Donny's** voice had broken, which upset the arrangement, and they had tried being a rock group. ***Crazy Horses*** came of that. This was a song by **Johnny Bristol**, who had made it first. The girl is asked to love the singer for a good reason, and he is plain that it ought to be love. **Boyzone** sang it again twenty years **later**, and were just as plain.",
+      "wiki": "Love Me for a Reason",
+      "youtube": "The Osmonds Love Me for a Reason 1974",
+      "source": "https://en.wikipedia.org/wiki/Love_Me_for_a_Reason",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1974 in British music",
+        "The Osmonds"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19740818/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "When Will I See You Again",
+          "by": "The Three Degrees"
+        },
+        {
+          "pos": 2,
+          "title": "You Make Me Feel Brand New",
+          "by": "The Stylistics"
+        },
+        {
+          "pos": 3,
+          "title": "Summerlove Sensation",
+          "by": "Bay City Rollers"
+        },
+        {
+          "pos": 4,
+          "title": "What Becomes of the Brokenhearted",
+          "by": "Jimmy Ruffin"
+        },
+        {
+          "pos": 5,
+          "title": "I'm Leaving It (All) Up to You",
+          "by": "Donny and Marie Osmond"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (16–18 August 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 August 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19740816&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Papillon",
+          "by": "£18,737, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "Blazing Saddles",
+          "by": "£4,388, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "The Exorcist",
+          "by": "£2,500, week 23"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Wander",
+    "developer": "Peter Langston",
+    "publisher": "Peter Langston",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Text adventure",
+    "headline": "A diplomat goes to another planet, by typing",
+    "gameplay": "***Wander*** describes a place in words, and waits to be told what to do. The player types something like *north*, or *kick machine*, and it says what happened. Things that have been found can be carried about and used later. One of the stories that comes with it is about a junior diplomat, sent to **Aldebaran III** to prevent an uprising. It is also meant for people to write stories of their own with. The instructions explain how, and call it \\\"a tool for writing non-deterministic fantasy stories\\\", by which they mean that it does not always come out the same. The large computers that it ran on were given up one by one, and no copy was **kept**, as far as anyone knew.",
+    "reception": "It went out with a collection of **Peter Langston's** games for university computers. It was lost until **2015**, when an enthusiast asked after it.",
+    "impact": "It is older than ***Colossal Cave Adventure***, which came two years later and is far better known. A friend of the author had a copy in an old **e-mail**.",
+    "wiki": "Wander (1974 video game)",
+    "youtube": "Wander 1974 text adventure Peter Langston",
+    "source": "https://en.wikipedia.org/wiki/Wander_(1974_video_game)"
+  }
+};
+window.ALL_DATA['1974-09'] = {
+  "month": "1974-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-09-02-rising-damp",
+      "date": "1974-09-02",
+      "topic": "film",
+      "text": "2 September saw ***Rising Damp***, on ITV. **Leonard Rossiter** plays **Rigsby**, who lets rooms in a run-down house and does not leave his lodgers alone for a minute. They are **Alan**, a medical student with long hair, played by **Richard Beckinsale**, and **Miss Jones**, played by **Frances de la Tour**, whom Rigsby loves. The new one, **Philip**, says that he is the son of an African chief. **Don Warrington** plays him. Rigsby, who has opinions about black people, finds that this one is cleverer and better mannered than he is, and that Miss Jones has noticed. **Eric Chappell** wrote it, from his own play. Three of the four had already done it on the **stage**. It ended in **1978**.",
+      "wiki": "Rising Damp",
+      "youtube": "Rising Damp first episode 1974 Leonard Rossiter",
+      "source": "https://en.wikipedia.org/wiki/Rising_Damp",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in British television",
+        "Leonard Rossiter"
+      ]
+    },
+    {
+      "id": "1974-09-05-porridge",
+      "date": "1974-09-05",
+      "topic": "film",
+      "text": "5 September saw ***Porridge***, on BBC1. **Ronnie Barker** is **Norman Stanley Fletcher**, who has been sent to prison again, for five years. His cell is shared by **Godber**, a young man from Birmingham who is there for the first time, played by **Richard Beckinsale**, who had also been in ***Rising Damp*** on the other side three days earlier. **Mr Mackay**, a Scottish officer, believes in discipline. **Mr Barrowclough** believes in people, and gives a good deal less trouble. Fletcher does not try to escape. He only wants to win something every day, however small. **Dick Clement** and **Ian La Frenais** wrote it. No real prison would let them film, so they used an old water **tank** at Ealing for the inside. ***Porridge*** is an old word for a stretch in **prison**.",
+      "wiki": "Porridge (1974 TV series)",
+      "youtube": "Porridge 1974 Ronnie Barker opening",
+      "source": "https://en.wikipedia.org/wiki/Porridge_(1974_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in British television",
+        "Ronnie Barker"
+      ]
+    },
+    {
+      "id": "1974-09-07-world-of-sport-500",
+      "date": "1974-09-07",
+      "topic": "wrestling",
+      "text": "7 September saw the 500th ***World of Sport***, on ITV. It filled Saturday afternoon, against the BBC's ***Grandstand***, with **Dickie Davies** in the chair. The BBC had bought most of the sports that people had heard of, so ITV had **horse racing**, and whatever else could be found. At four o'clock came the wrestling, with **Kent Walton** describing it, and it was on until the football results. **Mick McManus** was the one that people loved to hate. A joke of the time was that the BBC had been buying up sports in alphabetical order, and had run out of money before it got to **W**. The programme got to 1,000 editions in June 1984, and was taken off the year **after**. The wrestling had been in it from **beginning** to end.",
+      "wiki": "World of Sport (British TV programme)",
+      "youtube": "World of Sport wrestling 1974 Kent Walton",
+      "source": "https://en.wikipedia.org/wiki/World_of_Sport_(British_TV_programme)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Kent Walton",
+        "Mick McManus (wrestler)"
+      ]
+    },
+    {
+      "id": "1974-09-08-evel-knievel-canyon",
+      "date": "1974-09-08",
+      "topic": "sport",
+      "text": "8 September saw **Evel Knievel** try to jump the **Snake River Canyon**, in Idaho. He had wanted to do the Grand Canyon, and the government would not let him. This one was on private land, and he rented it. No motorcycle would go so far, so he had a rocket, called the **Skycycle X-2**, driven by steam. Two had been tried out, and both had gone into the river. The parachute came out as it left the ramp. He got to the other side, all the same, and then the wind blew him back. He came down at the bottom, on the side he had started from, a few feet from the water. He was strapped in so firmly that he would have **drowned**. He had hardly a scratch. In **2016** a stuntman, Eddie Braun, did it in a copy of the rocket, and it **worked**.",
+      "wiki": "Evel Knievel",
+      "youtube": "Evel Knievel Snake River Canyon 1974 Skycycle",
+      "source": "https://en.wikipedia.org/wiki/Evel_Knievel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1974-09-12-clough-sacked",
+      "date": "1974-09-12",
+      "topic": "sport",
+      "text": "12 September saw **Leeds United** dismiss **Brian Clough**, after 44 days. They were the champions, and he had been saying for years that they had got there by cheating. He is reported to have told the players, at one of the first training sessions, to throw their **medals** away. They won one of his six games, and were fourth from the bottom. He was given about **£98,000** to go away, which was a great deal. The same evening he was on television, with **Don Revie**, whose job it had been, and the two of them were hardly polite. In January he went to **Nottingham Forest**, in the second division. They were champions of Europe, twice, by **1980**. Leeds were **not**.",
+      "wiki": "Brian Clough",
+      "youtube": "Brian Clough Leeds United sacked 1974 Revie interview",
+      "source": "https://en.wikipedia.org/wiki/Brian_Clough",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-09-12-haile-selassie",
+      "date": "1974-09-12",
+      "topic": "politics",
+      "text": "12 September saw **Haile Selassie** put off his throne, by the army, after 44 years as emperor of **Ethiopia**. He was 82. In 1936 the Italians had driven him out, and he spoke for his country at the League of Nations, and spent the war in **Bath**. In **Jamaica** the Rastafarians believe that he was God. The officers, who were known as the **Derg**, ran the country on Russian lines until 1991. He died the next August, and in **1994** it was admitted that they had killed **him**.",
+      "wiki": "Haile Selassie",
+      "youtube": "Haile Selassie deposed 1974 Ethiopia",
+      "source": "https://en.wikipedia.org/wiki/Haile_Selassie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1974-09-21-kung-fu-fighting",
+      "date": "1974-09-21",
+      "topic": "music",
+      "text": "21 September saw **Carl Douglas** at number one with ***Kung Fu Fighting***, for three weeks. It was made in ten minutes. Douglas, who was born in **Jamaica** and lived in London, had been hired by the producer, **Biddu**, to sing something else, and they had spent more than two hours on that. There was a little time left for the other side of the record. Douglas had some words with him. Biddu did not take it seriously, and put in all the shouting and chopping noises, as he was sure that no one would hear it. The record company turned it **over**. It was number one in America too, and has sold **eleven million**. The song that they had taken such trouble with was called ***I Want to Give You My Everything***.",
+      "wiki": "Kung Fu Fighting",
+      "youtube": "Carl Douglas Kung Fu Fighting 1974",
+      "source": "https://en.wikipedia.org/wiki/Kung_Fu_Fighting",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in British music",
+        "Carl Douglas"
+      ]
+    },
+    {
+      "id": "1974-09-22-dr-wagner",
+      "date": "1974-09-22",
+      "topic": "wrestling",
+      "text": "22 September saw **Dr. Wagner**, in a white mask, win the world light heavyweight title in Mexico. He was **Manuel González**, and had been wrestling since 1961. With **Ángel Blanco**, who also wore white, he was half of **La Ola Blanca**, the White Wave, one of the best-known pairs of the time. He kept the title until February **1976**. As he now had this one, he had to give up the Mexican one that he held already. In Mexico a mask is worth more than any title, and is not taken off in **public**. He had taken the name from the **composer**. He lost his in **1985**, to **El Solitario**. Two of his **sons** took up the name.",
+      "wiki": "Dr. Wagner",
+      "youtube": "Dr. Wagner Angel Blanco La Ola Blanca lucha libre",
+      "source": "https://en.wikipedia.org/wiki/Dr._Wagner",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1974-09-23-ceefax",
+      "date": "1974-09-23",
+      "topic": "tech",
+      "text": "23 September saw the BBC start **Ceefax**, which was the first service of its kind in the world. It put written news on the television. One needed a special set, pressed three numbers, and waited for the page to come round. There were **thirty** pages to begin with. The BBC had been looking for a way to send subtitles to people who were **deaf**, and found that it would do for the football results as well. **ITV** had one of its own, called **Oracle**, which was made differently and did not work on the same sets. Ceefax lasted until **2012**. Some of its pages were also shown to everyone, when nothing else was on, with **music**.",
+      "wiki": "Ceefax",
+      "youtube": "Ceefax 1974 history teletext BBC",
+      "source": "https://en.wikipedia.org/wiki/Ceefax",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19740915/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Kung Fu Fighting",
+          "by": "Carl Douglas"
+        },
+        {
+          "pos": 2,
+          "title": "Love Me for a Reason",
+          "by": "The Osmonds"
+        },
+        {
+          "pos": 3,
+          "title": "Annie's Song",
+          "by": "John Denver"
+        },
+        {
+          "pos": 4,
+          "title": "Hang On in There Baby",
+          "by": "Johnny Bristol"
+        },
+        {
+          "pos": 5,
+          "title": "I'm Leaving It (All) Up to You",
+          "by": "Donny and Marie Osmond"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (20–22 September 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 20–22 September 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19740920&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Great Gold Conspiracy",
+          "by": "£63,130, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "The Exorcist",
+          "by": "£2,500, week 28"
+        },
+        {
+          "pos": 3,
+          "title": "Blazing Saddles",
+          "by": "£108, week 14"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Touch Me",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Memory",
+    "headline": "Remember what lit up, and do it again",
+    "gameplay": "***Touch Me*** has no screen. There are four large round buttons on a short cabinet, all of the same colour, and lights in them. One flashes, with a noise, and the player presses it. Then the machine does the same one again and adds another, and so on. The whole series has to be repeated each time, in the right order. Small numbers show how many have been got right. After three mistakes it is all over. It is easy for about five, and after that it depends on who else is talking. It stood in the arcades beside pinball tables and other machines that had pictures, and it asked people to stand still and concentrate, which is not what they went there for.",
+    "reception": "It did not do very well. In 1977 **Ralph Baer**, who had invented the home video game, saw one, and thought that there was something in it.",
+    "impact": "He gave the buttons different colours, and nicer noises, and called it **Simon**. It sold in millions. Atari then copied **that**, in 1978.",
+    "wiki": "Touch Me (arcade game)",
+    "youtube": "Atari Touch Me arcade 1974",
+    "source": "https://en.wikipedia.org/wiki/Touch_Me_(arcade_game)",
+    "also": [
+      "Simon (game)"
+    ]
+  }
+};
+window.ALL_DATA['1974-10'] = {
+  "month": "1974-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-10-05-guildford-bombs",
+      "date": "1974-10-05",
+      "topic": "politics",
+      "text": "5 October saw bombs go off in two pubs in **Guildford**, the **Horse and Groom** and the **Seven Stars**. Soldiers from the barracks at **Pirbright** went there in the evenings, and the **IRA** knew it. Five people were killed: two Scots Guards, two young women in the army, and a civilian, **Paul Craig**. Sixty-five were hurt. The police arrested three men and a girl, who signed confessions. They were given life. The **Guildford Four**, as they came to be called, were in prison for fifteen years. Then the Court of Appeal found that the confessions had been got out of them by force. Seven people from a family named **Maguire** and their friends had been locked up as well, over the explosives. They had had nothing to do with it **either**.",
+      "wiki": "Guildford pub bombings",
+      "youtube": "Guildford pub bombings 1974 Guildford Four documentary",
+      "source": "https://en.wikipedia.org/wiki/Guildford_pub_bombings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom",
+        "Guildford Four and Maguire Seven"
+      ]
+    },
+    {
+      "id": "1974-10-10-october-election",
+      "date": "1974-10-10",
+      "topic": "politics",
+      "text": "10 October saw the second general election of the year. There had not been two in one year since **1910**. **Harold Wilson** and Labour won it, with a majority of three seats, the smallest in modern times. They had been governing since March without one at all. The **Scottish National Party** got 30 per cent of the vote in Scotland, and 11 seats, which was the best that it did until **2015**. **Edward Heath** had now lost three elections out of four, and by February his party had replaced him with **Margaret Thatcher**. The majority did not last long, as Labour lost by-elections and members left, and the government lived on arrangements with the smaller parties. Labour did not win again until **1997**.",
+      "wiki": "October 1974 United Kingdom general election",
+      "youtube": "October 1974 general election BBC Wilson Heath",
+      "source": "https://en.wikipedia.org/wiki/October_1974_United_Kingdom_general_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-10-12-billy-robinson-film",
+      "date": "1974-10-12",
+      "topic": "wrestling",
+      "text": "12 October saw **Billy Robinson**, from Manchester, given a part in a film called ***The Wrestler***, because he really was one. **Verne Gagne**, who owned the AWA, in Minneapolis, was paying for it, and played the hero. **Ed Asner** was the promoter. Robinson had learned at **Billy Riley's** gymnasium in Wigan, known as the **Snake Pit**, where the holds were meant to hurt. If one got something wrong, Riley said \\\"do it again\\\". Robinson said it to other people for the rest of his life. He and **the Crusher** had the AWA tag team title for the summer, and lost it to **Nick Bockwinkel** and **Ray Stevens** on 24 **October**.",
+      "wiki": "Billy Robinson",
+      "youtube": "Billy Robinson catch wrestling Snake Pit Wigan",
+      "source": "https://en.wikipedia.org/wiki/Billy_Robinson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Nick Bockwinkel",
+        "1974 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1974-10-19-sad-sweet-dreamer",
+      "date": "1974-10-19",
+      "topic": "music",
+      "text": "19 October saw **Sweet Sensation** at number one with ***Sad Sweet Dreamer***, for one week. There were eight of them, and they came from **Manchester**. They had been on ***New Faces***, the talent contest on ITV. **Tony Hatch**, who was on the panel of judges, took them up, and got them a contract with **Pye**. The singer, **Marcel King**, had a high voice. The song, by **David Parton**, was much like those of the **Stylistics**, an American group, and the Americans bought it too, the next spring. Their first record had not been noticed at all. King was the youngest of them, and tried again by himself in **1985**.",
+      "wiki": "Sad Sweet Dreamer",
+      "youtube": "Sweet Sensation Sad Sweet Dreamer 1974",
+      "source": "https://en.wikipedia.org/wiki/Sad_Sweet_Dreamer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1974 in British music",
+        "Sweet Sensation (band)"
+      ]
+    },
+    {
+      "id": "1974-10-21-roobarb",
+      "date": "1974-10-21",
+      "topic": "film",
+      "text": "21 October saw ***Roobarb***, on BBC1, just before the evening news. **Roobarb** is a green dog, who has ideas. He sets to work on one, in the garden or the shed, with great energy. **Custard** is a pink cat from next door, who waits for it to go wrong. There are also some birds, who watch from a tree, and laugh. **Grange Calveley** wrote it, and **Bob Godfrey** directed. It was drawn in felt pen, and no attempt was made to keep the colours still, so that everything trembles all the time. **Richard Briers** told the story. There were 30 episodes, each five minutes long. It came back with a computer in **2005**. It still **trembled**.",
+      "wiki": "Roobarb",
+      "youtube": "Roobarb and Custard 1974 original titles Richard Briers",
+      "source": "https://en.wikipedia.org/wiki/Roobarb",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British television"
+      ]
+    },
+    {
+      "id": "1974-10-26-everything-i-own",
+      "date": "1974-10-26",
+      "topic": "music",
+      "text": "26 October saw **Ken Boothe**, from Jamaica, at number one with ***Everything I Own***, for three weeks. **David Gates**, of the American group **Bread**, had written it, in memory of his father, though everyone took it for a love song. Boothe had heard a recording of it by **Andy Williams** when he was in Canada. He needed something more to fill up an LP, and did it in reggae. **Trojan** brought it out, and it was played on the radio here as well as in the West Indies. Gates's father had died in 1963, before his son was known for anything. Gates once sent his mother an orchid, and heard that she would have given him anything she owned for it. In **1987** **Boy George** took the song to number one **again**.",
+      "wiki": "Everything I Own",
+      "youtube": "Ken Boothe Everything I Own 1974",
+      "source": "https://en.wikipedia.org/wiki/Everything_I_Own",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British music",
+        "Ken Boothe"
+      ]
+    },
+    {
+      "id": "1974-10-30-rumble-in-the-jungle",
+      "date": "1974-10-30",
+      "topic": "sport",
+      "text": "30 October saw **Muhammad Ali** beat **George Foreman**, in **Kinshasa**, in Zaire, and become heavyweight champion again. Foreman had never lost, and was thought to be too strong for him. **Don King** had arranged the fight, and President **Mobutu** had agreed to have it there, because he was told that it would be good for his country's name. It had been put off for five weeks, as Foreman had been cut over the eye in training. From the second round Ali leaned back on the ropes and let himself be hit, mostly on the arms, talking all the time. Foreman wore himself out. In the eighth Ali knocked him **down**. He called it the **rope-a-dope**. There were 60,000 people there, and a great many more watching on **television**.",
+      "wiki": "The Rumble in the Jungle",
+      "youtube": "Rumble in the Jungle 1974 Ali Foreman highlights",
+      "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Muhammad Ali"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19741020/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Everything I Own",
+          "by": "Ken Boothe"
+        },
+        {
+          "pos": 2,
+          "title": "Far Far Away",
+          "by": "Slade"
+        },
+        {
+          "pos": 3,
+          "title": "Sad Sweet Dreamer",
+          "by": "Sweet Sensation"
+        },
+        {
+          "pos": 4,
+          "title": "All of Me Loves All of You",
+          "by": "Bay City Rollers"
+        },
+        {
+          "pos": 5,
+          "title": "Gee Baby",
+          "by": "Peter Shelley"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 October 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 October 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19741018&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Exorcist",
+          "by": "£199,551, week 32"
+        },
+        {
+          "pos": 2,
+          "title": "Gone With the Wind",
+          "by": "£10,000, week 33"
+        },
+        {
+          "pos": 3,
+          "title": "The Great Gold Conspiracy",
+          "by": "£4,871, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Qwak!",
+    "developer": "Cyan Engineering",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Light gun",
+    "headline": "Ducks cross the screen one at a time, as ducks do not",
+    "gameplay": "***Qwak!*** has a gun on a lead, and a marsh. The reeds and the branch of a tree are printed on a sheet laid over the screen, and behind them one duck at a time flies across. The player has three shots at it. A shot that misses makes the duck turn round and go the other way, which is more than most targets do. One that hits brings it down to the bottom of the screen, and a small picture of a duck is added to the row along the top, to show how one is getting on. The game goes on until the time is up. How long that takes is decided by the owner of the machine, and not by the player, or by the duck.",
+    "reception": "**Atari** showed it to the trade at the beginning of November. According to **Ralph Baer**, only about **250** were ever sold.",
+    "impact": "Ten years later **Nintendo** had a great success with ***Duck Hunt***, which works in very much the same way. It has a **dog**.",
+    "wiki": "Qwak!",
+    "youtube": "Qwak Atari 1974 arcade light gun",
+    "source": "https://en.wikipedia.org/wiki/Qwak!"
+  }
+};
+window.ALL_DATA['1974-11'] = {
+  "month": "1974-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-11-07-lord-lucan",
+      "date": "1974-11-07",
+      "topic": "politics",
+      "text": "7 November saw **Sandra Rivett**, who looked after three children in **Belgravia**, beaten to death in the kitchen in the basement. Their mother, **Lady Lucan**, was hit as well, and ran into a public house to get help. She said that it had been her husband. **Lord Lucan** had been living apart from them. He was a gambler, and not a lucky one, and had lost a court case over the children. The same night he called on a friend in **Uckfield**, wrote some letters, and drove away. His borrowed car was found at **Newhaven**, on the coast, with a piece of lead pipe in the boot. He has been seen since in a great many countries, never for certain. In **1975** a coroner's jury named him as the murderer. He was declared dead in **1999**.",
+      "wiki": "John Bingham, 7th Earl of Lucan",
+      "youtube": "Lord Lucan disappearance 1974 documentary",
+      "source": "https://en.wikipedia.org/wiki/John_Bingham,_7th_Earl_of_Lucan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-11-07-bravo-hollywood",
+      "date": "1974-11-07",
+      "topic": "wrestling",
+      "text": "7 November saw **Dino Bravo**, from Montreal, wrestle in California for the first time, at **Bakersfield**, and pin the **Canadian Wolfman**. He was **Adolfo Bresciano**. He had been wrestling with **Gino Brito**, who was presented as his cousin, and they had lost their tag team title in **Nova Scotia** in July to the **Cuban Assassins**. In Los Angeles he found another partner, **Victor Rivera**, and won another. In the 1980s he was in the **WWF**, and tried to lift what he said was **715 pounds**, which would have been a world record. **Jesse Ventura** was there to help, and did. He retired in 1992, and was murdered the next year. It was thought to have had to do with smuggled **cigarettes**.",
+      "wiki": "Dino Bravo",
+      "youtube": "Dino Bravo 1970s wrestling Montreal",
+      "source": "https://en.wikipedia.org/wiki/Dino_Bravo",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "1974-11-11-covent-garden-moves",
+      "date": "1974-11-11",
+      "topic": "business",
+      "text": "11 November saw London's fruit, vegetables and flowers sold for the first time at **Nine Elms**, in Battersea, and not in **Covent Garden**. The old market was in the middle of the city, and its lorries had been blocking the streets round it for years. The new one stands on 57 acres where there had once been a railway works. It is in a better place in every way except that no one would go there for pleasure. The authorities had meant to knock down a good deal of the old part. People who lived there objected, and the buildings were saved. In **1980** they were opened again, with shops in them, and it is now hard to buy a **cabbage** there. The new market kept the old **name**.",
+      "wiki": "New Covent Garden Market",
+      "youtube": "Covent Garden market moves to Nine Elms 1974",
+      "source": "https://en.wikipedia.org/wiki/New_Covent_Garden_Market",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in the United Kingdom",
+        "Covent Garden"
+      ]
+    },
+    {
+      "id": "1974-11-13-mcdonalds-woolwich",
+      "date": "1974-11-13",
+      "topic": "business",
+      "text": "13 November saw **McDonald's** open its first restaurant in Britain, in **Woolwich**, in south-east London. A hamburger could be had there without a plate, a knife and fork, or a waitress. Britain already had the **Wimpy** bar, which J. Lyons had been running since 1954, and which provided all of these. The first McDonald's had been opened by two brothers, **Richard** and **Maurice**, in California, in 1940. **Ray Kroc** turned their small business into a very large one, and in the end bought them out. The IRA had bombed a pub in Woolwich six days earlier. The hamburger has turned out to be the more lasting of the two **arrivals**.",
+      "wiki": "McDonald's",
+      "youtube": "first McDonald's UK Woolwich 1974",
+      "source": "https://en.wikipedia.org/wiki/McDonald's",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom",
+        "History of McDonald's",
+        "Wimpy (restaurant)"
+      ]
+    },
+    {
+      "id": "1974-11-16-arecibo-message",
+      "date": "1974-11-16",
+      "topic": "science",
+      "text": "16 November saw a message sent to the stars from the great radio telescope at **Arecibo**, in Puerto Rico. **Frank Drake** and others at Cornell University had written it, with some help from **Carl Sagan**. It has 1,679 pieces, and makes a picture if they are put in rows. There are the numbers from one to ten, some chemistry, a man, the solar system and the telescope. It went on for less than three minutes. It was sent towards a group of stars known as **M13**, which is 25,000 light years off, so no answer can be expected before about the year **52000**. The stars will have moved by then, though not far. It was really meant as a ceremony, as the telescope had just been **improved**.",
+      "wiki": "Arecibo message",
+      "youtube": "Arecibo message explained 1974",
+      "source": "https://en.wikipedia.org/wiki/Arecibo_message",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1974-11-16-gonna-make-you-a-star",
+      "date": "1974-11-16",
+      "topic": "music",
+      "text": "16 November saw **David Essex** at number one with ***Gonna Make You a Star***, for three weeks. He wrote it himself, and **Jeff Wayne** produced it, with a great deal of **synthesizer**. He already was one. He had been the lead in the musical ***Godspell*** in 1971, and in the film ***That'll Be the Day*** two years later. ***Rock On***, his first hit, had sold a million. America, which had liked ***Rock On***, put it at number **105**. Wayne asked him to be in ***The War of the Worlds*** in 1978, on which he plays an **artilleryman** with plans.",
+      "wiki": "Gonna Make You a Star",
+      "youtube": "David Essex Gonna Make You a Star 1974",
+      "source": "https://en.wikipedia.org/wiki/Gonna_Make_You_a_Star",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1974 in British music",
+        "David Essex",
+        "Jeff Wayne's Musical Version of The War of the Worlds"
+      ]
+    },
+    {
+      "id": "1974-11-21-birmingham-bombs",
+      "date": "1974-11-21",
+      "topic": "politics",
+      "text": "21 November saw bombs explode in two pubs in the middle of **Birmingham**, the **Mulberry Bush** and the **Tavern in the Town**. They killed 21 people, and injured 182. A man had telephoned a warning to a newspaper, and it came too late to be of any use. Within eight days Parliament had passed the **Prevention of Terrorism Act**, which let the police hold people for a week without charging them. Six men from Northern Ireland were arrested the same night. They said that they had been beaten until they signed, and were sent to prison for life. In **1991** the **Birmingham Six** were set free, after 16 years. No one else has been tried. The **IRA** has never officially said that it did **it**.",
+      "wiki": "Birmingham pub bombings",
+      "youtube": "Birmingham pub bombings 1974 documentary",
+      "source": "https://en.wikipedia.org/wiki/Birmingham_pub_bombings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom",
+        "Birmingham Six"
+      ]
+    },
+    {
+      "id": "1974-11-24-lucy",
+      "date": "1974-11-24",
+      "topic": "science",
+      "text": "24 November saw **Donald Johanson**, an American, find part of an arm in a gully at **Hadar**, in Ethiopia. He had meant to spend the morning writing up his notes. By the time that they had finished there were several hundred pieces, two-fifths of the skeleton of one person, if that is the word. She had lived 3.2 million years ago. Her skull was as small as an ape's, but she walked **upright**, so that evidently came first. In the evening they had a tape of the Beatles on, and played it over and over, and the skeleton was called **Lucy**, after ***Lucy in the Sky with Diamonds***. In Ethiopia she is **Dinkinesh**. Her proper name is AL **288-1**.",
+      "wiki": "Lucy (hominid)",
+      "youtube": "Lucy Australopithecus discovery Donald Johanson",
+      "source": "https://en.wikipedia.org/wiki/Lucy_(hominid)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Donald Johanson"
+      ]
+    },
+    {
+      "id": "1974-11-25-nick-drake",
+      "date": "1974-11-25",
+      "topic": "deaths",
+      "text": "25 November saw the death of **Nick Drake**, at 26, at his parents' house in Warwickshire. He had taken too many of the pills that he had been given for depression. He had made three records, ***Five Leaves Left***, ***Bryter Layter*** and ***Pink Moon***, and hardly anyone had bought them. He sang quietly, played the guitar very well, and did not like doing either in front of people, so he gave few concerts. The three together sold fewer than **4,000**. In 1979 they were put together in a box, and other musicians began to say how much they owed him. In **1999** a car was advertised on American television with ***Pink Moon***, and his sales there went from about 6,000 a year to **74,000**.",
+      "wiki": "Nick Drake",
+      "youtube": "Nick Drake Pink Moon Northern Sky",
+      "source": "https://en.wikipedia.org/wiki/Nick_Drake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19741117/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gonna Make You a Star",
+          "by": "David Essex"
+        },
+        {
+          "pos": 2,
+          "title": "Killer Queen",
+          "by": "Queen"
+        },
+        {
+          "pos": 3,
+          "title": "You're the First, the Last, My Everything",
+          "by": "Barry White"
+        },
+        {
+          "pos": 4,
+          "title": "(Hey There) Lonely Girl",
+          "by": "Eddie Holman"
+        },
+        {
+          "pos": 5,
+          "title": "Everything I Own",
+          "by": "Ken Boothe"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (15–17 November 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 November 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19741115&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Exorcist",
+          "by": "£22,811, week 36"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Tank",
+    "developer": "Kee Games",
+    "publisher": "Kee Games",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooting",
+    "headline": "Two tanks, one maze, and mines in the middle",
+    "gameplay": "***Tank*** is for two people, who cannot play it by themselves. The screen shows a maze from above, with a tank for each of them. There are two joysticks each as well. Both forward goes forward, and one of them alone makes it turn, as with a real tank, or a rowing boat. A button fires the gun. In the middle is a field full of mines, marked with crosses. Being hit costs a point, and so does driving over a mine. **Steve Bristow** thought of it while wondering how to improve ***Computer Space***, in which the rockets had been too hard to steer. **Lyle Rains** finished it. A game lasts for a minute or two, and the tank with more points at the end has won.",
+    "reception": "More than **10,000** were sold, a great number for the time, and it came just when **Atari** badly needed the money.",
+    "impact": "**Kee Games** was supposed to be Atari's rival. In fact Atari owned it, and it had been set up to sell the same games to other **dealers**.",
+    "wiki": "Tank (video game)",
+    "youtube": "Tank 1974 Kee Games arcade",
+    "source": "https://en.wikipedia.org/wiki/Tank_(video_game)"
+  }
+};
+window.ALL_DATA['1974-12'] = {
+  "month": "1974-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1974-12-02-baba-brisco",
+      "date": "1974-12-02",
+      "topic": "wrestling",
+      "text": "2 December saw **Giant Baba** beat **Jack Brisco** in Japan for the NWA world title. **Shohei Baba** had been a professional baseball player. He had been taught by **Rikidōzan**, who began professional wrestling in Japan, and in 1972 he started a company of his own, **All Japan**, with Rikidōzan's sons. Brisco had been champion for a year and a half. A week later he won the title back, and took it home with him. Baba had his own company's title as well, and held that one for 3,847 days in all. He was promoter, trainer and president, and went on wrestling until December **1998**, in the opening matches, a month before he **died**.",
+      "wiki": "Giant Baba",
+      "youtube": "Giant Baba Jack Brisco 1974 NWA title Kagoshima",
+      "source": "https://en.wikipedia.org/wiki/Giant_Baba",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jack Brisco"
+      ]
+    },
+    {
+      "id": "1974-12-05-last-monty-python",
+      "date": "1974-12-05",
+      "topic": "film",
+      "text": "5 December saw the last ***Monty Python's Flying Circus***, on BBC2. It was called *Party Political Broadcast*. There had been 45 since October **1969**. **John Cleese** had left, and the other five made only six without him. A sketch did not have to have an end, and could be stopped by a colonel who thought it silly. **Terry Gilliam** joined the pieces together with cartoons. ***Monty Python and the Holy Grail***, which was in the cinemas the next year, had Cleese in it **again**.",
+      "wiki": "Monty Python's Flying Circus",
+      "youtube": "Monty Python Flying Circus series 4 1974",
+      "source": "https://en.wikipedia.org/wiki/Monty_Python's_Flying_Circus",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in British television",
+        "Monty Python and the Holy Grail"
+      ]
+    },
+    {
+      "id": "1974-12-05-fishman-durango-kid",
+      "date": "1974-12-05",
+      "topic": "wrestling",
+      "text": "5 December saw **Fishman** beat the **Durango Kid**, in Mexico, and pull off his mask. They had both bet their masks on the match, which is the custom there. Fishman was **José Ángel Nájera**, and was 23. He wore green and yellow, and was already the Mexican national welterweight champion. He won a good many masks in the next twenty years, and heads of hair, which are what one bets if one has no mask. He kept his own until **2000**, and retired soon after losing it. Three of his **sons** became wrestlers, and all of them wear **masks**.",
+      "wiki": "Fishman (wrestler)",
+      "youtube": "Fishman lucha libre 1970s",
+      "source": "https://en.wikipedia.org/wiki/Fishman_(wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1974-12-19-golden-gun",
+      "date": "1974-12-19",
+      "topic": "film",
+      "text": "19 December saw ***The Man with the Golden Gun*** open in London, with **Roger Moore** as James Bond for the second time. **Christopher Lee** is **Scaramanga**, who shoots people for money, with golden bullets. Lee was a step-cousin of **Ian Fleming**, who wrote the book. The plot is about a machine for making electricity from the sun, as there was a shortage of fuel when they wrote it, and Britain had only just got over it. A car is driven off a broken bridge, turns right over in the air, and lands on its wheels. It was worked out beforehand on a computer. It was number one at Christmas, by a long **way**. It made less than ***Live and Let Die***, and there was talk of **stopping**.",
+      "wiki": "The Man with the Golden Gun (film)",
+      "youtube": "The Man with the Golden Gun 1974 trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Gun_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1974 in the United Kingdom",
+        "Christopher Lee",
+        "AMC Hornet"
+      ]
+    },
+    {
+      "id": "1974-12-21-lonely-this-christmas",
+      "date": "1974-12-21",
+      "topic": "music",
+      "text": "21 December saw **Mud** at number one with ***Lonely This Christmas***, where they stayed for four weeks. It sold 750,000. **Les Gray** sang it very much in the manner of **Elvis Presley**, on a slow one, with a talking part in the middle. **Nicky Chinn** and **Mike Chapman** had written it. They had had three number ones in the year, and two of them were for Mud, who had begun it with ***Tiger Feet***. On ***Top of the Pops*** Gray sang it to a ventriloquist's dummy, and **Rob Davis**, the guitarist, was covered in tinsel and wore baubles for earrings. Davis was one of the writers of ***Can't Get You Out of My Head***, for **Kylie Minogue**, in **2001**. Tinsel was not **used**.",
+      "wiki": "Lonely This Christmas",
+      "youtube": "Mud Lonely This Christmas Top of the Pops 1974",
+      "source": "https://en.wikipedia.org/wiki/Lonely_This_Christmas",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in British music",
+        "Mud (band)",
+        "Rob Davis (musician)"
+      ]
+    },
+    {
+      "id": "1974-12-24-john-stonehouse",
+      "date": "1974-12-24",
+      "topic": "politics",
+      "text": "24 December saw **John Stonehouse**, a Labour member of Parliament who had been a minister, arrested in **Melbourne**. He was supposed to be dead. On 20 November he had left his clothes on a beach in **Miami**, and the newspapers had printed his obituary. He had gone to Australia, under false names, to start again with his secretary, **Sheila Buckley**. A clerk noticed him putting money into one bank after another with different names. The police thought that he must be **Lord Lucan**, who had been gone for a fortnight longer, and made him pull his trousers down, as Lucan had a scar on his leg. In August 1976 he got seven years for **fraud**. He was born in **Southampton**, where his mother was mayor.",
+      "wiki": "John Stonehouse",
+      "youtube": "John Stonehouse MP faked death 1974 documentary",
+      "source": "https://en.wikipedia.org/wiki/John_Stonehouse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1974 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1974-12-25-cyclone-tracy",
+      "date": "1974-12-25",
+      "topic": "science",
+      "text": "25 December saw a cyclone destroy the city of **Darwin**, in the north of Australia, in the early hours of Christmas Day. It was called **Tracy**. They had been warned, but another one had been expected three weeks before and gone past, and it was Christmas Eve. The instrument at the airport showed 217 kilometres an hour, and then broke. In the morning 66 people were dead, and four houses out of five were gone. Of the 47,000 who lived there more than **30,000** were taken away, most of them by air, and many never came back. It was a very small storm, one of the smallest ever measured. The city was built again, to stricter **rules**. ",
+      "wiki": "Cyclone Tracy",
+      "youtube": "Cyclone Tracy 1974 Darwin documentary",
+      "source": "https://en.wikipedia.org/wiki/Cyclone_Tracy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1974-12-31-mr-men",
+      "date": "1974-12-31",
+      "topic": "film",
+      "text": "31 December saw the ***Mr. Men*** on television for the first time, on BBC1. **Roger Hargreaves**, who worked in advertising, had drawn the first of them in 1971, when his son **Adam**, he said, asked him what a tickle looked like. **Mr. Tickle** was round and orange, with very long arms. Six books came out that August, and there are more than ninety. Each of the people in them is one thing only, such as greedy, or late, and has the name to go with it. The voices were all by **Arthur Lowe**, who was Captain Mainwaring in ***Dad's Army***. There were 28 episodes. When Hargreaves died, in 1988, **Adam** took over. ***Little Miss*** books began in **1981**, to be **fair**.",
+      "wiki": "Mr. Men",
+      "youtube": "Mr Men 1974 TV series Arthur Lowe",
+      "source": "https://en.wikipedia.org/wiki/Mr._Men",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1974 in the United Kingdom",
+        "Roger Hargreaves",
+        "Arthur Lowe"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19741215/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Lonely This Christmas",
+          "by": "Mud"
+        },
+        {
+          "pos": 2,
+          "title": "You Ain't Seen Nothing Yet",
+          "by": "Bachman-Turner Overdrive"
+        },
+        {
+          "pos": 3,
+          "title": "Juke Box Jive",
+          "by": "The Rubettes"
+        },
+        {
+          "pos": 4,
+          "title": "You're the First, the Last, My Everything",
+          "by": "Barry White"
+        },
+        {
+          "pos": 5,
+          "title": "Wombling Merry Christmas",
+          "by": "The Wombles"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (20–22 December 1974)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 20–22 December 1974 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19741220&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Man with the Golden Gun",
+          "by": "£851,876, week NEW"
+        },
+        {
+          "pos": 2,
+          "title": "The Island at the Top of the World",
+          "by": "£126,206, week NEW"
+        },
+        {
+          "pos": 3,
+          "title": "Man About the House",
+          "by": "£102,422, week NEW"
+        },
+        {
+          "pos": 4,
+          "title": "Earthquake",
+          "by": "£82,986, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Exorcist",
+          "by": "£10,242, week 41"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Speed Race",
+    "developer": "Taito",
+    "publisher": "Taito",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "The road moves, and there is other traffic on it",
+    "gameplay": "***Speed Race*** looks down on a road, which runs from the top of the screen to the bottom and does not stop. The player's car stays where it is and the rest comes towards it. There is a steering wheel, and a pedal. The other cars have to be passed without touching them, and each is worth something, or more if it is passed at high speed. There are 90 seconds. **Tomohiro Nishikado** designed it. ***Gran Trak 10***, in the summer, had shown a whole track, and one saw the same corners again and again. Here one never knows what is coming next, though it is generally another car. The arcades had had machines of this kind before, worked by motors and not by a **screen**.",
+    "reception": "**Midway** sold it in America as ***Wheels*** and *Racer*. With its sequel it sold 10,000, and was the most successful arcade game of 1975.",
+    "impact": "Scrolling, as this came to be called, has been used in a very great many games **since**. In Japan it made 100 yen the usual price of a **go**.",
+    "wiki": "Speed Race",
+    "youtube": "Speed Race 1974 Taito arcade Wheels Midway",
+    "source": "https://en.wikipedia.org/wiki/Speed_Race"
+  }
+};
 window.ALL_DATA['1975-01'] = {
   "month": "1975-01",
   "region": "UK",
