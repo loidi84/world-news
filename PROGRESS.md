@@ -22,8 +22,9 @@
   - **2004:** all 12 months complete, added 24/12/2026
   - **2005:** all 12 months complete, added 24/12/2026
   - **2006:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 235 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 235 months.
+  - **2007:** all 12 months complete, added 24/12/2026
+- **Total Archive Size:** 247 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 247 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -39,10 +40,10 @@
   - Cleaned Settings: Removed obsolete "Edition" dropdown and dummy "Export EPUB" placeholder.
   - Editorial Topic Badges: Replaced generic "RESEARCHED" tag with actual newspaper section slugs (`POLITICS`, `FILM & TV`, `MUSIC`, `GAMES`, `WRESTLING`, etc.).
   - Topic Controls: Simple On / Off toggles in Settings for each topic with `localStorage` persistence.
-  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
+  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (235 total)
+## Completed Months (247 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
 | 1987-06 | Done | 7 | 3 | *Barbarian: The Ultimate Warrior* | thatcher third election, reagan tear down this wall, honky tonk man title, predator release, barbarian c64 top |
@@ -280,6 +281,18 @@
 | 2006-10 | Done | 9 | 3 | *Canis Canem Edit* | amish school, anna politkovskaya, north korea bomb, google buys youtube, beetham tower, farepak |
 | 2006-11 | Done | 10 | 3 | *Gears of War* | borat, desert orchid, casino royale, ferenc puskas, litvinenko, harmison first ball |
 | 2006-12 | Done | 10 | 3 | *Wii Sports* | wii launch, pinochet dies, leona lewis, joseph barbera, ipswich murders, james brown |
+| 2007-01 | Done | 9 | 3 | *Lost Planet: Extreme Condition* | magnus magnusson, iphone shown, shilpa shetty big brother, msc napoli, clive goodman jailed, royal rumble 2007 |
+| 2007-02 | Done | 9 | 3 | *Crackdown* | bernard matthews flu, ian richardson, grace kelly mika, britney shaves head, hot fuzz, grayrigg |
+| 2007-03 | Done | 9 | 3 | *S.T.A.L.K.E.R.: Shadow of Chernobyl* | john inman, alan johnston taken, scooch win, bob woolmer, sailors taken, paisley and adams |
+| 2007-04 | Done | 11 | 3 | *God of War II* | battle of the billionaires, mr beans holiday, life on mars ends, virginia tech, boris yeltsin, alan ball |
+| 2007-05 | Done | 8 | 3 | *Spider-Man 3* | madeleine mccann, snp wins, sarkozy, serbia wins, first new wembley final, cutty sark fire |
+| 2007-06 | Done | 8 | 3 | *Tomb Raider: Anniversary* | umbrella number one, bernard manning, summer floods, blair goes brown comes, tiger tiger, glasgow airport |
+| 2007-07 | Done | 11 | 3 | *Pokémon Diamond and Pearl* | concert for diana, smoking ban, tour starts in london, july floods, deathly hallows, simpsons movie |
+| 2007-08 | Done | 6 | 3 | *BioShock* | foot and mouth, tony wilson, robyn number one, bourne ultimatum, rhys jones, summerslam 2007 |
+| 2007-09 | Done | 10 | 3 | *Halo 3* | luciano pavarotti, atonement, anita roddick, northern rock, colin mcrae, mourinho goes |
+| 2007-10 | Done | 10 | 3 | *Portal* | no mercy 2007, in rainbows, doris lessing, deborah kerr, cueto was in, hamilton one point |
+| 2007-11 | Done | 11 | 3 | *Super Mario Galaxy* | calzaghe kessler, st pancras, survivor series 2007, two discs, england out of the euros, evel knievel |
+| 2007-12 | Done | 11 | 3 | *Uncharted: Drake's Fortune* | canoe man, hatton mayweather, led zeppelin o2, ike turner, capello, benazir bhutto |
 
 ## 1992 sourcing note
 From 1992 onward, games and cinema chart sections list only sourced No. 1s (games by format from the Wikipedia *1992 in video games* table, which cites CVG, Mean Machines and Amiga Power; cinema by week from *List of 1992 box office number-one films in the United Kingdom*). Music keeps the Official Charts top 5.
@@ -411,3 +424,11 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s match Wikipedia's weekly list.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 14 wrestling stories: New Year's Revolution (2006), Royal Rumble (2006), No Way Out (2006), Saturday Night's Main Event, WrestleMania 22, WWE Judgment Day (2006), ECW One Night Stand (2006), The Great American Bash (2006), SummerSlam (2006), Unforgiven (2006), No Mercy (2006), Survivor Series (2006), December to Dismember (2006), Armageddon (2006).
+
+## v3.18: 2007 added (24/12/2026)
+- **2007:** 113 stories, 12 spotlights and 36 charts. The older 235 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** ELSPA / Chart-Track all-formats top 5, January to August from Gamasutra (now gamedeveloper.com), September to December from VideoGamer, because Gamasutra then switched to charts split by format. VideoGamer does not list the formats, so those are shown as "All formats".
+- **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s match Wikipedia's weekly list.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 12 wrestling stories: Royal Rumble (2007), No Way Out (2007), WrestleMania 23, Backlash (2007), WWE Judgment Day (2007), Vengeance: Night of Champions, The Great American Bash (2007), SummerSlam (2007), Unforgiven (2007), No Mercy (2007), Survivor Series (2007), Armageddon (2007).
