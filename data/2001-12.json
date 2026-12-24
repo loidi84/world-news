@@ -1,0 +1,279 @@
+{
+  "month": "2001-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2001-12-02-enron",
+      "date": "2001-12-02",
+      "topic": "business",
+      "text": "2 December saw **Enron** go bankrupt, the biggest American company that had ever done so. It was an energy trader from Houston, run by **Kenneth Lay**, and it claimed to have taken $101 billion in 2000. A great deal of that did not exist. Its debts had been put away in other companies where shareholders would not see them, and the auditors, **Arthur Andersen**, had not mentioned it. About 20,600 people worked there. Shareholders lost $11 billion. The accountants were finished as well. The record for size was broken by WorldCom in **2002**, for similar reasons.",
+      "wiki": "Enron",
+      "youtube": "Enron bankruptcy December 2001",
+      "source": "https://en.wikipedia.org/wiki/Enron",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Enron scandal"
+      ]
+    },
+    {
+      "id": "2001-12-03-segway",
+      "date": "2001-12-03",
+      "topic": "tech",
+      "text": "3 December saw the inventor **Dean Kamen** show the **Segway** on American breakfast television. There had been months of rumours about it. **Steve Jobs** was quoted as saying that it was as big a deal as the PC. It was a platform with two wheels and a handle, which kept its balance by means of tilt sensors and gyroscopes. It was a remarkable piece of engineering, cost about **$5,000**, and made anyone who stood on it look like a tour guide. About 140,000 were sold before it was stopped in 2020. Cities were not, in the end, rebuilt around it.",
+      "wiki": "Segway",
+      "youtube": "Segway unveiled Good Morning America 2001 Dean Kamen",
+      "source": "https://en.wikipedia.org/wiki/Segway",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Segway PT"
+      ]
+    },
+    {
+      "id": "2001-12-09-undisputed-champion",
+      "date": "2001-12-09",
+      "topic": "wrestling",
+      "text": "9 December saw **Chris Jericho** become the first **undisputed champion** of professional wrestling, at Vengeance in San Diego. Since WCW had been bought there had been two world titles in one company, and it was settled in a single night. **Steve Austin** beat Kurt Angle, Jericho beat **The Rock**, and then Jericho, who had not had time to sit down, beat Austin. He had some help from Booker T and from the chairman. The old WCW title was then retired, and he carried both belts about as the champion of everything.",
+      "wiki": "Vengeance (2001)",
+      "youtube": "Chris Jericho undisputed champion Vengeance 2001",
+      "source": "https://en.wikipedia.org/wiki/Vengeance_(2001)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Chris Jericho"
+      ]
+    },
+    {
+      "id": "2001-12-10-nobel-prizes-2001",
+      "date": "2001-12-10",
+      "topic": "science",
+      "text": "10 December saw three men from Britain collect **Nobel Prizes** in Stockholm. **V. S. Naipaul**, who was born in Trinidad and studied at Oxford, had the one for literature. **Paul Nurse** and **Tim Hunt** shared the one for medicine with an American, Leland Hartwell, for finding out what tells a cell to divide, which matters a great deal in cancer. Nurse worked on yeast and Hunt on the eggs of sea urchins. Nurse was brought up by a couple whom he took to be his parents. He was past 50, and had the prize already, when he found out that they were his **grandparents**.",
+      "wiki": "Paul Nurse",
+      "youtube": "Paul Nurse Nobel Prize cell cycle interview",
+      "source": "https://en.wikipedia.org/wiki/Paul_Nurse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "V. S. Naipaul",
+        "Tim Hunt"
+      ]
+    },
+    {
+      "id": "2001-12-12-roy-whiting",
+      "date": "2001-12-12",
+      "topic": "politics",
+      "text": "12 December saw **Roy Whiting** sentenced to life imprisonment for the murder of **Sarah Payne**, who was eight. She had disappeared from a field near her grandparents' house in West Sussex in July 2000. What convicted him was one of her shoes, which had fibres on it from his van. Only then was the jury told that he had attacked another girl in 1995, and had been let out. Sarah's mother, **Sara**, had been campaigning for parents to be told of such people living near them. A scheme that let them ask was tried in 2008, and later used all over England and Wales.",
+      "wiki": "Murder of Sarah Payne",
+      "youtube": "Roy Whiting convicted Sarah Payne 2001",
+      "source": "https://en.wikipedia.org/wiki/Murder_of_Sarah_Payne",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2001-12-15-tower-of-pisa",
+      "date": "2001-12-15",
+      "topic": "science",
+      "text": "15 December saw the **Leaning Tower of Pisa** open to visitors again after nearly 12 years. It had been shut in January 1990, when the lean had reached five and a half degrees, and another old tower in **Pavia** had lately fallen down. The bells were taken out and cables tied round it. In the end the answer was to take 38 cubic metres of soil from under the high side and let it settle, which brought it back by **45 centimetres**, to where it had been in 1838. The engineers were careful not to go too far. A straight one would have been no use to anybody.",
+      "wiki": "Leaning Tower of Pisa",
+      "youtube": "Leaning Tower of Pisa reopens 2001",
+      "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2001-12-16-somethin-stupid",
+      "date": "2001-12-16",
+      "topic": "music",
+      "text": "16 December saw **Robbie Williams** and **Nicole Kidman** go to number one with ***Somethin' Stupid***, and they were still there at **Christmas**. Frank Sinatra had done the same with it in 1967, singing it with his daughter Nancy, which made it an odd choice of love song. Williams recorded a whole album of that sort of thing at **Capitol**, Sinatra's old studio in Los Angeles, called *Swing When You're Winning*, and it became his fastest-selling in Britain. It was Kidman's second musical success of the year, after *Moulin Rouge!* The single has sold 400,000 copies.",
+      "wiki": "Somethin' Stupid",
+      "youtube": "Robbie Williams Nicole Kidman Somethin' Stupid video",
+      "source": "https://en.wikipedia.org/wiki/Somethin'_Stupid",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Swing When You're Winning",
+        "Moulin Rouge!"
+      ]
+    },
+    {
+      "id": "2001-12-19-fellowship-of-the-ring",
+      "date": "2001-12-19",
+      "topic": "film",
+      "text": "19 December saw ***The Fellowship of the Ring*** open, and take £11 million in Britain by the end of the weekend. **Peter Jackson** had made all three parts of ***The Lord of the Rings*** in one go, in **New Zealand**. The actors had six weeks of lessons in swords, horses and boats before they began. Christopher Lee, who played Saruman, had read the book once a year for most of his life, and was the only one of them who had met Tolkien. It took $868 million, and won four Oscars. It lasted for three hours, and at the end of it nobody had got to where they were going.",
+      "wiki": "The Lord of the Rings: The Fellowship of the Ring",
+      "youtube": "Fellowship of the Ring 2001 trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "List of 2001 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2001-12-22-shoe-bomber",
+      "date": "2001-12-22",
+      "topic": "politics",
+      "text": "22 December saw a man try to blow up an airliner over the Atlantic with his **shoes**. American Airlines Flight 63 was going from Paris to Miami when a stewardess found **Richard Reid**, who came from Bromley, with one shoe in his lap and a lighted match. The passengers held him down, and he was tied up with seat belts and the leads from headphones until they landed in **Boston**. He had been turned away from the same flight the day before. He was given three life sentences. From 2006 passengers at American airports had to take their shoes off as well.",
+      "wiki": "American Airlines Flight 63 (2001)",
+      "youtube": "Richard Reid shoe bomber 2001",
+      "source": "https://en.wikipedia.org/wiki/American_Airlines_Flight_63_(2001)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Richard Reid"
+      ]
+    },
+    {
+      "id": "2001-12-25-only-fools-returns",
+      "date": "2001-12-25",
+      "topic": "film",
+      "text": "25 December saw ***Only Fools and Horses*** come back, five years after the Trotters had become millionaires. It seemed that they had lost it all again. More than **21 million** people watched, and it was among the biggest audiences of the year. **David Jason** and Nicholas Lyndhurst were 20 years older than when they began. Buster Merryfield, who played Uncle Albert, had died in 1999, and the old sailor was given a send-off in the story. **John Sullivan** wrote two more.",
+      "wiki": "Only Fools and Horses",
+      "youtube": "Only Fools and Horses 2001 Christmas special If They Could See Us Now",
+      "source": "https://en.wikipedia.org/wiki/Only_Fools_and_Horses",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "List of Only Fools and Horses episodes",
+        "If They Could See Us Now"
+      ]
+    },
+    {
+      "id": "2001-12-26-nigel-hawthorne",
+      "date": "2001-12-26",
+      "topic": "deaths",
+      "text": "26 December saw the death of Sir **Nigel Hawthorne**, aged 72. He was born in Coventry, brought up in Cape Town, and was in his fifties before most people knew his face. Then he was **Sir Humphrey Appleby** in ***Yes Minister***, who could speak for a whole minute without drawing breath or telling the minister anything, and he won four BAFTAs for it. It made him a household name. In *The Madness of King George* he had the title part, on the stage and then in the film, and was nominated for an **Oscar**. He died at home, of a heart attack.",
+      "wiki": "Nigel Hawthorne",
+      "youtube": "Nigel Hawthorne Yes Minister Sir Humphrey",
+      "source": "https://en.wikipedia.org/wiki/Nigel_Hawthorne",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20011216/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Somethin' Stupid",
+          "by": "Robbie Williams & Nicole Kidman"
+        },
+        {
+          "pos": 2,
+          "title": "Gotta Get Thru This",
+          "by": "Daniel Bedingfield"
+        },
+        {
+          "pos": 3,
+          "title": "Murder on the Dancefloor",
+          "by": "Sophie Ellis-Bextor"
+        },
+        {
+          "pos": 4,
+          "title": "Handbags and Gladrags",
+          "by": "Stereophonics"
+        },
+        {
+          "pos": 5,
+          "title": "Will I?",
+          "by": "Ian Van Dahl"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (12 December, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2001-12-12.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "by": "PlayStation / PC / Game Boy Advance"
+        },
+        {
+          "pos": 2,
+          "title": "Tony Hawk's Pro Skater 3",
+          "by": "PlayStation 2 / PlayStation / Game Boy Color"
+        },
+        {
+          "pos": 3,
+          "title": "Grand Theft Auto III",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 4,
+          "title": "FIFA 2002",
+          "by": "PlayStation 2 / PlayStation / PC"
+        },
+        {
+          "pos": 5,
+          "title": "WWF SmackDown! Just Bring It",
+          "by": "PlayStation 2"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 December 2001)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 December 2001: https://www.25thframe.co.uk/box-office/box-office.php?chart=20011207&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "by": "£3,345,310, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "The 51st State",
+          "by": "£913,239, new"
+        },
+        {
+          "pos": 3,
+          "title": "Zoolander",
+          "by": "£401,178, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Others",
+          "by": "£388,702, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Spy Game",
+          "by": "£377,395, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Devil May Cry",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "genre": "Action-adventure",
+    "headline": "The Resident Evil That Got Out of Hand",
+    "gameplay": "You are **Dante**, who hunts demons for a living and owns a very large sword and two pistols. There is an island, a castle, and a great many things in the castle that need hitting. You knock them into the air, keep them up there with gunfire, and are marked on how **stylishly** it was done, starting at *Dull*. Being hit puts you back to the beginning of the scale. It is **difficult**, on purpose. It reached Europe in **December**, too late to be anyone's idea of a quiet Christmas.",
+    "reception": "Critics praised the action and the gloomy buildings, for which the team had spent 11 days photographing old stones in **Britain** and Spain. The story was thought to be on the short side. More than two million copies were sold.",
+    "impact": "It began as *Resident Evil 4* and turned into something else. The trick of keeping enemies in the air came from a **mistake** that **Hideki Kamiya** noticed in *Onimusha*. For years afterwards games of this sort, *God of War* among them, were compared with it.",
+    "wiki": "Devil May Cry (video game)",
+    "youtube": "Devil May Cry PS2 2001 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)"
+  }
+}

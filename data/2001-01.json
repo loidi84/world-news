@@ -1,0 +1,288 @@
+{
+  "month": "2001-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2001-01-09-itunes",
+      "date": "2001-01-09",
+      "topic": "tech",
+      "text": "9 January saw **Steve Jobs** introduce **iTunes**, a new way of filling a Mac with music. Apple promoted it as the world's best and easiest jukebox software, which left little room for a sequel. Underneath it was an older program, **SoundJam MP**, which Apple had bought along with the people who wrote it. They simplified the look, added the ability to burn CDs, and took out the recording feature. There was no shop attached and no iPod to plug in, as neither had been invented. It simply played your own records back to you, in a list.",
+      "wiki": "iTunes",
+      "youtube": "Steve Jobs introduces iTunes January 2001",
+      "source": "https://en.wikipedia.org/wiki/ITunes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "iPod"
+      ]
+    },
+    {
+      "id": "2001-01-09-eriksson-starts",
+      "date": "2001-01-09",
+      "topic": "sport",
+      "text": "9 January saw **Sven-Göran Eriksson** begin work as manager of England, six months early. He had agreed in October to take over from Kevin Keegan in the summer, but **Lazio** were 11 points behind Roma, of all people, and their president asked him to resign. He was the first **foreigner** to hold the job. He came with 18 trophies from Sweden, Portugal and Italy, and inherited a team ranked 17th in the world. By the time he left in 2006 they were fifth, and he had become familiar to readers of every section of the newspaper.",
+      "wiki": "Sven-Göran Eriksson",
+      "youtube": "Sven-Goran Eriksson England manager January 2001",
+      "source": "https://en.wikipedia.org/wiki/Sven-Göran_Eriksson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2001 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2001-01-10-popstars",
+      "date": "2001-01-10",
+      "topic": "film",
+      "text": "10 January saw **Popstars** begin on ITV. Members of the public sang well-known songs to a panel of judges, and five of them would be made into a pop group. It was described as a documentary. **Nigel Lythgoe**, an executive at LWT, was so frank with the hopefuls that the newspapers named him \"Nasty Nigel\", and a whole profession was born. The favourite, **Darius Danesh**, went out halfway through, after an interpretation of *...Baby One More Time* that was very much his own. The winners were named in February as Hear'Say. Television has seldom been without a panel since.",
+      "wiki": "Popstars (British TV series)",
+      "youtube": "Popstars ITV 2001 auditions Nasty Nigel",
+      "source": "https://en.wikipedia.org/wiki/Popstars_(British_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2001 in British television",
+        "Hear'Say"
+      ]
+    },
+    {
+      "id": "2001-01-14-phoenix-nights",
+      "date": "2001-01-14",
+      "topic": "film",
+      "text": "14 January saw **Phoenix Nights** open its doors on Channel 4. It was a sitcom about a working men's club near Bolton, run by **Brian Potter**, who would go to any lengths to keep it open and to almost none to spend money on it. It grew out of an episode of *That Peter Kay Thing*, and **Peter Kay** played several of the parts himself. A real social club in Farnworth stood in for the Phoenix. The first series was only six episodes long and was over by 18 February. The talent nights felt a good deal longer, as they should.",
+      "wiki": "Phoenix Nights",
+      "youtube": "Phoenix Nights series 1 Peter Kay 2001",
+      "source": "https://en.wikipedia.org/wiki/Phoenix_Nights",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2001-01-15-wikipedia",
+      "date": "2001-01-15",
+      "topic": "tech",
+      "text": "15 January saw **Wikipedia** go online. **Jimmy Wales** and **Larry Sanger** already had an encyclopaedia called Nupedia, and five days earlier Sanger had suggested a website that anyone could edit, to feed articles into it. He thought of the name as well, partly so that any embarrassment would not attach itself to the serious project. It began in English only, at a .com address. By September 2007 it had two million articles, passing a Chinese work of 1408 that had been the largest encyclopaedia for almost **600 years**. Nupedia is chiefly remembered for having an entry in it.",
+      "wiki": "Wikipedia",
+      "youtube": "history of Wikipedia 2001 Jimmy Wales Larry Sanger",
+      "source": "https://en.wikipedia.org/wiki/Wikipedia",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2001-01-16-auberon-waugh",
+      "date": "2001-01-16",
+      "topic": "deaths",
+      "text": "16 January saw the death of **Auberon Waugh**, aged 61. He was the eldest son of Evelyn Waugh, and wrote a diary for ***Private Eye*** which he said was specifically dedicated to telling lies. As a young officer in Cyprus he had shaken a faulty **machine gun** by the barrel, and it shot him several times in the chest. He lost a lung, his spleen and a finger. In 1979 he stood against Jeremy Thorpe for the Dog Lovers' Party and polled 79 votes. He also edited the *Literary Review*, where he set up the **Bad Sex Award**, still keenly avoided by novelists.",
+      "wiki": "Auberon Waugh",
+      "youtube": "Auberon Waugh interview",
+      "source": "https://en.wikipedia.org/wiki/Auberon_Waugh",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2001-01-20-bush-inaugurated",
+      "date": "2001-01-20",
+      "topic": "politics",
+      "text": "20 January saw **George W. Bush** sworn in as the 43rd president of the United States, at a minute past noon. The oath was given by **William Rehnquist**, the chief justice, whose court had lately settled the election. Thousands of people came to Washington to protest at the way it had been decided, and four were arrested. During the parade the president's limousine was hit by an **egg** and a tennis ball. The entertainment beforehand had come from Wayne Newton, Brooks & Dunn and Ricky Martin. His father had taken the same oath 12 years earlier, and it had been quieter.",
+      "wiki": "First inauguration of George W. Bush",
+      "youtube": "George W Bush inauguration 2001",
+      "source": "https://en.wikipedia.org/wiki/First_inauguration_of_George_W._Bush",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "George W. Bush"
+      ]
+    },
+    {
+      "id": "2001-01-21-royal-rumble-2001",
+      "date": "2001-01-21",
+      "topic": "wrestling",
+      "text": "21 January saw **\"Stone Cold\" Steve Austin** win the **Royal Rumble** in New Orleans, bloodied by Triple H before he had even reached the ring. He came in 27th and threw out **Kane** last. Kane had been there for almost 54 minutes and had put out 11 men by himself. The comedian **Drew Carey** also took part, as the fifth man in. He met Kane, offered him his hand and then some money, and left over the top rope of his own accord. Earlier Kurt Angle had kept the WWF title against Triple H, with some help from Austin.",
+      "wiki": "Royal Rumble (2001)",
+      "youtube": "Royal Rumble 2001 Steve Austin wins Kane",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(2001)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2001-01-24-mandelson-resigns-again",
+      "date": "2001-01-24",
+      "topic": "politics",
+      "text": "24 January saw **Peter Mandelson** resign from the cabinet for the second time in just over two years. He was the Northern Ireland secretary, and he was accused of using his position to help with a passport application from **Srichand Hinduja**, one of a family of wealthy brothers. He said he had done nothing wrong, and an inquiry by Sir Anthony Hammond agreed that nobody had acted improperly. By then he was out of a job. At the election in June he held his seat in Hartlepool and told the count that he was \"a fighter and not a quitter\". He had quit twice.",
+      "wiki": "Peter Mandelson",
+      "youtube": "Peter Mandelson resigns January 2001 Hinduja",
+      "source": "https://en.wikipedia.org/wiki/Peter_Mandelson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2001 in the United Kingdom",
+        "S. P. Hinduja"
+      ]
+    },
+    {
+      "id": "2001-01-26-gujarat-earthquake",
+      "date": "2001-01-26",
+      "topic": "politics",
+      "text": "26 January saw an **earthquake** strike western India on the morning of Republic Day. It measured 7.6, and its centre was in the Kutch district of **Gujarat**. At least 20,023 people were killed and 166,000 injured. In **Bhuj** about 10,000 died and 95 per cent of the buildings were destroyed or could not be lived in. At Anjar 204 people were killed while they were taking part in a Republic Day parade. Across Gujarat and over the border in Pakistan about 400,000 homes came down. Thousands of schools were among the buildings lost.",
+      "wiki": "2001 Gujarat earthquake",
+      "youtube": "Gujarat earthquake Bhuj January 2001",
+      "source": "https://en.wikipedia.org/wiki/2001_Gujarat_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2001-01-31-lockerbie-verdict",
+      "date": "2001-01-31",
+      "topic": "politics",
+      "text": "31 January saw **Abdelbaset al-Megrahi** convicted of the **Lockerbie** bombing, 12 years after 270 people died. He was tried by three Scottish judges and no jury, on a disused American air base in the Netherlands called **Camp Zeist**, which was treated as Scotland for the purpose. They accepted that he had bought the clothes packed around the bomb from a shop in Malta. He was given life, with at least 20 years to serve. The other accused, Lamin Khalifah Fhimah, was found not guilty. Megrahi was released in 2009 because he was dying, and lived until 2012.",
+      "wiki": "Pan Am Flight 103 bombing trial",
+      "youtube": "Lockerbie trial verdict January 2001 Camp Zeist",
+      "source": "https://en.wikipedia.org/wiki/Pan_Am_Flight_103_bombing_trial",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Pan Am Flight 103",
+        "Abdelbaset al-Megrahi"
+      ]
+    },
+    {
+      "id": "2001-01-31-sega-ends-dreamcast",
+      "date": "2001-01-31",
+      "topic": "games",
+      "text": "31 January saw **Sega** announce that it would stop making the **Dreamcast** after 31 March, and would make no more consoles at all. In future it would write games for its former rivals. The Dreamcast had been first of its generation, and every one had a modem, but sales had fallen away as people waited for the **PlayStation 2**. In all 9.13 million were sold. The chairman, **Isao Okawa**, had lent the company a fortune. He forgave the debt and handed back his shares shortly before he died in March, and Sega survived because of it. Sonic was soon seen on a Nintendo.",
+      "wiki": "Dreamcast",
+      "youtube": "Sega Dreamcast discontinued 2001",
+      "source": "https://en.wikipedia.org/wiki/Dreamcast",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sonic Adventure 2"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20010114/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Love Don't Cost a Thing",
+          "by": "Jennifer Lopez"
+        },
+        {
+          "pos": 2,
+          "title": "Touch Me",
+          "by": "Rui da Silva featuring Cassandra"
+        },
+        {
+          "pos": 3,
+          "title": "Everytime You Need Me",
+          "by": "Fragma featuring Maria Rubia"
+        },
+        {
+          "pos": 4,
+          "title": "The Way You Make Me Feel",
+          "by": "Steps"
+        },
+        {
+          "pos": 5,
+          "title": "Buck Rogers",
+          "by": "Feeder"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 January, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2001-01-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Who Wants to Be a Millionaire?",
+          "by": "PlayStation / PC / Dreamcast"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA 2001",
+          "by": "PlayStation / PC / PlayStation 2"
+        },
+        {
+          "pos": 3,
+          "title": "WWF SmackDown! 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 4,
+          "title": "Driver 2",
+          "by": "PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "The World Is Not Enough",
+          "by": "PlayStation / Nintendo 64"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 January 2001)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 January 2001: https://www.25thframe.co.uk/box-office/box-office.php?chart=20010105&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Unbreakable",
+          "by": "£2,211,667, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Meet the Parents",
+          "by": "£1,522,948, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "102 Dalmatians",
+          "by": "£1,008,914, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Crouching Tiger, Hidden Dragon",
+          "by": "£686,386, new"
+        },
+        {
+          "pos": 5,
+          "title": "How the Grinch Stole Christmas",
+          "by": "£590,099, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "RuneScape",
+    "developer": "Andrew Gower",
+    "publisher": "Jagex",
+    "platforms": [
+      "Web browser"
+    ],
+    "genre": "MMORPG",
+    "headline": "Made at Mum and Dad's",
+    "gameplay": "You choose a character and set out across the medieval land of **Gielinor**, where you may fight monsters, finish quests, trade, or simply practise a skill until you are very good at it. Everyone else you meet is a **real person**, doing the same. It is written in **Java**, so it runs inside a web browser with nothing to install, on more or less any computer that somebody has left switched on. It was opened to the public on **4 January** as a test version, and it is free.",
+    "reception": "It was run at first from the Gower family's home in **Nottingham**. It grew quickly enough for Andrew and Paul Gower to form a company, **Jagex**, with Constant Tedder in December, and in February 2002 they began to charge a monthly fee for extra areas and quests.",
+    "impact": "It had started in 1998 as a project called *DeviousMUD*. More than **300 million** accounts have been created since, and Guinness lists it as the online role-playing game with the most users. An old version was brought back in 2013, after 50,000 votes, because people missed it.",
+    "wiki": "RuneScape",
+    "youtube": "RuneScape Classic 2001 gameplay",
+    "source": "https://en.wikipedia.org/wiki/RuneScape"
+  }
+}
