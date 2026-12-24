@@ -1,5 +1,2932 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1983-01'] = {
+  "month": "1983-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-01-02-dick-emery-dies",
+      "date": "1983-01-02",
+      "topic": "deaths",
+      "text": "2 January saw the death of the comedian **Dick Emery** at the age of 67. ***The Dick Emery Show*** ran on the BBC from 1963 to 1981, which was 166 programmes, and was made up of him dressing as one odd character after another. His catchphrase was ***Ooh, you are awful... but I like you!*** and half the country has said it at one time or another. He had started on the radio in the fifties. It was not subtle, and he never pretended that it was. He made a great many people laugh on a **Saturday night**, and that is harder than being subtle.",
+      "wiki": "Dick Emery",
+      "youtube": "Dick Emery Show clips",
+      "source": "https://en.wikipedia.org/wiki/Dick_Emery",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1983-01-14-stephen-waldorf-shot",
+      "date": "1983-01-14",
+      "topic": "politics",
+      "text": "14 January saw armed police shoot the **wrong man** in a London street. They were looking for David Martin, who had escaped from custody, and were following his girlfriend. She got into a yellow **Mini**. In the front seat was a man who looked like Martin, and when the car stopped in traffic in Earl's Court the detectives opened fire. **Stephen Waldorf** was hit by five bullets and then beaten with a pistol, before anybody noticed that he was somebody else. He is a film editor and is lucky to be alive. Scotland Yard **apologised within the hour**. Two officers have been charged with attempted murder. Martin was caught on the 28th, after a chase that finished in an Underground tunnel.",
+      "wiki": "Shooting of Stephen Waldorf",
+      "youtube": "Stephen Waldorf shooting 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Shooting_of_Stephen_Waldorf",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-01-17-breakfast-time-launch",
+      "date": "1983-01-17",
+      "topic": "film",
+      "text": "17 January saw British television start before breakfast for the first time. The BBC's ***Breakfast Time*** went on the air at **6.30 am**, with **Frank Bough**, Selina Scott and Nick Ross. ITV has a breakfast channel of its own opening in two weeks, and the BBC has got there first. There is proper news every so often, but the rest is meant to be cosy, with sofas, bright colours and casual clothes. **Russell Grant** reads the stars. Diana Moran, in a bright green leotard, does exercises and is known as the **Green Goddess**. Until now the only thing on at that hour was the Open University. It is a good deal more cheerful than that, and the sums are easier.",
+      "wiki": "Breakfast Time (British TV programme)",
+      "youtube": "BBC Breakfast Time first edition 1983",
+      "source": "https://en.wikipedia.org/wiki/Breakfast_Time_(British_TV_programme)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-01-22-muraco-beats-morales",
+      "date": "1983-01-22",
+      "topic": "wrestling",
+      "text": "22 January saw **Don Muraco** beat **Pedro Morales** at Madison Square Garden in New York to win the WWF Intercontinental Championship. It is the second time he has had it. He took it from Morales in the summer of 1981 and lost it back in the autumn, in what was called a **Texas Death match**. Nobody died. Muraco is from **Hawaii**, was a champion amateur wrestler at school and gave up American football to do this. His manager is a man called **Captain Lou Albano**, who is not known to have a ship. Morales has now lost the same belt to the same man twice, and may want to think about whom he agrees to meet.",
+      "wiki": "Don Muraco",
+      "youtube": "Don Muraco Pedro Morales 1983 Intercontinental title",
+      "source": "https://en.wikipedia.org/wiki/Don_Muraco",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1983-01-23-borg-retires",
+      "date": "1983-01-23",
+      "topic": "sport",
+      "text": "23 January saw the tennis world getting used to the news that **Björn Borg** has retired, at the age of 26. The Swede won **Wimbledon** five times running and the French Open six times. He lost the finals of Wimbledon and the US Open to **John McEnroe** in 1981 and has hardly played since. McEnroe has tried to talk him out of it and has not succeeded. Their match at Wimbledon in **1980** is already spoken of as one of the best ever played. Borg never seemed to be bothered by anything, which is probably what made it look so easy. It now turns out that he was bothered, and simply had not mentioned it. He will still turn up for the odd tournament, starting with Monte Carlo.",
+      "wiki": "Björn Borg",
+      "youtube": "Bjorn Borg retires 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Björn_Borg",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-01-25-iras-launched",
+      "date": "1983-01-25",
+      "topic": "science",
+      "text": "25 January saw the launch of a telescope that looks at **heat** instead of light. It is called IRAS and was built by the Americans, the Dutch and the British together. A lot of what is out in space is too cool or too dusty to be seen with an ordinary telescope, and warm air gets in the way down here. So this one is in orbit, and is kept unbelievably cold with **liquid helium**, two degrees above the lowest temperature there is. It will go over the whole sky, which nobody has done before. The helium will slowly **boil away**, and once it has gone the telescope will be no use. Until then it should find a great many things that nobody knew were there.",
+      "wiki": "IRAS",
+      "youtube": "IRAS infrared satellite 1983",
+      "source": "https://en.wikipedia.org/wiki/IRAS",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-01-28-billy-fury-dies",
+      "date": "1983-01-28",
+      "topic": "deaths",
+      "text": "28 January saw the death of the singer **Billy Fury** at the age of 42. He was born Ronald Wycherley, in Liverpool. In the early sixties he was one of the first proper British rock and roll stars, with ***Halfway to Paradise*** and *Jealousy*, a great deal of hair and a way of moving that got him into trouble. He was told to tone it down. He spent **332 weeks** in the singles chart and never once reached number one, which hardly seems fair. **Rheumatic fever** as a boy had damaged his heart. It needed two operations in the seventies and he had to give up touring. He collapsed at home and died in hospital in Paddington. He was a much better singer than people remember.",
+      "wiki": "Billy Fury",
+      "youtube": "Billy Fury documentary",
+      "source": "https://en.wikipedia.org/wiki/Billy_Fury",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-01-30-super-bowl-on-channel-4",
+      "date": "1983-01-30",
+      "topic": "sport",
+      "text": "30 January saw British viewers able to watch the **Super Bowl** live for the first time. **Channel 4**, which has been going for less than three months and will try anything once, showed it late into the night. **Washington** beat Miami 27–17 in California. Miami were ahead with ten minutes to go when a very large man called **John Riggins** ran through a tackle and kept going for 43 yards. That turned it round, and he was named the best player. The game takes sixty minutes and lasts for more than three hours. The rest of the time is spent on meetings. A surprising number of people here have got quite keen on it, and one or two know **the rules**.",
+      "wiki": "Super Bowl XVII",
+      "youtube": "Super Bowl XVII 1983 highlights",
+      "source": "https://en.wikipedia.org/wiki/Super_Bowl_XVII",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-01-31-seat-belts-compulsory",
+      "date": "1983-01-31",
+      "topic": "politics",
+      "text": "31 January saw it become against the law to sit in the **front seat** of a car without a belt on. New cars have had to be fitted with belts for years, and bills to make people wear them were brought in again and again during the seventies and got nowhere. Parliament has finally agreed. It applies to the driver and the front passenger. Nothing has been said about the **back**, where children may still roll about as they please. Those who are against it say that it is nobody else's business if they go through the windscreen. The people who have to **pick them up** afterwards have a different view, and there are more of those than you might think.",
+      "wiki": "Seat belt legislation",
+      "youtube": "Seat belt law 1983 UK news report",
+      "source": "https://en.wikipedia.org/wiki/Seat_belt_legislation",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19830116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "You Can't Hurry Love",
+          "by": "Phil Collins"
+        },
+        {
+          "pos": 2,
+          "title": "Down Under",
+          "by": "Men at Work"
+        },
+        {
+          "pos": 3,
+          "title": "The Story of the Blues",
+          "by": "Wah!"
+        },
+        {
+          "pos": 4,
+          "title": "Electric Avenue",
+          "by": "Eddy Grant"
+        },
+        {
+          "pos": 5,
+          "title": "Orville's Song",
+          "by": "Keith Harris and Orville"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (14–16 January 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 January 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19830114&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "E.T. The Extra-Terrestrial",
+          "by": "£900,438, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "First Blood",
+          "by": "£36,010, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Heat and Dust",
+          "by": "£19,500, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Best Little Whorehouse in Texas",
+          "by": "£6,111, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "TRON",
+          "by": "£1,219, week 13"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Hobbit",
+    "developer": "Beam Software",
+    "publisher": "Melbourne House",
+    "platforms": [
+      "ZX Spectrum"
+    ],
+    "genre": "Adventure",
+    "headline": "Thorin sits down and starts singing about gold",
+    "gameplay": "You are Bilbo, and the computer tells you what you can see and draws some of it. You type what you want to do. Most adventures understand two words at a time. This one copes with whole sentences, such as asking Gandalf about the map and then killing a troll. The other characters wander about and get on with their own lives, whether or not you are there. That includes Thorin, who keeps sitting down to sing about gold when there is a goblin at the door.",
+    "reception": "It was the best-selling Spectrum game for much of 1983. A copy of **Tolkien's book** comes in the box.",
+    "impact": "It sold more than **100,000** in its first two years, at £14.95, which was a lot of money for a cassette. Its sums for size and weight were years ahead of their time.",
+    "wiki": "The Hobbit (1982 video game)",
+    "youtube": "The Hobbit ZX Spectrum 1982 gameplay",
+    "source": "https://en.wikipedia.org/wiki/The_Hobbit_(1982_video_game)"
+  }
+};
+window.ALL_DATA['1983-02'] = {
+  "month": "1983-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-02-01-tv-am-launches",
+      "date": "1983-02-01",
+      "topic": "film",
+      "text": "1 February saw ITV's breakfast channel, **TV-am**, go on the air, two weeks after the BBC. The people in front of the cameras also own part of it. They are **David Frost**, Michael Parkinson, Anna Ford, Angela Rippon and Robert Kee, and are known as the **Famous Five**. They said that their job was to explain the news properly. That was the plan when they thought that they would have the mornings to themselves. The BBC has sofas, a stargazer and a woman in green, and is a long way ahead. By the end of the month the serious programme, *Daybreak*, had been cut to half an hour. It may be that at six in the morning nobody wants **anything explained**.",
+      "wiki": "TV-am",
+      "youtube": "TV-am launch 1983 Good Morning Britain",
+      "source": "https://en.wikipedia.org/wiki/TV-am",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-02-04-karen-carpenter-dies",
+      "date": "1983-02-04",
+      "topic": "deaths",
+      "text": "4 February saw the death of **Karen Carpenter** at the age of 32. She and her brother Richard were the **Carpenters**, and *Close to You* and *We've Only Just Begun* made them one of the biggest groups in the world. She started out as the **drummer**, and thought of herself as one, but she had one of the loveliest voices in pop music and was moved to the front of the stage. She had been ill with **anorexia nervosa** since the middle of the seventies. It is a disease in which people starve themselves, and most of the public had never heard of it before this week. Her heart gave out. About a thousand people went to the funeral, and a lot more have been putting on the records.",
+      "wiki": "Karen Carpenter",
+      "youtube": "Karen Carpenter dies 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Karen_Carpenter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-02-08-shergar-stolen",
+      "date": "1983-02-08",
+      "topic": "politics",
+      "text": "8 February saw a gang of armed men steal a **racehorse**. **Shergar** won the Derby in 1981 by ten lengths, which is more than any horse before him, and has been living quietly at the Aga Khan's stud in **County Kildare**. The men held the groom's family in a room and made him load the horse into a **horsebox**. They drove him around for four hours before letting him go. They want two million pounds. Shergar is owned by a group of 35 people, and they have asked for proof that he is still alive. What they were sent did not convince them, and after four days the calls **stopped**. Nobody knows where he is. He is not an easy horse to hide.",
+      "wiki": "Shergar",
+      "youtube": "Shergar kidnapped 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Shergar",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-02-09-dennis-nilsen-arrested",
+      "date": "1983-02-09",
+      "topic": "politics",
+      "text": "9 February saw the police arrest a man in **Muswell Hill** in north London after a drain engineer had called at the house. People living in the flats had complained that the drains were blocked, and one of the complaints came from **Dennis Nilsen**, who has the flat at the top. The engineer lifted a cover and found what looked like flesh and small bones. When officers met Nilsen on his way home from work he told them that it was a **long story**. He is 37, works for the civil service at a Jobcentre and used to be a policeman. He has been charged with one murder, and has said that there were **15 or 16**. The police are now trying to find out who they all were.",
+      "wiki": "Dennis Nilsen",
+      "youtube": "Dennis Nilsen arrest 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Dennis_Nilsen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-02-15-too-shy-number-one",
+      "date": "1983-02-15",
+      "topic": "music",
+      "text": "15 February saw ***Too Shy*** by **Kajagoogoo** at number one. It is their first record. It was produced by **Nick Rhodes** of Duran Duran and Colin Thurston, who made the first two Duran Duran albums, so it is not a surprise that it sounds as if it knows what it is doing. The singer calls himself **Limahl**, which is his surname with the letters moved around, and he has a great deal of hair, arranged in a way that must take most of the morning. The words of the chorus do not mean a great deal. Nobody seems to mind. It is doing just as well in **Germany and Japan**, where they may have a clearer idea.",
+      "wiki": "Too Shy",
+      "youtube": "Kajagoogoo Too Shy video 1983",
+      "source": "https://en.wikipedia.org/wiki/Too_Shy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1983-02-22-knight-rider-uk",
+      "date": "1983-02-22",
+      "topic": "film",
+      "text": "22 February saw ***Knight Rider*** arrive on ITV from America. **David Hasselhoff** plays Michael Knight, who fights crime with the help of a car called **KITT**. The car is a black **Pontiac** with a great deal added to it. It can drive itself, cannot be dented, and has a computer that thinks and **talks**. It is the more sensible of the two. The voice belongs to an actor called William Daniels, who has asked for his name to be left off the credits. The critics in the United States have been fairly rude about it. Children have not read them. Every boy in the country has been outside asking his father's **Cortina** a question, and waiting.",
+      "wiki": "Knight Rider (1982 TV series)",
+      "youtube": "Knight Rider 1983 ITV intro KITT",
+      "source": "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-02-24-bermondsey-by-election",
+      "date": "1983-02-24",
+      "topic": "politics",
+      "text": "24 February saw Labour lose **Bermondsey** in south London, where it has always won easily, on the largest swing there has ever been at a British by-election, **44.2 per cent**. **Simon Hughes** took the seat for the Liberals. The Labour candidate, **Peter Tatchell**, was attacked for months, by newspapers, by opponents and by people on his own side, mostly because he is **gay**. It has been called the dirtiest campaign of modern times. The old Labour MP, Bob Mellish, had resigned the seat and did not support him. There were 16 candidates, including Screaming Lord Sutch, whose party is called the **Official Monster Raving Loony Party**. He was among the better behaved.",
+      "wiki": "1983 Bermondsey by-election",
+      "youtube": "Bermondsey by-election 1983 Peter Tatchell Simon Hughes",
+      "source": "https://en.wikipedia.org/wiki/1983_Bermondsey_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-02-25-tennessee-williams-dies",
+      "date": "1983-02-25",
+      "topic": "deaths",
+      "text": "25 February saw the American playwright **Tennessee Williams** found dead in his hotel room in New York at the age of 71. He is thought of as one of the three great American playwrights of this century, along with Eugene O'Neill and Arthur Miller. He was working away with little luck until ***The Glass Menagerie*** in 1944. After that came *A Streetcar Named Desire* and ***Cat on a Hot Tin Roof***, full of hot weather, disappointment and people shouting on verandas. His later plays did not do so well and he took it hard. The first report says that he choked on the plastic **cap** from a bottle of drops. It is not a line that he would have let anybody get away with on the stage.",
+      "wiki": "Tennessee Williams",
+      "youtube": "Tennessee Williams documentary",
+      "source": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-02-26-pat-jennings-1000",
+      "date": "1983-02-26",
+      "topic": "sport",
+      "text": "26 February saw the goalkeeper **Pat Jennings** play his **thousandth** first-class match, which nobody in English football had ever done before. He is 37, comes from Newry in Northern Ireland and has one of the calmest faces in the game. He played for **Tottenham** for years, and then moved to **Arsenal**, who live a few miles down the road and are not on speaking terms with them. He is one of the very few people who is liked at both ends of it. The match was at West Bromwich and finished 0–0, so he did not let one in. In 1967 he scored a goal himself with a kick from his own penalty area. It went over Manchester United's goalkeeper **on the bounce**.",
+      "wiki": "Pat Jennings",
+      "youtube": "Pat Jennings Arsenal career highlights",
+      "source": "https://en.wikipedia.org/wiki/Pat_Jennings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-02-28-mash-ends",
+      "date": "1983-02-28",
+      "topic": "film",
+      "text": "28 February saw the last episode of ***M\\*A\\*S\\*H*** shown in the United States. It lasted two and a half hours, and more Americans watched it than have watched any other single episode of anything. The comedy about army doctors in the **Korean War** started in 1972, so it has gone on for a great deal longer than the war. **Alan Alda**, its star, directed the last one and was one of eight people who wrote it. The peace is signed, the tents come down and everybody goes home, not all of them in very good shape. Advertisers paid more for half a minute than they do for the **Super Bowl**. It is not often that a comedy has the sense to stop, or the courage not to be funny.",
+      "wiki": "Goodbye, Farewell and Amen",
+      "youtube": "MASH final episode 1983",
+      "source": "https://en.wikipedia.org/wiki/Goodbye,_Farewell_and_Amen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19830213/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Too Shy",
+          "by": "Kajagoogoo"
+        },
+        {
+          "pos": 2,
+          "title": "Down Under",
+          "by": "Men at Work"
+        },
+        {
+          "pos": 3,
+          "title": "Sign of the Times",
+          "by": "The Belle Stars"
+        },
+        {
+          "pos": 4,
+          "title": "Change",
+          "by": "Tears for Fears"
+        },
+        {
+          "pos": 5,
+          "title": "Billie Jean",
+          "by": "Michael Jackson"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (11–13 February 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 11–13 February 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19830211&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "An Officer and a Gentleman",
+          "by": "£816,806, new"
+        },
+        {
+          "pos": 2,
+          "title": "E.T. The Extra-Terrestrial",
+          "by": "£367,090, week 10"
+        },
+        {
+          "pos": 3,
+          "title": "Airplane! II: The Sequel",
+          "by": "£213,010, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "First Blood",
+          "by": "£7,443, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "Heat and Dust",
+          "by": "£5,700, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Xevious",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shoot 'em up",
+    "headline": "The scenery is shooting at you",
+    "gameplay": "You fly up the screen over forests, rivers and deserts, and the ground rolls towards you. There are two buttons. One fires at things in the air and the other drops bombs on whatever is in the crosshairs in front of you. Some of the enemies are just large spinning metal plates that cannot be destroyed. Every so often a huge flying fortress slides into view and has to be hit in the middle. There are secret towers buried in the ground, if you bomb the right patch of grass.",
+    "reception": "It was a sensation in Japan, praised for its graphics and its difficulty. In America it did only **moderately well**.",
+    "impact": "Most shooting games that scroll up the screen are its **grandchildren**. It was the first arcade game with its own television advert, and its music came out as a record.",
+    "wiki": "Xevious",
+    "youtube": "Xevious Namco arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Xevious"
+  }
+};
+window.ALL_DATA['1983-03'] = {
+  "month": "1983-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-03-01-austin-maestro-launch",
+      "date": "1983-03-01",
+      "topic": "business",
+      "text": "1 March saw **British Leyland** launch the **Austin Maestro**, a five-door hatchback built at Cowley. It takes the place of two cars, the Maxi and the Allegro, and nobody has asked for either of them back. It is roomy and pleasant to drive. The dearer ones have a dashboard full of glowing numbers, and a computer that **speaks**. The voice belongs to an actress from New Zealand called Nicolette McKenzie, and she gives out information and **warnings**. British Leyland has had a hard ten years, and a great deal depends on this car. It may be the first Austin that is able to tell you itself **what has gone wrong with it**.",
+      "wiki": "Austin Maestro",
+      "youtube": "Austin Maestro 1983 launch advert",
+      "source": "https://en.wikipedia.org/wiki/Austin_Maestro",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-03-01-swatch-launched",
+      "date": "1983-03-01",
+      "topic": "business",
+      "text": "1 March saw a new sort of watch go on sale in Switzerland. It is called the **Swatch**, it is made of plastic, and it costs about 40 or 50 francs. The old European watchmakers were known for fine craftsmanship. Then came cheap ones that run on a battery and a **quartz** crystal, and the industry has been in a terrible state ever since. This is the answer. There are **twelve designs** in the first batch, and the idea is that you buy one to go with your clothes, and later on you buy another. The company has set itself a target of a **million** in the first year. Their grandfathers would have needed to sit down.",
+      "wiki": "Swatch",
+      "youtube": "Swatch watch 1983 launch",
+      "source": "https://en.wikipedia.org/wiki/Swatch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1983-03-01-billie-jean-number-one",
+      "date": "1983-03-01",
+      "topic": "music",
+      "text": "1 March saw ***Billie Jean*** by **Michael Jackson** on its way to number one in Britain. A few days later it was top in the United States as well, where it stayed for seven weeks. It is about a woman who says that he is the father of her baby, and he says that he is not. The producer, **Quincy Jones**, thought that the introduction went on too long and wanted to cut it. Jackson said that it made him want to **dance**, and that was the end of the argument. **MTV**, the American music channel, has hardly ever shown black artists until now, and it is playing this one all day. The album, *Thriller*, came out last year. It seems to be made up **entirely of singles**.",
+      "wiki": "Billie Jean",
+      "youtube": "Michael Jackson Billie Jean video",
+      "source": "https://en.wikipedia.org/wiki/Billie_Jean",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Thriller (album)"
+      ]
+    },
+    {
+      "id": "1983-03-08-william-walton-dies",
+      "date": "1983-03-08",
+      "topic": "deaths",
+      "text": "8 March saw the death of the composer **Sir William Walton**, at the age of 80, on the Italian island of **Ischia**, where he had lived for many years. He was born in **Oldham**, the son of a singing teacher. As a young man he upset nearly everybody with *Façade*, in which Edith Sitwell's poems are recited through a megaphone. He got over that. *Belshazzar's Feast* is sung by every big choir in the country, and he wrote **marches** for two coronations and music for Laurence Olivier's Shakespeare films. He worked very slowly, and said so. In his last years critics would call him old-fashioned, having once called him a menace. He had not really changed. The **critics** had gone past him in the other direction.",
+      "wiki": "William Walton",
+      "youtube": "William Walton documentary Belshazzar's Feast",
+      "source": "https://en.wikipedia.org/wiki/William_Walton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-03-10-wwf-goes-west",
+      "date": "1983-03-10",
+      "topic": "wrestling",
+      "text": "10 March saw the World Wrestling Federation put on a show in **San Diego**, followed by one in **Los Angeles** the next day. That may not sound like news. But the company belongs to the north-east of the United States and had never before held a live show anywhere else. American wrestling is divided up like a cake, with one promoter in each area, and the rule has always been that you **stay on your own slice**. **Vince McMahon**, who has taken over the business from his father, does not seem to have been told, or else he was told and has forgotten. The other promoters are not pleased. They have been friends for years, and they will soon find out how much **use that is**.",
+      "wiki": "1983 in professional wrestling",
+      "youtube": "WWF 1983 Los Angeles San Diego Vince McMahon",
+      "source": "https://en.wikipedia.org/wiki/1983_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1983-03-15-compact-disc-uk",
+      "date": "1983-03-15",
+      "topic": "science",
+      "text": "15 March saw the shops getting used to a new kind of record. The **compact disc**, or CD, went on sale in Britain this month. It is silver, 12 centimetres across, and you do not touch it with a needle. A **laser** reads millions of tiny marks on it and turns them into music. There is no crackle and no turning over. It holds up to **74 minutes**. Philips and Sony worked it out together, and the Japanese have had it since October. People with a thousand LPs in the front room say that it will never catch on. They have generally just worked out how much it would cost **if it did**.",
+      "wiki": "Compact disc",
+      "youtube": "Compact disc launch 1983 UK",
+      "source": "https://en.wikipedia.org/wiki/Compact_disc",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-03-23-reagan-star-wars",
+      "date": "1983-03-23",
+      "topic": "politics",
+      "text": "23 March saw **President Reagan** go on television and ask America's scientists for a way to **shoot down nuclear missiles** before they arrive. For years peace has rested on each side knowing that the other could destroy it. Reagan has never liked that idea. He would like a shield instead, with weapons on the ground and in space. Senator Edward Kennedy called it a reckless **Star Wars** scheme, and the name has stuck. Its critics are worried that it will simply start a new arms race. The film with the same name has its **third part** out in May. In that one the big expensive thing in space does not turn out well.",
+      "wiki": "Strategic Defense Initiative",
+      "youtube": "Reagan Star Wars speech 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Strategic_Defense_Initiative",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-03-25-motown-25-moonwalk",
+      "date": "1983-03-25",
+      "topic": "music",
+      "text": "25 March saw **Motown Records** throw itself a 25th birthday party in Pasadena in California, and one of the guests walked away with it, **backwards**. **Michael Jackson** sang with his brothers and then did ***Billie Jean*** by himself. It was the only song in the show that was not a Motown one. He had a black sequinned jacket and one glove covered in rhinestones. Halfway through he slid across the stage as if he was walking forwards and the floor was going the other way. It is called the **moonwalk**. Marvin Gaye, Smokey Robinson and Diana Ross were all there. The programme will be shown in America in May, and it is going to be hard on **kitchen lino** everywhere.",
+      "wiki": "Motown 25: Yesterday, Today, Forever",
+      "youtube": "Michael Jackson Billie Jean Motown 25 moonwalk",
+      "source": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Billie Jean"
+      ]
+    },
+    {
+      "id": "1983-03-26-liverpool-league-cup",
+      "date": "1983-03-26",
+      "topic": "sport",
+      "text": "26 March saw **Liverpool** win the **League Cup** for the third year in a row. They beat Manchester United 2–1 at Wembley in front of 100,000. **Norman Whiteside** put United ahead. Alan Kennedy equalised with a quarter of an hour left, and **Ronnie Whelan** won it in **extra time**. It was the last big final for the Liverpool manager, **Bob Paisley**, who retires in the summer. His captain, Graeme Souness, stepped back and insisted that Paisley go up the steps to collect the cup. He has been Manager of the Year **six times**. Someone else will now have to go into that office and **try to do better**.",
+      "wiki": "1983 Football League Cup final",
+      "youtube": "Liverpool Manchester United 1983 Milk Cup final",
+      "source": "https://en.wikipedia.org/wiki/1983_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-03-26-anthony-blunt-dies",
+      "date": "1983-03-26",
+      "topic": "deaths",
+      "text": "26 March saw the death of **Anthony Blunt**, at the age of 75. He was one of the country's leading art historians and used to look after the **Queen's pictures**. He was also a **Russian spy**. He was one of a group from Cambridge who worked for the Soviets, and passed on secrets during the war. He confessed in 1964, and was promised that he would not be prosecuted and that nobody would be told. He kept his job and his knighthood. **Margaret Thatcher** told everybody in 1979 and the knighthood went the same day. His old colleague in treason **Donald Maclean** died in Moscow on 6 March. It has been a thin month for the Cambridge spies. People are still arguing about how many of them there were.",
+      "wiki": "Anthony Blunt",
+      "youtube": "Anthony Blunt spy 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Blunt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Donald Maclean (spy)"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19830313/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Total Eclipse of the Heart",
+          "by": "Bonnie Tyler"
+        },
+        {
+          "pos": 2,
+          "title": "Sweet Dreams (Are Made of This)",
+          "by": "Eurythmics"
+        },
+        {
+          "pos": 3,
+          "title": "Billie Jean",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 4,
+          "title": "Rock the Boat",
+          "by": "Forrest"
+        },
+        {
+          "pos": 5,
+          "title": "Na Na Hey Hey Kiss Him Goodbye",
+          "by": "Bananarama"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (11–13 March 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 11–13 March 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19830311&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gandhi",
+          "by": "£327,823, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "The Dark Crystal",
+          "by": "£138,462, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "An Officer and a Gentleman",
+          "by": "£119,117, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Airplane! II: The Sequel",
+          "by": "£85,050, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "E.T. The Extra-Terrestrial",
+          "by": "£56,693, week 14"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gyruss",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shoot 'em up",
+    "headline": "Two warps to Neptune, with an organ",
+    "gameplay": "Your ship goes round and round the edge of the screen in a circle and points inwards all the time, as if you were flying down a pipe. The stars rush out at you from the middle. So do the enemy ships, which come in loops and formations and then sit in the distance waiting to be shot. You begin at the edge of the solar system and work your way home, planet by planet, to the Earth. It is a bit like *Galaga* rolled into a tube.",
+    "reception": "What people notice first is the **music**. It is Bach's *Toccata and Fugue in D minor* at high speed, in stereo.",
+    "impact": "It was designed by **Yoshiki Okamoto**, who then fell out with Konami over pay and lost his job. He went to Capcom, and later produced *Street Fighter II*.",
+    "wiki": "Gyruss",
+    "youtube": "Gyruss Konami arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Gyruss"
+  }
+};
+window.ALL_DATA['1983-04'] = {
+  "month": "1983-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-04-01-roland-rat-arrives",
+      "date": "1983-04-01",
+      "topic": "film",
+      "text": "1 April saw a **rat** make his first appearance on TV-am, the ITV breakfast channel, which has been in serious trouble. **Roland Rat** is a puppet with a very high opinion of himself. His friends include a hamster and a gerbil. He was brought in by the children's editor, Anne Wood, to keep the young ones happy over the **Easter holidays**. He has since put more people in front of the programme than all of the famous presenters did. He is said to be the only rat ever to **join a sinking ship**. Two of the presenters, Angela Rippon and Anna Ford, were sacked in the same month. The channel was set up to explain the news to the nation. It has now been rescued by something that **lives in a sewer**.",
+      "wiki": "Roland Rat",
+      "youtube": "Roland Rat TV-am 1983",
+      "source": "https://en.wikipedia.org/wiki/Roland_Rat",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "TV-am",
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-04-04-security-express-robbery",
+      "date": "1983-04-04",
+      "topic": "politics",
+      "text": "4 April saw armed robbers steal about **£6 million** in cash from the **Security Express** depot in **Shoreditch**, in east London. It is the biggest cash robbery there has ever been in Britain. It happened on **Easter Monday**. The police have a great deal of work to do. Seven million has also been mentioned, and it says something that nobody was able to give the exact figure. Cash is the best thing to steal, as long as it does not turn up in the hands of somebody who was recently short of it. A lot of villains are about to find out how hard it is **not to buy a car**.",
+      "wiki": "Security Express robbery",
+      "youtube": "Security Express robbery 1983 Shoreditch news report",
+      "source": "https://en.wikipedia.org/wiki/Security_Express_robbery",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-04-04-challenger-first-flight",
+      "date": "1983-04-04",
+      "topic": "science",
+      "text": "4 April saw the second American space shuttle, ***Challenger***, make its first flight. It carried a large communications satellite. Two of the crew, **Story Musgrave** and **Donald Peterson**, put on new suits and went outside for more than four hours. It was the first American **spacewalk** in nine years. They stayed in the open cargo bay and tried things out, to see whether people could do useful work out there. They could. *Challenger* landed in California after **five days**. The fuel tank and the rockets were a new and lighter sort. They are at the stage where every **pound** counts, as most of us are.",
+      "wiki": "STS-6",
+      "youtube": "Space Shuttle Challenger first flight 1983",
+      "source": "https://en.wikipedia.org/wiki/STS-6",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-04-09-corbiere-grand-national",
+      "date": "1983-04-09",
+      "topic": "sport",
+      "text": "9 April saw **Corbiere** win the Grand National, and **Jenny Pitman** become the first woman to have trained the winner. He started at 13 to 1, ridden by **Ben de Haan**, and was among the leaders from the first fence. He was clear after the second last. Then an Irish horse called **Greasepaint** came after him on the run to the line, and at the end there was **three-quarters of a length** in it. The favourite was last year's winner, Grittar, who finished well behind. Racing is a business run by men with loud voices, and it has taken 137 runnings of the race for a woman to do this. The men with loud voices were very **quiet for once**.",
+      "wiki": "1983 Grand National",
+      "youtube": "Corbiere Grand National 1983 Jenny Pitman",
+      "source": "https://en.wikipedia.org/wiki/1983_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Jenny Pitman"
+      ]
+    },
+    {
+      "id": "1983-04-10-lets-dance-number-one",
+      "date": "1983-04-10",
+      "topic": "music",
+      "text": "10 April saw ***Let's Dance*** by **David Bowie** at number one. It went on to be the biggest-selling single he has ever had. It began as something a good deal closer to a folk song. **Nile Rodgers** of Chic heard what could be done with it and turned it into something to be played extremely loudly. The guitar at the end is by a young man from Texas called **Stevie Ray Vaughan**, whom almost nobody has heard of yet. The video was made in **Australia** and has a serious side, about how Aboriginal people have been treated. Bowie used to be the oddest man in pop music. He has now made a record that your **sister** likes, which is the oddest thing he has done.",
+      "wiki": "Let's Dance (David Bowie song)",
+      "youtube": "David Bowie Let's Dance video 1983",
+      "source": "https://en.wikipedia.org/wiki/Let's_Dance_(David_Bowie_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-04-11-gandhi-oscars",
+      "date": "1983-04-11",
+      "topic": "film",
+      "text": "11 April saw ***Gandhi*** win **eight Oscars**, including best picture, best director for **Richard Attenborough** and best actor for **Ben Kingsley**. Attenborough spent **18 years** trying to make it. It has more than **300,000** extras, thought to be the most there have ever been in any film. *E.T.*, which has made a great deal more money and has fewer people in it, won four. Meryl Streep was the best actress for *Sophie's Choice*. It is the second year running that a British film has won, after *Chariots of Fire*, and there has been some talk of the **British film industry**. It will be interesting to meet it.",
+      "wiki": "55th Academy Awards",
+      "youtube": "Gandhi Oscars 1983 Attenborough Ben Kingsley",
+      "source": "https://en.wikipedia.org/wiki/55th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Gandhi (film)",
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-04-18-beirut-embassy-bomb",
+      "date": "1983-04-18",
+      "topic": "politics",
+      "text": "18 April saw a suicide bomber drive a van full of explosives up to the front door of the **American embassy** in **Beirut**. The whole of the middle of the building came down. Sixty-three people were killed, and most of them were **Lebanese**, who worked there or had come for a visa. Seventeen were American, several from the CIA. The Americans are in Lebanon as part of a peacekeeping force, along with the French, the Italians and a small number of **British soldiers**. They were sent after last year's war to help the government to get back on its feet. Not everybody there regards it as peacekeeping. An attack of this kind is very hard to guard against, and there is a worry that somebody will **try it again**.",
+      "wiki": "1983 United States embassy bombing in Beirut",
+      "youtube": "Beirut US embassy bombing April 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/1983_United_States_embassy_bombing_in_Beirut",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-04-21-pound-coin",
+      "date": "1983-04-21",
+      "topic": "business",
+      "text": "21 April saw the **pound coin** come into use in England and Wales. It has the Royal Arms on the back and words cut into the **edge**. They are in Latin and mean *an ornament and a safeguard*. The **Royal Mint** plans to have a different design every year, to take in Scotland, Wales, Northern Ireland and England in turn. The note has not been withdrawn and you can use either. Everybody says that they would rather have the note. They say it to the person behind the till, who agrees, and gives them their change in coins. Trouser **pockets** will need to be made of stronger stuff.",
+      "wiki": "One pound (British coin)",
+      "youtube": "New pound coin 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/One_pound_(British_coin)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-04-24-awa-super-sunday",
+      "date": "1983-04-24",
+      "topic": "wrestling",
+      "text": "24 April saw **Hulk Hogan** beat **Nick Bockwinkel** for the AWA world title in St Paul in Minnesota, and then have it taken away. The decision was **reversed**, Hogan was disqualified, and Bockwinkel kept the belt. Hogan was in the film *Rocky III* last year, and he is very popular with the crowds there. The owner, **Verne Gagne**, was himself a champion of the old sort and likes his champions to be proper wrestlers. The people in the hall did not see it like that. It would not be a surprise if Hogan started to look for an employer who agrees with them about **who won**. The referee's side of it has not been widely asked for.",
+      "wiki": "AWA Super Sunday",
+      "youtube": "Hulk Hogan Nick Bockwinkel AWA Super Sunday 1983",
+      "source": "https://en.wikipedia.org/wiki/AWA_Super_Sunday",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Hulk Hogan",
+        "1983 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1983-04-25-hitler-diaries",
+      "date": "1983-04-25",
+      "topic": "politics",
+      "text": "25 April saw the German magazine ***Stern*** hold a press conference to show the world **Hitler's secret diaries**. There were sixty volumes, and it had paid 9.3 million marks for them. The *Sunday Times* had bought the British rights. It had asked the historian **Hugh Trevor-Roper** to look at them, and he had said that they were genuine. He then stood up at the press conference and said that he was not so sure. It is not what you hope for from an expert at that stage. Two weeks later scientists found that the paper and the ink were **modern**. They were the work of a forger called **Konrad Kujau**, who had been selling Nazi souvenirs in Stuttgart. Several editors have lost their jobs.",
+      "wiki": "Hitler Diaries",
+      "youtube": "Hitler Diaries hoax 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Hitler_Diaries",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19830417/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Let's Dance",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 2,
+          "title": "Church of the Poison Mind",
+          "by": "Culture Club"
+        },
+        {
+          "pos": 3,
+          "title": "Beat It",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 4,
+          "title": "Words",
+          "by": "F.R. David"
+        },
+        {
+          "pos": 5,
+          "title": "Breakaway",
+          "by": "Tracey Ullman"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 April 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 April 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19830415&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sophie's Choice",
+          "by": "£472,905, new"
+        },
+        {
+          "pos": 2,
+          "title": "An Officer and a Gentleman",
+          "by": "£28,406, week 10"
+        },
+        {
+          "pos": 3,
+          "title": "The Dark Crystal",
+          "by": "£12,000, week 9"
+        },
+        {
+          "pos": 4,
+          "title": "Gandhi",
+          "by": "£10,655, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "E.T. The Extra-Terrestrial",
+          "by": "£950, week 19"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Pole Position",
+    "developer": "Namco",
+    "publisher": "Namco / Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "Prepare to qualify",
+    "gameplay": "You are at the wheel of a Formula One car, looking at the road from just behind it. The track is the real one at **Fuji** in Japan. First you have to get round on your own inside the time limit. If you manage it you are allowed into the race, and the faster you were, the nearer to the front you start. There is a steering wheel, a low gear, a high gear and a great many roadside advertising boards, which are solid. The best machines have a seat and pedals.",
+    "reception": "It was the most popular arcade game **in the world** in 1983. Atari, which sells it in America, boasted of its unbelievable realism.",
+    "impact": "It was the first racing game based on a **real circuit**, and almost every one since has put you in the same place, just behind the car.",
+    "wiki": "Pole Position",
+    "youtube": "Pole Position arcade 1982 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Pole_Position"
+  }
+};
+window.ALL_DATA['1983-05'] = {
+  "month": "1983-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-05-01-alfresco-comedy",
+      "date": "1983-05-01",
+      "topic": "film",
+      "text": "1 May saw ITV begin a new comedy sketch show called ***Alfresco***. It gets its name from being filmed **out of doors**, which most shows of the kind are not. The cast are all young, and hardly anybody has heard of them. They are Robbie Coltrane, **Ben Elton**, who writes most of it, **Stephen Fry**, Hugh Laurie, Siobhan Redmond and **Emma Thompson**. The BBC did very well with *Not the Nine O'Clock News*, and ITV wants **something of its own**. It is a bit uneven. Some of the sketches are very funny, and some feel as though they have been left out in the rain. All the same, it would not be silly to make a note of the **names**. It is unusual to see six people in a field and wonder what will become of all of them.",
+      "wiki": "1983 in British television",
+      "youtube": "Alfresco 1983 Stephen Fry Hugh Laurie Emma Thompson",
+      "source": "https://en.wikipedia.org/wiki/1983_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1983-05-04-thames-star-1000",
+      "date": "1983-05-04",
+      "topic": "politics",
+      "text": "4 May saw the weatherman **Jack Scott** give his last forecast for the BBC, after 14 years of doing it. He is retiring from the Met Office. In 1975 he was the one who showed viewers the new magnetic **clouds and suns**, which stuck to the map, or were supposed to. Some of them slid off and landed on the studio floor. He did the forecast for the **royal wedding** two years ago, and got away with it. He is not giving it up altogether. He is off to do the weather for **Thames** on ITV, so that Londoners will still be told to take a coat. It is a sensible move, as he is likely to **get the same weather**.",
+      "wiki": "1983 in British television",
+      "youtube": "Jack Scott BBC weather 1983",
+      "source": "https://en.wikipedia.org/wiki/1983_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "1983-05-05-true-number-one",
+      "date": "1983-05-05",
+      "topic": "music",
+      "text": "5 May saw *Top of the Pops* reach its **thousandth** edition. It was sent out on Radio 1 at the same time, so that anybody with a good radio could have the sound in **stereo** by turning the television down. At the top of the chart was ***True*** by **Spandau Ballet**, a slow song that will be played at the end of discos for the next twenty years. Gary Kemp, who wrote it, had been listening to a lot of **Marvin Gaye**. The programme began in 1964 and has always worked in the same way. If your record is going up you may be on it, and if it is **going down** you will not. Nobody has come up with a better system.",
+      "wiki": "1983 in British television",
+      "youtube": "Spandau Ballet True 1983 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/1983_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-05-09-thatcher-calls-election",
+      "date": "1983-05-09",
+      "topic": "politics",
+      "text": "9 May saw **Margaret Thatcher** call a general election for **9 June**. She did not need to for another year. But the Falklands War was won last summer, the economy is picking up and the polls have her well ahead, so she would be foolish to wait. More than **three million** people are out of work, and at any other time that would have finished a government. Labour, under **Michael Foot**, wants to give up nuclear weapons, leave the Common Market and abolish the House of Lords. One of its own MPs called its manifesto the **longest suicide note in history**. The Liberals and the new Social Democrats are fighting together and are taking votes from Labour. The Conservatives are being **very polite to them**.",
+      "wiki": "1983 United Kingdom general election",
+      "youtube": "1983 general election campaign Thatcher Foot news report",
+      "source": "https://en.wikipedia.org/wiki/1983_United_Kingdom_general_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-05-11-aberdeen-beat-real-madrid",
+      "date": "1983-05-11",
+      "topic": "sport",
+      "text": "11 May saw **Aberdeen** beat **Real Madrid** 2–1 in Gothenburg to win the European Cup Winners' Cup. It is the first European trophy they have ever won. It had rained so hard that the pitch was kept under covers until just before the start. **Eric Black** scored early on and Madrid levelled with a penalty. It went to extra time, and with eight minutes left **John Hewitt**, who had come on as a substitute, scored the winner. Real Madrid have won the European Cup **six times**. Aberdeen's manager is a former Rangers forward called **Alex Ferguson**. He put an injured player, Stuart Kennedy, on the bench as a mark of respect, although he could not have come on. Bigger clubs must be starting to **write his name down**.",
+      "wiki": "1983 European Cup Winners' Cup final",
+      "youtube": "Aberdeen Real Madrid 1983 Gothenburg final",
+      "source": "https://en.wikipedia.org/wiki/1983_European_Cup_Winners'_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-05-14-dundee-united-champions",
+      "date": "1983-05-14",
+      "topic": "sport",
+      "text": "14 May saw **Dundee United** win the Scottish championship for the first time in their history. They did it on the last day of the season and at the ground of their great rivals **Dundee**, whose ground is practically **next door** to their own. It is not a big club. With **Aberdeen** winning in Europe three days before, the east coast is having a very good month. The city now has the champions of Scotland and also a great many people who would **rather not discuss it**. They had to watch it happen in **their own ground**. In **Glasgow**, which generally looks after this sort of thing, they are treating it as a clerical error.",
+      "wiki": "1983 in the United Kingdom",
+      "youtube": "Dundee United champions 1983 Dens Park",
+      "source": "https://en.wikipedia.org/wiki/1983_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1983-05-16-wheel-clamps-london",
+      "date": "1983-05-16",
+      "topic": "politics",
+      "text": "16 May saw the **wheel clamp** used in London for the first time. If you leave your car where you should not, you are likely to come back and find a large metal thing locked round one of the wheels. You then have to **pay** to have it taken off, and wait for somebody to come and do it. They come from **Denver** in the United States, and are known there as the Denver boot. There is a good deal of feeling about it. The odd part is that a car parked in a dangerous place is now certain to stay there all afternoon. Motorists have pointed that out. The police have replied that motorists are also welcome to **use the car park**.",
+      "wiki": "Wheel clamp",
+      "youtube": "Wheel clamp London 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Wheel_clamp",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-05-25-return-of-the-jedi",
+      "date": "1983-05-25",
+      "topic": "film",
+      "text": "25 May saw ***Return of the Jedi*** open in the United States. It is the third *Star Wars* film and is meant to be the end of the story. Luke Skywalker rescues Han Solo, who was frozen at the end of the last one, and goes to have it out with **Darth Vader**. The director is **Richard Marquand**. For a time it was going to be called *Revenge of the Jedi*. While they were filming they pretended to be making a horror film called ***Blue Harvest***, so that nobody would put the prices up. The reviews have been mixed. Several complain about the **Ewoks**, who are small, furry and win a war with sticks. Toyshops have not complained.",
+      "wiki": "Return of the Jedi",
+      "youtube": "Return of the Jedi 1983 trailer",
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-05-26-fa-cup-final-replay",
+      "date": "1983-05-26",
+      "topic": "sport",
+      "text": "26 May saw **Manchester United** win the FA Cup by beating **Brighton** 4–0. It should never have got that far. In the first match, on the 21st, Brighton arrived at Wembley by **helicopter**, having just been relegated, and drew 2–2. Late in **extra time** Gordon Smith had a wonderful chance to win it for Brighton and did not take it. In the replay United were in no mood to be nice about it. **Bryan Robson** scored twice, and Norman Whiteside, who is 18, became the youngest player ever to score in a Cup final. Smith is a good player and scored in the first game himself. He is going to be asked about the **other one** for the rest of his life.",
+      "wiki": "1983 FA Cup final",
+      "youtube": "1983 FA Cup final Brighton Manchester United Gordon Smith",
+      "source": "https://en.wikipedia.org/wiki/1983_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-05-30-dundee-beats-lawler",
+      "date": "1983-05-30",
+      "topic": "wrestling",
+      "text": "30 May saw **Bill Dundee** beat **Jerry Lawler** for the AWA Southern title. Lawler is known as **the King**. In **Memphis** he is about as famous as it is possible to be without having made *Heartbreak Hotel*. He has had the same belt so many times that it hardly seems worth his while to take it off. Last year he became known all over America when he fought the comedian **Andy Kaufman**, and slapped him in the face on a television chat show. Dundee was born in Scotland, brought up in Australia and used to be a **trapeze artist**. The two will meet again in a week, and the loser has to **leave town**. In wrestling that generally lasts for a few months, and nobody has ever said how far away you have to go.",
+      "wiki": "Jerry Lawler",
+      "youtube": "Jerry Lawler Bill Dundee 1983 Memphis",
+      "source": "https://en.wikipedia.org/wiki/Jerry_Lawler",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19830508/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "True",
+          "by": "Spandau Ballet"
+        },
+        {
+          "pos": 2,
+          "title": "(Keep Feeling) Fascination",
+          "by": "The Human League"
+        },
+        {
+          "pos": 3,
+          "title": "Temptation",
+          "by": "Heaven 17"
+        },
+        {
+          "pos": 4,
+          "title": "Words",
+          "by": "F.R. David"
+        },
+        {
+          "pos": 5,
+          "title": "Dancing Tight",
+          "by": "Galaxy featuring Phil Fearon"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (13–15 May 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 May 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19830513&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tootsie",
+          "by": "£325,001, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Local Hero",
+          "by": "£123,301, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Sophie's Choice",
+          "by": "£45,472, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Friday the 13th Part III",
+          "by": "£30,000, new"
+        },
+        {
+          "pos": 5,
+          "title": "An Officer and a Gentleman",
+          "by": "£2,050, week 14"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Jetpac",
+    "developer": "Ultimate Play the Game",
+    "publisher": "Ultimate Play the Game",
+    "platforms": [
+      "ZX Spectrum"
+    ],
+    "genre": "Shoot 'em up",
+    "headline": "Some assembly required",
+    "gameplay": "Jetman has landed on a strange planet and his rocket is in pieces. You fly about with a jet pack, pick up each part and drop it in the right place. Then fuel falls from the sky and you have to fetch that as well, and all the time hostile aliens come across the screen at you. There are three ledges to stand on, and you can shoot. When it is full you get in, take off and do it all again somewhere worse.",
+    "reception": "*Crash* said that it was **difficult to find any real faults**. It was the game of the year at the Golden Joystick Awards.",
+    "impact": "It was the first game from **Ultimate**, which later became Rare. It fits in 16K, sold more than 300,000 and earned its makers about a **million pounds**.",
+    "wiki": "Jetpac",
+    "youtube": "Jetpac ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Jetpac"
+  }
+};
+window.ALL_DATA['1983-06'] = {
+  "month": "1983-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-06-01-piggott-ninth-derby",
+      "date": "1983-06-01",
+      "topic": "sport",
+      "text": "1 June saw **Lester Piggott** win the Derby for the **ninth** time, on **Teenoso**. No other jockey has got anywhere near that. He won his first in 1954, when he was 18, and he is now 47. The ground was **soft**, so it was the slowest Derby of the century. Teenoso did not seem to mind. Piggott is known as the **Long Fellow**, because he is tall for a jockey, and he has kept his weight down ever since, which cannot have been much fun. When he has just won the biggest race of the year he has the look of a man who has been given the **wrong change** and is deciding whether to go back.",
+      "wiki": "1983 Epsom Derby",
+      "youtube": "Lester Piggott Teenoso 1983 Derby",
+      "source": "https://en.wikipedia.org/wiki/1983_Epsom_Derby",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Lester Piggott"
+      ]
+    },
+    {
+      "id": "1983-06-02-hogan-knocks-out-inoki",
+      "date": "1983-06-02",
+      "topic": "wrestling",
+      "text": "2 June saw **Hulk Hogan** knock out **Antonio Inoki** in Tokyo to win the first **IWGP** tournament. Inoki owns the company, thought up the tournament and invited everybody, and Japan had been looking forward for weeks to seeing him win it. Instead he was **knocked out**. It is Inoki's own business, and it takes a certain sort of man to arrange a party and then be carried out of it. Hogan is one of the biggest stars in **Japan**, where he wrestles in a much more serious way than he does at home. He knows a good many more **holds** than he lets on in America.",
+      "wiki": "Hulk Hogan",
+      "youtube": "Hulk Hogan Antonio Inoki IWGP 1983",
+      "source": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1983-06-04-every-breath-you-take",
+      "date": "1983-06-04",
+      "topic": "music",
+      "text": "4 June saw ***Every Breath You Take*** by **the Police** at number one, where it stayed for four weeks. **Sting** wrote it in Jamaica, at the desk where **Ian Fleming** wrote the James Bond books. He woke up with the first line in his head and had finished it in half an hour. People have been choosing it for their weddings. It is worth listening to the words. It is about a man who watches everything that a woman does, all day and every day, and does not intend to stop. Sting has said himself that it is rather **sinister**. The tune is so pretty that hardly anyone has noticed. If it were a letter instead of a song, you would **take it to the police**.",
+      "wiki": "Every Breath You Take",
+      "youtube": "The Police Every Breath You Take video 1983",
+      "source": "https://en.wikipedia.org/wiki/Every_Breath_You_Take",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-06-06-octopussy-premiere",
+      "date": "1983-06-06",
+      "topic": "film",
+      "text": "6 June saw the new James Bond film, ***Octopussy***, open in London. It is **Roger Moore**'s sixth. This time he goes to India, puts on a gorilla suit, and defuses an atom bomb in a circus while dressed as a clown. Moore does it all with one eyebrow and does not appear to be at all worried. **Maud Adams** has the title role. A rival Bond film is on the way, with **Sean Connery** in it, for the first time in twelve years. Only one of the two has to wear the **clown shoes**, and he does not seem to mind that either.",
+      "wiki": "Octopussy",
+      "youtube": "Octopussy 1983 trailer Roger Moore",
+      "source": "https://en.wikipedia.org/wiki/Octopussy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-06-09-thatcher-landslide",
+      "date": "1983-06-09",
+      "topic": "politics",
+      "text": "9 June saw **Margaret Thatcher** win the general election by a landslide, with a majority of **144**. It is the biggest since 1945. The curious thing is that fewer people voted for her than last time. It was Labour that fell to pieces, with 28 per cent and its worst result in over fifty years. The Alliance of Liberals and Social Democrats was only just behind with 25 per cent, and got **23 seats** for it, which they think is unfair. **Michael Foot** has said that he will stand down. Among the new Labour MPs are **Tony Blair**, **Gordon Brown** and **Jeremy Corbyn**. They have not arrived at a good time, but they should have no trouble in finding a seat.",
+      "wiki": "1983 United Kingdom general election",
+      "youtube": "1983 general election night Thatcher landslide news report",
+      "source": "https://en.wikipedia.org/wiki/1983_United_Kingdom_general_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-06-10-clive-sinclair-knighted",
+      "date": "1983-06-10",
+      "topic": "business",
+      "text": "10 June saw **Clive Sinclair**, who makes home computers, named as **Sir Clive**. He made the first computer that sold here for less than £100, and last year's **Spectrum** is the reason why so many teenagers have not been seen since. He started out at 18, selling electronic **kits** through the post. In 1972 he made one of the first really slim pocket calculators. After that came a digital watch, which was not a success, and he has been working for years on a very small **television**. He is said to be keen on **electric cars**. He has been right about computers, and there is no reason to think that he could be **wrong about that**.",
+      "wiki": "Clive Sinclair",
+      "youtube": "Clive Sinclair ZX Spectrum knighthood 1983",
+      "source": "https://en.wikipedia.org/wiki/Clive_Sinclair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-06-12-foot-resigns",
+      "date": "1983-06-12",
+      "topic": "politics",
+      "text": "12 June saw **Michael Foot** say that he will step down as leader of the **Labour Party**, three days after losing the election. He took over in **1980**. The party moved a long way to the left, some of its best-known people walked out and started one of their own, and it now has fewer MPs than at any time since **1935**. **Neil Kinnock**, who is Welsh and likes to talk, is expected to take over in the autumn. The Social Democrats have changed their leader too, with **Roy Jenkins** giving way to David Owen. That leaves Mrs Thatcher facing an entirely new set of people. She did not seem to be **worried by the old ones**, and it is not clear that she has noticed.",
+      "wiki": "Michael Foot",
+      "youtube": "Michael Foot resigns Labour leader 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Michael_Foot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-06-13-pioneer-10-leaves",
+      "date": "1983-06-13",
+      "topic": "science",
+      "text": "13 June saw a small American spacecraft called ***Pioneer 10*** go past the orbit of **Neptune**. That makes it the first thing made by human beings to travel beyond all of the main planets. It was launched in **1972** to have a look at Jupiter, which it did very well, and then nobody saw any reason to stop it. It is still sending back signals. On the side of it there is a gold **plaque**, with a **message** on it, in case somebody finds it one day. It was the idea of the astronomer Carl Sagan. It will take a very long time to get anywhere, and there is no knowing who will read it, or what they will make of us. There is **no stamped addressed envelope**.",
+      "wiki": "Pioneer 10",
+      "youtube": "Pioneer 10 leaves solar system 1983",
+      "source": "https://en.wikipedia.org/wiki/Pioneer_10",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-06-15-the-black-adder",
+      "date": "1983-06-15",
+      "topic": "film",
+      "text": "15 June saw BBC1 begin ***The Black Adder***, a comedy set in the Middle Ages, by **Rowan Atkinson** and Richard Curtis. It supposes that Richard III won the Battle of Bosworth and was then killed by accident, when a young nobleman mistook him for somebody stealing his horse. The nobleman is **Edmund**, a sniggering, cowardly creature with a dreadful haircut, and Atkinson plays him. His father is **Brian Blessed**, who can be heard in most of the neighbouring counties. **Tony Robinson** is Baldrick, a servant and much the cleverest person there. It was filmed at **Alnwick Castle** in the snow and must have cost a fortune. It is clever, although not always as funny as it is expensive. With a smaller castle there could be something in it.",
+      "wiki": "The Black Adder",
+      "youtube": "The Black Adder 1983 first episode",
+      "source": "https://en.wikipedia.org/wiki/The_Black_Adder",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Blackadder",
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-06-18-sally-ride-in-space",
+      "date": "1983-06-18",
+      "topic": "science",
+      "text": "18 June saw **Sally Ride** become the first American woman to go into space, on board the shuttle *Challenger*. She is a physicist, and at 32 she is the youngest American to have made the trip. She helped to design the shuttle's **robot arm**, and used it to put out a satellite and get it back. The Russians sent a woman up **twenty years ago**, and there has been one more since. Before the flight a reporter asked her if she **wept** when things went wrong at work. Engineers offered to make her a space make-up kit, and wondered if a hundred tampons would be enough for a week. She has been very patient. She has said that she thinks of herself as an astronaut. It appears that this had not occurred to **anybody else**.",
+      "wiki": "Sally Ride",
+      "youtube": "Sally Ride first American woman in space 1983",
+      "source": "https://en.wikipedia.org/wiki/Sally_Ride",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "STS-7"
+      ]
+    },
+    {
+      "id": "1983-06-25-india-win-world-cup",
+      "date": "1983-06-25",
+      "topic": "sport",
+      "text": "25 June saw **India** beat **West Indies** at Lord's to win the cricket World Cup. The West Indies had won both of the others. The bookmakers had India at **66 to 1**. When they were all out for 183 it looked as though everybody would be able to catch an early train. West Indies got past 50 without any trouble. Then **Madan Lal** got rid of Desmond Haynes and **Viv Richards**, and after that they simply fell apart. They were all out for **140**. Mohinder Amarnath was the man of the match, and **Kapil Dev** lifted the cup. One-day cricket was not taken very seriously in India until this summer. It is going to be from **now on**.",
+      "wiki": "1983 Cricket World Cup final",
+      "youtube": "India West Indies 1983 World Cup final Lord's",
+      "source": "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19830612/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Every Breath You Take",
+          "by": "The Police"
+        },
+        {
+          "pos": 2,
+          "title": "China Girl",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 3,
+          "title": "Bad Boys",
+          "by": "Wham!"
+        },
+        {
+          "pos": 4,
+          "title": "Flashdance… What a Feeling",
+          "by": "Irene Cara"
+        },
+        {
+          "pos": 5,
+          "title": "Nobody's Diary",
+          "by": "Yazoo"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (10–12 June 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 10–12 June 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19830610&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Octopussy",
+          "by": "£1,007,750, new"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars: Return of the Jedi",
+          "by": "£1,001,714, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Halloween III: Season of the Witch",
+          "by": "£264,002, new"
+        },
+        {
+          "pos": 4,
+          "title": "Tootsie",
+          "by": "£122,397, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "Friday the 13th Part III",
+          "by": "£65,253, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Dragon's Lair",
+    "developer": "Advanced Microcomputer Systems",
+    "publisher": "Cinematronics",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Interactive film",
+    "headline": "A cartoon that kills you",
+    "gameplay": "It looks like a Disney film, because it was drawn by people who used to work there. Dirk the Daring is a clumsy knight who has to rescue Princess Daphne from a dragon. You watch him walk into a room, and something awful starts to happen. You have a moment to push the stick the right way or press the button. If you get it right you see the next bit. If you get it wrong you see him die, usually in some detail. Then you pay again.",
+    "reception": "There were long **queues** in American arcades and it was on the television news. It was the first game there to cost 50 cents.",
+    "impact": "The pictures come from a **laser disc**, and the players wore out because they had to jump about so much. **Don Bluth**'s studio did the animation.",
+    "wiki": "Dragon's Lair (1983 video game)",
+    "youtube": "Dragon's Lair 1983 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Dragon's_Lair_(1983_video_game)"
+  }
+};
+window.ALL_DATA['1983-07'] = {
+  "month": "1983-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-07-03-mcenroe-wins-wimbledon",
+      "date": "1983-07-03",
+      "topic": "sport",
+      "text": "3 July saw **John McEnroe** win Wimbledon for the second time. The man at the other end was **Chris Lewis** of New Zealand, whom nobody had expected to see there, probably including Chris Lewis. It was 6–2, 6–2, 6–2, and it was over before some people had found their seats. The women's final was even shorter. **Martina Navratilova** beat **Andrea Jaeger** 6–0, 6–3, for her fourth title. She gets **£60,000** and McEnroe gets £66,600. It is not clear what he does that is worth the other £6,600, unless it is the shouting. There was a British winner as well. **John Lloyd** took the mixed doubles with the Australian Wendy Turnbull.",
+      "wiki": "1983 Wimbledon Championships",
+      "youtube": "McEnroe Chris Lewis Wimbledon 1983 final",
+      "source": "https://en.wikipedia.org/wiki/1983_Wimbledon_Championships",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-07-04-von-erichs-beat-freebirds",
+      "date": "1983-07-04",
+      "topic": "wrestling",
+      "text": "4 July saw the three **Von Erich** brothers, Kerry, Kevin and David, beat the **Fabulous Freebirds** in Texas and win the six-man tag team title. The two sides have been fighting since **Christmas Day**, when Kerry had a match in a cage and one of the Freebirds slammed the **cage door** on his head. Nobody in Texas has got over it. The brothers are all young and good-looking, and are the sons of an **old wrestler** who also happens to run the company, which cannot do them any harm. The crowds are full of girls who scream at them as if they were a pop group. The Freebirds are three loud men with **long hair** who come from somewhere else, and that is quite enough to be going on with.",
+      "wiki": "Kerry Von Erich",
+      "youtube": "Von Erichs vs Fabulous Freebirds 1983 World Class",
+      "source": "https://en.wikipedia.org/wiki/Kerry_Von_Erich",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "David Von Erich"
+      ]
+    },
+    {
+      "id": "1983-07-07-samantha-smith-moscow",
+      "date": "1983-07-07",
+      "topic": "politics",
+      "text": "7 July saw an American schoolgirl called **Samantha Smith** fly to Moscow, as the guest of the leader of the **Soviet Union**. Last year she wrote to **Yuri Andropov** to ask whether he was going to start a war. Most ten-year-olds who write to heads of state get a photograph. He wrote back, said that everybody in Russia wanted peace, and asked her to come and see for herself. She is there for **two weeks** with her parents, and will see Moscow, Leningrad and a big **children's camp** by the sea. A lot of people say that the Russians are only doing it to look nice. They probably are. It is still the most sensible conversation the two sides have had all **year**.",
+      "wiki": "Samantha Smith",
+      "youtube": "Samantha Smith Moscow 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Samantha_Smith",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-07-13-commons-rejects-hanging",
+      "date": "1983-07-13",
+      "topic": "politics",
+      "text": "13 July saw the House of Commons vote on whether to bring back **hanging**, and decide against it by **361 to 245**. It was abolished 18 years ago. The new Parliament has a great many new Conservatives in it, and those who want the rope back thought that this was their best chance for years. **Sir Edward Gardner** put forward a motion in favour of restoring the death penalty for murder. It was not especially close in the end. MPs were allowed to make up their own minds on it, and a majority of **116** did. The last Parliament said no as well, and there is no reason to think that anybody will stop asking.",
+      "wiki": "Capital punishment in the United Kingdom",
+      "youtube": "Commons vote death penalty July 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Capital_punishment_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-07-15-nintendo-famicom",
+      "date": "1983-07-15",
+      "topic": "games",
+      "text": "15 July saw the Japanese firm **Nintendo** put a games machine on sale, called the **Family Computer**. People are already shortening it to **Famicom**. It is red and white, because they wanted it to look like a toy and not a computer, and the games come on **cartridges**. There are three so far. They are *Donkey Kong*, *Donkey Kong Jr.* and *Popeye*, and all three have been in the arcades. Instead of a joystick it has a flat **cross** that you press with your thumb. One of the controllers has a **microphone** in it, so that you can hear yourself shouting at the television through the television. It is for sale only in Japan. In America the whole business of video games is falling to bits, so they have picked an odd moment.",
+      "wiki": "Nintendo Entertainment System",
+      "youtube": "Nintendo Famicom 1983 commercial",
+      "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in video games"
+      ]
+    },
+    {
+      "id": "1983-07-16-scilly-helicopter-crash",
+      "date": "1983-07-16",
+      "topic": "politics",
+      "text": "16 July saw a British Airways helicopter crash into the sea on its way from **Penzance** to the **Isles of Scilly**. There were 26 people on board and **twenty** of them were killed. It is the worst accident to a civil helicopter that Britain has had. The trip takes twenty minutes, and in the summer the helicopters go back and forth all day with holidaymakers. The weather was **misty**. Six people survived, two of them the pilots. The captain had made the journey more than **fifty times**. An investigation has begun into how an ordinary flight, in an aircraft with nothing much wrong with it, could simply fly into the water.",
+      "wiki": "1983 British Airways Sikorsky S-61 crash",
+      "youtube": "1983 Penzance Scilly helicopter crash news report",
+      "source": "https://en.wikipedia.org/wiki/1983_British_Airways_Sikorsky_S-61_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-07-17-watson-fifth-open",
+      "date": "1983-07-17",
+      "topic": "sport",
+      "text": "17 July saw **Tom Watson** win the Open golf championship for the **fifth** time, at **Royal Birkdale**. The American won it last year as well, and he has never won it in England before. The other four were all in Scotland. He finished one stroke in front of **Andy Bean** and **Hale Irwin**, and Irwin will be thinking about that for the rest of his life. He had a putt of about an **inch**. He went to tap it in without bothering much, and missed the ball completely. In golf that counts as a shot, just the same as one that goes three hundred yards. Every man who has ever played the game badly felt a great deal better for **hearing about it**.",
+      "wiki": "1983 Open Championship",
+      "youtube": "Tom Watson 1983 Open Birkdale final hole",
+      "source": "https://en.wikipedia.org/wiki/1983_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1983-07-19-dinosaur-and-claw",
+      "date": "1983-07-19",
+      "topic": "science",
+      "text": "19 July saw a big new model of a **meat-eating dinosaur** put up at the Natural History Museum in London. The museum has something better than that in the back room. In January a plumber called **William Walker**, who looks for fossils in his spare time, was poking about in a clay pit near **Ockley** in Surrey and found a rock with a huge **claw** in it. It is about a foot long. More of the animal was still in the ground. It is one of the most complete skeletons of a flesh-eating dinosaur that anybody has found in Britain, and it does not seem to belong to any kind that is known already. It will take them **years** to get it out of the rock.",
+      "wiki": "Baryonyx",
+      "youtube": "Baryonyx claw William Walker Natural History Museum",
+      "source": "https://en.wikipedia.org/wiki/Baryonyx",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-07-22-the-a-team-begins",
+      "date": "1983-07-22",
+      "topic": "film",
+      "text": "22 July saw ITV begin ***The A-Team***, an American series that has been an enormous success at home. It is about four soldiers who were sent to prison for a crime they **did not commit**, got out, and now go round helping people who are being picked on. **George Peppard** is the leader, who smokes cigars and dresses up. The one that everybody will be talking about is **Mr. T**, who has a peculiar haircut and what looks like the contents of a jeweller's shop round his neck. They drive a black and red **van**. Thousands of bullets are fired in every programme, and cars turn over in the air, and nobody is ever **killed**. The children of Britain are already arguing about who gets to be which.",
+      "wiki": "The A-Team",
+      "youtube": "The A-Team 1983 opening titles",
+      "source": "https://en.wikipedia.org/wiki/The_A-Team",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-07-23-wherever-i-lay-my-hat",
+      "date": "1983-07-23",
+      "topic": "music",
+      "text": "23 July saw **Paul Young** at number one with ***Wherever I Lay My Hat (That's My Home)***, where it stayed for three weeks. He comes from **Luton** and used to play football for the Vauxhall works. Before this he was best known for being in a group that had a comic hit about **toast**. The song is an old one by **Marvin Gaye**, who hid it away on the other side of a single. Young heard it when he was 14 and remembered it. He has slowed it right down, so that a song by a man who is rather pleased with himself for leaving has become a very **sad** one. The part that sounds like somebody groaning in the next room is a **bass guitar** with no frets on it.",
+      "wiki": "Wherever I Lay My Hat (That's My Home)",
+      "youtube": "Paul Young Wherever I Lay My Hat 1983",
+      "source": "https://en.wikipedia.org/wiki/Wherever_I_Lay_My_Hat_(That's_My_Home)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Paul Young"
+      ]
+    },
+    {
+      "id": "1983-07-29-david-niven",
+      "date": "1983-07-29",
+      "topic": "deaths",
+      "text": "29 July saw the death of the actor **David Niven**, at 73, at his home in Switzerland. He had been ill with **motor neurone disease**. He went to Sandhurst, got bored with the army, left for Hollywood and became everybody's idea of an English gentleman. When the war came he went home and **joined up again**. He won an Oscar for ***Separate Tables***, was Phileas Fogg in *Around the World in 80 Days*, and wrote a very funny book about himself called ***The Moon's a Balloon***. When a naked man ran across the stage behind him at the Oscars, he remarked that it was probably the only laugh the fellow would ever get, by stripping off and showing his **shortcomings**.",
+      "wiki": "David Niven",
+      "youtube": "David Niven interview Parkinson",
+      "source": "https://en.wikipedia.org/wiki/David_Niven",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-07-31-hottest-july",
+      "date": "1983-07-31",
+      "topic": "science",
+      "text": "31 July saw the end of the **hottest July** ever measured in the middle of England, where they have been writing the temperature down since **1659**. The old record had stood for two hundred years. It belonged to July **1783**. In London it reached **33 degrees** in the middle of the month. The British are not built for this sort of thing and have very few ways of dealing with it, apart from lying in the park, going the colour of a **postbox** and then complaining. It is the only country in the world where people wait all year for the sun and then ask each other whether it is not a bit **much**.",
+      "wiki": "1983 in the United Kingdom",
+      "youtube": "July 1983 heatwave Britain news report",
+      "source": "https://en.wikipedia.org/wiki/1983_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19830717/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Wherever I Lay My Hat (That's My Home)",
+          "by": "Paul Young"
+        },
+        {
+          "pos": 2,
+          "title": "I.O.U.",
+          "by": "Freeez"
+        },
+        {
+          "pos": 3,
+          "title": "Baby Jane",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 4,
+          "title": "Who's That Girl?",
+          "by": "Eurythmics"
+        },
+        {
+          "pos": 5,
+          "title": "Moonlight Shadow",
+          "by": "Mike Oldfield"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 July 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 July 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19830715&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars: Return of the Jedi",
+          "by": "£480,268, week 7"
+        },
+        {
+          "pos": 2,
+          "title": "Octopussy",
+          "by": "£395,196, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "Flashdance",
+          "by": "£382,738, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Monty Python's The Meaning of Life",
+          "by": "£337,500, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Educating Rita",
+          "by": "£64,917, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mario Bros.",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Platform",
+    "headline": "Plumbers in the pipes",
+    "gameplay": "Mario is the little man who had to rescue his girlfriend from an ape in *Donkey Kong*. Now he is a plumber, he has a brother called Luigi, and there are horrible things coming out of the drains in New York. Turtles, crabs and flies walk along the platforms. You jump up and bump the floor underneath them to flip them over, then run round and kick them off before they get up again. Two can play together, or rather against each other.",
+    "reception": "It was only a **modest** success to start with, with about 2,000 machines sold in America by July. In Japan it was the **third** most popular new table machine of the month.",
+    "impact": "It is the first game with **Luigi** in it. He is there because two people wanted to play at the same time, and he is Mario painted a **different colour**. The idea of two players came from a game about knights on ostriches called ***Joust***. It was designed by **Shigeru Miyamoto**, who also did *Donkey Kong*.",
+    "wiki": "Mario Bros.",
+    "youtube": "Mario Bros 1983 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Mario_Bros."
+  }
+};
+window.ALL_DATA['1983-08'] = {
+  "month": "1983-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-08-01-a-registration-cars",
+      "date": "1983-08-01",
+      "topic": "business",
+      "text": "1 August saw the new **A** number plates come in. For the last twenty years the letter that tells you how old a car is has come at the **end**. They have now got to the end of the alphabet, so it has been moved to the **front** and they are starting again. It makes no difference at all to how the car goes. But everybody wants the neighbours to see that theirs is new, so people put off buying one all through July and then all go to the garage on the **same morning**. Car sales have been very poor in the past few years, and the trade is delighted. A year from now it will be **B**, and the whole business will be out of date again.",
+      "wiki": "Vehicle registration plates of the United Kingdom",
+      "youtube": "A registration cars August 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-08-05-nationwide-ends",
+      "date": "1983-08-05",
+      "topic": "film",
+      "text": "5 August saw the last ***Nationwide***, after 14 years. It came on after the six o'clock news on BBC1 every weekday, went round all the regions, and mixed up proper politics with complete nonsense. One minute somebody was asking a minister about the **miners**. The next there was a duck on a **skateboard**, or a man who said that he could walk on eggs without breaking them. **Richard Stilgoe** sang songs about the news. There is something new coming in October instead, called ***Sixty Minutes***, and it is meant to be more modern. That is generally what they say. Nobody has said what will happen to the **duck**.",
+      "wiki": "Nationwide (TV programme)",
+      "youtube": "Nationwide BBC final edition 1983",
+      "source": "https://en.wikipedia.org/wiki/Nationwide_(TV_programme)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-08-05-belfast-supergrass-trial",
+      "date": "1983-08-05",
+      "topic": "politics",
+      "text": "5 August saw a judge in **Belfast** send 22 members of the **IRA** to prison, with sentences that come to more than **four thousand years** between them. That is because each of them was found guilty of a long list of things. The police say that at last they are getting to the people who matter. All of it was on the word of one man, **Christopher Black**, who used to be in the IRA himself and has been let off in return. He is what is called a **supergrass**. Nobody on either side thinks that this will be the **end** of the troubles, or that the prisons there will be any quieter for having 22 more people in them.",
+      "wiki": "1983 in the United Kingdom",
+      "youtube": "Belfast supergrass trial 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/1983_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1983-08-12-tiger-mask-retires",
+      "date": "1983-08-12",
+      "topic": "wrestling",
+      "text": "12 August saw **Tiger Mask**, one of the most popular wrestlers in Japan, announce that he was giving it all up. He is **Satoru Sayama**, and he wears a mask like the hero of a comic and a **cartoon**. He learned some of his flying about in Mexico. British fans will know two of the men he has had his best fights with, who are **Dynamite Kid** and **Mark Rocco**. He had his last match on 4 August. He was at the very top, with **two championships**, and he has simply had enough of the people he works for and of having them in his **private life**. Both belts have been left without an owner.",
+      "wiki": "Satoru Sayama",
+      "youtube": "Tiger Mask Satoru Sayama 1983",
+      "source": "https://en.wikipedia.org/wiki/Satoru_Sayama",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-08-13-give-it-up",
+      "date": "1983-08-13",
+      "topic": "music",
+      "text": "13 August saw **KC and the Sunshine Band** at number one with ***Give It Up***. They were one of the biggest groups in the world about eight years ago, when everybody was going to **discos**. Then everybody stopped. Their American record company did not think that the song was a hit, and hardly anyone over there has heard it. Here it is on every radio in every **garden**. It does not have a great many words in it, apart from the ones that go *na na na na na*. It is exactly the right record for a hot summer, when nobody wants to think. By **October** it will drive people mad. For now, it makes even the man in the chip shop **move about a bit**.",
+      "wiki": "Give It Up (KC and the Sunshine Band song)",
+      "youtube": "KC and the Sunshine Band Give It Up 1983",
+      "source": "https://en.wikipedia.org/wiki/Give_It_Up_(KC_and_the_Sunshine_Band_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1983-08-14-first-world-athletics",
+      "date": "1983-08-14",
+      "topic": "sport",
+      "text": "14 August saw the end of the first **World Championships in athletics**, in **Helsinki**. The Americans stayed away from the last Olympics, so it was a treat to have **everybody** in the same place. **Carl Lewis** of America won the 100 metres, the long jump and the relay. Britain had **Steve Cram**, who outran everybody at the end of the 1500 metres, and **Daley Thompson**, who won the decathlon and now holds the Olympic, European and world titles all at once. **Jarmila Kratochvílová** of Czechoslovakia won the 400 and the 800, and broke a world record. East Germany won **ten** golds, which was the most.",
+      "wiki": "1983 World Championships in Athletics",
+      "youtube": "1983 World Championships Helsinki Carl Lewis Steve Cram",
+      "source": "https://en.wikipedia.org/wiki/1983_World_Championships_in_Athletics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Steve Cram",
+        "Daley Thompson"
+      ]
+    },
+    {
+      "id": "1983-08-16-woodentop",
+      "date": "1983-08-16",
+      "topic": "film",
+      "text": "16 August saw ITV show a play called ***Woodentop***, as part of a series of one-offs. It is about a young policeman called **Jim Carver** at a police station called **Sun Hill**, in London. **Mark Wingett** plays him, and **Trudie Goodwin** is **June Ackland**, a policewoman there. A woodentop is what detectives call a policeman in uniform. It was not meant to be anything more than one evening. But ITV liked it so much that they have asked for a **whole series**. If they do make one they will need a better name for it. Most people under forty think that ***The Woodentops*** is a puppet show with a very big **spotty dog**.",
+      "wiki": "The Bill",
+      "youtube": "Woodentop 1983 Thames Television Storyboard",
+      "source": "https://en.wikipedia.org/wiki/The_Bill",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-08-18-nikolaus-pevsner",
+      "date": "1983-08-18",
+      "topic": "deaths",
+      "text": "18 August saw the death of **Sir Nikolaus Pevsner**, at 81. He spent more than twenty years going round the country, county by county, and writing down everything worth looking at. The result was ***The Buildings of England***, in **46 volumes**. If you have ever seen a couple standing in the rain outside a church, looking up, and then down at a small fat book, that was one of his. He was born in **Leipzig** and taught at a university in Germany until the Nazis stopped him, because his family was Jewish. So he came to **Hampstead**. It took a German to tell the English what they had got, and he was not always **polite** about it.",
+      "wiki": "Nikolaus Pevsner",
+      "youtube": "Nikolaus Pevsner Buildings of England documentary",
+      "source": "https://en.wikipedia.org/wiki/Nikolaus_Pevsner",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-08-21-ninoy-aquino-shot",
+      "date": "1983-08-21",
+      "topic": "politics",
+      "text": "21 August saw **Benigno Aquino** shot dead at the airport in **Manila**, a few moments after he had come home. He was the best-known opponent of **President Marcos**, who has run the Philippines for years. He had been in prison under martial law, and then spent three years in America after a heart attack. He knew that it was dangerous to go back, and he brought a party of **journalists** with him on the aeroplane. Soldiers came on board and led him down the side stairs. The reporters heard the **shots**. The government says that it was done by a man who was **shot dead** on the spot, so he cannot be asked. The crowds in Manila have made up their own minds about who was behind it, and they are not **quiet** about it.",
+      "wiki": "Assassination of Ninoy Aquino",
+      "youtube": "Ninoy Aquino assassination 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Assassination_of_Ninoy_Aquino",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-08-29-blockbusters-begins",
+      "date": "1983-08-29",
+      "topic": "film",
+      "text": "29 August saw ITV start a new quiz called ***Blockbusters***. The people on it are all **sixth-formers**. There is a big board covered in six-sided shapes, each with a letter on it, and you have to answer questions and join them up from one side to the other. **Bob Holness** asks them, and he is very polite about it. One player on his own takes on a team of **two**. It comes from America, where it is done with grown-ups. The board is worked by **forty slide projectors**. The teenagers have already noticed that if you say that you would like a **P**, everybody in the room will laugh, and they show no sign of getting tired of it.",
+      "wiki": "Blockbusters (British game show)",
+      "youtube": "Blockbusters Bob Holness 1983 ITV",
+      "source": "https://en.wikipedia.org/wiki/Blockbusters_(British_game_show)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19830814/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Give It Up",
+          "by": "KC and the Sunshine Band"
+        },
+        {
+          "pos": 2,
+          "title": "Gold",
+          "by": "Spandau Ballet"
+        },
+        {
+          "pos": 3,
+          "title": "Long Hot Summer/Paris Match",
+          "by": "The Style Council"
+        },
+        {
+          "pos": 4,
+          "title": "Club Tropicana",
+          "by": "Wham!"
+        },
+        {
+          "pos": 5,
+          "title": "I'm Still Standing",
+          "by": "Elton John"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (12–14 August 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 12–14 August 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19830812&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Superman III",
+          "by": "£191,160, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Monty Python's The Meaning of Life",
+          "by": "£66,568, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "Star Wars: Return of the Jedi",
+          "by": "£48,191, week 11"
+        },
+        {
+          "pos": 4,
+          "title": "Flashdance",
+          "by": "£23,922, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "Octopussy",
+          "by": "£15,158, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Manic Miner",
+    "developer": "Matthew Smith",
+    "publisher": "Bug-Byte",
+    "platforms": [
+      "ZX Spectrum"
+    ],
+    "genre": "Platform",
+    "headline": "Twenty caverns and not much air",
+    "gameplay": "Miner Willy is down a mine, and he has to get out through twenty caverns. In each one you jump about collecting flashing keys, and then run for the exit before your oxygen gives out. Everything that moves will kill you, and quite a lot of what does not. There are poisonous pansies, spiders, slime and Manic Mining Robots. The jumps have to be exactly right. All the time it plays *In the Hall of the Mountain King*, over and over again.",
+    "reception": "It won **Best Arcade Style Game** at the *Golden Joystick* awards, from the readers of *Computer and Video Games*, and came **third** for game of the year. In August it went to the top of the charts and knocked off ***Jetpac***.",
+    "impact": "**Matthew Smith** sold it to **Bug-Byte** on a licence instead of for a lump sum. It was meant to have sixteen caverns, but he found a way to squeeze in **four more**. Later in the year he took it to a new firm called ***Software Projects***.",
+    "wiki": "Manic Miner",
+    "youtube": "Manic Miner ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Manic_Miner"
+  }
+};
+window.ALL_DATA['1983-09'] = {
+  "month": "1983-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-09-01-korean-airliner-shot-down",
+      "date": "1983-09-01",
+      "topic": "politics",
+      "text": "1 September saw a Russian fighter shoot down a **South Korean airliner**, with **269 people** on board. All of them were killed. It was a jumbo jet, on the way from New York to Seoul by way of **Alaska**. The crew had made a mistake with the navigation and did not know that they had strayed over Soviet territory. The Russians took it for an American **spy plane**, and sent up a fighter, which fired missiles. It came down in the sea near **Sakhalin**. An American congressman was among the dead. At first Moscow said that it knew nothing about it. Then it admitted it, and said that the airliner had been **spying**. It is a long time since the two sides have been as angry as this.",
+      "wiki": "Korean Air Lines Flight 007",
+      "youtube": "Korean Air Lines 007 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Korean_Air_Lines_Flight_007",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-09-05-he-man-arrives",
+      "date": "1983-09-05",
+      "topic": "film",
+      "text": "5 September saw children's ITV begin ***He-Man and the Masters of the Universe***, an American cartoon. Prince Adam is a bit of a drip, with a cowardly green **tiger**. But when he holds up his sword and shouts ***By the power of Grayskull***, he turns into the strongest man in the universe. As a disguise it is no better than Superman's, because it is the same man in fewer clothes. His enemy is **Skeletor**, who has a skull for a face and cannot get the staff. The toys came **first**, and the programme was made to go with them. Some grown-ups think that is a bit much, since it means that it is really one long **advertisement**. The people it is aimed at have already written to Father Christmas.",
+      "wiki": "He-Man and the Masters of the Universe",
+      "youtube": "He-Man and the Masters of the Universe 1983 opening",
+      "source": "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-09-06-killer-taggart",
+      "date": "1983-09-06",
+      "topic": "film",
+      "text": "6 September saw the first part of ***Killer***, a detective story on ITV, made by the Scottish company and set in **Glasgow**. **Mark McManus** plays Chief Inspector **Jim Taggart**, who has a face like a wet Sunday and is not at all impressed by anybody. There has been a **murder**. Most detectives on television drive about in London in a fast car, or else solve things in a country house. This one is in the rain, among the **tenements**, with people who sound as if they really live there. It was written by **Glenn Chandler**. It is only in three parts, and it ends on the 20th. It would be a **waste** to leave it at that.",
+      "wiki": "Taggart",
+      "youtube": "Killer 1983 Taggart Mark McManus STV",
+      "source": "https://en.wikipedia.org/wiki/Taggart",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-09-17-first-black-miss-america",
+      "date": "1983-09-17",
+      "topic": "film",
+      "text": "17 September saw **Vanessa Williams**, who is 20 and a student, become the first black woman to be **Miss America**. The contest has been going since the **1920s**, and until 1950 there was a rule that you had to be **white**. She comes from a suburb of **New York**, and wants to go on the stage. When it comes to singing she is a good deal better than she needs to be to win a **beauty contest**. She will spend the next year going round America, cutting ribbons and smiling. It has taken them **62 years**, which is a long time to look for somebody. She was studying the theatre at **Syracuse** University, and will have to put that off for a bit.",
+      "wiki": "Vanessa Williams",
+      "youtube": "Vanessa Williams Miss America 1983 crowned",
+      "source": "https://en.wikipedia.org/wiki/Vanessa_Williams",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-09-19-st-kitts-and-nevis",
+      "date": "1983-09-19",
+      "topic": "politics",
+      "text": "19 September saw two small islands in the Caribbean, **St Kitts** and **Nevis**, become an independent country. Between them they have fewer than **fifty thousand** people. That makes it the smallest country in the whole of the Americas, and there are football grounds that could hold everybody in it. The English and the French both started out in the West Indies there, so it has been called the **mother colony**. It has run its own affairs since the **1960s**, and Britain has looked after the rest. The **Queen** will still be queen. There is not much left of the Empire to give back now. They do it very well, with a band and a flag at midnight, because they have had such a lot of **practice**.",
+      "wiki": "Saint Kitts and Nevis",
+      "youtube": "Saint Kitts and Nevis independence 1983",
+      "source": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1983-09-21-england-lose-to-denmark",
+      "date": "1983-09-21",
+      "topic": "sport",
+      "text": "21 September saw England lose **1–0** to **Denmark** at **Wembley**, and very likely miss the European Championship finals next summer. A generation ago the Danes were the sort of team that you hoped to be drawn against. They were amateurs, and played accordingly. They are not like that **now**. England still have matches to play in the group, but even if they win them they will need somebody else to **do them a favour**. **Bobby Robson** has been the manager for just over a year, and is learning how quickly people go off you. There will be plenty of football to watch from France in June. It will just be a good deal more **relaxing** than usual.",
+      "wiki": "1983 in the United Kingdom",
+      "youtube": "England Denmark Wembley 1983 Simonsen penalty",
+      "source": "https://en.wikipedia.org/wiki/1983_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1983-09-21-motorola-mobile-phone",
+      "date": "1983-09-21",
+      "topic": "tech",
+      "text": "21 September saw the American authorities approve a telephone that you can **carry about** with you. It is made by **Motorola** and it is called the **DynaTAC**. There have been telephones in cars for some time, but they are so big and use so much electricity that the car has to come too. This one fits in one hand, if it is a large hand. It takes about **ten hours** to charge up, and after that you can talk for **thirty minutes**. It can remember thirty numbers. When it goes on sale it will cost nearly **four thousand dollars**. It is hard to think who would want to be telephoned when they are walking down the street, or what they could have to say that would not wait until they got **home**.",
+      "wiki": "Motorola DynaTAC",
+      "youtube": "Motorola DynaTAC 8000X 1983 commercial",
+      "source": "https://en.wikipedia.org/wiki/Motorola_DynaTAC",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-09-23-sangre-chicana-shaves-ms1",
+      "date": "1983-09-23",
+      "topic": "wrestling",
+      "text": "23 September saw **Sangre Chicana** beat a wrestler called **MS-1** in **Mexico City**, in a match where the loser had to have his **hair** cut off. In Mexico this is the most serious thing that you can put on the line, apart from your mask. The two of them had been building up to it for a long time. It was the main match on the show for the **fiftieth anniversary** of the company that runs wrestling there, which will soon be the oldest in the world. **Kevin Von Erich** came down from Texas to take part. At the end the barber came out, and a very large man had to sit still for him.",
+      "wiki": "EMLL 50th Anniversary Show",
+      "youtube": "Sangre Chicana vs MS-1 1983 hair match",
+      "source": "https://en.wikipedia.org/wiki/EMLL_50th_Anniversary_Show",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-09-24-karma-chameleon",
+      "date": "1983-09-24",
+      "topic": "music",
+      "text": "24 September saw ***Karma Chameleon*** by **Culture Club** go to number one, where it stayed for **six weeks**. No single this year has sold more. **Boy George**, who sings it, wears long plaits, a bowler hat and more make-up than your mother, and when he first came on *Top of the Pops* the newspapers could talk about nothing else. He wrote the song on holiday in **Egypt**. The rest of the band were not keen on it, because they thought it sounded like **country and western**. There is a man playing the mouth organ all the way through. The video has a **riverboat** in Mississippi in 1870, and was filmed on the Thames at **Weybridge**. Grandmothers like him very much, and say that he has a nice **voice**.",
+      "wiki": "Karma Chameleon",
+      "youtube": "Culture Club Karma Chameleon 1983 video",
+      "source": "https://en.wikipedia.org/wiki/Karma_Chameleon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Culture Club"
+      ]
+    },
+    {
+      "id": "1983-09-25-maze-prison-escape",
+      "date": "1983-09-25",
+      "topic": "politics",
+      "text": "25 September saw **38 prisoners**, all from the **IRA**, break out of the **Maze** prison near Belfast. It is supposed to be one of the hardest prisons in Europe to get out of, and this is the biggest escape that Britain has had in peacetime. They had **six guns**, which somebody had smuggled in. On Sunday afternoon they took over their block, and when a **lorry** came with the food they climbed into it and made the driver take them to the gate. A prison officer called **James Ferris** was stabbed, and died of a heart attack. Twenty others were hurt. There is to be an inquiry. **Mrs Thatcher**, who is in Canada, said that it was the gravest escape in our present history.",
+      "wiki": "Maze Prison escape",
+      "youtube": "Maze Prison escape 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Maze_Prison_escape",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-09-26-petrov-false-alarm",
+      "date": "1983-09-26",
+      "topic": "politics",
+      "text": "26 September saw a computer in the **Soviet Union** report that America had launched a nuclear missile, and then **four more**. The officer on duty was **Stanislav Petrov**. It was his job to pass it on, and if he had, somebody might have decided to fire back. He thought about it. If the Americans were really starting a war they would send hundreds, and not **five**. The system was new, and he did not altogether trust it. The radar on the ground could see nothing. So he decided that it was a **false alarm**, and waited, and it was. The satellites had been fooled by **sunlight** on some high clouds. Nobody else in the world was told. He was given a ticking-off for not filling in his **log book**.",
+      "wiki": "1983 Soviet nuclear false alarm incident",
+      "youtube": "Stanislav Petrov 1983 false alarm documentary",
+      "source": "https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-09-26-australia-wins-americas-cup",
+      "date": "1983-09-26",
+      "topic": "sport",
+      "text": "26 September saw a yacht called ***Australia II*** win the **America's Cup**, and end the longest winning run in sport. The New York Yacht Club had held on to it for **132 years**. The Australians were 3–1 down and then won three races in a row, the last by 41 seconds. **Dennis Conner**, who skippered the American boat, will not be asked to dinner for a while. The secret was the **keel**, which has wings on it. The Americans complained about it a great deal **all summer**, and it did them no good. It was before dawn in Australia, and the whole country was **up**. The prime minister, **Bob Hawke**, joined in with the party at the yacht club in Perth.",
+      "wiki": "1983 America's Cup",
+      "youtube": "Australia II America's Cup 1983 final race",
+      "source": "https://en.wikipedia.org/wiki/1983_America's_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Australia II"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19830918/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Karma Chameleon",
+          "by": "Culture Club"
+        },
+        {
+          "pos": 2,
+          "title": "Red Red Wine",
+          "by": "UB40"
+        },
+        {
+          "pos": 3,
+          "title": "Tonight I Celebrate My Love",
+          "by": "Peabo Bryson and Roberta Flack"
+        },
+        {
+          "pos": 4,
+          "title": "Come Back and Stay",
+          "by": "Paul Young"
+        },
+        {
+          "pos": 5,
+          "title": "Mama",
+          "by": "Genesis"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 September 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 September 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19830916&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "WarGames",
+          "by": "£96,171, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "Porky's II: The Next Day",
+          "by": "£93,500, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Blue Thunder",
+          "by": "£88,125, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Superman III",
+          "by": "£32,924, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "Monty Python's The Meaning of Life",
+          "by": "£5,690, week 11"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Wars",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Red Five, standing by",
+    "gameplay": "You sit in the cockpit of an X-wing, and everything is drawn in bright coloured lines on black. First you fight the TIE fighters out in space. Then you skim across the top of the Death Star, dodging towers. Then you go down into the trench, and you have to put a shot down the hole at the end. If you miss, you have to go round again. If you do not, it blows up. Then it all starts again, only harder, because they have built another. Your shield will only take so many hits.",
+    "reception": "It was **Atari's** best-selling arcade machine of the year, with more than **12,000** made. In America it was the most popular machine of October on one of the trade **charts**.",
+    "impact": "It **talks** to you, in voices copied from the film. If you get down the trench without firing at anything except the exhaust port, you get a bonus for ***using the Force***. It started out as a completely different space game, before Atari made a deal with **Lucasfilm**.",
+    "wiki": "Star Wars (1983 video game)",
+    "youtube": "Star Wars 1983 Atari arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Star_Wars_(1983_video_game)"
+  }
+};
+window.ALL_DATA['1983-10'] = {
+  "month": "1983-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-10-02-kinnock-labour-leader",
+      "date": "1983-10-02",
+      "topic": "politics",
+      "text": "2 October saw **Neil Kinnock** become leader of the **Labour Party**, with **71 per cent** of the vote. He is 41, which makes him the youngest that they have ever had. He is a miner's son from South Wales and can talk without stopping for longer than most people can listen. **Roy Hattersley** came second and will be his deputy. One is from the left and the other from the right, and it is being called the **dream ticket**. Kinnock was lucky to be there at all. In July his car turned over on the **M4**, and he got out without a scratch. He has a party that lost very badly in June and only just beat the **Alliance**, so he may find the motorway was the easy part.",
+      "wiki": "Neil Kinnock",
+      "youtube": "Neil Kinnock elected Labour leader 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Neil_Kinnock",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-10-02-live-football-on-itv",
+      "date": "1983-10-02",
+      "topic": "sport",
+      "text": "2 October saw ITV show a First Division football match **live**, on a Sunday afternoon. It had not been done since **1960**. The clubs have always been afraid that if people could watch it at home then nobody would go. Until now you had to wait until late at night to see the **highlights**, and spend the whole of Saturday not looking at the news. ITV used to show a different match in each part of the country, and now everybody gets the **same** one. The BBC means to have a go as well, when it can sort out its trouble with the **unions**. You do not have to stand in the rain, and the **half-time tea** is a good deal better.",
+      "wiki": "1983 in British television",
+      "youtube": "ITV The Big Match Live 1983 Tottenham Nottingham Forest",
+      "source": "https://en.wikipedia.org/wiki/1983_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1983-10-04-thrust2-land-speed-record",
+      "date": "1983-10-04",
+      "topic": "tech",
+      "text": "4 October saw **Richard Noble** drive a car across the **Black Rock Desert** in Nevada at **633 miles an hour**, and bring the land speed record back to Britain. An American had held it since **1970**. The car is called ***Thrust2***. It is really a jet engine out of an RAF **Lightning**, with a wheel at each corner and a man sitting beside it. It was designed by **John Ackroyd**, in a cottage on the **Isle of Wight**. The whole thing has taken nine years. He had to do it twice inside an hour, once in each direction, and at the fastest point he was going at **650**. It takes three parachutes to stop it. Noble says that he wanted to bring the record back **for Britain**. There must be easier ways to do something for Britain.",
+      "wiki": "Thrust2",
+      "youtube": "Thrust2 1983 land speed record Richard Noble",
+      "source": "https://en.wikipedia.org/wiki/Thrust2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Richard Noble"
+      ]
+    },
+    {
+      "id": "1983-10-04-superted-and-bananaman",
+      "date": "1983-10-04",
+      "topic": "film",
+      "text": "4 October saw the BBC begin ***SuperTed***, about a teddy bear who was thrown away because there was something wrong with him, and was given **special powers**. It is from **Wales**. A man called **Mike Young** made it up for his son, who was afraid of the dark. **Jon Pertwee**, who used to be *Doctor Who*, is the voice of his friend, a man from the planet **Spot**. The day before saw the start of ***Bananaman***. He is a schoolboy called **Eric** who lives at 29 Acacia Road, and when he eats a **banana** he turns into a superhero with the brains of one. The voices are done by **the Goodies**. America sends us He-Man, and that is what we send **back**.",
+      "wiki": "SuperTed",
+      "youtube": "SuperTed Bananaman 1983 BBC opening titles",
+      "source": "https://en.wikipedia.org/wiki/SuperTed",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bananaman",
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-10-09-terrahawks",
+      "date": "1983-10-09",
+      "topic": "film",
+      "text": "9 October saw ITV begin ***Terrahawks***, the new puppet series from **Gerry Anderson**, who made *Thunderbirds*. It is his first with puppets for more than ten years. There are no strings this time. They are worked by hand from underneath, a bit like the **Muppets**, and he calls it **Supermacromation**. The story is set in **2020**. A horrible old android called **Zelda**, with a face like a dried-up apple, has set up on Mars and wants to take over the Earth. She is up against Dr Tiger Ninestein, who is one of **nine** exactly the same, so that if anything happens to him they just send for the next. Best of all are the **Zeroids**. They are round metal robots, led by a sergeant major, and they do nothing but **grumble**.",
+      "wiki": "Terrahawks",
+      "youtube": "Terrahawks 1983 opening titles Gerry Anderson",
+      "source": "https://en.wikipedia.org/wiki/Terrahawks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-10-10-ralph-richardson",
+      "date": "1983-10-10",
+      "topic": "deaths",
+      "text": "10 October saw the death of **Sir Ralph Richardson**, at 80. With **Laurence Olivier** and **John Gielgud** he was one of the great actors of the century, and he was much the **strangest** of them. He was not a Hamlet or a Romeo. He was at his best as **Falstaff**, or as an ordinary man to whom something odd has happened. Off the stage he did as he liked. He had a **parrot** that flew round the study and ate his pencils, and he introduced people to his **ferrets** by name. In his seventies he was still going about on a powerful **motorbike**, at a great speed. He was acting at the National Theatre this year. He played an old man who could not tell what he had **dreamt** from what had happened.",
+      "wiki": "Ralph Richardson",
+      "youtube": "Sir Ralph Richardson interview",
+      "source": "https://en.wikipedia.org/wiki/Ralph_Richardson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-10-14-cecil-parkinson-resigns",
+      "date": "1983-10-14",
+      "topic": "politics",
+      "text": "14 October saw **Cecil Parkinson** resign from the government. He ran the election campaign in June, and did it so well that Mrs Thatcher wanted to make him Foreign Secretary. He had to tell her that his former secretary, **Sara Keays**, was expecting his **child**. So he was given Trade and Industry instead, and for a time it was hoped that nobody would notice. He is married and is staying with his wife. Then it all came **out**, and after that he could not stay. The Conservatives have a great deal to say about **family life**, and will be keeping it to themselves for a week or two.",
+      "wiki": "Cecil Parkinson",
+      "youtube": "Cecil Parkinson resigns 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Cecil_Parkinson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-10-17-snuka-leaps-from-cage",
+      "date": "1983-10-17",
+      "topic": "wrestling",
+      "text": "17 October saw **Jimmy Snuka** jump off the top of a **steel cage** at Madison Square Garden in New York, and land on **Don Muraco**. The cage is **15 feet** high. The odd thing is that he had already lost. The match was over, but he dragged Muraco back into the ring, climbed up, and **went**. Snuka comes from Fiji and is known as **Superfly**. The two of them have been at it since June, when Snuka started a match while Muraco was being **interviewed**, and he took it as an insult. People have been hurt for less, but not from such a height. The crowd will be telling their **grandchildren** about it, and will probably add a few feet.",
+      "wiki": "Jimmy Snuka",
+      "youtube": "Jimmy Snuka Don Muraco steel cage 1983 Madison Square Garden",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Snuka",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-10-22-cnd-london-march",
+      "date": "1983-10-22",
+      "topic": "politics",
+      "text": "22 October saw an enormous march through London against **nuclear weapons**. The **Campaign for Nuclear Disarmament** says that there were 300,000 people, and some think more. Others say it was not nearly so many. It was one of the largest that Britain has ever seen. In the rest of Europe on the same weekend there were about **three million** more. American **cruise missiles** are due to arrive at **Greenham Common** in a few weeks. The marchers were vicars, students, grandmothers, and babies in pushchairs with a **badge** on. The government says that the missiles are there to keep us safe, and that marching about will not change its mind. It was all very **peaceful**, and there was a long queue for the lavatories.",
+      "wiki": "Campaign for Nuclear Disarmament",
+      "youtube": "CND march London October 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Campaign_for_Nuclear_Disarmament",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-10-23-beirut-barracks-bombing",
+      "date": "1983-10-23",
+      "topic": "politics",
+      "text": "23 October saw a man drive a **lorry** full of explosives into the building in **Beirut** where American marines were asleep, and blow it up. It was early on a **Sunday** morning. **241 American servicemen** were killed. Less than **ten minutes** later another lorry did the same to the **French**, and killed 58. They were in Lebanon as part of a force that is there to **keep the peace** while the country fights itself. In April it was the American embassy that was bombed. Nobody has yet found a way to stop a man who does not mind being killed. Mr Reagan calls it a despicable act, and says that he will keep his troops there. A lot of people in America are asking what they are **there for**, and are not getting a very clear answer.",
+      "wiki": "1983 Beirut barracks bombings",
+      "youtube": "Beirut barracks bombing 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/1983_Beirut_barracks_bombings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-10-25-grenada-invasion",
+      "date": "1983-10-25",
+      "topic": "politics",
+      "text": "25 October saw American troops invade **Grenada**, a small island in the **Caribbean**. The prime minister, **Maurice Bishop**, was arrested by some of his own side, stood against a wall and shot, and the army has taken over. **President Reagan** says that he had to act, because there are **600 American medical students** there. He sent more than seven thousand men. Grenada is in the Commonwealth, and the **Queen** is its head of state. **Mrs Thatcher** was told only about three hours beforehand, and she did not like it at all. She and Mr Reagan are supposed to be great friends. She is backing him in **public**. In private she thinks that he was quite wrong.",
+      "wiki": "United States invasion of Grenada",
+      "youtube": "Grenada invasion 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19831016/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Karma Chameleon",
+          "by": "Culture Club"
+        },
+        {
+          "pos": 2,
+          "title": "They Don't Know",
+          "by": "Tracey Ullman"
+        },
+        {
+          "pos": 3,
+          "title": "New Song",
+          "by": "Howard Jones"
+        },
+        {
+          "pos": 4,
+          "title": "All Night Long (All Night)",
+          "by": "Lionel Richie"
+        },
+        {
+          "pos": 5,
+          "title": "Dear Prudence",
+          "by": "Siouxsie and the Banshees"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (six weeks to about 1 November, BBC Micro and Electron only, via Acorn User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/acorn%20user_1984-01_bbcelectron/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "3D Bomb Alley",
+          "by": "Software Invasion"
+        },
+        {
+          "pos": 2,
+          "title": "747 Flight Simulator",
+          "by": "DACC"
+        },
+        {
+          "pos": 3,
+          "title": "Killer Gorilla",
+          "by": "Micro Power"
+        },
+        {
+          "pos": 4,
+          "title": "3 Deep Space",
+          "by": "Postern"
+        },
+        {
+          "pos": 5,
+          "title": "Planetoid",
+          "by": "Acornsoft"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (14–16 October 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 October 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19831014&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Staying Alive",
+          "by": "£132,830, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Zelig",
+          "by": "£100,526, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Porky's II: The Next Day",
+          "by": "£59,000, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "WarGames",
+          "by": "£26,088, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "Blue Thunder",
+          "by": "£8,000, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Track & Field",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Sport",
+    "headline": "Two buttons and a sore arm",
+    "gameplay": "There are six events, the 100 metres, the long jump, the javelin, the hurdles, the hammer and the high jump. To make your man run, you hit two buttons one after the other as fast as you possibly can. A third button makes him jump or throw, and you have to get the angle right. There is a standard to reach in every event, and if you do not make it you are out. By the time you get to the hurdles you cannot feel your fingers.",
+    "reception": "It has made people take an interest in **sports games** in the arcades again. In some places the buttons were so badly treated that they were replaced with a **ball** that you roll.",
+    "impact": "In Japan it has the official licence for the **1984 Olympics**, and it is called ***Hyper Olympic*** there and over here. Hitting two buttons turns out to be the nearest that most of us will get to **real exercise**, and the next day the arm knows it.",
+    "wiki": "Track & Field (video game)",
+    "youtube": "Track and Field 1983 Konami arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Track_&_Field_(video_game)"
+  }
+};
+window.ALL_DATA['1983-11'] = {
+  "month": "1983-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-11-04-dennis-nilsen-sentenced",
+      "date": "1983-11-04",
+      "topic": "politics",
+      "text": "4 November saw **Dennis Nilsen** sent to prison for life at the **Old Bailey**. He was a civil servant who worked in a job centre. He was arrested in February, after a man came to see to the **drains** at his house in north London. He was tried for six murders, and told the police that he had killed 15 or 16 men. Many of them were young and had **nowhere to live**, and he had offered them a drink and a bed for the night. In several cases nobody had reported them **missing**. That may be the worst thing about it. The question for the jury was whether he was mad or simply wicked. The people he worked with thought that he was quiet, hard-working and keen on the **union**.",
+      "wiki": "1983 in the United Kingdom",
+      "youtube": "Dennis Nilsen trial 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/1983_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dennis Nilsen"
+      ]
+    },
+    {
+      "id": "1983-11-05-byford-dolphin",
+      "date": "1983-11-05",
+      "topic": "politics",
+      "text": "5 November saw five men killed on a North Sea rig called the ***Byford Dolphin***, in the Norwegian sector. Four of them were **divers**, two British and two Norwegian. Men who work at that depth have to live for days in a **chamber** on the deck, kept at the same pressure as the sea bed. They go up and down in a diving bell, which is clamped to the end of it. At four in the morning the **clamp** was opened before the door was shut. The pressure went in an instant. The fifth man killed was one of the two helping them from outside, and the other was **badly hurt**. Everybody likes having the oil. Not many people know what the men have to do to **get** it.",
+      "wiki": "Byford Dolphin",
+      "youtube": "Byford Dolphin accident 1983 documentary",
+      "source": "https://en.wikipedia.org/wiki/Byford_Dolphin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-11-05-uptown-girl",
+      "date": "1983-11-05",
+      "topic": "music",
+      "text": "5 November saw **Billy Joel** go to number one with ***Uptown Girl***, and he stayed there for **five weeks**. He is from New York, and it is supposed to sound like **the Four Seasons**, who had all those hits in the sixties with somebody singing very high up. It does, almost exactly. It is about an ordinary man who has fallen for a girl who is much too good for him. In the video he is a **car mechanic**, dancing about with a spanner, and the girl arrives in a **Rolls-Royce**. She is **Christie Brinkley**, one of the most famous models in the world, and he really is going out with her. It has given hope to a great many men in **overalls**, and no garage in Britain has had a stroke of work done since.",
+      "wiki": "Uptown Girl",
+      "youtube": "Billy Joel Uptown Girl 1983 video",
+      "source": "https://en.wikipedia.org/wiki/Uptown_Girl",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-11-11-auf-wiedersehen-pet",
+      "date": "1983-11-11",
+      "topic": "film",
+      "text": "11 November saw ITV begin ***Auf Wiedersehen, Pet***, about a gang of British builders who cannot find work at home and go to **Düsseldorf** to get some. They live in a **hut** on the building site that looks like something out of a prisoner-of-war film. Three of them are Geordies. **Tim Healy** is the sensible one, **Kevin Whately** misses his wife, and **Jimmy Nail**, who had never acted before, is a huge, rude bricklayer called **Oz** who does not think much of abroad. It is by **Dick Clement** and **Ian La Frenais**, who wrote *Porridge* and *The Likely Lads*. It is very funny, and a bit sad too, because there are plenty of people watching who have been **made redundant** and know just what it is about.",
+      "wiki": "Auf Wiedersehen, Pet",
+      "youtube": "Auf Wiedersehen Pet 1983 opening titles",
+      "source": "https://en.wikipedia.org/wiki/Auf_Wiedersehen,_Pet",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-11-13-cruise-missiles-greenham",
+      "date": "1983-11-13",
+      "topic": "politics",
+      "text": "13 November saw the first **cruise missiles** arrive at **Greenham Common** in Berkshire, on a big American aeroplane. They can carry a nuclear warhead and fly low under the **radar**. There have been women camping at the gates for more than two years to try to stop it. They have been evicted, rained on and called all sorts of names. They have climbed over the **fence** and danced on the bunkers where the missiles will be kept. In December last year 30,000 of them **joined hands** all the way round the base. The government says that they can stay out there until they are blue in the face, and as it is **November** they already are. They say that they are not going **home**.",
+      "wiki": "Greenham Common Women's Peace Camp",
+      "youtube": "Greenham Common cruise missiles arrive 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Greenham_Common_Women's_Peace_Camp",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-11-13-gerry-adams-sinn-fein",
+      "date": "1983-11-13",
+      "topic": "politics",
+      "text": "13 November saw **Gerry Adams** become the president of **Sinn Féin**, the political side of the **IRA**. He is 35 and comes from Belfast. In June he was elected to Parliament for **West Belfast**. He has not taken his seat, and does not mean to, because he does not think that Parliament has any business there. He has been a well-known figure among the republicans for more than ten years. The party used to have very little to do with **elections**, and now it has found that it can win them. The government does not know quite what to do about him. It does not like having an **MP** who will not come to Parliament, but it would like it even less if he **did**.",
+      "wiki": "Gerry Adams",
+      "youtube": "Gerry Adams Sinn Fein president 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Gerry_Adams",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-11-15-john-le-mesurier",
+      "date": "1983-11-15",
+      "topic": "deaths",
+      "text": "15 November saw the death of the actor **John Le Mesurier**, at 71. He was in more than **120 films**, usually as a doctor, a policeman or an officer who has come into the wrong room. But he will always be **Sergeant Wilson** in ***Dad's Army***. He had the nicest manners in the Home Guard, and asked the platoon if they would mind awfully falling in. He said himself that he played a decent chap **all at sea** in a chaotic world. He was married to **Hattie Jacques** for some years. He wrote his own notice for *The Times*. It said that John Le Mesurier wished it to be known that he had **conked out** on 15 November, and that he sadly missed his family and friends.",
+      "wiki": "John Le Mesurier",
+      "youtube": "John Le Mesurier Sergeant Wilson Dad's Army",
+      "source": "https://en.wikipedia.org/wiki/John_Le_Mesurier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-11-18-walton-sextuplets",
+      "date": "1983-11-18",
+      "topic": "science",
+      "text": "18 November saw **Janet Walton**, of Liverpool, have **six daughters** in one evening, at the Liverpool Maternity Hospital. They are called **Hannah, Lucy, Ruth, Sarah, Kate and Jennifer**. They are the first six in the world who are all girls and have all lived, and the first of any kind to survive in Britain. She is 31 and had been having **fertility treatment**, and she and her husband **Graham** have been married for seven years. That is a good many **nappies**. In about thirteen years there will be six teenage girls in one house, and one **bathroom**. Mr Walton should enjoy the peace and quiet while they are only screaming.",
+      "wiki": "Walton sextuplets",
+      "youtube": "Walton sextuplets 1983 Liverpool news report",
+      "source": "https://en.wikipedia.org/wiki/Walton_sextuplets",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-11-18-family-fortunes-turkey",
+      "date": "1983-11-18",
+      "topic": "film",
+      "text": "18 November saw a man called **Bob Johnson** go on ***Family Fortunes*** and say **turkey** three times. It was the **Big Money** round at the end, when you have a few seconds for each question and have to say what most people would say. He was asked the first question, and he said turkey. He was asked the second, which was about something else, and he said turkey. He got **nothing** for either. He was asked the third, and he said turkey, and this time he got **21 points**. **Max Bygraves**, who took over the programme from Bob Monkhouse only last month, had probably thought that it would be an **easy** job. Earlier on, neither family could think of a famous **Irishman**. It was the best half hour on television all year and nobody had written a word of it.",
+      "wiki": "1983 in British television",
+      "youtube": "Family Fortunes turkey 1983 Max Bygraves",
+      "source": "https://en.wikipedia.org/wiki/1983_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Family Fortunes"
+      ]
+    },
+    {
+      "id": "1983-11-24-starrcade-83",
+      "date": "1983-11-24",
+      "topic": "wrestling",
+      "text": "24 November saw **Ric Flair** beat **Harley Race** inside a steel cage, and win the **NWA world championship**. It was the main match of a big show in **Greensboro**, North Carolina, called ***Starrcade***. People all over the southern states paid to watch it in cinemas and halls, on a **private television link**. Race had offered **$25,000** to anybody who would put Flair out of wrestling for good, and two men took him up on it. Flair said that he was retiring with a bad neck. In September he came back and went for the pair of them with a **baseball bat**. In another match **Roddy Piper** and **Greg Valentine** were joined together by a chain, with a **dog collar** at each end. Piper won. It is not known who thought of it, but it was not the RSPCA.",
+      "wiki": "Starrcade (1983)",
+      "youtube": "Starrcade 1983 Ric Flair Harley Race cage",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_(1983)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Harley Race"
+      ]
+    },
+    {
+      "id": "1983-11-25-the-five-doctors",
+      "date": "1983-11-25",
+      "topic": "film",
+      "text": "25 November saw a special long ***Doctor Who***, called ***The Five Doctors***, to mark **twenty years** of the programme. The Americans got it two days before we did. **Peter Davison** is the Doctor at the moment, and he was joined by **Patrick Troughton** and **Jon Pertwee**. **William Hartnell**, who was the first, died in 1975, so another actor played him. **Tom Baker** would not do it. They used some old film of him from a story that was never finished, and for the photographs they borrowed his **waxwork** from Madame Tussauds, which stood at the end and behaved itself. There was a Dalek, some Cybermen, a **Yeti** and the Master. It went out during ***Children in Need***, so you could give money from behind the sofa.",
+      "wiki": "The Five Doctors",
+      "youtube": "Doctor Who The Five Doctors 1983 trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Five_Doctors",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-11-26-brinks-mat-robbery",
+      "date": "1983-11-26",
+      "topic": "politics",
+      "text": "26 November saw a gang break into a warehouse near **Heathrow Airport** and drive off with **£26 million** in gold. It is one of the biggest robberies that Britain has ever had, and they did not know that they were doing it. They were after about a million pounds in **Spanish money**. When they got in, they found **6,800 bars** of gold sitting outside the vault, waiting to go to Hong Kong the next day. It weighed **three tonnes**. The guards had petrol poured over them, and were told that they would be set on fire if they did not give up the numbers of the **safe**. If you are offered a very cheap ring this Christmas, it might be as well to ask where it **came from**.",
+      "wiki": "Brink's-Mat robbery",
+      "youtube": "Brink's-Mat robbery 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/Brink's-Mat_robbery",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-11-28-now-thats-what-i-call-music",
+      "date": "1983-11-28",
+      "topic": "music",
+      "text": "28 November saw a new sort of record in the shops, called ***Now That's What I Call Music***. It is a double album with **thirty hits** of the year on it, by the people who really sang them. Others have done this before, with half of each song missing. The idea came from **Richard Branson** of Virgin, who got together with **EMI**, which has most of the others. It has *Karma Chameleon*, *Red Red Wine* and **Phil Collins**. The name is off an old **poster** for Danish bacon. It shows a pig listening to a chicken sing, and it was hanging in the office. It is very handy for a party, because nobody has to get up to change the record. They may do **another**, if there are enough songs to go round.",
+      "wiki": "Now That's What I Call Music (original UK album)",
+      "youtube": "Now That's What I Call Music 1983 TV advert",
+      "source": "https://en.wikipedia.org/wiki/Now_That's_What_I_Call_Music_(original_UK_album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Now That's What I Call Music!"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19831113/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Uptown Girl",
+          "by": "Billy Joel"
+        },
+        {
+          "pos": 2,
+          "title": "Say Say Say",
+          "by": "Paul McCartney and Michael Jackson"
+        },
+        {
+          "pos": 3,
+          "title": "Cry Just a Little Bit",
+          "by": "Shakin' Stevens"
+        },
+        {
+          "pos": 4,
+          "title": "All Night Long (All Night)",
+          "by": "Lionel Richie"
+        },
+        {
+          "pos": 5,
+          "title": "The Sun and the Rain",
+          "by": "Madness"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (four weeks to about 15 November, BBC Micro and Electron only, via Acorn User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/acorn%20user_1984-02_bbcelectron/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "3D Bomb Alley",
+          "by": "Software Invasion"
+        },
+        {
+          "pos": 2,
+          "title": "3 Deep Space",
+          "by": "Postern"
+        },
+        {
+          "pos": 3,
+          "title": "The Hobbit",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 4,
+          "title": "Chuckie Egg",
+          "by": "A'n'F Software"
+        },
+        {
+          "pos": 5,
+          "title": "747 Flight Simulator",
+          "by": "DACC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (11–13 November 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 11–13 November 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19831111&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Never Say Never Again",
+          "by": "£762,511, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Osterman Weekend",
+          "by": "£162,250, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "National Lampoon's Vacation",
+          "by": "£159,071, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Jungle Book",
+          "by": "£127,663, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Staying Alive",
+          "by": "£75,688, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Ant Attack",
+    "developer": "Sandy White",
+    "publisher": "Quicksilva",
+    "platforms": [
+      "ZX Spectrum"
+    ],
+    "genre": "Action",
+    "headline": "Giant ants, no waiting",
+    "gameplay": "You choose whether to be the Boy or the Girl, and then you go into the walled city of Antescher to rescue the other one, who is stuck somewhere inside and cannot move. The whole city is made of blocks, and you can climb on them, jump off them and run round behind. It is full of giant ants, which chase you and bite. You can throw grenades, but if you are careless you will blow up the person you came for. Get them out, and there is another to find, further in.",
+    "reception": "It may be the first game for a **home computer** that shows you a solid world at an angle and lets you go **up and down** in it as well as along.",
+    "impact": "It is one of the first games to let you be a **girl**. **Sandy White** wrote nearly all of the code by hand, on **paper**. You can look at the city from any side, which is just as well, because the ants are generally on the ***other*** one.",
+    "wiki": "Ant Attack",
+    "youtube": "Ant Attack ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Ant_Attack"
+  }
+};
+window.ALL_DATA['1983-12'] = {
+  "month": "1983-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1983-12-01-cabbage-patch-kids",
+      "date": "1983-12-01",
+      "topic": "business",
+      "text": "1 December saw grown men and women in America **fighting** each other in toyshops over a **doll**. It is called a **Cabbage Patch Kid**. It has a round, squashed face and short arms, and it is not at all pretty. That seems to be what they like about it. You do not buy one, you **adopt** it, and it comes with a birth certificate and papers to sign. The man behind it is **Xavier Roberts** from Georgia, who used to sew them by hand. **Coleco**, which makes them now, has sold more than **three million** this year. It has had to stop advertising them because it cannot make enough. Anybody here who has a child of the right age should start being nice to somebody in a **shop**.",
+      "wiki": "Cabbage Patch Kids",
+      "youtube": "Cabbage Patch Kids 1983 riots news report",
+      "source": "https://en.wikipedia.org/wiki/Cabbage_Patch_Kids",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-12-03-thriller-video",
+      "date": "1983-12-03",
+      "topic": "music",
+      "text": "3 December saw Channel 4 show the video for **Michael Jackson**'s ***Thriller***, at **five past one** in the morning, when all the people who most wanted to see it are supposed to be asleep. It is not like other pop videos. It is a short **horror film**, made by **John Landis**, who did *An American Werewolf in London*. Jackson takes his girlfriend to the pictures and then turns into one of the **monsters**. After that a lot of dead people climb out of their graves and do a **dance**, which will be done very badly at weddings from now on. It cost half a million dollars, about ten times the **usual** amount. The album has been out for a year, and it is now selling faster than it did when it was **new**.",
+      "wiki": "Michael Jackson's Thriller (music video)",
+      "youtube": "Michael Jackson Thriller official video",
+      "source": "https://en.wikipedia.org/wiki/Michael_Jackson's_Thriller_(music_video)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-12-06-heart-lung-transplant",
+      "date": "1983-12-06",
+      "topic": "science",
+      "text": "6 December saw surgeons at **Harefield Hospital**, outside London, carry out the first **heart and lung transplant** in Britain. A heart on its own is almost ordinary now. To take out the heart and both of the **lungs** together, and put in somebody else's, is a much bigger thing. Everything has to be joined up again, and all of it has to start **working**. The surgeon was **Magdi Yacoub**, who started the heart transplants at Harefield three years ago. The first man he gave a new heart to there, **Derrick Morris**, is still going strong. None of it can be done unless somebody else has said that they do not mind. If you have been meaning to fill in a card, they would be glad of it.",
+      "wiki": "1983 in the United Kingdom",
+      "youtube": "Harefield Hospital first heart lung transplant 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/1983_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Magdi Yacoub"
+      ]
+    },
+    {
+      "id": "1983-12-08-lords-on-television",
+      "date": "1983-12-08",
+      "topic": "politics",
+      "text": "8 December saw the **House of Lords** vote to let the **television cameras** in. It is the last place that anybody would have looked for something so modern. The Commons, which thinks of itself as the lively one, has always said **no**. MPs are afraid that people will start to **show off** in front of the cameras, and that the public will see how many of them are not there. The lords are not worried about being thrown out at the next election, because they are not **elected**. So the first live drama from Westminster will have an average age of about seventy. Some of the cast may be **asleep**. It has been pointed out that this would not be new to anybody who watches a lot of television at **Christmas**.",
+      "wiki": "1983 in the United Kingdom",
+      "youtube": "House of Lords television cameras vote 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/1983_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1983-12-10-golding-nobel-prize",
+      "date": "1983-12-10",
+      "topic": "politics",
+      "text": "10 December saw **William Golding** receive the **Nobel Prize for Literature**. He is best known for ***Lord of the Flies***, about some schoolboys who are left alone on an island and turn into **savages**. He was a schoolmaster when he wrote it, so he may not have needed to make very much of it up. It was turned down by **seven** publishers. When he sent it to **Faber**, the reader there wrote on it that it was rubbish and dull, and **pointless**. A new young man at the firm fished it out and had another look. It has been set for so many exams that there is hardly a **teenager** in the country who has not been made to read it, and written *Piggy* on the desk.",
+      "wiki": "William Golding",
+      "youtube": "William Golding Nobel Prize 1983",
+      "source": "https://en.wikipedia.org/wiki/William_Golding",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1983 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1983-12-10-only-you-christmas",
+      "date": "1983-12-10",
+      "topic": "music",
+      "text": "10 December saw **the Flying Pickets** go to number one with ***Only You***, and they were still there for **Christmas**. There are six of them and they have no instruments at all. They do the drums, the bass and everything else with their **mouths**. The song was a hit last year for **Yazoo**, who did it entirely on a machine, so this is as far the other way as you can go. They met as **actors**, in a left-wing theatre company. They took the name because some of them had been on the picket line in the **miners' strikes** ten years ago. It is a favourite with **Mrs Thatcher**, they say. It is to be hoped that somebody has explained to her who they are.",
+      "wiki": "The Flying Pickets",
+      "youtube": "The Flying Pickets Only You 1983",
+      "source": "https://en.wikipedia.org/wiki/The_Flying_Pickets",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Only You (Yazoo song)"
+      ]
+    },
+    {
+      "id": "1983-12-10-the-day-after",
+      "date": "1983-12-10",
+      "topic": "film",
+      "text": "10 December saw ITV show ***The Day After***, an American film about what would happen if there were a **nuclear war**. It was made for television. When it went out over there last month, more than a **hundred million** people watched it. It does not have any heroes in it. It takes some ordinary people in **Kansas**, a farmer, a student and so on, and lets you get to know them, and then drops the bombs. The second half is about the ones who are **not killed**, who are not the lucky ones. With the cruise missiles just arrived at **Greenham Common** it could hardly have come at a more awkward time for the government. It was a very quiet **Saturday night**. Nobody much felt like putting the kettle on.",
+      "wiki": "The Day After",
+      "youtube": "The Day After 1983 trailer ITV",
+      "source": "https://en.wikipedia.org/wiki/The_Day_After",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1983 in British television"
+      ]
+    },
+    {
+      "id": "1983-12-17-harrods-bomb",
+      "date": "1983-12-17",
+      "topic": "politics",
+      "text": "17 December saw a **car bomb** go off outside **Harrods** in London, on the Saturday before Christmas, when the streets were full of shoppers. **Six people** died. Three of them were police officers, and one was **Philip Geddes**, a journalist of 24 who had heard about the alert and gone to see. Nearly ninety were hurt. The **IRA** had rung up with a warning **37 minutes** before, but the street was not cleared in time. Its leaders now say that they had not **authorised** it and that they are sorry about the civilians. The shop opened again three days later. **Denis Thatcher** went along, and told the reporters that nobody was going to stop him.",
+      "wiki": "1983 Harrods bombing",
+      "youtube": "Harrods bomb 1983 news report",
+      "source": "https://en.wikipedia.org/wiki/1983_Harrods_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1983-12-26-iron-sheik-beats-backlund",
+      "date": "1983-12-26",
+      "topic": "wrestling",
+      "text": "26 December saw the **Iron Sheik** beat **Bob Backlund** at Madison Square Garden in New York, and take the **WWF championship**. Backlund had held it for nearly **six years**. He is a clean-cut, polite sort of man, and some of the crowd had begun to find him a bit **dull**. The Sheik is from Iran, has a shaven head and boots with **curly toes**, and says that he used to guard the Shah. He sat on Backlund's back and pulled his chin up in the **camel clutch**. Backlund would not give in, so his manager, **Arnold Skaaland**, threw in the **towel** for him. Americans have not been very fond of Iran lately. It cannot be long before somebody large and patriotic is sent for to get it **back**.",
+      "wiki": "The Iron Sheik",
+      "youtube": "Iron Sheik Bob Backlund December 26 1983",
+      "source": "https://en.wikipedia.org/wiki/The_Iron_Sheik",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bob Backlund"
+      ]
+    },
+    {
+      "id": "1983-12-26-violet-carson",
+      "date": "1983-12-26",
+      "topic": "deaths",
+      "text": "26 December saw the death of **Violet Carson**, at 85. She was **Ena Sharples** in ***Coronation Street*** for twenty years, starting with the very first programme, in 1960. She sat in the corner of the Rovers Return in a **hairnet**, disapproving of everybody, and most of all of **Elsie Tanner**. It was one of the best frights that you could have on a weekday evening. In real life she was not like that at all. She was a very good **pianist**, who had played and sung on the wireless for years before anybody had a television, and she used to sing hymns on ***Stars on Sunday***. There can be few people who were ever so **frightening** without raising their voice.",
+      "wiki": "Violet Carson",
+      "youtube": "Violet Carson Ena Sharples Coronation Street",
+      "source": "https://en.wikipedia.org/wiki/Violet_Carson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1983-12-27-the-wind-in-the-willows",
+      "date": "1983-12-27",
+      "topic": "film",
+      "text": "27 December saw ITV show a new film of ***The Wind in the Willows***, made with **models**. They are moved a tiny bit at a time and photographed, over and over again. It was done by **Cosgrove Hall** in Manchester, who also make ***Danger Mouse***. **David Jason** is the voice of Toad, and he is just right, puffed up and hopeless and off after every new **motor car**. **Ian Carmichael** is Rat, **Richard Pearson** is Mole and **Michael Hordern** is Badger. The riverbank looks as though you could step into it. It is the best thing on this Christmas by a long way. The grown-ups watched it for the sake of the **children**, and told them to be quiet.",
+      "wiki": "The Wind in the Willows (1983 film)",
+      "youtube": "The Wind in the Willows 1983 Cosgrove Hall trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Wind_in_the_Willows_(1983_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1983 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19831218/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Only You",
+          "by": "The Flying Pickets"
+        },
+        {
+          "pos": 2,
+          "title": "My Oh My",
+          "by": "Slade"
+        },
+        {
+          "pos": 3,
+          "title": "Victims",
+          "by": "Culture Club"
+        },
+        {
+          "pos": 4,
+          "title": "Love of the Common People",
+          "by": "Paul Young"
+        },
+        {
+          "pos": 5,
+          "title": "Marguerita Time",
+          "by": "Status Quo"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (four weeks to about 13 December, BBC Micro and Electron only, via Acorn User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/acorn%20user_1984-03_bbcelectron/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Doctor Who: The First Adventure",
+          "by": "BBC Soft"
+        },
+        {
+          "pos": 2,
+          "title": "Daredevil Dennis",
+          "by": "Visions"
+        },
+        {
+          "pos": 3,
+          "title": "3D Bomb Alley",
+          "by": "Software Invasion"
+        },
+        {
+          "pos": 4,
+          "title": "Twin Kingdom Valley",
+          "by": "Bug-Byte"
+        },
+        {
+          "pos": 5,
+          "title": "Killer Gorilla",
+          "by": "Micro Power"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (9–11 December 1983)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 9–11 December 1983 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19831209&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Trading Places",
+          "by": "£515,060, new"
+        },
+        {
+          "pos": 2,
+          "title": "Never Say Never Again",
+          "by": "£275,793, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Curse of the Pink Panther",
+          "by": "£154,699, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Jungle Book",
+          "by": "£69,207, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "National Lampoon's Vacation",
+          "by": "£43,836, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Chuckie Egg",
+    "developer": "Nigel Alderton",
+    "publisher": "A&F Software",
+    "platforms": [
+      "ZX Spectrum",
+      "BBC Micro",
+      "Dragon 32/64"
+    ],
+    "genre": "Platform",
+    "headline": "Mind the duck",
+    "gameplay": "You are Harry, and you have been sent to collect the eggs. There are twelve on every screen, up ladders and along ledges, and a clock is counting down. Hens walk about and get in your way, and if one touches you, that is a life gone. You can eat the piles of seed to stop the clock for a bit, but if you leave them the hens will. There are lifts that go up through the ceiling and will take you with them. Above it all there is a huge duck in a cage, watching you.",
+    "reception": "It got into the top five for the **BBC Micro** in November. The *Telegraph*, looking back at it, called it a **revelation**, and one of the best platform games there has been.",
+    "impact": "**Nigel Alderton** wrote it when he was 16 or 17. The company is called ***A&F***, after the two men who own it. If you finish all eight levels you have to do them again, and this time the **duck is out of the cage**.",
+    "wiki": "Chuckie Egg",
+    "youtube": "Chuckie Egg 1983 BBC Micro gameplay",
+    "source": "https://en.wikipedia.org/wiki/Chuckie_Egg"
+  }
+};
 window.ALL_DATA['1984-01'] = {
   "month": "1984-01",
   "region": "UK",

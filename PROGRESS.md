@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1983:** all 12 months complete, added 24/12/2026
   - **1984:** all 12 months complete, added 24/12/2026
   - **1985:** all 12 months complete, added 24/12/2026
   - **1986:** all 12 months complete, added 24/12/2026
@@ -29,8 +30,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 324 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 324 months.
+- **Total Archive Size:** 336 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 336 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -49,9 +50,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (324 total)
+## Completed Months (336 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1983-01 | Done | 9 | 2 | *The Hobbit* | stephen waldorf shot, breakfast time launch, borg retires, iras launched, billy fury dies, seat belts compulsory |
+| 1983-02 | Done | 10 | 2 | *Xevious* | tv am launches, karen carpenter dies, shergar stolen, dennis nilsen arrested, knight rider uk, mash ends |
+| 1983-03 | Done | 10 | 2 | *Gyruss* | billie jean number one, compact disc uk, reagan star wars, motown 25 moonwalk, liverpool league cup, anthony blunt dies |
+| 1983-04 | Done | 10 | 2 | *Pole Position* | roland rat arrives, corbiere grand national, lets dance number one, gandhi oscars, pound coin, hitler diaries |
+| 1983-05 | Done | 10 | 2 | *Jetpac* | true number one, thatcher calls election, aberdeen beat real madrid, dundee united champions, return of the jedi, fa cup final replay |
+| 1983-06 | Done | 11 | 2 | *Dragon's Lair* | piggott ninth derby, every breath you take, thatcher landslide, the black adder, sally ride in space, india win world cup |
+| 1983-07 | Done | 12 | 2 | *Mario Bros.* | mcenroe wins wimbledon, samantha smith moscow, commons rejects hanging, nintendo famicom, the a team begins, david niven |
+| 1983-08 | Done | 10 | 2 | *Manic Miner* | nationwide ends, belfast supergrass trial, tiger mask retires, first world athletics, ninoy aquino shot, blockbusters begins |
+| 1983-09 | Done | 12 | 2 | *Star Wars* | korean airliner shot down, motorola mobile phone, karma chameleon, maze prison escape, petrov false alarm, australia wins americas cup |
+| 1983-10 | Done | 11 | 3 | *Track & Field* | kinnock labour leader, thrust2 land speed record, superted and bananaman, snuka leaps from cage, beirut barracks bombing, grenada invasion |
+| 1983-11 | Done | 13 | 3 | *Ant Attack* | dennis nilsen sentenced, uptown girl, auf wiedersehen pet, cruise missiles greenham, starrcade 83, brinks mat robbery |
+| 1983-12 | Done | 11 | 3 | *Chuckie Egg* | cabbage patch kids, thriller video, heart lung transplant, the day after, harrods bomb, iron sheik beats backlund |
 | 1984-01 | Done | 11 | 3 | *Atic Atac* | elsie tanner leaves, jewel in the crown, sarah tisdall charged, relax bbc ban, hulk hogan iron sheik, apple macintosh |
 | 1984-02 | Done | 10 | 3 | *Punch-Out!!* | nissan britain deal, el santo dies, first untethered spacewalk, yuri andropov dies, torvill dean bolero, spitting image begins |
 | 1984-03 | Done | 11 | 3 | *Jet Set Willy* | benn wins chesterfield, miners strike begins, arnold ridley dies, gerry adams shot, colin baker doctor who, boat race barge |
@@ -571,3 +584,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe top 5 (approximate figures). Not compared with a second source for this year.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 12 wrestling stories: Hulk Hogan, El Santo, Jushin Liger, Pirata Morgan, Kerry Von Erich, Hulk Hogan, Black Saturday (professional wrestling), The Brawl to End It All, Greg Valentine, Shawn Michaels, Starrcade '84: The Million Dollar Challenge, David Schultz (professional wrestler).
+
+
+## v3.26: all of 1983 added (24/12/2026)
+- **1983:** 129 stories, 12 spotlights and 27 charts. The other 324 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week (May uses the week of 8 May, because the next page could not be read).
+- **Games:** no UK games chart was found for January to September, so those months have none. October to December use the BBC Micro and Electron charts printed in Acorn User, transcribed at computerhits.org, and the labels say so.
+- **Cinema:** 25thframe top 5 (approximate figures). Not compared with a second source for this year.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 11 wrestling stories: Don Muraco, 1983 in professional wrestling, AWA Super Sunday, Jerry Lawler, Hulk Hogan, Kerry Von Erich, Satoru Sayama, EMLL 50th Anniversary Show, Jimmy Snuka, Starrcade (1983), The Iron Sheik.
