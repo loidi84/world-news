@@ -681,3 +681,8 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for May, June, July and August, so those charts are shorter.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 9 wrestling stories: Harley Race, The Valiant Brothers, Verne Gagne, Ric Flair, Dusty Rhodes (wrestler), Jimmy Snuka, Tito Santana, Giant Baba, Bob Backlund.
+
+## v3.31: 1980 rewritten (24/12/2026)
+- **Why:** the 1980 texts were vague and chatty compared with the other years. All of its stories and spotlights now name people, dates and results, in the house style.
+- **Unchanged:** the choice of stories, their dates, sources and videos, all charts, and the other 372 months.
+- **Checks:** new details were looked up on the linked pages; those not found there were cut or reworded.
