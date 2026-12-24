@@ -1,5 +1,2421 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1971-01'] = {
+  "month": "1971-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-01-01-funk-brisco-st-louis",
+      "date": "1971-01-01",
+      "topic": "wrestling",
+      "text": "1 January saw **Dory Funk Jr.** defend the **NWA** world heavyweight title against **Jack Brisco** at the **Kiel Auditorium** in St Louis. All **11,587** seats were sold, and thousands of people were turned away. Funk, a Texan, was champion throughout the year, and Brisco was the man most often sent to take the belt from him. Their matches were long and technical, and many of them ended in **draws**, which kept the argument alive and the box office open. They met in **Toronto** and in other cities as well, and were still wrestling each other for a title in the early 1980s. Brisco was due to win the championship from Funk in **1973**, until Funk hurt his shoulder in an accident on his ranch. Some people in the business had their doubts about the **accident**.",
+      "wiki": "Dory Funk Jr.",
+      "youtube": "Dory Funk Jr vs Jack Brisco NWA title 1970s",
+      "source": "https://en.wikipedia.org/wiki/Dory_Funk_Jr.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jack Brisco"
+      ]
+    },
+    {
+      "id": "1971-01-02-ibrox-disaster",
+      "date": "1971-01-02",
+      "topic": "sport",
+      "text": "2 January saw **66** people killed at the end of a football match at **Ibrox Park**, Glasgow. **Rangers** and **Celtic** had drawn 1–1 in front of more than 80,000, with **Jimmy Johnstone** scoring for Celtic in the 90th minute and **Colin Stein** equalising almost at once. As the crowd left by **Stairway 13**, someone seems to have fallen, and those behind could not stop. Another **200** were injured. The dead included 31 teenagers and a boy of **nine**. Five were schoolmates from **Markinch**, in Fife. It was long believed that some supporters had turned back on hearing the late goal, but the inquiry found that everyone was going the same way. Two people had died on the same stairs in **1961**, and others had been hurt there in 1967 and 1969. **Lord Wheatley's** report led to a national guide to **safety** at sports grounds.",
+      "wiki": "1971 Ibrox disaster",
+      "youtube": "Ibrox disaster 1971 documentary",
+      "source": "https://en.wikipedia.org/wiki/1971_Ibrox_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-01-03-open-university-broadcasts",
+      "date": "1971-01-03",
+      "topic": "film",
+      "text": "3 January saw the first broadcasts of the **Open University**, on BBC2, in the month in which its first students enrolled. They could take a **degree** at home, with the help of television and radio, at whatever hour the programmes were shown. **Harold Wilson** had championed the idea, and **Jennie Lee** forced it through against the doubts of the Treasury, the Department of Education and several of her own colleagues. It helped that the first estimates of the cost were modest, and that by the time the real figures arrived it was too late to **cancel**. Part of the plan had been shaped by **James Redmond** of the BBC, who had earned most of his own qualifications at night school. More than **2.3 million** people have since studied there. Former tutors include a prime minister, **Gordon Brown**.",
+      "wiki": "Open University",
+      "youtube": "Open University 1970s BBC2 programmes",
+      "source": "https://en.wikipedia.org/wiki/Open_University",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom",
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-01-08-jackson-kidnapped",
+      "date": "1971-01-08",
+      "topic": "politics",
+      "text": "8 January saw **Geoffrey Jackson**, the British ambassador to **Uruguay**, kidnapped in the capital, **Montevideo**. His captors were the **Tupamaros**, a group of left-wing guerrillas, and they held him for **eight months**. He was released on **9 September**, and was knighted the same year. For three decades the public knew of no bargain. Then it emerged that **Edward Heath**, the Prime Minister, had arranged one through **Salvador Allende**, the President of Chile, who was in touch with the kidnappers, and that **£42,000** had been paid. Jackson had been a diplomat since **1937**, and had already served in Beirut, Baghdad, Bogotá and Bern. He retired at the end of 1972, and later advised the BBC on the social effects of **television**.",
+      "wiki": "Geoffrey Jackson",
+      "youtube": "Geoffrey Jackson ambassador kidnapped Uruguay Tupamaros",
+      "source": "https://en.wikipedia.org/wiki/Geoffrey_Jackson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-01-09-grandad-clive-dunn",
+      "date": "1971-01-09",
+      "topic": "music",
+      "text": "9 January saw **Clive Dunn** at No. 1 with ***Grandad***, where he stayed for three weeks and had his **51st** birthday. He was well known as the ancient **Corporal Jones** in ***Dad's Army***, a part he had been given at 48, when he was one of the youngest men in the platoon. At a party he had met the bass player **Herbie Flowers** and, on hearing that he wrote songs, challenged him to write one for him. Flowers did, with **Kenny Pickett**. It came out in November, and was helped along by ***Basil Brush*** and by **Tony Blackburn**, who called it his favourite record. It stayed in the chart for **27 weeks**. Dunn never had another hit, but in 1979 he was given a children's series called *Grandad*, which did not use the **song**.",
+      "wiki": "Grandad (song)",
+      "youtube": "Clive Dunn Grandad Top of the Pops 1971",
+      "source": "https://en.wikipedia.org/wiki/Grandad_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Clive Dunn",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-01-18-koloff-beats-sammartino",
+      "date": "1971-01-18",
+      "topic": "wrestling",
+      "text": "18 January saw **Bruno Sammartino** lose the **WWWF** heavyweight championship at **Madison Square Garden**, New York, after seven years, eight months and one day. It is still the longest reign in the title's history. **Ivan Koloff** jumped off the top rope, landed a **knee** on him and pinned him. The crowd was so shocked that it made no sound at all, and Sammartino thought that something had happened to his **ears**. Koloff, billed as a Russian, was there to do a particular job. The next champion was to be **Pedro Morales**, who was also a favourite of the crowd, and the company did not want its two heroes to fight each other. So a villain was needed to carry the belt from one to the other. He was allowed to keep it for **21 days**.",
+      "wiki": "Ivan Koloff",
+      "youtube": "Ivan Koloff beats Bruno Sammartino 1971 Madison Square Garden",
+      "source": "https://en.wikipedia.org/wiki/Ivan_Koloff",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bruno Sammartino",
+        "WWE Championship"
+      ]
+    },
+    {
+      "id": "1971-01-20-postal-strike",
+      "date": "1971-01-20",
+      "topic": "business",
+      "text": "20 January saw Britain's first national **postal strike**. The workers wanted between 15 and 20 per cent more, the managers offered less, and there was no post for **seven weeks**. Shops could not send in their record sales, so newspapers used a chart supplied by **Richard Branson**, from his **Virgin** shop in Oxford Street and a few others in London. **Brian Lane**, the new manager of the group **Yes**, noticed this, went to the shop, and bought as many copies of ***The Yes Album*** as he could. It became the shop's best-seller, then a national hit, and sold more than a million. The postmen went back on **8 March**. The person who did best out of the strike was a **bass player**.",
+      "wiki": "1971 United Kingdom postal workers strike",
+      "youtube": "1971 postal strike UK Tom Jackson news",
+      "source": "https://en.wikipedia.org/wiki/1971_United_Kingdom_postal_workers_strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-01-21-emley-moor-tower",
+      "date": "1971-01-21",
+      "topic": "tech",
+      "text": "21 January saw a new television tower come into service at **Emley Moor**, in Yorkshire. The previous mast, a steel tube held up by cables, had come down on **19 March 1969**, in a strong wind and under the weight of the **ice** that had formed on it. A falling cable cut through the roof of a chapel. No one was hurt, but several million people lost their picture, and the BBC had to send a **van** with a mobile mast. The replacement is made of concrete, stands without any cables, and is still the tallest free-standing structure in **Britain**. It was the sixth tallest in the world when it opened. It is now a **listed building**, which is not bad for something that was put up because the last one fell **down**.",
+      "wiki": "Emley Moor transmitting station",
+      "youtube": "Emley Moor tower history mast collapse 1969",
+      "source": "https://en.wikipedia.org/wiki/Emley_Moor_transmitting_station",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1971 in the United Kingdom",
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-01-25-amin-coup",
+      "date": "1971-01-25",
+      "topic": "politics",
+      "text": "25 January saw **Idi Amin**, the commander of the Ugandan army, overthrow President **Milton Obote**, who was away in **Singapore** at a meeting of Commonwealth leaders. Obote had taken overall control of the armed forces in October and reduced Amin's position, and Amin seems to have moved first in order to save himself. Troops sealed off **Entebbe** airport and took **Kampala**, and the radio accused Obote of corruption. Crowds cheered in the streets. Amin announced that he was a soldier and not a **politician**, and that the army would stay only until there were elections. There were none. He made himself president, ruled by decree until **1979**, and is often described as one of the most brutal dictators of modern times. The following year he expelled the country's **Asians**, and many of them came to **Britain**.",
+      "wiki": "1971 Ugandan coup d'état",
+      "youtube": "Idi Amin 1971 coup Uganda news",
+      "source": "https://en.wikipedia.org/wiki/1971_Ugandan_coup_d'état",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Idi Amin"
+      ]
+    },
+    {
+      "id": "1971-01-30-my-sweet-lord",
+      "date": "1971-01-30",
+      "topic": "music",
+      "text": "30 January saw **George Harrison** at No. 1 with ***My Sweet Lord***, the first chart-topper by a former member of the **Beatles**, and Britain's best-selling single of the year. It stayed for five weeks. He had given the song first to **Billy Preston**, who recorded it in 1970. It was written in praise of the Hindu god **Krishna**, but the backing singers pass from *hallelujah* to *Hare Krishna*, as it was meant for believers of every sort. In **1976** an American judge decided that Harrison had copied ***He's So Fine***, a hit for the **Chiffons** in 1963, and that he had done so **subconsciously**. Harrison said that he had been thinking of the hymn ***Oh Happy Day***, which was out of copyright. The song went back to No. 1 in January **2002**, two months after he **died**.",
+      "wiki": "My Sweet Lord",
+      "youtube": "George Harrison My Sweet Lord 1971",
+      "source": "https://en.wikipedia.org/wiki/My_Sweet_Lord",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19710117/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Grandad",
+          "by": "Clive Dunn"
+        },
+        {
+          "pos": 2,
+          "title": "Ride a White Swan",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 3,
+          "title": "When I'm Dead and Gone",
+          "by": "McGuinness Flint"
+        },
+        {
+          "pos": 4,
+          "title": "I'll Be There",
+          "by": "The Jackson 5"
+        },
+        {
+          "pos": 5,
+          "title": "Apeman",
+          "by": "The Kinks"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Uno",
+    "developer": "Merle Robbins",
+    "publisher": "Merle Robbins",
+    "platforms": [
+      "Card game"
+    ],
+    "genre": "Cards",
+    "headline": "Invented by a barber, and sold over the counter with the haircuts",
+    "gameplay": "***Uno*** is a relation of **crazy eights**, with its own pack of **108** cards in four colours. Seven are dealt to each player, and the first to get rid of them all wins the hand. On each turn a card must match the last one in **colour** or number. If none does, another has to be drawn. The mischief is in the special cards: **Skip**, which costs the next player a turn, **Reverse**, which changes direction, and **Draw Two**, which speaks for itself. **Merle Robbins**, a barber in **Reading, Ohio**, devised it in 1971 for his family. They liked it so much that they mortgaged the house for **$8,000** and had 5,000 sets printed.",
+    "reception": "Robbins sold it from his **barbershop**, and other shops in the town took it up. Players would not stop, which is the only review that a card game needs.",
+    "impact": "He sold the rights for **$50,000** and ten cents a set to a group led by **Robert Tezak**, an undertaker. **Mattel** bought the company in **1992**.",
+    "wiki": "Uno (card game)",
+    "youtube": "Uno card game history Merle Robbins",
+    "source": "https://en.wikipedia.org/wiki/Uno_(card_game)"
+  }
+};
+window.ALL_DATA['1971-02'] = {
+  "month": "1971-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-02-04-rolls-royce-bankrupt",
+      "date": "1971-02-04",
+      "topic": "business",
+      "text": "4 February saw **Rolls-Royce** go bankrupt. The cars were making a profit. The trouble was a jet engine, the **RB211**, which the company had promised to **Lockheed** for its new airliner, the **TriStar**, and which was costing far more to develop than anyone had allowed for. **Edward Heath's** Conservative government nationalised it, because the engine was too important to lose. The Americans then had to guarantee the loans that **Lockheed** needed, or there would have been no aircraft to put the engine in. **Stanley Hooker**, who had retired, came back and led a team of other retired engineers to finish the job. The new contract charged Lockheed another **£110,000** an engine. The RB211 proved to be excellent, and the firm was sold back to the public in **1987**. The car business went separately, to **Vickers**.",
+      "wiki": "Rolls-Royce RB211",
+      "youtube": "Rolls-Royce 1971 bankruptcy RB211 documentary",
+      "source": "https://en.wikipedia.org/wiki/Rolls-Royce_RB211",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Rolls-Royce Limited",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-02-05-apollo-14",
+      "date": "1971-02-05",
+      "topic": "science",
+      "text": "5 February saw **Alan Shepard** and **Edgar Mitchell** land on the Moon in **Apollo 14**, at **Fra Mauro**, the place that Apollo 13 had failed to reach. Shepard had been the first American in space, in **1961**, and had then been grounded by an illness of the inner **ear**. An operation cured it. At 47 he remains the oldest person to have walked there. They collected **94 pounds** of rock, but turned back just short of the crater that they were looking for. Then Shepard produced the head of a **six-iron**, fixed it to the handle of a sampling tool, and hit two golf **balls**, one-handed because of his suit. He said that the second went for \"miles and miles and miles\". **Stuart Roosa**, in orbit, had several hundred tree **seeds** with him. Many were germinated later, and planted out as *Moon trees*.",
+      "wiki": "Apollo 14",
+      "youtube": "Apollo 14 Alan Shepard golf Moon",
+      "source": "https://en.wikipedia.org/wiki/Apollo_14",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1971-02-07-swiss-women-vote",
+      "date": "1971-02-07",
+      "topic": "politics",
+      "text": "February saw the men of **Switzerland** agree, in a referendum, to let women vote in national elections. They had been asked before, in **1959**, and **67 per cent** of them had said no. The delay owed a good deal to the Swiss system, in which important changes are put to the voters: those who had the vote were the only people who could decide whether to **share** it. The women of some French-speaking cantons had been voting in local matters since the first referendum failed. They took part in a national election for the first time on **31 October**. One canton, **Appenzell Innerrhoden**, went on keeping them out of its own affairs, and gave way in **1990** only because the country's highest court told it **to**.",
+      "wiki": "Women's suffrage in Switzerland",
+      "youtube": "Swiss women get the vote 1971 history",
+      "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_Switzerland",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1971-02-08-nasdaq-opens",
+      "date": "1971-02-08",
+      "topic": "business",
+      "text": "8 February saw the opening of **Nasdaq**, in New York, the first fully **electronic** stock market in the world. It had no trading floor. At first it did not even arrange sales. It simply told dealers what **prices** other dealers were quoting, and left them to pick up the telephone. The name stands for the *National Association of Securities Dealers Automated Quotations*, and the association had set it up for the shares of companies that were not listed on the older exchanges. One of the first large firms to use it was **Intel**, which in November brought out the **4004**, its first microprocessor. The telephone was not dispensed with until **1984**.",
+      "wiki": "Nasdaq",
+      "youtube": "Nasdaq history 1971 first electronic stock market",
+      "source": "https://en.wikipedia.org/wiki/Nasdaq",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Intel 4004"
+      ]
+    },
+    {
+      "id": "1971-02-08-morales-champion",
+      "date": "1971-02-08",
+      "topic": "wrestling",
+      "text": "8 February saw **Pedro Morales** beat **Ivan Koloff** at Madison Square Garden and become champion of the **WWWF**, only a month after winning his first singles title for the company. That was the **United States Championship**, for which he had beaten **Freddie Blassie** on 7 January, and he now had to give it up. Morales had been born in **Puerto Rico**, on the island of Culebra, and moved to New York as a boy. He was popular with the city's many Puerto Rican wrestling supporters, and the promoter, **Vincent J. McMahon**, had noticed. He kept the title for almost **three years**. He later won the *Intercontinental* title as well, which made him the first man to have held all **three** of the company's singles championships. Koloff left soon **afterwards**, his errand having been **completed**.",
+      "wiki": "Pedro Morales",
+      "youtube": "Pedro Morales vs Ivan Koloff 1971 WWWF title",
+      "source": "https://en.wikipedia.org/wiki/Pedro_Morales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Ivan Koloff"
+      ]
+    },
+    {
+      "id": "1971-02-15-decimal-day",
+      "date": "1971-02-15",
+      "topic": "business",
+      "text": "15 February saw Britain and Ireland give up the **shilling**. There had been 240 pence in a pound, and twelve to a shilling, and from this morning there were **100**, each of them worth 2.4 of the old ones. The change had first been proposed in Parliament in **1824**. Some of the new coins had already been in use since 1968. **Max Bygraves** recorded a song about it, the BBC ran a series called ***Decimal Five***, and ITV kept showing ***Granny Gets the Point***, in which **Doris Hare** is taught the system by her grandson. The banks had been closed from the Wednesday to do their sums, most of them by hand. A Monday in **February** was chosen because it was the quietest time of the year. It passed off smoothly, apart from the people who had found that a new penny would work as a **sixpence** in a vending machine.",
+      "wiki": "Decimal Day",
+      "youtube": "Decimal Day 1971 BBC news Granny Gets the Point",
+      "source": "https://en.wikipedia.org/wiki/Decimal_Day",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-02-25-mr-benn",
+      "date": "1971-02-25",
+      "topic": "film",
+      "text": "25 February saw ***Mr Benn*** begin on BBC1. A man in a dark suit and a **bowler hat** leaves his house at **52 Festive Road**, goes to a fancy-dress shop, and tries something on. The shopkeeper, in a **fez**, shows him to the changing room, which has a second door, which leads to wherever the costume belongs. He has an adventure, puts something right, and goes home with a small **souvenir**. **David McKee**, who wrote and drew it, had lived in **Festing Road**, in Putney. He put himself at the window of the house next door. **Ray Brooks** told the stories. There were only **thirteen**, and the BBC showed them twice a year for 21 years. McKee had signed a contract for a single payment, with nothing for **repeats**.",
+      "wiki": "Mr Benn",
+      "youtube": "Mr Benn 1971 first episode Red Knight",
+      "source": "https://en.wikipedia.org/wiki/Mr_Benn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-02-28-deacon-joins-queen",
+      "date": "1971-02-28",
+      "topic": "music",
+      "text": "February saw **Queen** find a bass player. They had already been through three: **Mike Grose**, **Barry Mitchell** and **Doug Bogie**, who had lasted for two concerts. **John Deacon** met two of the group at a disco, and auditioned a couple of days later in a lecture room at **Imperial College**. He was the youngest of them, played well, said little, and understood **electronics**, which the others thought was at least as useful as the bass. The four of them first played together that summer. On their first album, in **1973**, he was listed as *Deacon John*, to make him sound more interesting, and he asked for it to be put right. He later wrote ***You're My Best Friend*** and ***Another One Bites the Dust***, which was one of the best-selling singles that they ever **made**. He had not needed to be more interesting after **all**.",
+      "wiki": "John Deacon",
+      "youtube": "John Deacon Queen early years 1971",
+      "source": "https://en.wikipedia.org/wiki/John_Deacon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Queen (band)",
+        "1971 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19710221/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "My Sweet Lord",
+          "by": "George Harrison"
+        },
+        {
+          "pos": 2,
+          "title": "The Pushbike Song",
+          "by": "The Mixtures"
+        },
+        {
+          "pos": 3,
+          "title": "Resurrection Shuffle",
+          "by": "Ashton, Gardner and Dyke"
+        },
+        {
+          "pos": 4,
+          "title": "It's Impossible",
+          "by": "Perry Como"
+        },
+        {
+          "pos": 5,
+          "title": "Stoned Love",
+          "by": "The Supremes"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Landslide",
+    "developer": "Parker Brothers",
+    "publisher": "Parker Brothers",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Strategy",
+    "headline": "Four people, fifty states and a great deal of bidding",
+    "gameplay": "***Landslide*** is an American **presidential election** for two to four players. They go round a circular track, collecting **vote cards**, which are worth anything from 250,000 to 5,000,000. The votes are the money. When a **state** comes up it is auctioned, and at first only the player who turned it over knows which one it is, and how many electoral votes it carries. New York is worth **41**. The rest have to bid on the strength of a face. *Politics* cards allow a player to steal a state, or to gamble one against another, and a square marked ***Secret Ballot*** sells four at once, blind. The figures were taken from the **1970** census, so the arithmetic at least was honest.",
+    "reception": "In 1989 **Alan R. Moon**, in ***Games International***, called it \"pretty basic stuff\", and suspected **Parker Brothers** of using the same rules more than once.",
+    "impact": "It appeared just in time for the real election of **1972**, in which one player took **49** of the states.",
+    "wiki": "Landslide (board game)",
+    "youtube": "Landslide 1971 Parker Brothers board game",
+    "source": "https://en.wikipedia.org/wiki/Landslide_(board_game)",
+    "also": [
+      "1972 United States presidential election"
+    ]
+  }
+};
+window.ALL_DATA['1971-03'] = {
+  "month": "1971-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-03-04-stones-goodbye-tour",
+      "date": "1971-03-04",
+      "topic": "music",
+      "text": "4 March saw the **Rolling Stones** open a tour of England and Scotland in **Newcastle**, and announce on the same day that they were leaving the country. They were going to the **South of France**, to avoid **tax**. It was their first proper British tour since **1966**, lasted three weeks, and became known as the *Good-Bye Britain* tour. They played twice on almost every night. **Nicky Hopkins** was at the piano, and songs from ***Sticky Fingers***, which was not yet out, were tried on the audiences. The BBC broadcast most of the concert in **Leeds**. In France they rented a villa called **Nellcôte**, could find no good studio nearby, and recorded in the house, late into the night. The result was ***Exile on Main St.***, which is what it was: a double album by people avoiding **tax**.",
+      "wiki": "The Rolling Stones UK Tour 1971",
+      "youtube": "Rolling Stones 1971 UK farewell tour Marquee",
+      "source": "https://en.wikipedia.org/wiki/The_Rolling_Stones_UK_Tour_1971",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Exile on Main St.",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-03-05-stairway-ulster-hall",
+      "date": "1971-03-05",
+      "topic": "music",
+      "text": "5 March saw **Led Zeppelin** play ***Stairway to Heaven*** in public for the first time, at the **Ulster Hall** in Belfast. It begins with a guitar and recorders, and speeds up until it is hard rock. **John Paul Jones**, the bass player, remembered the reaction. \"They were all **bored to tears**\", he said, \"waiting to hear something they knew.\" It was recorded for BBC radio on **1 April**, and came out in November on the group's fourth album, which had no title. They went on playing it at almost every concert until the last, in Berlin in **1980**, by which time audiences would have been upset to be spared it. **Jimmy Page** sometimes made it last more than **ten** minutes.",
+      "wiki": "Stairway to Heaven",
+      "youtube": "Led Zeppelin Stairway to Heaven 1971 live Belfast",
+      "source": "https://en.wikipedia.org/wiki/Stairway_to_Heaven",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Led Zeppelin IV",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-03-08-ali-frazier",
+      "date": "1971-03-08",
+      "topic": "sport",
+      "text": "8 March saw **Joe Frazier** beat **Muhammad Ali** at Madison Square Garden, over **fifteen** rounds, for the heavyweight championship of the world. Neither had ever lost. Ali's title had been taken away in 1967, when he refused to join the army and go to **Vietnam**, and Frazier had won it in his absence. They disliked each other. Each was paid **$2.5 million**. **Frank Sinatra** could not get a ringside seat, so he took the photographs for ***Life*** magazine, and **Burt Lancaster** was one of the commentators. In London **90,000** people watched on cinema screens in the middle of the night. In the last round a left hook put Ali on his back. He was up at the count of **four**, but the judges were unanimous. He won the two fights that **followed**.",
+      "wiki": "Fight of the Century",
+      "youtube": "Ali vs Frazier 1971 Fight of the Century highlights",
+      "source": "https://en.wikipedia.org/wiki/Fight_of_the_Century",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1971-03-08-harold-lloyd",
+      "date": "1971-03-08",
+      "topic": "deaths",
+      "text": "8 March saw the death of **Harold Lloyd**, one of the great silent **comedians**, at 77. He made nearly **200** films between 1914 and 1947, most of them as an eager young man in horn-rimmed **glasses**. The best known image from any of them comes from ***Safety Last!***, of 1923, in which he hangs from the hands of a **clock**, high above the traffic. The camera made it look more dangerous than it was, but he did many of his own lesser stunts, and did them with half a hand. In **1919** he had posed for a photograph with what he took to be a harmless prop, and it was a real bomb. It cost him the thumb and first finger of his right hand. In his films he wore a special **glove**, and hardly anyone could **tell**.",
+      "wiki": "Harold Lloyd",
+      "youtube": "Harold Lloyd Safety Last clock scene",
+      "source": "https://en.wikipedia.org/wiki/Harold_Lloyd",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1971-03-10-get-carter",
+      "date": "1971-03-10",
+      "topic": "film",
+      "text": "10 March saw ***Get Carter*** open across Britain. **Michael Caine** plays **Jack Carter**, a London gangster who goes home to **Newcastle** because he does not believe that his brother died by accident. He is right, and most of the people responsible do not live to regret it. It was the first film directed by **Mike Hodges**, who took it from a novel by **Ted Lewis**, and from book to screen took ten months. He had made documentaries, and so had **Wolfgang Suschitzky**, who filmed it, and the city is shown as it was. The critics admired the acting and were disturbed that Carter was never **sorry**. In a later survey by ***Total Film***, critics chose it as the greatest British film ever made. **MGM**, which paid for it, closed its studio at Borehamwood **soon** after approving **it**.",
+      "wiki": "Get Carter",
+      "youtube": "Get Carter 1971 trailer Michael Caine",
+      "source": "https://en.wikipedia.org/wiki/Get_Carter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-03-16-bugner-beats-cooper",
+      "date": "1971-03-16",
+      "topic": "sport",
+      "text": "16 March saw **Henry Cooper** lose the last fight of his career, at **Wembley**, to **Joe Bugner**. Cooper was 36, and was much loved, not least for having knocked down the young **Muhammad Ali** in 1963. Bugner was 21, and had come to Britain as a child, when his family fled from **Hungary**. The British, European and Commonwealth titles were all at stake. The referee, **Harry Gibbs**, was the only judge, and gave it to Bugner by a **quarter of a point**. The crowd booed. **Harry Carpenter**, for the BBC, asked how in the world you could take away the man's three titles like that. Cooper retired, and did not speak to Gibbs for many **years**. The scoring of quarter points was later **abolished**.",
+      "wiki": "Henry Cooper",
+      "youtube": "Henry Cooper vs Joe Bugner 1971 Harry Carpenter",
+      "source": "https://en.wikipedia.org/wiki/Henry_Cooper",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Joe Bugner",
+        "Muhammad Ali"
+      ]
+    },
+    {
+      "id": "1971-03-20-hot-love-glitter",
+      "date": "1971-03-20",
+      "topic": "music",
+      "text": "20 March saw **T. Rex** at No. 1 with ***Hot Love***, for six weeks. It was the group's first, and it was also the first of their records to have a full **drum kit** on it. **Bill Fifield** was hired for the day, did well, and was asked to join, and to call himself **Bill Legend**. On ***Top of the Pops*** **Marc Bolan** wore a shiny satin jacket and had **glitter** on his face, an idea of his stylist, **Chelita Secunda**. That appearance is often given as the beginning of **glam rock**. **Chris Welch**, in *Melody Maker*, called the record \"a sound to appeal to all pop purists\". The purists were soon wearing **glitter** as **well**.",
+      "wiki": "Hot Love (T. Rex song)",
+      "youtube": "T. Rex Hot Love Top of the Pops 1971",
+      "source": "https://en.wikipedia.org/wiki/Hot_Love_(T._Rex_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-03-26-east-pakistan",
+      "date": "1971-03-26",
+      "topic": "politics",
+      "text": "26 March saw the declaration of an independent **Bangladesh**, a few hours after the Pakistani army had begun to attack its own eastern half. **Pakistan** was one country in two parts, with **India** in between. The army's plan, **Operation Searchlight**, was to take the cities of the east in a day, and to destroy the Bengali independence movement within a month. Students, writers, academics and **Hindus** were killed in large numbers. Estimates of the dead range from **300,000** to three million, and about **10 million** people fled to India. The generals had not expected the Bengalis to fight for long, or that India would join in. In December it did. The Pakistani forces surrendered in **Dhaka** on 16 December, and the country has been called Bangladesh ever **since**.",
+      "wiki": "Operation Searchlight",
+      "youtube": "Bangladesh 1971 war of independence documentary",
+      "source": "https://en.wikipedia.org/wiki/Operation_Searchlight",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bangladesh Liberation War"
+      ]
+    },
+    {
+      "id": "1971-03-26-inoki-united-national",
+      "date": "1971-03-26",
+      "topic": "wrestling",
+      "text": "26 March saw **Antonio Inoki** beat **John Tolos** for the **United National** championship, and take the title home to **Japan**, where it stayed. Tolos was a Canadian of Greek descent, known as the **Golden Greek**, who wrestled in Los Angeles and was disliked there for a living. Inoki was the second star of the **Japan Pro Wrestling Alliance**. The first was **Giant Baba**, his partner in a tag team called the ***B-I Cannon***, which had won the same title four times. The two men had even been given to different television companies. Inoki had grown up partly in **Brazil**, where he worked on a coffee plantation and won championships at the shot put. By the end of the year he had been dismissed, for planning to take over the company. He started his own in **1972**.",
+      "wiki": "Antonio Inoki",
+      "youtube": "Antonio Inoki early career Japan Pro Wrestling 1971",
+      "source": "https://en.wikipedia.org/wiki/Antonio_Inoki",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "John Tolos",
+        "Giant Baba"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19710321/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hot Love",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 2,
+          "title": "Another Day",
+          "by": "Paul McCartney"
+        },
+        {
+          "pos": 3,
+          "title": "Rose Garden",
+          "by": "Lynn Anderson"
+        },
+        {
+          "pos": 4,
+          "title": "Baby Jump",
+          "by": "Mungo Jerry"
+        },
+        {
+          "pos": 5,
+          "title": "It's Impossible",
+          "by": "Perry Como"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Chainmail",
+    "developer": "Gary Gygax and Jeff Perren",
+    "publisher": "Guidon Games",
+    "platforms": [
+      "Miniatures"
+    ],
+    "genre": "Wargame",
+    "headline": "Knights, archers and, at the back of the book, dragons",
+    "gameplay": "***Chainmail*** is a rule book for battles between medieval armies of **toy soldiers**. Each figure stands for **twenty** men, and dice settle who is killed: heavy cavalry charging light infantry throws four for each rider, and usually needs no more. **Jeff Perren**, who owned a hobby shop, wrote the first four pages, and **Gary Gygax**, of Lake Geneva, Wisconsin, turned them into a book. There are rules for single combat, and for **jousting**. Then come fourteen pages described as a **fantasy supplement**, with heroes, wizards, elves, orcs and dragons, for players who had read **Tolkien**. A wizard may throw a ***Fireball***. Other figures get a *saving throw*, and may survive it.",
+    "reception": "It was the biggest seller that **Guidon Games** had, at a **hundred** copies a month. The knight on the cover had been copied from a picture by **Jack Coggins**.",
+    "impact": "The supplement grew into ***Dungeons & Dragons***, in **1974**. Guidon was offered that, and turned it **down**.",
+    "wiki": "Chainmail (game)",
+    "youtube": "Chainmail 1971 Gary Gygax wargame history",
+    "source": "https://en.wikipedia.org/wiki/Chainmail_(game)",
+    "also": [
+      "Guidon Games",
+      "Dungeons & Dragons"
+    ]
+  }
+};
+window.ALL_DATA['1971-04'] = {
+  "month": "1971-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-04-03-eurovision-dublin",
+      "date": "1971-04-03",
+      "topic": "music",
+      "text": "3 April saw the **Eurovision Song Contest** held in Ireland for the first time, at the **Gaiety Theatre** in Dublin, after **Dana's** win the year before. The winner was **Séverine**, for **Monaco**, with ***Un banc, un arbre, une rue***. It is the only time that Monaco has won. **Clodagh Rodgers**, who came from Warrenpoint, in Northern Ireland, sang for Britain, and came fourth with ***Jack in the Box***. There was a new system of voting, which made sure that no country could end the evening with **nothing**. Each sent two jurors, one of them under 26, who had to give every song at least **one point**. BBC1 had a new commentator, **Terry Wogan**. He was to do the job, with a few gaps, until **2008**, by which time he had seen a good many **results**.",
+      "wiki": "Eurovision Song Contest 1971",
+      "youtube": "Eurovision 1971 Severine Un banc un arbre une rue",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1971",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Clodagh Rodgers",
+        "Terry Wogan",
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-04-06-stravinsky",
+      "date": "1971-04-06",
+      "topic": "deaths",
+      "text": "6 April saw the death of **Igor Stravinsky** in New York, at **88**. He was born near St Petersburg, studied law, and took lessons from **Rimsky-Korsakov**. Then **Sergei Diaghilev** hired him for the **Ballets Russes** in Paris, and he wrote ***The Firebird***, ***Petrushka*** and, in **1913**, ***The Rite of Spring***. The first night of the last of these came close to a **riot**, and composers have thought differently about rhythm ever since. He spent his life changing his mind. He wrote in the Russian manner, then in that of the eighteenth century, and in his seventies took up the strict modern methods of **Schoenberg's** school. He became a French citizen, and then an American one. He was buried in **Venice**, on the cemetery island of **San Michele**, a few metres from **Diaghilev**.",
+      "wiki": "Igor Stravinsky",
+      "youtube": "Igor Stravinsky documentary Rite of Spring",
+      "source": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1971-04-10-two-ronnies",
+      "date": "1971-04-10",
+      "topic": "film",
+      "text": "10 April saw the first ***The Two Ronnies***, on BBC1. **Ronnie Barker** and **Ronnie Corbett** had met in 1963 at a club in London, where Corbett was serving the drinks between jobs, and had worked together on ***The Frost Report***. Their chance came at an awards ceremony at the **London Palladium**, when the equipment failed and they had to fill **eleven minutes** with nothing prepared. **Bill Cotton**, of the BBC, was in the audience, and turned to the Controller of BBC1 to ask how he would like those two on his network. He did not know that **ITV** had just let them go. The show ran until **1987**. Barker sent in some of the sketches himself, under the name of **Gerald Wiley**. The writers also included **Spike Milligan** and several members of ***Monty Python***.",
+      "wiki": "The Two Ronnies",
+      "youtube": "The Two Ronnies 1971 first series",
+      "source": "https://en.wikipedia.org/wiki/The_Two_Ronnies",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-04-19-salyut-1",
+      "date": "1971-04-19",
+      "topic": "science",
+      "text": "19 April saw the Soviet Union launch **Salyut 1**, the first **space station**. Three men set off for it on the 22nd in **Soyuz 10**: **Vladimir Shatalov**, **Aleksei Yeliseyev** and **Nikolai Rukavishnikov**. They reached it, but the two craft would not lock together, and then they would not come **apart**. The obvious cure was to leave the front part of the Soyuz behind, but then no one else could ever have used the door. In the end the controllers on the ground thought of a **circuit breaker** that the crew could throw, and it let go. On the way down the cabin began to fill with poisonous fumes. All three got home, after **two days**, without having set foot in the place. A second crew got in that June, and its story was a good deal **worse**.",
+      "wiki": "Salyut 1",
+      "youtube": "Salyut 1 first space station Soyuz 10",
+      "source": "https://en.wikipedia.org/wiki/Salyut_1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Soyuz 10",
+        "Soyuz 11"
+      ]
+    },
+    {
+      "id": "1971-04-23-blassie-americas-title",
+      "date": "1971-04-23",
+      "topic": "wrestling",
+      "text": "23 April saw **Freddie Blassie** win the **Americas** heavyweight title in Los Angeles for the sixth time, from **Kinji Shibuya**. Two weeks later, on 7 May, he lost it to **John Tolos**, the *Golden Greek*, and the city's biggest quarrel of the year was under way. Blassie had been the most hated man in California. In **1962** he bit a Japanese champion's forehead on live television, and some of the viewers in Japan were reported to have had heart attacks. Over the years supporters **stabbed** him 21 times, threw acid at his back, and cost him the sight of one eye with a hard-boiled **egg**. By now, though, so many people were cheering him that he had been made into a hero. He had once needed the **police** to get him to the **ring**.",
+      "wiki": "NWA Americas Heavyweight Championship",
+      "youtube": "Freddie Blassie John Tolos 1971 Los Angeles wrestling",
+      "source": "https://en.wikipedia.org/wiki/NWA_Americas_Heavyweight_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Freddie Blassie",
+        "John Tolos"
+      ]
+    },
+    {
+      "id": "1971-04-23-sticky-fingers",
+      "date": "1971-04-23",
+      "topic": "music",
+      "text": "April saw the first record on the Rolling Stones' own label, ***Brown Sugar***, followed by the album ***Sticky Fingers***. **Andy Warhol** had the idea for the cover, a close view of a man in tight jeans, with a real **zip** that could be pulled down. It was expensive to make, and it damaged the records. The album also brought in the group's sign, a red mouth with its **tongue** out. **Mick Jagger** had suggested to **John Pasche**, who drew it, that he should look at the Hindu goddess **Kali**. Jagger wrote most of *Brown Sugar* himself, while filming ***Ned Kelly*** in 1969. It was No. 1 in America and **No. 2** at home, where it was kept from the top by an American group that did not **exist**.",
+      "wiki": "Sticky Fingers",
+      "youtube": "Rolling Stones Sticky Fingers cover Andy Warhol 1971",
+      "source": "https://en.wikipedia.org/wiki/Sticky_Fingers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Brown Sugar (Rolling Stones song)",
+        "Knock Three Times",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-04-27-morris-marina",
+      "date": "1971-04-27",
+      "topic": "business",
+      "text": "27 April saw British Leyland launch the **Morris Marina**, to replace the **Morris Minor**, which had sold 1.6 million in 23 years. When **Leyland** took over the firms that made Austins and Morrises, in 1968, its managers were startled to find that there were almost no new cars on the way. So the Marina was put together quickly, out of parts that were already on the shelf, to last for **five years** until something better was ready. **Roy Haynes**, who had designed the **Ford Cortina** Mark II, was asked for a rival to it. The Marina was built for **nine**, and then given a new front and a new name, the **Ital**, for four more. It sold well: **1.2 million**. It is now often listed among the worst cars ever made, and ***Top Gear*** used to drop a **piano** on it.",
+      "wiki": "Morris Marina",
+      "youtube": "Morris Marina 1971 launch advert",
+      "source": "https://en.wikipedia.org/wiki/Morris_Marina",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19710418/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hot Love",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 2,
+          "title": "Double Barrel",
+          "by": "Dave and Ansel Collins"
+        },
+        {
+          "pos": 3,
+          "title": "Bridget the Midget (The Queen of the Blues)",
+          "by": "Ray Stevens"
+        },
+        {
+          "pos": 4,
+          "title": "(Where Do I Begin) Love Story",
+          "by": "Andy Williams"
+        },
+        {
+          "pos": 5,
+          "title": "Rose Garden",
+          "by": "Lynn Anderson"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Baseball",
+    "developer": "Don Daglow",
+    "publisher": "Pomona College",
+    "platforms": [
+      "PDP-10"
+    ],
+    "genre": "Sports",
+    "headline": "The commentary came out of the printer",
+    "gameplay": "***Baseball*** has no ball, bat or field. It has a **teleprinter**. One player is the pitcher and types whether to throw or to walk the batter. The other decides whether to hit, and can tell men on the bases to try to **steal** the next one. The computer works out the result and types it as a sentence, in the manner of a man describing the match on the **radio**. **Don Daglow** wrote it at **Pomona College**, in California, on a computer that filled a good part of a room. He was studying **English**, which may explain the commentary. Earlier baseball programs had mostly played themselves, while the human being watched. In this one the players ran the match as it unfolded, which was **new**.",
+    "reception": "Copies went to other universities with the same computer, and Daglow went on improving it until **1974**. It is recorded at the **Baseball Hall of Fame**, in Cooperstown.",
+    "impact": "He later made *World Series Baseball* for the **Intellivision**, in **1983**, and *Earl Weaver Baseball*, in **1987**, by which time there were pictures.",
+    "wiki": "Early mainframe games",
+    "youtube": "Don Daglow Baseball 1971 mainframe game",
+    "source": "https://en.wikipedia.org/wiki/Early_mainframe_games"
+  }
+};
+window.ALL_DATA['1971-05'] = {
+  "month": "1971-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-05-01-double-barrel",
+      "date": "1971-05-01",
+      "topic": "music",
+      "text": "1 May saw **Dave and Ansel Collins** at No. 1 with ***Double Barrel***, for two weeks. It was only the second **reggae** record to get there, two years after **Desmond Dekker's** ***Israelites***. **Ansel Collins** plays the keyboard, and **Dave Barker** shouts over it. The producer's brother had told him to think big, and to imagine that he was **James Bond**. So he announces himself as \"the magnificent double-U, oh, oh, oh\", which is a man trying to say **007**. The title is not mentioned. It was done in a single take in Jamaica. The drummer was **Sly Dunbar**, aged 18, on his first record, and he later played on a great many more. It sold **300,000** in Britain, although the radio had played it only 33 **times**.",
+      "wiki": "Double Barrel (song)",
+      "youtube": "Dave and Ansel Collins Double Barrel 1971",
+      "source": "https://en.wikipedia.org/wiki/Double_Barrel_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-05-08-arsenal-double",
+      "date": "1971-05-08",
+      "topic": "sport",
+      "text": "8 May saw **Arsenal** beat **Liverpool** 2–1 in the **FA Cup** final, and complete the Double. They had won the League on the Monday, away to **Tottenham**, who were the last team to have done both, in **1961**. It was a hot day, and there were no goals in 90 minutes. **Steve Heighway** scored for Liverpool in extra time. Then came an untidy one for Arsenal, which was given to the substitute **Eddie Kelly**, though the film suggests that **George Graham** got the last touch. The winner was by **Charlie George**, from a long way out. He later played for **Derby County**. Arsenal wore yellow, because both teams played in **red**. **Bertie Mee**, the manager, had been trained as a **physiotherapist** in the army, and was as surprised as anyone when the club gave him the job in **1966**.",
+      "wiki": "1971 FA Cup final",
+      "youtube": "1971 FA Cup Final Arsenal Liverpool Charlie George",
+      "source": "https://en.wikipedia.org/wiki/1971_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-05-11-daily-sketch-closes",
+      "date": "1971-05-11",
+      "topic": "business",
+      "text": "11 May saw the last ***Daily Sketch***, after 62 years. It had been founded in **Manchester** in 1909 and was the oldest **tabloid** in the country. In its best days it sold 1.3 million. It changed owners several times, spent a few years under another name, the ***Daily Graphic***, and was never able to compete with the ***Daily Mirror***. Its owners also had the ***Daily Mail***, so they closed the one and put it into the other. The *Mail* had always been a broadsheet. On **3 May**, on its 75th birthday, it had been cut down to the smaller size. **David English**, who had been editing the *Sketch*, was given the *Mail*, and stayed for **two decades**. So the paper that closed had supplied the shape, and the **editor**, of the one that **survived**.",
+      "wiki": "Daily Sketch",
+      "youtube": "Daily Sketch Daily Mail 1971 tabloid history",
+      "source": "https://en.wikipedia.org/wiki/Daily_Sketch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Daily Mail",
+        "David English (editor)",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-05-12-jagger-wedding",
+      "date": "1971-05-12",
+      "topic": "music",
+      "text": "12 May saw **Mick Jagger** marry **Bianca Pérez-Mora Macias** in **Saint-Tropez**, in the South of France, in a Roman Catholic church. She was from **Nicaragua**, had studied politics in Paris, and had met him at a party after a concert the previous September. Before that she had gone out with **Michael Caine**, who called her one of the most intelligent girls in town, which was not what she said of **him**. **Paul McCartney** and **Ringo Starr** were among the guests. Their daughter **Jade** was born in **October**. They separated in 1977, and Bianca asked for a **divorce** the next year. She has since spent decades as a campaigner for human rights, but is still best known in some quarters for having sat on a **horse** in a New York **nightclub**.",
+      "wiki": "Bianca Jagger",
+      "youtube": "Mick Jagger Bianca wedding Saint-Tropez 1971",
+      "source": "https://en.wikipedia.org/wiki/Bianca_Jagger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Mick Jagger",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-05-15-knock-three-times",
+      "date": "1971-05-15",
+      "topic": "music",
+      "text": "15 May saw **Dawn** at No. 1 for the first of five weeks with ***Knock Three Times***. There was no such group. **Tony Orlando** had given up singing, and had a good job with a music publisher in New York. **Hank Medress** and **Dave Appell** had a song and did not like the singer they had. He agreed to replace him, as long as his name was kept off it, since it was for a **rival** firm. That was *Candida*, and it was a hit. This was the second. The women singing with him were hired for the day. The name came from the **daughter** of a man at the record company. When it had got to No. 1 in America he confessed to his employers, then resigned, and two singers, **Telma Hopkins** and **Joyce Vincent**, were found, so that Dawn could **appear**.",
+      "wiki": "Knock Three Times",
+      "youtube": "Dawn Knock Three Times 1971",
+      "source": "https://en.wikipedia.org/wiki/Knock_Three_Times",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Tony Orlando and Dawn",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-05-15-bastien-cortez-title",
+      "date": "1971-05-15",
+      "topic": "wrestling",
+      "text": "15 May saw **Red Bastien** and **Hercules Cortez** win the **AWA** tag team championship, in **Milwaukee**. They made an odd pair. Bastien weighed about 185 pounds, which was small for the trade, and made up for it by jumping: he was known for his **dropkick** and flying head scissors. He had learned wrestling at **carnivals**, taking on local men who thought that they could fight. Cortez was a Spaniard called **Alfonso Chicharro**, the youngest of thirteen children, who had studied to be an **engineer**. His speciality was strength. He had brought a huge **boulder** with him from Spain, and used to have it put in the ring and invite people to lift it. He had also acted in Italian films. They held the title for just over two months, until Cortez was **killed**.",
+      "wiki": "Red Bastien",
+      "youtube": "Red Bastien Hercules Cortez AWA tag team 1971",
+      "source": "https://en.wikipedia.org/wiki/Red_Bastien",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Hercules Cortez",
+        "AWA World Tag Team Championship"
+      ]
+    },
+    {
+      "id": "1971-05-16-owen-wingrave",
+      "date": "1971-05-16",
+      "topic": "film",
+      "text": "16 May saw BBC2 show ***Owen Wingrave***, an opera by **Benjamin Britten** written for television. It comes from a ghost story by **Henry James**. The Wingraves are all soldiers. Owen, who is meant to be the next, decides that war is wrong, and to prove that he is no **coward** spends a night in a haunted room. Britten was a pacifist himself, and said that the opera was partly about **Vietnam**. The BBC had asked him for it in **1966**. It was recorded at **Snape Maltings**, in Suffolk. Britten did not own a television, and is said to have hated it. For his sixtieth birthday, in 1973, his record company gave him a **set**. He had taken care to write it so that it could also be done on a **stage**.",
+      "wiki": "Owen Wingrave",
+      "youtube": "Benjamin Britten Owen Wingrave 1971 BBC",
+      "source": "https://en.wikipedia.org/wiki/Owen_Wingrave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Benjamin Britten",
+        "1971 in British television",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-05-21-chelsea-cup-winners-cup",
+      "date": "1971-05-21",
+      "topic": "sport",
+      "text": "21 May saw **Chelsea** win their first European trophy, the **Cup Winners' Cup**, by beating **Real Madrid** 2–1 in **Piraeus**, near Athens. It had taken them two attempts. In the first match, on the Wednesday, **Peter Osgood** had put them ahead, and **Ignacio Zoco** equalised in the last minute. Extra time settled nothing, so they had to play again, on the Friday. Most of the supporters had booked to go home, and went. Some stayed, and slept wherever they could find. **John Dempsey** and Osgood scored in the first half of the replay, **Sebastián Fleitas** got one back, and Chelsea held on. Real had won the **European Cup** six times. This was the first thing that Chelsea had ever won **abroad**.",
+      "wiki": "1971 European Cup Winners' Cup final",
+      "youtube": "Chelsea Real Madrid 1971 Cup Winners Cup Final replay",
+      "source": "https://en.wikipedia.org/wiki/1971_European_Cup_Winners'_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-05-23-stewart-monaco",
+      "date": "1971-05-23",
+      "topic": "sport",
+      "text": "23 May saw **Jackie Stewart** win the **Monaco Grand Prix**, leading from start to finish while being poisoned. Fumes were leaking into the cockpit of his **Tyrrell**, and he was painfully ill. He had taken pole position by more than a second. **Graham Hill**, who had won at Monaco five times, hit a wall on the second lap. The Swede **Ronnie Peterson** fought his way past **Pedro Rodríguez**, and that was the race most people were watching. **Roman Polanski**, a friend, followed Stewart about all weekend for a documentary, ***Weekend of a Champion***. It was hardly seen for forty years, until a laboratory asked him whether it could throw the film away. Stewart won his second world championship, by **29 points**, and went on arguing for better medical care and safer tracks. Not everyone in the sport was **grateful**.",
+      "wiki": "1971 Monaco Grand Prix",
+      "youtube": "Jackie Stewart Monaco 1971 Weekend of a Champion",
+      "source": "https://en.wikipedia.org/wiki/1971_Monaco_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 Formula One season",
+        "Jackie Stewart",
+        "Weekend of a Champion",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-05-30-mariner-9",
+      "date": "1971-05-30",
+      "topic": "science",
+      "text": "30 May saw NASA launch **Mariner 9** towards **Mars**. It was in a race. The Soviet Union had sent off **Mars 2** and **Mars 3** earlier in the month, and all three were trying to be the first to go into orbit round another **planet**. The American one arrived on **14 November**, with a couple of weeks to spare. It then had to wait, as the whole of Mars was covered by a storm of **dust**. When that settled it sent back **7,329** pictures, covering most of the surface. The Soviet craft had landers with them. The first crashed. The second came down safely on **2 December**, the first ever to do so, and sent back part of a grey picture with nothing in it. After **110 seconds** it stopped, and that was that.",
+      "wiki": "Mariner 9",
+      "youtube": "Mariner 9 Mars 1971 documentary",
+      "source": "https://en.wikipedia.org/wiki/Mariner_9",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Mars 3",
+        "Mars 2"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19710516/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Knock Three Times",
+          "by": "Dawn"
+        },
+        {
+          "pos": 2,
+          "title": "Brown Sugar / Bitch / Let It Rock",
+          "by": "The Rolling Stones"
+        },
+        {
+          "pos": 3,
+          "title": "Indiana Wants Me",
+          "by": "R. Dean Taylor"
+        },
+        {
+          "pos": 4,
+          "title": "It Don't Come Easy",
+          "by": "Ringo Starr"
+        },
+        {
+          "pos": 5,
+          "title": "Double Barrel",
+          "by": "Dave and Ansel Collins"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Speed Circuit",
+    "developer": "3M",
+    "publisher": "3M",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Racing",
+    "headline": "Motor racing for people who enjoy sums",
+    "gameplay": "***Speed Circuit*** begins with a small budget. Each driver has **five points** to spend on the car: on its speed off the line, its acceleration, its brakes, its top speed and how much **wear** it can take. Then everyone writes down in secret how fast they mean to go, and all is **revealed** together. Each **20 miles an hour** is worth one square. A car must travel at the speed that was written, so if the square is taken there is a **collision**. Corners have limits. A driver can break them, or brake too hard, but it uses up the tyres, and there are no more where those came from. Dice hardly come into it. There are three real courses, **Monaco**, **Monza** and **Watkins Glen**, and up to six drivers.",
+    "reception": "***Games*** magazine put it in its best hundred of **1986**, saying that luck \"plays almost no role\". **Pete Birks**, in *Games International*, thought that it tried hardest to be realistic.",
+    "impact": "**Avalon Hill** took it over in **1977**. Leagues sprang up that race by post, and later by **email**.",
+    "wiki": "Speed Circuit",
+    "youtube": "Speed Circuit board game 3M Avalon Hill",
+    "source": "https://en.wikipedia.org/wiki/Speed_Circuit"
+  }
+};
+window.ALL_DATA['1971-06'] = {
+  "month": "1971-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-06-03-wwwf-tag-title",
+      "date": "1971-06-03",
+      "topic": "wrestling",
+      "text": "3 June saw **Crazy Luke Graham** and **Tarzan Tyler** win the first **WWWF** world tag team championship, by beating **Dick the Bruiser** and **The Sheik** in **New Orleans**. That is what the company announced. No one has ever found any other **record** of the match, and it is generally believed that it did not happen. The company was based in New York, and **New Orleans** was conveniently far away. The two champions were real enough. They kept the belts for **six months**, and quarrelled with **Chief Jay Strongbow** and **Gorilla Monsoon**. The title was kept until **2010**, so nearly forty years of champions go back, one after another, to an evening on which there may have been **nothing** to watch.",
+      "wiki": "World Tag Team Championship (WWE, 1971–2010)",
+      "youtube": "Tarzan Tyler Crazy Luke Graham WWWF tag team champions",
+      "source": "https://en.wikipedia.org/wiki/World_Tag_Team_Championship_(WWE,_1971–2010)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Tarzan Tyler",
+        "Luke Graham (wrestler)"
+      ]
+    },
+    {
+      "id": "1971-06-07-blue-peter-capsule",
+      "date": "1971-06-07",
+      "topic": "film",
+      "text": "7 June saw ***Blue Peter*** bury a box in the grounds of **BBC Television Centre**, with instructions to open it on the first programme of the year **2000**. The programme had been going since **1958**, when it was meant for children of between five and eight. The year 2000 was a long way off, and most of the audience worked out how old they would be, and could not believe it. It was dug up as promised. **Valerie Singleton**, **Peter Purves** and **John Noakes** came back to help, and the programme looked at what life had been like in the **1970s**. Noakes was the presenter who had had his foot trodden on by a baby **elephant** in 1969, on television, and it had not been his idea of the future **either**.",
+      "wiki": "Blue Peter",
+      "youtube": "Blue Peter time capsule 1971 2000 dug up",
+      "source": "https://en.wikipedia.org/wiki/Blue_Peter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1971 in British television",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-06-14-hard-rock-cafe",
+      "date": "1971-06-14",
+      "topic": "business",
+      "text": "14 June saw the first **Hard Rock Cafe** open, near **Hyde Park Corner**, in London. **Isaac Tigrett** and **Peter Morton**, two Americans, owned it. There was a mixture of things on the walls, but no **guitars**. **Eric Clapton** ate there often, and in **1979** he asked if they would hang one of his over his usual seat, so that no one else would take it. **Pete Townshend**, of **The Who**, sent one round as well, with a note: \"Mine's as good as his! Love, Pete.\" The firm now owns more than **80,000** such things, the largest private collection in the world. The second branch opened in **Toronto** in 1978. In 2007 the whole business was bought by the **Seminole** tribe, of **Florida**.",
+      "wiki": "Hard Rock Cafe",
+      "youtube": "Hard Rock Cafe London 1971 first opening history",
+      "source": "https://en.wikipedia.org/wiki/Hard_Rock_Cafe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-06-14-milk-snatcher",
+      "date": "1971-06-14",
+      "topic": "politics",
+      "text": "14 June saw the House of Commons support **Margaret Thatcher**, the Education Secretary, in ending free **milk** at school for children over seven. The majority was **33**. The money saved would go on new school buildings. Labour had already taken it away from the secondary schools, and she pointed this out, but it was she who became *Margaret Thatcher, Milk Snatcher*. Several Labour **councils** said that they would put up the rates and go on supplying it. Cabinet papers later showed that she had been against the idea, and that the **Treasury** had insisted. She thought of giving up politics. \"I had incurred the maximum of political odium\", she wrote, \"for the minimum of political **benefit**.\" It was a lesson, she said, and a **valuable** one.",
+      "wiki": "Margaret Thatcher",
+      "youtube": "Margaret Thatcher Milk Snatcher 1971 news",
+      "source": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-06-15-ucs-liquidation",
+      "date": "1971-06-15",
+      "topic": "business",
+      "text": "15 June saw **Upper Clyde Shipbuilders** go into liquidation. Five yards near **Glasgow** had been joined together in 1968, on the advice of a government report. They had plenty of orders and expected to make a profit in **1972**, but they had run out of money, and asked for a loan of **£6 million** to get them there. The Trade and Industry Secretary, **John Davies**, had announced that there would be no more help for *lame ducks*, just after the government had rescued **Rolls-Royce**. That had frightened the firms that were owed money, and made matters worse. The government said no. The shop stewards, led by **Jimmy Reid** and **Jimmy Airlie**, thought of something else. Instead of refusing to work, they refused to **stop**.",
+      "wiki": "Upper Clyde Shipbuilders",
+      "youtube": "Upper Clyde Shipbuilders 1971 Jimmy Reid work-in documentary",
+      "source": "https://en.wikipedia.org/wiki/Upper_Clyde_Shipbuilders",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jimmy Reid",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-06-19-parkinson-begins",
+      "date": "1971-06-19",
+      "topic": "film",
+      "text": "19 June saw the first ***Parkinson***, late on a Saturday on BBC1. **Michael Parkinson** was a journalist and a miner's son from **Barnsley**, whose opening partner at the local cricket club had been **Dickie Bird**. **Bill Cotton** offered him twelve programmes, to fill the *summer lull*. Cotton wanted something like the American ***Ed Sullivan Show***, with acts. Parkinson and his producer, **Richard Drewett**, wanted people who had become famous for quite different things, all talking to one another by the end. They even took away the **desk**. It ran until **1982**, and came back from 1998 to 2007, for the last three years on ITV. **Orson Welles**, **Muhammad Ali** and **Fred Astaire** were each given a whole programme. It was a long **lull**.",
+      "wiki": "Parkinson (TV series)",
+      "youtube": "Parkinson 1971 first series BBC",
+      "source": "https://en.wikipedia.org/wiki/Parkinson_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British television",
+        "Michael Parkinson"
+      ]
+    },
+    {
+      "id": "1971-06-19-chirpy-chirpy-cheep-cheep",
+      "date": "1971-06-19",
+      "topic": "music",
+      "text": "19 June saw **Middle of the Road** at No. 1 with ***Chirpy Chirpy Cheep Cheep***, for five weeks. The words are about a child who has been **abandoned**, though the tune gives no hint of it. **Lally Stott**, from Lancashire, wrote it in Italy, where he was living, and had a hit with it there. His record company did not think that it would do elsewhere, and offered it to others. **Middle of the Road** were a Scottish group who happened to be working in Italy. **Mac and Katie Kissoon** recorded it too. **Tony Blackburn** played the Scottish one on Radio 1. It has sold more than **ten million**, which fewer than fifty records have done. The critics called it bubblegum, and so did **Ken Andrew**, the group's drummer, who said that they had been \"disgusted\" at the thought of recording it. By the end of the day they had come **round**.",
+      "wiki": "Chirpy Chirpy Cheep Cheep",
+      "youtube": "Middle of the Road Chirpy Chirpy Cheep Cheep 1971",
+      "source": "https://en.wikipedia.org/wiki/Chirpy_Chirpy_Cheep_Cheep",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Lally Stott",
+        "Middle of the Road (band)",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-06-20-glastonbury-fair",
+      "date": "1971-06-20",
+      "topic": "music",
+      "text": "20 June saw the start of the **Glastonbury Fair**, on **Michael Eavis's** farm at **Pilton**, in Somerset. He had held a small festival the year before, for **1,500** people at a pound each. This one was the idea of **Andrew Kerr** and **Arabella Churchill**, a granddaughter of Sir Winston, to mark the summer **solstice**. It was free, as its supporters had paid for it. **Bill Harkin** built the first **Pyramid Stage**, out of scaffolding and metal sheets, one tenth of the size of the Great Pyramid of Giza. It stood over what was described as a **blind spring**, found by dowsing. **David Bowie**, **Traffic**, **Hawkwind** and **Fairport Convention** played, among others. **Nicolas Roeg** filmed it. Then it stopped for most of the **decade**, and it was not a yearly event until the 1980s. It has not been **free** for some **time** either.",
+      "wiki": "Glastonbury Festival",
+      "youtube": "Glastonbury Fayre 1971 David Bowie pyramid stage",
+      "source": "https://en.wikipedia.org/wiki/Glastonbury_Festival",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-06-30-soyuz-11",
+      "date": "1971-06-30",
+      "topic": "science",
+      "text": "30 June saw three Soviet cosmonauts found **dead** in their capsule, after a perfect landing in **Kazakhstan**. **Georgy Dobrovolsky**, **Vladislav Volkov** and **Viktor Patsayev** were the first people to have lived in a space station, **Salyut 1**. They had been there for more than three weeks, a record, and had been seen on television. They were not supposed to have gone at all: the first crew had been replaced because one of them was thought to have **tuberculosis**. As they left, the bolts that held two parts of the craft together all fired at once, instead of in turn. A valve was jolted open, and the air had gone in less than a minute. They had no **space suits**. Later crews did, and to make room for them there were only **two** in each. They are the only people who have died in **space** itself.",
+      "wiki": "Soyuz 11",
+      "youtube": "Soyuz 11 disaster 1971 documentary",
+      "source": "https://en.wikipedia.org/wiki/Soyuz_11",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Salyut 1"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19710620/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Chirpy Chirpy Cheep Cheep",
+          "by": "Middle of the Road"
+        },
+        {
+          "pos": 2,
+          "title": "I Did What I Did for Maria",
+          "by": "Tony Christie"
+        },
+        {
+          "pos": 3,
+          "title": "Banner Man",
+          "by": "Blue Mink"
+        },
+        {
+          "pos": 4,
+          "title": "I'm Gonna Run Away from You",
+          "by": "Tami Lynn"
+        },
+        {
+          "pos": 5,
+          "title": "Lady Rose",
+          "by": "Mungo Jerry"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Tractics",
+    "developer": "Mike Reese and Leon Tucker",
+    "publisher": "Guidon Games",
+    "platforms": [
+      "Miniatures"
+    ],
+    "genre": "Wargame",
+    "headline": "Tank warfare, and a dice with twenty sides",
+    "gameplay": "***Tractics*** is a set of rules for fighting **Second World War** battles with model tanks. **Mike Reese** and **Leon Tucker** wrote it, with help on the infantry from **Gary Gygax**. They wanted it to be accurate, so there are tables of the armour, speed and rate of fire of every tank in use from **1940 to 1970**. It takes three booklets. It also takes a **judge**, because the players do not know where the enemy is until they can see him. To hit something means rolling **15** or more on a dice with twenty sides, with adjustments if the target has had the sense to hide. No published game had used such a **dice** before. Most people had never seen one.",
+    "reception": "Even keen players thought that there was a lot of detail. The authors advised them to try their earlier and shorter set, which was called ***Fast Rules***.",
+    "impact": "**TSR** printed it again in **1975**. By then it had found a better known use for the **twenty-sided** dice, in ***Dungeons & Dragons***.",
+    "wiki": "Tractics",
+    "youtube": "Tractics 1971 wargame rules twenty-sided dice history",
+    "source": "https://en.wikipedia.org/wiki/Tractics",
+    "also": [
+      "Guidon Games",
+      "Dungeons & Dragons"
+    ]
+  }
+};
+window.ALL_DATA['1971-07'] = {
+  "month": "1971-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-07-03-jim-morrison",
+      "date": "1971-07-03",
+      "topic": "deaths",
+      "text": "3 July saw **Jim Morrison**, the singer of the **Doors**, found dead in the bath of his flat in **Paris**. He was **27**. He had been living there with his companion, **Pamela Courson**, after the band finished ***L.A. Woman***. The certificate gave the cause as **heart failure**. French law did not require a post-mortem examination, so there was none, and the gap has been filled ever since by other people's **theories**, several of them involving heroin and a nightclub. He died two years to the day after **Brian Jones** of the Rolling Stones, and nine months or so after **Jimi Hendrix** and **Janis Joplin**. All four were 27. He was buried at **Père Lachaise** cemetery, where the grave still had no headstone in **1978**. It has never been short of **visitors**.",
+      "wiki": "Jim Morrison",
+      "youtube": "Jim Morrison The Doors Riders on the Storm",
+      "source": "https://en.wikipedia.org/wiki/Jim_Morrison",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "L.A. Woman"
+      ]
+    },
+    {
+      "id": "1971-07-03-goolagong-wimbledon",
+      "date": "1971-07-03",
+      "topic": "sport",
+      "text": "July saw **Evonne Goolagong**, aged **19**, win **Wimbledon**. In the final she beat the holder, **Margaret Court**, by **6–4, 6–1**. It is the only time that two Australians have met in the women's final. Goolagong, who is of **Wiradjuri** descent, had won the **French Open** a few weeks before. Court had helped with that year already, by sharing the Australian **doubles** title with her. In the men's final **John Newcombe**, another Australian, needed five sets to beat **Stan Smith** of the United States. This was also the first Wimbledon to use the **tie-break**. Goolagong won again in **1980**, by then a mother, the first to take the title in **66 years**.",
+      "wiki": "1971 Wimbledon Championships – Women's singles",
+      "youtube": "Evonne Goolagong Wimbledon 1971 final Margaret Court",
+      "source": "https://en.wikipedia.org/wiki/1971_Wimbledon_Championships_–_Women's_singles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Evonne Goolagong Cawley",
+        "1971 Wimbledon Championships"
+      ]
+    },
+    {
+      "id": "1971-07-06-louis-armstrong",
+      "date": "1971-07-06",
+      "topic": "deaths",
+      "text": "6 July saw the death of **Louis Armstrong**, at **69**. Few people have altered music more. He grew up poor in **New Orleans**, took his cornet to **Chicago** in 1922 to play for **King Oliver**, and within a few years had shown that jazz could be about the **soloist** and not just the band. He sang in the same way, with a voice like a gravel path, and made nonsense syllables into an art. His career ran for **five decades**. In 1964 his ***Hello, Dolly!*** knocked the **Beatles** off the top of the American chart, when he was **62**, and four years later ***What a Wonderful World*** was No. 1 in Britain. His friends called him **Satchmo** or **Pops**. He was born on 4 August 1901, though he always claimed the more patriotic **4 July 1900**.",
+      "wiki": "Louis Armstrong",
+      "youtube": "Louis Armstrong What a Wonderful World live",
+      "source": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "What a Wonderful World"
+      ]
+    },
+    {
+      "id": "1971-07-10-trevino-open",
+      "date": "1971-07-10",
+      "topic": "sport",
+      "text": "10 July saw **Lee Trevino** win golf's **Open Championship**, at **Royal Birkdale** in Southport. He finished one stroke ahead of **Lu Liang-Huan**, of Taiwan, whom the British crowd took to at once and knew as **Mr Lu**. Trevino had beaten **Jack Nicklaus** in a play-off for the **US Open** less than a month earlier, and had then taken the **Canadian Open** as well. That made three national championships in about three weeks. Only three men had won the American and British titles in the same year before him: **Bobby Jones**, **Gene Sarazen** and **Ben Hogan**. Trevino won the Open again in **1972**. Lu went home with second place and, for a golfer who had never been famous in Britain, a remarkable number of **friends**.",
+      "wiki": "1971 Open Championship",
+      "youtube": "Lee Trevino 1971 Open Championship Royal Birkdale Mr Lu",
+      "source": "https://en.wikipedia.org/wiki/1971_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Lee Trevino",
+        "Lu Liang-Huan"
+      ]
+    },
+    {
+      "id": "1971-07-11-pedro-rodriguez",
+      "date": "1971-07-11",
+      "topic": "sport",
+      "text": "11 July saw the death of **Pedro Rodríguez**, of Mexico, in a sports car race at the **Norisring** in Nuremberg. A tyre came off his **Ferrari 512 M** on the twelfth lap. Photographers beside the track had already seen it lifting from the rim under braking. He drove for **BRM** in Formula One, where he had won two Grands Prix, and he won at **Le Mans** in **1968** in a Ford GT40. In the **Porsche 917** he took **eight** victories in 1970 and 1971. His younger brother **Ricardo**, also a racing driver, had been killed in **1962**. The car at the Norisring belonged to a friend, **Herbert Müller**, who had been his team-mate in Sicily that **spring**.",
+      "wiki": "Pedro Rodríguez (racing driver)",
+      "youtube": "Pedro Rodriguez Porsche 917 Brands Hatch 1970",
+      "source": "https://en.wikipedia.org/wiki/Pedro_Rodríguez_(racing_driver)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1971-07-23-victoria-line-brixton",
+      "date": "1971-07-23",
+      "topic": "business",
+      "text": "23 July saw the **Victoria line** reach **Brixton**, where **Princess Alexandra** opened the extension and rode the train. It was the first new piece of Underground **south of the Thames** since **1926**. The Queen had opened the line as far as Victoria in **1969**, and its trains were run by **automatic control**, with a man in the cab all the same. **Pimlico** station was not ready in time, and had to wait until **1972**. Each platform had a tiled picture in its seating alcoves, to tell passengers where they were, and several of them were **puns**. At Brixton the artist drew **a ton of bricks**. It is not known how many passengers have ever **groaned**.",
+      "wiki": "Victoria line",
+      "youtube": "Victoria line extension Brixton 1971 opening Princess Alexandra",
+      "source": "https://en.wikipedia.org/wiki/Victoria_line",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-07-24-hercules-cortez",
+      "date": "1971-07-24",
+      "topic": "wrestling",
+      "text": "24 July saw the death of **Hercules Cortez**, one half of the **AWA** tag team champions, in a car crash near **St Cloud**, Minnesota. He was **39**. He and his partner, **Red Bastien**, were driving home overnight from a match in **Winnipeg**, and Cortez was at the wheel when the car left the road and turned over. Bastien, who was at first reported to be badly hurt, was not. Cortez was a Spaniard, and his real name was **Alfonso Chicharro**. He had wrestled across Europe before he went to America, and had held the title for only **ten weeks**. The promotion allowed Bastien to choose a new partner, and he took **the Crusher**. On the records the two partnerships count as **one reign**, of 250 days, with a dead man's name still on it.",
+      "wiki": "Hercules Cortez",
+      "youtube": "Hercules Cortez Red Bastien AWA tag team champions",
+      "source": "https://en.wikipedia.org/wiki/Hercules_Cortez",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Red Bastien",
+        "AWA World Tag Team Championship"
+      ]
+    },
+    {
+      "id": "1971-07-24-get-it-on",
+      "date": "1971-07-24",
+      "topic": "music",
+      "text": "24 July saw **T. Rex** go to No. 1 with ***Get It On***, their second chart-topper of the year after *Hot Love*. **Marc Bolan** worked it out in New York with his drummer, **Bill Legend**. He said that he had wanted to record **Chuck Berry's** *Little Queenie*, and helped himself to the riff, along with a line that he sings as the record fades. It cost him a friend. **John Peel**, the disc jockey who had backed him when hardly anyone else did, played an early copy on the air and made it plain that he did not care for it. The two spoke only **once more** before Bolan's death in 1977. In America it was called ***Bang a Gong***, because another group already had a song with that name. The British were left to work out the **gong** for themselves.",
+      "wiki": "Get It On (T. Rex song)",
+      "youtube": "T. Rex Get It On Top of the Pops 1971",
+      "source": "https://en.wikipedia.org/wiki/Get_It_On_(T._Rex_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-07-28-oz-trial",
+      "date": "1971-07-28",
+      "topic": "politics",
+      "text": "July saw the end of the longest **obscenity trial** in British history. In 1970 the magazine ***Oz*** had invited **schoolchildren** to edit an issue. One of them, **Vivian Berger**, aged 15, stuck the head of **Rupert Bear** on to an indecent American cartoon. The editors, **Richard Neville**, **Jim Anderson** and **Felix Dennis**, were charged with conspiring to **corrupt public morals**, which in theory carried a life sentence. **John Mortimer** defended two of them, and the witnesses included **John Peel**, **George Melly** and **Marty Feldman**. The jury threw out the conspiracy charge but convicted on two lesser ones, and they were sent to **prison**. Judge **Michael Argyle** gave Dennis less, as he was **\"much less intelligent\"**. The appeal court quashed it all. Dennis went on to found ***Maxim***, which became the biggest men's magazine in the **world**.",
+      "wiki": "Oz (magazine)",
+      "youtube": "Oz trial 1971 Schoolkids Richard Neville Felix Dennis",
+      "source": "https://en.wikipedia.org/wiki/Oz_(magazine)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Felix Dennis",
+        "Richard Neville (writer)"
+      ]
+    },
+    {
+      "id": "1971-07-29-black-arrow-cancelled",
+      "date": "1971-07-29",
+      "topic": "science",
+      "text": "29 July saw Britain cancel its only **space rocket**. **Frederick Corfield**, the minister, told the Commons that **Black Arrow** would stop, because it would be cheaper to buy the American **Scout**. The Americans had offered to launch British satellites for **nothing**, and then, once Black Arrow was gone, withdrew the offer. There was one difficulty. The next rocket was already on its way to the range at **Woomera** in Australia, and the second stage had arrived **three days** before. It was given permission to fly. In October it duly put a satellite in orbit, which made Britain the **sixth** country to do so with a rocket of its own. It remains the only one to have learned how and then **given up**.",
+      "wiki": "Black Arrow",
+      "youtube": "Black Arrow rocket British space programme cancelled",
+      "source": "https://en.wikipedia.org/wiki/Black_Arrow",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Prospero (spacecraft)",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-07-30-ucs-work-in",
+      "date": "1971-07-30",
+      "topic": "business",
+      "text": "30 July saw the workers of **Upper Clyde Shipbuilders** take over the yards. The government had refused the company a loan of **£6 million**, although it had plenty of orders. Instead of a strike, the shop stewards, led by **Jimmy Reid** and **Jimmy Airlie**, announced a **work-in**, and went on building the ships. Reid told the men that the world was watching. There would be **\"no hooliganism\"**, he said, **\"no vandalism\"** and **\"no bevvying\"**. Money came in from all over, including **£5,000** from **John Lennon**. When this was read out, one of the men is said to have called back, **\"but Lenin's deid!\"** In February **1972** the government of **Edward Heath** gave way, and the yards were reorganised into **two new companies**.",
+      "wiki": "Jimmy Reid",
+      "youtube": "UCS work-in Jimmy Reid speech bevvying 1971",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Reid",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Upper Clyde Shipbuilders",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-07-30-apollo-15",
+      "date": "1971-07-30",
+      "topic": "science",
+      "text": "30 July saw **David Scott** and **James Irwin** land on the **Moon** with a car. The **Lunar Rover** let them go much further from their ship than anyone before, and they spent more than **18 hours** out on the surface. Meanwhile **Alfred Worden** circled overhead. They came back with the **Genesis Rock**, believed to be part of the Moon's early crust. Before leaving, Scott dropped a **hammer** and a **falcon's feather** together in front of the television camera, and they landed at the same moment, as **Galileo** had said they would. As physics lessons go, it had a good **location**. The following year it came out that the crew had taken unauthorised **stamped envelopes** with them, and that a German dealer was selling some. None of the three flew in space **again**.",
+      "wiki": "Apollo 15",
+      "youtube": "Apollo 15 hammer feather drop lunar rover",
+      "source": "https://en.wikipedia.org/wiki/Apollo_15",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19710718/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Get It On",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 2,
+          "title": "Chirpy Chirpy Cheep Cheep",
+          "by": "Middle of the Road"
+        },
+        {
+          "pos": 3,
+          "title": "Co-Co",
+          "by": "The Sweet"
+        },
+        {
+          "pos": 4,
+          "title": "Me and You and a Dog Named Boo",
+          "by": "Lobo"
+        },
+        {
+          "pos": 5,
+          "title": "Don't Let It Die",
+          "by": "Hurricane Smith"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Stay Alive",
+    "developer": "Milton Bradley",
+    "publisher": "Milton Bradley",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Strategy",
+    "headline": "The last marble standing wins",
+    "gameplay": "***Stay Alive*** is a square plastic board with trouble underneath. Two to four players take turns to place their **marbles** on it. Below lie rows of **sliders**, each with holes in different places. On your turn you choose one and move it a single **click**, in or out. Where the holes line up, whatever is resting above them drops out of the game. You may not touch the slider that the **last player** moved, which stops anyone from simply putting things back. It is quite possible to wipe out **yourself**. The last player with a marble on the board **wins**.",
+    "reception": "**Milton Bradley** advertised it in print and on television as **\"the ultimate survival game\"**. No dated British review turned up in the sources used here.",
+    "impact": "It came back in **2005**, on a smaller board, from **Winning Moves**. The marbles have still not learned.",
+    "wiki": "Stay Alive (game)",
+    "youtube": "Stay Alive Milton Bradley board game 1971 commercial",
+    "source": "https://en.wikipedia.org/wiki/Stay_Alive_(game)"
+  }
+};
+window.ALL_DATA['1971-08'] = {
+  "month": "1971-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-08-01-concert-for-bangladesh",
+      "date": "1971-08-01",
+      "topic": "music",
+      "text": "1 August saw two concerts at **Madison Square Garden** in New York, the first **benefit** on anything like that scale. **Ravi Shankar** had asked his friend **George Harrison** to help the refugees from **East Pakistan**, driven out by war and, before that, a cyclone. Harrison got on the telephone. He produced **Ringo Starr**, **Eric Clapton**, **Billy Preston**, **Leon Russell**, the group **Badfinger** and **Bob Dylan**. Shankar opened with **Ali Akbar Khan** and a set of Indian classical music. **John Lennon** had agreed to come, but left New York two days before, after a row with **Yoko Ono**, whom Harrison did not want on stage. Some **40,000** people came to the two shows, and the tickets raised nearly **$250,000**. The money from the album and the film was held up for **years** by the American **taxman**.",
+      "wiki": "The Concert for Bangladesh",
+      "youtube": "George Harrison Concert for Bangladesh 1971 Madison Square Garden",
+      "source": "https://en.wikipedia.org/wiki/The_Concert_for_Bangladesh",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1971-08-06-chay-blyth",
+      "date": "1971-08-06",
+      "topic": "sport",
+      "text": "6 August saw **Chay Blyth** sail home after **292 days** alone at sea. He was the first person to go round the world without stopping **westwards**, against the prevailing **winds**. His yacht was **59 feet** long and was called ***British Steel***. Blyth, from **Hawick**, had been a sergeant in the **Parachute Regiment**. In 1966 he and **John Ridgway** rowed across the **Atlantic**, in 92 days, in an open boat. Two years later he entered a round-the-world race with **no sailing experience** at all, and got past the Cape of Good Hope before he gave up. He was made a **CBE**. It is an unusual way to learn to **sail**.",
+      "wiki": "Chay Blyth",
+      "youtube": "Chay Blyth British Steel 1971 wrong way round the world",
+      "source": "https://en.wikipedia.org/wiki/Chay_Blyth",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-08-09-internment",
+      "date": "1971-08-09",
+      "topic": "politics",
+      "text": "9 August saw soldiers raid homes across **Northern Ireland** before dawn and arrest **342** people, who were to be held **without trial**. The Stormont government, led by **Brian Faulkner**, had asked for internment and London had agreed. The lists were out of date. Many of those taken had long since left the republican movement, or had never been in it, and no **loyalists** were arrested at all. In four days of violence some **24** people were killed. Eleven of them were civilians shot by the **Parachute Regiment** in **Ballymurphy**, in west Belfast. In **2021** a coroner found that they had all been **innocent**. About **7,000** people left their homes. Internment was meant to bring the violence down. It went up sharply, and the policy lasted until **December 1975**.",
+      "wiki": "Operation Demetrius",
+      "youtube": "internment Northern Ireland August 1971 Operation Demetrius",
+      "source": "https://en.wikipedia.org/wiki/Operation_Demetrius",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ballymurphy massacre",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-08-11-heath-admirals-cup",
+      "date": "1971-08-11",
+      "topic": "sport",
+      "text": "11 August saw Britain win the **Admiral's Cup**, the team championship of ocean racing, with a captain who had a day job. **Edward Heath** had been **Prime Minister** for fourteen months. He was in charge of the team of three yachts, and skippered one himself, ***Morning Cloud***. He bought the first boat of that name in **1969**, and in the same year won the **Sydney to Hobart** race with her. The timing could have been better. It was only **two days** after the start of internment in **Northern Ireland**, and he went back to a rather larger **boat**, with worse leaks.",
+      "wiki": "Admiral's Cup",
+      "youtube": "Edward Heath Morning Cloud Admirals Cup 1971",
+      "source": "https://en.wikipedia.org/wiki/Admiral's_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Edward Heath",
+        "Morning Cloud",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-08-14-whos-next",
+      "date": "1971-08-14",
+      "topic": "music",
+      "text": "August saw the **Who** release ***Who's Next***, which had been rescued from a wreck. **Pete Townshend** had been planning ***Lifehouse***, a science fiction rock opera with film and live concerts, to follow *Tommy*. It was very complicated, and he fell out over it with **Kit Lambert**, the band's manager, and it was **abandoned**. They kept the songs. Eight of the nine tracks came from it, the exception being **John Entwistle's** ***My Wife***. The album had ***Baba O'Riley***, ***Behind Blue Eyes*** and ***Won't Get Fooled Again***, and used the **synthesiser** as part of the band and not as a novelty. The sleeve shows the four walking away from a concrete block on a slag heap, having apparently **relieved themselves** on it. It is widely held to be their **best**.",
+      "wiki": "Who's Next",
+      "youtube": "The Who Won't Get Fooled Again 1971",
+      "source": "https://en.wikipedia.org/wiki/Who's_Next",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1971-08-15-harvey-smith-v-sign",
+      "date": "1971-08-15",
+      "topic": "sport",
+      "text": "15 August saw **Harvey Smith** win the **British Show Jumping Derby** for the second year running, and then make a **V sign** in the direction of the judges. He was a blunt man with a broad **Yorkshire** accent, whose family were builders, and he had learned to ride on a milkman's **pony**. He was stripped of the win, and on appeal got it back. It made him much more famous than the winning had. **\"Doing a Harvey Smith\"** went into the language as a name for the gesture, and he appeared in an advertisement for **Victory V** sweets, which, the public was told, had a kick like a **mule**. He went on to compete in two **Olympics**. It had been a nearly perfect **round**.",
+      "wiki": "Harvey Smith (equestrian)",
+      "youtube": "Harvey Smith V sign 1971 Hickstead show jumping derby",
+      "source": "https://en.wikipedia.org/wiki/Harvey_Smith_(equestrian)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-08-15-nixon-shock",
+      "date": "1971-08-15",
+      "topic": "business",
+      "text": "15 August saw **Richard Nixon** speak to the nation and end the system by which the world's money had been run since the war. Under the agreement made at **Bretton Woods** in **1944**, other currencies were fixed to the **dollar**, and foreign governments could change their dollars for **gold**. The President had spent the weekend at **Camp David** with a dozen or so advisers, among them **John Connally** and **Paul Volcker**, and they met in **secret**. The exchange of dollars for gold was stopped. Wages and prices were **frozen**, and there was an extra charge on imports. Nixon said that he meant to put the link **back**, once the system had been reformed. By **1973** the big currencies were floating against one another. The reform has yet to be **announced**.",
+      "wiki": "Nixon shock",
+      "youtube": "Nixon shock August 15 1971 gold window speech",
+      "source": "https://en.wikipedia.org/wiki/Nixon_shock",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1971-08-20-stanford-prison-experiment",
+      "date": "1971-08-20",
+      "topic": "science",
+      "text": "August saw **Philip Zimbardo**, a professor at **Stanford** in California, build a prison and lose control of it. He advertised for male students, chose **24**, and made some of them **guards** and the others **prisoners**. The local **police** came to arrest them. The guards were given uniforms, and within days were abusing the prisoners. It was meant to last for **two weeks**. On the **sixth day** he stopped it, after another psychologist, **Christina Maslach**, saw what was going on and told him what she thought of it. Zimbardo admitted that he had begun to think like the **superintendent** he was playing. The study became one of the best known in psychology. It is now taught largely as an example of how **not** to do one.",
+      "wiki": "Stanford prison experiment",
+      "youtube": "Stanford prison experiment 1971 footage Zimbardo",
+      "source": "https://en.wikipedia.org/wiki/Stanford_prison_experiment",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1971-08-21-im-still-waiting",
+      "date": "1971-08-21",
+      "topic": "music",
+      "text": "21 August saw **Diana Ross** reach No. 1 with ***I'm Still Waiting***, which stayed there for **four weeks**. It was her first British chart-topper without the **Supremes**. It was also largely the work of a disc jockey. The song was only an **album track** until **Tony Blackburn** began to play it on his morning programme on **Radio 1**. He played it so often that he persuaded **EMI**, which issued Motown's records in Britain, to put it out as a **single**. In America it got no higher than **No. 63**. In Britain the album that she had just released, *Surrender*, was given a new title, ***I'm Still Waiting***, to help people find it. It is not every disc jockey who gets an album **renamed**.",
+      "wiki": "I'm Still Waiting (Diana Ross song)",
+      "youtube": "Diana Ross I'm Still Waiting 1971",
+      "source": "https://en.wikipedia.org/wiki/I'm_Still_Waiting_(Diana_Ross_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-08-24-india-oval",
+      "date": "1971-08-24",
+      "topic": "sport",
+      "text": "24 August saw **India** win a Test series in England for the **first time**, by **1–0**. The first two Tests had been drawn. At **the Oval** India were **71 runs** behind after the first innings. Then **Bhagwat Chandrasekhar** took **6 for 38** with his leg-breaks, and England were all out for **101**. He bowled with an arm that had been withered by **polio** when he was a child. India, captained by **Ajit Wadekar**, won by **four wickets**. **Sunil Gavaskar** and **Bishan Bedi** were in the side. England had not lost in their previous **26 Tests**. It was their seventh Test tour of England, and the first six had produced **nothing**.",
+      "wiki": "Indian cricket team in England in 1971",
+      "youtube": "India Oval Test 1971 Chandrasekhar 6 for 38",
+      "source": "https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1971",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "B. S. Chandrasekhar"
+      ]
+    },
+    {
+      "id": "1971-08-27-blassie-tolos",
+      "date": "1971-08-27",
+      "topic": "wrestling",
+      "text": "27 August saw **Freddie Blassie** beat **John Tolos** at the **Memorial Coliseum** in Los Angeles, in a match of two out of three falls. It broke the **Californian records** both for the size of the crowd and for the money taken. The two had been fighting over the **Americas** title since the spring. Tolos, from Hamilton in Ontario, was known as the **Golden Greek**, and was a thoroughgoing **villain**. Blassie, a **bleached blond**, had been one too, and in the 1960s had horrified television viewers in **Japan** by the way he treated **Rikidōzan**, their hero. By now the crowds in California cheered him for much the same **behaviour**. There is a photograph from that year of him **biting** Tolos on the face. He was, by then, the **hero**.",
+      "wiki": "Freddie Blassie",
+      "youtube": "Freddie Blassie John Tolos 1971 Los Angeles Coliseum",
+      "source": "https://en.wikipedia.org/wiki/Freddie_Blassie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "John Tolos",
+        "1971 in professional wrestling"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19710815/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I'm Still Waiting",
+          "by": "Diana Ross"
+        },
+        {
+          "pos": 2,
+          "title": "Never Ending Song of Love",
+          "by": "The New Seekers"
+        },
+        {
+          "pos": 3,
+          "title": "Get It On",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 4,
+          "title": "Devil's Answer",
+          "by": "Atomic Rooster"
+        },
+        {
+          "pos": 5,
+          "title": "In My Own Time",
+          "by": "Family"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Origins of World War II",
+    "developer": "Jim Dunnigan",
+    "publisher": "Avalon Hill",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Strategy",
+    "headline": "Diplomacy at gunpoint, without the guns",
+    "gameplay": "There are no battles in ***Origins of World War II***, and no armies. Up to five players take the **United States**, **France**, **Britain**, **Russia** and **Germany**, from **1933** to **1939**, in six turns. Each is given a supply of **political factors** and puts them on the countries of Europe. Five or more in one place buys an **understanding** there. More than that, and nothing of anyone else's to stop you, gives **control**. Every country has its own list of what these are worth. The Americans play **first** and the Germans **last**, so Germany sees everyone's cards before it bids. If Germany or Russia wins by enough, there is a **war**. If not, there is none, and the box has been wrongly **named**.",
+    "reception": "It is short by the standards of the hobby, and has more in common with an **auction** than with a battle. The five scenarios change what the powers want.",
+    "impact": "**Jim Dunnigan** had based it on his own game about the **First World War**. By then he had left to run a rival publisher, **SPI**.",
+    "wiki": "Origins of World War II (game)",
+    "youtube": "Origins of World War II Avalon Hill board game 1971",
+    "source": "https://en.wikipedia.org/wiki/Origins_of_World_War_II_(game)"
+  }
+};
+window.ALL_DATA['1971-09'] = {
+  "month": "1971-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-09-09-imagine",
+      "date": "1971-09-09",
+      "topic": "music",
+      "text": "9 September saw **John Lennon** release ***Imagine*** in America. British buyers had to wait until **October**. He had made most of it at home, in the studio he had built at **Ascot**, with **Yoko Ono** and **Phil Spector** as fellow producers. **George Harrison** played on it, and so did the pianist **Nicky Hopkins**. The title song asks for a world with no countries, no religion and no **possessions**, and became the best loved thing that he ever wrote. The album also has ***How Do You Sleep?***, which is an attack on **Paul McCartney** by name of song if not of person. Harrison played on that one **too**. It is a record in favour of universal peace, with **one exception**.",
+      "wiki": "Imagine (John Lennon album)",
+      "youtube": "John Lennon Imagine 1971 Tittenhurst",
+      "source": "https://en.wikipedia.org/wiki/Imagine_(John_Lennon_album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-09-11-khrushchev",
+      "date": "1971-09-11",
+      "topic": "deaths",
+      "text": "11 September saw the death of **Nikita Khrushchev**, at **77**. He had led the **Soviet Union** from 1953 to 1964. He began as a metal worker, survived **Stalin** by serving him, and in **1956** shocked his party by denouncing him. He let people out of the camps, put up a great many **flats**, and brought the world close to war over **Cuba**. His colleagues removed him in 1964, for reasons, they said, of **age and ill health**. He got a pension, a house and a car, and guards who made a note of every **visitor**. There was no state funeral and no place in the **Kremlin wall**. The authorities did not announce that he was dead until the hour of the **wake**, for fear that people might **come**.",
+      "wiki": "Nikita Khrushchev",
+      "youtube": "Nikita Khrushchev death 1971 funeral Novodevichy",
+      "source": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1971-09-13-attica",
+      "date": "1971-09-13",
+      "topic": "politics",
+      "text": "13 September saw the end of the uprising at **Attica** prison, in New York State. Four days earlier **1,281** of its 2,200 or so prisoners had seized part of it, with **42** staff as hostages. They asked for better conditions, and the authorities agreed to most of the **28 demands**, but would not grant an **amnesty** for the riot itself. The governor, **Nelson Rockefeller**, talked to President **Nixon**, and then sent in armed police. When they had stopped firing, **39** people were dead, ten of them **prison staff**. Officials said at first that the prisoners had cut the hostages' throats. Within a day the medical examiners found that they had been **shot**, by the police. With those killed earlier, the dead came to **43**. No prison revolt in America has cost **more**.",
+      "wiki": "Attica Prison riot",
+      "youtube": "Attica prison riot 1971 documentary",
+      "source": "https://en.wikipedia.org/wiki/Attica_Prison_riot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1971-09-15-greenpeace",
+      "date": "1971-09-15",
+      "topic": "science",
+      "text": "15 September saw a hired **fishing boat** leave **Vancouver** to get in the way of an atomic bomb. The Americans were going to test one under the island of **Amchitka**, off Alaska, where people were afraid that it would start an **earthquake** and a tidal wave. A small committee in Vancouver, including **Irving Stowe** and **Jim Bohlen**, had been looking for a protest. Bohlen's wife, **Marie**, suggested that they should simply **sail there**. The boat was the ***Phyllis Cormack***, and for the trip she was renamed ***Greenpeace***. They never reached the island. The **coast guard** turned them back, the weather got worse, and the bomb went off all the same. There was neither an earthquake nor a tidal wave. But the voyage had made a great many friends, and the committee, which had been called **Don't Make a Wave**, took the name of the **boat**.",
+      "wiki": "Greenpeace",
+      "youtube": "Greenpeace 1971 Phyllis Cormack Amchitka voyage",
+      "source": "https://en.wikipedia.org/wiki/Greenpeace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1971-09-17-the-persuaders",
+      "date": "1971-09-17",
+      "topic": "film",
+      "text": "17 September saw the first episode of ***The Persuaders!***, on ITV. **Tony Curtis** played **Danny Wilde**, a self-made millionaire from the slums of New York. **Roger Moore** was **Lord Brett Sinclair**, of Harrow and Oxford. Together they solved cases that the police could not, largely in places with good **hotels**. It was the most expensive adventure series that **Lew Grade** had made, filmed in Britain, **France** and **Italy**. **John Barry** wrote the theme, on a synthesiser. Curtis, at **46**, did his own stunts. It was meant for America, where the ABC network did not give it a good **hour**, and it was cancelled after one series. It did much better in **Germany**, France and Australia. Moore was then free to look for other work, and found it as **James Bond**.",
+      "wiki": "The Persuaders!",
+      "youtube": "The Persuaders opening titles Tony Curtis Roger Moore",
+      "source": "https://en.wikipedia.org/wiki/The_Persuaders!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-09-18-hey-girl-dont-bother-me",
+      "date": "1971-09-18",
+      "topic": "music",
+      "text": "18 September saw the **Tams** at No. 1 with ***Hey Girl Don't Bother Me***, a record that was **seven years old**. The group came from **Atlanta**. The song, by **Ray Whitley**, had reached No. 41 in America in **1964** and had then been put away. In the clubs of the north of England, dancers had taken to old American **soul** records. This one was a favourite, so it was issued again, and spent **three weeks** at the top. In **Ireland** the Tams became the first black American group to have a No. 1. They came over for ***Top of the Pops***, where one of them, **Horace Key**, seems to drop out of sight in the middle of the song. No one has ever quite **explained** it.",
+      "wiki": "Hey Girl Don't Bother Me",
+      "youtube": "The Tams Hey Girl Don't Bother Me Top of the Pops 1971",
+      "source": "https://en.wikipedia.org/wiki/Hey_Girl_Don't_Bother_Me",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "The Tams",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-09-21-old-grey-whistle-test",
+      "date": "1971-09-21",
+      "topic": "music",
+      "text": "21 September saw the first ***Old Grey Whistle Test***, on **BBC2**, late in the evening. It was for people who bought **albums**, and left the singles to *Top of the Pops*. The presenter was **Richard Williams**, a journalist. The name was said to come from **Tin Pan Alley**, where new songs were tried out on the **doormen** in grey suits, known as the old greys. A tune that they could **whistle** after one or two hearings had passed. The programme was made in a tiny room at **Television Centre** that had been built for the **weather forecast**. There was not enough equipment for groups to play live, so at first they **mimed**. The early titles showed a woman, painted **green** and wearing nothing else, dancing to **Santana**. The forecast had never had **that**.",
+      "wiki": "The Old Grey Whistle Test",
+      "youtube": "Old Grey Whistle Test 1971 titles Richard Williams",
+      "source": "https://en.wikipedia.org/wiki/The_Old_Grey_Whistle_Test",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-09-24-operation-foot",
+      "date": "1971-09-24",
+      "topic": "politics",
+      "text": "24 September saw Britain throw out **105** Soviet officials for **spying**, the largest such expulsion by any Western government. It had been brought on by a **drunk driver**. At the end of August a constable in London, **Charles Shearer**, arrested **Oleg Lyalin**, of the Soviet trade delegation, who was in fact in the **KGB**. He had been passing himself off as a buyer of **textiles**. Lyalin did not wish to go home and explain. He offered **MI5** everything he knew, in return for a new life with his **secretary**, with whom he was having an affair. He said that there had been a plan to put **poison gas** in the tunnels under Whitehall. The trade delegation had paid his bail, which was **£50**. The charge of drunken driving was **dropped**.",
+      "wiki": "Oleg Lyalin",
+      "youtube": "Oleg Lyalin 1971 expulsion 105 Soviet spies Britain",
+      "source": "https://en.wikipedia.org/wiki/Oleg_Lyalin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-09-24-emll-38",
+      "date": "1971-09-24",
+      "topic": "wrestling",
+      "text": "24 September saw the **EMLL**, of Mexico, hold its **38th anniversary** show in **Mexico City**. The company had been started in **1933** by **Salvador Lutteroth**, and it is now the oldest in the world. In the main event **René Torres** met **Ciclón Veloz Jr.** over two out of three falls, with no championship at stake but something that mattered more, which was their **hair**. Torres won. The loser of such a match is shaved in the ring while the winner looks on. It went to the third fall, and Veloz left completely **bald**. The anniversary is the promotion's biggest night of the year, and has been held at the **Arena México** since the building opened in **1956**.",
+      "wiki": "EMLL 38th Anniversary Show",
+      "youtube": "EMLL Arena Mexico 1971 lucha libre",
+      "source": "https://en.wikipedia.org/wiki/EMLL_38th_Anniversary_Show",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Arena México",
+        "1971 in professional wrestling"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19710919/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hey Girl Don't Bother Me",
+          "by": "The Tams"
+        },
+        {
+          "pos": 2,
+          "title": "Did You Ever",
+          "by": "Nancy Sinatra and Lee Hazlewood"
+        },
+        {
+          "pos": 3,
+          "title": "Maggie May / Reason to Believe",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 4,
+          "title": "Tweedle Dee, Tweedle Dum",
+          "by": "Middle of the Road"
+        },
+        {
+          "pos": 5,
+          "title": "Nathan Jones",
+          "by": "The Supremes"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Trek",
+    "developer": "Mike Mayfield",
+    "publisher": "None (shared program)",
+    "platforms": [
+      "SDS Sigma 7"
+    ],
+    "genre": "Strategy",
+    "headline": "A galaxy made of asterisks",
+    "gameplay": "You command the **USS Enterprise** and must destroy a fleet of **Klingon** ships before the time runs out. The galaxy in ***Star Trek*** is a grid of **64 quadrants**, and each of those is another grid of 64 sectors, which the computer **types out** on paper. The Enterprise is **-E-**. Orders are typed as well. **Phasers** always hit but lose strength over a distance. **Photon torpedoes** have to be aimed. Energy runs down with everything you do, and the only cure is to stop at a **starbase**, if one has been left standing. **Mike Mayfield** wrote it in his last year at high school. He was using a computer at the **University of California** in Irvine, to which he had no right.",
+    "reception": "It wanted no screen, only a **teleprinter**, so it could be played almost anywhere there was a computer. Mayfield rewrote it for **Hewlett-Packard** in 1972.",
+    "impact": "**David Ahl** printed it in his book of games, and **Bob Leedom** enlarged it in **1974**. His version is ***Super Star Trek***.",
+    "wiki": "Star Trek (1971 video game)",
+    "youtube": "Star Trek 1971 text game BASIC teletype Mike Mayfield",
+    "source": "https://en.wikipedia.org/wiki/Star_Trek_(1971_video_game)"
+  }
+};
+window.ALL_DATA['1971-10'] = {
+  "month": "1971-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-10-01-ct-scan",
+      "date": "1971-10-01",
+      "topic": "science",
+      "text": "1 October saw the first **CT scan** of a patient, at **Atkinson Morley Hospital** in Wimbledon. It showed a cyst in the brain, without anyone having to open the skull to look. The machine had been built by **Godfrey Hounsfield**, an engineer at **EMI**, the company that made records. On a walk in the country he had started to wonder whether you could tell what was in a **closed box** by taking X-rays of it from every angle and letting a **computer** work out the rest. He tried the scanner first on a preserved human brain, then on one from a cow, which came from a **butcher's shop**, and then on **himself**. A South African-born physicist, **Allan Cormack**, had already done the mathematics, which Hounsfield did not know. They shared the **Nobel Prize** in **1979**.",
+      "wiki": "Godfrey Hounsfield",
+      "youtube": "Godfrey Hounsfield first CT scanner EMI 1971",
+      "source": "https://en.wikipedia.org/wiki/Godfrey_Hounsfield",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "CT scan",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-10-01-walt-disney-world",
+      "date": "1971-10-01",
+      "topic": "business",
+      "text": "1 October saw **Walt Disney World** open in Florida, with one park, the **Magic Kingdom**, and two hotels. About **10,000** people came, which was not many, and was how the company wanted it. The opening of Disneyland in California had been a **crush**. **Walt Disney** had chosen the site himself, but died in **1966**, before any building started. His brother **Roy** came out of retirement to see that it was finished. The park is raised up on top of a set of **tunnels**, so that the staff can get about unseen. They would have been underground, except that in Florida there is **water** there. Walt had also planned a model city, where people would live. That was quietly **dropped**.",
+      "wiki": "Walt Disney World",
+      "youtube": "Walt Disney World opening day 1971 Magic Kingdom",
+      "source": "https://en.wikipedia.org/wiki/Walt_Disney_World",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Magic Kingdom"
+      ]
+    },
+    {
+      "id": "1971-10-02-generation-game",
+      "date": "1971-10-02",
+      "topic": "film",
+      "text": "2 October saw the first ***Generation Game***, on BBC1, with **Bruce Forsyth**. Pairs from the same family, but of different **generations**, were shown an expert at work, at pottery, perhaps, or dancing, and then had to do it themselves. The worse they were at it, the better it went. The idea was **Dutch**. So was the ending, in which a string of prizes went by on a **conveyor belt** and the winner kept as many as he or she could **remember** in 45 seconds. Forsyth greeted the audience with **\"Nice to see you, to see you\"**, and they supplied the last word. His assistant was **Anthea Redfern**, who was asked every week for **a twirl**. He married her in **1973**, and stayed with the programme until **1977**. He came back to it in **1990**.",
+      "wiki": "The Generation Game",
+      "youtube": "Bruce Forsyth Generation Game 1971 conveyor belt",
+      "source": "https://en.wikipedia.org/wiki/The_Generation_Game",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bruce Forsyth",
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-10-09-maggie-may",
+      "date": "1971-10-09",
+      "topic": "music",
+      "text": "October saw **Rod Stewart** at No. 1 with ***Maggie May***, which stayed there for **five weeks** and was top in America at the same time. It was the wrong side of the record. ***Reason to Believe*** was meant to be the hit, until radio stations turned it over. Stewart and **Martin Quittenton** wrote it about a boy who is mixed up with an **older woman**, and Stewart said that it was true, and that he had met her at a **jazz festival** in 1961. It was recorded in **two takes**. There were no **cymbals** in the studio, so they had to be added some days later. The mandolin was played by **Ray Jackson** of **Lindisfarne**. On *Top of the Pops* it was in the hands of **John Peel**, who could not **play** it, and did not.",
+      "wiki": "Maggie May",
+      "youtube": "Rod Stewart Faces Maggie May Top of the Pops 1971 John Peel",
+      "source": "https://en.wikipedia.org/wiki/Maggie_May",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Every Picture Tells a Story",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-10-10-upstairs-downstairs",
+      "date": "1971-10-10",
+      "topic": "film",
+      "text": "10 October saw the first episode of ***Upstairs, Downstairs***, on ITV. The Bellamys live upstairs at **165 Eaton Place**, in Belgravia, and their servants work below. It ran for **68 episodes**, and went from **1903** to **1930**, by way of votes for women, the war and the Wall Street crash. Two actresses, **Jean Marsh** and **Eileen Atkins**, thought of it, as a comedy about a pair of housemaids. They put in a family, Marsh explained, because **\"servants have to serve somebody\"**. She played the parlour maid, **Rose**. A dispute over extra pay for working with colour cameras meant that the first six were made in **black and white**, and the opening episode was then made again in **colour**. It won prizes all over the **world**, for which the servants, as usual, did most of the **work**.",
+      "wiki": "Upstairs, Downstairs (1971 TV series)",
+      "youtube": "Upstairs Downstairs 1971 first episode",
+      "source": "https://en.wikipedia.org/wiki/Upstairs,_Downstairs_(1971_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-10-14-bruiser-raschke",
+      "date": "1971-10-14",
+      "topic": "wrestling",
+      "text": "14 October saw **Dick the Bruiser** win the **WWA** world title from **Baron von Raschke** in Indianapolis, and nine days later he won it from him **again**, in Detroit. The records call the second match a **repeat**, and it is not clear that Detroit had been told. The Bruiser was **William Afflis**, a former **American footballer** with a voice full of gravel, and he was in a good position to arrange such things, since he **owned** the company. The Baron, from Germany, was **Jim Raschke**, from **Nebraska**. He got the title back in Detroit on **26 November**, and three days afterwards Indianapolis saw him do it too. It was the Bruiser's **fifth** time as champion. The WWA lasted for about **25 years**. In 1971 the two cities did not get the same **newspapers**.",
+      "wiki": "WWA World Heavyweight Championship (Indianapolis)",
+      "youtube": "Dick the Bruiser Baron von Raschke 1971 Indianapolis",
+      "source": "https://en.wikipedia.org/wiki/WWA_World_Heavyweight_Championship_(Indianapolis)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Dick the Bruiser",
+        "Baron von Raschke"
+      ]
+    },
+    {
+      "id": "1971-10-21-edna-inebriate-woman",
+      "date": "1971-10-21",
+      "topic": "film",
+      "text": "21 October saw the BBC show ***Edna, the Inebriate Woman***, in the series ***Play for Today***. **Patricia Hayes** plays a homeless woman of about **60**, who walks from one hostel to another, sleeps where she can, and drinks. At one of them she is searched for **fleas** and her clothes are taken away to be sterilised. The social services will not give her any money. It was written by **Jeremy Sandford** and directed by **Ted Kotcheff**, in the hard tradition of ***Cathy Come Home***. About **nine million** people watched it, and there was a good deal of argument afterwards. Hayes won the **Best Actress** award for it, and the play was named best **drama production**. Edna did not get a **room**.",
+      "wiki": "Edna, the Inebriate Woman",
+      "youtube": "Edna the Inebriate Woman Patricia Hayes Play for Today 1971",
+      "source": "https://en.wikipedia.org/wiki/Edna,_the_Inebriate_Woman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-10-21-clarkston-explosion",
+      "date": "1971-10-21",
+      "topic": "business",
+      "text": "21 October saw a **gas explosion** destroy a row of shops at **Clarkston Toll**, in Renfrewshire, just south of Glasgow. **Twenty-two** people were killed, and about a **hundred** were hurt. Many were shop staff or out shopping, and some were on a **bus** that was passing. The day before, people in the shops had complained of a strong smell. Engineers from the gas board came to look for it, could not find where it was coming from, and were **still there** at ten to three the next afternoon. Gas had been building up in a space beneath the shops, which were six years old. The **main** had cracked, because it was not supported well enough to stand up to the shaking of the traffic. An inquiry decided in **1972** that no one was to **blame**.",
+      "wiki": "Clarkston explosion",
+      "youtube": "Clarkston Toll explosion 1971",
+      "source": "https://en.wikipedia.org/wiki/Clarkston_explosion",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-10-28-commons-votes-for-europe",
+      "date": "1971-10-28",
+      "topic": "politics",
+      "text": "28 October saw the House of Commons vote to join the **Common Market**, by **356 to 244**. **Edward Heath** had been there for the first attempt to get in, which **General de Gaulle** vetoed in **1963**. This time he had the majority he needed, and some to spare. He owed it to the other side. **Sixty-nine** Labour MPs, led by **Roy Jenkins**, voted with him, against the orders of their party. The debate had lasted for **six days**. The treaty was signed in the following **January**, and the bill to put it into law, which had only **twelve clauses**, went to the House three days later. Britain joined on **1 January 1973**. The act was repealed in **2020**.",
+      "wiki": "European Communities Act 1972 (UK)",
+      "youtube": "House of Commons vote 28 October 1971 Common Market Heath",
+      "source": "https://en.wikipedia.org/wiki/European_Communities_Act_1972_(UK)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Edward Heath",
+        "Roy Jenkins",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-10-28-prospero",
+      "date": "1971-10-28",
+      "topic": "science",
+      "text": "28 October saw Britain put a satellite into orbit with **its own rocket**, for the first time and the last. The rocket was **Black Arrow**, launched from **Woomera** in South Australia, and it had been cancelled **three months** before. The satellite was to have been called **Puck**. Once the project had been stopped it was named ***Prospero***, after the magician in *The Tempest*, who gives up his **powers**. It was built at **Farnborough**, and tested equipment for communications satellites. The final stage of the rocket followed it into orbit **\"rather too enthusiastically\"**, ran into it, and knocked off one of its **aerials**. It worked all the same. It was used until **1973**, and for years afterwards it was called up once every **twelve months**, to see if it was there. It is **still** up there, going round.",
+      "wiki": "Prospero (spacecraft)",
+      "youtube": "Prospero satellite Black Arrow launch Woomera 1971",
+      "source": "https://en.wikipedia.org/wiki/Prospero_(spacecraft)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Black Arrow",
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-10-31-post-office-tower-bomb",
+      "date": "1971-10-31",
+      "topic": "politics",
+      "text": "31 October saw a **bomb** go off near the top of the **Post Office Tower**, in London, at **half past four** in the morning. It had been put in the ceiling of the **gentlemen's lavatory** in the revolving restaurant. The blast damaged buildings and cars in the streets around. The **Angry Brigade**, a small group of anarchists, said that they had done it. Another caller claimed it for the **IRA**. The tower had been opened in **1965** and was the tallest building in London. Nearly a **million** people had visited in its first year. The public was never let back in. The restaurant, which was run by **Butlin's**, did reopen, and went on **turning** until 1980.",
+      "wiki": "BT Tower",
+      "youtube": "Post Office Tower bomb 1971 news report",
+      "source": "https://en.wikipedia.org/wiki/BT_Tower",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19711017/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Maggie May / Reason to Believe",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 2,
+          "title": "The Witch Queen of New Orleans",
+          "by": "Redbone"
+        },
+        {
+          "pos": 3,
+          "title": "Tweedle Dee, Tweedle Dum",
+          "by": "Middle of the Road"
+        },
+        {
+          "pos": 4,
+          "title": "You've Got a Friend",
+          "by": "James Taylor"
+        },
+        {
+          "pos": 5,
+          "title": "Simple Game",
+          "by": "The Four Tops"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Computer Space",
+    "developer": "Syzygy (Nolan Bushnell and Ted Dabney)",
+    "publisher": "Nutting Associates",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "The first one you could buy",
+    "gameplay": "You are a **rocket**, floating among the stars, and two **flying saucers** are shooting at you. Buttons turn the ship and fire the engine, and once it is moving it **keeps moving**. You have a set time to hit the saucers more often than they hit you, and if you manage it there is **another round** free. ***Computer Space*** was made by **Nolan Bushnell** and **Ted Dabney**, who wanted to put the student game ***Spacewar!*** into bars. A computer would have cost far too much, so they built the circuits for this one game and used an ordinary **television**. It came in a curved **fibreglass** cabinet, which looked like something that had been left behind by the saucers.",
+    "reception": "It did well at a bar near **Stanford University**, and less well elsewhere. Bushnell later said it was too complicated for **\"the guy with the beer in the bar\"**.",
+    "impact": "It was the first video game to be **sold commercially**. About **1,500** were made. Its two designers started again, and called the new company **Atari**.",
+    "wiki": "Computer Space",
+    "youtube": "Computer Space 1971 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Computer_Space"
+  }
+};
+window.ALL_DATA['1971-11'] = {
+  "month": "1971-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-11-08-led-zeppelin-iv",
+      "date": "1971-11-08",
+      "topic": "music",
+      "text": "8 November saw **Led Zeppelin** release their fourth album, which had **no title**. The name of the band was not on the cover either. The critics had been cool about the last one, so this time the band gave them **nothing to go on**. There were just **four symbols**, one for each man. They had recorded most of it at **Headley Grange**, an old house in Hampshire. It has ***Black Dog***, ***Rock and Roll***, ***When the Levee Breaks*** and the eight minutes of ***Stairway to Heaven***. **Sandy Denny** sang on one track. It has sold more than **37 million** copies. People had to call it something, so it became known as ***Led Zeppelin IV***, which is what you would have got by **counting**.",
+      "wiki": "Led Zeppelin IV",
+      "youtube": "Led Zeppelin Black Dog Rock and Roll 1971",
+      "source": "https://en.wikipedia.org/wiki/Led_Zeppelin_IV",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-11-12-graham-tyler-both-titles",
+      "date": "1971-11-12",
+      "topic": "wrestling",
+      "text": "12 November saw **Luke Graham** and **Tarzan Tyler** beat the **Mongols**, Bepo and Geeto, in **Pittsburgh**, for the **International** tag team title of the **WWWF**. They already had the same company's **world** tag team title, which they had been the first to hold, in June. So they now had both pairs of belts. The Mongols had been champions twice. The first time had lasted for **368 days**, and only **Bruno Sammartino** and **Dominic DeNucci** had interrupted them, for a fortnight. Bepo, then **22**, was a Croatian weightlifter who had stayed behind in the West after a competition in **Vienna**. He was later to change his nation and his hat, and become **Nikolai Volkoff**, of the Soviet Union. There were now more titles than the public could **follow**, and one was soon **retired**.",
+      "wiki": "WWF International Tag Team Championship",
+      "youtube": "Crazy Luke Graham Tarzan Tyler WWWF tag team champions 1971",
+      "source": "https://en.wikipedia.org/wiki/WWF_International_Tag_Team_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Nikolai Volkoff",
+        "Luke Graham (wrestler)",
+        "Tarzan Tyler"
+      ]
+    },
+    {
+      "id": "1971-11-13-duel",
+      "date": "1971-11-13",
+      "topic": "film",
+      "text": "13 November saw American television show ***Duel***, the first full-length film by **Steven Spielberg**. A salesman, played by **Dennis Weaver**, overtakes a filthy **tanker lorry** on a desert road in California. The lorry takes it **badly**, and spends the rest of the day trying to kill him. The driver is hardly **seen**. **Richard Matheson** wrote it, from his own story in ***Playboy***, after a lorry driver had done something of the kind to him on **22 November 1963**. It was shot in **thirteen days**, and there were ten more to edit it. The production manager thought that it could not be done outdoors in the time. Spielberg insisted on a **real road**. More scenes were added, and it was shown in cinemas abroad. Spielberg still watched it **twice a year**, he said, to remember what he had done.",
+      "wiki": "Duel (1971 film)",
+      "youtube": "Duel 1971 Spielberg trailer truck chase",
+      "source": "https://en.wikipedia.org/wiki/Duel_(1971_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1971-11-13-coz-i-luv-you",
+      "date": "1971-11-13",
+      "topic": "music",
+      "text": "November saw **Slade** go to No. 1 for the first time, with ***Coz I Luv You***. Their manager, **Chas Chandler**, once of the **Animals**, had told them that it was time they wrote their own songs. **Jim Lea**, the bass player, went round to see **Noddy Holder** with a **violin**, and they had it done in **half an hour**. When they played it to him, Chandler said that it would be their first **No. 1**. The band thought that it was a bit soft, so they added the sound of **stamping boots** and clapping. The spelling was altered as well, to suit the way that people talked in the **Black Country**. School **teachers** were furious. Five more No. 1s followed, and the spelling got no **better**.",
+      "wiki": "Coz I Luv You",
+      "youtube": "Slade Coz I Luv You Top of the Pops 1971",
+      "source": "https://en.wikipedia.org/wiki/Coz_I_Luv_You",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Slade",
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-11-15-intel-4004",
+      "date": "1971-11-15",
+      "topic": "tech",
+      "text": "15 November saw **Intel** release the **4004**, which put the whole central processor of a computer on one small piece of silicon. It had **2,300** transistors, and is generally called the first commercial **microprocessor**. A Japanese firm, **Busicom**, had asked for a set of seven chips for a desk **calculator**. **Ted Hoff**, at Intel, said that it could be done more simply, with one of them doing the thinking and **programs** telling it what to do. **Federico Faggin**, with **Masatoshi Shima** from Busicom, turned the idea into something that worked. The contract gave all the rights to Busicom, and Intel had to pay **$60,000** to be let out of it. Its managers were then nervous of **advertising** the chip, for fear that customers would find it **confusing**.",
+      "wiki": "Intel 4004",
+      "youtube": "Intel 4004 first microprocessor history Faggin",
+      "source": "https://en.wikipedia.org/wiki/Intel_4004",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Federico Faggin"
+      ]
+    },
+    {
+      "id": "1971-11-20-play-away",
+      "date": "1971-11-20",
+      "topic": "film",
+      "text": "20 November saw the first ***Play Away***, on BBC2, on a Saturday afternoon. It was the elder sister of ***Play School***, which was for the very young and went at a gentle pace. This one was noisy, and had songs, games and a great many **jokes**, rather like a show at the end of a pier. **Brian Cant** was in charge, and **Jonathan Cohen** sat at the piano. The others who took part over the years included **Toni Arthur**, **Derek Griffiths**, **Floella Benjamin** and **Johnny Ball**. **Jeremy Irons** was on it as well, and so were **Tony Robinson** and **Julie Covington**. It ran until **1984**. Much of the early part of it is thought to be **lost**, though not, on the whole, the **jokes**.",
+      "wiki": "Play Away",
+      "youtube": "Play Away BBC 1970s Brian Cant titles",
+      "source": "https://en.wikipedia.org/wiki/Play_Away",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-11-22-cairngorm-disaster",
+      "date": "1971-11-22",
+      "topic": "sport",
+      "text": "22 November saw the end of the worst accident in the history of **British mountaineering**. Six pupils of **Ainslie Park** school in Edinburgh, all aged **15**, had gone out on the high **Cairngorms** with two young leaders, for a two-day walk to practise finding their way. A **blizzard** came down. They tried to reach the **Curran** shelter, a small hut on the plateau, did not reach it, and spent **two nights** in the open. **Catherine Davidson**, who was 21, went for help, and was found on her **hands and knees**. When the rescuers reached the rest, five of the children and an assistant, **Shelagh Sunderland**, who was 18, were dead of **exposure**. One boy was alive. There were strict new rules for people who take schools into the hills. The hut was pulled down in **1975**, because it **tempted** people.",
+      "wiki": "Cairngorm Plateau disaster",
+      "youtube": "Cairngorm Plateau disaster 1971 documentary",
+      "source": "https://en.wikipedia.org/wiki/Cairngorm_Plateau_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-11-24-db-cooper",
+      "date": "1971-11-24",
+      "topic": "politics",
+      "text": "24 November saw a man in a suit and a **black tie** hijack a **Boeing 727** on its way from Portland to Seattle. He had bought a ticket as **Dan Cooper**, and ordered a **bourbon and 7-Up**. Then he handed a note to the stewardess, **Florence Schaffner**. She took it for his telephone number, and put it in her bag **unread**. He leaned over and advised her to look at it. He had a **bomb**. In Seattle he exchanged the other 35 passengers for **$200,000** and four **parachutes**. He told the crew to fly to Mexico, let down the steps at the **back** of the aircraft, and jumped into the night. A reporter got his name wrong, so he is known as **D. B. Cooper**. A little of the money was found by a river in **1980**. He **was not**.",
+      "wiki": "D. B. Cooper",
+      "youtube": "D. B. Cooper hijacking 1971 documentary",
+      "source": "https://en.wikipedia.org/wiki/D._B._Cooper",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1971-11-28-chiswick-refuge",
+      "date": "1971-11-28",
+      "topic": "politics",
+      "text": "November saw a small house in **Belmont Terrace**, in west London, open its door to women whose husbands beat them. **Erin Pizzey** had set it up, and it was the first of its kind in the modern world. It was called **Chiswick Women's Aid**. The authorities were not helpful. Pizzey opened other houses all the same, sometimes simply by occupying **empty buildings**, and in **1975** she took over a hotel in **Richmond**. In that year the MP **Jack Ashley** told the Commons that she had been the first to **identify** the problem. She later fell out with the movement that grew up around it. The charity is now called **Refuge**, and is the largest in the **country**.",
+      "wiki": "Erin Pizzey",
+      "youtube": "Erin Pizzey Chiswick Women's Aid refuge 1971 Scream Quietly",
+      "source": "https://en.wikipedia.org/wiki/Erin_Pizzey",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Refuge (United Kingdom charity)",
+        "1971 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19711121/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Coz I Luv You",
+          "by": "Slade"
+        },
+        {
+          "pos": 2,
+          "title": "Jeepster",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 3,
+          "title": "Ernie (The Fastest Milkman in the West)",
+          "by": "Benny Hill"
+        },
+        {
+          "pos": 4,
+          "title": "Gypsys, Tramps and Thieves",
+          "by": "Cher"
+        },
+        {
+          "pos": 5,
+          "title": "Johnny Reggae",
+          "by": "The Piglets"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Galaxy Game",
+    "developer": "Bill Pitts and Hugh Tuck",
+    "publisher": "Mini-Computer Applications",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Ten cents a go on a $14,000 computer",
+    "gameplay": "Two ships, the **needle** and the **wedge**, circle a **star**, whose gravity pulls at them both. Each player tries to shoot the other without falling in. ***Galaxy Game*** is a version of ***Spacewar!***, the students' game of 1962, with one addition, which was a **coin slot**. A game cost **ten cents**, or you could have three for a **quarter**. **Bill Pitts** and **Hugh Tuck** put it in the students' union at **Stanford University**. *Computer Space* had been tried in a bar not far away a few weeks before. That one saved money by doing without a computer. This one **had** a computer, a **PDP-11** that cost about **$14,000**, on the end of a cable. At ten cents a time, that is a great many **games**.",
+    "reception": "The crowd stood **\"ten-deep\"** to watch. A second machine replaced it in **June 1972**, which could run several games at once.",
+    "impact": "It stayed at Stanford until **1979**. Only two were ever built. The second belongs to the **Computer History Museum**, in California.",
+    "wiki": "Galaxy Game",
+    "youtube": "Galaxy Game 1971 Stanford Bill Pitts Computer History Museum",
+    "source": "https://en.wikipedia.org/wiki/Galaxy_Game"
+  }
+};
+window.ALL_DATA['1971-12'] = {
+  "month": "1971-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1971-12-04-mcgurks-bar",
+      "date": "1971-12-04",
+      "topic": "politics",
+      "text": "4 December saw a bomb destroy **McGurk's Bar**, in north **Belfast**. **Fifteen** people were killed, all of them Catholic civilians, and two were **children**. It was the worst attack in the city during the Troubles. **Patrick McGurk** and his family lived upstairs. His wife, **Philomena**, and their daughter were among the dead. The bomb had been left by the **Ulster Volunteer Force**, a loyalist group. The police and the army said that it belonged to the **IRA** and had gone off inside by accident, which put the blame on the **customers**, and they went on saying so when the evidence pointed elsewhere. A member of the UVF was sent to prison for it in **1977**. A later report found that the police had been **biased** in favour of their own story, and that it had held up their **inquiry**.",
+      "wiki": "McGurk's Bar bombing",
+      "youtube": "McGurk's Bar bombing 1971 Belfast documentary",
+      "source": "https://en.wikipedia.org/wiki/McGurk's_Bar_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-12-04-montreux-fire",
+      "date": "1971-12-04",
+      "topic": "music",
+      "text": "4 December saw the casino at **Montreux**, in Switzerland, burn to the ground during a concert by **Frank Zappa**. A member of the audience had fired a **flare gun** at the ceiling, which was covered in **rattan**. No one was badly hurt. Among those watching was the group **Deep Purple**, who had come to make a record there as soon as Zappa had gone. They stood at the window of their hotel and saw the smoke spread across **Lake Geneva**. A few days later the bass player, **Roger Glover**, woke up with the words **\"smoke on the water\"** in his head. They finished up recording in the corridors of an empty **hotel**, and the song says exactly what **happened**. **Ritchie Blackmore** supplied a riff of four notes. Those four notes have a good claim to be the best known in **rock**.",
+      "wiki": "Smoke on the Water",
+      "youtube": "Deep Purple Smoke on the Water Montreux casino fire 1971",
+      "source": "https://en.wikipedia.org/wiki/Smoke_on_the_Water",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1971-12-06-gotch-goulet",
+      "date": "1971-12-06",
+      "topic": "wrestling",
+      "text": "6 December saw **Karl Gotch** and **René Goulet** win the **WWWF** world tag team title at **Madison Square Garden**. They beat **Luke Graham** and **Tarzan Tyler**, the first champions, in **two straight falls**. Gotch was born in Belgium, wrestled in the **1948 Olympics**, and learned the hard end of the business at the **Snake Pit** gymnasium in Wigan. In **Japan**, where he taught a whole generation, he became known as a **god of wrestling**. In America he was one half of a tag team. The other, Goulet, was a Canadian, and was billed as the **Number One Frenchman**. They kept the title until **1 February 1972**. It was a short reign for a **god**.",
+      "wiki": "Karl Gotch",
+      "youtube": "Karl Gotch Rene Goulet WWWF tag team champions 1971",
+      "source": "https://en.wikipedia.org/wiki/Karl_Gotch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Rene Goulet",
+        "Tarzan Tyler"
+      ]
+    },
+    {
+      "id": "1971-12-10-gabor-nobel",
+      "date": "1971-12-10",
+      "topic": "science",
+      "text": "10 December saw **Dennis Gabor** receive the **Nobel Prize** in physics, for the **hologram**. He was born in **Budapest**, worked in Berlin, and left when Hitler came to power. The **British Thomson-Houston** company gave him a job in **Rugby**. He had the idea there in **1947**, when he was trying to improve the electron microscope. An ordinary photograph records how bright the light is. Gabor saw that if you could record **all** the information in it, you could have the whole object back, in three dimensions. There was no light suitable for doing it properly until the **laser** was invented, in 1960, and the first real ones were made in **1964**. He had by then been a professor at **Imperial College** for years. It had been a long wait for the **bulb**.",
+      "wiki": "Dennis Gabor",
+      "youtube": "Dennis Gabor holography Nobel Prize 1971",
+      "source": "https://en.wikipedia.org/wiki/Dennis_Gabor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-12-11-ernie",
+      "date": "1971-12-11",
+      "topic": "music",
+      "text": "December saw **Benny Hill** at No. 1 with ***Ernie (The Fastest Milkman in the West)***, and he stayed there for **four weeks**, Christmas included. Ernie drives a horse called **Trigger**. He is in love with **Sue**, a widow, at 22 **Linley Lane**, and so is **Two-Ton Ted** from Teddington, who delivers the bread. They fight a duel with what they have on their carts. Ernie is struck by a **rock cake**, and finished off by a stale **pork pie**. Hill knew the work. He had been a milkman himself, for **Hann's Dairies** in **Eastleigh**, in Hampshire, and the Market Street in the song is a real one. He won an **Ivor Novello** award. In 2006 **David Cameron** chose it as one of his records for a **desert island**.",
+      "wiki": "Ernie (The Fastest Milkman in the West)",
+      "youtube": "Benny Hill Ernie The Fastest Milkman in the West",
+      "source": "https://en.wikipedia.org/wiki/Ernie_(The_Fastest_Milkman_in_the_West)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1971 in British music"
+      ]
+    },
+    {
+      "id": "1971-12-16-mangrove-nine",
+      "date": "1971-12-16",
+      "topic": "politics",
+      "text": "16 December saw nine black men and women cleared at the end of a trial in London, of inciting a **riot**. **Frank Crichlow**, from Trinidad, ran the **Mangrove**, a restaurant in **Notting Hill** where black **writers** and campaigners met. The police kept raiding it for drugs, for which there was no evidence. In August 1970 **150** people marched to the police station to protest, and there was a fight. The trial lasted for **55 days**. Two of the nine, **Darcus Howe** and **Altheia Jones-LeCointe**, defended themselves. The jury was out for more than **eight hours**. Four were given suspended sentences for lesser offences. The judge, **Edward Clarke**, said that there had been evidence of **racial hatred** on both sides. No judge had said that of the **Metropolitan Police** before, and it tried to have the remark **withdrawn**.",
+      "wiki": "Mangrove Nine",
+      "youtube": "Mangrove Nine trial 1971 documentary Darcus Howe",
+      "source": "https://en.wikipedia.org/wiki/Mangrove_Nine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1971-12-24-juliane-koepcke",
+      "date": "1971-12-24",
+      "topic": "politics",
+      "text": "24 December saw **LANSA Flight 508** break up in a thunderstorm over **Peru**, after being struck by **lightning**. **Juliane Koepcke**, who was **17** and had left school the day before, fell from the sky into the **Amazon** forest, still strapped to her row of seats. She woke with a broken collarbone and a few cuts. Her parents were **zoologists**, and she had lived with them at their research station in the forest. She knew that a stream leads to a **river**. She followed one, and after **nine days** came to a camp that belonged to some **woodcutters**, who found her there. The other **91** people on the aeroplane died, including her mother, **Maria**. Her father had advised them not to use that **airline**. She became a biologist **herself**, and went back there to study **bats**.",
+      "wiki": "Juliane Koepcke",
+      "youtube": "Juliane Koepcke LANSA Flight 508 survivor Wings of Hope",
+      "source": "https://en.wikipedia.org/wiki/Juliane_Koepcke",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "LANSA Flight 508"
+      ]
+    },
+    {
+      "id": "1971-12-24-ghost-story-for-christmas",
+      "date": "1971-12-24",
+      "topic": "film",
+      "text": "24 December saw BBC1 show ***The Stalls of Barchester***, and begin a tradition of frightening people just before **Christmas dinner**. **Robert Hardy** plays an archdeacon who has got his post by **murder**. A carving in the cathedral stalls, and a large black **cat**, see to it that he does not enjoy it. It came from a story by **M. R. James**, published in **1911**. **Lawrence Gordon Clark**, who made it, had worked in documentaries, and filmed it at **Norwich Cathedral** and not in a studio. ***A Ghost Story for Christmas*** came back every year until **1978**, and it has been revived several times since **2005**. The first five were all by **James**. The cat is not **credited**.",
+      "wiki": "The Stalls of Barchester",
+      "youtube": "The Stalls of Barchester 1971 Ghost Story for Christmas Robert Hardy",
+      "source": "https://en.wikipedia.org/wiki/The_Stalls_of_Barchester",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "A Ghost Story for Christmas",
+        "1971 in British television"
+      ]
+    },
+    {
+      "id": "1971-12-25-morecambe-and-wise-previn",
+      "date": "1971-12-25",
+      "topic": "film",
+      "text": "25 December saw the ***Morecambe & Wise*** Christmas show on BBC1, in which **André Previn**, the conductor of the **London Symphony Orchestra**, was asked to accompany **Eric Morecambe** in Grieg's **Piano Concerto**. He had been told to expect Yehudi Menuhin. Eric called him **\"Andrew Preview\"**, and played something that Grieg might not have known. When Previn told him that he was playing all the wrong notes, Eric took hold of him by the lapels and explained that he was playing all the **right** notes, but not necessarily in the right **order**. It is often said that Previn learned his lines in a **taxi** from the airport. In fact there had been **two days** of rehearsals. In the same show **Shirley Bassey** sang *Smoke Gets in Your Eyes*, and **Glenda Jackson** did a medley from the great Hollywood **musicals**. Previn was back the next **Christmas**.",
+      "wiki": "The Morecambe & Wise Show (1968 TV series)",
+      "youtube": "Morecambe and Wise Andre Previn Grieg Piano Concerto 1971",
+      "source": "https://en.wikipedia.org/wiki/The_Morecambe_&_Wise_Show_(1968_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "André Previn",
+        "Morecambe and Wise"
+      ]
+    },
+    {
+      "id": "1971-12-30-diamonds-are-forever",
+      "date": "1971-12-30",
+      "topic": "film",
+      "text": "30 December saw ***Diamonds Are Forever*** open in Britain, with **Sean Connery** as **James Bond** again. He had given up the part, and **George Lazenby** had played it once and left. The producers tried other people, and had an American, **John Gavin**, under contract. **United Artists** wanted Connery, and paid him **$1.25 million**, which was a record, and promised to back two films of his choice. He used the money to start a **trust** for Scottish artists. Gavin was paid **in full** for not doing it. **Guy Hamilton** directed, **Shirley Bassey** sang the title song, and much of it was filmed in **Las Vegas**. It made a great deal of money. Connery's successor, in 1973, was **Roger Moore**, who had by then finished being **persuasive**.",
+      "wiki": "Diamonds Are Forever (film)",
+      "youtube": "Diamonds Are Forever 1971 trailer Sean Connery",
+      "source": "https://en.wikipedia.org/wiki/Diamonds_Are_Forever_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1971 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19711219/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ernie (The Fastest Milkman in the West)",
+          "by": "Benny Hill"
+        },
+        {
+          "pos": 2,
+          "title": "Jeepster",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 3,
+          "title": "Coz I Luv You",
+          "by": "Slade"
+        },
+        {
+          "pos": 4,
+          "title": "Theme from Shaft",
+          "by": "Isaac Hayes"
+        },
+        {
+          "pos": 5,
+          "title": "No Matter How I Try",
+          "by": "Gilbert O'Sullivan"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Oregon Trail",
+    "developer": "Don Rawitsch, Bill Heinemann and Paul Dillenberger",
+    "publisher": "None (school project)",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Strategy",
+    "headline": "You have died of history",
+    "gameplay": "The year is **1847**, and you are taking a family by covered wagon from **Independence**, Missouri, to **Oregon City**. ***The Oregon Trail*** begins at the shops, where you divide your money between **oxen**, food, bullets, clothes and other supplies. After that comes a fortnight at a time, for up to **twelve** turns. You choose whether to hunt, to stop at a fort or to press on. To shoot, you must type **BANG**, quickly and without a mistake. Storms, illness and broken wheels arrive **unasked**. **Don Rawitsch** was a student teacher in **Minneapolis** who needed something for a history class. His friends **Bill Heinemann** and **Paul Dillenberger** wrote the program, in **two weeks**. It ran on a teleprinter in what had been the **caretaker's cupboard**.",
+    "reception": "The class formed **queues** for it, and stayed on after school. At the end of the term Rawitsch **deleted** it, and kept a copy on paper.",
+    "impact": "He typed it in again in **1974**, and it went to schools all over **Minnesota**, and then America. The series has sold **65 million** copies.",
+    "wiki": "The Oregon Trail (1971 video game)",
+    "youtube": "The Oregon Trail 1971 original teletype version Rawitsch",
+    "source": "https://en.wikipedia.org/wiki/The_Oregon_Trail_(1971_video_game)"
+  }
+};
 window.ALL_DATA['1972-01'] = {
   "month": "1972-01",
   "region": "UK",
