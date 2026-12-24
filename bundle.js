@@ -61286,3 +61286,3154 @@ window.ALL_DATA['2008-12'] = {
     "source": "https://en.wikipedia.org/wiki/Prince_of_Persia_(2008_video_game)"
   }
 };
+window.ALL_DATA['2009-01'] = {
+  "month": "2009-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-01-05-waterford-wedgwood",
+      "date": "2009-01-05",
+      "topic": "business",
+      "text": "5 January saw the best china go **bust**. Waterford Wedgwood made the bowls and the plates that people were given when they got married, and kept in a cupboard, and did not eat off. **Josiah Wedgwood** had begun his half of it in **1759**. There were debts, and the money that the banks wanted was not there, and the shares had gone down to a thousandth of a cent in the autumn. So the receivers came in. An American company bought the main parts a few weeks later. The trouble with a thing that lasts for **ever** is that nobody needs to buy another one.",
+      "wiki": "Waterford Wedgwood",
+      "youtube": "Waterford Wedgwood receivership 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Waterford_Wedgwood",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Wedgwood"
+      ]
+    },
+    {
+      "id": "2009-01-07-pietersen-and-moores",
+      "date": "2009-01-07",
+      "topic": "sport",
+      "text": "7 January saw England lose the cricket captain and the coach on the same **day**. **Kevin Pietersen** had been the captain since August. That came to three Tests and nine one-day matches. He did not get on with **Peter Moores**, who was in charge of teaching them, and he had let people know. One of them would have to go, and so the board saw to it that they **both** did. Andrew Strauss was given the job. Pietersen went back to being one of the others, and in his first innings after that he made **97**, which is the way that things generally went with him.",
+      "wiki": "Kevin Pietersen",
+      "youtube": "Kevin Pietersen resigns England captain Peter Moores 2009",
+      "source": "https://en.wikipedia.org/wiki/Kevin_Pietersen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-01-09-dave-dee",
+      "date": "2009-01-09",
+      "topic": "deaths",
+      "text": "9 January saw **Dave Dee** die, aged 67. The others were Dozy, Beaky, Mick and **Tich**, and you had to say it in that order. They were at number one in 1968 with *The Legend of **Xanadu***. Before that he was a police cadet in Wiltshire. In 1960 he was one of the first to get to the car crash that killed **Eddie Cochran**, and the guitar was put away at the station, and he learned to play on it in the evenings. He looked after other people's records later on. Then he was a **magistrate**. He went on singing with the band almost until the end.",
+      "wiki": "Dave Dee",
+      "youtube": "Dave Dee Dozy Beaky Mick and Tich The Legend of Xanadu",
+      "source": "https://en.wikipedia.org/wiki/Dave_Dee",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dave Dee, Dozy, Beaky, Mick & Tich"
+      ]
+    },
+    {
+      "id": "2009-01-11-david-vine",
+      "date": "2009-01-11",
+      "topic": "deaths",
+      "text": "11 January saw **David Vine** die, aged 74. He did the snooker. He did ***Ski Sunday*** as well, for eighteen years, and *It's a Knockout*, *A Question of Sport*, *Superstars* and *Miss World*, and if it was on the BBC and somebody could **win** it, he had probably been there. He came from Devon, and he was on the local television down in the South West, and he went and worked for BBC Two and did not mention it to **them**. You could not get BBC Two down there then, and so they had not noticed. The *Daily Mail* told them. He had to leave after **that**.",
+      "wiki": "David Vine",
+      "youtube": "David Vine Ski Sunday titles BBC",
+      "source": "https://en.wikipedia.org/wiki/David_Vine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-01-13-patrick-mcgoohan",
+      "date": "2009-01-13",
+      "topic": "deaths",
+      "text": "13 January saw **Patrick McGoohan** die, aged 80. He was ***Danger Man*** first. He would only do it if the man used his brains before he used a gun, and there was to be no **kissing**. They asked him about being James Bond, and he said no to that. For a time nobody on British television was paid more. Then he made ***The Prisoner***, where he wakes up in a village and they have taken his name away and given him a number, which was **six**. It was done at Portmeirion. He was in *Columbo* a good many times after that, and won two **Emmys** for it.",
+      "wiki": "Patrick McGoohan",
+      "youtube": "The Prisoner opening titles Patrick McGoohan",
+      "source": "https://en.wikipedia.org/wiki/Patrick_McGoohan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-01-15-miracle-on-the-hudson",
+      "date": "2009-01-15",
+      "topic": "business",
+      "text": "15 January saw an aeroplane come down in the river at **New York**, on purpose. It had only just taken off when it met some **geese**, and both of the engines stopped. The captain was Chesley Sullenberger, whom they call **Sully**. He could not get to an airport. So he put it down on the Hudson, next to Manhattan, in less than four minutes from start to finish. There were 155 people, and they stood on the wings and the slides, some of them up to the knees, and the boats came over. All of them **lived**. He walked up and down the inside twice, to be sure that he had not left **anybody**.",
+      "wiki": "US Airways Flight 1549",
+      "youtube": "Miracle on the Hudson Flight 1549 Sullenberger 2009",
+      "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-01-15-third-runway",
+      "date": "2009-01-15",
+      "topic": "politics",
+      "text": "15 January saw the government say yes to a third **runway** at Heathrow. The man who told them was Geoff Hoon. There was a village called **Sipson** in the way, and there would be nothing left of it. The MP for round there was **John McDonnell**, and he wanted to know why nobody was going to have a vote. He went and picked up the **mace**, which is the big gold stick, and you must not, and he put it down on an empty bench. He said that it was a disgrace to the democracy of this country. The next government called it all **off** in 2010, and it has been back since.",
+      "wiki": "Expansion of Heathrow Airport",
+      "youtube": "Heathrow third runway January 2009 John McDonnell mace",
+      "source": "https://en.wikipedia.org/wiki/Expansion_of_Heathrow_Airport",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "John McDonnell"
+      ]
+    },
+    {
+      "id": "2009-01-16-john-mortimer",
+      "date": "2009-01-16",
+      "topic": "deaths",
+      "text": "16 January saw **John Mortimer** die, aged 85. He was a barrister, and he wrote plays and stories besides, and he made up **Rumpole**, who was one as well. He spoke up in court for people who had published things that they should **not** have. When he was at school he joined the Communists, and he was the only one. His father did divorces, and had gone **blind** after he hit his head on a taxi, and went on doing them. It was he who told the young John to think of his poor **wife**, and take up the law, as it gets you out of the house.",
+      "wiki": "John Mortimer",
+      "youtube": "John Mortimer Rumpole of the Bailey interview",
+      "source": "https://en.wikipedia.org/wiki/John_Mortimer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-01-18-tony-hart",
+      "date": "2009-01-18",
+      "topic": "deaths",
+      "text": "18 January saw **Tony Hart** die, aged 83. He drew the sort of thing that you could do **yourself**, and then he would go down to a beach and do one that was as big as the beach. There was the Gallery, where they put up yours, with that tune, and there was **Morph**, who was made of Plasticine and got under his feet. It was he who drew the ship on the ***Blue Peter*** badge. He had wanted a penny for each, and they gave him £100 and that was that. He had some strokes, and lost the use of his **hands**. In March some people took about two hundred Morphs to the Tate Modern, for him.",
+      "wiki": "Tony Hart",
+      "youtube": "Tony Hart Morph Take Hart gallery",
+      "source": "https://en.wikipedia.org/wiki/Tony_Hart",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Morph (TV series)"
+      ]
+    },
+    {
+      "id": "2009-01-20-obama-inauguration",
+      "date": "2009-01-20",
+      "topic": "politics",
+      "text": "20 January saw **Barack Obama** made President, in front of more people than you could count. They let them have the whole of the **Mall**, right to the far end, and that had not been done before. He had to say some words after the Chief Justice, who was called **John Roberts**. They have been the same words since the Constitution. The judge got them a little bit wrong, and then it was a question of whether he was the President at **all**. So on the next day the two of them got together, and did it **again**. A rich man from Virginia gave a ball for people who could not have afforded to **go** to one.",
+      "wiki": "First inauguration of Barack Obama",
+      "youtube": "Barack Obama inauguration oath January 2009",
+      "source": "https://en.wikipedia.org/wiki/First_inauguration_of_Barack_Obama",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-01-25-royal-rumble-2009",
+      "date": "2009-01-25",
+      "topic": "wrestling",
+      "text": "25 January saw **Randy Orton** win the *Royal Rumble*, in Detroit. He had been in it since number eight. He had two **friends** in there at the end, Cody Rhodes and Ted DiBiase, and that was a help, and he threw out Triple H, who had come in just before him. **Santino Marella** was number 28. He got in, and Kane put him out, and that took **one second**, and nobody has been quicker. Jeff Hardy was the champion that night. He was fighting Edge, and then his own brother **Matt** came down, and hit him on the head with a chair. So that was Edge's belt.",
+      "wiki": "Royal Rumble (2009)",
+      "youtube": "Royal Rumble 2009 Randy Orton wins Santino one second",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-01-29-john-martyn",
+      "date": "2009-01-29",
+      "topic": "deaths",
+      "text": "29 January saw **John Martyn** die, in Ireland, aged 60. He was called Iain McGeachy, really, and was born in Surrey, and he could sound **Scottish** or he could sound like the south of England, and it depended whom he was talking to. He put an ordinary guitar through a machine that played it back after you, over and **over**. ***Solid Air*** was the one that everybody had. He drank, and he was not kind to those who lived with him, and one of his wives has written about that. They took his right **leg** off, below the knee. He had been given the OBE only weeks before, and never got to pick it **up**.",
+      "wiki": "John Martyn",
+      "youtube": "John Martyn May You Never Old Grey Whistle Test",
+      "source": "https://en.wikipedia.org/wiki/John_Martyn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20090111/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Just Dance",
+          "by": "Lady Gaga featuring Colby O'Donis"
+        },
+        {
+          "pos": 2,
+          "title": "Broken Strings",
+          "by": "James Morrison featuring Nelly Furtado"
+        },
+        {
+          "pos": 3,
+          "title": "Hallelujah",
+          "by": "Alexandra Burke"
+        },
+        {
+          "pos": 4,
+          "title": "Run",
+          "by": "Leona Lewis"
+        },
+        {
+          "pos": 5,
+          "title": "Use Somebody",
+          "by": "Kings of Leon"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 24 January, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-wii-fit-sales-climb-21/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Call of Duty: World at War",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Skate 2",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "FIFA 09",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "The Lord of the Rings: Conquest",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 January 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 January 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20090102&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Yes Man",
+          "by": "£2,223,950, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Bedtime Stories",
+          "by": "£1,860,644, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Madagascar: Escape 2 Africa",
+          "by": "£1,665,577, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Australia",
+          "by": "£1,511,723, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Twilight",
+          "by": "£1,372,655, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Skate 2",
+    "developer": "EA Black Box",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3"
+    ],
+    "genre": "Sports",
+    "headline": "Let Out After Five Years, Straight Back on the Board",
+    "gameplay": "In the other skateboarding games you press a button, and he jumps. In this one you have to do it with the **stick**. You pull it back and then flick it, as if it were his foot, and if you flick it a bit crooked he does something **else**. The city has had some earthquakes, and has been built again, and there are guards, who do not care for you. You can put down ramps and rails wherever you want them, and make your own **spot**, and send it to people to see if they can beat you.",
+    "reception": "The critics were favourable. One of them said that the control was **good**, but that it would be too hard for people who only wanted a quick go.",
+    "impact": "There was a third one, the year **after**. In this one you are somebody who has just come out of prison, having been there since the end of the last.",
+    "wiki": "Skate 2",
+    "youtube": "Skate 2 2009 trailer",
+    "source": "https://en.wikipedia.org/wiki/Skate_2"
+  }
+};
+window.ALL_DATA['2009-02'] = {
+  "month": "2009-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-02-02-february-snow",
+      "date": "2009-02-02",
+      "topic": "science",
+      "text": "2 February saw the most snow for **eighteen** years, and nobody went to work. There was a foot of it on the North Downs. In London they took off all the **buses**, every one, after twenty of them had slid off the road the night before. Heathrow was shut, and so were a great many **schools**. The trains from Kent did not come at all. They said that London did not have enough snowploughs, and that was true, and it had not needed one since 1991. A good few people made a **snowman** in the road instead. By the end of the week it was lying over most of the country.",
+      "wiki": "February 2009 British Isles snowfall",
+      "youtube": "London snow 2 February 2009 buses cancelled",
+      "source": "https://en.wikipedia.org/wiki/February_2009_British_Isles_snowfall",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-02-05-calzaghe-retires",
+      "date": "2009-02-05",
+      "topic": "sport",
+      "text": "5 February saw **Joe Calzaghe** say that he was not going to box any more. He had done it 46 times, and won **46**. Hardly any champion has ever stopped without somebody stopping him first. He was from Newbridge, in Wales, and his father Enzo came from **Sardinia**, and showed him how, and made him his first punchbag out of an old **carpet**. He was bullied at school. He beat Mikkel Kessler at the Millennium Stadium, and then he went to America, and beat Bernard Hopkins and Roy Jones there. In the autumn he was on *Strictly Come **Dancing***, with a Russian.",
+      "wiki": "Joe Calzaghe",
+      "youtube": "Joe Calzaghe retires undefeated 46-0",
+      "source": "https://en.wikipedia.org/wiki/Joe_Calzaghe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-02-10-satellites-collide",
+      "date": "2009-02-10",
+      "topic": "science",
+      "text": "10 February saw two **satellites** bump into each other, nearly five hundred miles above Siberia. There is a lot of room up **there**. One was American, and was for telephones, and it was working. The other was **Russian**, and had been switched off years ago, and was only going round. They were doing seven miles a second. There had never been two whole ones that had hit each other like that, and afterwards there were neither. There were more than two **thousand** pieces instead, big enough to see from here, and they have kept an eye on those ever since, because the pieces go round as **well**.",
+      "wiki": "2009 satellite collision",
+      "youtube": "Iridium 33 Kosmos 2251 satellite collision 2009",
+      "source": "https://en.wikipedia.org/wiki/2009_satellite_collision",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-02-13-edward-upward",
+      "date": "2009-02-13",
+      "topic": "deaths",
+      "text": "13 February saw **Edward Upward** die, aged 105. They thought that he was the oldest writer in the country. He was at school with Christopher **Isherwood**, and then at Cambridge with him, and the two of them made up a town called Mortmere, where the people were very peculiar and did dreadful things, and it was a way of being rude about the ones they had to have dinner **with**. He knew Auden too. Then he joined the **Communists**, and his books grew a good deal plainer. The rest of that lot were famous, and he was not very. He had been at it for more than eighty **years**.",
+      "wiki": "Edward Upward",
+      "youtube": "Edward Upward Christopher Isherwood Mortmere",
+      "source": "https://en.wikipedia.org/wiki/Edward_Upward",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1,
+      "also": [
+        "Christopher Isherwood"
+      ]
+    },
+    {
+      "id": "2009-02-15-no-way-out-2009",
+      "date": "2009-02-15",
+      "topic": "wrestling",
+      "text": "15 February saw **Edge** lose the championship, and go home with a different one, on the same **night**. It was in Seattle. He was in a cage with five others, and Triple H won that. There was a second cage, later, and he was not in it. **Kofi Kingston** was. As Kofi was walking down to get in, Edge came up and knocked him over, and went inside instead, and shut the **door**. He got rid of Rey Mysterio last, and that was John Cena's belt gone. Before that Randy Orton had beaten **Shane McMahon**, whose father he had lately attacked. They were busy evenings, for them.",
+      "wiki": "No Way Out (2009)",
+      "youtube": "No Way Out 2009 Edge attacks Kofi Kingston Elimination Chamber",
+      "source": "https://en.wikipedia.org/wiki/No_Way_Out_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-02-15-the-fear",
+      "date": "2009-02-15",
+      "topic": "music",
+      "text": "15 February saw **Lily Allen** at number one, with ***The Fear***. It was in its third week, and it had four, and that was as long as anybody managed that **year**. She sings it very sweetly. It is somebody who wants to be rich, and to be in the **papers**, and it takes you a minute to see that she does not mean it. She had put it on her page on the computer the spring before, when it was called *I Don't **Know***. Behind her was Lady Gaga, of whom we were going to hear more.",
+      "wiki": "The Fear (Lily Allen song)",
+      "youtube": "Lily Allen The Fear video",
+      "source": "https://en.wikipedia.org/wiki/The_Fear_(Lily_Allen_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-02-19-kelly-groucutt",
+      "date": "2009-02-19",
+      "topic": "deaths",
+      "text": "19 February saw **Kelly Groucutt** die, in Worcester, aged 63. He played the bass in the **Electric Light Orchestra**, and sang the bits up at the top. He came from Coseley. Jeff Lynne heard him with another band, in Birmingham, and asked him. He was called **Michael**, but they had had several of those, and they told him that he must be something else, and Kelly was from school. He was on *Out of the **Blue***, and *Discovery*. After that he was not on the records so much, and he went to law about it, and they gave him £300,000, and he said later on that he was sorry he had **done** it.",
+      "wiki": "Kelly Groucutt",
+      "youtube": "Kelly Groucutt ELO bass live Wembley 1978",
+      "source": "https://en.wikipedia.org/wiki/Kelly_Groucutt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-02-22-slumdog-oscars",
+      "date": "2009-02-22",
+      "topic": "film",
+      "text": "22 February saw ***Slumdog Millionaire*** win eight **Oscars**. It is about a boy from the slums in Mumbai, who is on *Who Wants to Be a Millionaire?*, and knows all the answers, and so they think that he must have **cheated**. Danny Boyle made it. It did not cost much, as those things go, and it went on to take $378 million. **Kate Winslet** had one as well, for *The Reader*. Heath Ledger won it for the Joker, and he had been dead for a year. That had only ever happened to an actor **once** before. Hugh Jackman was in charge of the evening, and it was his first time.",
+      "wiki": "81st Academy Awards",
+      "youtube": "Slumdog Millionaire wins Best Picture Oscars 2009",
+      "source": "https://en.wikipedia.org/wiki/81st_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Slumdog Millionaire",
+        "Kate Winslet"
+      ]
+    },
+    {
+      "id": "2009-02-26-wendy-richard",
+      "date": "2009-02-26",
+      "topic": "deaths",
+      "text": "26 February saw **Wendy Richard** die, aged 65. She was Miss **Brahms** in *Are You Being Served?*, in all 69 of them, and then she was **Pauline Fowler** in *EastEnders* for twenty-one years, and you would not have known that it was the same woman. She talked like a Londoner, and came from Middlesbrough. In 1962 she was at number one, as the girl who does not want to ***Come Outside***. She was in *Dad's Army* as well, with Private Walker. She had cancer three times. The last time it had gone everywhere, and she let them make a **film** about that.",
+      "wiki": "Wendy Richard",
+      "youtube": "Wendy Richard Are You Being Served Miss Brahms",
+      "source": "https://en.wikipedia.org/wiki/Wendy_Richard",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-02-26-fred-the-shred",
+      "date": "2009-02-26",
+      "topic": "business",
+      "text": "26 February saw the Royal Bank of Scotland lose **£24.1 billion**. No British company had lost so much in a year. The man who had been running it was Sir **Fred Goodwin**, and they called him Fred the Shred, because of what he did to other people's **jobs**. He had gone by then. It came out that he had a pension put by, of £16 million, and that he was only fifty. A minister asked if he would care to give some of it **back**. He wrote a letter to say no. In March somebody broke his windows. They took the **Sir** away as well, in the end.",
+      "wiki": "Fred Goodwin",
+      "youtube": "Fred Goodwin RBS pension row 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Fred_Goodwin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20090215/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Fear",
+          "by": "Lily Allen"
+        },
+        {
+          "pos": 2,
+          "title": "Just Dance",
+          "by": "Lady Gaga featuring Colby O'Donis"
+        },
+        {
+          "pos": 3,
+          "title": "Breathe Slow",
+          "by": "Alesha Dixon"
+        },
+        {
+          "pos": 4,
+          "title": "Crack a Bottle",
+          "by": "Eminem featuring Dr. Dre & 50 Cent"
+        },
+        {
+          "pos": 5,
+          "title": "Take Me Back",
+          "by": "Tinchy Stryder featuring Taio Cruz"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 21 February, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-sf4-sets-sales-record/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Street Fighter IV",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Warhammer 40,000: Dawn of War II",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Ben 10: Alien Force",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA 09",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 February 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 February 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20090206&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Curious Case of Benjamin Button",
+          "by": "£2,213,495, new"
+        },
+        {
+          "pos": 2,
+          "title": "He's Just Not That Into You",
+          "by": "£1,913,542, new"
+        },
+        {
+          "pos": 3,
+          "title": "Slumdog Millionaire",
+          "by": "£1,587,819, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Valkyrie",
+          "by": "£632,463, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Revolutionary Road",
+          "by": "£508,956, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Street Fighter IV",
+    "developer": "Capcom / Dimps",
+    "publisher": "Capcom",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3"
+    ],
+    "genre": "Fighting",
+    "headline": "The Old Gang, in Paint",
+    "gameplay": "It is the lot from **1991**, all grown solid, and it still goes along in a flat line, with one on the left and one on the right. There is ink splashed about when anybody means it. There are six buttons, as there always were. The new thing is the **Focus**, where you hold two of them down, and you can take one punch without minding and then give him a bigger one **back**. There are some new people. One is very fat and does kung fu, and one is a cook, and a wrestler.",
+    "reception": "The critics gave it **94**. They did think that the bits of cartoon in between were poor.",
+    "impact": "There had been nobody at **Capcom** who wanted to do another. Yoshinori Ono kept on asking. After this one there was a *Super* one.",
+    "wiki": "Street Fighter IV",
+    "youtube": "Street Fighter IV 2009 trailer",
+    "source": "https://en.wikipedia.org/wiki/Street_Fighter_IV"
+  }
+};
+window.ALL_DATA['2009-03'] = {
+  "month": "2009-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-03-05-this-is-it",
+      "date": "2009-03-05",
+      "topic": "music",
+      "text": "5 March saw **Michael Jackson** come to London, and stand up in front of the reporters, and say that *this is **it***. He was going to do some concerts at the O2, in the summer, and they would be the last that he did here. To begin with there were to be **ten**. So many people wanted to go that it became **fifty**. The computers fell over as soon as they opened, and they sold 750,000 tickets in four hours. The advertisement took up a whole break on ITV. It was to start in July. He died in **June**, eighteen days before the first one.",
+      "wiki": "This Is It (residency)",
+      "youtube": "Michael Jackson This Is It press conference O2 March 2009",
+      "source": "https://en.wikipedia.org/wiki/This_Is_It_(residency)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-03-06-mandelson-custard",
+      "date": "2009-03-06",
+      "topic": "politics",
+      "text": "6 March saw a woman come up to Lord **Mandelson** with a cup, and it had green **custard** in it, and she threw that in his face. He was going to a meeting about being kinder to the climate. She was **Leila Deen**, and she said that he could not very well go to that, and be in favour of another runway at Heathrow. The police gave her a caution, some weeks **later**. He was Business Secretary at the time. He had been sent away from the government twice, and come back **twice**, and it would take more than custard.",
+      "wiki": "Peter Mandelson",
+      "youtube": "Peter Mandelson green custard Leila Deen 2009",
+      "source": "https://en.wikipedia.org/wiki/Peter_Mandelson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-03-07-kepler",
+      "date": "2009-03-07",
+      "topic": "science",
+      "text": "7 March saw a **telescope** go up from Florida, to look for other worlds. It was named after Johannes **Kepler**, who thought that there were not any. It did not move about. It looked at the one patch of sky, with some 150,000 **stars** in it, and waited for one of them to go very slightly dim, because that might be something going past the front. It was a slow way of doing it. A wheel broke, and then another one, and they thought of something else for it to do. By the time that it ran out of **fuel**, in 2018, it had found more than two and a half **thousand**.",
+      "wiki": "Kepler space telescope",
+      "youtube": "Kepler space telescope launch March 2009",
+      "source": "https://en.wikipedia.org/wiki/Kepler_space_telescope",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-03-08-ali-bongo",
+      "date": "2009-03-08",
+      "topic": "deaths",
+      "text": "8 March saw **Ali Bongo** die, aged 79. He had been the president of the Magic **Circle**. His name was William Wallace, and he was a sergeant major's son, from Bangalore, and he dressed up in a sort of eastern costume and was the **Shriek** of Araby. You may have seen him do that, and not known that he did the rest. For years he was the one who worked out the tricks for **David Nixon**, and then for **Paul Daniels**. When a play had to have something vanish in it, or an opera did, they would send for him. He very seldom told anybody **how**.",
+      "wiki": "Ali Bongo (magician)",
+      "youtube": "Ali Bongo magician Shriek of Araby",
+      "source": "https://en.wikipedia.org/wiki/Ali_Bongo_(magician)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-03-13-test-dies",
+      "date": "2009-03-13",
+      "topic": "wrestling",
+      "text": "13 March saw Andrew **Martin** die, in Florida, four days before he would have been 34. He was a wrestler, and he was called **Test**. That was because he used to come out with the microphones, before the show, and say it into them. He was with the **Rock** when he began. He was in the *Corporation*, and he won the tag team belts with Booker T. Somebody next door could see him on the sofa, and that he had not moved. It was a painkiller, and an **accident**. A doctor looked at his brain afterwards, and it had been knocked about too many **times**.",
+      "wiki": "Test (wrestler)",
+      "youtube": "Test WWE wrestler tribute Andrew Martin",
+      "source": "https://en.wikipedia.org/wiki/Test_(wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-03-13-red-nose-day-2009",
+      "date": "2009-03-13",
+      "topic": "film",
+      "text": "13 March saw **Red Nose Day**, and it had got to £57 million by the time that they went to bed. That was **not** all of it, as there was another £2 million in by the afternoon. Some of it was from a mountain. Gary Barlow had gone up **Kilimanjaro**, and taken Cheryl Cole, Alesha Dixon, Fearne Cotton, Chris Moyles and some more, and that came to £3.5 million on its **own**. One person gave six million pounds, and would not say who they were. *Islands in the Stream* was in the shops as well, sung by Uncle Bryn and **Nessa** from *Gavin & Stacey*, with Tom Jones coming in at the end, and it was at number one.",
+      "wiki": "Red Nose Day 2009",
+      "youtube": "Comic Relief 2009 Kilimanjaro Gary Barlow Cheryl Cole Chris Moyles",
+      "source": "https://en.wikipedia.org/wiki/Red_Nose_Day_2009",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Islands in the Stream (song)"
+      ]
+    },
+    {
+      "id": "2009-03-18-natasha-richardson",
+      "date": "2009-03-18",
+      "topic": "deaths",
+      "text": "18 March saw **Natasha Richardson** die, aged 45. She had been learning to ski, in **Quebec**, and she fell, and it had not looked like very much. It was her head. Her mother is Vanessa **Redgrave**, and her grandfather was Sir Michael, and she was married to Liam Neeson. They met in a play in New York. She was there again in 1998, as Sally Bowles in ***Cabaret***, and won a Tony for that. The children would know her from *The Parent **Trap***, where she had the twins. That night the theatres turned their lights **down**, on Broadway and in the West End.",
+      "wiki": "Natasha Richardson",
+      "youtube": "Natasha Richardson Cabaret Tony Award 1998",
+      "source": "https://en.wikipedia.org/wiki/Natasha_Richardson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-03-21-ireland-grand-slam",
+      "date": "2009-03-21",
+      "topic": "sport",
+      "text": "21 March saw **Ireland** win the lot, for the first time since **1948**. They had beaten the other four, and it was Wales last, in Cardiff. Brian **O'Driscoll** got a try and then Tommy Bowe did, and there were two minutes in it. Then Wales went in front, right at the end. **Ronan O'Gara** dropped a goal, and it was 17–15. It was not over, because there was still a penalty, and Stephen Jones had it, from a very long way **out**. If it had gone over there would have been no Grand Slam. It came down **short**.",
+      "wiki": "2009 Six Nations Championship",
+      "youtube": "Ireland Grand Slam 2009 Ronan O'Gara drop goal Wales",
+      "source": "https://en.wikipedia.org/wiki/2009_Six_Nations_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-03-22-jade-goody",
+      "date": "2009-03-22",
+      "topic": "deaths",
+      "text": "22 March saw **Jade Goody** die, aged 27. She was a dental nurse, and she went on ***Big Brother***, and thought that East Anglia was abroad. The papers were horrible. Then they put her on everything. She went on it again in 2007, and was horrible herself, to Shilpa **Shetty**, and she was sorry, and went over to India to be in theirs. It was there that they told her she had **cancer**. She got married in February, and sold the pictures, and it was for her **boys**. A great many young women went and had the test, that they had been putting off, because of **her**.",
+      "wiki": "Jade Goody",
+      "youtube": "Jade Goody tribute Big Brother 2009",
+      "source": "https://en.wikipedia.org/wiki/Jade_Goody",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Celebrity Big Brother (British series 5)"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20090315/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "(Barry) Islands in the Stream",
+          "by": "Vanessa Jenkins & Bryn West featuring Tom Jones & Robin Gibb"
+        },
+        {
+          "pos": 2,
+          "title": "Right Round",
+          "by": "Flo Rida featuring Kesha"
+        },
+        {
+          "pos": 3,
+          "title": "Just Can't Get Enough",
+          "by": "The Saturdays"
+        },
+        {
+          "pos": 4,
+          "title": "Poker Face",
+          "by": "Lady Gaga"
+        },
+        {
+          "pos": 5,
+          "title": "Love Story",
+          "by": "Taylor Swift"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 14 March, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-resi-5-takes-top-spot",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Resident Evil 5",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Tom Clancy's H.A.W.X",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Professor Layton and the Curious Village",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Killzone 2",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 March 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 March 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20090306&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Watchmen",
+          "by": "£3,243,001, new"
+        },
+        {
+          "pos": 2,
+          "title": "Slumdog Millionaire",
+          "by": "£1,289,094, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "Gran Torino",
+          "by": "£1,216,106, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Young Victoria",
+          "by": "£1,016,053, new"
+        },
+        {
+          "pos": 5,
+          "title": "Bolt",
+          "by": "£978,954, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Resident Evil 5",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3"
+    ],
+    "genre": "Horror",
+    "headline": "Bring a Friend",
+    "gameplay": "You are **Chris**, and you have been sent to Africa, where the people have something the matter with them. You may not run and shoot at the same **time**, which is how they like to do it. You have someone with you, and she is called **Sheva**. It is best if she is a friend of yours, with the other half of the screen, because if you are on your own then the machine does her, and gives her ideas. You have nine pockets each. A herb takes up one, and so does a grenade **launcher**.",
+    "reception": "Some people thought that it was **racist**, with who was doing the shooting and who was being shot. The film censors looked into it, and said that it was not.",
+    "impact": "For nine years nothing that **Capcom** made sold better. It was a long way from the creaking house where they began.",
+    "wiki": "Resident Evil 5",
+    "youtube": "Resident Evil 5 2009 trailer",
+    "source": "https://en.wikipedia.org/wiki/Resident_Evil_5"
+  }
+};
+window.ALL_DATA['2009-04'] = {
+  "month": "2009-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-04-01-ian-tomlinson",
+      "date": "2009-04-01",
+      "topic": "politics",
+      "text": "1 April saw **Ian Tomlinson** die, in the City of London, aged 47. He sold the ***Evening Standard***. The leaders of twenty countries had come to talk about the money, and there were crowds in the streets to shout at them, and he was not one of the crowd. He was trying to get home, and the police had closed the way. A policeman hit him from behind, and pushed him over, and a few minutes later he fell **down**. First they said that it was his heart. A week after that the *Guardian* had a **film** of it. The policeman was tried, and let off, and lost his job, and the police did say sorry in the end.",
+      "wiki": "Death of Ian Tomlinson",
+      "youtube": "G20 protests London April 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Death_of_Ian_Tomlinson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "2009 G20 London summit"
+      ]
+    },
+    {
+      "id": "2009-04-04-mon-mome",
+      "date": "2009-04-04",
+      "topic": "sport",
+      "text": "4 April saw **Mon Mome** win the *Grand National*, at a **hundred to one**. That had not happened since Foinavon, in 1967, and he only did it because the rest had fallen over one another. This one won by twelve lengths, and there was no excuse. He was French, and trained in Herefordshire by **Venetia Williams**. The jockey was Liam Treadwell. Clare Balding came up to him afterwards, on the television, and asked him to show everyone his **teeth**, and said that he could get them done now. There were 1,477 people who wrote in to say that you do not say that to a person. She said she was **sorry**. He did get them done, and for nothing.",
+      "wiki": "2009 Grand National",
+      "youtube": "Mon Mome Grand National 2009 100-1 winner",
+      "source": "https://en.wikipedia.org/wiki/2009_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-04-05-wrestlemania-25",
+      "date": "2009-04-05",
+      "topic": "wrestling",
+      "text": "5 April saw the **Undertaker** and **Shawn Michaels** in Houston, at *WrestleMania*, and there are people who will tell you that they never saw a better one. The Undertaker had not ever lost at that. When it was over he had done it **seventeen** times. There were the championships to do as well, that night, and one would not have cared to be in either. *The Wrestler* had been in the pictures, and so **Mickey Rourke** was there, by the side. Chris Jericho beat three old men, Piper, Steamboat and Snuka, and was pleased with himself. A lady called **Santina** became Miss WrestleMania, and it was Santino, who said that he was his own **sister**.",
+      "wiki": "WrestleMania 25",
+      "youtube": "Undertaker Shawn Michaels WrestleMania 25",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_25",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-04-06-laquila-earthquake",
+      "date": "2009-04-06",
+      "topic": "science",
+      "text": "6 April saw an **earthquake** in Italy, at half past three in the morning, when people were in bed. It was in the mountains, by a town called **L'Aquila**, and there were 308 killed. Some of them were students, and their building had come down. About 66,000 had nowhere to **live**. There had been small ones for months, and a man who worked in a laboratory had been on the television to say that there would be a big one, and was told not to frighten everybody. Mr **Berlusconi** said that they should think of the tents as a camping weekend. In July he had the G8 moved there, so that some money might come with **it**.",
+      "wiki": "2009 L'Aquila earthquake",
+      "youtube": "L'Aquila earthquake April 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/2009_L'Aquila_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "2009-04-08-bob-quick",
+      "date": "2009-04-08",
+      "topic": "politics",
+      "text": "8 April saw **Bob Quick** arrive in Downing Street, with some papers under his arm. He was in charge of stopping terrorists. The one on the top said **Secret**, and there were photographers there, as there always are, and you could read it in the pictures. It was about some men in the **North West** who were going to be arrested, only not yet. So they had to go and do it straight away, and there were **twelve** of them taken in within a few hours. He resigned on the next day. It would have been all right if he had carried them the other way **round**.",
+      "wiki": "Bob Quick (police officer)",
+      "youtube": "Bob Quick secret document Downing Street 2009",
+      "source": "https://en.wikipedia.org/wiki/Bob_Quick_(police_officer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-04-08-maersk-alabama",
+      "date": "2009-04-08",
+      "topic": "business",
+      "text": "8 April saw four **pirates** get on to a ship, off Somalia. It was an American one, and nobody had done that to them for getting on for two hundred **years**. The crew hid down by the engine, and they caught one of the pirates in the dark. The captain was **Richard Phillips**. The pirates went away in the lifeboat, with him inside it and $30,000 out of the safe, and then the Navy came, and they all sat there and looked at each other for four days. On the Sunday it was finished, by some men with **rifles**. He was not hurt. He was Tom **Hanks**, later on.",
+      "wiki": "Maersk Alabama hijacking",
+      "youtube": "Maersk Alabama Captain Phillips rescue 2009",
+      "source": "https://en.wikipedia.org/wiki/Maersk_Alabama_hijacking",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Captain Phillips (film)"
+      ]
+    },
+    {
+      "id": "2009-04-10-red-dwarf",
+      "date": "2009-04-10",
+      "topic": "film",
+      "text": "10 April saw *Red **Dwarf*** come back, after ten years. The BBC did not show it. It was a channel called **Dave**, which was mostly old programmes, and had not had anything like so many people looking at it before. There were three of them, over Easter. Lister and the rest fall through a hole, and they come out in our time, and find that they are only on the **television**. So they go to *Coronation Street* to look for Craig Charles, who is in that, and who is also **Lister**. It was a good deal like *Blade Runner* by the end. There was a small car made to look like *Starbug*.",
+      "wiki": "Red Dwarf: Back to Earth",
+      "youtube": "Red Dwarf Back to Earth trailer Dave 2009",
+      "source": "https://en.wikipedia.org/wiki/Red_Dwarf:_Back_to_Earth",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-04-11-susan-boyle",
+      "date": "2009-04-11",
+      "topic": "film",
+      "text": "11 April saw a lady of 48 come on to *Britain's Got **Talent***, and she wanted to be a singer like Elaine Paige, and nobody there thought that she would. She was **Susan Boyle**, from Scotland. Then she sang *I Dreamed a **Dream***, and got about as far as the first line. Amanda Holden said that everyone had been cynical, and that it was the biggest **wake-up** call ever. More than ten million saw it, and then there were two and a half million more on the computer in three **days**. She did not win, as it turned out. Her record sold faster than anybody's first one **ever** had.",
+      "wiki": "Susan Boyle",
+      "youtube": "Susan Boyle I Dreamed a Dream Britain's Got Talent audition",
+      "source": "https://en.wikipedia.org/wiki/Susan_Boyle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-04-16-horrible-histories",
+      "date": "2009-04-16",
+      "topic": "film",
+      "text": "16 April saw ***Horrible Histories*** begin, on the children's television, and before long it was not only the children. It was out of the books by Terry **Deary**. There was a **rat**, to say which parts were true. Death was in it, and people came along and had to tell him how they had died, and that was called *Stupid **Deaths***. Mathew Baynton was Charles II, and there were songs. They were proper comedians who did it. It won the grown-ups' prize, at the British **Comedy** Awards, and no children's programme had done that.",
+      "wiki": "Horrible Histories (2009 TV series)",
+      "youtube": "Horrible Histories Stupid Deaths CBBC first series",
+      "source": "https://en.wikipedia.org/wiki/Horrible_Histories_(2009_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-04-19-jg-ballard",
+      "date": "2009-04-19",
+      "topic": "deaths",
+      "text": "19 April saw **J. G. Ballard** die, aged 78. When he was a boy the Japanese put him in a camp, outside **Shanghai**, with his family, and there were forty **families** in the one building. He got a book out of that, which was *Empire of the Sun*, and Steven **Spielberg** got a film. The others were odder. In one there are people who are too fond of car **crashes**, and one is called *The Drowned World*. There is a word, **Ballardian**, for when a place is like that. You might have expected something of him. He lived in **Shepperton**, from 1960, and never saw any need to move.",
+      "wiki": "J. G. Ballard",
+      "youtube": "J. G. Ballard interview Shepperton Empire of the Sun",
+      "source": "https://en.wikipedia.org/wiki/J._G._Ballard",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-04-22-jack-cardiff",
+      "date": "2009-04-22",
+      "topic": "deaths",
+      "text": "22 April saw **Jack Cardiff** die, aged 94. He pointed the camera. His mother and father were on the halls, and he was in films himself when he was four, and they were silent. He was on the first **colour** one that was made here, and after that he was the person whom you asked for. He did *A Matter of Life and Death*, *The Red **Shoes***, and *Black Narcissus*, and then *The African **Queen***, for John Huston. In 1985 he did *Rambo*. They gave him an **Oscar** for the whole lot when he was eighty-six.",
+      "wiki": "Jack Cardiff",
+      "youtube": "Jack Cardiff Cameraman documentary Black Narcissus",
+      "source": "https://en.wikipedia.org/wiki/Jack_Cardiff",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-04-27-swine-flu",
+      "date": "2009-04-27",
+      "topic": "science",
+      "text": "27 April saw the first two people here with **swine flu**. They had been to Mexico. It was all that anybody talked about. A **leaflet** came through every door in the country, and on the television it was *Catch it, **Bin** it, Kill it*. A school at Paignton had to shut. It seemed to like those between five and fourteen the best. By July there were a great many who had got it, and some had **died**, and most of the rest had a few days in bed. We all became very good at washing our **hands**, and then we left off.",
+      "wiki": "2009 swine flu pandemic in the United Kingdom",
+      "youtube": "swine flu Catch it Bin it Kill it 2009 advert",
+      "source": "https://en.wikipedia.org/wiki/2009_swine_flu_pandemic_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-04-30-venetia-phair",
+      "date": "2009-04-30",
+      "topic": "deaths",
+      "text": "30 April saw **Venetia Phair** die, aged 90. She was the girl who thought of **Pluto**. In 1930 she was eleven, and lived in Oxford, and her grandfather read out of *The Times* that they had found a new planet. She said that he was the god of the **Underworld**, who could make himself so that you could not see him, and that might do. Her grandfather knew an astronomer, who sent a telegram to America. His brother had thought of the names for the two moons of **Mars**, so it ran in the family. She became a teacher. By the time that she died they had said that it was not **one**, quite.",
+      "wiki": "Venetia Burney",
+      "youtube": "Venetia Phair who named Pluto",
+      "source": "https://en.wikipedia.org/wiki/Venetia_Burney",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20090412/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I'm Not Alone",
+          "by": "Calvin Harris"
+        },
+        {
+          "pos": 2,
+          "title": "Poker Face",
+          "by": "Lady Gaga"
+        },
+        {
+          "pos": 3,
+          "title": "Jai Ho! (You Are My Destiny)",
+          "by": "A. R. Rahman featuring The Pussycat Dolls"
+        },
+        {
+          "pos": 4,
+          "title": "In for the Kill",
+          "by": "La Roux"
+        },
+        {
+          "pos": 5,
+          "title": "Don't Upset the Rhythm (Go Baby Go)",
+          "by": "Noisettes"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 18 April, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/?p=112123",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "The Godfather II",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA 09",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Mario & Sonic at the Olympic Games",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Resident Evil 5",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 April 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 April 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20090403&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Monsters vs. Aliens",
+          "by": "£4,345,711, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Boat That Rocked",
+          "by": "£1,804,773, new"
+        },
+        {
+          "pos": 3,
+          "title": "Knowing",
+          "by": "£968,664, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Marley & Me",
+          "by": "£822,367, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Haunting in Connecticut",
+          "by": "£753,130, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Chronicles of Riddick: Assault on Dark Athena",
+    "developer": "Starbreeze Studios / Tigon Studios",
+    "publisher": "Atari",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3",
+      "PC"
+    ],
+    "genre": "Action",
+    "headline": "Mind You Do Not Switch the Light On",
+    "gameplay": "Riddick is **Vin Diesel**, and he sounds like him, too. He can see in the **dark**, and the rest of them cannot, and so the thing to do is put the lamps out and come up behind. He has been asleep on a spaceship, and it has been caught by a bigger one, which is full of people who catch others for money. There is a whole other game in the box as well. That is the first one, about the **prison**, done up, and there are those who would tell you to begin with that.",
+    "reception": "The critics liked the **talking** in it, and the shadows. They thought that the enemies were not very bright, and nor was playing it against your friends.",
+    "impact": "They only did the old one again because the new machine would not **play** it. That was going to be all, and then they thought that they had better put some more in.",
+    "wiki": "The Chronicles of Riddick: Assault on Dark Athena",
+    "youtube": "Chronicles of Riddick Assault on Dark Athena trailer",
+    "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Riddick:_Assault_on_Dark_Athena"
+  }
+};
+window.ALL_DATA['2009-05'] = {
+  "month": "2009-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-05-01-carol-ann-duffy",
+      "date": "2009-05-01",
+      "topic": "politics",
+      "text": "1 May saw **Carol Ann Duffy** made the Poet **Laureate**. There had been a great many of those, and not one of them had been a woman. She was from the **Gorbals**, in Glasgow, and no Scot had had it either. They had thought of her ten years earlier. Tony Blair had wondered how people would take to a poet who lived with another woman, and it went to Andrew **Motion**. She said that she would not have wanted it then anyway, as she had a little girl to look after. If you did your exams at about that time, you may have had to say what one of hers **meant**.",
+      "wiki": "Carol Ann Duffy",
+      "youtube": "Carol Ann Duffy Poet Laureate 2009 reading",
+      "source": "https://en.wikipedia.org/wiki/Carol_Ann_Duffy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-05-08-expenses",
+      "date": "2009-05-08",
+      "topic": "politics",
+      "text": "8 May saw the ***Daily Telegraph*** start on what the MPs had been putting down as **expenses**. It went on every day for weeks. Somebody had asked, and Parliament had gone to court so as not to say, and then it was all leaked to the paper. One had put in for having his **moat** cleaned. One had put in for a floating island, for his **ducks**, at £1,645. They might have a second house, and some of them kept changing which one it was. They paid a lot of it back. Some went to **prison**. Nobody asked the **ducks**.",
+      "wiki": "United Kingdom parliamentary expenses scandal",
+      "youtube": "MPs expenses scandal duck house moat Daily Telegraph 2009",
+      "source": "https://en.wikipedia.org/wiki/United_Kingdom_parliamentary_expenses_scandal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Peter Viggers",
+        "Douglas Hogg"
+      ]
+    },
+    {
+      "id": "2009-05-08-star-trek",
+      "date": "2009-05-08",
+      "topic": "film",
+      "text": "8 May saw ***Star Trek*** begin again, with everybody **young**. Chris Pine was Captain Kirk, and he was cheeky, and Zachary Quinto was Mr **Spock**. Leonard Nimoy was in it too, and he was Mr Spock as well. That is because somebody had come back from later on and changed things, and so it could all go differently from now, and nobody could write in. Scotty was Simon **Pegg**, whose wife is from Glasgow, and she helped. J. J. Abrams shone lamps into the camera all the way through. The engine room was a **brewery**. It won an Oscar for the make-up, and none of the others ever had.",
+      "wiki": "Star Trek (2009 film)",
+      "youtube": "Star Trek 2009 trailer J.J. Abrams",
+      "source": "https://en.wikipedia.org/wiki/Star_Trek_(2009_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-05-16-eurovision-2009",
+      "date": "2009-05-16",
+      "topic": "music",
+      "text": "16 May saw **Norway** win the Eurovision, in Moscow, and it was not close. A young man called Alexander **Rybak** sang it, and he had written it himself. It was called *Fairytale*, and it won with the juries, and it won with the telephones. He got **387**, and nobody had ever had as many as that. Our one was Jade Ewen, and Andrew Lloyd **Webber** had done the song and sat there and played the piano for her, and she came fifth. We had been last the year before. It was **Graham Norton** who did the talking for the BBC.",
+      "wiki": "Eurovision Song Contest 2009",
+      "youtube": "Alexander Rybak Fairytale Eurovision 2009",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2009",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "United Kingdom in the Eurovision Song Contest 2009"
+      ]
+    },
+    {
+      "id": "2009-05-17-judgment-day-2009",
+      "date": "2009-05-17",
+      "topic": "wrestling",
+      "text": "17 May saw *Judgment **Day***, by Chicago, and it was the last one of those. **Batista** had Randy Orton nearly beaten for the championship. So Orton **slapped** the referee, and was thrown out, and if you lose like that you still keep the belt. **Edge** kept his as well. He was fighting **Jeff Hardy**, who was to get his own back three weeks later. John Cena beat the Big **Show**, who takes some beating. Rey Mysterio had his from Chris Jericho. That left everything just as it had been when they came **in**.",
+      "wiki": "WWE Judgment Day (2009)",
+      "youtube": "Judgment Day 2009 Edge Jeff Hardy",
+      "source": "https://en.wikipedia.org/wiki/WWE_Judgment_Day_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-05-19-speaker-martin",
+      "date": "2009-05-19",
+      "topic": "politics",
+      "text": "19 May saw the **Speaker** of the House of Commons say that he would go. Nobody had been pushed out of that since **1695**. He was Michael Martin, from Springburn, in Glasgow, and he had been a sheet metal worker, and played the **bagpipes**. It was the expenses. There had been a lot of shouting about those, and somebody had to **go**. A man called Douglas Carswell put down a motion that they had no confidence in him, and 22 of them signed. He was the first Catholic to have the job since the **Reformation**. He was made a lord.",
+      "wiki": "Michael Martin, Baron Martin of Springburn",
+      "youtube": "Speaker Michael Martin resigns 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Michael_Martin,_Baron_Martin_of_Springburn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-05-21-gurkhas",
+      "date": "2009-05-21",
+      "topic": "politics",
+      "text": "21 May saw the **Gurkhas** win. They had fought for this country, and if they had left before 1997 they were not allowed to come and live in it. **Joanna Lumley** did not think that was right, and she was very polite, and quite **terrifying**. The government put out some new rules in April, and they were not much better, and then it had a vote about it in the Commons, and **lost**. After that she went to see Mr **Brown**, at Number 10. She let it be known that somebody quite high up in the Royal Family was on her side. Four **years** in the army would do, they said in the end. She has been a Dame since then.",
+      "wiki": "Gurkha Justice Campaign",
+      "youtube": "Joanna Lumley Gurkhas victory 2009",
+      "source": "https://en.wikipedia.org/wiki/Gurkha_Justice_Campaign",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Joanna Lumley"
+      ]
+    },
+    {
+      "id": "2009-05-27-champions-league-2009",
+      "date": "2009-05-27",
+      "topic": "sport",
+      "text": "27 May saw **Barcelona** beat Manchester United, 2–0, in Rome. United were the champions, and they were the better of the two for nearly ten **minutes**. Then Samuel **Eto'o** got round somebody, and poked it in with his toe. After that they could not get the ball. In the second half Lionel **Messi** scored with his head, and it went up over the goalkeeper and down again. Ronaldo was at the other end. It was his last game for **United**, until he came back in 2021. Barcelona had won all three of the things that they were in for.",
+      "wiki": "2009 UEFA Champions League final",
+      "youtube": "Barcelona Manchester United 2009 final Messi header",
+      "source": "https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-05-30-fa-cup-2009",
+      "date": "2009-05-30",
+      "topic": "sport",
+      "text": "30 May saw **Louis Saha** score for Everton in the FA Cup final, and it had been going for **twenty-five** seconds. People were still finding their seats. The last one to do it as quick as that was a man called Bob **Chatt**, in 1895, for Aston Villa, and he took thirty. It is a pity that you have to play the rest of it. **Chelsea** got one after twenty-one minutes, and that was Drogba, and then Frank Lampard got another, near the end. So it was 2–1, and Everton went home. A man from Manchester City has done it in thirteen, **since**.",
+      "wiki": "2009 FA Cup final",
+      "youtube": "Louis Saha 25 second goal FA Cup final 2009",
+      "source": "https://en.wikipedia.org/wiki/2009_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-05-30-diversity",
+      "date": "2009-05-30",
+      "topic": "film",
+      "text": "30 May saw **Diversity** win *Britain's Got Talent*, and it was supposed to be Susan **Boyle**. They were from Essex and that side of London, and some of them were still at school, and there were four lots of **brothers**. They did a dance with everything in it. Ashley Banjo had worked it all out. Miss Boyle was second, and then she had to go and have a rest at the **Priory**, because she had not had a minute's peace for seven weeks. A man with a saxophone was third. There was also *Stavros **Flatley***, who was a father and his son, in a dance.",
+      "wiki": "Britain's Got Talent series 3",
+      "youtube": "Diversity win Britain's Got Talent 2009 final",
+      "source": "https://en.wikipedia.org/wiki/Britain's_Got_Talent_series_3",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Diversity (dance troupe)",
+        "Susan Boyle"
+      ]
+    },
+    {
+      "id": "2009-05-31-danny-la-rue",
+      "date": "2009-05-31",
+      "topic": "deaths",
+      "text": "31 May saw **Danny La Rue** die, aged 81. He was a sailor, and he was a man, and he came on in a frock and feathers and he was the best-looking **woman** in the room. He was called Daniel Carroll. He was from **Cork**, and when he was a boy the bombs got the house, and they all went to Devon, where there were not enough girls for the plays. He said that his Juliet was very convincing. In the sixties hardly anybody in the business was paid **more**. He did *Hello, Dolly!*, as Dolly. He lost a lot of it, on a big house in **Warwickshire**.",
+      "wiki": "Danny La Rue",
+      "youtube": "Danny La Rue Good Old Days BBC",
+      "source": "https://en.wikipedia.org/wiki/Danny_La_Rue",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-05-31-millvina-dean",
+      "date": "2009-05-31",
+      "topic": "deaths",
+      "text": "31 May saw **Millvina Dean** die, aged 97. Of all the people who got off the ***Titanic***, she was the last. She was nine weeks old. They were going to **Kansas**, where her father was going to have part of a tobacconist's. He felt the bump, and told her mother to get the children dressed. He did not come with **them**. She was a civil servant, and drew **maps**, and nobody took much notice until she was in her seventies. She would not go to see the film. When she could not pay for her nursing home, **Leonardo DiCaprio** and Kate Winslet sent some money.",
+      "wiki": "Millvina Dean",
+      "youtube": "Millvina Dean last Titanic survivor",
+      "source": "https://en.wikipedia.org/wiki/Millvina_Dean",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20090510/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Number 1",
+          "by": "Tinchy Stryder featuring N-Dubz"
+        },
+        {
+          "pos": 2,
+          "title": "In for the Kill",
+          "by": "La Roux"
+        },
+        {
+          "pos": 3,
+          "title": "Tiny Dancer (Hold Me Closer)",
+          "by": "Ironik featuring Chipmunk & Elton John"
+        },
+        {
+          "pos": 4,
+          "title": "I'm Not Alone",
+          "by": "Calvin Harris"
+        },
+        {
+          "pos": 5,
+          "title": "Poker Face",
+          "by": "Lady Gaga"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 2 May, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-wolverine-new-at-no-2",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "X-Men Origins: Wolverine",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA 09",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Wii Play",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Resident Evil 5",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 May 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 May 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20090501&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "X-Men Origins: Wolverine",
+          "by": "£6,658,979, new"
+        },
+        {
+          "pos": 2,
+          "title": "Hannah Montana: The Movie",
+          "by": "£2,030,657, new"
+        },
+        {
+          "pos": 3,
+          "title": "State of Play",
+          "by": "£981,519, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Ghosts of Girlfriends Past",
+          "by": "£976,780, new"
+        },
+        {
+          "pos": 5,
+          "title": "17 Again",
+          "by": "£534,816, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Plants vs. Zombies",
+    "developer": "PopCap Games",
+    "publisher": "PopCap Games",
+    "platforms": [
+      "PC",
+      "Mac"
+    ],
+    "genre": "Strategy",
+    "headline": "They Are Coming Across the Lawn",
+    "gameplay": "There are some zombies who want to get into your **house**, and they come over the grass, very slowly, and all that you have is the garden. You plant things. The **sunflowers** make sun, and when you have saved up enough of that you can have something that spits peas, or a big **nut**, which only stands there and is eaten. They come in rows. If one of them gets right up to the end there is a lawnmower, which will do it **once**. After that they are in, and that is you.",
+    "reception": "The critics gave it very good marks, on nearly **everything** that it was put on. Some have it down as one of the best that there ever was.",
+    "impact": "There was a zombie who danced like **Michael Jackson**. After he died the family did not like it, and so they had to find another one, who only did disco.",
+    "wiki": "Plants vs. Zombies (video game)",
+    "youtube": "Plants vs Zombies 2009 trailer",
+    "source": "https://en.wikipedia.org/wiki/Plants_vs._Zombies_(video_game)"
+  }
+};
+window.ALL_DATA['2009-06'] = {
+  "month": "2009-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-06-01-air-france-447",
+      "date": "2009-06-01",
+      "topic": "business",
+      "text": "1 June saw an aeroplane go off from **Rio** to Paris, at night, and not arrive. There were 228 people on it. Nobody knew what had happened to **them**. The navy from Brazil found some pieces, after a few days, in the middle of the **Atlantic**. It was nearly two years before they got the recorders up from the bottom. The little tubes that tell it how fast it is going had got ice in them, and so the machine gave up, and handed it to the pilots. One of them pulled back when he ought to have pushed **forward**. They did not find out in time.",
+      "wiki": "Air France Flight 447",
+      "youtube": "Air France 447 crash 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Air_France_Flight_447",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "2009-06-03-david-carradine",
+      "date": "2009-06-03",
+      "topic": "deaths",
+      "text": "3 June saw **David Carradine** die, aged 72. He was in *Kung **Fu***, on the television, in the seventies. He was a monk, and he walked about in the Old West, and he was all for **peace**, and it was not that sort of place. He came from a whole family of actors. He made more than two hundred things, and a fair number were not very **good**, and one was *Death Race 2000*. Then Quentin Tarantino gave him ***Kill Bill***, and he was Bill. He was found in his hotel, in **Bangkok**. It was an accident.",
+      "wiki": "David Carradine",
+      "youtube": "David Carradine Kung Fu Grasshopper",
+      "source": "https://en.wikipedia.org/wiki/David_Carradine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Kung Fu (1972 TV series)"
+      ]
+    },
+    {
+      "id": "2009-06-04-euro-elections-2009",
+      "date": "2009-06-04",
+      "topic": "politics",
+      "text": "4 June saw us vote for **Europe**, those who went. Labour was the government, and it came **third**. That had never happened to one before. The Conservatives won it. In second place was UKIP, and what they wanted was to get out of the place that they had just been sent to. The **BNP** had two in, and people threw **eggs** at them when they came to tell the reporters. In Scotland it was the SNP, for the first **time**. Everybody was still very cross about the ducks. It was put down to that, and nobody thought that it would **last**.",
+      "wiki": "2009 European Parliament election in the United Kingdom",
+      "youtube": "European elections 2009 UKIP BNP Labour third news report",
+      "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-06-07-extreme-rules-2009",
+      "date": "2009-06-07",
+      "topic": "wrestling",
+      "text": "7 June saw **Jeff Hardy** win the championship, in New Orleans, at the top of a ladder, and then find that he was not going to have it for **long**. **CM Punk** had a case. If you win one of those you may have a match whenever you please, and he pleased then, with the other man lying on the floor. Batista beat Randy Orton in a **cage**. There was also one in a **pen**, with mud in it, such as you keep a pig in. That was **Vickie Guerrero** against Santina, who was a man, and she brought her nephew to do most of it. She came out of it not being Miss **WrestleMania** any longer.",
+      "wiki": "Extreme Rules (2009)",
+      "youtube": "Extreme Rules 2009 CM Punk cashes in Jeff Hardy",
+      "source": "https://en.wikipedia.org/wiki/Extreme_Rules_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-06-13-misawa",
+      "date": "2009-06-13",
+      "topic": "wrestling",
+      "text": "13 June saw **Mitsuharu Misawa** die, in Hiroshima, aged 46. He was as good a wrestler as there **was**, in Japan or out of it. He wore green. He had wanted to do it since he was twelve, and they made him stay on at school. For six years he was *Tiger **Mask***, which is somebody out of a comic, with a mask on, and then he took it off, and was himself, and that was when he got **good**. In 2000 he began a company of his **own**, and he was in the ring for that one when a man dropped him on his neck. There was a lot of talk afterwards, about making it **safer**.",
+      "wiki": "Mitsuharu Misawa",
+      "youtube": "Mitsuharu Misawa tribute Pro Wrestling Noah",
+      "source": "https://en.wikipedia.org/wiki/Mitsuharu_Misawa",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-06-20-colin-bean",
+      "date": "2009-06-20",
+      "topic": "deaths",
+      "text": "20 June saw **Colin Bean** die, aged 83. You will know the face. He was Private **Sponge**, in *Dad's Army*. He began at the back, looking over Corporal **Jones's** shoulder. They let him do a bit more as it went on, and by the end he had got into the front row, and he said that it was a lovely feeling. He came from **Wigan**, and his father played football for them. He had been in the real army, in **Japan**. For almost twenty years he was a pantomime **dame**. He was in *Are You Being Served?*, too, and the last but one of *Hi-de-Hi!*",
+      "wiki": "Colin Bean",
+      "youtube": "Dad's Army Private Sponge Colin Bean",
+      "source": "https://en.wikipedia.org/wiki/Colin_Bean",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-06-22-bercow",
+      "date": "2009-06-22",
+      "topic": "politics",
+      "text": "22 June saw **John Bercow** made the new Speaker. He had been a good tennis player when he was a boy, and was not **tall** enough to go on with it. He had been on ***Crackerjack!*** as well. It took them more than one go, as they had to keep on voting until somebody had enough. He was a **Conservative**, or he had been, as you have to stop. He was the first who was Jewish. He would not wear the **robes**, and he was the first who had not done that, too. He spent some money on doing up the flat, so that it was fit for **children**. He was there for ten years.",
+      "wiki": "John Bercow",
+      "youtube": "John Bercow elected Speaker 2009",
+      "source": "https://en.wikipedia.org/wiki/John_Bercow",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-06-22-steve-race",
+      "date": "2009-06-22",
+      "topic": "deaths",
+      "text": "22 June saw **Steve Race** die, aged 88. He was the one at the piano in *My **Music***. That went on for twenty-seven years, on the wireless and then on the television too, and there were 520 of them, and he made up nearly all of the questions **himself**. He began to play when he was five. At school in **Lincoln** he had a jazz band, and one of the boys in it was Neville Marriner, who went on to an orchestra. He did *Jazz 625*, which had all the great Americans on. He wrote a little tune for his daughter, called ***Nicola***, and won a prize for it.",
+      "wiki": "Steve Race (musician)",
+      "youtube": "Steve Race My Music BBC Frank Muir Denis Norden",
+      "source": "https://en.wikipedia.org/wiki/Steve_Race_(musician)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "My Music (radio)"
+      ]
+    },
+    {
+      "id": "2009-06-25-farrah-fawcett",
+      "date": "2009-06-25",
+      "topic": "deaths",
+      "text": "25 June saw **Farrah Fawcett** die, in the morning, aged 62, and on any other day she would have been on all of the front pages. She was Jill, in *Charlie's **Angels***. She only did the one year of it. There was a **poster**, with a red swimming costume, and six million of those were sold, and there would have been one on the wall of a boy whom you knew. She was married to the Six Million Dollar **Man**, and they do seem to have got through a lot of millions. She had cancer for three years. She let them film that as **well**, and it was up for an Emmy.",
+      "wiki": "Farrah Fawcett",
+      "youtube": "Farrah Fawcett Charlie's Angels opening titles",
+      "source": "https://en.wikipedia.org/wiki/Farrah_Fawcett",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-06-25-michael-jackson-dies",
+      "date": "2009-06-25",
+      "topic": "music",
+      "text": "25 June saw **Michael Jackson** die, in Los Angeles, aged 50. It was late in the evening here. There were so many people trying to look it up that **Google** thought that it was being attacked, and Twitter fell over, and so did *Wikipedia*. He could not sleep. He had a **doctor** there, who gave him what they give you when you have an operation. The doctor went to **prison**. He was to have been at the O2 in eighteen days. There was a memorial, and a very large part of the world watched. By July he was all over the **charts** again, with things that he had sung years before.",
+      "wiki": "Death of Michael Jackson",
+      "youtube": "Michael Jackson dies 25 June 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Death_of_Michael_Jackson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "This Is It (residency)"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20090614/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mama Do",
+          "by": "Pixie Lott"
+        },
+        {
+          "pos": 2,
+          "title": "Boom Boom Pow",
+          "by": "Black Eyed Peas"
+        },
+        {
+          "pos": 3,
+          "title": "Release Me",
+          "by": "Agnes"
+        },
+        {
+          "pos": 4,
+          "title": "Bonkers",
+          "by": "Dizzee Rascal & Armand van Helden"
+        },
+        {
+          "pos": 5,
+          "title": "Red",
+          "by": "Daniel Merriweather"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 13 June, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/?p=111966",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Sims 3",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Prototype",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Red Faction: Guerrilla",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "UFC 2009: Undisputed",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 June 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 June 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20090605&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Terminator Salvation",
+          "by": "£6,936,528, new"
+        },
+        {
+          "pos": 2,
+          "title": "Night at the Museum 2",
+          "by": "£2,414,588, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Drag Me to Hell",
+          "by": "£1,286,263, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Angels & Demons",
+          "by": "£1,072,013, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Star Trek",
+          "by": "£853,192, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Sims 3",
+    "developer": "Maxis",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "PC",
+      "Mac"
+    ],
+    "genre": "Simulation",
+    "headline": "You May Now Leave the House",
+    "gameplay": "It is the one where you have some little **people**, and see that they get to work, and to the lavatory. It used to be that you could only look at their house. Now you can follow them down the **road**, and into the park, and the town is going on all the time whether you are there or not. You can say what they are like. There are up to **five** things about each, out of a list, and they will go and be like that. They want things, as well, and you can let them, or not.",
+    "reception": "It got out on the internet before it was in the **shops**. The people who made it said that that one was not finished, and that half of it was missing.",
+    "impact": "They sold 1.4 million in a **week**. There were eleven more boxes to buy after that, with things in them to put with it.",
+    "wiki": "The Sims 3",
+    "youtube": "The Sims 3 2009 trailer",
+    "source": "https://en.wikipedia.org/wiki/The_Sims_3"
+  }
+};
+window.ALL_DATA['2009-07'] = {
+  "month": "2009-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-07-01-mollie-sugden",
+      "date": "2009-07-01",
+      "topic": "deaths",
+      "text": "1 July saw **Mollie Sugden** die, aged 86. She was Mrs **Slocombe**, in *Are You Being Served?*, from the first of them to the last. She sold ladies' things, and was grand about it, and it did not always **last**. She was from Keighley. She had been Sandra's mother in *The Liver Birds*, and she had a pub in *Coronation Street* and could not stand **Annie Walker**. She was married to William Moore, who was an actor too, and more than once they were husband and wife in that as well. Four months before, she had been to **Wendy Richard's** funeral.",
+      "wiki": "Mollie Sugden",
+      "youtube": "Mollie Sugden Mrs Slocombe Are You Being Served",
+      "source": "https://en.wikipedia.org/wiki/Mollie_Sugden",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Are You Being Served?"
+      ]
+    },
+    {
+      "id": "2009-07-01-karl-malden",
+      "date": "2009-07-01",
+      "topic": "deaths",
+      "text": "1 July saw **Karl Malden** die, aged 97. It was the **nose** that you knew. He had broken it twice, playing basketball, on other people's elbows. His real name was Mladen **Sekulovich**. He was in *A Streetcar Named Desire* on the stage, and then he was in the film, and won an Oscar for it, and he was the priest in *On the **Waterfront***. After that he was a policeman for a good while, in *The Streets of San Francisco*. Then he was in the advertisements for American **Express**. He never looked like a film star, and he did it for sixty years.",
+      "wiki": "Karl Malden",
+      "youtube": "Karl Malden Streets of San Francisco opening titles",
+      "source": "https://en.wikipedia.org/wiki/Karl_Malden",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-07-05-federer-roddick",
+      "date": "2009-07-05",
+      "topic": "sport",
+      "text": "5 July saw **Roger Federer** win Wimbledon, for the sixth time, and it took him until 16–14. That was only the last set. There were **thirty** games in that. The other one was Andy **Roddick**, who had been in two finals there already and lost both to the same man, and he never played better, and it went on for four hours and seventeen minutes. It made it fifteen of the big ones, and nobody had won as many as that, and the one who had held it until then was Pete **Sampras**. You cannot have one like it again. They have a tie-break now, so that people can get **home**.",
+      "wiki": "2009 Wimbledon Championships – Men's singles final",
+      "youtube": "Federer Roddick Wimbledon 2009 final 16-14",
+      "source": "https://en.wikipedia.org/wiki/2009_Wimbledon_Championships_–_Men's_singles_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-07-06-fourth-plinth",
+      "date": "2009-07-06",
+      "topic": "film",
+      "text": "6 July saw a lady from **Lincolnshire** get on to the empty plinth in Trafalgar Square, and stay up there for an hour, and it was **art**. She was Rachel Wardell. Then there was another person. It went on like that, day and night, for a hundred days, and there were 2,400 of them. It was Antony **Gormley** who had thought of it. You could do as you pleased. One was dressed as Godzilla and knocked over London, in **cardboard**, and one had a tent with a live chicken in it. A man who did not hold with smoking had climbed up before she could, and Mr Gormley had to ask him to be a **gentleman**.",
+      "wiki": "One & Other",
+      "youtube": "One and Other Antony Gormley fourth plinth 2009",
+      "source": "https://en.wikipedia.org/wiki/One_&_Other",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-07-08-phone-hacking-guardian",
+      "date": "2009-07-08",
+      "topic": "politics",
+      "text": "8 July saw the ***Guardian*** say that the *News of the World* had been listening to people's **telephones**, and that there were a great many more of them than anybody had let on. Two men had already been to prison for it. There was supposed to have been nobody else. Now it came out that the paper had paid more than **£1 million** over it. The police had somebody look at it again. He was called John **Yates**, and it took him eight hours, and he said that there was nothing new. So that was that, for two **years**. Then there was no *News of the World*.",
+      "wiki": "News International phone hacking scandal",
+      "youtube": "Guardian phone hacking News of the World July 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/News_International_phone_hacking_scandal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-07-15-half-blood-prince",
+      "date": "2009-07-15",
+      "topic": "film",
+      "text": "15 July saw the sixth **Harry Potter**. They are all in love in this one, with somebody else, and it takes up a good deal of the time. Harry has got hold of an old **school book**, and whoever had it before him has written in it, and so for once he is good at something. There is a memory that they have to get out of a teacher. Then **Dumbledore** has to go and look for a thing in a cave. It took £19.75 million here, when it opened, and that was the most for any of them, or for anything else that **year**. There were still **two** to come.",
+      "wiki": "Harry Potter and the Half-Blood Prince (film)",
+      "youtube": "Harry Potter and the Half-Blood Prince trailer",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-07-18-henry-allingham",
+      "date": "2009-07-18",
+      "topic": "deaths",
+      "text": "18 July saw **Henry Allingham** die, aged **113**. He was the oldest man in the world, and he had been that for a month. He was at the Battle of **Jutland**, and he was in the RAF on the day that it began, and there was nobody left who could say either of those things. When they asked him how he had done it he said that it was cigarettes, whisky, and wild, wild **women**, and a good sense of humour. He was living on his own until he was nearly 110. For his 112th birthday they gave him lunch and flew some aeroplanes over **him**. From about 2001 he went **everywhere** that he was asked, so that people would not forget.",
+      "wiki": "Henry Allingham",
+      "youtube": "Henry Allingham oldest man RAF First World War",
+      "source": "https://en.wikipedia.org/wiki/Henry_Allingham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-07-19-tom-watson",
+      "date": "2009-07-19",
+      "topic": "sport",
+      "text": "19 July saw **Tom Watson** lose the *Open*, and nobody much wanted him to. He was **59**. He had won it five times, and one of those was there, at Turnberry, in 1977. On the first day he went round in 65. On the last he came to the last hole, and he only had to get his four, and he would have been the oldest who ever won one of the big **ones**. He got a **five**. So then he had to go and play four more, with Stewart **Cink**. Mr Cink won. It is the only one of those that he has got.",
+      "wiki": "2009 Open Championship",
+      "youtube": "Tom Watson Stewart Cink 2009 Open Turnberry 18th",
+      "source": "https://en.wikipedia.org/wiki/2009_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-07-22-john-ryan",
+      "date": "2009-07-22",
+      "topic": "deaths",
+      "text": "22 July saw **John Ryan** die, aged 88. He made up *Captain **Pugwash***, who was a pirate, and was no good at it. When he was small he used to look out of the window every night in case some pirates **came**. It was in the *Eagle* to start with, and they took it out after three months, as it was too young for them. Then it was on the television, and the arms went up and down because somebody was pulling a bit of **card**. There was a story that the sailors had rude names. They did **not**. Two of the newspapers printed it, and he went to law, and they had to say that they were sorry.",
+      "wiki": "John Ryan (cartoonist)",
+      "youtube": "Captain Pugwash original series BBC",
+      "source": "https://en.wikipedia.org/wiki/John_Ryan_(cartoonist)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Captain Pugwash"
+      ]
+    },
+    {
+      "id": "2009-07-25-harry-patch",
+      "date": "2009-07-25",
+      "topic": "deaths",
+      "text": "25 July saw **Harry Patch** die, aged **111**, a week after Mr Allingham. He was a plumber, from near Bath. He was the last one who had been in the trenches. He was at Passchendaele, and there was a shell that killed three of his **friends**, and hit him. There was a German who ran at him once, and he could have killed him, and he shot him in the shoulder and then the leg, so as not to. He did not speak about any of it until he was a **hundred**. They rang the bells at Wells 111 times. **Radiohead** did a song about him, and gave the money away.",
+      "wiki": "Harry Patch",
+      "youtube": "Harry Patch Last Tommy interview",
+      "source": "https://en.wikipedia.org/wiki/Harry_Patch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-07-26-night-of-champions-2009",
+      "date": "2009-07-26",
+      "topic": "wrestling",
+      "text": "26 July saw all of the **championships** up at once, in Philadelphia, and there were nine. **Jeff Hardy** got his back from CM Punk. The last time, he had climbed all the way up a ladder for it, and Punk had come along and taken it from him before he had got his **breath**. **Randy Orton** had to deal with Triple H and John Cena together, and did. *Mickie* **James** won the ladies' one. Chris Jericho had to find somebody new to help him with the tag team belts, as Edge was hurt, and he turned up with the Big **Show**.",
+      "wiki": "Night of Champions (2009)",
+      "youtube": "Night of Champions 2009 Jeff Hardy CM Punk",
+      "source": "https://en.wikipedia.org/wiki/Night_of_Champions_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-07-31-bobby-robson",
+      "date": "2009-07-31",
+      "topic": "deaths",
+      "text": "31 July saw Sir **Bobby Robson** die, aged 76. He was a miner's son, from Langley Park, and there was no bath. He got **Ipswich** the UEFA Cup. In 1986 he had England at the World Cup, when Maradona put it in with his hand, and in **1990** it was only some **penalties** that kept them out of the final. Then he went abroad, and won things in Holland and in Portugal and in Spain. After that he had **Newcastle**, which was where his father used to take him on a Saturday. He had cancer, on and off, for eighteen years, and he used the end of it to raise **money** so that other people need not.",
+      "wiki": "Bobby Robson",
+      "youtube": "Sir Bobby Robson tribute Newcastle Italia 90",
+      "source": "https://en.wikipedia.org/wiki/Bobby_Robson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20090712/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Evacuate the Dancefloor",
+          "by": "Cascada"
+        },
+        {
+          "pos": 2,
+          "title": "Bulletproof",
+          "by": "La Roux"
+        },
+        {
+          "pos": 3,
+          "title": "Man in the Mirror",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 4,
+          "title": "Paparazzi",
+          "by": "Lady Gaga"
+        },
+        {
+          "pos": 5,
+          "title": "When Love Takes Over",
+          "by": "David Guetta featuring Kelly Rowland"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 11 July, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-tiger-uppercuts-fight-night/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tiger Woods PGA Tour 10",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Fight Night Round 4",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Transformers: Revenge of the Fallen",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Harry Potter and the Half-Blood Prince",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Call of Juarez: Bound in Blood",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 July 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 July 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20090703&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ice Age: Dawn of the Dinosaurs",
+          "by": "£7,639,884, new"
+        },
+        {
+          "pos": 2,
+          "title": "Public Enemies",
+          "by": "£2,228,291, new"
+        },
+        {
+          "pos": 3,
+          "title": "Transformers: Revenge of the Fallen",
+          "by": "£2,212,552, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Hangover",
+          "by": "£1,524,356, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "My Sister's Keeper",
+          "by": "£762,061, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Wii Sports Resort",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Wii"
+    ],
+    "genre": "Sports",
+    "headline": "You Jump Out of an Aeroplane First",
+    "gameplay": "There is an **island**, and you are dropped on it by parachute. There are **twelve** things to do. There is a bit of plastic to put on the end of the stick, and now it knows exactly how your **hand** is, and not only roughly. So you can have a sword fight with your uncle. You can do **archery**, where you hold one half up and pull the other back, and there is bowling, with a **hundred** pins if you want them. The golf is back as well. Mind the lamp.",
+    "reception": "The critics were **pleased** with it. They liked it that the thing did what you **did**, more or less.",
+    "impact": "They sold more than 33 million. The **island** has been in all sorts of other games since, and you can drive a car round it now.",
+    "wiki": "Wii Sports Resort",
+    "youtube": "Wii Sports Resort 2009 trailer",
+    "source": "https://en.wikipedia.org/wiki/Wii_Sports_Resort"
+  }
+};
+window.ALL_DATA['2009-08'] = {
+  "month": "2009-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-08-06-ronnie-biggs-freed",
+      "date": "2009-08-06",
+      "topic": "politics",
+      "text": "6 August saw **Ronnie Biggs** let go, two days before he was eighty. He was one of the Great Train **Robbers**. He had got out of prison in 1965, and went to live in Brazil, and they could not have him back, and he was away for thirty-six **years**. He made a record with what was left of the Sex Pistols. Then in 2001 he came home, and said that he wanted a pint in a pub in **Margate**, and they put him inside. He was very ill now, and could hardly speak. He got a bit better once he was out. The son of the man who drove the **train** did not think that he should have been.",
+      "wiki": "Ronnie Biggs",
+      "youtube": "Ronnie Biggs released 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Ronnie_Biggs",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-08-06-john-hughes",
+      "date": "2009-08-06",
+      "topic": "deaths",
+      "text": "6 August saw **John Hughes** die, in New York, aged 59. If you were at school in the **eighties** he had very likely been listening. He did *The Breakfast **Club***, and *Ferris Bueller's Day **Off***. Then he did *Planes, Trains and Automobiles*. He wrote *Home **Alone***. He used to be in **advertising**, and wrote for a funny magazine, and was so quick at it that the others could not get over it. Nearly all of them were in Chicago, as he had grown up round there. At the *Oscars* the next year they had all the children from them come out on the **stage**.",
+      "wiki": "John Hughes",
+      "youtube": "John Hughes tribute Ferris Bueller Breakfast Club",
+      "source": "https://en.wikipedia.org/wiki/John_Hughes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-08-12-les-paul",
+      "date": "2009-08-12",
+      "topic": "deaths",
+      "text": "12 August saw **Les Paul** die, aged 94. There is a guitar with his name on, and a good many people who own one have not the least idea that he was a **person**. He had made one that was solid all the way through, and that was called the **Log**. He took the idea to Gibson in 1941, and they did not want it **then**. He was one of the first who thought of playing something, and then playing along with **himself**. He did that with his wife, Mary Ford, and they sold millions. He once had a shock in the cellar, off his own guitar, which nearly killed him. He was still doing Monday nights in New York when he was in his **nineties**.",
+      "wiki": "Les Paul",
+      "youtube": "Les Paul Mary Ford How High the Moon",
+      "source": "https://en.wikipedia.org/wiki/Les_Paul",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-08-16-bolt-958",
+      "date": "2009-08-16",
+      "topic": "sport",
+      "text": "16 August saw **Usain Bolt** run a hundred metres in **9.58** seconds. That was in Berlin. He had done it in 9.69 the summer before, and people had thought that would stand for some time, and it did, for a **year**. Nobody had ever taken so much off it in one go, since they have had proper clocks. He came from **Jamaica**. Then four days later he did the two hundred in 19.19, and that was a record **too**. Nobody has got near either since then, and he has stopped, so it will have to be somebody **else**.",
+      "wiki": "Usain Bolt",
+      "youtube": "Usain Bolt 9.58 Berlin 2009 world record",
+      "source": "https://en.wikipedia.org/wiki/Usain_Bolt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "2009 World Championships in Athletics – Men's 100 metres"
+      ]
+    },
+    {
+      "id": "2009-08-17-bloodgate",
+      "date": "2009-08-17",
+      "topic": "sport",
+      "text": "17 August saw the truth come out about the **blood**. In April the Harlequins were losing to **Leinster**, by one point. They had a man who was good at kicking, and he had gone off, and the only way to have him back on was if somebody was bleeding. So Tom **Williams** bit on a capsule. It was from a joke shop in **Clapham**. He winked at someone on his way off, and it was on the television. Then he got the doctor to cut his lip, so as to have something to **show**. They missed the kick. The man in charge was Dean Richards, and he was not to do it for three **years**.",
+      "wiki": "Bloodgate",
+      "youtube": "Bloodgate Harlequins Tom Williams fake blood capsule",
+      "source": "https://en.wikipedia.org/wiki/Bloodgate",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-08-20-megrahi",
+      "date": "2009-08-20",
+      "topic": "politics",
+      "text": "20 August saw the Scottish government let **Abdelbaset al-Megrahi** go home to Libya. He was the only man who had been found guilty of **Lockerbie**, and there were 270 people killed there. He had cancer, and the doctors had said about three **months**. Kenny MacAskill was the minister, and he said that Scottish justice had **mercy** in it as well. There were some hundreds of people at the airport at the other end, with flags, and flowers, and that made it a good deal **worse**. He lived for nearly three **years**. He said that he had not done it.",
+      "wiki": "Abdelbaset al-Megrahi",
+      "youtube": "Megrahi released Lockerbie August 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Abdelbaset_al-Megrahi",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "2009-08-23-ashes-2009",
+      "date": "2009-08-23",
+      "topic": "sport",
+      "text": "23 August saw England get the **Ashes** back, at the Oval. In the first one they ought to have lost, in Cardiff, and they had one man left when it was time to go **home**. At Lord's they beat Australia, and they had not managed that there for **seventy-five** years. Then at the Oval, Stuart Broad got them all out for 160. Jonathan **Trott** was playing for the first time, and got a hundred. Andrew Flintoff was packing it in. He threw the wicket down from mid-off, with one go, and that was Ricky **Ponting** out, and nobody could believe that he had run.",
+      "wiki": "2009 Ashes series",
+      "youtube": "Ashes 2009 The Oval Flintoff run out Ponting",
+      "source": "https://en.wikipedia.org/wiki/2009_Ashes_series",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-08-23-summerslam-2009",
+      "date": "2009-08-23",
+      "topic": "wrestling",
+      "text": "23 August saw **CM Punk** and **Jeff Hardy** in Los Angeles, with some tables, some ladders and some chairs. Hardy climbed up a very high one, and jumped **off**, and put Punk through the table, and himself as well. Then they were both up another one, and Hardy was pushed off that. Punk got up the ladder and got the belt down, and he was **pleased**, and then the lights went out. When they came on he was not by **himself**. It was the Undertaker, and he picked him up by the neck. John Cena had a match with Randy Orton, which finished about four **times**, and they kept on having to start it again.",
+      "wiki": "SummerSlam (2009)",
+      "youtube": "SummerSlam 2009 CM Punk Jeff Hardy TLC Undertaker",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-08-25-ted-kennedy",
+      "date": "2009-08-25",
+      "topic": "deaths",
+      "text": "25 August saw **Ted Kennedy** die, aged 77. He was the last of the brothers. One was killed in the war, and one was the **President**, and one would very likely have been. He was in the Senate for forty-seven years. In 1969 his car went into the water at **Chappaquiddick**, with a young woman in it, and he got out and she did not, and he did not tell the police until the morning. He tried to be President in 1980. That was one of the reasons why **not**. He got a great many laws passed, about people who were ill, and people who were **disabled**.",
+      "wiki": "Ted Kennedy",
+      "youtube": "Ted Kennedy tribute Senate 2009",
+      "source": "https://en.wikipedia.org/wiki/Ted_Kennedy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-08-28-oasis-split",
+      "date": "2009-08-28",
+      "topic": "music",
+      "text": "28 August saw the end of **Oasis**. They were supposed to be on in Paris, that night, and a great many French people had come. It was a man out of **Bloc Party** who had to tell them that they would not be. He seemed rather to enjoy it. There had been a **row**, between Noel and Liam. Everybody knew that they could not stand one another, and it had lasted for eighteen years, and nobody had supposed that it was a thing which would stop them. They did not play again until **2025**. It was very **hard** to get in.",
+      "wiki": "Oasis (band)",
+      "youtube": "Oasis split Paris Rock en Seine 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Oasis_(band)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-08-29-simon-dee",
+      "date": "2009-08-29",
+      "topic": "deaths",
+      "text": "29 August saw **Simon Dee** die, aged 74. For about three years he was as famous as anybody. It was called ***Dee Time***, and at the end of it you saw him go off in an E-type Jaguar, with a **girl**. He had been on **Radio Caroline**. He wanted a lot of money, and the BBC did not see it, and so he went to the other side, and had on George **Lazenby**, who talked about who had shot Kennedy, and went on doing so, and that was that. After that he drove a **bus**. In 1974 he was sent to Pentonville, for not paying his rates, and the prisoners used to call out his name the way that the announcer **did**. Some say that he was Austin Powers.",
+      "wiki": "Simon Dee",
+      "youtube": "Simon Dee Dee Time opening titles E-type",
+      "source": "https://en.wikipedia.org/wiki/Simon_Dee",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20090809/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Never Leave You",
+          "by": "Tinchy Stryder featuring Amelle"
+        },
+        {
+          "pos": 2,
+          "title": "I Gotta Feeling",
+          "by": "Black Eyed Peas"
+        },
+        {
+          "pos": 3,
+          "title": "Supernova",
+          "by": "Mr Hudson featuring Kanye West"
+        },
+        {
+          "pos": 4,
+          "title": "Beat Again",
+          "by": "JLS"
+        },
+        {
+          "pos": 5,
+          "title": "Sweet Dreams",
+          "by": "Beyoncé"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 15 August, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/uk-video-game-chart-ashes-still-hot/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ashes Cricket 2009",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Wii Sports Resort",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Call of Juarez: Bound in Blood",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Tiger Woods PGA Tour 10",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 August 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 August 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20090807&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Ugly Truth",
+          "by": "£1,976,043, new"
+        },
+        {
+          "pos": 2,
+          "title": "G.I. Joe: The Rise of Cobra",
+          "by": "£1,708,760, new"
+        },
+        {
+          "pos": 3,
+          "title": "Harry Potter and the Half-Blood Prince",
+          "by": "£1,349,113, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "G-Force",
+          "by": "£1,223,891, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Proposal",
+          "by": "£755,242, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Batman: Arkham Asylum",
+    "developer": "Rocksteady Studios",
+    "publisher": "Eidos",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3",
+      "PC"
+    ],
+    "genre": "Action",
+    "headline": "The Patients Have Got the Keys",
+    "gameplay": "You bring the **Joker** back to the asylum, and he has let you. He has got everybody out, and shut you in with them. You can fight a whole **ring** of men at once, going from one to the next, and it looks as though you know how. Or you can sit up on a ledge, and come down on them when they are by themselves. If you look at things in the special way it all goes **blue**, and you can see who has a gun. The Riddler has left things about. The **Scarecrow** gives you bad dreams.",
+    "reception": "The critics gave it **92**, and it went into the *Guinness* book, as the best that there had been with a superhero. They were not so keen on the big fights.",
+    "impact": "There were more to come, from the same people, and they have hardly done anything **else**.",
+    "wiki": "Batman: Arkham Asylum",
+    "youtube": "Batman Arkham Asylum 2009 trailer",
+    "source": "https://en.wikipedia.org/wiki/Batman:_Arkham_Asylum",
+    "also": [
+      "Rocksteady Studios"
+    ]
+  }
+};
+window.ALL_DATA['2009-09'] = {
+  "month": "2009-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-09-04-keith-waterhouse",
+      "date": "2009-09-04",
+      "topic": "deaths",
+      "text": "4 September saw **Keith Waterhouse** die, aged 80. He wrote *Billy **Liar***, and then it was a film, with Tom Courtenay. He came from **Leeds**. He was on the *Daily Mirror*, and then it was the *Daily Mail*, and he was very **particular** about how things were written. With Willis Hall he did *Budgie*, and *Worzel **Gummidge***. He wrote a play about a man called Jeffrey Bernard, who was a friend, and it is called *Jeffrey Bernard Is **Unwell***, and you know what that meant.",
+      "wiki": "Keith Waterhouse",
+      "youtube": "Keith Waterhouse Billy Liar interview",
+      "source": "https://en.wikipedia.org/wiki/Keith_Waterhouse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-09-09-derren-brown-lottery",
+      "date": "2009-09-09",
+      "topic": "film",
+      "text": "9 September saw **Derren Brown** say what the **lottery** was going to be. He had his ready, only he could not show you until **after**. The real ones came out. His were the same. It took ten minutes. He said that he would tell us how, and he did a whole programme about it, and it was the wisdom of **crowds**, which is when you get a lot of people to guess at a thing. Nobody believed that, and there was a good deal said about there being two **pictures** joined together. If he can do it, it is odd that he still goes out to **work**.",
+      "wiki": "Derren Brown",
+      "youtube": "Derren Brown predicts lottery numbers 2009",
+      "source": "https://en.wikipedia.org/wiki/Derren_Brown",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-09-10-turing-apology",
+      "date": "2009-09-10",
+      "topic": "politics",
+      "text": "10 September saw the Prime Minister say sorry to **Alan Turing**, who had been dead for fifty-five **years**. He was one of those at Bletchley, in the war, who worked out what the Germans were saying to their submarines. He had thought of the **computer** before there was one. In 1952 they had him up in court for being homosexual, and he was given some stuff to take away the **wish**. Two years later he had died, and there was **cyanide**. People had been asking for it, and Mr Brown said that it was appalling, the way that he was treated. The Queen gave him a pardon, in 2013. He is on the fifty-pound **note**.",
+      "wiki": "Alan Turing",
+      "youtube": "Gordon Brown Alan Turing apology 2009",
+      "source": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-09-12-norman-borlaug",
+      "date": "2009-09-12",
+      "topic": "deaths",
+      "text": "12 September saw **Norman Borlaug** die, aged 95, and you may well not have heard of him. He grew **wheat**. He was in Mexico, and he made a kind that was short, and did not fall over, and did not get ill, and there was a great deal more of it on each. Then he took it to **India** and Pakistan. They say that there are a **billion** people who would have starved. He got the Nobel Prize for peace, in 1970, and when they rang up to tell him he was already out in the **field**. He had been a wrestler, at college, and he is in the Hall of Fame for that.",
+      "wiki": "Norman Borlaug",
+      "youtube": "Norman Borlaug Green Revolution wheat",
+      "source": "https://en.wikipedia.org/wiki/Norman_Borlaug",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-09-13-breaking-point-2009",
+      "date": "2009-09-13",
+      "topic": "wrestling",
+      "text": "13 September saw them all in **Montreal**, and in the big matches you could only win if the other one gave **up**. Randy Orton had John Cena in some handcuffs, and hit him with a stick, and held out the microphone for him to say that he quit. He would not. Then Cena got the **key**. So it was Orton who said it. The **Undertaker** got the championship from CM Punk, and had his hand up in the air, and then a man came down and said that he had not. That hold was not **allowed**, it turned out. Punk won it a moment later. Something of the sort had gone on in Montreal **before**.",
+      "wiki": "Breaking Point (2009)",
+      "youtube": "WWE Breaking Point 2009 John Cena Randy Orton I Quit",
+      "source": "https://en.wikipedia.org/wiki/Breaking_Point_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-09-13-felix-bowness",
+      "date": "2009-09-13",
+      "topic": "deaths",
+      "text": "13 September saw **Felix Bowness** die, aged 87. He was Fred Quilley, in ***Hi-de-Hi!***, who had been a **jockey**, and was at the holiday camp. He had been a boxer, really. On D-Day his boat was sunk, and he woke up in a convent, with nuns, and later on **Vera Lynn** taught him to sing. If you ever went to see a programme being made, there was a man who came on first, to get you laughing, and it was most often **him**. He did it for *Morecambe and Wise*, and *The Two Ronnies*, and *This Is Your Life*. Then he was on that **himself**.",
+      "wiki": "Felix Bowness",
+      "youtube": "Felix Bowness Hi-de-Hi Fred Quilley",
+      "source": "https://en.wikipedia.org/wiki/Felix_Bowness",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-09-14-keith-floyd",
+      "date": "2009-09-14",
+      "topic": "deaths",
+      "text": "14 September saw **Keith Floyd** die, aged 65. He would cook something on a boat, in a **wind**, with a glass in his hand, and talk to the people behind the **camera** as if you were not there. Nobody had done it like that. Until then it was mostly in a **studio**. He had the music by the **Stranglers**. He was not at all good with money, and he had a pub in **Devon** that went under, and you would be more likely to find him in front of the bar than behind the stove. He was in *Kinsale*, for a time. He was taken ill at a friend's house, in Dorset, and it was his **heart**.",
+      "wiki": "Keith Floyd",
+      "youtube": "Keith Floyd Floyd on Fish glass of wine",
+      "source": "https://en.wikipedia.org/wiki/Keith_Floyd",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-09-14-patrick-swayze",
+      "date": "2009-09-14",
+      "topic": "deaths",
+      "text": "14 September saw **Patrick Swayze** die, aged 57. His mother taught **dancing**, and it is just as well. He was in *Dirty **Dancing***, and he wrote one of the songs for it, and sang that as **well**. Then he was in ***Ghost***, and in *Point Break*, and in *Donnie Darko*. He was married to Lisa **Niemi**, who danced too, and they made a film about it together. He had cancer, and he went on working, and made a whole series for the television when he had been told what it **was**.",
+      "wiki": "Patrick Swayze",
+      "youtube": "Patrick Swayze Dirty Dancing final dance",
+      "source": "https://en.wikipedia.org/wiki/Patrick_Swayze",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-09-15-the-lost-symbol",
+      "date": "2009-09-15",
+      "topic": "film",
+      "text": "15 September saw a new one from **Dan Brown**, and it was called ***The Lost Symbol***. It was the man from *The Da Vinci Code* again, and this time he was in **Washington**. It was the Freemasons. They printed one and a half million for us alone. Between here and America and Canada they sold a **million** in the first day, and no book for grown-ups had ever gone off so fast. By the end of the first week it was more than half a million, here. The people who write about books did not like it **much**. One of them called it heavy-handed, and **clumsy**.",
+      "wiki": "The Lost Symbol",
+      "youtube": "Dan Brown The Lost Symbol 2009",
+      "source": "https://en.wikipedia.org/wiki/The_Lost_Symbol",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-09-16-mary-travers",
+      "date": "2009-09-16",
+      "topic": "deaths",
+      "text": "16 September saw **Mary Travers** die, aged 72. She was the last name in *Peter, Paul and **Mary***, though not the least. She grew up in Greenwich **Village**, when it was all like that, and met Pete Seeger at her school. They sang *Blowin' in the **Wind***, which was by Bob Dylan, and they sang it at the march in **Washington**, on the day of Dr King's speech. They sang *Puff, the Magic Dragon*. The one that we had here was *Leaving on a Jet **Plane***, which was number two in 1970. A man called John Denver had made that up. She had been ill for some **years**.",
+      "wiki": "Mary Travers",
+      "youtube": "Peter Paul and Mary Puff the Magic Dragon",
+      "source": "https://en.wikipedia.org/wiki/Mary_Travers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Peter, Paul and Mary"
+      ]
+    },
+    {
+      "id": "2009-09-21-crashgate",
+      "date": "2009-09-21",
+      "topic": "sport",
+      "text": "21 September saw **Renault** found out. The year before, in Singapore, Nelson **Piquet** the younger had run into a wall. When that happens they all have to go slowly for a bit, and it came at exactly the right moment for the other man in the team, who was Fernando **Alonso**, and he won. It was not a mistake. They had **told** him to. He had kept it to himself until they gave him the sack, in August. Flavio Briatore was in charge, and he was sent away from it altogether, until a **court** in France said that they could not. They let the **team** off, so long as it did not do anything else for two years.",
+      "wiki": "Renault Formula One crash controversy",
+      "youtube": "Crashgate Nelson Piquet Jr Singapore 2008 crash explained",
+      "source": "https://en.wikipedia.org/wiki/Renault_Formula_One_crash_controversy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-09-24-staffordshire-hoard",
+      "date": "2009-09-24",
+      "topic": "science",
+      "text": "24 September saw them tell us about the **gold**. In July a man called Terry **Herbert** had been out on a farm in Staffordshire with his metal detector, where it had just been ploughed, and it went off. It went on going off for five days, and by then he had 244 bits of it. There were nearly 4,600 when they had finished, and it came to more than **eleven** pounds. It was Anglo-Saxon, and nobody had found so much. It was all off **swords**, and there was a helmet, and nothing for the ladies. The two museums up there bought it for more than £3 **million**.",
+      "wiki": "Staffordshire Hoard",
+      "youtube": "Staffordshire Hoard Terry Herbert Anglo-Saxon gold",
+      "source": "https://en.wikipedia.org/wiki/Staffordshire_Hoard",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20090913/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Boys & Girls",
+          "by": "Pixie Lott"
+        },
+        {
+          "pos": 2,
+          "title": "Sexy Chick",
+          "by": "David Guetta featuring Akon"
+        },
+        {
+          "pos": 3,
+          "title": "Run This Town",
+          "by": "Jay-Z featuring Rihanna & Kanye West"
+        },
+        {
+          "pos": 4,
+          "title": "We Are Golden",
+          "by": "Mika"
+        },
+        {
+          "pos": 5,
+          "title": "I Gotta Feeling",
+          "by": "Black Eyed Peas"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 12 September, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-guitar-hero-5-beats-beatles/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Guitar Hero 5",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Colin McRae: DiRT 2",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Batman: Arkham Asylum",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "The Beatles: Rock Band",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Wii Fit",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 September 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 September 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20090904&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "District 9",
+          "by": "£2,288,378, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Final Destination",
+          "by": "£1,986,515, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "(500) Days of Summer",
+          "by": "£1,242,631, new"
+        },
+        {
+          "pos": 4,
+          "title": "Inglourious Basterds",
+          "by": "£764,454, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Funny People",
+          "by": "£586,417, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Beatles: Rock Band",
+    "developer": "Harmonix",
+    "publisher": "MTV Games",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3",
+      "Wii"
+    ],
+    "genre": "Music",
+    "headline": "With a Little Help from Some Plastic",
+    "gameplay": "You get a guitar, or a bass, and there are some **drums**. The notes come down the screen at you, and you have to hit them as they go by, and if you can sing there may be **three** of you at it, all doing a different bit. You start off in the Cavern, and it is dark. Then there is America, and Shea Stadium. After that they did not go out, and so the walls of the studio melt, and for *Octopus's Garden* you are under the **sea**.",
+    "reception": "The critics liked it a **great** deal, as a game and as a way of hearing them.",
+    "impact": "Paul and Ringo had a say in it, and Yoko **Ono** did, and Olivia Harrison. It was George's son who had got them all talking. All of the records came out again on the same **day**, cleaned.",
+    "wiki": "The Beatles: Rock Band",
+    "youtube": "The Beatles Rock Band opening cinematic",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles:_Rock_Band"
+  }
+};
+window.ALL_DATA['2009-10'] = {
+  "month": "2009-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-10-01-supreme-court",
+      "date": "2009-10-01",
+      "topic": "politics",
+      "text": "1 October saw us get a **Supreme Court**. You may have thought that there was one. What there was, was some **lords**, twelve of them, who were judges, and they sat in the House of Lords and said what the law was. It was thought that you ought not to have the same people making it and then **deciding** it, or not in the same building. So they were moved out, to the Middlesex Guildhall, which is still in Westminster. They do not dress up for it. It had worked perfectly well before, there were people who **said**, and it had been a good deal cheaper.",
+      "wiki": "Supreme Court of the United Kingdom",
+      "youtube": "UK Supreme Court opens 2009 Middlesex Guildhall",
+      "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-10-04-hell-in-a-cell-2009",
+      "date": "2009-10-04",
+      "topic": "wrestling",
+      "text": "4 October saw a whole evening of the **cage** with a roof on it, in New Jersey. It was twenty feet high. They used to keep that for when two people really could not **stand** each other. Now there were three in the one night, and it was going to be a regular thing in October. The **Undertaker** took the championship from CM Punk. Randy Orton took the other one from **John Cena**. Then Triple H and Shawn Michaels came on last, with two of the **young** ones, Cody Rhodes and Ted DiBiase, and beat them.",
+      "wiki": "Hell in a Cell (2009)",
+      "youtube": "Hell in a Cell 2009 Undertaker CM Punk DX Legacy",
+      "source": "https://en.wikipedia.org/wiki/Hell_in_a_Cell_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-10-09-obama-nobel",
+      "date": "2009-10-09",
+      "topic": "politics",
+      "text": "9 October saw **Barack Obama** get the Nobel Prize for **peace**. He had been President for eight and a half months. When they stopped taking names for it he had been that for **eleven** days. He said that he was surprised, and that he was humbled, and he did not think that it was for anything he had done. A good many people were with him **there**. It was for the way that he had been talking, the committee said, and for wanting to be rid of the bombs. There were 205 names on the list. He went to **Oslo** for it in December, and talked for thirty-six minutes, and some of that was about wars.",
+      "wiki": "2009 Nobel Peace Prize",
+      "youtube": "Barack Obama Nobel Peace Prize 2009 reaction",
+      "source": "https://en.wikipedia.org/wiki/2009_Nobel_Peace_Prize",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-10-09-barry-letts",
+      "date": "2009-10-09",
+      "topic": "deaths",
+      "text": "9 October saw **Barry Letts** die, aged 84. He was in charge of ***Doctor Who***, for five years, when it was Jon Pertwee, and it was in **colour**. He was an actor to begin with, and did not care for it enough. He was a **Buddhist**. He helped to write some of them as well, and one was *The Time Monster*, and he directed a few. When Pertwee was going to go somebody else had to be found. It was he who gave it to **Tom Baker**. After that he did the serials on a Sunday, out of the **classics**.",
+      "wiki": "Barry Letts",
+      "youtube": "Barry Letts Doctor Who producer Jon Pertwee",
+      "source": "https://en.wikipedia.org/wiki/Barry_Letts",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-10-10-stephen-gately",
+      "date": "2009-10-10",
+      "topic": "deaths",
+      "text": "10 October saw **Stephen Gately** die, on Majorca, aged 33. He was one of the two who sang, in **Boyzone**. They had sixteen records one after another that got into the first five, and nobody had done that. In 1999 he told people that he was **gay**, and there were not many in his line who had. It had been rather got **out** of him. It was something wrong with his heart, that he was born with. Then a woman in the *Daily Mail* wrote that it was not **natural**. More than 25,000 people complained about that. The funeral was in **Dublin**, where he had come from, and Ronan Keating spoke at it.",
+      "wiki": "Stephen Gately",
+      "youtube": "Stephen Gately Boyzone tribute 2009",
+      "source": "https://en.wikipedia.org/wiki/Stephen_Gately",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Boyzone"
+      ]
+    },
+    {
+      "id": "2009-10-12-evening-standard-free",
+      "date": "2009-10-12",
+      "topic": "business",
+      "text": "12 October saw the ***Evening Standard*** cost nothing. It had been going since **1827**, and you had always had to pay a man for it. In January a Russian called Alexander **Lebedev** had bought most of it, for one pound. So it was not a great deal to him to give it away. They printed 700,000. The idea is that the advertisements pay for it, and you have to be sure that people will pick it **up**. They did. A year or two on there were nearly three times as many of them going out, and it was paper of the year. It is only once a week, now, and they have changed the **name**.",
+      "wiki": "The Standard (London newspaper)",
+      "youtube": "Evening Standard goes free October 2009",
+      "source": "https://en.wikipedia.org/wiki/The_Standard_(London_newspaper)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-10-14-lou-albano",
+      "date": "2009-10-14",
+      "topic": "wrestling",
+      "text": "14 October saw Captain **Lou Albano** die, aged 76. He had a long beard, and loud clothes, and there were rubber bands hanging off his **face**. He was not much of a wrestler. He was the one who shouted for somebody else, outside the ring, and he did that for fifteen lots of **tag team** champions, and one of them was the British Bulldogs. Then Cyndi **Lauper** sat next to him on an aeroplane. He was her father, in the film for *Girls Just Want to Have Fun*, and after that people who did not care for wrestling began to watch it. Children knew him as **Mario**, as he was that in the *Super Show*.",
+      "wiki": "Lou Albano",
+      "youtube": "Captain Lou Albano Cyndi Lauper Super Mario Bros Super Show",
+      "source": "https://en.wikipedia.org/wiki/Lou_Albano",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-10-15-balloon-boy",
+      "date": "2009-10-15",
+      "topic": "tech",
+      "text": "15 October saw a silver **balloon** get loose, in Colorado, that looked like a flying saucer, and there was supposed to be a boy of six inside it. He was called **Falcon**. The whole world watched it go along. There were helicopters after it. It came down in a field after about an hour and a half, and he was not **in** it, and that was dreadful. He was at home, in the attic. They were asked about it on the television that night, and he said to his father that they had done it for the **show**. His father got ninety days. They had been on *Wife Swap* twice, so they might have been **asked**.",
+      "wiki": "Balloon boy hoax",
+      "youtube": "Balloon boy 2009 Colorado live news Falcon Heene",
+      "source": "https://en.wikipedia.org/wiki/Balloon_boy_hoax",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-10-17-beach-ball-goal",
+      "date": "2009-10-17",
+      "topic": "sport",
+      "text": "17 October saw **Darren Bent** score for Sunderland, against Liverpool, with some help from a **beach ball**. Somebody had thrown it on. It was there in front of the goal, quite happily, and he shot, and the ball hit **that**, and went in. Pepe **Reina**, who was the goalkeeper, had two of them to look at, and it was too much for him. The best of it is who threw it. It was a Liverpool **supporter**. One would not have wanted to be sitting next to him.",
+      "wiki": "Darren Bent",
+      "youtube": "Darren Bent beach ball goal Sunderland Liverpool 2009",
+      "source": "https://en.wikipedia.org/wiki/Darren_Bent",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-10-18-button-champion",
+      "date": "2009-10-18",
+      "topic": "sport",
+      "text": "18 October saw **Jenson Button** made champion of the world, in Brazil, and he came fifth. In the winter he had not even got a **car**. Honda had been losing money and had given the whole thing up, and then Ross **Brawn**, who used to run it for them, took it over and put his own name on. It was only one **pound** that he paid. It was a white car, with some yellow on it, and it was far and away the fastest thing **there**, to begin with. He won six of the first seven. Then the others caught up, and he held on, and it was just **far** enough.",
+      "wiki": "Jenson Button",
+      "youtube": "Jenson Button wins 2009 world championship Brazil",
+      "source": "https://en.wikipedia.org/wiki/Jenson_Button",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Brawn GP"
+      ]
+    },
+    {
+      "id": "2009-10-18-ludovic-kennedy",
+      "date": "2009-10-18",
+      "topic": "deaths",
+      "text": "18 October saw Sir **Ludovic Kennedy** die, aged 89. When he thought that the wrong man had been put in **prison**, he went into it, and wrote it all down, and he did not leave it alone. The one that he is known for is Timothy **Evans**. He had been hanged, and then they found out who else was living in the house. In the end he was given a **pardon**. When he was a young man Kennedy was in the Navy, and saw them get the *Bismarck*. He did *Panorama* and all that sort of thing. He was married to **Moira Shearer**, from *The Red Shoes*, and he was himself in *Yes Minister*.",
+      "wiki": "Ludovic Kennedy",
+      "youtube": "Ludovic Kennedy 10 Rillington Place Timothy Evans",
+      "source": "https://en.wikipedia.org/wiki/Ludovic_Kennedy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-10-22-windows-7",
+      "date": "2009-10-22",
+      "topic": "tech",
+      "text": "22 October saw **Windows 7**, and they were very glad of it, as the last one was **Vista**. That had taken years, and it was slow, and it kept on stopping to ask you if you were sure. This one did not do that so **much**. It was really the same, but with some of the annoying parts taken out, and you could put the things that you liked along the bottom. People had been ordering it beforehand from **Amazon**, and that was a record there. It was ten years before they stopped looking after it, and there will be one going **somewhere**.",
+      "wiki": "Windows 7",
+      "youtube": "Windows 7 launch advert 2009",
+      "source": "https://en.wikipedia.org/wiki/Windows_7",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-10-22-question-time-bnp",
+      "date": "2009-10-22",
+      "topic": "politics",
+      "text": "22 October saw **Nick Griffin** on *Question Time*. He was the leader of the **BNP**, and had been voted into the European one in June, and so the BBC said that it had to ask him. There were a lot of people outside who did not think so, and some of them got **in**. More than eight million watched, and that was over twice as many as there had ever been. Jack **Straw** was there, and Baroness Warsi, and they had put him next to Bonnie **Greer**, who writes plays. He thought that they had got on. She said that it was about the creepiest thing that had ever happened to her. He did not do **well**.",
+      "wiki": "Question Time British National Party controversy",
+      "youtube": "Question Time Nick Griffin October 2009",
+      "source": "https://en.wikipedia.org/wiki/Question_Time_British_National_Party_controversy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1,
+      "also": [
+        "Nick Griffin"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20091011/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Oopsy Daisy",
+          "by": "Chipmunk"
+        },
+        {
+          "pos": 2,
+          "title": "Forever Is Over",
+          "by": "The Saturdays"
+        },
+        {
+          "pos": 3,
+          "title": "Empire State of Mind",
+          "by": "Jay-Z featuring Alicia Keys"
+        },
+        {
+          "pos": 4,
+          "title": "Break Your Heart",
+          "by": "Taio Cruz"
+        },
+        {
+          "pos": 5,
+          "title": "Sexy Chick",
+          "by": "David Guetta featuring Akon"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 17 October, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/?p=111583",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 10",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Uncharted 2: Among Thieves",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Operation Flashpoint: Dragon Rising",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Wii Sports Resort",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Mario & Sonic at the Olympic Winter Games",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 October 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 October 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20091002&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Fame",
+          "by": "£1,786,358, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Invention of Lying",
+          "by": "£1,735,326, new"
+        },
+        {
+          "pos": 3,
+          "title": "Toy Story (3D reissue)",
+          "by": "£1,395,209, week 33"
+        },
+        {
+          "pos": 4,
+          "title": "Cloudy with a Chance of Meatballs",
+          "by": "£1,122,622, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Surrogates",
+          "by": "£591,803, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Uncharted 2: Among Thieves",
+    "developer": "Naughty Dog",
+    "publisher": "Sony",
+    "platforms": [
+      "PlayStation 3"
+    ],
+    "genre": "Action",
+    "headline": "You Are Hanging Off a Train",
+    "gameplay": "It begins with you in a railway carriage, and you are hurt, and it is **hanging** off a mountain. You climb up it. Bits come off. Then it goes back and tells you how you got there. You are **Nathan Drake**, who looks for treasure, and this time it is something that Marco Polo knew about, and it is up past Nepal in the **snow**. There is climbing, and there is shooting, and there is a good deal of being cheeky. You can also play it against your friends, with five on each **side**.",
+    "reception": "The critics gave it **96**, and that was the best of anything that year. A great many of them made it their game of the year.",
+    "impact": "It sold more than six million. There was a **third** one two years later.",
+    "wiki": "Uncharted 2: Among Thieves",
+    "youtube": "Uncharted 2 Among Thieves train sequence",
+    "source": "https://en.wikipedia.org/wiki/Uncharted_2:_Among_Thieves"
+  }
+};
+window.ALL_DATA['2009-11'] = {
+  "month": "2009-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-11-07-haye-valuev",
+      "date": "2009-11-07",
+      "topic": "sport",
+      "text": "7 November saw **David Haye** fight a man called Nikolai **Valuev**, in Germany, and he had to look up. Valuev was seven feet tall, and he was about seven **stone** heavier. No boxer had given away as much as that for a championship, and won it. Haye was from Bermondsey. In the last round he caught him with his left, and the big man **wobbled**, and nobody had ever had him over. He did not go. He never did, in all the time that he was at it. The judges gave it to Haye, and one of them had made it a **draw**.",
+      "wiki": "David Haye",
+      "youtube": "David Haye Nikolai Valuev 2009 highlights",
+      "source": "https://en.wikipedia.org/wiki/David_Haye",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Nikolai Valuev"
+      ]
+    },
+    {
+      "id": "2009-11-16-edward-woodward",
+      "date": "2009-11-16",
+      "topic": "deaths",
+      "text": "16 November saw **Edward Woodward** die, aged 79. He was ***Callan***, who killed people for the government, and they gave him a prize for that in 1970. He was the policeman in *The Wicker **Man***, and it does not end well for him. Then the Americans had him, and he was *The **Equalizer***, who had been a spy and had given it up, and he got a prize for that too. He could sing, and made twelve **records** of it, and there were three more of him reading poems. That spring he had been in *EastEnders*, for six of them. He liked to play at **battles**, with little soldiers.",
+      "wiki": "Edward Woodward",
+      "youtube": "Edward Woodward Callan The Wicker Man",
+      "source": "https://en.wikipedia.org/wiki/Edward_Woodward",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-11-18-hand-of-henry",
+      "date": "2009-11-18",
+      "topic": "sport",
+      "text": "18 November saw **Ireland** done out of the World Cup, in Paris. They had lost the first one and they were winning this, and it went on into extra time. Then the ball was going out, and Thierry **Henry** stopped it with his hand. He did that **twice**, and gave it to Gallas, who put it in. The man with the **whistle** did not see. Henry told one of them straight afterwards that he had done it. They asked if they could play it again, and they asked if they could be the **thirty-third** team, and they could not. It came out years later that FIFA had given them five million **euros**.",
+      "wiki": "2009 Republic of Ireland v France football matches",
+      "youtube": "Thierry Henry handball Ireland France 2009",
+      "source": "https://en.wikipedia.org/wiki/2009_Republic_of_Ireland_v_France_football_matches",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-11-19-cumbria-floods",
+      "date": "2009-11-19",
+      "topic": "science",
+      "text": "19 November saw it **rain** in Cumbria as it had not rained anywhere here before. There was a farm at **Seathwaite** that had 314.4 millimetres in a day, which is over a foot. At Cockermouth it came down the main **street**, and they had to get more than two hundred people out of their houses, and there were helicopters. At Workington the **bridges** went. There was a policeman on one of them, Bill **Barker**, who was seeing that nobody went over it, and it fell in, and he was killed. It was the wettest November since they began to write it **down**.",
+      "wiki": "2009 Great Britain and Ireland floods",
+      "youtube": "Cumbria floods November 2009 Cockermouth Workington news report",
+      "source": "https://en.wikipedia.org/wiki/2009_Great_Britain_and_Ireland_floods",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-11-20-lhc-restart",
+      "date": "2009-11-20",
+      "topic": "science",
+      "text": "20 November saw them switch the big **machine** on again, under Switzerland. It is a ring, and goes under France as well, and they send bits of atoms round it the opposite ways and see what comes **out**. They had started it the year before. It was working for nine days, and then something went **wrong**, and more than fifty of the magnets were spoiled, and it took fourteen months to mend. This time it went. By the end of the month it was the most powerful one in the world. They found what they were looking for in **2012**, and it is called the Higgs **boson**, and the world did not end.",
+      "wiki": "Large Hadron Collider",
+      "youtube": "Large Hadron Collider restart November 2009",
+      "source": "https://en.wikipedia.org/wiki/Large_Hadron_Collider",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-11-22-survivor-series-2009",
+      "date": "2009-11-22",
+      "topic": "wrestling",
+      "text": "22 November saw **John Cena** and Triple H and Shawn **Michaels** all in at once, in Washington. The last two were supposed to be friends. The bell went, and Michaels kicked Triple H in the **face**, before anybody had done anything else, and then he had a look at Cena. It did not do him any good, and Cena kept it. The **Undertaker** had two to deal with as well, and they were Chris Jericho and the Big Show. **Batista** had fallen out with Rey Mysterio, who is half the size of him. He beat him until they had to stop it, and then he fetched a chair. He thought that it was Rey's **fault** that he had not been champion.",
+      "wiki": "Survivor Series (2009)",
+      "youtube": "Survivor Series 2009 John Cena Triple H Shawn Michaels",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-11-22-jedward",
+      "date": "2009-11-22",
+      "topic": "film",
+      "text": "22 November saw **Jedward** go. They were John and **Edward**, from Ireland, and they were twins, and eighteen. They were on *The X **Factor***. They could not really sing, and it did not seem to **worry** them. Simon Cowell had said that they were not very good, and incredibly **annoying**. They did *Oops!... I Did It Again*, with a bit of ***Titanic*** in it. People went on voting for them, and they were only the seventh out. After that they had an LP, and it went platinum twice, in **Ireland**. You would not have bet on it, but they went to Eurovision, twice.",
+      "wiki": "Jedward",
+      "youtube": "Jedward X Factor Under Pressure Ice Ice Baby",
+      "source": "https://en.wikipedia.org/wiki/Jedward",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-11-27-tiger-woods",
+      "date": "2009-11-27",
+      "topic": "sport",
+      "text": "27 November saw **Tiger Woods** drive his car into a fire **hydrant**, and then a tree. It was half past two in the morning, and he was just outside his own house. He was the best golfer that there was. He was not badly **hurt**. Two days before that a newspaper had said that he was seeing somebody, and he was married, and then there turned out to have been rather **more** than one. In December he said that he was going to stop playing for a bit. He came on the television in the new year and said that he had been **wrong**. He did win another big one. It took him until 2019.",
+      "wiki": "Tiger Woods",
+      "youtube": "Tiger Woods crash November 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Tiger_Woods",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20091115/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Meet Me Halfway",
+          "by": "Black Eyed Peas"
+        },
+        {
+          "pos": 2,
+          "title": "Happy",
+          "by": "Leona Lewis"
+        },
+        {
+          "pos": 3,
+          "title": "Everybody in Love",
+          "by": "JLS"
+        },
+        {
+          "pos": 4,
+          "title": "Fight for This Love",
+          "by": "Cheryl Cole"
+        },
+        {
+          "pos": 5,
+          "title": "I Need You",
+          "by": "N-Dubz"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 14 November, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-mw2-demolishes-competition/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Call of Duty: Modern Warfare 2",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Wii Sports Resort",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA 10",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Wii Fit Plus",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Forza Motorsport 3",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 November 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 November 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20091106&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Christmas Carol",
+          "by": "£1,917,539, new"
+        },
+        {
+          "pos": 2,
+          "title": "This Is It",
+          "by": "£1,355,855, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Up",
+          "by": "£1,293,662, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "The Men Who Stare at Goats",
+          "by": "£1,211,791, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Fourth Kind",
+          "by": "£851,476, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Call of Duty: Modern Warfare 2",
+    "developer": "Infinity Ward",
+    "publisher": "Activision",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3",
+      "PC"
+    ],
+    "genre": "Shooter",
+    "headline": "4.7 Million in a Day",
+    "gameplay": "You are a soldier, or several, and you are all over the **world**, and at one point you are defending Washington from the Russians. There is one part at an airport, where you are pretending to be with some very bad **men**, and you can leave that out, and it asks if you would like to. Then there is the part that everyone bought it for, where you play the rest of the **country**. If you get three of them in a row, without being shot, you may have a **rocket**.",
+    "reception": "The critics thought that it was tremendous, and gave it prizes for the **Xbox** one, and for playing it with other people. There was a fuss about the airport, and that got out before the game did.",
+    "impact": "They sold 4.7 million in a **day**, here and in America, and nothing had done that. By 2013 it was over 22 million.",
+    "wiki": "Call of Duty: Modern Warfare 2",
+    "youtube": "Modern Warfare 2 2009 launch trailer",
+    "source": "https://en.wikipedia.org/wiki/Call_of_Duty:_Modern_Warfare_2"
+  }
+};
+window.ALL_DATA['2009-12'] = {
+  "month": "2009-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2009-12-03-richard-todd",
+      "date": "2009-12-03",
+      "topic": "deaths",
+      "text": "3 December saw **Richard Todd** die, aged 90. He was Guy Gibson, in *The **Dam Busters***, and nothing did better at the pictures here that year. He had been in the real war. He came down by **parachute** on D-Day, and he was at Pegasus Bridge, and there he met a Major Howard. Then they made *The Longest **Day***, and he was in that, and they had him be Major Howard, and somebody else had to be him. He was up for an Oscar for *The Hasty Heart*. Ian **Fleming** wanted him for James Bond, but he was busy. He lived in **Lincolnshire**, near Grantham.",
+      "wiki": "Richard Todd",
+      "youtube": "Richard Todd The Dam Busters 1955",
+      "source": "https://en.wikipedia.org/wiki/Richard_Todd",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-12-04-umaga",
+      "date": "2009-12-04",
+      "topic": "wrestling",
+      "text": "4 December saw Edward **Fatu** die, in Texas, aged 36. He was **Umaga**, the big Samoan, who was supposed to be a savage, and nobody could do anything with him but his **manager**. He was one of a family who have nearly all done it, and **Rikishi** was his brother, and Yokozuna was a cousin. In 2007 it was he who was chosen by Vince McMahon to fight for him, when Donald **Trump** had a man as well, and whoever lost was to have his head shaved. It was his heart, and some tablets. WWE had let him go in the **summer**.",
+      "wiki": "Umaga (wrestler)",
+      "youtube": "Umaga WWE tribute Eddie Fatu",
+      "source": "https://en.wikipedia.org/wiki/Umaga_(wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-12-13-tlc-2009",
+      "date": "2009-12-13",
+      "topic": "wrestling",
+      "text": "13 December saw **Sheamus** win the championship, and hardly anybody knew who he was. He was from **Dublin**, and he spoke Irish, and he had sung in a choir. Hardly anybody has got one so soon after starting there. It was a match where you had to put the other man through a **table**, and it was John Cena who went. There was one with ladders that night, and one with **chairs**. Triple H and Shawn Michaels got the tag team belts in the last one, and that had all three. They had them off Chris Jericho and the **Big Show**.",
+      "wiki": "TLC: Tables, Ladders & Chairs (2009)",
+      "youtube": "TLC 2009 Sheamus John Cena tables match",
+      "source": "https://en.wikipedia.org/wiki/TLC:_Tables,_Ladders_&_Chairs_(2009)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2009-12-15-teletext-ends",
+      "date": "2009-12-15",
+      "topic": "tech",
+      "text": "15 December saw the end of the news on **Teletext**. You pressed a button, and then it was three numbers, and then you **waited**. It would be on 4 of 12, and you had wanted 3. It told you the football, and what the weather was, and there was *Bamboozle!*, which was a quiz. There was ***Digitiser***, about games, and a good many of the charts that you have seen in here came out of that. People bought their holidays from it. The computer had done for it. The BBC had one of its own, and that went **on**. There was still a bit left, with holidays on, for those who could not **let go**.",
+      "wiki": "Teletext Ltd.",
+      "youtube": "Teletext ITV closes December 2009",
+      "source": "https://en.wikipedia.org/wiki/Teletext_Ltd.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-12-17-avatar",
+      "date": "2009-12-17",
+      "topic": "film",
+      "text": "17 December saw ***Avatar***, and you were given some **glasses**. It is about a man who cannot walk, and they put him in charge of a tall blue person, on another **planet**, and he likes that a good deal better. James **Cameron** had thought of it in 1994. Then he had to wait for somebody to make the machines that could do it. They even had a proper **language**. It took more than two thousand million dollars, and nothing ever had, not even the last one of his, about the boat. Some people said that they had seen the **story** before. The people who make televisions thought that we should all want a **3D** one at home.",
+      "wiki": "Avatar (2009 film)",
+      "youtube": "Avatar 2009 trailer James Cameron",
+      "source": "https://en.wikipedia.org/wiki/Avatar_(2009_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-12-18-wogan-last-breakfast",
+      "date": "2009-12-18",
+      "topic": "film",
+      "text": "18 December saw **Terry Wogan** say goodbye to the mornings. He had been doing that on Radio 2 since 1993, and he had done it before, from **1972**. There were eight million who listened. He called them his **TOGs**, which was Terry's Old Geezers, or Gals. There was *Janet and **John***, which was not at all suitable, and he could not get to the end of it for laughing. Then it was Chris **Evans**, in January. Wogan came back and did a Sunday one, so he had not really gone.",
+      "wiki": "Terry Wogan",
+      "youtube": "Terry Wogan last breakfast show Wake Up to Wogan 2009",
+      "source": "https://en.wikipedia.org/wiki/Terry_Wogan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Wake Up to Wogan"
+      ]
+    },
+    {
+      "id": "2009-12-18-eurostar-stuck",
+      "date": "2009-12-18",
+      "topic": "business",
+      "text": "18 December saw five **trains** stop in the Channel Tunnel, and stay there. It was the **cold**. They had been got ready for the winter, but not for that one, and the electrics went. There were more than two thousand people in there, and some of them had sixteen **hours** of it, with no heating and no lights, and the food ran out. After that there was nothing at all for three days, and it was the week before Christmas, and that was 75,000 people who were put **out**. Somebody was asked to look into it, and in February they said that there ought to have been a better **plan**.",
+      "wiki": "Eurostar",
+      "youtube": "Eurostar trains stuck Channel Tunnel December 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Eurostar",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Winter of 2009–10 in Europe"
+      ]
+    },
+    {
+      "id": "2009-12-19-kim-peek",
+      "date": "2009-12-19",
+      "topic": "deaths",
+      "text": "19 December saw **Kim Peek** die, aged 58, in Salt Lake City. He was the man that they got ***Rain Man*** from. He could read a book in about an hour, and when he had done with it he put it back upside **down**, and he had it for good. There were at least twelve thousand of them in there. If you told him when you were born, he would say what day that was. He could not do up a button. His **father** looked after him, at home. The man who wrote the film let him carry the **Oscar** about, and he let everyone he met have a hold of it.",
+      "wiki": "Kim Peek",
+      "youtube": "Kim Peek the real Rain Man documentary",
+      "source": "https://en.wikipedia.org/wiki/Kim_Peek",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2009-12-20-rage-christmas-number-one",
+      "date": "2009-12-20",
+      "topic": "music",
+      "text": "20 December saw **Rage Against the Machine** at number one, for **Christmas**. It was *Killing in the Name*, which was from 1992, and it is not about Christmas, and there is a good deal of swearing at the end. Whoever won *The X Factor* had been getting it, every year for **four** years. A man and his wife, called Morter, thought that somebody ought to do something, and told people on **Facebook**. Simon Cowell said that it was stupid. That helped. It sold half a million, and poor Joe **McElderry**, who had done nothing to anybody, was second. He got there the week after. They raised a lot of money for **Shelter**.",
+      "wiki": "Killing in the Name",
+      "youtube": "Rage Against the Machine Killing in the Name Christmas number one 2009",
+      "source": "https://en.wikipedia.org/wiki/Killing_in_the_Name",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Joe McElderry"
+      ]
+    },
+    {
+      "id": "2009-12-20-brittany-murphy",
+      "date": "2009-12-20",
+      "topic": "deaths",
+      "text": "20 December saw **Brittany Murphy** die, in Los Angeles, aged 32. You will remember her from ***Clueless***, where she was the new girl, and the others did her up. After that she was in *Girl, Interrupted*, and in *8 **Mile***, with Eminem. For years she was one of the voices in *King of the **Hill***, and she was a penguin in *Happy Feet*, and she sang in that. She had **pneumonia**, and there was not enough iron in her blood, and she had been taking a lot of tablets, most likely for a cold. Five months later her husband died of the same **things**. She was only seventeen when they began on *Clueless*, and was the youngest there.",
+      "wiki": "Brittany Murphy",
+      "youtube": "Brittany Murphy Clueless Tai",
+      "source": "https://en.wikipedia.org/wiki/Brittany_Murphy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2009-12-25-end-of-time",
+      "date": "2009-12-25",
+      "topic": "film",
+      "text": "25 December saw **David Tennant** begin to stop being *Doctor **Who***. It took him until New Year's Day. The Master was back, and he had made everyone in the world into **himself**, so that it was John Simm wherever you looked. There was **Bernard Cribbins**, as somebody's grandfather. The Doctor had been told that there would be four **knocks**, and then he would die, and in the end it was only the old man, who was shut in, and wanted to be let **out**. He said that he did not want to **go**. Nor did we want him to. Then his face went, and it was Matt **Smith**.",
+      "wiki": "The End of Time (Doctor Who)",
+      "youtube": "David Tennant regeneration The End of Time Doctor Who",
+      "source": "https://en.wikipedia.org/wiki/The_End_of_Time_(Doctor_Who)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2009-12-25-flight-253",
+      "date": "2009-12-25",
+      "topic": "politics",
+      "text": "25 December saw a man try to blow up an **aeroplane**, over Detroit, with some stuff that was sewn into his **pants**. He was called Umar Farouk Abdulmutallab, and he was twenty-three. It did not go off properly, and it set him on **fire**. A Dutchman, Jasper Schuringa, was sitting in the same row, and he got hold of him, and pulled the thing **off** him, and they all got down. He was sent to prison for life. After that they began putting in the **machines** at airports that can see what you have under your clothes. There had been another one, eight years before, and he had it in his shoes.",
+      "wiki": "Northwest Airlines Flight 253",
+      "youtube": "Northwest Flight 253 underwear bomber 2009 news report",
+      "source": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20091213/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bad Romance",
+          "by": "Lady Gaga"
+        },
+        {
+          "pos": 2,
+          "title": "The Official BBC Children in Need Medley",
+          "by": "Peter Kay's Animated All Star Band"
+        },
+        {
+          "pos": 3,
+          "title": "Russian Roulette",
+          "by": "Rihanna"
+        },
+        {
+          "pos": 4,
+          "title": "Meet Me Halfway",
+          "by": "Black Eyed Peas"
+        },
+        {
+          "pos": 5,
+          "title": "Tik Tok",
+          "by": "Kesha"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 12 December, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-mw2-still-going-strong/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Call of Duty: Modern Warfare 2",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Wii Sports Resort",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Assassin's Creed II",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Wii Fit Plus",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "FIFA 10",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 December 2009)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 December 2009: https://www.25thframe.co.uk/box-office/box-office.php?chart=20091204&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Paranormal Activity",
+          "by": "£1,839,273, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "A Christmas Carol",
+          "by": "£1,667,991, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "The Twilight Saga: New Moon",
+          "by": "£1,624,548, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Planet 51",
+          "by": "£1,513,003, new"
+        },
+        {
+          "pos": 5,
+          "title": "Law Abiding Citizen",
+          "by": "£998,146, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Legend of Zelda: Spirit Tracks",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo DS"
+    ],
+    "genre": "Adventure",
+    "headline": "Link Gets a Train",
+    "gameplay": "Last time it was a boat. This time he has a **train**. You draw where it is going to go, and pull the whistle, and that frightens the animals off the line. The princess has had her body stolen, and so there is only her **ghost**, and she comes along with you. She can get inside a suit of **armour** and walk about in it, and you do half each. There is a flute as well, and you blow into the machine for **that**.",
+    "reception": "The critics liked it, and one said that it was better than most of what the **grown-ups** get. Some of them found that the train took too long.",
+    "impact": "The one before it was *Phantom **Hourglass***, and it is a good deal like that.",
+    "wiki": "The Legend of Zelda: Spirit Tracks",
+    "youtube": "Zelda Spirit Tracks trailer 2009",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Spirit_Tracks"
+  }
+};
