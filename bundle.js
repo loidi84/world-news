@@ -1,5 +1,2579 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1976-01'] = {
+  "month": "1976-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-01-02-january-gale",
+      "date": "1976-01-02",
+      "topic": "science",
+      "text": "2 January saw the worst **gale** for more than twenty years cross the British Isles, in the night. A gust of 105 miles an hour was measured at **RAF Wittering**. The storm did damage in nearly every county of England, Wales and Northern Ireland, and a band of country from Lancashire to East Anglia had the worst of it. There were a million and a half reports of things broken. **24** people were killed in Britain, and 82 across Europe, where the sea came in over the coasts of Belgium and Germany. It covered more of Britain than the famous storm of **1987**. The weathermen had not been rude to a **viewer** beforehand, and it is mostly forgotten.",
+      "wiki": "Gale of January 1976",
+      "youtube": "January 1976 gale storm Britain news",
+      "source": "https://en.wikipedia.org/wiki/Gale_of_January_1976",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-01-05-kingsmill",
+      "date": "1976-01-05",
+      "topic": "politics",
+      "text": "5 January saw ten Protestant workmen murdered near **Kingsmill**, in south **Armagh**. They were on their way home in a minibus, and were stopped by armed men, who asked which of them was a Catholic. There was one. He was told to go. The other eleven were lined up beside the bus and shot. **Alan Black** was hit 18 times, and lived. The night before, loyalists had killed six Catholics in the same district. A group that no one had heard of said that it was responsible. In 2011 an official inquiry found that it had been the **Provisional IRA**, which was supposed to be observing a ceasefire. No one has ever been **charged**.",
+      "wiki": "Kingsmill massacre",
+      "youtube": "Kingsmill massacre 1976 documentary",
+      "source": "https://en.wikipedia.org/wiki/Kingsmill_massacre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-01-05-paddington-on-bbc1",
+      "date": "1976-01-05",
+      "topic": "film",
+      "text": "5 January saw the BBC show the first episode of ***Paddington***, about the bear from Darkest **Peru**, who lives with the Brown family in London. He was accident-prone, and meant well. **Michael Bond**, who had written the books, wrote the scripts too, and **Michael Hordern** did all of the voices. Paddington was a solid puppet, who moved about in three dimensions. All of the other characters were flat, and made of **paper**, which did not seem to surprise him. It was the first time that he had been on television. There were 56 episodes, and then some longer films. The Browns have since been played by actors, who were generally thought to have more **depth**.",
+      "wiki": "Paddington (TV series)",
+      "youtube": "Paddington 1976 FilmFair Michael Hordern",
+      "source": "https://en.wikipedia.org/wiki/Paddington_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-01-06-rentaghost",
+      "date": "1976-01-06",
+      "topic": "film",
+      "text": "6 January saw the first episode of ***Rentaghost***, on BBC1. **Fred Mumford** has recently died, having been a failure at everything, and starts an agency in **South Ealing** for ghosts who have not done well either. He finds only two. One is **Timothy Claypole**, a medieval jester, who does not understand electricity, and the other is a **Victorian** gentleman, who is shocked by most things. They hire themselves out. The landlord does not discover what they are until the third episode. It ran until **1984**, by which time there were a Scottish witch, a Dutch ghost with hay fever, and a pantomime horse. By then no one seemed at all **dead**.",
+      "wiki": "Rentaghost",
+      "youtube": "Rentaghost 1976 BBC first series",
+      "source": "https://en.wikipedia.org/wiki/Rentaghost",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-01-08-zhou-enlai",
+      "date": "1976-01-08",
+      "topic": "deaths",
+      "text": "8 January saw the death of **Zhou Enlai**, aged 77. He had been Premier of **China** since the People's Republic was set up in 1949, and he was the only one of the leaders at the beginning who was still in the same job. He had helped to arrange for **Richard Nixon** to visit in 1972. He had kept the country working, as far as he could, while **Mao Zedong** tried out various ideas on it. During the Cultural Revolution he prevented the stone lions in front of **Tiananmen** from being taken away and replaced with statues of Mao. After his funeral the public was forbidden to wear black armbands, lay wreaths or hand out photographs of him. The public took very little **notice**.",
+      "wiki": "Zhou Enlai",
+      "youtube": "Zhou Enlai 1976 death documentary",
+      "source": "https://en.wikipedia.org/wiki/Zhou_Enlai",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1976-01-12-agatha-christie",
+      "date": "1976-01-12",
+      "topic": "deaths",
+      "text": "12 January saw the death of **Dame Agatha Christie**, at her house near Wallingford, aged 85. She had written **66** detective novels. Six publishers in a row had turned her down before the first, ***The Mysterious Affair at Styles***, came out in 1920. It introduced **Hercule Poirot**, and Miss **Marple** followed in 1930. More than two billion copies of her books have been sold, which is more than any other novelist. During the war she had written a last case for each of them, and locked both books in a **bank**. Poirot's had just been published. *The **Mousetrap*** had been on in London since 1952, and did not **stop**.",
+      "wiki": "Agatha Christie",
+      "youtube": "Agatha Christie documentary 1976",
+      "source": "https://en.wikipedia.org/wiki/Agatha_Christie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-01-13-nuts-in-may",
+      "date": "1976-01-13",
+      "topic": "film",
+      "text": "13 January saw BBC1 show ***Nuts in May***, by **Mike Leigh**, as a *Play for Today*. **Keith** and **Candice-Marie**, played by Roger Sloman and Alison Steadman, go camping in **Dorset**. They like nature, vegetables, the Country Code, and songs of their own composition with a banjo. They do not like other people. A student named **Ray** puts up his tent nearby, and switches on a **radio**. Keith asks him to turn it off, politely, a number of times. It ends with a certain amount of running about with a branch. Many who saw it recognised someone, and hoped that it was not **themselves**.",
+      "wiki": "Nuts in May (Play for Today)",
+      "youtube": "Nuts in May Mike Leigh Keith and Candice-Marie",
+      "source": "https://en.wikipedia.org/wiki/Nuts_in_May_(Play_for_Today)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-01-21-concorde-enters-service",
+      "date": "1976-01-21",
+      "topic": "tech",
+      "text": "21 January saw **Concorde** carry its first paying passengers. One took off from Heathrow for **Bahrain**, and another, belonging to **Air France**, left Paris on the same day. They flew at twice the speed of sound. It had taken Britain and France 14 years to get so far, and it had cost more than **six** times what had been estimated. Only the two national airlines had bought any, and it was not clear that all that many people wished to be in Bahrain so **soon**. Flights to Washington began in May. New York would not have it until the following **year**. It flew until **2003**.",
+      "wiki": "Concorde",
+      "youtube": "Concorde first commercial flight 21 January 1976",
+      "source": "https://en.wikipedia.org/wiki/Concorde",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-01-23-paul-robeson",
+      "date": "1976-01-23",
+      "topic": "deaths",
+      "text": "23 January saw the death of **Paul Robeson**, in Philadelphia, aged 77. He had been an outstanding American footballer, taken a law degree, and then become a singer and actor. In London, in 1928, he sang ***Ol' Man River*** in *Show Boat*, and stayed for some years. He took up the cause of the unemployed there, and then of the Spanish republic, and of the **Soviet Union**, about which he could not be moved. After the war the American government took away his **passport**, and did not give it back until 1958. His father had been born a **slave**. He was among the best-known singers in the world, and his own country preferred not to mention **it**.",
+      "wiki": "Paul Robeson",
+      "youtube": "Paul Robeson Ol Man River tribute",
+      "source": "https://en.wikipedia.org/wiki/Paul_Robeson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1976-01-31-mamma-mia-number-one",
+      "date": "1976-01-31",
+      "topic": "music",
+      "text": "31 January saw **ABBA** at number one with ***Mamma Mia***. It took the place of ***Bohemian Rhapsody***, by **Queen**, which had been there for nine weeks. *Bohemian Rhapsody* lasts for nearly six minutes, and the record company had said that it was much too long. It is in five parts, one of which is an opera, and it contains the words *mamma mia* more than once, so that the public may have been thinking of them already. ABBA had won the Eurovision Song Contest in 1974, and had not done much in Britain since. They had two more number ones before the year was **out**. *Mamma Mia* later became a **musical**.",
+      "wiki": "Mamma Mia (ABBA song)",
+      "youtube": "ABBA Mamma Mia 1975 video",
+      "source": "https://en.wikipedia.org/wiki/Mamma_Mia_(ABBA_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bohemian Rhapsody",
+        "1976 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19760118/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bohemian Rhapsody",
+          "by": "Queen"
+        },
+        {
+          "pos": 2,
+          "title": "Glass of Champagne",
+          "by": "Sailor"
+        },
+        {
+          "pos": 3,
+          "title": "Mamma Mia",
+          "by": "ABBA"
+        },
+        {
+          "pos": 4,
+          "title": "In Dulci Jubilo/On Horseback",
+          "by": "Mike Oldfield"
+        },
+        {
+          "pos": 5,
+          "title": "Love Machine",
+          "by": "The Miracles"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (23–25 January 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 23–25 January 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19760123&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Return of the Pink Panther",
+          "by": "£911,168, new"
+        },
+        {
+          "pos": 2,
+          "title": "Jaws",
+          "by": "£258,860, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "The Man Who Would Be King",
+          "by": "£94,494, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Dog Day Afternoon",
+          "by": "£30,777, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Once Is Not Enough",
+          "by": "£13,060, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Stunt Cycle",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Action",
+    "headline": "Twenty-seven buses",
+    "gameplay": "The machine has a pair of **handlebars** instead of a stick, and you twist the right-hand one to go faster. You cannot steer. Your motorcycle runs along the top of the screen, back along the middle, and then along the bottom, where a line of **buses** is parked between two ramps. You must jump over them. There are eight to start with, and each time that you manage it, one more is added. If you go too slowly, you land on a bus. If you go too fast, the front wheel comes up, and you fall off **backwards**. Nothing is said about the passengers. The game is over at 27 buses, or after three crashes.",
+    "reception": "It was made during the craze for **Evel Knievel**, who was doing the same thing with real buses.",
+    "impact": "Atari sold two versions of it for the home in **1977**. The one with its own handlebars went up to 32 buses.",
+    "wiki": "Stunt Cycle",
+    "youtube": "Stunt Cycle Atari arcade 1976 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Stunt_Cycle"
+  }
+};
+window.ALL_DATA['1976-02'] = {
+  "month": "1976-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-02-02-nec-opens",
+      "date": "1976-02-02",
+      "topic": "business",
+      "text": "2 February saw the Queen open the **National Exhibition Centre**, near **Birmingham**, beside a motorway, a railway station and an airport. It was at first to have been built outside Leicester, but the county council there said no, on the grounds that the large shows would never leave **London**. They did. **Edward Heath** had cut a white ribbon in 1973 to begin the work. There were six halls at the time, and there are now 18. The motor show moved there from London, and so in time did **Crufts**. In 2026, after fifty years, it was renamed the **Nation's Experience Capital**. It has kept the same initials, so that no one need take any **notice**.",
+      "wiki": "National Exhibition Centre",
+      "youtube": "NEC Birmingham opening 1976 Queen",
+      "source": "https://en.wikipedia.org/wiki/National_Exhibition_Centre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-02-04-fishman-mendoza",
+      "date": "1976-02-04",
+      "topic": "wrestling",
+      "text": "4 February saw **Fishman**, a masked wrestler from **Ciudad Juárez**, challenge **Ringo Mendoza** for the middleweight championship of Mexico, and lose. He was the national champion at **welterweight** already, which is lighter, and it was thought rather forward of him to want both. As a boy he had been taken to the wrestling by his mother and his **aunts**. His real name was José Nájera, and in Mexico the real name of a man in a mask is never mentioned in public. He had better luck in **April**, against a man called the Pharaoh, whose mask he took **away**.",
+      "wiki": "Fishman (wrestler)",
+      "youtube": "Fishman lucha libre 1970s Ringo Mendoza",
+      "source": "https://en.wikipedia.org/wiki/Fishman_(wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "1976-02-05-franz-klammer",
+      "date": "1976-02-05",
+      "topic": "sport",
+      "text": "5 February saw **Franz Klammer** win the men's **downhill** at the Winter Olympics, before his own countrymen, who would not have accepted anything else. He was the son of a farmer in **Carinthia**, and as a child had gone to school on skis. **Bernhard Russi**, of Switzerland, who was the champion, went earlier, and was very quick. Klammer started **fifteenth**, and for most of the way down he seemed to be falling. He won by a **third** of a second. The Games had been meant for **Denver**, whose people had voted that they did not want them, on seeing the **bill**. Innsbruck had some equipment left from **1964**.",
+      "wiki": "Franz Klammer",
+      "youtube": "Franz Klammer 1976 Olympic downhill Innsbruck",
+      "source": "https://en.wikipedia.org/wiki/Franz_Klammer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 Winter Olympics"
+      ]
+    },
+    {
+      "id": "1976-02-06-lockheed-bribes",
+      "date": "1976-02-06",
+      "topic": "business",
+      "text": "6 February saw a committee of the American Senate, under **Frank Church**, hear how **Lockheed** had been selling its aeroplanes. It had given **$22 million** to people in foreign governments who could help. **Kakuei Tanaka**, who had been Prime Minister of Japan, turned out to have received a large part of it. **Prince Bernhard**, the husband of the Queen of the Netherlands, had been given $1.1 million, so that the Dutch air force would prefer the **Starfighter**. He told reporters that he was above such things. He had to give up his public positions, and was forbidden to wear his **uniforms** again. In 1971 the American government had guaranteed loans of up to $250 million, to keep the company **going**.",
+      "wiki": "Lockheed bribery scandals",
+      "youtube": "Lockheed bribery scandal 1976 Prince Bernhard Tanaka",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_bribery_scandals",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-02-08-taxi-driver",
+      "date": "1976-02-08",
+      "topic": "film",
+      "text": "8 February saw ***Taxi Driver*** open in America. It was directed by **Martin Scorsese**, and written by **Paul Schrader**. **Robert De Niro** plays **Travis Bickle**, who cannot sleep, and so drives a taxi all night, and is disgusted by everything he sees. He takes a girl to an unsuitable film, buys guns, cuts his hair, and tries to rescue a child, played by **Jodie Foster**, who was 12. Before a mirror he asks, *You talkin' to me?* There is no one else there. **Bernard Herrmann** finished the music a few hours before he **died**. It won the main prize at Cannes. Several people in it were paid less than usual, so that it could be finished. It was a very cheap way to become **immortal**.",
+      "wiki": "Taxi Driver",
+      "youtube": "Taxi Driver 1976 trailer Robert De Niro",
+      "source": "https://en.wikipedia.org/wiki/Taxi_Driver",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-02-11-john-curry-gold",
+      "date": "1976-02-11",
+      "topic": "sport",
+      "text": "11 February saw **John Curry**, from Birmingham, win the gold medal for **figure skating** at the Winter Olympics in **Innsbruck**. It was the first that a British man had ever won. As a boy he had wished to be a dancer, and his father would not have it, but thought that skating was a **sport**. Curry had gone on to skate exactly as if it were ballet. He used music from *Don Quixote*, landed every jump, and is said to have been given the highest marks in the history of that system of judging. He won the European and world championships that winter **too**. He was the BBC's Sports Personality of the **Year**.",
+      "wiki": "John Curry",
+      "youtube": "John Curry 1976 Olympics free skate gold",
+      "source": "https://en.wikipedia.org/wiki/John_Curry",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1976 Winter Olympics"
+      ]
+    },
+    {
+      "id": "1976-02-19-iceland-breaks-relations",
+      "date": "1976-02-19",
+      "topic": "politics",
+      "text": "19 February saw **Iceland** break off relations with Britain, over **cod**. It had announced that no one else might fish within **200 miles** of its shores, and British trawlers continued to. Icelandic patrol boats came up behind and cut the wires of their nets. The Royal Navy sent frigates to protect them, and there were **55** collisions. The two countries were allies. Iceland had about seven boats, and let it be known that it might leave **NATO**, and that settled the matter. On 1 June Britain agreed to nearly everything. The fishing ports of the north have not been the same **since**. It is the only war that Iceland has fought, and it has won all **three**.",
+      "wiki": "Cod Wars",
+      "youtube": "Cod War 1976 HMS Iceland gunboat ramming",
+      "source": "https://en.wikipedia.org/wiki/Cod_Wars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-02-20-open-all-hours",
+      "date": "1976-02-20",
+      "topic": "film",
+      "text": "20 February saw BBC2 begin ***Open All Hours***, by **Roy Clarke**, three years after a trial episode. **Ronnie Barker** plays **Arkwright**, who has a corner shop near Doncaster, a stammer, and no intention of letting a customer leave without buying something. **David Jason** is his nephew **Granville**, who is allowed out only on the delivery bicycle. The nurse across the road, **Gladys Emmanuel**, will not marry him. After one series it stopped for five years. It was then moved to BBC1, where it was far more popular. There were only 26 episodes in all. In **2013** Granville came back, with the shop, and had grown to be just as **mean**.",
+      "wiki": "Open All Hours",
+      "youtube": "Open All Hours Ronnie Barker David Jason first series",
+      "source": "https://en.wikipedia.org/wiki/Open_All_Hours",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-02-21-december-63",
+      "date": "1976-02-21",
+      "topic": "music",
+      "text": "21 February saw **The Four Seasons** at number one with ***December, 1963 (Oh, What a Night)***. The group had been making records since the early sixties, with **Frankie Valli** singing very high. On this one the drummer, **Gerry Polci**, takes most of it, and Valli has only the middle. **Bob Gaudio** wrote it. In the beginning it was called *December 5th, 1933*, and was about the end of **Prohibition**. The others liked the tune, but could not see the public dancing to a change in the law. **Judy Parker**, who had never written a song before, was asked to think of some new words, and put in how she and Gaudio had met. She moved the date by a few **years**.",
+      "wiki": "December, 1963 (Oh, What a Night)",
+      "youtube": "Four Seasons December 1963 Oh What a Night 1976",
+      "source": "https://en.wikipedia.org/wiki/December,_1963_(Oh,_What_a_Night)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in British music"
+      ]
+    },
+    {
+      "id": "1976-02-23-ls-lowry",
+      "date": "1976-02-23",
+      "topic": "deaths",
+      "text": "23 February saw the death of **L. S. Lowry**, at the age of 88. He had painted mills, chimneys, football crowds and narrow streets in **Salford** and Manchester, with a great many thin people in them, usually in a hurry. None of them casts a shadow. Critics had called him a Sunday painter. In fact he had worked for the **Pall Mall Property Company**, in Manchester, until he was 65, and painted when he got **home**. He told a great many stories about himself, and most of them were not true. He was offered five honours, including a **knighthood**, and refused them all, which is the record. There is now a large gallery with his name in **Salford**.",
+      "wiki": "L. S. Lowry",
+      "youtube": "L. S. Lowry matchstick men documentary",
+      "source": "https://en.wikipedia.org/wiki/L._S._Lowry",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19760215/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "December '63",
+          "by": "The Four Seasons"
+        },
+        {
+          "pos": 2,
+          "title": "Forever and Ever",
+          "by": "Slik"
+        },
+        {
+          "pos": 3,
+          "title": "I Love to Love",
+          "by": "Tina Charles"
+        },
+        {
+          "pos": 4,
+          "title": "Rodrigo's Guitar Concerto de Aranjuez",
+          "by": "Manuel and the Music of the Mountains"
+        },
+        {
+          "pos": 5,
+          "title": "Mamma Mia",
+          "by": "ABBA"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (20–22 February 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 20–22 February 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19760220&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Return of the Pink Panther",
+          "by": "£180,939, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "Jaws",
+          "by": "£15,930, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "The Man Who Would Be King",
+          "by": "£7,269, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "Dog Day Afternoon",
+          "by": "£7,005, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "LeMans",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "Around the world in six circuits",
+    "gameplay": "You see the whole track from above, and your car, which is small. There are a steering wheel, two pedals, and a gear stick with four positions. There are no other cars. It is you against the **clock**, and against patches of **oil**. You get round one circuit in time, and are given the next. There are six, copied from real ones, including **Silverstone** and the Nürburgring as well as the one in the title. If you complete all of those, there are two more, chosen from a selection of four **mystery** tracks, which are not named, in case any of the owners should want them **back**. It was considered a great advance.",
+    "reception": "*Play Meter* made it the **fourth** most profitable American arcade game of 1977.",
+    "impact": "It followed ***Gran Trak 10***, and was still among the most popular 30 in **1979**. Namco did well with it in Japan.",
+    "wiki": "LeMans (video game)",
+    "youtube": "LeMans Atari arcade 1976 gameplay",
+    "source": "https://en.wikipedia.org/wiki/LeMans_(video_game)"
+  }
+};
+window.ALL_DATA['1976-03'] = {
+  "month": "1976-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-03-02-brent-cross-opens",
+      "date": "1976-03-02",
+      "topic": "business",
+      "text": "2 March saw the Prince of **Wales** open the **Brent Cross** shopping centre, in north London. It was the first in Britain to be out of town, and under one roof, in the American manner. There were **75** shops, a fountain, and air conditioning, and one local newspaper called it futuristic. It had taken **19 years** to arrange, and opened in the middle of a recession. It stayed open until late every weekday, which was thought very American. Shopkeepers nearby in Hendon had been against it, and were quite right to be **worried**. The road beside it is called Prince Charles Drive. It has since had to be explained to **children**.",
+      "wiki": "Brent Cross Shopping Centre",
+      "youtube": "Brent Cross shopping centre 1976 opening",
+      "source": "https://en.wikipedia.org/wiki/Brent_Cross_Shopping_Centre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-03-16-harold-wilson-resigns",
+      "date": "1976-03-16",
+      "topic": "politics",
+      "text": "16 March saw **Harold Wilson** announce that he was resigning as Prime Minister. He had just turned **60**. There were a number of theories about it, involving spies, scandals and South Africa, and none of them has been shown to be true. He himself said that he had always meant to go at 60, and that he was tired. His doctor had known for years. It now seems likely that he had noticed something wrong with his **memory**, which had been remarkable. He had held the job for nearly eight years, in two instalments. Six people stood for the job, all of whom had also been considering **it**.",
+      "wiki": "Harold Wilson",
+      "youtube": "Harold Wilson resigns 1976 news",
+      "source": "https://en.wikipedia.org/wiki/Harold_Wilson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-03-19-princess-margaret-separates",
+      "date": "1976-03-19",
+      "topic": "politics",
+      "text": "19 March saw it announced that **Princess Margaret** and **Lord Snowdon** were to live apart. They had been married for 16 years. They had been drifting apart for some time. The previous month the *News of the World* had printed a photograph of her on the island of **Mustique**, in a swimming costume, with **Roddy Llewellyn**, who was 17 years younger. The newspapers were shocked by this for several weeks. Some Labour members of Parliament asked what exactly the public was paying her **for**. They were divorced in **1978**. No senior member of the royal family had done that since 1901. It has since become rather more **usual**.",
+      "wiki": "Princess Margaret, Countess of Snowdon",
+      "youtube": "Princess Margaret Lord Snowdon separation 1976",
+      "source": "https://en.wikipedia.org/wiki/Princess_Margaret,_Countess_of_Snowdon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-03-20-patty-hearst-convicted",
+      "date": "1976-03-20",
+      "topic": "politics",
+      "text": "20 March saw **Patty Hearst** found guilty of robbing a **bank**. She was 22, and the granddaughter of **William Randolph Hearst**, who owned a great many newspapers. Two years earlier she had been kidnapped from her flat by a small revolutionary group, the **Symbionese Liberation Army**. Ten weeks after that she was filmed inside a bank in San Francisco, holding a rifle, and saying that her name was **Tania**. She told the court that she had been locked up, raped and threatened with death. The jury did not believe that it accounted for everything. She got 35 years, which became seven. **Jimmy Carter** let her out, and Bill **Clinton** pardoned her.",
+      "wiki": "Patty Hearst",
+      "youtube": "Patty Hearst trial 1976 verdict news",
+      "source": "https://en.wikipedia.org/wiki/Patty_Hearst",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-03-24-argentine-coup",
+      "date": "1976-03-24",
+      "topic": "politics",
+      "text": "24 March saw the army of **Argentina** remove the President, **Isabel Perón**, in the middle of the night. She had been vice-president to her husband, **Juan Perón**, and took over when he died, in 1974. General **Jorge Videla** took her place, with an admiral and a brigadier. They called it the Process of National Reorganisation. What it meant was that people who disagreed were taken away in cars, and thousands of them were never seen again. The government had known for two months that it was coming, and had not been able to do anything. A series of generals stayed until **1983**. They had meant to restore order, and there are courts in Argentina that have been dealing with it ever **since**.",
+      "wiki": "1976 Argentine coup d'état",
+      "youtube": "Argentina coup 1976 Videla Isabel Peron",
+      "source": "https://en.wikipedia.org/wiki/1976_Argentine_coup_d'état",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-03-24-field-marshal-montgomery",
+      "date": "1976-03-24",
+      "topic": "deaths",
+      "text": "24 March saw the death of **Field Marshal Montgomery**, in Hampshire, aged 88. As a young officer in 1914 he was shot through the lung, and a grave had been dug for him. In 1942 he was put in charge of the **Eighth Army**, in the desert, and beat **Rommel** at El Alamein. He commanded all of the soldiers who landed in **Normandy** in 1944. He would not begin a battle until he was certain that he had enough of everything. His memoirs, in 1958, were so rude about his comrades that **Auchinleck** threatened to go to law, and an Italian lawyer challenged him to a duel. The town of Montgomery, **Alabama**, took back its honorary **citizenship**.",
+      "wiki": "Bernard Montgomery",
+      "youtube": "Field Marshal Montgomery documentary El Alamein",
+      "source": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-03-25-ali-inoki-contract",
+      "date": "1976-03-25",
+      "topic": "wrestling",
+      "text": "25 March saw **Muhammad Ali** and **Antonio Inoki** sit down at the **Plaza Hotel** in New York, and sign a contract to fight each other in June. Ali was the heavyweight champion of the world at boxing. Inoki was a professional **wrestler**, from Japan. It had started the year before, when Ali had asked, more or less as a joke, whether there was any Oriental fighter who would challenge him, and Inoki had said that there was. The money was said to be **$6 million**. What the rules were to be, and whether anyone was going to fight in earnest, were matters that neither side had settled. They did not settle them in **June**, either.",
+      "wiki": "Muhammad Ali vs. Antonio Inoki",
+      "youtube": "Muhammad Ali Antonio Inoki press conference 1976",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Antonio_Inoki",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Antonio Inoki"
+      ]
+    },
+    {
+      "id": "1976-03-26-body-shop-opens",
+      "date": "1976-03-26",
+      "topic": "business",
+      "text": "26 March saw **Anita Roddick** open a shop in **Brighton**, in order to keep herself and her two daughters while her husband was away on a journey. It was called **The Body Shop**. She sold 25 sorts of soap and lotion, made from natural things, and not tested on animals. She had bought the bottles cheaply from a hospital, where they were meant for **urine**, and as there were not enough, customers were asked to bring them back to be refilled. The labels were done by hand. By 1984 there were 138 shops. In **2006** L'Oréal bought it. The refilling, which began because she had run out of money, has turned out to be extremely **modern**.",
+      "wiki": "The Body Shop",
+      "youtube": "Anita Roddick Body Shop Brighton 1976",
+      "source": "https://en.wikipedia.org/wiki/The_Body_Shop",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-03-27-save-your-kisses",
+      "date": "1976-03-27",
+      "topic": "music",
+      "text": "27 March saw **Brotherhood of Man** at number one with ***Save Your Kisses for Me***, a week before they had even sung it in the **Eurovision Song Contest**. **Lee Sheriden** had thought of it in 1974. The others considered the title clumsy, and rewrote it as something called *Oceans of Love*, and it was put away. A year later they were short of a song. It is about a man who has to go to work and leave someone he loves, and in the last line it turns out that she is **three**. It was the best-selling single of the year in Britain. Sheriden recorded the lead himself, and was then told that **Martin Lee** should sing **it**.",
+      "wiki": "Save Your Kisses for Me",
+      "youtube": "Brotherhood of Man Save Your Kisses for Me 1976",
+      "source": "https://en.wikipedia.org/wiki/Save_Your_Kisses_for_Me",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in British music"
+      ]
+    },
+    {
+      "id": "1976-03-29-cuckoos-nest-oscars",
+      "date": "1976-03-29",
+      "topic": "film",
+      "text": "29 March saw ***One Flew Over the Cuckoo's Nest*** win all five of the main **Academy Awards**, which had been done only once before, in 1934. **Miloš Forman** directed it. **Jack Nicholson** plays a man who thinks that a mental hospital will be more comfortable than a prison, and **Louise Fletcher** is the nurse who puts him right. It was filmed in a real hospital, in **Oregon**. It had taken 13 years to get made. **Kirk Douglas** had owned the story, and was to have been in it, but by the time his son **Michael** found the money, he was too old. In Britain it was the most popular film of the **month**.",
+      "wiki": "One Flew Over the Cuckoo's Nest (film)",
+      "youtube": "One Flew Over the Cuckoo's Nest Oscars 1976",
+      "source": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo's_Nest_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "48th Academy Awards"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19760321/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Save Your Kisses for Me",
+          "by": "Brotherhood of Man"
+        },
+        {
+          "pos": 2,
+          "title": "Love Really Hurts Without You",
+          "by": "Billy Ocean"
+        },
+        {
+          "pos": 3,
+          "title": "I Love to Love",
+          "by": "Tina Charles"
+        },
+        {
+          "pos": 4,
+          "title": "You See the Trouble with Me",
+          "by": "Barry White"
+        },
+        {
+          "pos": 5,
+          "title": "People Like You and People Like Me",
+          "by": "Glitter Band"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (19–21 March 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 March 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19760319&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "One Flew Over the Cuckoo's Nest",
+          "by": "£374,482, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "The Return of the Pink Panther",
+          "by": "£21,413, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "Jaws",
+          "by": "£1,885, week 13"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Outlaw",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Light gun",
+    "headline": "The draw",
+    "gameplay": "A **pistol** hangs in a holster on the front of the machine. You may be **Half-fast Pete**, who shoots straight, or **Billy-the-Kid**, who is quick. The painted scene is a street in the West. An outlaw appears in it, somewhere, and you have to pull out the gun and shoot him before he shoots you. That is the entire game. If you win you get some points, and he comes back, no worse for it, and **quicker**. In the end the machine tells you what you are. The best is Top Gun, and the others include *Dude* and *Greenhorn*. It is a game about the Wild West in which nothing is wild for more than two **seconds**.",
+    "reception": "A reviewer in *Play Meter* preferred it to ***Quiz Show***, from the same company.",
+    "impact": "It was Atari's answer to ***Gun Fight***. The company used the name again, for a different game on the **Atari 2600**.",
+    "wiki": "Outlaw (1976 video game)",
+    "youtube": "Outlaw 1976 Atari arcade light gun",
+    "source": "https://en.wikipedia.org/wiki/Outlaw_(1976_video_game)"
+  }
+};
+window.ALL_DATA['1976-04'] = {
+  "month": "1976-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-04-01-apple-founded",
+      "date": "1976-04-01",
+      "topic": "tech",
+      "text": "1 April saw **Apple** begin, as a partnership between **Steve Jobs**, **Steve Wozniak** and **Ronald Wayne**. Jobs sold his Volkswagen van and Wozniak his calculator, to pay for the parts. Wayne, who was 41, was there to be the adult in the room. He wrote the agreement, drew the first badge, with **Isaac Newton** on it, and was given ten per cent. He had once lost money in slot machines, and it had taken him a year to pay it back. Twelve days later he went back to the registrar's office and took his name off again. He was paid **$800** for his share. He has always said that he does not regret **it**.",
+      "wiki": "Apple Inc.",
+      "youtube": "Apple Computer founded 1976 Ronald Wayne Jobs Wozniak",
+      "source": "https://en.wikipedia.org/wiki/Apple_Inc.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ronald Wayne",
+        "Apple I"
+      ]
+    },
+    {
+      "id": "1976-04-03-eurovision-hague",
+      "date": "1976-04-03",
+      "topic": "music",
+      "text": "3 April saw **Brotherhood of Man** win the **Eurovision Song Contest** for Britain, at The Hague, with ***Save Your Kisses for Me***. It had been number one at home for two weeks before they got there. They sang first, the men in black and white, the women in red and white with berets, and all moved their arms and legs a little. It got **164** points. During the evening five of the singers were asked who would win. Only **Catherine Ferry**, of France, would say, and she said the **United Kingdom**. She came second. It is still among the best-selling winners that there have ever **been**.",
+      "wiki": "Eurovision Song Contest 1976",
+      "youtube": "Eurovision 1976 Brotherhood of Man winning performance",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1976",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Save Your Kisses for Me",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-04-05-callaghan-pm",
+      "date": "1976-04-05",
+      "topic": "politics",
+      "text": "5 April saw **James Callaghan** become Prime Minister. Six ministers had stood, and it took three ballots of Labour's MPs to get down to one, who beat **Michael Foot**. At 64 he was the oldest of the six, and four years older than **Harold Wilson**, who had retired because he was getting on. He had left school early and become a tax inspector. He is the only person to have held all four of the great offices: Chancellor, Home Secretary, Foreign Secretary and this one. **Roy Jenkins** was sent to **Brussels**. By the end of the year the government had almost no majority, and even less **money**.",
+      "wiki": "James Callaghan",
+      "youtube": "James Callaghan becomes Prime Minister 1976",
+      "source": "https://en.wikipedia.org/wiki/James_Callaghan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1976 Labour Party leadership election",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-04-05-howard-hughes",
+      "date": "1976-04-05",
+      "topic": "deaths",
+      "text": "5 April saw the death of **Howard Hughes**, aged 70. He had made films, including ***Scarface***, and aeroplanes, and flown them, and had been one of the richest people in the world. For his last ten years he lived in **hotels**, always on the top floor. When one in Las Vegas asked him to leave, he bought it. At the end he was six feet tall and weighed barely **90 pounds**, and the FBI had to use his fingerprints to be certain who he was. A will then appeared that left $156 million to a man at a **petrol station**, who said that he had once given him a lift. In the end it went to 22 **cousins**.",
+      "wiki": "Howard Hughes",
+      "youtube": "Howard Hughes death 1976 recluse",
+      "source": "https://en.wikipedia.org/wiki/Howard_Hughes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-04-09-hain-cleared",
+      "date": "1976-04-09",
+      "topic": "politics",
+      "text": "9 April saw **Peter Hain** cleared of stealing **£490** from a branch of Barclays Bank. He was the president of the Young Liberals. At 19 he had led the campaign that disrupted the tours of the **South African** rugby and cricket teams, and he was not popular with the government there. He said afterwards that its secret service, called **BOSS**, had arranged the whole thing, and wrote a book about it, ***A Putney Plot***. He was certainly the kind of person whom people remember. In 1977 he left the Liberals and joined Labour, and in time he was in the **Cabinet**, where one is given more than £490 to look **after**.",
+      "wiki": "Peter Hain",
+      "youtube": "Peter Hain 1976 trial bank theft acquitted",
+      "source": "https://en.wikipedia.org/wiki/Peter_Hain",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-04-23-ramones-album",
+      "date": "1976-04-23",
+      "topic": "music",
+      "text": "23 April saw the first album by the **Ramones**, who came from New York, and were not brothers. It has 14 songs, and is over in **29 minutes**. It took seven days to record, and cost **$6,400**. The photograph on the front, of the four of them against a brick wall, cost another $125. One song is called *I Don't Wanna Walk Around with You*, which leaves no room for doubt. It got to number 111 in America, and sold 6,000 in a year. Two singles did nothing at all. It has since been credited with nearly **everything** that came **after**.",
+      "wiki": "Ramones (album)",
+      "youtube": "Ramones 1976 Blitzkrieg Bop live CBGB",
+      "source": "https://en.wikipedia.org/wiki/Ramones_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-04-23-starsky-hutch",
+      "date": "1976-04-23",
+      "topic": "film",
+      "text": "23 April saw ***Starsky & Hutch*** begin on **BBC1**. **Paul Michael Glaser** is Starsky, who is dark, and **David Soul** is Hutch, who is fair, and they are detectives in **Bay City**, in California, which does not exist. They drive about it in a red and white **Ford Gran Torino**, extremely fast, in order to talk to a man called **Huggy Bear**. The producers had wanted a Chevrolet, but Ford was the one that lent them cars. Glaser disliked it as soon as he saw it, and thought it big, ugly and childish. He has not changed his mind. It was the most popular thing in the **programme**.",
+      "wiki": "Starsky & Hutch",
+      "youtube": "Starsky and Hutch 1970s opening titles",
+      "source": "https://en.wikipedia.org/wiki/Starsky_&_Hutch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-04-26-sammartino-neck",
+      "date": "1976-04-26",
+      "topic": "wrestling",
+      "text": "26 April saw **Bruno Sammartino**, the champion of the **WWWF**, dropped on his head at **Madison Square Garden** by **Stan Hansen**, a large Texan, who was trying to do something else. It was a slam that went wrong. It broke his neck. The promoters thought it a pity to waste this, and said that Hansen had done it with a blow of his arm called the **lariat**, which made his name. Sammartino told Hansen that he bore him no ill will, as it had been a mistake. He was back in two months. It had been the lariat's best **evening**, and the lariat had not been **there**.",
+      "wiki": "Bruno Sammartino",
+      "youtube": "Bruno Sammartino Stan Hansen 1976 neck Madison Square Garden",
+      "source": "https://en.wikipedia.org/wiki/Bruno_Sammartino",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Stan Hansen"
+      ]
+    },
+    {
+      "id": "1976-04-26-sid-james",
+      "date": "1976-04-26",
+      "topic": "deaths",
+      "text": "26 April saw **Sid James** taken ill on the stage of the **Sunderland Empire**, during a comedy called ***The Mating Season***. He did not answer his lines. The two actresses with him thought that it was a joke, and made up some more. When the technical manager asked for the curtain to be lowered, and for a doctor, the audience laughed, as it always had. He had died of a heart attack, at **62**. He was from South Africa, and had been in 19 of the **Carry On** films, and with **Tony Hancock** on the radio. He had one of the best-known laughs in the **country**.",
+      "wiki": "Sid James",
+      "youtube": "Sid James Carry On laugh tribute",
+      "source": "https://en.wikipedia.org/wiki/Sid_James",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19760418/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Save Your Kisses for Me",
+          "by": "Brotherhood of Man"
+        },
+        {
+          "pos": 2,
+          "title": "Fernando",
+          "by": "ABBA"
+        },
+        {
+          "pos": 3,
+          "title": "Music",
+          "by": "John Miles"
+        },
+        {
+          "pos": 4,
+          "title": "Jungle Rock",
+          "by": "Hank Mizell"
+        },
+        {
+          "pos": 5,
+          "title": "Theme from Mahogany (Do You Know Where You're Going To)",
+          "by": "Diana Ross"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (23–25 April 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 23–25 April 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19760423&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "One of Our Dinosaurs Is Missing",
+          "by": "£195,635, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "One Flew Over the Cuckoo's Nest",
+          "by": "£17,677, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "The Return of the Pink Panther",
+          "by": "£1,000, week 14"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Death Race",
+    "developer": "Exidy",
+    "publisher": "Exidy",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Driving",
+    "headline": "Exidy asks motorists to run people over, and explains that they are gremlins",
+    "gameplay": "One or two players drive cars about an open space, seen from above. Small figures walk around it. They must be run over. Each of them gives a screech, and leaves a gravestone behind, which then gets in the way. The sides of the screen have kerbs, where the figures can hide and cars cannot follow, and a car that leaves by the top comes back at the bottom. It was a quick alteration of *Destruction Derby*, in which the cars had merely hit each other. The makers said that the figures were gremlins. They looked very like pedestrians.",
+    "reception": "A reporter from the **Associated Press** saw it in a Seattle arcade in July, and wrote about it unfavourably. The *New York Times* and *60 Minutes* followed.",
+    "impact": "It is usually given as the first video game to cause a public outcry. Exidy's own staff thought that the outcry was the reason it **sold**.",
+    "wiki": "Death Race (1976 video game)",
+    "youtube": "Death Race 1976 arcade Exidy gameplay",
+    "source": "https://en.wikipedia.org/wiki/Death_Race_(1976_video_game)"
+  }
+};
+window.ALL_DATA['1976-05'] = {
+  "month": "1976-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-05-01-southampton-cup",
+      "date": "1976-05-01",
+      "topic": "sport",
+      "text": "1 May saw **Southampton**, who were sixth in the Second Division, beat **Manchester United** in the final of the **FA Cup**. It was the first major trophy that they had won in 91 years. **Bobby Stokes** scored after 83 minutes, from a pass by **Jim McCalliog**, and some people thought that he was offside. He was not. He had nearly been sold to **Portsmouth** earlier in the season, and had changed his mind. For scoring the first goal he was given a new **car**. He was the only member of the team who could not **drive**, and he lived with his mum and dad.",
+      "wiki": "1976 FA Cup final",
+      "youtube": "1976 FA Cup Final Southampton Manchester United Bobby Stokes goal",
+      "source": "https://en.wikipedia.org/wiki/1976_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bobby Stokes",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-05-04-liverpool-champions",
+      "date": "1976-05-04",
+      "topic": "sport",
+      "text": "4 May saw **Liverpool** win the League, for the ninth time, by beating **Wolverhampton Wanderers** 3–1. It gave them one point more than **Queen's Park Rangers**, who had had to wait and see. It was the best season that Rangers have ever had, and they have not won the League yet. Wolves went **down**. Liverpool had won eight of their last nine matches, and a fortnight later they had the **UEFA Cup** as well. It was the first trophy for **Bob Paisley**, who had taken over from **Bill Shankly** with some reluctance. He then won something nearly every **year**, and never got used to being asked about **it**.",
+      "wiki": "1975–76 Football League",
+      "youtube": "Liverpool 1976 champions Wolves Molineux",
+      "source": "https://en.wikipedia.org/wiki/1975–76_Football_League",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-05-08-fernando",
+      "date": "1976-05-08",
+      "topic": "music",
+      "text": "8 May saw **ABBA** at number one with ***Fernando***. In Swedish, it had been sung by **Anni-Frid Lyngstad** alone, and Fernando was being consoled because he had lost his great love. **Björn Ulvaeus** thought of a different story for the English one. He was lying outside one summer night, looking at the stars, and it came to him that it was about two old **freedom fighters**, remembering a battle in **Mexico**. It sold more than ten million copies. In Australia it was at the top for fourteen weeks, which was a record for forty **years**, until Ed Sheeran sang about somebody's **shape**.",
+      "wiki": "Fernando (song)",
+      "youtube": "ABBA Fernando 1976 official video",
+      "source": "https://en.wikipedia.org/wiki/Fernando_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-05-10-thorpe-resigns",
+      "date": "1976-05-10",
+      "topic": "politics",
+      "text": "10 May saw **Jeremy Thorpe** resign as leader of the **Liberal Party**. A former model, **Norman Scott**, had been saying for years that they had had an affair. In October a man with a gun had driven him over the moors from **Porlock**, stopped the car, and shot his dog, a Great Dane called **Rinka**. The gun then failed to go off again. Thorpe denied everything, and allowed a newspaper to print two of his old letters, which he thought would help. One of them called Scott **Bunnies**. In 1979 he was tried for conspiracy to murder, and **acquitted**. By that time there was no one who did not know about the **dog**.",
+      "wiki": "Jeremy Thorpe",
+      "youtube": "Jeremy Thorpe resigns Liberal leader 1976",
+      "source": "https://en.wikipedia.org/wiki/Jeremy_Thorpe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Thorpe affair",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-05-11-executioners-titles",
+      "date": "1976-05-11",
+      "topic": "wrestling",
+      "text": "11 May saw the **Executioners** become the tag team champions of the **WWWF**, by beating **Louis Cerdan** and **Tony Parisi**. They wore masks, and were known as Number One and Number Two. No one was told who they were. This is a useful arrangement if a man has something to hide, but it does have a drawback, which is that one mask looks very like another. In the autumn it turned out that there was a **Number Three**, and that he had been taking part in the matches as well. The titles were taken away from **all** of them, however many there **were**.",
+      "wiki": "Executioners (professional wrestling)",
+      "youtube": "Executioners WWWF tag team champions 1976",
+      "source": "https://en.wikipedia.org/wiki/Executioners_(professional_wrestling)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Killer Kowalski"
+      ]
+    },
+    {
+      "id": "1976-05-12-bayern-square-posts",
+      "date": "1976-05-12",
+      "topic": "sport",
+      "text": "12 May saw **Bayern Munich** win the European Cup for the third year running, against **Saint-Étienne**, of France, at **Hampden Park**, in Glasgow. The only goal came after 57 minutes, when **Franz Beckenbauer** tapped a free kick to **Franz Roth**. The French had hit the crossbar twice before half-time. The goalposts at Hampden were **square**, and it has been held in France ever since that round ones would have let the ball in. They speak of *les poteaux carrés*. The players wept, and went home as **heroes**. The Germans went home with the **cup**, and are less often asked about **it**.",
+      "wiki": "1976 European Cup final",
+      "youtube": "1976 European Cup Final Bayern Munich Saint-Etienne Hampden square posts",
+      "source": "https://en.wikipedia.org/wiki/1976_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1976-05-21-presidents-men",
+      "date": "1976-05-21",
+      "topic": "film",
+      "text": "21 May saw ***All the President's Men*** at the top of the box office in Britain. It is about **Watergate**, or rather about two reporters looking things up. **Robert Redford** and **Dustin Hoffman** are **Woodward** and **Bernstein**, of the ***Washington Post***. The newsroom was copied in Hollywood, for $200,000. Nearly two hundred desks were ordered from the firm that had supplied the real ones, and painted the same colour. **William Goldman**, who wrote it, simply left out the second half of the book. **Jason Robards** played the editor, whose one request was not to be made to look foolish, and won an **Oscar**. The famous advice, to **follow the money**, is in the film but not in the **book**.",
+      "wiki": "All the President's Men (film)",
+      "youtube": "All the President's Men 1976 trailer Redford Hoffman",
+      "source": "https://en.wikipedia.org/wiki/All_the_President's_Men_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-05-24-ali-dunn",
+      "date": "1976-05-24",
+      "topic": "sport",
+      "text": "24 May saw **Muhammad Ali** defend his title against **Richard Dunn**, a scaffolder, who lived in **Bradford**. Dunn had been a parachutist in the army. Ali sent him a message on ***This Is Your Life***, saying that after 67 drops he had one more to come, and that it would be a hard one. He was knocked down **five** times, and stopped in the fifth round. Ali said that he was better than he had thought. Tens of thousands of people came into the streets of Bradford to welcome him home. Ali never knocked anyone down **again**, so in a way it was a **record**.",
+      "wiki": "Muhammad Ali vs. Richard Dunn",
+      "youtube": "Muhammad Ali vs Richard Dunn 1976 Munich",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Richard_Dunn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Richard Dunn (boxer)"
+      ]
+    },
+    {
+      "id": "1976-05-27-lavender-list",
+      "date": "1976-05-27",
+      "topic": "politics",
+      "text": "27 May saw **Harold Wilson's** resignation honours, in which a retiring Prime Minister may reward his friends. Several of them were wealthy businessmen, and not known to be interested in **socialism**. His press secretary, **Joe Haines**, said that the head of his office, **Lady Falkender**, had written the list out on lavender notepaper. She denied it, and so did Wilson, and no one has ever found the paper. It has been called the **Lavender List** ever since. One of the new peers, Lord Kagan, who made Wilson's **raincoats**, went to prison in **1980**. The actor **John Mills** was on it too, and no one **minded**.",
+      "wiki": "1976 Prime Minister's Resignation Honours",
+      "youtube": "Lavender List Harold Wilson honours Marcia Falkender",
+      "source": "https://en.wikipedia.org/wiki/1976_Prime_Minister's_Resignation_Honours",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Joseph Kagan, Baron Kagan",
+        "1976 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19760516/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Fernando",
+          "by": "ABBA"
+        },
+        {
+          "pos": 2,
+          "title": "No Charge",
+          "by": "J.J. Barrie"
+        },
+        {
+          "pos": 3,
+          "title": "Silver Star",
+          "by": "The Four Seasons"
+        },
+        {
+          "pos": 4,
+          "title": "Can't Help Falling in Love",
+          "by": "The Stylistics"
+        },
+        {
+          "pos": 5,
+          "title": "Arms of Mary",
+          "by": "Sutherland Brothers and Quiver"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (21–23 May 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 21–23 May 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19760521&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "All the President's Men",
+          "by": "£121,296, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "The Bad News Bears",
+          "by": "£65,404, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "One of Our Dinosaurs Is Missing",
+          "by": "£4,832, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Breakout",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Bat and ball",
+    "headline": "Atari turns Pong on its side, and lets one person knock down a wall",
+    "gameplay": "There is a wall of bricks at the top, eight rows deep, and a small bat at the bottom. A ball goes between them. Every time it hits the wall it takes out one brick, and every time it comes back the player must be there to meet it. The yellow bricks, at the front, are worth one point, and the red ones, at the back, are worth seven. There are three balls, and two walls to get through. Halfway along, the bat shrinks. The screen was black and white, with strips of coloured cellophane stuck over it.",
+    "reception": "**Nolan Bushnell** had wanted a version of *Pong* for people with no one to play with. There were a good many of them.",
+    "impact": "**Steve Jobs** was given the job, and **Steve Wozniak** did it, in four nights. Jobs mentioned the $700, but not the $5,000 **bonus**.",
+    "wiki": "Breakout (video game)",
+    "youtube": "Breakout 1976 Atari arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Breakout_(video_game)"
+  }
+};
+window.ALL_DATA['1976-06'] = {
+  "month": "1976-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-06-01-cod-war-ends",
+      "date": "1976-06-01",
+      "topic": "politics",
+      "text": "1 June saw the end of the **Third Cod War**, and Britain had lost. **Iceland** had said that no foreigner might fish within 200 miles of it, and the Royal Navy had sent frigates to argue. The two navies, if Iceland had had one, had spent the winter running into each **other**. What settled it was a hint that Iceland might leave **NATO**, and close its base, which the Americans needed for watching Russian submarines. The British were to catch four-fifths less than before. Thousands of people in the fishing ports lost their **jobs**. Before long Britain wanted a limit of 200 miles as well, and saw the point of **it**.",
+      "wiki": "Third Cod War",
+      "youtube": "Cod War ends 1976 Iceland Britain",
+      "source": "https://en.wikipedia.org/wiki/Third_Cod_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-06-04-pistols-manchester",
+      "date": "1976-06-04",
+      "topic": "music",
+      "text": "4 June saw the **Sex Pistols** play at the **Lesser Free Trade Hall**, in Manchester. Two students at the **Bolton** Institute of Technology, **Howard Devoto** and **Pete Shelley**, had asked them, and had meant to play first, with their own group, **Buzzcocks**, but it was short of a bass player. There were perhaps forty people there. They included most of what became **Joy Division**, **Morrissey**, **Mick Hucknall** and **Martin Hannett**, and nearly all of them went away and began a group. Buzzcocks met a bass player in the audience. So many people have since said that they were there that a **book** was written to find out. It is called *I Swear I Was There*.",
+      "wiki": "Sex Pistols at the Lesser Free Trade Hall",
+      "youtube": "Sex Pistols Lesser Free Trade Hall Manchester 1976 film",
+      "source": "https://en.wikipedia.org/wiki/Sex_Pistols_at_the_Lesser_Free_Trade_Hall",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-06-06-the-omen",
+      "date": "1976-06-06",
+      "topic": "film",
+      "text": "6 June saw early showings of ***The Omen*** in a number of American cities, the sixth of the sixth being thought suitable. **Gregory Peck** plays an American ambassador whose child has died at birth, and who is given another, called **Damien**, and does not tell his wife. The nanny hangs herself at a birthday party, and a priest is run through by a **lightning conductor**. The boy turns out to be the **Antichrist**. **Richard Donner** directed it, and it was made mostly at **Shepperton**. The critics had mixed feelings, but it took $79 million, and **Jerry Goldsmith** won an Oscar for the music. It was a bad year to be **christened** Damien.",
+      "wiki": "The Omen",
+      "youtube": "The Omen 1976 trailer Gregory Peck",
+      "source": "https://en.wikipedia.org/wiki/The_Omen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-06-16-soweto",
+      "date": "1976-06-16",
+      "topic": "politics",
+      "text": "16 June saw thousands of schoolchildren in **Soweto**, outside Johannesburg, march to a stadium. They were protesting at a rule that half their lessons must be in **Afrikaans**, which they thought of as the language of apartheid. White children were not taught in two languages. Their leaders asked them not to provoke the police. The police opened fire. **Hastings Ndlovu**, who was 15, and **Hector Pieterson**, who was 12, were among the first to be killed, and a photograph by **Sam Nzima** of Hector being carried away was seen all over the **world**. The government said that 23 had died. The figure usually given now is **176**. It is now a public **holiday**.",
+      "wiki": "Soweto uprising",
+      "youtube": "Soweto uprising 1976 documentary",
+      "source": "https://en.wikipedia.org/wiki/Soweto_uprising",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-06-20-panenka",
+      "date": "1976-06-20",
+      "topic": "sport",
+      "text": "20 June saw **Czechoslovakia** win the European Championship, in **Belgrade**, on penalties, against **West Germany**. It had been 2–2 after extra time. The Germans missed one, and so **Antonín Panenka** had only to score. He ran up as if to hit it as hard as he could, waited for the goalkeeper, **Sepp Maier**, to dive, and chipped it gently down the middle. It would have looked very foolish if Maier had stayed where he was. It has been called a **panenka** ever since. The Germans did not lose another shoot-out in a big tournament for **fifty** years, and did not try **that**.",
+      "wiki": "UEFA Euro 1976 final",
+      "youtube": "Panenka penalty 1976 European Championship final",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Antonín Panenka"
+      ]
+    },
+    {
+      "id": "1976-06-26-ali-inoki",
+      "date": "1976-06-26",
+      "topic": "wrestling",
+      "text": "26 June saw **Muhammad Ali**, the heavyweight champion, meet **Antonio Inoki**, a wrestler, in Tokyo, for a very large sum. The rules had been altered until neither could do much. Inoki ran across the ring, lay down on his back, and kicked at Ali's legs. He stayed there for most of **fifteen** rounds. Ali walked round him, asking him to get up. It was declared a **draw**. In New York the crowd at **Shea Stadium** watched it on a screen, and then saw **Bruno Sammartino**, with a mended neck, beat **Stan Hansen**. Ali had two blood clots in his **legs**, and moved less easily ever **after**.",
+      "wiki": "Muhammad Ali vs. Antonio Inoki",
+      "youtube": "Muhammad Ali vs Antonio Inoki 1976 highlights",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Antonio_Inoki",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Showdown at Shea",
+        "Bruno Sammartino"
+      ]
+    },
+    {
+      "id": "1976-06-28-heatwave",
+      "date": "1976-06-28",
+      "topic": "science",
+      "text": "28 June saw **35.6 °C** in **Southampton**, in the middle of the longest hot spell on record. From 23 June, for fifteen days, it reached 32 °C somewhere in the country every day. There had been very little rain for more than a year. Whole villages came up again at the bottom of **reservoirs**. Fifty thousand trees burned in one forest in **Dorset**. By late July there were reckoned to be 23 billion **ladybirds**, on the southern and eastern coasts, all of them hungry. Crops worth £500 million failed, and food prices rose by **12 per cent**. People still speak of it with great **affection**.",
+      "wiki": "1976 British Isles heatwave",
+      "youtube": "1976 heatwave Britain summer footage",
+      "source": "https://en.wikipedia.org/wiki/1976_British_Isles_heatwave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-06-29-seychelles",
+      "date": "1976-06-29",
+      "topic": "politics",
+      "text": "29 June saw **Seychelles** become independent of Britain, after 162 years. It is made up of 115 islands in the **Indian Ocean**, a long way from anywhere, and Britain had had it since the defeat of **Napoleon**. **James Mancham** was the first President. He had won the most votes, and was more popular with the voters than with his Prime Minister. A year later he was in **London**, for the Commonwealth conference, when that Prime Minister, **France-Albert René**, took over, with weapons and advice from **Tanzania**. René stayed for 27 years. Mancham stayed in London, for fifteen, and did rather **well**.",
+      "wiki": "Seychelles",
+      "youtube": "Seychelles independence 1976",
+      "source": "https://en.wikipedia.org/wiki/Seychelles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1976 in the United Kingdom",
+        "James Mancham"
+      ]
+    },
+    {
+      "id": "1976-06-30-rover-sd1",
+      "date": "1976-06-30",
+      "topic": "business",
+      "text": "This month saw **British Leyland** introduce a new **Rover**, the 3500. **David Bache** had designed it, with half an eye on the **Ferrari Daytona**, and it had five doors, a V8 engine and a very large back window. Surveys had found that motoring journalists were impressed by clever engineering, and that customers were not, so some of it had been left out. It had **drum brakes** at the back. It was the European Car of the Year for 1977, and the police had a good many. The customers liked it very much, until bits of it began to come **off**.",
+      "wiki": "Rover SD1",
+      "youtube": "Rover SD1 3500 1976 launch",
+      "source": "https://en.wikipedia.org/wiki/Rover_SD1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19760620/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "You to Me Are Everything",
+          "by": "The Real Thing"
+        },
+        {
+          "pos": 2,
+          "title": "Combine Harvester",
+          "by": "The Wurzels"
+        },
+        {
+          "pos": 3,
+          "title": "Silly Love Songs",
+          "by": "Wings"
+        },
+        {
+          "pos": 4,
+          "title": "You Just Might See Me Cry",
+          "by": "Our Kid"
+        },
+        {
+          "pos": 5,
+          "title": "Tonight's the Night",
+          "by": "Rod Stewart"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 June 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 June 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19760618&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "All the President's Men",
+          "by": "£23,326, week 8"
+        },
+        {
+          "pos": 2,
+          "title": "The Bad News Bears",
+          "by": "£10,062, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Sea Wolf",
+    "developer": "Dave Nutting Associates",
+    "publisher": "Midway",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooting",
+    "headline": "Midway fits a periscope to a cabinet, and ten thousand people go under water",
+    "gameplay": "The player looks through a large periscope, which turns from side to side, at a line of ships crossing the top of the screen, and presses a button on the right-hand handle to fire a torpedo. It takes some time to get there, so one must aim at where the ship is going to be. There are destroyers, and a small fast boat that goes across with its klaxon sounding. After five torpedoes a red light says RELOAD. There is a blue sheet over the screen for the sea, and a sonar that pings.",
+    "reception": "It was the highest-earning arcade video game in America in both 1976 and 1977, and sold 10,000 cabinets.",
+    "impact": "It grew out of a mechanical game called *Sea Devil*, and was one of the first to show the **high score**, so that others could be annoyed by **it**.",
+    "wiki": "Sea Wolf (video game)",
+    "youtube": "Sea Wolf 1976 Midway arcade periscope gameplay",
+    "source": "https://en.wikipedia.org/wiki/Sea_Wolf_(video_game)"
+  }
+};
+window.ALL_DATA['1976-07'] = {
+  "month": "1976-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-07-03-entebbe",
+      "date": "1976-07-03",
+      "topic": "politics",
+      "text": "3 July saw a hundred **Israeli** commandos fly 4,000 kilometres to **Uganda**, at night, to fetch some hostages. An Air France aeroplane had been hijacked a week earlier, and taken to **Entebbe**, where President **Idi Amin** made the hijackers welcome. Those who were not Israeli had mostly been let go. The soldiers brought a black **Mercedes** with them, like Amin's, so that the sentries would let it by. But Amin had just bought a white one. They rescued **102** of the 106. **Yonatan Netanyahu**, who led the assault, was killed, and so were 45 Ugandans. An old lady called **Dora Bloch**, who had been taken to hospital, was murdered **afterwards**.",
+      "wiki": "Entebbe raid",
+      "youtube": "Raid on Entebbe 1976 documentary",
+      "source": "https://en.wikipedia.org/wiki/Entebbe_raid",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-07-04-clash-first",
+      "date": "1976-07-04",
+      "topic": "music",
+      "text": "4 July saw **the Clash** play in public for the first time, at the **Black Swan**, in Sheffield, before the **Sex Pistols**. They had been rehearsing for less than a month. They were in a hurry, because **the Damned** were going to begin two days later, and they wished to be **first**. It was five weeks before they did it again. One of their guitarists, **Keith Levene**, was already unhappy, and asked **Johnny Rotten** in the course of the evening whether they might form a group together some day. They did. A few hours later they were at **Dingwalls**, in London, to look at the **Ramones**.",
+      "wiki": "The Clash",
+      "youtube": "The Clash 1976 early live footage",
+      "source": "https://en.wikipedia.org/wiki/The_Clash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-07-07-david-steel",
+      "date": "1976-07-07",
+      "topic": "politics",
+      "text": "7 July saw **David Steel** elected leader of the **Liberal Party**. The other candidate was **John Pardoe**. The votes were cast by the constituency parties, and not by the MPs. Every constituency's vote was made heavier or lighter according to how many people there had voted Liberal at the last election. A man named **Michael Steed** had worked the system out, and it was never used **again**. Steel was already known for the **Abortion Act**, which he had brought in in 1967, as a private member. He stayed for twelve years, until there was no Liberal Party left to **lead**.",
+      "wiki": "1976 Liberal Party leadership election",
+      "youtube": "David Steel Liberal leader 1976",
+      "source": "https://en.wikipedia.org/wiki/1976_Liberal_Party_leadership_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "David Steel",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-07-10-seveso",
+      "date": "1976-07-10",
+      "topic": "science",
+      "text": "10 July saw a reactor overheat at a chemical factory near **Seveso**, north of **Milan**, at about half past twelve in the afternoon. The people working it had no thermometer for the steam. Six tonnes of chemicals went up in a cloud and came down on the town. Among them was a small quantity of **dioxin**. People were advised not to touch their vegetables. By the end of the month 3,300 animals had been found dead, chiefly chickens and rabbits, and 80,000 more were then killed to be on the safe side. About 640 people had sores on the skin. Europe's rules on dangerous factories have been called the **Seveso** directives ever since, which the town did not **ask** for.",
+      "wiki": "Seveso disaster",
+      "youtube": "Seveso disaster 1976 dioxin Italy",
+      "source": "https://en.wikipedia.org/wiki/Seveso_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-07-14-ford-fiesta",
+      "date": "1976-07-14",
+      "topic": "business",
+      "text": "14 July saw **Ford** show its new small car, the **Fiesta**. The company had decided years before that there was no money in small cars, and had then watched other people make it. There was a new factory for it at **Valencia**, in Spain, another at **Bordeaux**, and more room at **Dagenham**. The people in charge of selling it wanted to call it the *Bravo*. **Henry Ford II** preferred *Fiesta*. That name belonged to **General Motors**, which, rather surprisingly, let them have it for nothing. More than 22 million had been sold by the time it was given up, in **2023**.",
+      "wiki": "Ford Fiesta",
+      "youtube": "Ford Fiesta 1976 launch advert Mark 1",
+      "source": "https://en.wikipedia.org/wiki/Ford_Fiesta",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-07-16-valiant-brothers",
+      "date": "1976-07-16",
+      "topic": "wrestling",
+      "text": "16 July saw the **Valiant Brothers** win the tag team championship of **Georgia**, from **Dean Ho** and **Ken Mantell**. They were **Handsome Jimmy** and **Luscious Johnny**, and they were not brothers. The names were their own idea, and no one else used them without laughing. They had been together since 1974. In their first match as a team they had beaten **Dick the Bruiser** and **Bruno Sammartino**, which is rather like learning to climb on **Everest**. They kept the Georgia title for eight weeks, and lost it to a man called **Porkchop Cash**. They then moved on to **San Francisco**, and won another one there. A third brother, **Gentleman Jerry**, was discovered **later**.",
+      "wiki": "Valiant Brothers",
+      "youtube": "Valiant Brothers Jimmy Johnny Valiant 1970s wrestling",
+      "source": "https://en.wikipedia.org/wiki/Valiant_Brothers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1976-07-18-comaneci-ten",
+      "date": "1976-07-18",
+      "topic": "sport",
+      "text": "18 July saw **Nadia Comăneci**, of Romania, who was 14, go round the uneven bars at the **Montreal** Olympics, and be given **1.00**. The crowd was puzzled. The firm that made the scoreboard had understood that no one could get ten out of ten, and had not arranged for it. It was the first in Olympic history. She got six more in the course of the week, and three gold medals. She was praised for her grace. In **1989**, shortly before the revolution, she escaped from Romania. She lives in **America**, and is still asked about the **scoreboard**.",
+      "wiki": "Nadia Comăneci",
+      "youtube": "Nadia Comaneci perfect 10 Montreal 1976 uneven bars",
+      "source": "https://en.wikipedia.org/wiki/Nadia_Comăneci",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-07-20-viking-1",
+      "date": "1976-07-20",
+      "topic": "science",
+      "text": "20 July saw ***Viking 1*** land on **Mars**. It had been meant to do so on the 4th, for America's two hundredth birthday, but the place chosen turned out to be too rough. Within 25 seconds it had begun to send a photograph, of its own **foot**. That took four minutes. It then dug up some soil, and tested it for signs of life. None could be proved. It went on working for more than **six years**. That was a record for the planet, until a machine called ***Opportunity*** in **2010**.",
+      "wiki": "Viking 1",
+      "youtube": "Viking 1 Mars landing 1976 first image",
+      "source": "https://en.wikipedia.org/wiki/Viking_1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Viking program"
+      ]
+    },
+    {
+      "id": "1976-07-21-ewart-biggs",
+      "date": "1976-07-21",
+      "topic": "politics",
+      "text": "21 July saw **Christopher Ewart-Biggs**, the British ambassador in **Dublin**, killed by a land mine. He had been there for two weeks. He had lost an eye at **El Alamein**, and wore a smoked-glass **monocle** over a false one, and with his wife he had written thrillers. He was careful, and went to work by a different way each day. But at the first corner there was only left or right. He chose right. **Judith Cooke**, a civil servant, who was 26, died with him. The IRA had put 200 pounds of explosive under the road. His wife went on to sit in the House of **Lords**.",
+      "wiki": "Christopher Ewart-Biggs",
+      "youtube": "Christopher Ewart-Biggs assassination Dublin 1976",
+      "source": "https://en.wikipedia.org/wiki/Christopher_Ewart-Biggs",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-07-24-david-wilkie",
+      "date": "1976-07-24",
+      "topic": "sport",
+      "text": "24 July saw **David Wilkie** win the **200 metres breaststroke** in Montreal. No British man had won a gold medal in the swimming since **1908**. He was a Scot, born in **Ceylon**, where his parents were stationed, and had been studying and swimming in America. The Americans won every other gold medal in the men's races, and he spoiled the set. He had come second in **1972**, when he was ranked only 25th in the world. His time, of 2 minutes 15.11 seconds, was a world record, and stood for six **years**. He had held the British, European, Commonwealth, World and Olympic titles all at **once**.",
+      "wiki": "David Wilkie (swimmer)",
+      "youtube": "David Wilkie 200m breaststroke Montreal 1976 gold",
+      "source": "https://en.wikipedia.org/wiki/David_Wilkie_(swimmer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Swimming at the 1976 Summer Olympics – Men's 200 metre breaststroke"
+      ]
+    },
+    {
+      "id": "1976-07-24-elton-kiki",
+      "date": "1976-07-24",
+      "topic": "music",
+      "text": "24 July saw **Elton John** and **Kiki Dee** at number one with ***Don't Go Breaking My Heart***, where it stayed for six weeks. It was meant as an affectionate imitation of the duets that **Marvin Gaye** used to sing. The writers were given as **Ann Orson** and **Carte Blanche**, but they were Elton John and **Bernie Taupin** as usual. They had thought of **Dusty Springfield** for the other half of it, and she was ill. It was the first number one in Britain for either of them. He did not have one all by himself until **1990**. He did not trouble to put it on an **album**.",
+      "wiki": "Don't Go Breaking My Heart",
+      "youtube": "Elton John Kiki Dee Don't Go Breaking My Heart 1976 video",
+      "source": "https://en.wikipedia.org/wiki/Don't_Go_Breaking_My_Heart",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Elton John"
+      ]
+    },
+    {
+      "id": "1976-07-28-tangshan",
+      "date": "1976-07-28",
+      "topic": "science",
+      "text": "28 July saw an earthquake at **Tangshan**, in northern China, at 3.42 in the morning, when nearly everyone was indoors and asleep. In a few minutes **85 per cent** of the buildings had fallen down or could not be used. There was another shock, nearly as large, in the afternoon. The official number of dead is **242,469**, and some historians think that it was 300,000 or more. It is among the worst earthquakes that have ever been recorded. The government did not give out a figure until **1979**. In the meantime foreigners had been guessing, and one of them had got as far as 779,000. Everything was built up again. **Mao** was already dying, and there were six weeks to **go**.",
+      "wiki": "1976 Tangshan earthquake",
+      "youtube": "Tangshan earthquake 1976 documentary",
+      "source": "https://en.wikipedia.org/wiki/1976_Tangshan_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-07-29-southend-pier",
+      "date": "1976-07-29",
+      "topic": "business",
+      "text": "29 July saw a fire at the far end of **Southend Pier**, which is more than a mile out to sea. It is the longest pleasure pier in the world, and therefore the most awkward to put out. The tide was low, the wind was strong, and although there was water in every direction the firemen could not get enough of it. Small aeroplanes that were used for spraying **crops** came to help. Much of the pierhead, of 1908, was destroyed. A good many people had stood and watched it from the beginning, each supposing that another had sent for the **fire brigade**. It was probably a **cigarette**.",
+      "wiki": "Southend Pier",
+      "youtube": "Southend Pier fire 1976",
+      "source": "https://en.wikipedia.org/wiki/Southend_Pier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19760718/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't Go Breaking My Heart",
+          "by": "Elton John and Kiki Dee"
+        },
+        {
+          "pos": 2,
+          "title": "A Little Bit More",
+          "by": "Dr. Hook"
+        },
+        {
+          "pos": 3,
+          "title": "The Roussos Phenomenon",
+          "by": "Demis Roussos"
+        },
+        {
+          "pos": 4,
+          "title": "Young Hearts Run Free",
+          "by": "Candi Staton"
+        },
+        {
+          "pos": 5,
+          "title": "Kiss and Say Goodbye",
+          "by": "The Manhattans"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (23–25 July 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 23–25 July 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19760723&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bugsy Malone",
+          "by": "£774,368, new"
+        },
+        {
+          "pos": 2,
+          "title": "All the President's Men",
+          "by": "£500, week 13"
+        },
+        {
+          "pos": 3,
+          "title": "The Bad News Bears",
+          "by": "£476, week 12"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Quiz Show",
+    "developer": "Kee Games",
+    "publisher": "Kee Games",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Quiz",
+    "headline": "A machine asks a thousand questions, and calls the loser a Dunce",
+    "gameplay": "Two players stand at the machine, each with four buttons. They choose a category from people, sports, films and pot-pourri. A question comes up on the screen, with several answers, and each presses the button for the one that is right. There are points for a correct answer, and more for a quick one, and some are taken away for a wrong one, so it does not pay to guess. At the end the machine gives its opinion. One may be a Genius, Smart, Lucky, or a Dunce. The thousand questions are kept on an eight-track tape cassette, inside.",
+    "reception": "No critics seem to have written about it at the time. It was built round a **Signetics 2650** chip, which did the marking.",
+    "impact": "The letters on the screen were eight dots square. It is thought to be the first use of what is now called the arcade **font**.",
+    "wiki": "Quiz Show (video game)",
+    "youtube": "Quiz Show 1976 Kee Games arcade",
+    "source": "https://en.wikipedia.org/wiki/Quiz_Show_(video_game)"
+  }
+};
+window.ALL_DATA['1976-08'] = {
+  "month": "1976-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-08-01-lauda-crash",
+      "date": "1976-08-01",
+      "topic": "sport",
+      "text": "1 August saw **Niki Lauda**, the world champion, crash at the **Nürburgring**. He had asked the other drivers beforehand not to race there. It was 23 kilometres round, and he said that there were not enough marshals or fire engines for it. They took a vote, and he lost. On the second lap his **Ferrari** went into a bank and caught fire. Four other drivers stopped, and **Arturo Merzario** pulled him out. He was badly burned, and had breathed in the fumes, and in hospital a priest gave him the **last rites**. Six weeks later he was racing again, at Monza, and came **fourth**. He always wore a cap **afterwards**.",
+      "wiki": "Niki Lauda",
+      "youtube": "Niki Lauda crash Nurburgring 1976",
+      "source": "https://en.wikipedia.org/wiki/Niki_Lauda",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1976 Formula One season"
+      ]
+    },
+    {
+      "id": "1976-08-05-big-ben-stops",
+      "date": "1976-08-05",
+      "topic": "business",
+      "text": "5 August saw **Big Ben** stop. A part of the machinery that rings the chimes had been going round for more than a hundred years, and broke. There was nothing then to hold back a weight of **four tons**, and the winding drum was flung out of the works. It took nine months to put right, and the clock was shut down for 26 days of them, the longest since it was built. **Radio 4** broadcast the pips instead. It was all working again by **9 May 1977**. It had been keeping very good time until **then**.",
+      "wiki": "Big Ben",
+      "youtube": "Big Ben breakdown 1976",
+      "source": "https://en.wikipedia.org/wiki/Big_Ben",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-08-05-rock-against-racism",
+      "date": "1976-08-05",
+      "topic": "music",
+      "text": "5 August saw **Eric Clapton** stop between songs, in **Birmingham**, to tell the audience that there were too many foreigners in Britain, and that they should vote for **Enoch Powell**. He used some very unpleasant words. Three members of a theatre group, with a friend, wrote to the ***New Musical Express***. They pointed out that he had just had a hit with a song by **Bob Marley**. At the end they suggested that people might like to join something called **Rock Against Racism**. They had hundreds of letters back. For six years it put on concerts all over the country, with black and white groups on the same **stage**.",
+      "wiki": "Rock Against Racism",
+      "youtube": "Rock Against Racism 1970s documentary",
+      "source": "https://en.wikipedia.org/wiki/Rock_Against_Racism",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Eric Clapton"
+      ]
+    },
+    {
+      "id": "1976-08-06-stonehouse-jailed",
+      "date": "1976-08-06",
+      "topic": "politics",
+      "text": "6 August saw **John Stonehouse** MP sent to prison for seven years, for theft and fraud. In 1974 he had left his clothes on a beach at **Miami** and gone to Australia, under another name, with his secretary. The newspapers printed his obituary. He was found because a bank clerk saw him in a second bank, under a second name. The police thought at first that he was **Lord Lucan**. He defended himself for **68 days**. He had remained in Parliament all this time. Labour's majority was so small that the party had not expelled him. In **Wormwood Scrubs** he complained that the workshop played **pop** music. He resigned his seat at the end of the **month**.",
+      "wiki": "John Stonehouse",
+      "youtube": "John Stonehouse trial 1976 MP faked death",
+      "source": "https://en.wikipedia.org/wiki/John_Stonehouse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-08-10-brisco-lawler",
+      "date": "1976-08-10",
+      "topic": "wrestling",
+      "text": "10 August saw **Jack Brisco** beat **Jerry Lawler**, in **Memphis**, for the Southern heavyweight championship. Lawler lived there, and had been calling himself the **King** of wrestling since 1974, when he took the title from the man who had trained him. Brisco was a real wrestler, as well as the other kind. He had been the champion of all the American universities, at **Oklahoma State**, before he turned professional, and had lately been the champion of the world. He was going from state to state that year, collecting the local titles. He won the one for **Missouri** in November. Lawler stayed in **Memphis**, where he is still the **King**.",
+      "wiki": "Jack Brisco",
+      "youtube": "Jack Brisco Jerry Lawler 1976 Memphis wrestling",
+      "source": "https://en.wikipedia.org/wiki/Jack_Brisco",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Jerry Lawler"
+      ]
+    },
+    {
+      "id": "1976-08-14-peace-women",
+      "date": "1976-08-14",
+      "topic": "politics",
+      "text": "14 August saw 10,000 women, Protestants and Catholics together, march in Northern Ireland, to ask for the killing to stop. Four days before, soldiers had shot a man of the **IRA** at the wheel of his car. It had run on to the pavement and killed three **children**, who were out shopping with their mother. **Betty Williams** had seen it as she drove by, and collected signatures, and then marchers. **Mairead Corrigan**, the children's aunt, joined them. Members of the **IRA** attacked them. By the end of the month there were 35,000. They became the **Peace People**. It was not peace, but it was the first that anyone had asked for in such **numbers**.",
+      "wiki": "Mairead Maguire",
+      "youtube": "Peace People Belfast 1976 march Betty Williams Mairead Corrigan",
+      "source": "https://en.wikipedia.org/wiki/Mairead_Maguire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Betty Williams (peace activist)",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-08-17-viv-richards-oval",
+      "date": "1976-08-17",
+      "topic": "sport",
+      "text": "17 August saw the **West Indies** win the last Test, at **the Oval**, and the series 3–0. **Viv Richards** had made **291**. The England captain, **Tony Greig**, had said beforehand that he meant to make them grovel, and as he came from South Africa this was not well received. Richards had missed a match with glandular fever, and in spite of it scored 1,710 runs in Tests that year, which was a record for thirty years. **Michael Holding**, who was one of the fast bowlers, said that the word had made them more **determined**. Greig apologised for it, on television, some 35 years **later**.",
+      "wiki": "Viv Richards",
+      "youtube": "Viv Richards 291 The Oval 1976",
+      "source": "https://en.wikipedia.org/wiki/Viv_Richards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "West Indian cricket team in England in 1976"
+      ]
+    },
+    {
+      "id": "1976-08-24-minister-for-drought",
+      "date": "1976-08-24",
+      "topic": "politics",
+      "text": "The last week of August saw **Denis Howell** made Minister for **Drought**. He was already the Minister for Sport. It was the driest summer for two hundred years, and Parliament had passed a law to **ration** water. He was to persuade the country to use less. He asked reporters to his house in **Birmingham**, and told them that he was sharing his baths with his wife, **Brenda**. It rained within days, so hard that there were floods, and he was called the Minister for those as well. In the winter of 1978 he was put in charge of **snow**.",
+      "wiki": "Denis Howell",
+      "youtube": "Denis Howell Minister for Drought 1976",
+      "source": "https://en.wikipedia.org/wiki/Denis_Howell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 British Isles heatwave",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-08-30-notting-hill-riot",
+      "date": "1976-08-30",
+      "topic": "politics",
+      "text": "30 August saw a riot at the end of the **Notting Hill Carnival**. More than a hundred policemen were hurt, and sixty of the people who had come to enjoy themselves. It was in the newspapers for days, and some people thought that the newspapers had told only one side of it. There were calls for the carnival to be banned, or moved somewhere else. **Prince Charles** was one of the few people in authority who spoke up for it. It had no staff and no office, and had been run out of the **Mangrove**, a restaurant. It went on being held, and is now one of the largest street parties in the world. **The Clash** wrote ***White Riot*** about that **afternoon**.",
+      "wiki": "Notting Hill Carnival",
+      "youtube": "Notting Hill Carnival 1976 riot",
+      "source": "https://en.wikipedia.org/wiki/Notting_Hill_Carnival",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom",
+        "White Riot"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19760815/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't Go Breaking My Heart",
+          "by": "Elton John and Kiki Dee"
+        },
+        {
+          "pos": 2,
+          "title": "A Little Bit More",
+          "by": "Dr. Hook"
+        },
+        {
+          "pos": 3,
+          "title": "Jeans On",
+          "by": "David Dundas"
+        },
+        {
+          "pos": 4,
+          "title": "In Zaire",
+          "by": "Johnny Wakelin"
+        },
+        {
+          "pos": 5,
+          "title": "Let 'Em In",
+          "by": "Wings"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (20–22 August 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 20–22 August 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19760820&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bugsy Malone",
+          "by": "£55,066, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "F-1",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "Namco puts plastic cars on a turntable, and Japan queues to crash them",
+    "gameplay": "It is not a video game, though it looks like one. The player sits in a cockpit, with a steering wheel, before a large screen, and drives a Formula One car round a more or less circular track, trying to pass two others without touching them. The picture is not made by a computer. There is a model inside the cabinet, with small plastic cars, and a track that goes round, and a lamp throws them on to the screen in colour. When the player hits something there is a burst of fire and smoke. It was a good deal more realistic than anything that computers could do.",
+    "reception": "It made more money than any other arcade game in Japan in both 1976 and 1977. **Atari** sold it in America.",
+    "impact": "**Sho Osugi**, who designed it, later helped with ***Pole Position***. The machine can be seen in the film ***Dawn of the Dead***.",
+    "wiki": "F-1 (arcade game)",
+    "youtube": "Namco F-1 1976 arcade electro-mechanical gameplay",
+    "source": "https://en.wikipedia.org/wiki/F-1_(arcade_game)"
+  }
+};
+window.ALL_DATA['1976-09'] = {
+  "month": "1976-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-09-05-muppet-show",
+      "date": "1976-09-05",
+      "topic": "film",
+      "text": "5 September saw ***The Muppet Show*** begin on **ITV**. It is about a frog called **Kermit**, who runs a theatre, and cannot rely on the staff. **Jim Henson** had offered it to all the American networks, and they had said that puppets were for children. **Lew Grade**, in Britain, said yes. He was used to puppets, having paid for ***Thunderbirds***. So it was made at **Elstree**, and sold back to the Americans. There was a new guest every week, who had to act with a pig or a bear, and behave as if it were quite usual. As it became popular, a good many celebrities were anxious to be **asked**.",
+      "wiki": "The Muppet Show",
+      "youtube": "The Muppet Show 1976 first episode",
+      "source": "https://en.wikipedia.org/wiki/The_Muppet_Show",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1976 in British television",
+        "Lew Grade"
+      ]
+    },
+    {
+      "id": "1976-09-08-reginald-perrin",
+      "date": "1976-09-08",
+      "topic": "film",
+      "text": "8 September saw ***The Fall and Rise of Reginald Perrin*** begin on BBC1. **Leonard Rossiter** is Perrin, who is 46, lives in a road named after a poet, and is a sales executive at **Sunshine Desserts**. Every morning he is eleven minutes late, and has a different excuse. Whenever his mother-in-law is mentioned he sees a **hippopotamus**. In the end he leaves his clothes on a beach, and begins again as another person. **John Stonehouse** had done this in 1974, but **David Nobbs** had thought of it on his own, and the novel had come out in 1975. Perrin was a good deal better at it than **Stonehouse**, and came **home**.",
+      "wiki": "The Fall and Rise of Reginald Perrin",
+      "youtube": "Reginald Perrin Leonard Rossiter 1976 Sunshine Desserts",
+      "source": "https://en.wikipedia.org/wiki/The_Fall_and_Rise_of_Reginald_Perrin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in British television",
+        "John Stonehouse"
+      ]
+    },
+    {
+      "id": "1976-09-09-mao",
+      "date": "1976-09-09",
+      "topic": "deaths",
+      "text": "9 September saw the death of **Mao Zedong**, at ten past midnight, aged 82. He had ruled China since 1949. The radio did not mention it until four in the afternoon. A million people walked past the body in a week. Mao had signed a promise that he would be cremated, as a good Communist should, and it was not kept. He was preserved instead, and a hall was built to keep him in. A man named **Hua Guofeng** took his place. Mao's widow, **Jiang Qing**, had expected something better, and within a month she was in **prison**.",
+      "wiki": "Death and state funeral of Mao Zedong",
+      "youtube": "Mao Zedong funeral 1976 footage",
+      "source": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Mao_Zedong",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Gang of Four",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-09-11-dancing-queen",
+      "date": "1976-09-11",
+      "topic": "music",
+      "text": "11 September saw **ABBA** at number one with ***Dancing Queen***, their third of the year. **Benny Andersson** had taken a tape of the tune home before there were any words, and played it to **Anni-Frid Lyngstad**, and she cried. The two men had been listening to **George McCrae**, and admired the way that he did it. **Agnetha Fältskog** said that it was always hard to tell what would be a success, except for that one. It was number one in sixteen countries. One of these was **America**, where they never managed it at any other **time**.",
+      "wiki": "Dancing Queen",
+      "youtube": "ABBA Dancing Queen 1976 official video",
+      "source": "https://en.wikipedia.org/wiki/Dancing_Queen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-09-17-enterprise",
+      "date": "1976-09-17",
+      "topic": "science",
+      "text": "17 September saw the first **Space Shuttle** wheeled out, in California. It was going to be called ***Constitution***. Hundreds of thousands of people then wrote to **President Ford**, asking for it to be named after the ship in ***Star Trek***. His advisers told him that they were among the most dedicated voters in the country. He said that he was partial to the name ***Enterprise*** himself, because he had been in the navy. It had no engines, and nothing to keep the heat out, so it could not go into **space**. It was dropped from the back of a **Boeing 747**, to see whether it could land. It is now in a museum in **New York**.",
+      "wiki": "Space Shuttle Enterprise",
+      "youtube": "Space Shuttle Enterprise rollout 1976 Star Trek cast",
+      "source": "https://en.wikipedia.org/wiki/Space_Shuttle_Enterprise",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-09-18-four-candles",
+      "date": "1976-09-18",
+      "topic": "film",
+      "text": "18 September saw ***The Two Ronnies*** broadcast a sketch about a hardware shop. **Ronnie Barker** comes in with a list, and asks for what sounds like four candles. **Ronnie Corbett** fetches four candles. He wanted **handles for forks**. It goes on in this way until Corbett can bear no more. Barker had written it, but sent it in under the name of **Gerald Wiley**, as he always did. It had really happened, at a shop in **Hayes**, and the owners had told him about it. His own copy, in red ink, turned up on the ***Antiques Roadshow*** in 2006. It was sold for **£48,500**, which would have bought a good many **candles**.",
+      "wiki": "Four Candles",
+      "youtube": "Two Ronnies Four Candles sketch",
+      "source": "https://en.wikipedia.org/wiki/Four_Candles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-09-20-i-claudius",
+      "date": "1976-09-20",
+      "topic": "film",
+      "text": "20 September saw the BBC begin ***I, Claudius***, from the novels by **Robert Graves**. **Derek Jacobi** plays the Emperor Claudius, who is old, and is remembering how he came to be one. It is mostly a matter of who is left. **Siân Phillips** is **Livia**, who is an expert at **poisons**, and begins in the first part, and **Brian Blessed** is her husband, **Augustus**. **John Hurt** is **Caligula**, who is mad. Claudius did not expect to be chosen, and does not expect to last. The people who made ***Dynasty*** said that they had been trying to do the same thing in modern **dress**. Many critics have since traced ***The Sopranos*** back to it, and a character there is called **Livia** as well.",
+      "wiki": "I, Claudius (TV series)",
+      "youtube": "I Claudius BBC 1976 Derek Jacobi",
+      "source": "https://en.wikipedia.org/wiki/I,_Claudius_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-09-24-faraon-aguayo",
+      "date": "1976-09-24",
+      "topic": "wrestling",
+      "text": "24 September saw the 43rd birthday of **EMLL**, which looks after most of the wrestling in **Mexico**, and which has a large party every year at the **Arena México**. In the main match **El Faraón**, the Pharaoh, met **Perro Aguayo**, who had staked his hair on it. Some wrestlers stake a mask, and the one who loses it can never wear it again, as the Pharaoh had found out in April. Hair grows back. Aguayo lost, and was shaved in the ring. It was his own fault for not learning, as he had been shaved at the same party the year before, by **El Santo**. It had a year to **grow**.",
+      "wiki": "EMLL 43rd Anniversary Show",
+      "youtube": "El Faraon Perro Aguayo lucha libre 1970s",
+      "source": "https://en.wikipedia.org/wiki/EMLL_43rd_Anniversary_Show",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Perro Aguayo"
+      ]
+    },
+    {
+      "id": "1976-09-25-u2-kitchen",
+      "date": "1976-09-25",
+      "topic": "music",
+      "text": "25 September saw some boys from **Mount Temple** school, in **Dublin**, meet in a kitchen to begin a group. It belonged to the parents of **Larry Mullen**, who was 14, had some drums, and had pinned up a notice. Among those who came were **Paul Hewson**, **Adam Clayton**, and **David Evans** with his brother. Another boy had been asked because he owned a guitar, and it was found that he could not play it. Mullen says that it was the Larry Mullen Band for about ten minutes. Then Hewson walked in, who was already called **Bono**, and there was no more chance of **that**. They still have the same four **members**.",
+      "wiki": "U2",
+      "youtube": "U2 early days Larry Mullen kitchen 1976",
+      "source": "https://en.wikipedia.org/wiki/U2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-09-28-key-of-life",
+      "date": "1976-09-28",
+      "topic": "music",
+      "text": "28 September saw ***Songs in the Key of Life***, by **Stevie Wonder**. There were two records in it, and a small extra one, with four more songs. The year before, he had thought of giving up music altogether, and going to **Ghana** to work with handicapped children. A farewell concert had been planned. Then he signed a new contract instead, and it was the largest that anyone had had. It has ***Sir Duke*** on it, about **Duke Ellington**, and ***Isn't She Lovely***, about his new daughter, **Aisha**. It won the **Grammy** for the best album, and was at the top of the American chart for thirteen **weeks**.",
+      "wiki": "Songs in the Key of Life",
+      "youtube": "Stevie Wonder Songs in the Key of Life 1976 Sir Duke",
+      "source": "https://en.wikipedia.org/wiki/Songs_in_the_Key_of_Life",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19760919/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Dancing Queen",
+          "by": "ABBA"
+        },
+        {
+          "pos": 2,
+          "title": "Can't Get By Without You",
+          "by": "The Real Thing"
+        },
+        {
+          "pos": 3,
+          "title": "I Am a Cider Drinker",
+          "by": "The Wurzels"
+        },
+        {
+          "pos": 4,
+          "title": "I Only Wanna Be with You",
+          "by": "Bay City Rollers"
+        },
+        {
+          "pos": 5,
+          "title": "Mississippi",
+          "by": "Pussycat"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (17–19 September 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 September 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19760917&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Family Plot",
+          "by": "£375,158, week 1"
+        },
+        {
+          "pos": 2,
+          "title": "At the Earth's Core",
+          "by": "£62,533, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Bugsy Malone",
+          "by": "£2,937, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Amazing Maze Game",
+    "developer": "Midway",
+    "publisher": "Midway",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Maze",
+    "headline": "Two dots race through a maze, and one of them is the machine",
+    "gameplay": "A maze is drawn on the screen, a different one each time. There is a gap on the left and a gap on the right. One player starts at each, and the winner is the first to come out where the other went in. They have five seconds to look at it before they are allowed to move, and most of the winning is done in these. A player who is alone may play against the machine. When it is over, the machine shows the shortest way through. It always knew it, and if one was playing against it that is the way it took.",
+    "reception": "It ran on an **Intel 8080** chip, in black and white, and ended with the words GAME OVER, which were then quite new.",
+    "impact": "It was among the first maze games. Four years later ***Pac-Man*** put something in the maze that was worth **eating**.",
+    "wiki": "The Amazing Maze Game",
+    "youtube": "The Amazing Maze Game 1976 Midway arcade",
+    "source": "https://en.wikipedia.org/wiki/The_Amazing_Maze_Game",
+    "also": [
+      "Pac-Man"
+    ]
+  }
+};
+window.ALL_DATA['1976-10'] = {
+  "month": "1976-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-10-02-swap-shop",
+      "date": "1976-10-02",
+      "topic": "film",
+      "text": "2 October saw the ***Multi-Coloured Swap Shop*** begin on BBC1. It went out live on Saturday mornings, for three hours. **Noel Edmonds** sat at a desk, with a telephone, and children rang up who had, say, a railway set, and wanted a guitar. No programme had relied on the telephone so much before. **Keith Chegwin** stood in a field somewhere, where people could bring their things and swap them in person, which was called the **Swaporama**. **John Craven** read some news. Grown-ups were found to be watching as well. It ran until **1982**, and later the presenters made a record. No one has offered to swap **it**.",
+      "wiki": "Multi-Coloured Swap Shop",
+      "youtube": "Multi-Coloured Swap Shop Noel Edmonds 1976",
+      "source": "https://en.wikipedia.org/wiki/Multi-Coloured_Swap_Shop",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-10-04-intercity-125",
+      "date": "1976-10-04",
+      "topic": "business",
+      "text": "4 October saw **British Rail** begin running trains at **125 miles an hour**, from Paddington to **Bristol** and **Cardiff**. No diesel trains had gone faster. There was an engine at each end, so that one could take it home if the other gave up, and so that the passengers did not have to sit over the noise. The time was cut, and many more people travelled. The advertisements said that this was the age of the train. They were meant to fill in until something better arrived. The last of them left that line **43 years** later, and there are still a few in **Scotland**.",
+      "wiki": "InterCity 125",
+      "youtube": "InterCity 125 introduction 1976 British Rail film",
+      "source": "https://en.wikipedia.org/wiki/InterCity_125",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-10-06-gang-of-four",
+      "date": "1976-10-06",
+      "topic": "politics",
+      "text": "6 October saw the **Gang of Four** arrested in **Peking**, less than a month after the death of Mao. One of them was his widow, **Jiang Qing**. The others were **Zhang Chunqiao**, **Yao Wenyuan** and **Wang Hongwen**. They had run a good deal of the **Cultural Revolution**, and still controlled the newspapers, but not the army, and it is the army that counts. The new Chairman, **Hua Guofeng**, had it done quietly, and no one was killed. It is generally reckoned to be the day that the Cultural Revolution ended. Hua believed that whatever Mao had said was right. **Deng Xiaoping** did not, and presently it was **Hua** who had to go.",
+      "wiki": "Gang of Four",
+      "youtube": "Gang of Four arrest 1976 China Jiang Qing",
+      "source": "https://en.wikipedia.org/wiki/Gang_of_Four",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-10-22-new-rose",
+      "date": "1976-10-22",
+      "topic": "music",
+      "text": "22 October saw ***New Rose***, by **the Damned**, which was the first single by a British punk group. The Sex Pistols, who had been at it for longer, were five weeks **behind**. **Brian James** wrote it, and **Nick Lowe** produced it, in a day, although he may have taken another to mix it. It begins with **Dave Vanian** asking whether she is really going out with him, a remark that he had borrowed from **the Shangri-Las**. On the back is ***Help!***, by the Beatles, played about twice as fast, so as to get it over with. The drummer was called **Rat Scabies**, and the bass player **Captain Sensible**, and only one of these was **misleading**.",
+      "wiki": "New Rose",
+      "youtube": "The Damned New Rose 1976 official video",
+      "source": "https://en.wikipedia.org/wiki/New_Rose",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-10-22-new-avengers",
+      "date": "1976-10-22",
+      "topic": "film",
+      "text": "22 October saw ***The New Avengers*** on ITV. **Patrick Macnee** was back as **Steed**, with his bowler hat. He was 53, and it was thought that he might not care for so much running about, so he was given two assistants this time. **Gareth Hunt** played **Gambit**, who did the fighting, and **Joanna Lumley** played **Purdey**, who had been trained by the **Royal Ballet**, and did it better. Gambit admired Purdey, and got nowhere. Macnee lost some weight in order to keep up with them. It cost **£125,000** an episode, and was sold to 120 countries. The last few, in **1977**, were made in **Canada**, where the bowler hat was more **noticeable**.",
+      "wiki": "The New Avengers (TV series)",
+      "youtube": "The New Avengers 1976 Joanna Lumley opening",
+      "source": "https://en.wikipedia.org/wiki/The_New_Avengers_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-10-22-faraon-world-title",
+      "date": "1976-10-22",
+      "topic": "wrestling",
+      "text": "22 October saw **El Faraón** beat **Perro Aguayo** in Mexico, for the middleweight championship of the world. Four weeks earlier he had won his hair. Faraón means the Pharaoh, and he was known as a villain. The newspapers called him the bad man with the emerald **eyes**, which is not how they speak of the good ones. He had already lost his mask, to **Fishman**, so there was at least no doubt about the colour. He held the title for **140 days**. Then Aguayo took it back, and the two of them went on in this way for years. It kept them both in **work**.",
+      "wiki": "El Faraón",
+      "youtube": "El Faraon lucha libre 1976 Perro Aguayo",
+      "source": "https://en.wikipedia.org/wiki/El_Faraón",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Perro Aguayo",
+        "EMLL 43rd Anniversary Show"
+      ]
+    },
+    {
+      "id": "1976-10-23-sarah-jane",
+      "date": "1976-10-23",
+      "topic": "film",
+      "text": "23 October saw **Sarah Jane Smith** leave ***Doctor Who***, in the last part of ***The Hand of Fear***. **Elisabeth Sladen** had been in it for four seasons, with **Jon Pertwee** and then with **Tom Baker**. In an earlier version she was to have been killed by aliens, with the **French Foreign Legion** looking on. She asked for no death, no wedding and not too much fuss. The Doctor is called home, and may not bring her, so he takes her home, to **South Croydon**. When he has gone she looks about, and sees that it is not **South Croydon**. She waited for him for thirty years, and he turned up in a **school**.",
+      "wiki": "The Hand of Fear",
+      "youtube": "Sarah Jane Smith leaves Doctor Who 1976 Tom Baker",
+      "source": "https://en.wikipedia.org/wiki/The_Hand_of_Fear",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sarah Jane Smith",
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-10-24-hunt-champion",
+      "date": "1976-10-24",
+      "topic": "sport",
+      "text": "24 October saw **James Hunt** become the champion of the world, by one point, in **Japan**. **Niki Lauda** had begun the race three points ahead of him. It was raining so hard that there were rivers across the track, and fog as well. After two laps Lauda drove in and got out. He said that his life was worth more than a title, and he had more reason than most people to know. Hunt was leading, and needed only to be **fourth**. Then a tyre went down, and he had to stop for another. He finished **third**. He climbed out to complain to his team, and had to be told that he had **won**.",
+      "wiki": "1976 Japanese Grand Prix",
+      "youtube": "James Hunt 1976 Japanese Grand Prix world champion",
+      "source": "https://en.wikipedia.org/wiki/1976_Japanese_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "James Hunt",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-10-25-national-theatre",
+      "date": "1976-10-25",
+      "topic": "film",
+      "text": "25 October saw the official opening of the **National Theatre**, on the south bank of the Thames. The foundation stone had been laid in 1951, and ten years later the government had decided that the nation could not afford it. **Denys Lasdun** had built it, of pale concrete, with three theatres inside, and one of these is called the **Olivier**. Prince Charles said later that it was a clever way of putting a **nuclear power station** in the middle of London without anyone objecting. **John Betjeman** said that he had gasped with delight. In surveys it has been among the most popular buildings in London, and also among the most **hated**.",
+      "wiki": "Royal National Theatre",
+      "youtube": "National Theatre South Bank opening 1976 Queen Olivier",
+      "source": "https://en.wikipedia.org/wiki/Royal_National_Theatre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19761017/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mississippi",
+          "by": "Pussycat"
+        },
+        {
+          "pos": 2,
+          "title": "When Forever Has Gone",
+          "by": "Demis Roussos"
+        },
+        {
+          "pos": 3,
+          "title": "Sailing",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 4,
+          "title": "If You Leave Me Now",
+          "by": "Chicago"
+        },
+        {
+          "pos": 5,
+          "title": "Hurt",
+          "by": "The Manhattans"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (22–24 October 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 22–24 October 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19761022&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Logan's Run",
+          "by": "£193,573, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Family Plot",
+          "by": "£14,429, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "At the Earth's Core",
+          "by": "£2,960, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Heavyweight Champ",
+    "developer": "Sega",
+    "publisher": "Sega",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Fighting",
+    "headline": "Sega gives two people a boxing glove each, and stands back",
+    "gameplay": "Two boxers face each other, seen from the side, very large, in black and white. There are two controllers on the front of the cabinet, one for each player, and each is a boxing glove. The player puts a hand in it. It is moved up for a high punch and down for a low one, and pushed inwards to hit. No one has to learn which button does what. The other player is trying to do the same thing at the same time, and is standing very near. It is thought to be the first video game in which people fought each other by hand, and not with tanks.",
+    "reception": "It was the third most successful arcade video game in Japan in 1976, after *Ball Park* and a version of *Speed Race*.",
+    "impact": "Sega made it again in 1987, from behind the boxer. No working copy of the first one is known to **survive**.",
+    "wiki": "Heavyweight Champ",
+    "youtube": "Heavyweight Champ 1976 Sega arcade",
+    "source": "https://en.wikipedia.org/wiki/Heavyweight_Champ"
+  }
+};
+window.ALL_DATA['1976-11'] = {
+  "month": "1976-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-11-02-carter-elected",
+      "date": "1976-11-02",
+      "topic": "politics",
+      "text": "2 November saw **Jimmy Carter** elected President of the United States, with **297** of the electoral votes. He had been the governor of **Georgia**, and at the beginning of the year hardly anyone outside it had heard of him. He made a point of it. **Gerald Ford** had pardoned **Richard Nixon**, and was never quite pardoned for it himself. He did well in the first debate. In the second he said that the Russians did not dominate **Eastern Europe**, and would not while he was President. No one had been elected President or Vice-President for the whole of his career, and now he had been **refused**. Carter won every state in the **Deep South**.",
+      "wiki": "1976 United States presidential election",
+      "youtube": "Jimmy Carter wins 1976 election Gerald Ford",
+      "source": "https://en.wikipedia.org/wiki/1976_United_States_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-11-11-cradock-troake",
+      "date": "1976-11-11",
+      "topic": "film",
+      "text": "11 November saw the end of **Fanny Cradock**, who had been cooking on television since 1955. A farmer's wife from Devon, **Gwen Troake**, had won a competition, and a programme called ***The Big Time*** let her make a dinner for **Edward Heath** and **Lord Mountbatten** at the Dorchester. Mrs Cradock was asked for advice. She made faces, as though she might be ill. She said that the menu was far too rich, that she would never in a million years do such a thing, and that Mrs Troake was among **professionals** now. The public was furious. A fortnight later the BBC ended her **contract**. Mrs Troake brought out a **cookery** book, with the pudding in **it**.",
+      "wiki": "Fanny Cradock",
+      "youtube": "Fanny Cradock Gwen Troake The Big Time 1976",
+      "source": "https://en.wikipedia.org/wiki/Fanny_Cradock",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Big Time (TV series)",
+        "1976 in British television"
+      ]
+    },
+    {
+      "id": "1976-11-12-marty-jones",
+      "date": "1976-11-12",
+      "topic": "wrestling",
+      "text": "12 November saw **Marty Jones** win his first title, the light heavyweight championship of Britain. He beat **Rollerball Mark Rocco**. It was vacant, because **Billy Joyce**, who had been the champion, had retired. Jones was 21, and had learned from **Billy Robinson**. There is a film from 1967, made for Granada, in which he can be seen as a boy, being shown how to do it. Rocco was a wrestler's son, and a wrestler's grandson, and his great-grandfather had done it too. He was not used to losing, and did not forget it. The two of them went on having matches for **years**. Jones was more in favour of the **rules**.",
+      "wiki": "Marty Jones",
+      "youtube": "Marty Jones Mark Rocco British wrestling 1976",
+      "source": "https://en.wikipedia.org/wiki/Marty_Jones",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Mark Rocco"
+      ]
+    },
+    {
+      "id": "1976-11-13-if-you-leave-me-now",
+      "date": "1976-11-13",
+      "topic": "music",
+      "text": "13 November saw **Chicago** at number one with ***If You Leave Me Now***, for three weeks. They were a rock group from the city of that name, and this was from their tenth album, which was called ***Chicago X***. It was the first time that they had got to the top at home, as well. **Peter Cetera**, who played the bass, wrote it and sang it. It was very quiet, and asked someone not to go. It was so different from the rest of what they did that the record company naturally wanted more of the same. It was one of only five number ones in America, in nine months of that year, that were not **disco**. One could not dance to it, except with someone **else**.",
+      "wiki": "If You Leave Me Now",
+      "youtube": "Chicago If You Leave Me Now 1976",
+      "source": "https://en.wikipedia.org/wiki/If_You_Leave_Me_Now",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1976-11-21-rocky",
+      "date": "1976-11-21",
+      "topic": "film",
+      "text": "21 November saw the first showing of ***Rocky***, in New York. **Sylvester Stallone** wrote it in three and a half days, after watching a man named **Chuck Wepner** last nearly fifteen rounds against **Muhammad Ali**. It is about a boxer in **Philadelphia** who collects debts, and is given a chance to fight the champion. The film company offered him a large sum for the story, provided that someone else was in it. He would not. So it was made for about a million dollars, and took **225 million**, which was more than any other film of the year. It won three Oscars, including the main **one**. Wepner sued him, and they came to an **arrangement**.",
+      "wiki": "Rocky",
+      "youtube": "Rocky 1976 trailer Sylvester Stallone",
+      "source": "https://en.wikipedia.org/wiki/Rocky",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1976-11-25-last-waltz",
+      "date": "1976-11-25",
+      "topic": "music",
+      "text": "25 November saw **the Band** give its last concert, in **San Francisco**, on Thanksgiving Day. First there was a turkey dinner for five thousand people, and ballroom dancing, and some poets. The Band began at nine. Then its friends came on, one after another: **Bob Dylan**, **Joni Mitchell**, **Neil Young**, **Van Morrison**, **Muddy Waters**, **Eric Clapton**, and also **Neil Diamond**, about whom there was some discussion. **Martin Scorsese** filmed it. At the start of the film there is a notice saying that it should be played **loud**. It is often said to be the best film of a concert that there has been. The Band was together again by **1983**, without **Robbie Robertson**.",
+      "wiki": "The Last Waltz",
+      "youtube": "The Band The Last Waltz 1976 The Weight",
+      "source": "https://en.wikipedia.org/wiki/The_Last_Waltz",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Band"
+      ]
+    },
+    {
+      "id": "1976-11-26-anarchy-uk",
+      "date": "1976-11-26",
+      "topic": "music",
+      "text": "26 November saw ***Anarchy in the U.K.***, the first single by the **Sex Pistols**, on **EMI**, the company that had the Beatles. It came in a plain black sleeve. **Johnny Rotten** announces at the beginning that he is an **antichrist**. He then needed a rhyme, and *anarchist* was the best that he could think of. He has said since that he never was one, and that anarchy is a terrible idea. They had played it for the first time in Manchester in July. It reached number **38**. Then they went on television. EMI got rid of them on 6 January, having had one record out of them, and they kept the **£40,000**. It is now regarded as one of the most important records ever **made**.",
+      "wiki": "Anarchy in the U.K.",
+      "youtube": "Sex Pistols Anarchy in the UK 1976",
+      "source": "https://en.wikipedia.org/wiki/Anarchy_in_the_U.K.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Sex Pistols",
+        "Bill Grundy",
+        "1976 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19761121/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "If You Leave Me Now",
+          "by": "Chicago"
+        },
+        {
+          "pos": 2,
+          "title": "Under the Moon of Love",
+          "by": "Showaddywaddy"
+        },
+        {
+          "pos": 3,
+          "title": "You Make Me Feel Like Dancing",
+          "by": "Leo Sayer"
+        },
+        {
+          "pos": 4,
+          "title": "Somebody to Love",
+          "by": "Queen"
+        },
+        {
+          "pos": 5,
+          "title": "If Not You",
+          "by": "Dr. Hook"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (19–21 November 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 November 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19761119&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Logan's Run",
+          "by": "£28,635, week 8"
+        },
+        {
+          "pos": 2,
+          "title": "Family Plot",
+          "by": "£577, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Blockade",
+    "developer": "Gremlin",
+    "publisher": "Gremlin",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Snake",
+    "headline": "Gremlin invents the snake, and everyone else sells it",
+    "gameplay": "Two players each have an arrow, which never stops moving, and four buttons to turn it with. Behind it the arrow leaves a wall. The wall grows longer all the time, and does not go away. If a player runs into it, or into the other one's, or the edge, there is an explosion, and the other player has a point. It is therefore a matter of shutting the other person in before running out of floor. After between three and six crashes, according to how the owner has set it, the game is over. It takes about a minute to learn, and is usually lost by being too clever.",
+    "reception": "It was said to be the most played game at the trade show in **Chicago**, where it was seen by a number of other makers.",
+    "impact": "They had copies on sale before Gremlin did, and many orders were cancelled. It is the ancestor of ***Snake***, on the mobile **telephone**.",
+    "wiki": "Blockade (video game)",
+    "youtube": "Blockade 1976 Gremlin arcade snake game",
+    "source": "https://en.wikipedia.org/wiki/Blockade_(video_game)",
+    "also": [
+      "Snake (video game genre)"
+    ]
+  }
+};
+window.ALL_DATA['1976-12'] = {
+  "month": "1976-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1976-12-01-bill-grundy",
+      "date": "1976-12-01",
+      "topic": "film",
+      "text": "1 December saw **Queen** drop out of ***Today***, a programme at teatime on **Thames Television**, because **Freddie Mercury** had to go to the dentist. The **Sex Pistols** came instead. **Bill Grundy**, who presented it, told the viewers that they were as drunk as he was. He then asked them to say something outrageous. **Steve Jones** did, several times. It was live, and only people in London saw it, but by the morning everyone had. The *Daily Mirror's* headline was **THE FILTH AND THE FURY!** Grundy was suspended, and his career did not recover. Theirs had begun. Jones thought later that it was their finest **moment**, and also the beginning of the **end**.",
+      "wiki": "Bill Grundy",
+      "youtube": "Bill Grundy Sex Pistols Today 1 December 1976",
+      "source": "https://en.wikipedia.org/wiki/Bill_Grundy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Sex Pistols",
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-12-03-marley-shot",
+      "date": "1976-12-03",
+      "topic": "music",
+      "text": "3 December saw seven men with guns come into **Bob Marley's** house, in **Kingston**, at half past eight in the evening, when he was having a rest from rehearsing. He was hit in the chest and arm. His wife, **Rita**, was shot in the head, and his manager in the legs, and everyone lived. There was to be a free concert two days later, to calm people down, and some thought that it was to help the Prime Minister, **Michael Manley**. Marley was on neither side, but this was not always **believed**. He played as arranged, two days after being shot. Then he left Jamaica, and spent two years in **England**, where he recorded ***Exodus***.",
+      "wiki": "Attempted assassination of Bob Marley",
+      "youtube": "Bob Marley Smile Jamaica 1976 shooting documentary",
+      "source": "https://en.wikipedia.org/wiki/Attempted_assassination_of_Bob_Marley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bob Marley"
+      ]
+    },
+    {
+      "id": "1976-12-03-flying-pig",
+      "date": "1976-12-03",
+      "topic": "music",
+      "text": "3 December saw a pig escape from **Battersea Power Station**. It was 40 feet long, filled with helium, and belonged to **Pink Floyd**, who wanted a picture of it flying between the chimneys. **Roger Waters** had thought of it. On the first day there had been a marksman, to shoot it if it got away, and it did not go up. On the second he had not been told to come back. The wind took it, and it was out of sight in five minutes. Pilots saw it at **30,000 feet**, and flights from Heathrow were cancelled. It came down that night in a field in **Kent**, where it had been frightening the cows. The sleeve of ***Animals*** was made up from two **photographs**.",
+      "wiki": "Pink Floyd pigs",
+      "youtube": "Pink Floyd pig Battersea Power Station 1976 Animals",
+      "source": "https://en.wikipedia.org/wiki/Pink_Floyd_pigs",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-12-04-benjamin-britten",
+      "date": "1976-12-04",
+      "topic": "deaths",
+      "text": "4 December saw the death of **Benjamin Britten**, at **Aldeburgh**, in Suffolk, aged 63. He was born along the coast at **Lowestoft**, on St Cecilia's day, which is the right one for a musician. ***Peter Grimes***, in 1945, was about a fisherman, and made his name. He wrote many more operas, and the ***War Requiem***, and also things for children to sing, and children liked them. He wrote much of it for **Peter Pears**, the tenor, with whom he had lived for nearly forty years. They began a **festival**, and turned an old maltings into a concert hall. That summer he had been the first composer to be made a **lord**.",
+      "wiki": "Benjamin Britten",
+      "youtube": "Benjamin Britten documentary Peter Grimes",
+      "source": "https://en.wikipedia.org/wiki/Benjamin_Britten",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-12-07-strongbow-white-wolf",
+      "date": "1976-12-07",
+      "topic": "wrestling",
+      "text": "7 December saw **Chief Jay Strongbow** and **Billy White Wolf** win the tag team championship of the **WWWF**, in a match for three teams. Neither of them was what he **seemed**. The Chief was an Italian-American named **Joe Scarpa**, who had thought that he would be noticed more in a feather headdress, and was. When things went badly he would go on the **warpath**, and the crowd shouted. White Wolf was **Adnan Al-Kaissie**, from Baghdad, where he had been at school with **Saddam Hussein**. The titles had been taken from the **Executioners**, for having one man too many. They gave them up in the summer, when White Wolf had to have an operation on his **neck**.",
+      "wiki": "Chief Jay Strongbow",
+      "youtube": "Chief Jay Strongbow Billy White Wolf 1976 WWWF",
+      "source": "https://en.wikipedia.org/wiki/Chief_Jay_Strongbow",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Adnan Al-Kaissie",
+        "Executioners (professional wrestling)"
+      ]
+    },
+    {
+      "id": "1976-12-08-hotel-california",
+      "date": "1976-12-08",
+      "topic": "music",
+      "text": "8 December saw ***Hotel California***, by the **Eagles**. The song of that name lasts more than six minutes, which the record company thought too long, and is about a hotel that is difficult to leave. **Don Henley** has been asked what it means ever since. He has said that it is not about California, but about America, and excess, and the music business, and that there could be a million explanations. At the end **Don Felder** and **Joe Walsh** take turns on the guitar. The hotel on the front is the one in **Beverly Hills**. More than **42 million** copies of the album have been sold. The band had made only one that did **better**, and it was of their old **songs**.",
+      "wiki": "Hotel California (album)",
+      "youtube": "Eagles Hotel California live 1977",
+      "source": "https://en.wikipedia.org/wiki/Hotel_California_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Hotel California"
+      ]
+    },
+    {
+      "id": "1976-12-10-nobel-peace-women",
+      "date": "1976-12-10",
+      "topic": "politics",
+      "text": "10 December is the day of the **Nobel Peace Prize**, and the one for 1976 is **Betty Williams's** and **Mairead Corrigan's**. They were not given it until 1977. They came from **Belfast**, and had begun the marches in August, after three children were killed in the street. Corrigan was 32, and was the youngest person to have won it, until **Malala Yousafzai**, in 2014. Not everyone was pleased. **Michael Binyon**, of *The Times*, wrote that the committee sometimes rewarded hope rather than achievement. The movement also ran **buses**, to take families to see prisoners. It is still **going**.",
+      "wiki": "Mairead Maguire",
+      "youtube": "Betty Williams Mairead Corrigan Nobel Peace Prize",
+      "source": "https://en.wikipedia.org/wiki/Mairead_Maguire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Betty Williams (peace activist)"
+      ]
+    },
+    {
+      "id": "1976-12-15-imf-loan",
+      "date": "1976-12-15",
+      "topic": "politics",
+      "text": "15 December saw **Denis Healey**, the Chancellor, tell Parliament that he had borrowed **£2,300 million** from the **International Monetary Fund**. It had never been asked for so much. In return he had to cut public spending by £2,500 million, which caused bitter rows in his party. The pound had been falling all the year. Prices had gone up by nearly a quarter in 1975, and by **16.5 per cent** in this one. It turned out that the Treasury had overstated the amount that the country needed, by a great deal. Only half of the loan was ever used, and it had all been paid back by **May 1979**, the day after Labour lost the **election**.",
+      "wiki": "1976 sterling crisis",
+      "youtube": "IMF crisis 1976 Denis Healey sterling",
+      "source": "https://en.wikipedia.org/wiki/1976_sterling_crisis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1976 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1976-12-17-marathon-man",
+      "date": "1976-12-17",
+      "topic": "film",
+      "text": "17 December saw ***Marathon Man*** at the top of the box office in Britain. **Dustin Hoffman** plays a student who is training to run a marathon, and has to run rather sooner than he had planned. **Laurence Olivier** is a Nazi, who was a **dentist**, and has kept his instruments. There is a story that Hoffman stayed up for three nights, in order to look as if he had, and that Olivier asked him why he did not just try **acting**. Hoffman says that he had been at a night club, and that Olivier knew it. **John Schlesinger** directed. Olivier was nominated for an Oscar, and dentists have never quite got over **it**.",
+      "wiki": "Marathon Man (film)",
+      "youtube": "Marathon Man 1976 is it safe Laurence Olivier",
+      "source": "https://en.wikipedia.org/wiki/Marathon_Man_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1976-12-25-when-a-child",
+      "date": "1976-12-25",
+      "topic": "music",
+      "text": "25 December saw **Johnny Mathis** at number one for Christmas, with ***When a Child Is Born***. The tune is Italian, and was called ***Soleado***. The words were written by **Fred Jay**, an Austrian. It is thought of as a carol, but does not mention Christmas from beginning to end. It is the only number one that Mathis has had in Britain. It was there for three weeks, and sold about **885,000**. In America it got to number **123**. He recorded it again with **Gladys Knight**. It was a quiet end to a year that had been too **hot**, and then too **wet**, and had finished in **debt**.",
+      "wiki": "When a Child Is Born",
+      "youtube": "Johnny Mathis When a Child Is Born 1976",
+      "source": "https://en.wikipedia.org/wiki/When_a_Child_Is_Born",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19761219/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "When a Child Is Born",
+          "by": "Johnny Mathis"
+        },
+        {
+          "pos": 2,
+          "title": "Under the Moon of Love",
+          "by": "Showaddywaddy"
+        },
+        {
+          "pos": 3,
+          "title": "Money, Money, Money",
+          "by": "ABBA"
+        },
+        {
+          "pos": 4,
+          "title": "Somebody to Love",
+          "by": "Queen"
+        },
+        {
+          "pos": 5,
+          "title": "Portsmouth",
+          "by": "Mike Oldfield"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (17–19 December 1976)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 December 1976 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19761217&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Marathon Man",
+          "by": "£565,577, week 1"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Fonz",
+    "developer": "Sega",
+    "publisher": "Sega",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "Sega borrows a leather jacket from the television",
+    "gameplay": "There are real handlebars on the front of the cabinet. The player twists the right-hand one to go faster, and leans the bike round the bends by turning. The road comes towards the player, from the distance, and things on it grow larger as they come nearer, which was new. There are other motorcycles to be avoided, and there is a time limit. If the bike touches one of the others the whole picture turns to negative, and the handlebars shake in the player's hands. The rider is supposed to be **Fonzie**, from ***Happy Days***. He is in black and white, and seen from the back.",
+    "reception": "The company had first sold it as *Moto-Cross*. As one large firm owned both Sega and the programme, it did not have to ask very far.",
+    "impact": "It was the first video game to be licensed from a television character, and among the first in which the machine hit **back**.",
+    "wiki": "Fonz (video game)",
+    "youtube": "Fonz 1976 Sega arcade motorcycle game",
+    "source": "https://en.wikipedia.org/wiki/Fonz_(video_game)"
+  }
+};
 window.ALL_DATA['1977-01'] = {
   "month": "1977-01",
   "region": "UK",
