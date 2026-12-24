@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1976:** all 12 months complete, added 24/12/2026
   - **1977:** all 12 months complete, added 24/12/2026
   - **1978:** all 12 months complete, added 24/12/2026
   - **1979:** all 12 months complete, added 24/12/2026
@@ -36,8 +37,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 408 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 408 months.
+- **Total Archive Size:** 420 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 420 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -56,9 +57,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (408 total)
+## Completed Months (420 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1976-01 | Done | 10 | 2 | *Stunt Cycle* | january gale, kingsmill, paddington on bbc1, agatha christie, concorde enters service, mamma mia number one |
+| 1976-02 | Done | 10 | 2 | *LeMans* | franz klammer, lockheed bribes, taxi driver, john curry gold, iceland breaks relations, ls lowry |
+| 1976-03 | Done | 10 | 2 | *Outlaw* | harold wilson resigns, patty hearst convicted, argentine coup, field marshal montgomery, body shop opens, save your kisses |
+| 1976-04 | Done | 9 | 2 | *Death Race* | apple founded, eurovision hague, callaghan pm, howard hughes, ramones album, starsky hutch |
+| 1976-05 | Done | 9 | 2 | *Breakout* | southampton cup, fernando, thorpe resigns, presidents men, ali dunn, lavender list |
+| 1976-06 | Done | 9 | 2 | *Sea Wolf* | pistols manchester, the omen, soweto, panenka, ali inoki, heatwave |
+| 1976-07 | Done | 13 | 2 | *Quiz Show* | entebbe, clash first, seveso, comaneci ten, viking 1, tangshan |
+| 1976-08 | Done | 9 | 2 | *F-1* | lauda crash, rock against racism, stonehouse jailed, peace women, viv richards oval, minister for drought |
+| 1976-09 | Done | 10 | 2 | *The Amazing Maze Game* | muppet show, reginald perrin, mao, dancing queen, enterprise, four candles |
+| 1976-10 | Done | 9 | 2 | *Heavyweight Champ* | swap shop, intercity 125, gang of four, new rose, sarah jane, hunt champion |
+| 1976-11 | Done | 7 | 2 | *Blockade* | carter elected, cradock troake, marty jones, rocky, last waltz, anarchy uk |
+| 1976-12 | Done | 10 | 2 | *Fonz* | bill grundy, marley shot, flying pig, benjamin britten, hotel california, imf loan |
 | 1977-01 | Done | 11 | 2 | *Night Driver* | charlies angels, emi drops the pistols, sinclair pocket tv, anthony eden, peter finch, rocky |
 | 1977-02 | Done | 8 | 2 | *Sprint 2* | rumours, harley race champion, morph, when i need you, julie covington, 2000 ad |
 | 1977-03 | Done | 8 | 2 | *Boot Hill* | tom pryce, chanson damour, centenary test, lib lab pact, knowing me knowing you, tenerife |
@@ -740,3 +753,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for February to June, November and December (only one for June and December), so those charts are shorter.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 8 wrestling stories: Harley Race, 1977 in professional wrestling, Seiji Sakaguchi, 1977 in professional wrestling, Hulk Hogan, Fishman (wrestler), 1977 in professional wrestling, Great Antonio.
+
+
+## v3.36: all of 1976 added (24/12/2026)
+- **1976:** 115 stories, 12 spotlights and 24 charts. The other 408 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1976, so there are none.
+- **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for every month but January (only one for August and December), so those charts are shorter.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 11 wrestling stories: Fishman (wrestler), Muhammad Ali vs. Antonio Inoki, Bruno Sammartino, Executioners (professional wrestling), Muhammad Ali vs. Antonio Inoki, Valiant Brothers, Jack Brisco, EMLL 43rd Anniversary Show, El Faraón, Marty Jones, Chief Jay Strongbow.
