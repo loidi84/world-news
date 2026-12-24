@@ -686,3 +686,8 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Why:** the 1980 texts were vague and chatty compared with the other years. All of its stories and spotlights now name people, dates and results, in the house style.
 - **Unchanged:** the choice of stories, their dates, sources and videos, all charts, and the other 372 months.
 - **Checks:** new details were looked up on the linked pages; those not found there were cut or reworded.
+
+## v3.32: 1981 rewritten (24/12/2026)
+- **Why:** the 1981 texts were vague and chatty compared with the other years. All of its stories and spotlights now name people, dates and results, in the house style.
+- **Unchanged:** the choice of stories, their dates, sources and videos, all charts, and the other 372 months.
+- **Checks:** new details were looked up on the linked pages; those not found there were cut or reworded.
