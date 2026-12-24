@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1977:** all 12 months complete, added 24/12/2026
   - **1978:** all 12 months complete, added 24/12/2026
   - **1979:** all 12 months complete, added 24/12/2026
   - **1980:** all 12 months complete, added 24/12/2026
@@ -35,8 +36,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 396 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 396 months.
+- **Total Archive Size:** 408 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 408 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -55,9 +56,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (396 total)
+## Completed Months (408 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1977-01 | Done | 11 | 2 | *Night Driver* | charlies angels, emi drops the pistols, sinclair pocket tv, anthony eden, peter finch, rocky |
+| 1977-02 | Done | 8 | 2 | *Sprint 2* | rumours, harley race champion, morph, when i need you, julie covington, 2000 ad |
+| 1977-03 | Done | 8 | 2 | *Boot Hill* | tom pryce, chanson damour, centenary test, lib lab pact, knowing me knowing you, tenerife |
+| 1977-04 | Done | 11 | 2 | *Triple Hunt* | red rum third, jesus of nazareth, the clash album, snooker at the crucible, annie hall, superstar graham champion |
+| 1977-05 | Done | 10 | 2 | *Canyon Bomber* | hms invincible launched, eurovision wembley, joan crawford, liverpool european cup, star wars opens, god save the queen |
+| 1977-06 | Done | 8 | 2 | *Super Bug* | scotland at wembley, silver jubilee, apple ii on sale, supremes farewell, alternative 3, grunwick pickets |
+| 1977-07 | Done | 9 | 2 | *Circus* | virginia wade wimbledon, spy who loved me, duel in the sun, revie quits england, new york blackout, i feel love |
+| 1977-08 | Done | 10 | 2 | *Empire* | dalglish to liverpool, boycott hundredth, battle of lewisham, wow signal, elvis presley, voyager 2 launched |
+| 1977-09 | Done | 8 | 2 | *Combat* | krypton factor, steve biko, marc bolan, maria callas, man utd expelled, skytrain |
+| 1977-10 | Done | 10 | 2 | *Air-Sea Battle* | we are the champions, bing crosby, mogadishu rescue, lynyrd skynyrd crash, last smallpox case, never mind the bollocks |
+| 1977-11 | Done | 10 | 2 | *Surround* | abigails party, dads army ends, firefighters strike, close encounters, sadat in israel, concorde to new york |
+| 1977-12 | Done | 10 | 2 | *Mattel Auto Race* | inoki great antonio, saturday night fever, mull of kintyre, morecambe and wise 28m, charlie chaplin, star wars in britain |
 | 1978-01 | Done | 12 | 2 | *Basketball* | blakes 7, all creatures great and small, piers in the storm, sex pistols split, mull of kintyre, cosmos 954 |
 | 1978-02 | Done | 11 | 2 | *Space Wars* | uptown top ranking, grange hill, first embassy darts, spinks beats ali, la mon, take a chance on me |
 | 1978-03 | Done | 12 | 2 | *Sargon* | chaplin stolen, pennies from heaven, hitchhikers guide, wuthering heights, aldo moro, close encounters |
@@ -718,3 +731,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for January, February, March, June, July, August and October, so those charts are shorter.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 9 wrestling stories: Harley Race, Bob Backlund, 1978 in professional wrestling, 1978 in professional wrestling, Lonnie Mayne, Sangre Chicana, 1978 in professional wrestling, 1978 in professional wrestling, 1978 in professional wrestling.
+
+
+## v3.35: all of 1977 added (24/12/2026)
+- **1977:** 113 stories, 12 spotlights and 24 charts. The other 396 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1977, so there are none.
+- **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for February to June, November and December (only one for June and December), so those charts are shorter.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 8 wrestling stories: Harley Race, 1977 in professional wrestling, Seiji Sakaguchi, 1977 in professional wrestling, Hulk Hogan, Fishman (wrestler), 1977 in professional wrestling, Great Antonio.
