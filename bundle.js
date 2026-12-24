@@ -1,5 +1,3344 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1985-01'] = {
+  "month": "1985-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-01-01-first-mobile-call",
+      "date": "1985-01-01",
+      "topic": "tech",
+      "text": "1 January saw a man make a telephone call out of doors, with nothing to plug it into, and it was **Ernie Wise**. He was at **St Katharine Docks**, by the Tower of London, and the people that he rang were in Newbury, in Berkshire. The firm was called **Vodafone**, which was short for voice and data and phone. It belonged to a company that made radios for the **Army**, and it had got the idea from those. There was a second firm allowed to do it, called **Cellnet**, and it began six days later. There are now more than 18 million people in Britain on that one **network**.",
+      "wiki": "Vodafone",
+      "youtube": "Ernie Wise first mobile phone call 1985 Vodafone",
+      "source": "https://en.wikipedia.org/wiki/Vodafone",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Vodafone UK",
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-01-03-405-line-closes",
+      "date": "1985-01-03",
+      "topic": "tech",
+      "text": "3 January saw the end of the old television, in England and Wales, and it had been going since **1936**. The picture was made of **405** lines, and it was in black and white. The new sort had 625, and there was colour as well, If you still had an old set you could only get two channels on it, BBC1 and ITV. The Scottish transmitters were turned off on the following day, and that was that. It had only ever stopped once, and that was for the **war**. When it began, at Alexandra Palace, in London, they tried out two kinds, turn and turn about, and after three months John Logie **Baird's** was the one that they gave up.",
+      "wiki": "405-line television system",
+      "youtube": "405 line television closedown 1985",
+      "source": "https://en.wikipedia.org/wiki/405-line_television_system",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-01-04-woman-of-substance",
+      "date": "1985-01-04",
+      "topic": "film",
+      "text": "4 January saw 13.8 million people watch **Channel 4**, and it has never had so many again. It was the last part of ***A Woman of Substance***. They had put it on over three nights, one after another. It was from a very fat book by Barbara Taylor **Bradford**. It is about a girl named Emma, who begins as a servant in a big house in Yorkshire, and then has a small shop, and then two more, and ends up very rich **indeed**. Jenny **Seagrove** was Emma, and Deborah Kerr was Emma when she was old.",
+      "wiki": "A Woman of Substance (1985 TV series)",
+      "youtube": "A Woman of Substance 1985 Jenny Seagrove Channel 4",
+      "source": "https://en.wikipedia.org/wiki/A_Woman_of_Substance_(1985_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-01-10-sinclair-c5",
+      "date": "1985-01-10",
+      "topic": "tech",
+      "text": "10 January saw **Clive Sinclair** show people the **C5**. It was at Alexandra Palace, on top of a hill, in the middle of the winter. It was a white tricycle, with a battery, and you lay back in it and steered with a handle under your knees. It cost 399 pounds, and it would do 15 miles an hour. You did not need a **licence**. The man from the *Guardian* had a flat battery after seven minutes. Somebody else found that it would not go up a hill unless you **pedalled**. Everybody said that the motor came out of a washing machine, and it did not. They made 14,000, and sold 5,000, and stopped in **August**. People who collect things will now pay thousands for one.",
+      "wiki": "Sinclair C5",
+      "youtube": "Sinclair C5 launch 1985 news",
+      "source": "https://en.wikipedia.org/wiki/Sinclair_C5",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Clive Sinclair",
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-01-11-victoria-wood-seen-on-tv",
+      "date": "1985-01-11",
+      "topic": "film",
+      "text": "11 January saw ***Victoria Wood: As Seen on TV***, on BBC2. She wrote every word of it herself, and Julie **Walters** and Patricia Routledge were in it. Susie Blake was the lady who comes on between the programmes, and she was rather a **snob**. Then there was ***Acorn Antiques***, which was a serial, and was as bad as they could make it, and it is the bit that people remember **best**. She had only just come over from ITV. Every one of them got a prize from the British Academy, and she said that it was all very nice, and that it only made her **worry** about the next lot.",
+      "wiki": "Victoria Wood as Seen on TV",
+      "youtube": "Victoria Wood As Seen On TV Acorn Antiques 1985",
+      "source": "https://en.wikipedia.org/wiki/Victoria_Wood_as_Seen_on_TV",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Victoria Wood",
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-01-12-paul-luty",
+      "date": "1985-01-12",
+      "topic": "wrestling",
+      "text": "12 January saw **Paul Luty** die, at the age of 52. He had been a **wrestler**, and then he was an actor, and if you watched television in the seventies you knew the face. He was the window cleaner in *Coronation **Street***, in 1973. He was in *Love Thy Neighbour*, and *All Creatures Great and Small*, and *Emmerdale Farm*, and *Last of the Summer Wine*, where he was called Big **Malcolm**. He was in *Porridge* as well. He was a policeman more than once, and a clerk, and a milkman, and a night watchman. It must have been a good deal easier on the **back**.",
+      "wiki": "Paul Luty",
+      "youtube": "British wrestling 1960s ITV World of Sport",
+      "source": "https://en.wikipedia.org/wiki/Paul_Luty",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-01-17-thames-buys-dallas",
+      "date": "1985-01-17",
+      "topic": "film",
+      "text": "17 January saw Thames **Television** buy ***Dallas***, and the BBC had always had it. It was about some very rich people in Texas, who were called the **Ewings**, and sold oil, and were horrible to one another at breakfast. The BBC had been paying 29,000 pounds for each one, and Thames offered 55,000. It was understood that the BBC and **ITV** did not do that sort of thing to each other, and now somebody had. The BBC stopped showing it, half-way through. There was a question in **Parliament**. The rest of ITV was as cross as the BBC was, and in the end Thames had to give it back, for less than it had **paid**.",
+      "wiki": "Dallas (TV series)",
+      "youtube": "Dallas TV series 1985 BBC Thames Television row",
+      "source": "https://en.wikipedia.org/wiki/Dallas_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-01-17-red-phone-boxes",
+      "date": "1985-01-17",
+      "topic": "business",
+      "text": "17 January saw British **Telecom** say that it was going to get rid of the red **telephone boxes**. There was a man whose job it was to announce it, and he said that they no longer met the needs of the customers. It had been sold off only the year **before**. Sir Giles Gilbert **Scott** had designed them, and he was the man who did Liverpool Cathedral, and Battersea Power Station. The new one was called the KX100. Thousands of the old ones were sold, and some people used them as a **shower**. In the end some were left where they were, mostly in the country, where hardly anybody rang up.",
+      "wiki": "Red telephone box",
+      "youtube": "red telephone box British Telecom 1985 replaced",
+      "source": "https://en.wikipedia.org/wiki/Red_telephone_box",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-01-18-wilfrid-brambell",
+      "date": "1985-01-18",
+      "topic": "deaths",
+      "text": "18 January saw **Wilfrid Brambell** die, at the age of 72. He was the old man in ***Steptoe and Son***, with the horse and the rubbish, who ate pickled onions in his **bath**, and fished about for the ones that he had dropped. He was not old at all. When it began he was 49, and Harry H. **Corbett**, who was his son, was only thirteen years younger. In real life he was Irish, and dressed very well, and spoke **beautifully**. He was Paul **McCartney's** grandfather in *A Hard Day's Night*, and people kept on saying how clean he was, and that was the joke. It went on until 1974. He even made a record about **decimal** money.",
+      "wiki": "Wilfrid Brambell",
+      "youtube": "Wilfrid Brambell Steptoe and Son",
+      "source": "https://en.wikipedia.org/wiki/Wilfrid_Brambell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1985-01-19-i-want-to-know-what-love-is",
+      "date": "1985-01-19",
+      "topic": "music",
+      "text": "19 January saw **Foreigner** at No. 1, with *I Want to Know What **Love** Is*. They had got rid of Band Aid, and somebody had to. Some of them were British, and some of them were American, and it was the first time that they had been **top** in either country. It is very slow to start with. Then a **gospel** choir comes in, and it was a real one, from New Jersey, and they are in the film that went with it too. One of the Thompson **Twins** is on it, playing the keyboards. In America it got rid of Madonna. It was there for three weeks here.",
+      "wiki": "I Want to Know What Love Is",
+      "youtube": "Foreigner I Want to Know What Love Is 1985",
+      "source": "https://en.wikipedia.org/wiki/I_Want_to_Know_What_Love_Is",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1985-01-29-thatcher-oxford-degree",
+      "date": "1985-01-29",
+      "topic": "politics",
+      "text": "29 January saw the University of **Oxford** decide not to give Mrs **Thatcher** a degree. She had one from there already, in **chemistry**. This was the other sort, that they give you for being important, and every Prime Minister since the war who had been to Oxford had been offered one. The dons were cross about the **money** that had been taken away from the universities. A lot of the students had signed a petition. So they had a vote, and it was 738 against her, and 319 for. The Queen gave her the Order of **Merit** later on, a fortnight after she had stopped being Prime Minister, and there are only ever 24 people who have that.",
+      "wiki": "Margaret Thatcher",
+      "youtube": "Margaret Thatcher Oxford honorary degree refused 1985",
+      "source": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-01-29-chic-murray",
+      "date": "1985-01-29",
+      "topic": "deaths",
+      "text": "29 January saw **Chic Murray** die, in Edinburgh, at the age of 65. He was six feet three, and his wife **Maidie** was four feet eleven, and they were on together for years, as the Tall Droll with the Small **Doll**. She had been the star to begin with. He had been in a **shipyard**, as an apprentice. Then he went on by himself, in a cap, with a face like thunder, and what he said did not make very much sense, and was not **meant** to. He was in the *Casino Royale* that is not a proper James Bond, and he was the headmaster in *Gregory's **Girl***. They were divorced in the end, and stayed friends, and he died in the room next to **hers**. Billy **Connolly** spoke at his funeral.",
+      "wiki": "Chic Murray",
+      "youtube": "Chic Murray Scottish comedian",
+      "source": "https://en.wikipedia.org/wiki/Chic_Murray",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19850113/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Want to Know What Love Is",
+          "by": "Foreigner"
+        },
+        {
+          "pos": 2,
+          "title": "Do They Know It's Christmas?",
+          "by": "Band Aid"
+        },
+        {
+          "pos": 3,
+          "title": "Last Christmas/Everything She Wants",
+          "by": "Wham!"
+        },
+        {
+          "pos": 4,
+          "title": "Like a Virgin",
+          "by": "Madonna"
+        },
+        {
+          "pos": 5,
+          "title": "Shout",
+          "by": "Tears for Fears"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 1 January, NOP via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1985-02_multiformat/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ghostbusters",
+          "by": "Activision"
+        },
+        {
+          "pos": 2,
+          "title": "Daley Thompson's Decathlon",
+          "by": "Ocean"
+        },
+        {
+          "pos": 3,
+          "title": "3D Starstrike",
+          "by": "Realtime Games"
+        },
+        {
+          "pos": 4,
+          "title": "Elite",
+          "by": "Acornsoft"
+        },
+        {
+          "pos": 5,
+          "title": "Raid over Moscow",
+          "by": "US Gold / Access"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (11–13 January 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 11–13 January 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19850111&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ghostbusters",
+          "by": "£525,050, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "The Terminator",
+          "by": "£238,020, new"
+        },
+        {
+          "pos": 3,
+          "title": "Gremlins",
+          "by": "£177,159, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Water",
+          "by": "£102,720, new"
+        },
+        {
+          "pos": 5,
+          "title": "Dune",
+          "by": "£32,173, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Skool Daze",
+    "developer": "Microsphere",
+    "publisher": "Microsphere",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64"
+    ],
+    "genre": "Adventure",
+    "headline": "Getting Your Report Out of the Safe",
+    "gameplay": "You are **Eric**, and it is an ordinary day at school, and your **report** is in the safe in the staff room. You would like to have it before anybody else does. To get at it there are a number of things that you have to do, all round the **school**, without being noticed. If you are somewhere that you ought not to be you get **lines**. When you have got 10,000 of them you are expelled. There is a bully, and there is a swot named Einstein, and he tells.",
+    "reception": "***Zzap!64*** did not think much of how it looked or sounded on the Commodore 64, and enjoyed it all the **same**.",
+    "impact": "A man wrote it whose wife was a **teacher**. It came out at the end of 1984. You could change all the **names** to the ones at your own school.",
+    "wiki": "Skool Daze",
+    "youtube": "Skool Daze ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Skool_Daze"
+  }
+};
+window.ALL_DATA['1985-02'] = {
+  "month": "1985-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-02-05-gibraltar-gate-opens",
+      "date": "1985-02-05",
+      "topic": "politics",
+      "text": "5 February saw the gate between Spain and **Gibraltar** opened, and you could take a car through it, and nobody had done that since 1969. General **Franco** had shut it. The people in Gibraltar had been given a new set of rules by the British, and he did not care for them. So for thirteen years nobody could go **across**. They had let people walk through since 1982. Now Spain wanted to join the **Common Market**, and it was not going to look very well to have a locked gate on the way to another member. It is only three quarters of a mile long, and there has been trouble about it, off and on, since **1713**.",
+      "wiki": "Gibraltar–Spain border",
+      "youtube": "Gibraltar border reopening 1985",
+      "source": "https://en.wikipedia.org/wiki/Gibraltar–Spain_border",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1985-02-06-james-hadley-chase",
+      "date": "1985-02-06",
+      "topic": "deaths",
+      "text": "6 February saw **James Hadley Chase** die, at the age of 78. His real name was René Raymond. He worked for a firm that sold **books**, and he noticed what people asked for, and it was American **gangsters**. He got most of what he knew about America out of **books**. He had some maps, and a dictionary of slang, and he wrote ***No Orchids for Miss Blandish***, and he said that it had taken him six weekends. That was in 1939. George **Orwell** wrote a long piece about it. There were 90 books altogether, and about 50 of them have been made into films. They liked him best in France. The one place where they never really took to him was **America**.",
+      "wiki": "James Hadley Chase",
+      "youtube": "James Hadley Chase No Orchids for Miss Blandish",
+      "source": "https://en.wikipedia.org/wiki/James_Hadley_Chase",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1985-02-08-william-lyons",
+      "date": "1985-02-08",
+      "topic": "deaths",
+      "text": "8 February saw Sir **William Lyons** die, at the age of 83. He was called Mr **Jaguar**. It began in Blackpool, in 1922, when he bought a **sidecar** for his motorcycle, and liked it so much that he and the man who had made it went into business. They had three men and a boy. They were the Swallow Sidecar Company, and then they put bodies on other people's cars, and then they made their own. After the war he had a new **engine**, and he wanted people to look at it, and so he put it into a sports car just for the show. That was the ***XK120***, and they all wanted one. He was the one who decided what nearly every new Jaguar would **look** like. The E-type was the best-known one that he did not do.",
+      "wiki": "William Lyons",
+      "youtube": "William Lyons Jaguar founder",
+      "source": "https://en.wikipedia.org/wiki/William_Lyons",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1985-02-09-i-know-him-so-well",
+      "date": "1985-02-09",
+      "topic": "music",
+      "text": "9 February saw **Elaine Paige** and **Barbara Dickson** at No. 1, with *I Know Him So **Well***. It was from ***Chess***, which was going to be a musical, and they had brought out the songs first. Tim Rice had written the words, and the tune was by the two men out of **Abba**. One of them is the wife of a Russian chess player, and the other is the person that he has gone off with, and they are both singing about what is wrong with him. It was there for four weeks. It has been in the record books ever since, as the best-selling one by two **women**. They had sung it at different times, and did not meet until they made the **film** for it.",
+      "wiki": "I Know Him So Well",
+      "youtube": "Elaine Paige Barbara Dickson I Know Him So Well 1985",
+      "source": "https://en.wikipedia.org/wiki/I_Know_Him_So_Well",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1985-02-11-clive-ponting-acquitted",
+      "date": "1985-02-11",
+      "topic": "politics",
+      "text": "11 February saw a jury let **Clive Ponting** go, and nobody was more surprised than he was. He was a civil servant, at the Ministry of **Defence**, and he had sent two papers to a Labour MP named Tam **Dalyell**. They were about the ***General Belgrano***, the Argentine ship that had been sunk in the Falklands War, and they showed that the Government had not been telling the truth about it. He never said that he had not done it. He said that people ought to **know**. The judge more or less told the jury that they had to find him **guilty**, and they went away and did not. He resigned five days later. He wrote a book about it, and then a good many more, and taught at the university in **Swansea**.",
+      "wiki": "Clive Ponting",
+      "youtube": "Clive Ponting trial 1985 Belgrano news",
+      "source": "https://en.wikipedia.org/wiki/Clive_Ponting",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-02-18-wogan-three-nights",
+      "date": "1985-02-18",
+      "topic": "film",
+      "text": "18 February saw Terry **Wogan** on BBC1 at seven o'clock, live, and he was to be there every Monday, Wednesday and Friday from then on. He had been on once a week before. It was all part of a great tidying up by the new man in charge, Michael **Grade**, and that same night they stopped using the **globe** that went round between the programmes, and got one that was done on a computer. The weather map had had magnets stuck to it, and that went as well. It lasted until **1992**. Then they put on a serial instead, called ***Eldorado***.",
+      "wiki": "Wogan",
+      "youtube": "Terry Wogan show 1985 BBC1",
+      "source": "https://en.wikipedia.org/wiki/Wogan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in British television",
+        "Terry Wogan"
+      ]
+    },
+    {
+      "id": "1985-02-18-war-to-settle-the-score",
+      "date": "1985-02-18",
+      "topic": "wrestling",
+      "text": "18 February saw **Hulk Hogan** and Roddy **Piper** fight at Madison Square Garden, and it was on **MTV**. That was a pop channel. It had come about because Cyndi **Lauper**, who sang *Girls Just Want to Have Fun*, had put a wrestling manager in the film for it, as her father. So now she was in it too. Piper said that he was fed up with pop **singers**. Hogan won, because Piper was disqualified, and then everybody got into the ring. Piper kicked Miss Lauper in the **head**. Mr. **T**, from *The A-Team*, was sitting at the front, and he climbed in to help. It was all so that there would have to be another one in March, and that was called ***WrestleMania***.",
+      "wiki": "The War to Settle the Score",
+      "youtube": "War to Settle the Score 1985 Hulk Hogan Roddy Piper Cyndi Lauper",
+      "source": "https://en.wikipedia.org/wiki/The_War_to_Settle_the_Score",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1985-02-19-eastenders-begins",
+      "date": "1985-02-19",
+      "topic": "film",
+      "text": "19 February saw ***EastEnders*** begin, on BBC1, at seven o'clock. It opened with an old man called Reg **Cox**, who was not going to last very long, and nobody could say that they had not been warned. Julia **Smith** and Tony Holland had been asked to do it, and it was to be about one square, in Walford, which is not a real place. They built it at **Elstree**. They thought up 23 people, on a holiday in **Lanzarote**, in a fortnight, and then they decided that none of them was nasty enough to have done for Reg, and so they had to invent **Nick Cotton**. Within eight months more people were watching it than anything **else**.",
+      "wiki": "EastEnders",
+      "youtube": "EastEnders first episode 1985 Reg Cox",
+      "source": "https://en.wikipedia.org/wiki/EastEnders",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in British television",
+        "1985 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19850217/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Know Him So Well",
+          "by": "Elaine Paige and Barbara Dickson"
+        },
+        {
+          "pos": 2,
+          "title": "Love and Pride",
+          "by": "King"
+        },
+        {
+          "pos": 3,
+          "title": "Solid",
+          "by": "Ashford and Simpson"
+        },
+        {
+          "pos": 4,
+          "title": "Dancing in the Dark",
+          "by": "Bruce Springsteen"
+        },
+        {
+          "pos": 5,
+          "title": "You Spin Me Round (Like a Record)",
+          "by": "Dead or Alive"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (four weeks to about 12 February, BBC Micro and Electron only, via Acorn User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/acorn%20user_1985-05_bbcelectron/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Castle Quest",
+          "by": "Micro Power"
+        },
+        {
+          "pos": 2,
+          "title": "Elite",
+          "by": "Acornsoft"
+        },
+        {
+          "pos": 3,
+          "title": "Blockbusters",
+          "by": "Macsen"
+        },
+        {
+          "pos": 4,
+          "title": "3D Grand Prix",
+          "by": "Software Invasion"
+        },
+        {
+          "pos": 5,
+          "title": "Sabre Wulf",
+          "by": "Ultimate Play the Game"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 February 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 February 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19850201&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Beverly Hills Cop",
+          "by": "£1,117,258, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Ghostbusters",
+          "by": "£115,632, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "The Terminator",
+          "by": "£54,753, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Water",
+          "by": "£20,412, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Gremlins",
+          "by": "£9,645, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Alien 8",
+    "developer": "Ultimate Play the Game",
+    "publisher": "Ultimate Play the Game",
+    "platforms": [
+      "ZX Spectrum",
+      "BBC Micro",
+      "Amstrad CPC",
+      "MSX"
+    ],
+    "genre": "Action-adventure",
+    "headline": "A Robot with a Lot of People Asleep",
+    "gameplay": "There is a space ship, full of people who have been **frozen**, and it is nearly where it is going, and something has gone wrong. You are a small **robot**. You have to find the right pieces, and put them in the right holes, before it gets there. You see all of the rooms from one corner, and slightly from above, so that they look **solid**. You go from one room to the next, by yourself, and everybody else is **asleep**, and there is not a lot of time.",
+    "reception": "It went straight in at No. 1 here in the week ending 19 **February**. *Ghostbusters* had been there for 13 weeks.",
+    "impact": "It was made very like ***Knight Lore***, from the same firm, and people were not sure if that was a good thing or a cheek.",
+    "wiki": "Alien 8",
+    "youtube": "Alien 8 ZX Spectrum gameplay Ultimate",
+    "source": "https://en.wikipedia.org/wiki/Alien_8"
+  }
+};
+window.ALL_DATA['1985-03'] = {
+  "month": "1985-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-03-03-miners-strike-ends",
+      "date": "1985-03-03",
+      "topic": "politics",
+      "text": "3 March saw the end of the **miners'** strike. It had lasted for a year. The Coal Board wanted to close pits that did not pay, and Arthur **Scargill**, who was at the head of the union, had said that they must not close any. There had not been a vote on it, and that was held against him, and in Nottinghamshire a lot of them had gone on **working**. More than 11,000 people had been arrested. They had had no pay for all that time, and they went back without any sort of agreement. Mrs **Thatcher** had won, and there was no doubt about it. Most of the pits were shut in the years after that. In the mining towns people felt badly about the **police** for a great many years.",
+      "wiki": "1984–1985 United Kingdom miners' strike",
+      "youtube": "miners strike ends 1985 return to work news",
+      "source": "https://en.wikipedia.org/wiki/1984–1985_United_Kingdom_miners'_strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-03-11-gorbachev-chosen",
+      "date": "1985-03-11",
+      "topic": "politics",
+      "text": "11 March saw **Mikhail Gorbachev** put in charge of the Soviet Union. He was 54. The last one, Konstantin **Chernenko**, had been ill nearly all the time that he had the job, and so had the one before him, and there had been three funerals in less than three years. This one could walk about, and **talked** to people. He had been to London in December, and Mrs Thatcher had said that she could do business with him. He wanted to put things right, and rather more **openly**. He did not mean to bring the whole thing to an end, but that was what happened. There has not been a **Soviet Union** since Christmas 1991.",
+      "wiki": "Mikhail Gorbachev",
+      "youtube": "Mikhail Gorbachev becomes leader 1985 news",
+      "source": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1985-03-11-al-fayed-harrods",
+      "date": "1985-03-11",
+      "topic": "business",
+      "text": "11 March saw the **Al-Fayed** brothers get hold of **Harrods**. They came from Egypt. They already had about a third of the firm that it belonged to, which was the House of **Fraser**, and had shops all over the country, and now they paid 615 million pounds for the rest of it. There was a man named Tiny **Rowland**, who had wanted it himself for years. It was he who had sold them the first part, and he had not at all expected them to do that. He never forgave them, and spent a lot of money on telling people so. The Government looked into it, and was rather **rude** about them. Mohamed Al-Fayed kept the shop until 2010, and asked twice to be made **British**, and was turned down both times.",
+      "wiki": "Mohamed Al-Fayed",
+      "youtube": "Mohamed Al Fayed buys Harrods 1985 news",
+      "source": "https://en.wikipedia.org/wiki/Mohamed_Al-Fayed",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-03-13-luton-millwall-riot",
+      "date": "1985-03-13",
+      "topic": "sport",
+      "text": "13 March saw a riot at a football match, and it was at **Luton**, in the Cup, on a Wednesday evening. They were playing **Millwall**. There were a great many more people there from London than anybody had bargained for, and there were windows broken in the town before it had even begun. They came over the fences. They pulled the **seats** out of the stand, and threw them, and it was all on television. After that Luton would not have any visitors in at all, for four **seasons**. You had to have a card to say who you were. Mrs **Thatcher** thought that was a very good idea, and wanted everybody to have them. It was only the first of the three dreadful things that happened in football that **spring**.",
+      "wiki": "1985 Luton riot",
+      "youtube": "Luton Millwall riot 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/1985_Luton_riot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-03-15-first-dot-com",
+      "date": "1985-03-15",
+      "topic": "tech",
+      "text": "15 March saw the first **dot com**. It was symbolics.com. **Symbolics** was a firm near Boston that made computers, for people who were trying to teach computers to **think**. The endings had only been thought of that January, and there were seven, and *com* was meant for firms that were in **business**. It did not have the best of it for long. The name has been kept up ever since, so it is the **oldest** that there is, and in 2009 it was sold to a firm that puts its money into names. There are a good many million of the others now.",
+      "wiki": "Symbolics",
+      "youtube": "first dot com domain symbolics.com 1985",
+      "source": "https://en.wikipedia.org/wiki/Symbolics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        ".com",
+        "1985 in science"
+      ]
+    },
+    {
+      "id": "1985-03-16-jean-purdy",
+      "date": "1985-03-16",
+      "topic": "deaths",
+      "text": "16 March saw **Jean Purdy** die, in Cambridge, and she was only 39. Hardly anybody knew who she was. She was a nurse, and she had gone to work for Robert **Edwards**, who was trying to find out if a baby could be started off outside its mother. She and Edwards and Patrick **Steptoe** did it between them, at Oldham, and she was the first person who ever saw one begin to divide in the dish, and that was Louise **Brown**. When they came to put a **plaque** up they left her name off it. Edwards said that it was not right, and nobody took any notice. He got the Nobel Prize in 2010. There is a new plaque now, and it has got all three of them on.",
+      "wiki": "Jean Purdy",
+      "youtube": "Jean Purdy IVF embryologist story",
+      "source": "https://en.wikipedia.org/wiki/Jean_Purdy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-03-16-you-spin-me-round",
+      "date": "1985-03-16",
+      "topic": "music",
+      "text": "16 March saw **Dead or Alive** at No. 1, for the second week, with *You Spin Me **Round***. It had come out in November, and had taken 17 weeks to get there, and hardly any record had ever been so slow. The singer was **Pete Burns**. He said that he had to borrow 2,500 pounds to get it made, and that when the record company heard it they told him that it was **awful**. The three men who made it with him were called **Stock, Aitken and Waterman**. It was the first time that they had been top, and you could not get away from them for the rest of the **eighties**.",
+      "wiki": "You Spin Me Round (Like a Record)",
+      "youtube": "Dead or Alive You Spin Me Round 1985",
+      "source": "https://en.wikipedia.org/wiki/You_Spin_Me_Round_(Like_a_Record)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1985-03-21-michael-redgrave",
+      "date": "1985-03-21",
+      "topic": "deaths",
+      "text": "21 March saw Sir **Michael Redgrave** die, the day after he was 77. He had been a **schoolmaster**, and then he went on the stage, and there were four of them who were better than everybody else, and the other three were Olivier, Gielgud and Richardson. His first film was *The Lady **Vanishes***, for Alfred Hitchcock. He was the man who thinks up the bouncing bomb in *The Dam Busters*. He had had Parkinson's **disease** for years before anybody knew what it was, and people thought that he could not remember his lines, or had been drinking. Both his daughters, **Vanessa** and Lynn, were actresses, and so were some of their children. The last play that he was in was in 1979, and they gave him a part where he sat still and did not have to **speak**.",
+      "wiki": "Michael Redgrave",
+      "youtube": "Michael Redgrave actor The Lady Vanishes",
+      "source": "https://en.wikipedia.org/wiki/Michael_Redgrave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-03-23-dr-beeching",
+      "date": "1985-03-23",
+      "topic": "deaths",
+      "text": "23 March saw **Dr Beeching** die, at the age of 71. He was a scientist, and he had worked for ICI, and in 1961 they had asked him to do something about the **railways**, as they were losing money every day. He counted everything. He found out that a third of the stations hardly took any money at all, and he said that they ought to be shut, and 5,000 miles of line as well. People were furious about it, and most of it was done. He said that he supposed he would always be looked upon as the **axe** man, but that it was surgery, and not mad chopping. He was quite right about the first **part**.",
+      "wiki": "Richard Beeching",
+      "youtube": "Dr Beeching railway cuts documentary",
+      "source": "https://en.wikipedia.org/wiki/Richard_Beeching",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-03-30-last-suspect-grand-national",
+      "date": "1985-03-30",
+      "topic": "sport",
+      "text": "30 March saw **Last Suspect** win the Grand National, at **50 to 1**, and the people who owned him had not wanted him to run. He was eleven. He was a stubborn horse, and in the race before that he had simply stopped, as he did not feel like it. The Duchess of **Westminster** owned him, and the trainer was Captain Tim Forster, and neither of them thought that there was any point. It was the jockey, Hywel **Davies**, who asked if he could, and went on asking. He came up at the very end and won by a length and a half, from **Mr Snugfit**, with Corbiere third. They retired him after that. Then he did not look at all **tired**, and so they brought him back.",
+      "wiki": "Last Suspect",
+      "youtube": "Last Suspect 1985 Grand National",
+      "source": "https://en.wikipedia.org/wiki/Last_Suspect",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 Grand National"
+      ]
+    },
+    {
+      "id": "1985-03-31-first-wrestlemania",
+      "date": "1985-03-31",
+      "topic": "wrestling",
+      "text": "31 March saw the first ***WrestleMania***, at Madison Square Garden, in New York, and there were 19,121 people there. More than a million others had paid to go into a cinema, or somewhere of the sort, and watch it on a **screen**. **Hulk Hogan** and Mr. T were on one side, and Roddy **Piper** and Paul Orndorff were on the other. Muhammad **Ali** was the referee, on the outside. **Liberace** looked after the clock, and brought some dancers. Cyndi Lauper was there again. It was won by accident. Bob Orton meant to hit Hogan, and hit Orndorff, who was on his own side, and that was that. If it had gone wrong there would very likely not have been another. There has been one every year **since**.",
+      "wiki": "WrestleMania I",
+      "youtube": "WrestleMania 1 1985 Hulk Hogan Mr T Piper Orndorff",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_I",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in professional wrestling",
+        "The War to Settle the Score"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19850317/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Easy Lover",
+          "by": "Philip Bailey with Phil Collins"
+        },
+        {
+          "pos": 2,
+          "title": "That Ole Devil Called Love",
+          "by": "Alison Moyet"
+        },
+        {
+          "pos": 3,
+          "title": "Material Girl",
+          "by": "Madonna"
+        },
+        {
+          "pos": 4,
+          "title": "Every Time You Go Away",
+          "by": "Paul Young"
+        },
+        {
+          "pos": 5,
+          "title": "Kiss Me",
+          "by": "Stephen 'Tin Tin' Duffy"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (week to 5 March, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1985-04_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ghostbusters",
+          "by": "Activision"
+        },
+        {
+          "pos": 2,
+          "title": "Alien 8",
+          "by": "Ultimate Play the Game"
+        },
+        {
+          "pos": 3,
+          "title": "Raid over Moscow",
+          "by": "US Gold / Access"
+        },
+        {
+          "pos": 4,
+          "title": "Football Manager",
+          "by": "Addictive Games"
+        },
+        {
+          "pos": 5,
+          "title": "Booty",
+          "by": "Firebird"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (22–24 March 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 22–24 March 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19850322&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Dance with a Stranger",
+          "by": "£270,429, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "City Heat",
+          "by": "£249,461, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "All of Me",
+          "by": "£239,621, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "A Soldier's Story",
+          "by": "£166,388, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "2010: The Year We Make Contact",
+          "by": "£162,105, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Everyone’s a Wally",
+    "developer": "Mikro-Gen",
+    "publisher": "Mikro-Gen",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64",
+      "Amstrad CPC"
+    ],
+    "genre": "Adventure",
+    "headline": "The Whole Family Does Some Odd Jobs",
+    "gameplay": "**Wally Week** is a builder, with a large stomach, and he had been in a game already. In this one there is his wife, **Wilma**, as well, and Tom, who is a punk, and mends things, and **Dick**, who is a plumber, and Harry, who is a hippie and does the wiring. You can be any of them. When you change from one to another, the rest go on walking about by themselves. There are a lot of jobs to do about the town, and it matters which of them you send. If you send the wrong one it does not get done.",
+    "reception": "It was the first game of that sort where there was more than one person to **be**.",
+    "impact": "There was a song about it on the other side of the tape, and Mike **Berry** sang it.",
+    "wiki": "Everyone's a Wally",
+    "youtube": "Everyone's a Wally ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Everyone's_a_Wally"
+  }
+};
+window.ALL_DATA['1985-04'] = {
+  "month": "1985-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-04-01-are-you-being-served-ends",
+      "date": "1985-04-01",
+      "topic": "film",
+      "text": "1 April saw the last of ***Are You Being Served?***, and it had been on since 1972. It was about the ladies' and the gentlemen's **clothes**, on one floor of a big old-fashioned shop named Grace Brothers. They had about four jokes, and one of those was **Mrs Slocombe's** cat. She had a different colour of hair every week. John **Inman** was Mr Humphries, and he was always free. David **Croft** and Jeremy Lloyd wrote it, and Mr Lloyd had really worked in a shop like that, for a short time. There were 69 of them. The **Americans** took to it later on, and have never got over it.",
+      "wiki": "Are You Being Served?",
+      "youtube": "Are You Being Served final episode 1985",
+      "source": "https://en.wikipedia.org/wiki/Are_You_Being_Served?",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-04-04-max-headroom",
+      "date": "1985-04-04",
+      "topic": "film",
+      "text": "4 April saw **Max Headroom** on Channel 4, and he was said to be the first person on television who had been made by a **computer**. He was only a head and shoulders. He talked very fast, and got stuck, and his voice went up and down. In the story he is a reporter who crashes his motorbike in a **car park**, and the last thing that he sees is a sign on the barrier. It says how high it is. A lot of people believed it about the computer. It was really an actor, named Matt **Frewer**, with rubber stuck all over his face, and it took them four and a half hours to put it on. Two days later he had a programme of his own, with **pop** videos in it.",
+      "wiki": "Max Headroom",
+      "youtube": "Max Headroom 20 Minutes into the Future 1985",
+      "source": "https://en.wikipedia.org/wiki/Max_Headroom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-04-05-arthur-negus",
+      "date": "1985-04-05",
+      "topic": "deaths",
+      "text": "5 April saw **Arthur Negus** die, at Cheltenham, a week after he was 82. He knew about old **furniture**, and he had never been on television until he was 62. Then there was a programme called *Going for a **Song***, where they were shown things, and had to guess what they were, and what they would cost. He talked slowly, and like somebody from **Berkshire**, which he was, and people used to do impressions of him. It ran for twelve years, and then he was on the *Antiques **Roadshow***. His father had been a cabinet maker, and there had been antiques in the family for a long time. In 2013 his daughter went on the *Roadshow* herself, and took the family **Bible**.",
+      "wiki": "Arthur Negus",
+      "youtube": "Arthur Negus Antiques Roadshow Going for a Song",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Negus",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-04-07-wham-in-china",
+      "date": "1985-04-07",
+      "topic": "music",
+      "text": "7 April saw **Wham!** in Peking, and no pop group from the West had ever played there before. There were 12,000 people in the Workers' **Gymnasium**. The two of them were in China for ten days, and played in Canton as well, and did not get paid for it. It was in all of the papers, everywhere, and that was the idea. One of their managers, Simon **Napier-Bell**, had thought of it, and he wanted people to hear about them. It worked. George **Michael** and Andrew Ridgeley were the most talked-about people in the world for a week or so, and a year afterwards they had packed it **in**.",
+      "wiki": "Wham!",
+      "youtube": "Wham! in China 1985 Foreign Skies Beijing concert",
+      "source": "https://en.wikipedia.org/wiki/Wham!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-04-11-john-gilroy",
+      "date": "1985-04-11",
+      "topic": "deaths",
+      "text": "11 April saw **John Gilroy** die, at the age of 86. You did not know his name, and you had certainly seen what he did. He drew the posters for **Guinness**. There is a man in a uniform, who is a zoo keeper, and some animal has always just gone off with his **beer**. He did it for more than thirty years. He worked on it with Dorothy L. **Sayers**, who wrote the detective stories. He also did very proper portraits, of politicians, and actors, and the **Royal Family**. In 1936 he put a cat on the front of the *Radio Times*, and it was **laughing**.",
+      "wiki": "John Gilroy (artist)",
+      "youtube": "John Gilroy Guinness posters toucan",
+      "source": "https://en.wikipedia.org/wiki/John_Gilroy_(artist)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-04-14-noele-gordon",
+      "date": "1985-04-14",
+      "topic": "deaths",
+      "text": "14 April saw **Noele Gordon** die, at the age of 65. She was Meg, who had the motel in ***Crossroads***, and she was in it from the beginning, in 1964. The walls shook, and people forgot their lines, and she never did. The ***TV Times*** gave her a prize for it eight times. Then in 1981 they **sacked** her, and there was a terrible fuss. When she was a girl she had sat for John Logie **Baird**, in 1938, when he was trying to do it in colour, and so she was the first woman who was ever seen in it. She was also the first who ever interviewed a **Prime Minister** on television. They let Meg come back in 1983, but not for **long**.",
+      "wiki": "Noele Gordon",
+      "youtube": "Noele Gordon Crossroads Meg Richardson",
+      "source": "https://en.wikipedia.org/wiki/Noele_Gordon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-04-15-hagler-hearns",
+      "date": "1985-04-15",
+      "topic": "sport",
+      "text": "15 April saw Marvin **Hagler** and Thomas **Hearns** fight each other, in Las Vegas, and it was over in **eight minutes**. A lot of people think that they were the best eight that there have ever been. Hagler was the champion of the middleweights. He usually took his time. That night he ran across the ring as soon as the bell went, and neither of them took a step back for three minutes, and Hearns **broke his hand** on him. Hagler had a cut on his forehead, and there was blood everywhere. In the third round they had a look at it, and there was a chance that he was going to be stopped, and so he went out and finished it. Hearns got up when the count was **nine**, and could not go on.",
+      "wiki": "Marvin Hagler vs. Thomas Hearns",
+      "youtube": "Hagler vs Hearns 1985 the war highlights",
+      "source": "https://en.wikipedia.org/wiki/Marvin_Hagler_vs._Thomas_Hearns",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1985-04-20-we-are-the-world",
+      "date": "1985-04-20",
+      "topic": "music",
+      "text": "20 April saw *We Are the **World*** at No. 1. It was the American answer to **Band Aid**. Michael **Jackson** and Lionel Richie had written it, and they finished it the night before. A great many people came to the studio, straight from a prize-giving, and they were told to leave their **egos** at the door. Ray Charles was there, and Stevie Wonder, and Bruce Springsteen, and Bob **Dylan**. It was for Ethiopia, and more than 20 million copies have been sold. Prince would not come. He said that he would play a **guitar** solo, in another room, and they said no thank you.",
+      "wiki": "We Are the World",
+      "youtube": "USA for Africa We Are the World 1985",
+      "source": "https://en.wikipedia.org/wiki/We_Are_the_World",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1985-04-21-starcage-1985",
+      "date": "1985-04-21",
+      "topic": "wrestling",
+      "text": "21 April saw a show called **StarCage**, in St. Paul, in Minnesota. There was a proper cage, made of steel, and Sgt. **Slaughter** and Jerry **Blackwell** were locked up in it with three other people, and one of those was called the Masked Superstar. They won. It was the **AWA** that put it on, and that was the old firm in that part of America, and **Hulk Hogan** had worked there before he was famous. Three weeks before this he had been in New York, at *WrestleMania*, with Muhammad **Ali** and Liberace. The AWA was not going to do that sort of thing. It thought that people would sooner have the wrestling. It lasted for another six **years**.",
+      "wiki": "1985 in professional wrestling",
+      "youtube": "Sgt. Slaughter Jerry Blackwell AWA 1985",
+      "source": "https://en.wikipedia.org/wiki/1985_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1985-04-23-new-coke",
+      "date": "1985-04-23",
+      "topic": "business",
+      "text": "23 April saw **Coca-Cola** change what was in it, for the first time in 99 years. They had been losing to **Pepsi**, which was sweeter. They had got people to taste the new one, without telling them which it was, and they liked it better. That did not mean that they wanted the **old** one taken away. There were 40,000 letters and telephone calls. One of them was addressed to Chief **Dodo**. In July, after 79 days, they gave in, and the old one came back, as *Coca-Cola **Classic***, and it sold better than ever. Some people think that they had meant it all **along**, and the firm has always said that it is not as clever as that.",
+      "wiki": "New Coke",
+      "youtube": "New Coke 1985 news Coca-Cola formula change",
+      "source": "https://en.wikipedia.org/wiki/New_Coke",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1985-04-28-dennis-taylor-black-ball",
+      "date": "1985-04-28",
+      "topic": "sport",
+      "text": "28 April saw 18.5 million people stay up to watch the **snooker**. It was on BBC2, and it did not finish until 23 minutes past midnight, and there have never been so many people up at that time of night in front of the same thing. **Steve Davis** had won it three times. He was playing Dennis **Taylor**, from Northern Ireland, and **Davis** won the first eight frames. Taylor got level. After two days it came to the last frame, and that took 68 minutes, and it came to the last **black**. They both missed it. They went on missing it. Then Taylor put it in, and held his cue up over his head, and shook his finger at a **friend**.",
+      "wiki": "1985 World Snooker Championship final",
+      "youtube": "Dennis Taylor Steve Davis 1985 final black ball",
+      "source": "https://en.wikipedia.org/wiki/1985_World_Snooker_Championship_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 World Snooker Championship",
+        "Dennis Taylor"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19850414/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "We Are the World",
+          "by": "USA for Africa"
+        },
+        {
+          "pos": 2,
+          "title": "Everybody Wants to Rule the World",
+          "by": "Tears for Fears"
+        },
+        {
+          "pos": 3,
+          "title": "Easy Lover",
+          "by": "Philip Bailey with Phil Collins"
+        },
+        {
+          "pos": 4,
+          "title": "Move Closer",
+          "by": "Phyllis Nelson"
+        },
+        {
+          "pos": 5,
+          "title": "Welcome to the Pleasuredome",
+          "by": "Frankie Goes to Hollywood"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (four weeks to 16 April, Amstrad only, Gallup via Amstrad Computer User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/amstrad%20computer%20user_1985-05-11_amstrad/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sorcery",
+          "by": "Virgin Games"
+        },
+        {
+          "pos": 2,
+          "title": "Jet Set Willy",
+          "by": "Software Projects"
+        },
+        {
+          "pos": 3,
+          "title": "Fighter Pilot",
+          "by": "Digital Integration"
+        },
+        {
+          "pos": 4,
+          "title": "Dark Star",
+          "by": "Design Design"
+        },
+        {
+          "pos": 5,
+          "title": "Mini Office",
+          "by": "Database"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (19–21 April 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 April 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19850419&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Passage to India",
+          "by": "£972,150, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Neverending Story",
+          "by": "£130,064, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Morons from Outer Space",
+          "by": "£124,833, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "City Heat",
+          "by": "£16,631, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "2010: The Year We Make Contact",
+          "by": "£11,528, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Dynamite Dan",
+    "developer": "Rod Bowkett",
+    "publisher": "Mirrorsoft",
+    "platforms": [
+      "ZX Spectrum",
+      "Amstrad CPC",
+      "Commodore 64"
+    ],
+    "genre": "Platform",
+    "headline": "Eight Sticks Of Dynamite And A Very Large House",
+    "gameplay": "**Dynamite Dan** has come in an airship, and he has got to rob **Dr Blitzen**, who has the plans of a Death Ray. They are in a safe, in the middle of a large building with a **lift** in it. There are eight sticks of dynamite, and when he has found them all he can blow the safe open. He falls off things, and drowns, and gets hungry. Then he has to get back to the **airship**. The doctor has an assistant, and his name is Donner.",
+    "reception": "The dynamite is put down at random, so you could not learn it by **heart**.",
+    "impact": "There was a *Dynamite Dan **II*** the next year.",
+    "wiki": "Dynamite Dan",
+    "youtube": "Dynamite Dan ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Dynamite_Dan"
+  }
+};
+window.ALL_DATA['1985-05'] = {
+  "month": "1985-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-05-05-donald-bailey",
+      "date": "1985-05-05",
+      "topic": "deaths",
+      "text": "5 May saw Sir **Donald Bailey** die, in Bournemouth, at the age of 83. He was a civil servant at the War Office, and he invented the **Bailey bridge**. It came in pieces, and they were held together with pins, and soldiers could put it up where the real bridge had been blown to bits, and then drive **tanks** over it. Field Marshal **Montgomery** said that without it we should not have won the war. He was made a knight in 1946. He went on living quietly in Bournemouth, and a girl at the bank, who had served him for years, was **astonished** when she found out who he was.",
+      "wiki": "Donald Bailey (civil engineer)",
+      "youtube": "Bailey bridge Second World War documentary",
+      "source": "https://en.wikipedia.org/wiki/Donald_Bailey_(civil_engineer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-05-11-nineteen",
+      "date": "1985-05-11",
+      "topic": "music",
+      "text": "11 May saw *19* reach No. 1, and it stayed there for **five weeks**. It was by Paul **Hardcastle**, who had been watching an American programme about the men who fought in **Vietnam**. It said that they were 19, on average, and he thought about what he had been doing when he was 19. So he took bits of the man's voice, and put them over a dance record, and made the number **stutter**. It got to No. 1 in a great many countries. The man on the programme was called Peter **Thomas**, and they ended up having to pay him. People have looked into it since, and it seems that the average was rather **older**.",
+      "wiki": "19 (song)",
+      "youtube": "Paul Hardcastle 19 official video 1985",
+      "source": "https://en.wikipedia.org/wiki/19_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1985-05-11-bradford-fire",
+      "date": "1985-05-11",
+      "topic": "sport",
+      "text": "11 May saw the fire at **Bradford City's** ground, Valley Parade. It was the last match of the season. The club had just won the Third Division, and everybody was very cheerful. A small fire started under the wooden **stand**, where rubbish had collected over many years, and in less than **four minutes** the whole of it was burning. **Fifty-six** people died, and at least 265 were hurt. Some of the exits at the back were locked. Supporters, policemen and one of the players went to help the others out. The club had been warned about the rubbish. The laws on safety at football grounds were changed because of what happened that **afternoon**.",
+      "wiki": "Bradford City stadium fire",
+      "youtube": "Bradford City fire 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/Bradford_City_stadium_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-05-11-first-saturday-nights-main-event",
+      "date": "1985-05-11",
+      "topic": "wrestling",
+      "text": "11 May saw wrestling on one of the big **American** channels, late on a Saturday night, and it was the first ***Saturday Night's Main Event***. They had done it the day before, at Uniondale, near New York. **Hulk Hogan** was the champion, and he beat Bob **Orton**, but only because Orton was disqualified. It was Orton who had lost *WrestleMania* for his own side, six weeks earlier. The channel was **NBC**, and it had been thinking of something to put on when *Saturday Night Live* was having a rest. It went on doing it until 1991. They brought it back in 2006, and again in **2024**.",
+      "wiki": "Saturday Night's Main Event",
+      "youtube": "Saturday Night's Main Event 1985 Hogan Orton",
+      "source": "https://en.wikipedia.org/wiki/Saturday_Night's_Main_Event",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in professional wrestling",
+        "WrestleMania I"
+      ]
+    },
+    {
+      "id": "1985-05-16-ozone-hole",
+      "date": "1985-05-16",
+      "topic": "science",
+      "text": "16 May saw three men tell everybody that there was a hole in the **ozone layer**. They were Joe **Farman**, Brian Gardiner and Jon Shanklin, of the British Antarctic Survey. The ozone keeps off the worst of the sun, and it was going, every spring, over the **South Pole**. Farman had been measuring it since 1957. In 1982 it went down so far that he wanted to be quite certain before he said anything. It was the stuff in **fridges** and spray cans that had done it. Nearly every country in the world agreed to stop making it, and the hole is getting **smaller**.",
+      "wiki": "Joe Farman",
+      "youtube": "ozone hole discovery 1985 Joe Farman British Antarctic Survey",
+      "source": "https://en.wikipedia.org/wiki/Joe_Farman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ozone depletion",
+        "1985 in science"
+      ]
+    },
+    {
+      "id": "1985-05-17-brothers-in-arms",
+      "date": "1985-05-17",
+      "topic": "music",
+      "text": "17 May saw **Dire Straits** bring out ***Brothers in Arms***. There was a new thing called a **compact disc**, and this was what people bought to try it out on. It was the first album ever to sell a **million** of them. They had recorded it on the island of Montserrat. Mark **Knopfler** wrote all the songs, and *Money for Nothing* is on it, and so is *Walk of Life*. More than 30 million have been sold altogether, on one thing or another. The drums went wrong, half-way through, and they got somebody else in to do nearly all of them **again**.",
+      "wiki": "Brothers in Arms (album)",
+      "youtube": "Dire Straits Money for Nothing Brothers in Arms 1985",
+      "source": "https://en.wikipedia.org/wiki/Brothers_in_Arms_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1985-05-18-whiteside-cup-final",
+      "date": "1985-05-18",
+      "topic": "sport",
+      "text": "18 May saw Manchester **United** beat Everton, 1-0, in the Cup final. Everton were the champions, and had won a cup in Europe on the Wednesday, so they were hoping for three. With a quarter of an hour left Kevin **Moran** knocked Peter Reid over, and he was sent **off**. That had never happened in a Cup final before. So United had ten men, and it went on into extra time, and then Norman **Whiteside** came in from the right and curled it into the **corner**. They would not let Moran have his medal. They sent it on to him later, when he was on holiday in **Trinidad**.",
+      "wiki": "1985 FA Cup final",
+      "youtube": "1985 FA Cup final Norman Whiteside goal Kevin Moran sent off",
+      "source": "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-05-24-witness-arrives",
+      "date": "1985-05-24",
+      "topic": "film",
+      "text": "24 May saw ***Witness*** on at the cinemas here, and it took more than a million pounds in its first three days. A small **Amish** boy sees a murder, in the lavatory at a railway station. **Harrison Ford** is the policeman, and he finds out that it was done by other policemen, and has to go and hide on a farm. They are quiet people, and will not have a **gun** in the house. He was not being Indiana Jones, or in space, and he is very good in it. The bit that everybody remembers is where they all build a **barn**. It was only a few lines in the script, and they made it into nearly ten minutes, without anybody saying anything very much.",
+      "wiki": "Witness (1985 film)",
+      "youtube": "Witness 1985 trailer Harrison Ford",
+      "source": "https://en.wikipedia.org/wiki/Witness_(1985_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in film"
+      ]
+    },
+    {
+      "id": "1985-05-28-roy-plomley",
+      "date": "1985-05-28",
+      "topic": "deaths",
+      "text": "28 May saw **Roy Plomley** die, at the age of 71. He thought of ***Desert Island Discs***, and it came to him one evening in 1941, when he was at home. He wrote to the BBC about it, and somebody wrote back and said yes. You are going to be left on an **island**, and you may have eight records, and what would they be? It was supposed to be on for eight weeks. He was still doing it 43 years **later**, and he did it until he died. He had wanted to be an **actor**, and only ever got very small parts. It is still on now. Only one programme in the world has been on for **longer**.",
+      "wiki": "Roy Plomley",
+      "youtube": "Roy Plomley Desert Island Discs history",
+      "source": "https://en.wikipedia.org/wiki/Roy_Plomley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Desert Island Discs",
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-05-29-heysel",
+      "date": "1985-05-29",
+      "topic": "sport",
+      "text": "29 May saw 39 people die at the **Heysel** Stadium, in Brussels, before the final of the European Cup. Most of them were Italians, who had come to see **Juventus** play Liverpool. There was only a thin line between some of the supporters. A crowd of **Liverpool** fans charged at the people next to them, who ran, and were crushed against a wall, and the wall fell down. Another 600 were hurt. The ground was old, and in a bad state. The match was played, in case not playing it made things worse, and Juventus won 1-0. English clubs were kept out of **Europe** for five years, and Liverpool for one more than that. Fourteen men were found **guilty** in the end.",
+      "wiki": "Heysel Stadium disaster",
+      "youtube": "Heysel Stadium disaster 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/Heysel_Stadium_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19850512/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "19",
+          "by": "Paul Hardcastle"
+        },
+        {
+          "pos": 2,
+          "title": "Move Closer",
+          "by": "Phyllis Nelson"
+        },
+        {
+          "pos": 3,
+          "title": "I Feel Love (Medley)",
+          "by": "Bronski Beat and Marc Almond"
+        },
+        {
+          "pos": 4,
+          "title": "Rhythm of the Night",
+          "by": "DeBarge"
+        },
+        {
+          "pos": 5,
+          "title": "Feel So Real",
+          "by": "Steve Arrington"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (week to 14 May, Gallup via Computer and Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20&%20video%20games_1985-06-16_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Soft Aid",
+          "by": "Quicksilva"
+        },
+        {
+          "pos": 2,
+          "title": "Spy Hunter",
+          "by": "US Gold / Bally Midway"
+        },
+        {
+          "pos": 3,
+          "title": "World Series Baseball",
+          "by": "Ocean / Imagine"
+        },
+        {
+          "pos": 4,
+          "title": "Combat Lynx",
+          "by": "Durell"
+        },
+        {
+          "pos": 5,
+          "title": "Brian Jacks Superstar Challenge",
+          "by": "Martech"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (24–26 May 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 24–26 May 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19850524&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Witness",
+          "by": "£1,412,550, new"
+        },
+        {
+          "pos": 2,
+          "title": "Starman",
+          "by": "£203,213, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Protocol",
+          "by": "£163,444, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "A Passage to India",
+          "by": "£149,438, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Ladyhawke",
+          "by": "£64,025, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gradius",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "You Can Have Anything You Like, If You Wait",
+    "gameplay": "You fly a spaceship, called the **Vic Viper**, from left to right. It is slow to start with, and it has a feeble little gun. Some of the enemies leave a **capsule** behind. At the bottom of the screen there is a row of things that you can have, such as missiles, and a laser, and a **shield**, and each capsule moves you along by one. You press the button when you get to the one that you want. If you wait for something better you may very well be **dead**.",
+    "reception": "Outside Japan it was called ***Nemesis***, until they changed their minds.",
+    "impact": "It was the first of a long **line** of them.",
+    "wiki": "Gradius (video game)",
+    "youtube": "Gradius arcade 1985 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Gradius_(video_game)"
+  }
+};
+window.ALL_DATA['1985-06'] = {
+  "month": "1985-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-06-01-battle-of-the-beanfield",
+      "date": "1985-06-01",
+      "topic": "politics",
+      "text": "1 June saw about 1,300 policemen stop a line of old buses and vans on its way to **Stonehenge**. There were about 600 people in it. They had held a free **festival** there every summer, and now a judge had said that they could not. The police tipped three loads of gravel over the road, and the buses went into a field of **beans**. Several hours later the police went in after them. Windows were smashed, and dozens of the travellers were **hurt**. The police arrested **537**, and that was one of the most in one day since the war. Most of them got off. There has never been an **inquiry**.",
+      "wiki": "Battle of the Beanfield",
+      "youtube": "Battle of the Beanfield 1985 Stonehenge ITN report",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Beanfield",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-06-01-richard-greene",
+      "date": "1985-06-01",
+      "topic": "deaths",
+      "text": "1 June saw **Richard Greene** die, in Norfolk, at the age of 66. He was **Robin Hood**. There were 143 of them, on ITV, between 1955 and 1959. He had been short of **money**, and after that he was not. You could buy the comic, and there were even Robin Hood **shoes**. Before that he had been in Hollywood, as he was extremely good-looking, and in *The Hound of the **Baskervilles*** his name was at the top, above Basil Rathbone's, although it was Rathbone who was Sherlock **Holmes**.",
+      "wiki": "Richard Greene",
+      "youtube": "Richard Greene The Adventures of Robin Hood 1955",
+      "source": "https://en.wikipedia.org/wiki/Richard_Greene",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-06-06-mengele-grave",
+      "date": "1985-06-06",
+      "topic": "politics",
+      "text": "6 June saw the police in **Brazil** dig up a grave with the name of Wolfgang Gerhard on it. It was **Josef Mengele**. He had been a doctor at **Auschwitz**. He used to choose who was to be killed, and he did experiments on the prisoners, and many of them were children. He had got away to South America after the war. People had gone on looking for him for 40 years, and somebody had offered a large reward. In fact he had been dead since 1979, when he had a stroke while he was **swimming**. His son had known all about it, and had not told anybody. They made quite sure, in 1992, with a **DNA** test. He had never been caught, or tried.",
+      "wiki": "Josef Mengele",
+      "youtube": "Josef Mengele grave Brazil 1985 news",
+      "source": "https://en.wikipedia.org/wiki/Josef_Mengele",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1985-06-08-mcguigan-pedroza",
+      "date": "1985-06-08",
+      "topic": "sport",
+      "text": "8 June saw **Barry McGuigan** become the featherweight champion of the world, on a football ground in **London**. He was from Clones, in County Monaghan, which is only just in the Republic, and both Catholics and Protestants went to see him, at a time when they did not do much **together**. His father Pat was a singer, and he used to sing *Danny **Boy***. Eusebio **Pedroza**, from Panama, had been the champion for a very long time. McGuigan knocked him down in the seventh round, and won on points after fifteen. In December he was the BBC's Sports **Personality** of the Year.",
+      "wiki": "Barry McGuigan",
+      "youtube": "Barry McGuigan Eusebio Pedroza 1985 Loftus Road",
+      "source": "https://en.wikipedia.org/wiki/Barry_McGuigan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-06-12-a-view-to-a-kill",
+      "date": "1985-06-12",
+      "topic": "film",
+      "text": "12 June saw the first night of ***A View to a Kill***, in Leicester Square, and it was the last time that **Roger Moore** was James Bond. It was his seventh. He was 57, and it was not a secret. One American paper said that he was not just long in the **tooth**, he had tusks. Christopher **Walken** is the villain, and he wants to flood Silicon Valley, and Grace **Jones** is on his side, and does most of the fighting. There is a bit at the top of the Golden Gate Bridge. **Duran Duran** did the song, and it is the only Bond one that has been No. 1 in America. People went to see it all the **same**.",
+      "wiki": "A View to a Kill",
+      "youtube": "A View to a Kill 1985 trailer Roger Moore Duran Duran",
+      "source": "https://en.wikipedia.org/wiki/A_View_to_a_Kill",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in film"
+      ]
+    },
+    {
+      "id": "1985-06-15-iwgp-league-1985",
+      "date": "1985-06-15",
+      "topic": "wrestling",
+      "text": "15 June saw **André the Giant** win a tournament in Japan, which had been going on for five **weeks**. It was called the IWGP League, and it was New Japan Pro-Wrestling that put it on. In the final he beat Tatsumi **Fujinami**. André was French, and he was said to be the largest man who had ever **wrestled**. Fujinami was a good deal smaller. It was not only the Americans who wanted André. He went round and round the world, for years, and wherever he got to people came out to look at **him**.",
+      "wiki": "1985 in professional wrestling",
+      "youtube": "Andre the Giant Tatsumi Fujinami 1985 New Japan",
+      "source": "https://en.wikipedia.org/wiki/1985_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "André the Giant"
+      ]
+    },
+    {
+      "id": "1985-06-15-the-crowd",
+      "date": "1985-06-15",
+      "topic": "music",
+      "text": "15 June saw *You'll Never Walk **Alone*** at No. 1 again, and this time it was to raise money for **Bradford**. It was Gerry **Marsden** who thought of it, and he had been No. 1 with it in 1963, with the Pacemakers. A great many people came in to help, and they called themselves The **Crowd**, and Paul McCartney was one of them. It was there for a fortnight. It comes from a **musical**, called *Carousel*, and a woman sings it to somebody whose husband has **died**. Liverpool have been singing it since the **sixties**.",
+      "wiki": "You'll Never Walk Alone",
+      "youtube": "The Crowd You'll Never Walk Alone 1985 Bradford",
+      "source": "https://en.wikipedia.org/wiki/You'll_Never_Walk_Alone",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "List of UK singles chart number ones of the 1980s",
+        "Bradford City stadium fire"
+      ]
+    },
+    {
+      "id": "1985-06-29-brighton-bomb-charge",
+      "date": "1985-06-29",
+      "topic": "politics",
+      "text": "29 June saw a man named **Patrick Magee** charged with the Brighton bomb. It had gone off the October before, at the Grand Hotel, when the **Conservatives** were all there for their conference, and it killed five people. Mrs Thatcher had been in her room, and was not hurt. The bomb had been put behind the bath, several weeks **earlier**. The police went through everybody who had stayed there, and there was one man who did not exist, and he had left a **print** on the card that he filled in. He was sent to prison for life. They let him out in 1999, as part of the peace agreement, and since then he has often met the **daughter** of one of the people who died.",
+      "wiki": "Brighton hotel bombing",
+      "youtube": "Brighton bomb Patrick Magee charged 1985 news",
+      "source": "https://en.wikipedia.org/wiki/Brighton_hotel_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom",
+        "Patrick Magee (Irish republican)"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19850616/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "You'll Never Walk Alone",
+          "by": "The Crowd"
+        },
+        {
+          "pos": 2,
+          "title": "Frankie",
+          "by": "Sister Sledge"
+        },
+        {
+          "pos": 3,
+          "title": "Crazy for You",
+          "by": "Madonna"
+        },
+        {
+          "pos": 4,
+          "title": "Kayleigh",
+          "by": "Marillion"
+        },
+        {
+          "pos": 5,
+          "title": "Suddenly",
+          "by": "Billy Ocean"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 5 July, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1985-08_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Soft Aid",
+          "by": "Quicksilva"
+        },
+        {
+          "pos": 2,
+          "title": "The Way of the Exploding Fist",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 3,
+          "title": "The Dam Busters",
+          "by": "US Gold"
+        },
+        {
+          "pos": 4,
+          "title": "Elite",
+          "by": "Firebird"
+        },
+        {
+          "pos": 5,
+          "title": "Shadowfire",
+          "by": "Beyond"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (14–16 June 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 June 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19850614&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A View to a Kill",
+          "by": "£1,045,100, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Breakfast Club",
+          "by": "£219,423, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Witness",
+          "by": "£188,340, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Innocent",
+          "by": "£50,492, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Protocol",
+          "by": "£36,321, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Way of the Exploding Fist",
+    "developer": "Beam Software",
+    "publisher": "Melbourne House",
+    "platforms": [
+      "Commodore 64",
+      "ZX Spectrum",
+      "Amstrad CPC",
+      "BBC Micro"
+    ],
+    "genre": "Fighting",
+    "headline": "Everybody In The Street Learns Karate",
+    "gameplay": "There are two men, and they kick each **other**. One hit is enough, if it is done properly, and you get a whole **yin-yang** for that. If it was rather a poor one you get half. When you have two you have won. It is how they really score it in **karate**. There is a volcano behind you, or a **Buddha**. Every so often a **bull** comes, and you have to knock it down with one blow.",
+    "reception": "It was the best-selling computer game of the **year** in this country.",
+    "impact": "It was top of the chart in **September** and October, and was still there at Christmas.",
+    "wiki": "The Way of the Exploding Fist",
+    "youtube": "Way of the Exploding Fist C64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/The_Way_of_the_Exploding_Fist"
+  }
+};
+window.ALL_DATA['1985-07'] = {
+  "month": "1985-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-07-04-ruth-lawrence",
+      "date": "1985-07-04",
+      "topic": "science",
+      "text": "4 July saw **Ruth Lawrence** get a first in maths at **Oxford**, and she was 13. She had done it in two years, and it is supposed to take three. Her father had given up his job when she was five, and taught her at home and at Oxford he went to all of the **lectures** with her. She did another degree, in physics, the next year, and then a doctorate, when she was 17. She went to Harvard after that, and now she is a professor in **Jerusalem**. She works on **knots**. It is a proper part of mathematics, although it does not sound like it.",
+      "wiki": "Ruth Lawrence",
+      "youtube": "Ruth Lawrence Oxford maths 1985 news",
+      "source": "https://en.wikipedia.org/wiki/Ruth_Lawrence",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-07-06-great-american-bash",
+      "date": "1985-07-06",
+      "topic": "wrestling",
+      "text": "6 July saw the first ***Great American Bash***, on a football ground at Charlotte, in North Carolina. It was **Dusty Rhodes** who thought of it. He helped to plan it, and he was in the last match as well, so he had arranged things quite nicely for himself. It was in a steel cage, against Tully **Blanchard**, and he won. Rhodes always said that he was the son of a **plumber**, and he was not at all the shape that you would expect, and people loved him. This was the other big American firm, the one that did not have Hulk **Hogan**, and it was still putting them on every summer long after it had changed its **name**.",
+      "wiki": "The Great American Bash",
+      "youtube": "Great American Bash 1985 Dusty Rhodes Tully Blanchard",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in professional wrestling",
+        "Dusty Rhodes"
+      ]
+    },
+    {
+      "id": "1985-07-07-boris-becker",
+      "date": "1985-07-07",
+      "topic": "sport",
+      "text": "7 July saw **Boris Becker** win Wimbledon, and he was **17**. Nobody so young had ever done it. He was also the first German, and the first who had not been **seeded**, so that nobody had been expecting him. He beat Kevin **Curren**, in four sets. Curren had already got rid of McEnroe, and Connors, and must have thought that the worst was **over**. Becker won it again the year after that, and beat Ivan Lendl, and once more in 1989. Nobody has won it so young **since**. He used to do the talking on television afterwards, and tell other people what they had done wrong.",
+      "wiki": "Boris Becker",
+      "youtube": "Boris Becker Wimbledon 1985 final Kevin Curren",
+      "source": "https://en.wikipedia.org/wiki/Boris_Becker",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 Wimbledon Championships – Men's singles"
+      ]
+    },
+    {
+      "id": "1985-07-08-frank-hampson",
+      "date": "1985-07-08",
+      "topic": "deaths",
+      "text": "8 July saw **Frank Hampson** die, at Epsom, at the age of 66. He drew **Dan Dare**, who was in the *Eagle*, and was going to be a pilot in space, in the **1990s**. The Mekon was his too, and that is the one who is always trying to take over the universe. Hampson did it from 1950. He took a great deal of trouble over it, and had a whole room of people to help him. When the paper was sold the new owners thought that it cost too much, and he did not get on with them, and he **left**. In 1975 a lot of people who knew about comics said that he was the best there had **been**.",
+      "wiki": "Frank Hampson",
+      "youtube": "Frank Hampson Dan Dare Eagle comic",
+      "source": "https://en.wikipedia.org/wiki/Frank_Hampson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Dan Dare",
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-07-10-rainbow-warrior",
+      "date": "1985-07-10",
+      "topic": "politics",
+      "text": "10 July saw two bombs go off under a ship called the ***Rainbow Warrior***, in the harbour at Auckland, in New Zealand. She belonged to **Greenpeace**. She was going to go and get in the way of the French, who were letting off atom bombs in the Pacific. A photographer called Fernando **Pereira** was drowned. The French said that it had nothing to do with them. But the police there caught two of their **agents**, who were pretending to be on their honeymoon, and in September the Government in **Paris** had to own up. The minister of defence resigned. They paid for it all, and were made to say that they were **sorry**.",
+      "wiki": "Sinking of the Rainbow Warrior",
+      "youtube": "Rainbow Warrior sinking 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Rainbow_Warrior",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Rainbow Warrior"
+      ]
+    },
+    {
+      "id": "1985-07-13-live-aid",
+      "date": "1985-07-13",
+      "topic": "music",
+      "text": "13 July saw **Live Aid**, at Wembley and in Philadelphia, both on the same day, and it went on for sixteen hours. Bob **Geldof** had told people that everybody was coming, before he had actually asked them. **Queen** were on at about a quarter to seven, for twenty minutes, and it is generally thought that nobody has ever done it **better**. Paul McCartney's microphone did not work. Phil **Collins** played at Wembley, and then went to America on **Concorde**, and played there as well. It was for the famine in Ethiopia. They say that about 1.9 **billion** people saw some of it, and nobody can have counted, but it was certainly a great many.",
+      "wiki": "Live Aid",
+      "youtube": "Live Aid 1985 Queen Wembley full set",
+      "source": "https://en.wikipedia.org/wiki/Live_Aid",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in the United Kingdom",
+        "Queen's performance at Live Aid"
+      ]
+    },
+    {
+      "id": "1985-07-21-sandy-lyle-open",
+      "date": "1985-07-21",
+      "topic": "sport",
+      "text": "21 July saw **Sandy Lyle** win the Open, at Sandwich, in Kent. Nobody from Britain had won it since Tony **Jacklin**, in 1969. He was a Scotsman, born in Shrewsbury, and he had first played in it when he was 16. His father had been the professional at a golf club, and they had lived 40 yards from the last **green**, and he had started when he was three. In 1988 he won the **Masters**, in America, after getting himself out of a bunker at the very last hole, and no British player had ever done **that**.",
+      "wiki": "Sandy Lyle",
+      "youtube": "Sandy Lyle 1985 Open Championship Sandwich",
+      "source": "https://en.wikipedia.org/wiki/Sandy_Lyle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 Open Championship"
+      ]
+    },
+    {
+      "id": "1985-07-23-amiga-launch",
+      "date": "1985-07-23",
+      "topic": "tech",
+      "text": "23 July saw **Commodore** show off the **Amiga**, in New York. They had Andy **Warhol** there, and Debbie Harry, out of Blondie, and he did a picture of her on it, in front of everybody. It could show 4,096 colours, and play **music**, and it could do more than one thing at once. If you take the lid off, the people who made it have all signed their names on the inside, and there is a **paw** mark, which was done by a dog named Mitchy. It was the cheaper one, the Amiga **500**, two years later, that everybody bought.",
+      "wiki": "Amiga 1000",
+      "youtube": "Commodore Amiga launch 1985 Andy Warhol Debbie Harry",
+      "source": "https://en.wikipedia.org/wiki/Amiga_1000",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Amiga"
+      ]
+    },
+    {
+      "id": "1985-07-27-steve-cram-mile",
+      "date": "1985-07-27",
+      "topic": "sport",
+      "text": "27 July saw **Steve Cram** run a mile faster than anybody ever had, in **Oslo**. He came from Jarrow. He did it in three minutes and 46.32 seconds, and that took more than a second off Sebastian **Coe's** record, and Coe was in the race. Cram had just broken the one for 1,500 **metres**, in Nice, and a few days later he did the 2,000. So that was three world records in **19 days**. His way of doing it was to stay at the back, looking quite comfortable, and then go. The mile one lasted for eight **years**. He tells you about it now on the **BBC**, if anybody asks him.",
+      "wiki": "Steve Cram",
+      "youtube": "Steve Cram mile world record Oslo 1985 Coe",
+      "source": "https://en.wikipedia.org/wiki/Steve_Cram",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Mile run world record progression"
+      ]
+    },
+    {
+      "id": "1985-07-31-the-war-game",
+      "date": "1985-07-31",
+      "topic": "film",
+      "text": "31 July saw the BBC show ***The War Game***, and they had been sitting on it for **twenty years**. It was made in 1965, by Peter **Watkins**, and it is about what would happen to Kent if somebody dropped an atom bomb on it. It is done like the news. When they saw it at the BBC they said that it was too **horrifying** to put on. It was shown in a few cinemas, and then the Americans gave it an **Oscar**, for the best documentary, though none of it had really happened. It was on in the week before the fortieth anniversary of Hiroshima. The night after that they had ***Threads***, which is the same, but in **Sheffield**.",
+      "wiki": "The War Game",
+      "youtube": "The War Game 1965 Peter Watkins documentary",
+      "source": "https://en.wikipedia.org/wiki/The_War_Game",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in British television",
+        "Threads (1984 film)"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19850714/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Frankie",
+          "by": "Sister Sledge"
+        },
+        {
+          "pos": 2,
+          "title": "Axel F",
+          "by": "Harold Faltermeyer"
+        },
+        {
+          "pos": 3,
+          "title": "There Must Be an Angel (Playing with My Heart)",
+          "by": "Eurythmics"
+        },
+        {
+          "pos": 4,
+          "title": "Cherish",
+          "by": "Kool and the Gang"
+        },
+        {
+          "pos": 5,
+          "title": "Crazy for You",
+          "by": "Madonna"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (week to 19 July, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1985-08-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Way of the Exploding Fist",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 2,
+          "title": "Hyper Sports",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 3,
+          "title": "Soft Aid",
+          "by": "Quicksilva"
+        },
+        {
+          "pos": 4,
+          "title": "Elite",
+          "by": "Firebird"
+        },
+        {
+          "pos": 5,
+          "title": "Cauldron",
+          "by": "Palace Software"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 July 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 July 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19850705&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A View to a Kill",
+          "by": "£489,990, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Mask",
+          "by": "£403,836, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Runaway",
+          "by": "£112,109, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Breakfast Club",
+          "by": "£36,571, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Witness",
+          "by": "£25,112, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Hang-On",
+    "developer": "Sega",
+    "publisher": "Sega",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "You Sit On It And It Leans Over",
+    "gameplay": "It is a **motorbike**. In the arcade there was a whole one, and you got on, and when you wanted to go round a corner you had to **lean**. The road comes towards you, and there are other bikes on it, and you are racing against the **clock** all the time. There is only one track, in five or so pieces, and if you get to the end of a piece you are given some more time. You twist the handle to go **faster**, like a real one. It was much the best way there was of falling off a bike in front of a crowd.",
+    "reception": "It was one of the first with **16-bit** graphics, and one machine cost more than 5,000 pounds.",
+    "impact": "Yu **Suzuki** made it, and he went on to do *Out Run* and *After Burner*.",
+    "wiki": "Hang-On",
+    "youtube": "Hang-On arcade 1985 deluxe cabinet gameplay",
+    "source": "https://en.wikipedia.org/wiki/Hang-On"
+  }
+};
+window.ALL_DATA['1985-08'] = {
+  "month": "1985-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-08-03-into-the-groove",
+      "date": "1985-08-03",
+      "topic": "music",
+      "text": "3 August saw **Madonna** at No. 1 here for the first time, with *Into the **Groove***, and another one of hers, *Holiday*, was right behind it a fortnight later. She had written it for somebody else, and then the people who were making *Desperately Seeking **Susan*** wanted something for a scene in a night club. So she gave it to them. It was only on the back of another record in America. In Britain it sold more than any other that she has ever **made**. Only two singles sold more here that **year**. The film did not get to us until September, so by then everybody knew the song already.",
+      "wiki": "Into the Groove",
+      "youtube": "Madonna Into the Groove 1985",
+      "source": "https://en.wikipedia.org/wiki/Into_the_Groove",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s",
+        "Desperately Seeking Susan"
+      ]
+    },
+    {
+      "id": "1985-08-03-hot-summer-night",
+      "date": "1985-08-03",
+      "topic": "wrestling",
+      "text": "3 August saw **Ric Flair** in Honolulu, at a show called *A Hot Summer **Night***. He was the champion of the National Wrestling Alliance, and it was his job to go from place to place, and fight whoever was the favourite there. This time it was Siva **Afi**. They were both **disqualified**, and that meant that Flair was still the champion, and could go on to the next town. It was a very good way of making the local man look as though he had nearly done it. Flair had a great many **robes**, with sequins all over them, and fur round the edge, and he always walked very slowly to the ring so that you could have a proper look.",
+      "wiki": "1985 in professional wrestling",
+      "youtube": "Ric Flair Siva Afi 1985 Hawaii",
+      "source": "https://en.wikipedia.org/wiki/1985_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Ric Flair"
+      ]
+    },
+    {
+      "id": "1985-08-05-running-up-that-hill",
+      "date": "1985-08-05",
+      "topic": "music",
+      "text": "5 August saw **Kate Bush** on *Wogan*, and nobody had heard anything from her for three years. She sang *Running Up That **Hill***. It is about a man and a woman who want to do a deal with **God**, and change places, so that they would understand each other. She was going to call it *A Deal with God*, and the record company was afraid that some countries would not play it. It got to number three. Then in 2022 it was in ***Stranger Things***, on television, and a lot of people who had not been born bought it, and it went to No. 1. That was 37 years after it came **out**, and nobody had ever had to wait so long.",
+      "wiki": "Running Up That Hill",
+      "youtube": "Kate Bush Running Up That Hill Wogan 1985",
+      "source": "https://en.wikipedia.org/wiki/Running_Up_That_Hill",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Hounds of Love"
+      ]
+    },
+    {
+      "id": "1985-08-07-white-house-farm",
+      "date": "1985-08-07",
+      "topic": "politics",
+      "text": "7 August saw five people found shot dead at **White House Farm**, in Essex. They were Nevill and June **Bamber**, their daughter Sheila, and her twin boys, who were six. The police thought at first that **Sheila** had done it, as she had been very ill, and then killed herself. But she had a brother, **Jeremy**, who stood to get a lot of money. Some weeks later his girlfriend went to the police. In October 1986 he was found guilty of all five murders, and he is still in prison. He has always said that he did not do it, and he has been to the Court of Appeal, and lost. ",
+      "wiki": "White House Farm murders",
+      "youtube": "White House Farm murders 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/White_House_Farm_murders",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-08-08-louise-brooks",
+      "date": "1985-08-08",
+      "topic": "deaths",
+      "text": "8 August saw **Louise Brooks** die, in Rochester, New York, at the age of 78. She had very short, straight, black hair, in a **bob**, and a great many women went and had theirs done like it. She did not think much of Hollywood, and said so, and in 1929 she went to Germany and made *Pandora's **Box***. By the forties she was working in a shop, in New York. Then in the fifties some people in **France** saw her films, and said how good she was. After that she wrote about it all, and she turned out to be very good at that **too**.",
+      "wiki": "Louise Brooks",
+      "youtube": "Louise Brooks Pandora's Box 1929",
+      "source": "https://en.wikipedia.org/wiki/Louise_Brooks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Pandora's Box (1929 film)"
+      ]
+    },
+    {
+      "id": "1985-08-12-japan-air-lines-123",
+      "date": "1985-08-12",
+      "topic": "politics",
+      "text": "12 August saw a Japan Air Lines jumbo jet crash into a mountain, about 100 kilometres from **Tokyo**, and 520 people were killed. No other accident to a single **aircraft** has ever been so bad. Twelve minutes after it took off the back wall of the cabin gave way, and most of the tail came off. The crew kept it in the air for another **32 minutes**. People on board had time to write to their families. There were four survivors, who were all sitting near the back. Some others had lived through the crash, and died before anybody **reached** them. The tail had been damaged seven years before, and it had not been mended properly.",
+      "wiki": "Japan Air Lines Flight 123",
+      "youtube": "Japan Airlines Flight 123 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/Japan_Air_Lines_Flight_123",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1985-08-13-heart-lung-harefield",
+      "date": "1985-08-13",
+      "topic": "science",
+      "text": "13 August saw a boy of three, called Jamie **Gavin**, given a new heart and new lungs, all at once. It was at **Harefield** Hospital, in Middlesex. The man who did it was Magdi **Yacoub**. He was born in Egypt, and his father was a surgeon as well, and when he was a boy his aunt had died, at 22, because of her **heart**, and that was what made up his mind. He had started doing transplants there in 1980. He did more of them than almost anybody. The man who had the first one there lived with it for longer than anybody else in **Europe**. He was made a knight in 1992.",
+      "wiki": "Magdi Yacoub",
+      "youtube": "Magdi Yacoub Harefield heart lung transplant 1980s",
+      "source": "https://en.wikipedia.org/wiki/Magdi_Yacoub",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom",
+        "Harefield Hospital"
+      ]
+    },
+    {
+      "id": "1985-08-22-manchester-air-disaster",
+      "date": "1985-08-22",
+      "topic": "politics",
+      "text": "22 August saw 55 people die at **Manchester** Airport. They were going to Corfu. The aeroplane was still on the runway when there was a loud thud, and the pilot thought that it was a tyre, and stopped. It was one of the **engines**, and it had set fire to the fuel. There were 82 who got out. Most of the others died from the **smoke**, as it was very hard to reach the doors. A great deal was changed because of it. There is more room beside the exits now, and lights along the **floor**, and the seats are made of something that does not burn so easily. It has saved a good many people **since**.",
+      "wiki": "1985 Manchester Airport disaster",
+      "youtube": "Manchester air disaster 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/1985_Manchester_Airport_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-08-25-samantha-smith",
+      "date": "1985-08-25",
+      "topic": "deaths",
+      "text": "25 August saw **Samantha Smith** killed, when a small aeroplane crashed in the state of **Maine**. She was 13. In 1982 she had written a letter to Yuri **Andropov**, who had just taken over in Russia, and asked him if he was going to have a war or not. He wrote **back**. He said that he did not want one, and that she must come and see for herself, and in 1983 she did. She stayed for a fortnight. People in both countries made a great fuss of her, and she had just got a part in a television programme. The Russians put her on a **stamp**, and Mr Gorbachev sent a message.",
+      "wiki": "Samantha Smith",
+      "youtube": "Samantha Smith letter to Andropov 1983 news",
+      "source": "https://en.wikipedia.org/wiki/Samantha_Smith",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1985-08-30-albion-market",
+      "date": "1985-08-30",
+      "topic": "film",
+      "text": "30 August saw ITV start another serial, called ***Albion Market***. It was by the people who did *Coronation Street*, and it was about the stalls in a covered market, in **Salford**. It was on twice a week, on Fridays and Sundays, and they were very careful to say that it was not a soap **opera**. The BBC put ***Open All Hours*** against it, on Sundays, and that did for it. It lasted for exactly 100 episodes, and they stopped it after a year. The building is part of a **hotel** now. The other new one that year was *EastEnders*, which is still **on**.",
+      "wiki": "Albion Market",
+      "youtube": "Albion Market 1985 Granada ITV soap",
+      "source": "https://en.wikipedia.org/wiki/Albion_Market",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19850818/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Into the Groove",
+          "by": "Madonna"
+        },
+        {
+          "pos": 2,
+          "title": "I Got You Babe",
+          "by": "UB40 featuring Chrissie Hynde"
+        },
+        {
+          "pos": 3,
+          "title": "Holiday",
+          "by": "Madonna"
+        },
+        {
+          "pos": 4,
+          "title": "Running Up That Hill",
+          "by": "Kate Bush"
+        },
+        {
+          "pos": 5,
+          "title": "Drive",
+          "by": "The Cars"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 16 August, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1985-10_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Way of the Exploding Fist",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 2,
+          "title": "Summer Games II",
+          "by": "US Gold / Epyx"
+        },
+        {
+          "pos": 3,
+          "title": "Nightshade",
+          "by": "Ultimate Play the Game"
+        },
+        {
+          "pos": 4,
+          "title": "Frank Bruno's Boxing",
+          "by": "Elite Systems"
+        },
+        {
+          "pos": 5,
+          "title": "Beach-Head II",
+          "by": "US Gold / Access"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 August 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 August 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19850802&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Return to Oz",
+          "by": "£485,181, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Police Academy 2: Their First Assignment",
+          "by": "£430,017, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "The Care Bears Movie",
+          "by": "£355,750, new"
+        },
+        {
+          "pos": 4,
+          "title": "A View to a Kill",
+          "by": "£163,758, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Mask",
+          "by": "£29,728, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Fairlight",
+    "developer": "Bo Jangeborg",
+    "publisher": "The Edge",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64",
+      "Amstrad CPC"
+    ],
+    "genre": "Adventure",
+    "headline": "A Castle With Real Furniture In It",
+    "gameplay": "You are **Isvar**, and you have been got into a castle, and you want to get out. You have to find the *Book of Light*, and then you can go. It is all drawn from one **corner**, so that you can see two walls and the floor. What was new was that the things in it behaved like things. You could **pick up** a chair, or push it, and climb on it, and some of them were too heavy to carry. There are guards, and they come back to life, if you leave the helmet lying **about**.",
+    "reception": "Bo **Jangeborg**, who was Swedish, made a special program first, just to draw the rooms.",
+    "impact": "There was another one the next year, called ***Fairlight II***.",
+    "wiki": "Fairlight (video game)",
+    "youtube": "Fairlight ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Fairlight_(video_game)"
+  }
+};
+window.ALL_DATA['1985-09'] = {
+  "month": "1985-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-09-01-titanic-found",
+      "date": "1985-09-01",
+      "topic": "science",
+      "text": "1 September saw somebody find the ***Titanic***. She was more than two miles down, off **Newfoundland**, and had been there since 1912. It was an American, Robert **Ballard**, and a Frenchman, Jean-Louis Michel. They towed a camera up and down, for a week, and saw nothing. What they saw first was a **boiler**. It turned out that she was in two pieces, a long way apart, and people had argued about that ever since the night when it happened. What Ballard did not say was that the Navy had paid for it. They had wanted him to look at two of their **submarines**, which had sunk in the sixties, and he could do as he liked with the time that was left.",
+      "wiki": "Wreck of the Titanic",
+      "youtube": "Titanic wreck found 1985 Robert Ballard footage",
+      "source": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1985-09-01-howards-way",
+      "date": "1985-09-01",
+      "topic": "film",
+      "text": "1 September saw the first ***Howards' Way***, on BBC1, on a Sunday evening. It was about people in **Tarrant**, on the south coast, who had yachts, and were always going bankrupt, or going to bed. A lot of it was really **Bursledon**, on the river Hamble. Tom Howard has lost his job, and puts his money into a boatyard, and his wife is not pleased. It was supposed to be the British *Dallas*, though there was not the **money** for it. They had very clever cameras on the boats. It was on until 1990, and Simon **May** did the tune, as he had for *EastEnders*. There was a version with words, called *Always There*.",
+      "wiki": "Howards' Way",
+      "youtube": "Howards Way 1985 BBC titles",
+      "source": "https://en.wikipedia.org/wiki/Howards'_Way",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-09-02-ashes-1985",
+      "date": "1985-09-02",
+      "topic": "sport",
+      "text": "2 September saw England win the **Ashes** back, at the Oval, and it was by three matches to one. David **Gower** was the captain. He got 732 **runs**, and in the last two matches the Australians were beaten by an innings both times. One of them had only been saved, a little before that, by Allan **Border**, who stayed in and stayed in until it was a draw. Gower had lost all five to the West Indies the summer before this. He took the team there after Christmas, and they lost all five **again**. So it was a good thing that they had enjoyed themselves in between.",
+      "wiki": "Australian cricket team in England in 1985",
+      "youtube": "Ashes 1985 David Gower Oval Botham",
+      "source": "https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1985",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-09-09-handsworth",
+      "date": "1985-09-09",
+      "topic": "politics",
+      "text": "9 September saw a riot at **Handsworth**, in Birmingham, and it went on for two days. It is said to have started when a man was arrested, near a café. Shops were set on fire, and **looted**. Two brothers, Kassamali and Amirali **Moledina**, ran the post office, and they were in it when it burned, and both of them died. More people were out of work there than nearly anywhere else in the **city**. There was a riot in Brixton later that month, after the police had shot a woman, **Cherry Groce**, in her own house. In October there was another in Tottenham, and a policeman was killed.",
+      "wiki": "1985 Handsworth riots",
+      "youtube": "Handsworth riots 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/1985_Handsworth_riots",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom",
+        "1985 Brixton riot",
+        "Broadwater Farm riot"
+      ]
+    },
+    {
+      "id": "1985-09-09-broom-cupboard",
+      "date": "1985-09-09",
+      "topic": "film",
+      "text": "9 September saw Phillip **Schofield** in the ***Broom Cupboard***. It was a very small studio at the BBC, where the announcers sat, and nobody had ever let you **see** one of them before. He was 23, and had just come back from New **Zealand**. His family had moved there when he was 19, and he had been on television there already. He was in the cupboard every afternoon, between the children's programmes, with a puppet called **Gordon the Gopher**. He did it for two years, and Andy Crane had it after that. Then he was given *Going **Live!***, on Saturday mornings, and Gordon went too.",
+      "wiki": "Phillip Schofield",
+      "youtube": "Phillip Schofield Broom Cupboard 1985 Gordon the Gopher",
+      "source": "https://en.wikipedia.org/wiki/Phillip_Schofield",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in British television",
+        "CBBC"
+      ]
+    },
+    {
+      "id": "1985-09-10-jock-stein",
+      "date": "1985-09-10",
+      "topic": "deaths",
+      "text": "10 September saw **Jock Stein** die, in Cardiff, at the age of 62. He was the manager of **Scotland**. They were playing Wales, and had to draw to have any chance of the World Cup, and they got a penalty with nine minutes left, and Davie **Cooper** put it in. He collapsed at the **end**. He had been ill, and had stopped taking his tablets, because he did not want to be put off. He had been a miner. In 1967 he had won the European Cup with **Celtic**, and it was the first time that a team from the north of Europe had ever done it. They were champions of Scotland nine times **running**.",
+      "wiki": "Jock Stein",
+      "youtube": "Jock Stein Wales Scotland 1985 Ninian Park news",
+      "source": "https://en.wikipedia.org/wiki/Jock_Stein",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-09-13-ryder-cup-belfry",
+      "date": "1985-09-13",
+      "topic": "sport",
+      "text": "15 September saw Europe win the **Ryder Cup**, at the Belfry, near Birmingham. The Americans had not lost since **1957**. It used to be only Britain and Ireland, and then they had let the rest of Europe join in, and that brought in Severiano **Ballesteros**. On the Saturday morning Craig Stadler had a putt of two feet, and he **missed** it, and things went the other way after that. Sam **Torrance** had one of 22 feet at the last hole, and he put it in, and stood there with both his arms in the air. Tony Jacklin was the captain. Two years afterwards they went to America and did it **again**.",
+      "wiki": "1985 Ryder Cup",
+      "youtube": "Ryder Cup 1985 Belfry Sam Torrance winning putt",
+      "source": "https://en.wikipedia.org/wiki/1985_Ryder_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sandy Lyle"
+      ]
+    },
+    {
+      "id": "1985-09-17-laura-ashley",
+      "date": "1985-09-17",
+      "topic": "deaths",
+      "text": "17 September saw **Laura Ashley** die, at the age of 60. She had fallen down the **stairs**, at her daughter's house, just after her birthday. She was born in Merthyr Tydfil. In the fifties she and her husband, Bernard, had started printing **scarves**, and tea towels, in a flat in Pimlico, on a machine that he had made himself. She had wanted some small Victorian patterns, to make patchwork with, and could not find any, and so she did them herself. Then it was **dresses**, and they looked as if somebody had been wearing them a hundred years before. She is buried at Carno, in the middle of Wales. Two months later the firm was put on the stock market, and 34 times as many people wanted **shares** as could have them.",
+      "wiki": "Laura Ashley",
+      "youtube": "Laura Ashley fashion designer documentary",
+      "source": "https://en.wikipedia.org/wiki/Laura_Ashley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-09-19-mexico-city-earthquake",
+      "date": "1985-09-19",
+      "topic": "politics",
+      "text": "19 September saw an **earthquake** in Mexico, just after a quarter past seven in the morning. It was a long way off, in the sea, but Mexico City is built on the bed of an old **lake**, and that made it a great deal worse. At least 5,000 people were killed, and nobody has ever been sure how many. Hospitals came down, with the doctors and the patients in them. Several days later people were still digging, and they found nearly all of the new-born **babies** from one of them, alive. A lot of the digging was done by ordinary people, who had come to **help**. They were mostly **young**, and they had no tools, and had never done anything like it before.",
+      "wiki": "1985 Mexico City earthquake",
+      "youtube": "Mexico City earthquake 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/1985_Mexico_City_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1985-09-28-world-of-sport-ends",
+      "date": "1985-09-28",
+      "topic": "wrestling",
+      "text": "28 September saw the last ***World of Sport***, on ITV, and it had been on every Saturday since 1965. **Dickie Davies** had done it since 1968. The BBC had *Grandstand* on, at the same time. What people remember is the **wrestling**. It was on every week, from the early days right up to the end, and it was the most popular thing in it, and made people like **Big Daddy** and Giant Haystacks famous all over the country. They gave it a programme of its own after this, but they kept moving it about, and in 1988 a man called Greg **Dyke** took it off altogether. The wrestlers had to go back to the town halls.",
+      "wiki": "World of Sport (British TV programme)",
+      "youtube": "World of Sport wrestling Dickie Davies 1985 last",
+      "source": "https://en.wikipedia.org/wiki/World_of_Sport_(British_TV_programme)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in British television",
+        "Professional wrestling in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19850915/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Dancing in the Street",
+          "by": "David Bowie and Mick Jagger"
+        },
+        {
+          "pos": 2,
+          "title": "Holding Out for a Hero",
+          "by": "Bonnie Tyler"
+        },
+        {
+          "pos": 3,
+          "title": "Part-Time Lover",
+          "by": "Stevie Wonder"
+        },
+        {
+          "pos": 4,
+          "title": "Tarzan Boy",
+          "by": "Baltimora"
+        },
+        {
+          "pos": 5,
+          "title": "Lavender",
+          "by": "Marillion"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 3 October, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1985-11_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Way of the Exploding Fist",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 2,
+          "title": "Frank Bruno's Boxing",
+          "by": "Elite Systems"
+        },
+        {
+          "pos": 3,
+          "title": "Daley Thompson's Super-Test",
+          "by": "Ocean"
+        },
+        {
+          "pos": 4,
+          "title": "Fighting Warrior",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 5,
+          "title": "Now Games",
+          "by": "Virgin Games"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (13–15 September 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 September 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19850913&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Desperately Seeking Susan",
+          "by": "£587,567, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Cocoon",
+          "by": "£526,434, new"
+        },
+        {
+          "pos": 3,
+          "title": "Rambo: First Blood Part II",
+          "by": "£249,374, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Year of the Dragon",
+          "by": "£155,695, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Return of the Living Dead",
+          "by": "£118,489, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Super Mario Bros.",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo Entertainment System"
+    ],
+    "genre": "Platform",
+    "headline": "A Plumber, A Princess And A Great Many Mushrooms",
+    "gameplay": "**Mario** starts at the left, and goes to the right, and there is a flag at the end. He can jump on things, and hit bricks with his head. If he gets a **mushroom** he grows, and if he gets a flower he can throw fire. The princess has been carried off by **Bowser**, who has a shell. If there are two of you the other one is his brother **Luigi**. There are eight worlds, and some short cuts, if you know where the **pipes** are.",
+    "reception": "More than **40 million** have been sold, and it came out in Japan on 13 September.",
+    "impact": "If you walk through a certain wall you get to a place called the **Minus World**, and you cannot get out.",
+    "wiki": "Super Mario Bros.",
+    "youtube": "Super Mario Bros 1985 NES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+  }
+};
+window.ALL_DATA['1985-10'] = {
+  "month": "1985-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-10-01-kinnock-militant",
+      "date": "1985-10-01",
+      "topic": "politics",
+      "text": "1 October saw Neil **Kinnock** lose his temper, in front of the whole **Labour** Party, at its conference. A group called **Militant** had got hold of the council in Liverpool, and it would not set a proper budget, and then it had sent out notices to its own workers to say that they were sacked. It had hired **taxis** to take them round. Kinnock said that it was a grotesque chaos, and that it was a *Labour* council, and he said it **twice**. Eric Heffer, who was a member for Liverpool, got up and walked off the platform. In the next June they threw out Derek **Hatton**, who had been the best known of them. It did not win Kinnock an election, and there are people on the left who have never forgiven him for it. But he got rid of them.",
+      "wiki": "Neil Kinnock",
+      "youtube": "Neil Kinnock Bournemouth 1985 speech Militant",
+      "source": "https://en.wikipedia.org/wiki/Neil_Kinnock",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1985-10-02-rock-hudson",
+      "date": "1985-10-02",
+      "topic": "deaths",
+      "text": "2 October saw **Rock Hudson** die, at the age of 59, and it was because of **AIDS**. No other film star had died of it, or said that he had it. He had been in *Giant*, and in three comedies with **Doris Day**. He was gay, and people in Hollywood knew that, and nobody **said** so. In July he had been with Doris Day, for a television programme, and he looked so ill that everybody was **shocked**. It was on the news over and over again. He had it given out a few days later what was the matter. He was the first person with it that most people had ever **heard** of, and it made a great deal of difference.",
+      "wiki": "Rock Hudson",
+      "youtube": "Rock Hudson death 1985 news",
+      "source": "https://en.wikipedia.org/wiki/Rock_Hudson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1985-10-03-roland-rat-bbc",
+      "date": "1985-10-03",
+      "topic": "film",
+      "text": "3 October saw **Roland Rat** on the BBC, and he said that he had saved TV-am, and now he had come to save the **BBC**. He was a puppet. TV-am had begun in 1983, and had gone very wrong, and hardly anybody was watching it, and then at Easter they had put him on for the **children**. In a couple of months it had gone from 100,000 people to 1.8 million, and somebody said that it was the only time that a rat had gone to a sinking **ship**. David Claridge worked him, and did the voice. He was only going to be at the BBC for three years, and stayed for six.",
+      "wiki": "Roland Rat",
+      "youtube": "Roland Rat The Series BBC 1985",
+      "source": "https://en.wikipedia.org/wiki/Roland_Rat",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-10-06-open-all-hours-ends",
+      "date": "1985-10-06",
+      "topic": "film",
+      "text": "6 October saw the last ***Open All Hours***. **Ronnie Barker** was Arkwright, who had a corner shop, and a **stammer**, and could not bear to part with anything, least of all change. **David Jason** was Granville, his nephew, who did all the work, and had been going to have a life of his own for some time. The till was so dangerous that burglars were **safer** without it. Arkwright was in love with Nurse Gladys, from over the road, and she was not going to be hurried. There were only 26 of them, and they were spread over nearly ten years. In 2013 Jason did some more, and by then it was his **shop**.",
+      "wiki": "Open All Hours",
+      "youtube": "Open All Hours final episode 1985 Ronnie Barker",
+      "source": "https://en.wikipedia.org/wiki/Open_All_Hours",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-10-06-mansell-prost-brands-hatch",
+      "date": "1985-10-06",
+      "topic": "sport",
+      "text": "6 October saw Nigel **Mansell** win a Grand Prix, at **Brands Hatch**. He had been in 71 of them before that, and had not won any. Ayrton **Senna** started at the front, and Mansell got past him, and was more than 20 seconds ahead by the finish. Alain **Prost** went off on to the grass at the first corner, and was fourteenth, and had to come all the way back through the rest of them. He was fourth in the end. That was enough to make him the champion, and he was the first **Frenchman** who had ever been that.",
+      "wiki": "1985 European Grand Prix",
+      "youtube": "1985 European Grand Prix Brands Hatch Nigel Mansell first win",
+      "source": "https://en.wikipedia.org/wiki/1985_European_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Nigel Mansell",
+        "Alain Prost"
+      ]
+    },
+    {
+      "id": "1985-10-06-broadwater-farm",
+      "date": "1985-10-06",
+      "topic": "politics",
+      "text": "6 October saw a riot at **Broadwater Farm**, in Tottenham, and a policeman, **Keith Blakelock**, was killed. He had three **sons**, and the youngest one grew up to be a policeman too. It had begun the day before. The police had arrested a young man, over the **tax disc** on his car, and gone to search his mother's house, and she had collapsed and died there. Her name was **Cynthia Jarrett**. PC Blakelock was looking after some firemen when he was attacked by a crowd. Three men were sent to prison for it in 1987, and four years later the judges said that they should not have **been**, because of the way that the police had gone about it. Nobody else has been found guilty.",
+      "wiki": "Broadwater Farm riot",
+      "youtube": "Broadwater Farm riot 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/Broadwater_Farm_riot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom",
+        "Murder of Keith Blakelock"
+      ]
+    },
+    {
+      "id": "1985-10-07-achille-lauro",
+      "date": "1985-10-07",
+      "topic": "politics",
+      "text": "7 October saw four men with guns take over an Italian ship, the ***Achille Lauro***, off the coast of Egypt. They were from the Palestinian Liberation Front. They wanted some prisoners let out of prison in **Israel**. There was an American on board, called Leon **Klinghoffer**, who was 69, and was in a wheelchair, and they shot him, and had him thrown into the sea. He was on a cruise with his **wife**, for her birthday. Two days later they gave themselves up, in Egypt, and were put on an aeroplane to go free. American fighters made it come down in Sicily. There has been an **opera** about it, and people have argued about that as well.",
+      "wiki": "Achille Lauro hijacking",
+      "youtube": "Achille Lauro hijacking 1985 news report",
+      "source": "https://en.wikipedia.org/wiki/Achille_Lauro_hijacking",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1985-10-08-les-miserables",
+      "date": "1985-10-08",
+      "topic": "music",
+      "text": "8 October saw ***Les Misérables*** open, at the **Barbican**, in London. It is about a man who steals a loaf of bread, and is chased for the rest of his life by a policeman, and there are a lot of **students**, on a barricade. It had come from Paris. Hardly any of the newspapers cared for it. One of them said that it was a lurid Victorian melodrama produced with Victorian lavishness. Then people began to queue up for tickets, and they never **stopped**. Colm **Wilkinson** was the man, and Patti LuPone was in it. It has been on in London ever since, apart from the time when there was nothing on at **all**.",
+      "wiki": "Les Misérables (musical)",
+      "youtube": "Les Miserables 1985 original London cast Barbican",
+      "source": "https://en.wikipedia.org/wiki/Les_Misérables_(musical)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-10-10-orson-welles-yul-brynner",
+      "date": "1985-10-10",
+      "topic": "deaths",
+      "text": "10 October saw **Orson Welles** die, at the age of 70, and **Yul Brynner**, at 65, on the same day. Welles had made *Citizen **Kane*** and people had been telling him so for 44 years. When he was 23 he had done *The War of the Worlds*, on the wireless, and some people who were listening believed it. At the end he was mostly in advertisements for **wine**. Brynner had shaved his head for *The King and **I***, in 1951, and did it 4,625 times, on the stage. He had smoked since he was twelve. He had left a message to be put on television, when he was dead. It said: *Now that I'm gone, I tell you: don't **smoke***.",
+      "wiki": "Orson Welles",
+      "youtube": "Orson Welles Citizen Kane career documentary",
+      "source": "https://en.wikipedia.org/wiki/Orson_Welles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Yul Brynner"
+      ]
+    },
+    {
+      "id": "1985-10-12-power-of-love",
+      "date": "1985-10-12",
+      "topic": "music",
+      "text": "12 October saw **Jennifer Rush** at No. 1, with *The Power of **Love***, and it was on its way to being the biggest record of the **year**. She was American, and she lived in Germany, and had made it there. It had come out in June, and it took **sixteen weeks** to get there, and then it would not go away for five. It has sold nearly a million and a half in Britain. She did it again in **Spanish**, and that got to No. 1 in Spain. A good many other people have had a go at it since then, and one of them was Celine **Dion**. It is not at all an easy one to sing, and that has never stopped anybody at a **wedding**.",
+      "wiki": "The Power of Love (Jennifer Rush song)",
+      "youtube": "Jennifer Rush The Power of Love 1985",
+      "source": "https://en.wikipedia.org/wiki/The_Power_of_Love_(Jennifer_Rush_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom",
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1985-10-18-nes-new-york",
+      "date": "1985-10-18",
+      "topic": "tech",
+      "text": "18 October saw **Nintendo** try to sell a games machine in **New York**, and the shops did not want it. Two years before that everybody in America had stopped **buying** them, all at once. So Nintendo called it an *entertainment system*, and made it look more like a video recorder. There was a light gun, and a toy **robot**, called R.O.B., so that it would seem to be something different. It had been out in Japan since 1983. It went on sale all over America the next year. It sold nearly 62 million altogether. It got to Britain in 1987, and never did nearly as well here, as most people had a **computer** already.",
+      "wiki": "Nintendo Entertainment System",
+      "youtube": "Nintendo Entertainment System 1985 New York launch ROB",
+      "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1985-10-23-girls-on-top",
+      "date": "1985-10-23",
+      "topic": "film",
+      "text": "23 October saw the first ***Girls on Top***, on ITV. It was about four people in a flat, in **Kensington**, who cannot stand each other. They were Dawn **French**, Jennifer Saunders, Ruby Wax and Tracey **Ullman**, and Joan Greenwood was the landlady. The first three wrote it as well. Ben Elton was there to help. Tracey Ullman went off to America after one lot of them, and had a show of her own, and there were some little cartoons in between, and that was how ***The Simpsons*** started. Ruby Wax got a good many people in from the Royal Shakespeare Company, as she had been in **it**.",
+      "wiki": "Girls on Top (British TV series)",
+      "youtube": "Girls on Top 1985 French Saunders Tracey Ullman Ruby Wax",
+      "source": "https://en.wikipedia.org/wiki/Girls_on_Top_(British_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in British television",
+        "The Tracey Ullman Show"
+      ]
+    },
+    {
+      "id": "1985-10-31-snme-halloween",
+      "date": "1985-10-31",
+      "topic": "wrestling",
+      "text": "31 October saw the WWF at **Hershey**, in Pennsylvania, where the chocolate comes from, and it was for the third ***Saturday Night's Main Event***. It was on television two days later. **Hulk Hogan** and André the Giant were on the same side, and they had King Kong **Bundy** and Big John Studd against them. They were four of the **largest** men in the business, and Hogan was the small one. There was one of these every couple of months now. It was only on when *Saturday Night Live* was having a week off, late at night, and it was the only time that you could see the really big names fight each **other** without paying. On all the other programmes they were put up against people that you had never heard of.",
+      "wiki": "Saturday Night's Main Event",
+      "youtube": "Saturday Night's Main Event 1985 Halloween Hogan Piper Andre Bundy",
+      "source": "https://en.wikipedia.org/wiki/Saturday_Night's_Main_Event",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1985 in professional wrestling"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19851013/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Power of Love",
+          "by": "Jennifer Rush"
+        },
+        {
+          "pos": 2,
+          "title": "If I Was",
+          "by": "Midge Ure"
+        },
+        {
+          "pos": 3,
+          "title": "Trapped",
+          "by": "Colonel Abrams"
+        },
+        {
+          "pos": 4,
+          "title": "Lean on Me (Ah-Li-Ayo)",
+          "by": "Red Box"
+        },
+        {
+          "pos": 5,
+          "title": "Take On Me",
+          "by": "a-ha"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 25 October, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1985-11-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Way of the Exploding Fist",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 2,
+          "title": "Frank Bruno's Boxing",
+          "by": "Elite Systems"
+        },
+        {
+          "pos": 3,
+          "title": "Daley Thompson's Super-Test",
+          "by": "Ocean"
+        },
+        {
+          "pos": 4,
+          "title": "Fairlight",
+          "by": "The Edge"
+        },
+        {
+          "pos": 5,
+          "title": "Fighting Warrior",
+          "by": "Melbourne House"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (18–20 October 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 October 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19851018&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Peter Pan",
+          "by": "£297,688, new"
+        },
+        {
+          "pos": 2,
+          "title": "After Hours",
+          "by": "£265,233, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Mad Max Beyond Thunderdome",
+          "by": "£254,100, new"
+        },
+        {
+          "pos": 4,
+          "title": "Pale Rider",
+          "by": "£222,662, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Black Cauldron",
+          "by": "£213,355, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Monty on the Run",
+    "developer": "Gremlin Graphics",
+    "publisher": "Gremlin Graphics",
+    "platforms": [
+      "Commodore 64",
+      "ZX Spectrum",
+      "Amstrad CPC"
+    ],
+    "genre": "Platform",
+    "headline": "A Mole Goes To France",
+    "gameplay": "**Monty** is a mole. He has been in trouble, over the miners' strike, and now the police are after him, and he has to get out of the house, and down to the Channel, and on to a **ferry**. Before he goes he has to choose five things to take with him, for his freedom **kit**, and if they are the wrong ones he will be stuck later on. You do not find that out until you are a long way on, and have to go all the way back to the **beginning**.",
+    "reception": "Rob **Hubbard** did the music, on the Commodore, and it is what most people **remember**.",
+    "impact": "It was the third one about Monty. Peter **Harrap** wrote the Spectrum one.",
+    "wiki": "Monty on the Run",
+    "youtube": "Monty on the Run C64 gameplay music",
+    "source": "https://en.wikipedia.org/wiki/Monty_on_the_Run"
+  }
+};
+window.ALL_DATA['1985-11'] = {
+  "month": "1985-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-11-01-phil-silvers",
+      "date": "1985-11-01",
+      "topic": "deaths",
+      "text": "1 November saw **Phil Silvers** die, in California, at the age of 74. He was **Sergeant Bilko**. He was in charge of some lorries, at an army camp in Kansas, and he never did any work, and always had some plan for getting money out of everybody else, and the **colonel** knew it. He talked so fast that there was no time to say no. They made it from 1955 to 1959, and people here have been fond of it ever **since**. Silvers really was like that about cards, and lost nearly all of it. He was often very unhappy. He was so quick that when somebody forgot what he had to say he could make something **up**, and nobody noticed. It was all done in front of real people.",
+      "wiki": "Phil Silvers",
+      "youtube": "Phil Silvers Sergeant Bilko show",
+      "source": "https://en.wikipedia.org/wiki/Phil_Silvers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "The Phil Silvers Show"
+      ]
+    },
+    {
+      "id": "1985-11-04-edge-of-darkness",
+      "date": "1985-11-04",
+      "topic": "film",
+      "text": "4 November saw the first part of ***Edge of Darkness***, on BBC2. **Bob Peck** is a policeman, in Yorkshire, and somebody shoots his **daughter**, on the front step. He finds out that she had been looking into a place where they keep atomic waste, and he has to go down there himself. There is an American from the CIA, with a golf bag, called **Jedburgh**. Eric Clapton played the guitar. It was so good that they put it on again, on BBC1, within **days** of the end. The man who wrote it, Troy Kennedy Martin, had wanted the policeman to turn into a tree. The actors all said that they were not having **that**.",
+      "wiki": "Edge of Darkness",
+      "youtube": "Edge of Darkness 1985 BBC Bob Peck",
+      "source": "https://en.wikipedia.org/wiki/Edge_of_Darkness",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in British television"
+      ]
+    },
+    {
+      "id": "1985-11-05-kaylor-christie",
+      "date": "1985-11-05",
+      "topic": "sport",
+      "text": "5 November saw Mark **Kaylor** fight Errol **Christie**, at Wembley. They had already had one fight, in front of the cameras, when they were only supposed to be getting **weighed**. Christie was black, and some very unpleasant people had written to him and said that they would **kill** him. So the police were everywhere. It was a very hard fight, and it went on until the **eighth** round, when Kaylor knocked him out. They got on perfectly well after that, and each of them said how good the **other** was. Christie went on to teach other people how to box, and wrote a **book** about it.",
+      "wiki": "Mark Kaylor",
+      "youtube": "Mark Kaylor Errol Christie 1985 Wembley",
+      "source": "https://en.wikipedia.org/wiki/Mark_Kaylor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Errol Christie"
+      ]
+    },
+    {
+      "id": "1985-11-07-the-wrestling-classic",
+      "date": "1985-11-07",
+      "topic": "wrestling",
+      "text": "7 November saw ***The Wrestling Classic***, near Chicago, and it was the first time that the WWF had asked people to pay to watch it at **home**. There were 16 men in a tournament, all on the one night. The **Junkyard Dog** won it. He beat Randy **Savage** in the final. In between those **Hulk Hogan** wrestled Roddy Piper, and Piper was disqualified. There was also a competition for people who were watching, and the prize was a **Rolls-Royce**. Terry Funk was in it too, and he told the other man that neither of them really wanted to fight, and that they might as well both go home. Then he tried to get back into the ring by himself. It did not **work**. There were 15 matches, and some people thought that was too many.",
+      "wiki": "The Wrestling Classic",
+      "youtube": "The Wrestling Classic 1985 Junkyard Dog Randy Savage",
+      "source": "https://en.wikipedia.org/wiki/The_Wrestling_Classic",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1985-11-09-kasparov-champion",
+      "date": "1985-11-09",
+      "topic": "sport",
+      "text": "9 November saw Garry **Kasparov** become the chess champion of the world, in **Moscow**, and he was 22. Nobody so young had ever done it. He beat Anatoly **Karpov**, by 13 to 11. They had been at it since September of the year before. The first time, they played 48 games, in five months, and in the end somebody came and **stopped** it, and said that they had better start again. Kasparov was champion until 2000. In 1997 he lost to a **computer**, and he was very cross about it. After that he went into politics, and did not get on with Mr Putin, and he does not live in Russia any more.",
+      "wiki": "Garry Kasparov",
+      "youtube": "Kasparov Karpov 1985 world chess championship Moscow",
+      "source": "https://en.wikipedia.org/wiki/Garry_Kasparov",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "World Chess Championship 1984–1985"
+      ]
+    },
+    {
+      "id": "1985-11-09-diana-travolta",
+      "date": "1985-11-09",
+      "topic": "politics",
+      "text": "9 November saw the Princess of **Wales** dance with John **Travolta**, at the White House. It was a dinner, given by the Reagans. The photographs of it went all round the **world**, and people have called it the Travolta dress ever since. The dress was dark blue **velvet**, by Victor Edelstein. In 1997, not long before she died, she sold it for charity, with a lot of others, and it was the most expensive one there. It was bought by a businesswoman from **Florida**, who had ten of them, and went bankrupt later on. It had been a red one when the Princess first saw it, and she had asked if she could have it in blue. Prince Charles told her that it would go very well with **jewels**.",
+      "wiki": "Travolta dress",
+      "youtube": "Princess Diana John Travolta dance White House 1985",
+      "source": "https://en.wikipedia.org/wiki/Travolta_dress",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Diana, Princess of Wales"
+      ]
+    },
+    {
+      "id": "1985-11-13-armero",
+      "date": "1985-11-13",
+      "topic": "politics",
+      "text": "13 November saw a volcano in **Colombia**, the Nevado del Ruiz, go off for the first time in 69 years. It was not a very big eruption, but there was snow and ice on the top, and that melted, and turned into mud. The mud came down the valleys in the dark, and it went right over a town called **Armero**. About **23,000** people were killed altogether. It need not have happened, as there were people who had been saying for weeks that everybody ought to be moved. A girl of 13, **Omayra Sánchez**, was trapped in the water for three days, and nobody could get her out. The photograph of her was in every newspaper in the **world**.",
+      "wiki": "Armero tragedy",
+      "youtube": "Armero tragedy 1985 Nevado del Ruiz news report",
+      "source": "https://en.wikipedia.org/wiki/Armero_tragedy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1985-11-15-anglo-irish-agreement",
+      "date": "1985-11-15",
+      "topic": "politics",
+      "text": "15 November saw Mrs **Thatcher** and Garret **FitzGerald** sign a piece of paper, at Hillsborough Castle, near Belfast. It said that the Irish Government could have a **say** in what went on in Northern Ireland, though not a vote. It also said that nothing would change unless most people there wanted it to. The **Unionists** were so angry that all of their members of Parliament resigned. A week later there was an enormous crowd outside the City Hall in Belfast, and nobody can agree how many, but there had been nothing like it since **1912**. Ian **Paisley** spoke to it, and he did not whisper. It did not stop the killing. But the two governments had begun to **talk** to each other.",
+      "wiki": "Anglo-Irish Agreement",
+      "youtube": "Anglo-Irish Agreement 1985 Hillsborough news",
+      "source": "https://en.wikipedia.org/wiki/Anglo-Irish_Agreement",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-11-16-a-good-heart",
+      "date": "1985-11-16",
+      "topic": "music",
+      "text": "16 November saw Feargal **Sharkey** at No. 1 with *A Good **Heart***. He had been the singer in the **Undertones**, from Derry, and they had done *Teenage Kicks*. He was by himself now. It was written by **Maria McKee**, about a man she had been going out with, who played the keyboards for Tom Petty. Dave **Stewart**, from the Eurythmics, made the record. It was No. 1 for a fortnight, and it was the only time that he was ever there. These days he goes about telling the water companies to stop putting **sewage** in the rivers, and he is the chairman of a **fishing** club.",
+      "wiki": "A Good Heart",
+      "youtube": "Feargal Sharkey A Good Heart 1985",
+      "source": "https://en.wikipedia.org/wiki/A_Good_Heart",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Feargal Sharkey",
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1985-11-18-calvin-and-hobbes",
+      "date": "1985-11-18",
+      "topic": "film",
+      "text": "18 November saw the first ***Calvin and Hobbes***, in 35 American newspapers. **Calvin** is six, and has a **tiger**. Everybody else thinks that it is a toy one, and nobody ever explains that. He does not care for school, or baths, or the girl next **door**. It was drawn by Bill **Watterson**, and before long it was in more than 2,000 papers. He would not let them make any mugs, or T-shirts, or toys of it, although he could have had something like 300 million **dollars**. He stopped at the end of 1995, when he thought that he had done all that he could with it.",
+      "wiki": "Calvin and Hobbes",
+      "youtube": "Calvin and Hobbes Bill Watterson documentary",
+      "source": "https://en.wikipedia.org/wiki/Calvin_and_Hobbes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1985-11-19-geneva-summit",
+      "date": "1985-11-19",
+      "topic": "politics",
+      "text": "19 November saw **Ronald Reagan** and Mikhail **Gorbachev** meet for the first time, at a house beside the lake in **Geneva**. No American president had sat down with a Russian leader for six years. Reagan was twenty years older, and he came out in the cold without a coat, and Gorbachev had a big **overcoat** on, and that was in all the papers. After a while the two of them went for a walk by themselves, to a sort of summer house, where there was a **fire** going. They did not agree about very much. But they had found out that they could talk, and they said that nobody could win a nuclear **war**, and that it must never be fought.",
+      "wiki": "Geneva Summit (1985)",
+      "youtube": "Reagan Gorbachev Geneva summit 1985 news",
+      "source": "https://en.wikipedia.org/wiki/Geneva_Summit_(1985)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Geneva Summit"
+      ]
+    },
+    {
+      "id": "1985-11-20-windows-1",
+      "date": "1985-11-20",
+      "topic": "tech",
+      "text": "20 November saw the very first **Windows**. **Microsoft** had said that it was coming two years before that, and people had begun to make jokes about it. You could have more than one thing on the screen, but they would not go on top of each other, and had to sit side by side, like **tiles**. There was a clock, and a notepad, and a game called **Reversi**, and you could use a mouse if you had one. It was slow. There was hardly anything that you could run on it. A newspaper said that it was like pouring treacle in the **Arctic**. They sold about 500,000 in the first year and a half, and that was not very many, but they did not give up.",
+      "wiki": "Windows 1.0",
+      "youtube": "Windows 1.0 1985 Steve Ballmer",
+      "source": "https://en.wikipedia.org/wiki/Windows_1.0",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1985-11-28-starrcade-85",
+      "date": "1985-11-28",
+      "topic": "wrestling",
+      "text": "28 November saw ***Starrcade***, which was in two places at once, **Greensboro** and Atlanta, and if you were in one you could see the other one on a screen. It was Thanksgiving. **Magnum T. A.** and Tully Blanchard were in a cage, and the only way to win was to make the other man say ***I Quit***. Somebody threw in a wooden chair, and it broke, and there was a sharp piece, and in the end Blanchard said it. **Dusty Rhodes** thought that he had beaten Ric Flair, in the last one, and then they changed their **minds**.",
+      "wiki": "Starrcade (1985)",
+      "youtube": "Starrcade 1985 Magnum TA Tully Blanchard I Quit",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_(1985)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Magnum T. A.",
+        "1985 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1985-11-30-blind-date",
+      "date": "1985-11-30",
+      "topic": "film",
+      "text": "30 November saw the first ***Blind Date***, on ITV, on a Saturday evening. There was somebody on one side of a screen, and three people on the other side, and they were asked questions. Then one of the three was picked, without being **seen**, and the two of them had to go off somewhere together. **Cilla Black** did it. They had tried it first with a comedian, Duncan Norvelle, and that was never shown. There were only ever three **weddings**, and Cilla was at them, and millions of people watched. It lasted for 18 **years**.",
+      "wiki": "Blind Date (British game show)",
+      "youtube": "Blind Date Cilla Black 1985 first episode",
+      "source": "https://en.wikipedia.org/wiki/Blind_Date_(British_game_show)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in British television",
+        "Cilla Black"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19851117/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Good Heart",
+          "by": "Feargal Sharkey"
+        },
+        {
+          "pos": 2,
+          "title": "I'm Your Man",
+          "by": "Wham!"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Break My Heart",
+          "by": "UB40"
+        },
+        {
+          "pos": 4,
+          "title": "The Power of Love",
+          "by": "Jennifer Rush"
+        },
+        {
+          "pos": 5,
+          "title": "Take On Me",
+          "by": "a-ha"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 29 November, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1985-12-21_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Winter Games",
+          "by": "US Gold / Epyx"
+        },
+        {
+          "pos": 2,
+          "title": "Monty on the Run",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 3,
+          "title": "Elite",
+          "by": "Firebird"
+        },
+        {
+          "pos": 4,
+          "title": "The Way of the Exploding Fist",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 5,
+          "title": "Formula 1 Simulator",
+          "by": "Mastertronic"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 November 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 November 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19851115&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Letter to Brezhnev",
+          "by": "£302,854, new"
+        },
+        {
+          "pos": 2,
+          "title": "My Beautiful Laundrette",
+          "by": "£269,686, new"
+        },
+        {
+          "pos": 3,
+          "title": "Prizzi's Honor",
+          "by": "£237,535, new"
+        },
+        {
+          "pos": 4,
+          "title": "Peter Pan",
+          "by": "£129,058, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Mad Max Beyond Thunderdome",
+          "by": "£128,382, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Paradroid",
+    "developer": "Andrew Braybrook",
+    "publisher": "Hewson Consultants",
+    "platforms": [
+      "Commodore 64"
+    ],
+    "genre": "Shooter",
+    "headline": "You Are A Small Hat, And You Are In Charge",
+    "gameplay": "Some spaceships are full of **robots** that have gone wrong, and you have to get rid of every one of them. You are number **001**, which is the smallest there is. Each of the others has a number, and the higher it is the worse they are. You can shoot them. But if you hold on to one you can take it **over**, and then you are that one, for a time, and have got its guns. To do that you have to win a little game, with wires, against the clock.",
+    "reception": "***Zzap!64*** gave it 97 per cent, and a gold **medal**.",
+    "impact": "Andrew **Braybrook** wrote a diary about making it, and he did *Uridium* after that.",
+    "wiki": "Paradroid",
+    "youtube": "Paradroid C64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Paradroid"
+  }
+};
+window.ALL_DATA['1985-12'] = {
+  "month": "1985-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1985-12-02-philip-larkin",
+      "date": "1985-12-02",
+      "topic": "deaths",
+      "text": "2 December saw **Philip Larkin** die, in Hull, at the age of 63. He was a **poet**, and he was also the librarian at the university, for 30 years, and he did that very well. He did not write a great many **poems**. There is one about a train full of people who have just been married, and there is the one about your mum and **dad**. They had asked him to be Poet Laureate, the year before, and he said no. He asked for his **diaries** to be destroyed, and somebody put all of them through the shredder. They did not do that with his letters, and when those came out people were a good deal upset by **them**.",
+      "wiki": "Philip Larkin",
+      "youtube": "Philip Larkin documentary Monitor John Betjeman",
+      "source": "https://en.wikipedia.org/wiki/Philip_Larkin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-12-06-santa-claus-the-movie",
+      "date": "1985-12-06",
+      "topic": "film",
+      "text": "6 December saw ***Santa Claus: The Movie*** at the top of the chart for the cinemas, and it was still there a week later. It was by the people who had made **Superman**, and it cost somewhere between 30 and 50 million dollars. David **Huddleston** was Father Christmas. **Dudley Moore** was an elf, called Patch, who leaves home, and John **Lithgow** is a very wicked man who makes **toys**. It did not get anything like all of the money back. It only took about 24 million in America. But people here have always had a soft spot for it, and it is on every **Christmas**.",
+      "wiki": "Santa Claus: The Movie",
+      "youtube": "Santa Claus The Movie 1985 Dudley Moore trailer",
+      "source": "https://en.wikipedia.org/wiki/Santa_Claus:_The_Movie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "List of 1985 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-12-07-robert-graves",
+      "date": "1985-12-07",
+      "topic": "deaths",
+      "text": "7 December saw **Robert Graves** die, in **Majorca**, at the age of 90. He had been killed once already. In 1916, on the Somme, he was hit by a piece of a shell, and they put him down as **dead**, and it was a mistake. After the war he wrote *Good-Bye to All **That***, and went abroad. He was a poet, and he wrote *I, **Claudius*** to earn his living. It was on television in 1976, with Derek Jacobi. He wrote about 140 books altogether, and he had eight **children**.",
+      "wiki": "Robert Graves",
+      "youtube": "Robert Graves poet I Claudius interview",
+      "source": "https://en.wikipedia.org/wiki/Robert_Graves",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-12-08-back-to-the-future",
+      "date": "1985-12-08",
+      "topic": "film",
+      "text": "8 December saw the end of the first weekend here for ***Back to the Future***. Michael J. **Fox** goes back to 1955, by accident, in a **DeLorean**, and his mother falls in love with him, and that is a great nuisance. They had wanted him from the start, and he was busy, and so they had Eric **Stoltz**, for some weeks, and then decided that he was not right, and began all over again. At first the time machine was going to be a **refrigerator**. They were afraid that children would climb into theirs. They had been told no more than **forty** times, and it was the biggest film of the year in the whole **world**. In the second one they went to 2015.",
+      "wiki": "Back to the Future",
+      "youtube": "Back to the Future 1985 trailer",
+      "source": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985 in film"
+      ]
+    },
+    {
+      "id": "1985-12-12-ian-stewart",
+      "date": "1985-12-12",
+      "topic": "deaths",
+      "text": "12 December saw **Ian Stewart** die, at the age of 47. He was one of the **Rolling Stones**, and there were really six. He had been there from the very beginning, and played the piano. In 1963 their manager said that six was too many for people to remember, and that he did not look right. So he drove the van. He was with them for the rest of his life, and went on playing on the records, but he would never play anything in a **minor** key. When one came along he lifted up his hands. The others said that he was the one person they really wanted to **please**. There is a little bit of him by himself at the end of *Dirty **Work***.",
+      "wiki": "Ian Stewart (musician)",
+      "youtube": "Ian Stewart Rolling Stones pianist story",
+      "source": "https://en.wikipedia.org/wiki/Ian_Stewart_(musician)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1985-12-14-saving-all-my-love",
+      "date": "1985-12-14",
+      "topic": "music",
+      "text": "14 December saw **Whitney Houston** at No. 1, for the second week, with *Saving All My **Love** for You*. She was 22. Her cousin was Dionne **Warwick**, and her mother was a singer as well, and she was very much against this one, because it was about somebody else's husband. It had been on a record in 1978, by two people who had been in the Fifth Dimension, and nobody had taken any notice. It was No. 1 in America too, and she was given a **Grammy** for it. For the next few years she could hardly bring anything out without its going to the top. The album is still the best-selling first one that any single person has ever **made**.",
+      "wiki": "Saving All My Love for You",
+      "youtube": "Whitney Houston Saving All My Love for You 1985",
+      "source": "https://en.wikipedia.org/wiki/Saving_All_My_Love_for_You",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Whitney Houston",
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1985-12-19-hogan-funk-tampa",
+      "date": "1985-12-19",
+      "topic": "wrestling",
+      "text": "19 December saw **Hulk Hogan** and **Terry Funk** in Tampa, in Florida, for the fourth *Saturday Night's Main **Event***, and Hogan won. Funk was a cowboy, from Texas, and he used to go about with a **branding iron**. Jimmy Hart, who was his manager, tried to interfere, and the Junkyard **Dog** was in the way. It was on television in January. Funk was 41. He **retired** several times after that, and it never lasted long, and he went on until 2017. He was in films as well, and quite often it was with Sylvester **Stallone**. He had tried to beat Hogan all that winter, and he never did.",
+      "wiki": "Terry Funk",
+      "youtube": "Hulk Hogan Terry Funk 1986 Saturday Night Main Event",
+      "source": "https://en.wikipedia.org/wiki/Terry_Funk",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Saturday Night's Main Event",
+        "1985 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1985-12-25-comic-relief-begins",
+      "date": "1985-12-25",
+      "topic": "film",
+      "text": "25 December saw **Comic Relief** begin, and it was in the middle of Noel **Edmonds's** programme, on BBC1. They went over to a camp in **Sudan**, where there were people who had got away from the famine. Lenny **Henry** and Richard **Curtis** had thought of it, and Curtis wrote things for *Blackadder*. The idea was that the comedians should do what Band Aid had done, but be funny. In April they had three nights in a theatre, in London, with Rowan Atkinson and Billy Connolly, and Kate Bush **sang**. The red **noses** came later, in 1988. By 2015 they had raised more than 1.4 billion pounds.",
+      "wiki": "Comic Relief",
+      "youtube": "Comic Relief launch 1985 Noel Edmonds Lenny Henry",
+      "source": "https://en.wikipedia.org/wiki/Comic_Relief",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1985 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1985-12-25-merry-christmas-everyone",
+      "date": "1985-12-25",
+      "topic": "music",
+      "text": "25 December saw **Shakin' Stevens** at No. 1, with *Merry Christmas **Everyone***. He was from Cardiff, and his real name was Michael **Barratt**. They had recorded it the year before, and then heard that **Band Aid** were bringing one out, and thought that it would be much better to wait. So they put it away for twelve months. He had been No. 1 three times already, and this was the last of them. It comes back into the charts nearly every December, and it got to No. 6 in **2020**. The Celebs did it again that year, with Frank Bruno.",
+      "wiki": "Merry Christmas Everyone",
+      "youtube": "Shakin Stevens Merry Christmas Everyone 1985",
+      "source": "https://en.wikipedia.org/wiki/Merry_Christmas_Everyone",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s",
+        "Shakin' Stevens"
+      ]
+    },
+    {
+      "id": "1985-12-26-dian-fossey",
+      "date": "1985-12-26",
+      "topic": "deaths",
+      "text": "26 December saw **Dian Fossey** murdered, in her cabin, on a mountain in **Rwanda**. She was 53. She had been up there since 1967, with the **gorillas**, and there was nobody in the world who knew more about them. They let her sit with them. She had a favourite, called **Digit**, and poachers killed him, and after that she went to war with them. She had nearly a thousand of their **traps** broken up in four months, and she put on masks, and pretended to do **magic**, to frighten them. Nobody has ever been quite sure who did it. The American who was working for her was found guilty, when he was not there, and hardly anybody is **certain** about it. She is buried beside Digit. Sigourney **Weaver** was her in the film.",
+      "wiki": "Dian Fossey",
+      "youtube": "Dian Fossey gorillas Rwanda documentary",
+      "source": "https://en.wikipedia.org/wiki/Dian_Fossey",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Gorillas in the Mist"
+      ]
+    },
+    {
+      "id": "1985-12-31-ricky-nelson",
+      "date": "1985-12-31",
+      "topic": "deaths",
+      "text": "31 December saw **Ricky Nelson** die, when his aeroplane caught fire, in **Texas**. He was 45, and was on his way to sing at a party in Dallas, for New Year's Eve. He had been on the wireless since he was eight, and then on television, with his real mother and father and brother, in a programme about **themselves**. When he was 16 he told a girl that he was going to make a record, because she liked Elvis, and so he had to. After that he had more hits than nearly anybody, and *Hello Mary **Lou*** was one. In 1972 he wrote one about an audience that had **booed** him, and it was a hit as well.",
+      "wiki": "Ricky Nelson",
+      "youtube": "Ricky Nelson Hello Mary Lou Garden Party",
+      "source": "https://en.wikipedia.org/wiki/Ricky_Nelson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19851215/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Saving All My Love for You",
+          "by": "Whitney Houston"
+        },
+        {
+          "pos": 2,
+          "title": "Merry Christmas Everyone",
+          "by": "Shakin' Stevens"
+        },
+        {
+          "pos": 3,
+          "title": "Do They Know It's Christmas?",
+          "by": "Band Aid"
+        },
+        {
+          "pos": 4,
+          "title": "I'm Your Man",
+          "by": "Wham!"
+        },
+        {
+          "pos": 5,
+          "title": "West End Girls",
+          "by": "Pet Shop Boys"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 5 January 1986, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-01-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Commando",
+          "by": "Elite Systems / Capcom"
+        },
+        {
+          "pos": 2,
+          "title": "Yie Ar Kung-Fu",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 3,
+          "title": "They Sold a Million",
+          "by": "Ocean / The Hit Squad"
+        },
+        {
+          "pos": 4,
+          "title": "Rambo",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Elite",
+          "by": "Firebird"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (13–15 December 1985)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 December 1985 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19851213&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Santa Claus: The Movie",
+          "by": "£661,696, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Back to the Future",
+          "by": "£567,498, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Legend",
+          "by": "£318,132, new"
+        },
+        {
+          "pos": 4,
+          "title": "Red Sonja",
+          "by": "£106,379, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Goonies",
+          "by": "£88,530, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Commando",
+    "developer": "Capcom",
+    "publisher": "Elite Systems",
+    "platforms": [
+      "Commodore 64",
+      "ZX Spectrum",
+      "Amstrad CPC",
+      "BBC Micro"
+    ],
+    "genre": "Shooter",
+    "headline": "One Man Against An Entire Army, Going Upwards",
+    "gameplay": "You are **Super Joe**, and somebody has dropped you out of a helicopter, by yourself, and there is an army. You go up the screen, and they come down it. You have a gun that never runs out, and some **grenades**, that do. At the end of each bit there is a pair of gates, and everybody comes out at **once**. The officer who sent them runs away. You get extra points if you shoot him, and you get some for letting **prisoners** go.",
+    "reception": "It had been in the arcades since the **spring**, and the home ones came out in November.",
+    "impact": "It was top of the British chart at **Christmas**.",
+    "wiki": "Commando (video game)",
+    "youtube": "Commando C64 gameplay 1985",
+    "source": "https://en.wikipedia.org/wiki/Commando_(video_game)"
+  }
+};
 window.ALL_DATA['1986-01'] = {
   "month": "1986-01",
   "region": "UK",

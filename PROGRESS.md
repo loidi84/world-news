@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1985:** all 12 months complete, added 24/12/2026
   - **1986:** all 12 months complete, added 24/12/2026
   - **1987:** January to December (all 12 months complete; January to May added 24/12/2026)
   - **1988:** January to December (all 12 months complete)
@@ -27,8 +28,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 300 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 300 months.
+- **Total Archive Size:** 312 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 312 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -47,9 +48,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (300 total)
+## Completed Months (312 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1985-01 | Done | 12 | 3 | *Skool Daze* | first mobile call, sinclair c5, victoria wood seen on tv, red phone boxes, wilfrid brambell, i want to know what love is |
+| 1985-02 | Done | 8 | 3 | *Alien 8* | gibraltar gate opens, i know him so well, clive ponting acquitted, wogan three nights, war to settle the score, eastenders begins |
+| 1985-03 | Done | 11 | 3 | *Everyone’s a Wally* | miners strike ends, gorbachev chosen, al fayed harrods, you spin me round, dr beeching, first wrestlemania |
+| 1985-04 | Done | 11 | 3 | *Dynamite Dan* | max headroom, wham in china, hagler hearns, we are the world, new coke, dennis taylor black ball |
+| 1985-05 | Done | 10 | 3 | *Gradius* | nineteen, bradford fire, first saturday nights main event, ozone hole, brothers in arms, heysel |
+| 1985-06 | Done | 8 | 3 | *The Way of the Exploding Fist* | battle of the beanfield, mengele grave, mcguigan pedroza, a view to a kill, the crowd, brighton bomb charge |
+| 1985-07 | Done | 10 | 3 | *Hang-On* | ruth lawrence, boris becker, rainbow warrior, live aid, amiga launch, steve cram mile |
+| 1985-08 | Done | 10 | 3 | *Fairlight* | into the groove, running up that hill, white house farm, japan air lines 123, heart lung harefield, manchester air disaster |
+| 1985-09 | Done | 10 | 3 | *Super Mario Bros.* | titanic found, ashes 1985, handsworth, jock stein, ryder cup belfry, mexico city earthquake |
+| 1985-10 | Done | 13 | 3 | *Monty on the Run* | kinnock militant, rock hudson, mansell prost brands hatch, achille lauro, les miserables, orson welles yul brynner |
+| 1985-11 | Done | 14 | 3 | *Paradroid* | edge of darkness, kasparov champion, diana travolta, armero, anglo irish agreement, geneva summit |
+| 1985-12 | Done | 11 | 3 | *Commando* | philip larkin, back to the future, saving all my love, comic relief begins, merry christmas everyone, dian fossey |
 | 1986-01 | Done | 12 | 3 | *Uridium* | phil lynott, heseltine walks out, blackadder ii, catchphrase, channel tunnel announced, challenger |
 | 1986-02 | Done | 10 | 3 | *Turbo Esprit* | baby doc flees, savage intercontinental title, halleys comet, sharansky freed, billy ocean tough, marcos flees |
 | 1986-03 | Done | 12 | 3 | *Spindizzy* | bundy attacks hogan, freddie starr hamster, giotto, cliff richard young ones, james cagney, glc abolished |
@@ -529,3 +542,11 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe top 5 (approximate figures). The weekends of 11–13 April, 1–3 August and 5–7 September disagree with Wikipedia's weekly No. 1s, so 18–20 April, 15–17 August and 12–14 September are used instead. All 12 No. 1s shown match.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 11 wrestling stories: Tito Santana, King Kong Bundy, WrestleMania 2, Saturday Night's Main Event, Stan Hansen, The Great American Bash (1986), Paul Orndorff, Saturday Night's Main Event, Magnum T. A., Starrcade '86: The Skywalkers, Saturday Night's Main Event.
+
+## v3.24: all of 1985 added (24/12/2026)
+- **1985:** 128 stories, 12 spotlights and 36 charts. The other 300 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** computerhits.org, which transcribes the charts printed in magazines of the time. Mostly Gallup all-formats charts from Commodore User. Where no all-formats chart was found the month has a chart for one kind of computer, and the label says so: February is BBC Micro and Electron, April is Amstrad. December's is the month to about 5 January 1986, the same chart as January 1986.
+- **Cinema:** 25thframe top 5 (approximate figures). The weekends of 15–17 March, 12–14 April, 12–14 July and 16–18 August disagree with Wikipedia's weekly No. 1s, so 22–24 March, 19–21 April, 5–7 July and 2–4 August are used instead. All 12 No. 1s shown match.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 13 wrestling stories: Paul Luty, The War to Settle the Score, WrestleMania I, 1985 in professional wrestling, Saturday Night's Main Event, 1985 in professional wrestling, The Great American Bash, 1985 in professional wrestling, World of Sport (British TV programme), Saturday Night's Main Event, The Wrestling Classic, Starrcade (1985), Terry Funk.
