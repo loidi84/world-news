@@ -1,0 +1,288 @@
+{
+  "month": "2005-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-07-02-live-8",
+      "date": "2005-07-02",
+      "topic": "music",
+      "text": "2 July saw ***Live 8***, which was ten concerts on the same day, to tell the rich countries to do something about the **poor** ones. **Bob Geldof** got it up, and it was twenty years since the last time. It was free, in Hyde Park, and began with U2 and **Paul McCartney** doing *Sgt Pepper*. **Pink Floyd** had not all been on a stage together for twenty-four years, as two of them could not stand each other, and they did a few songs, very well. There were so few **Africans** in it that they had to have another one, in Cornwall. Before **Madonna** came on there was a young woman who had been a starving child in the first film.",
+      "wiki": "Live 8",
+      "youtube": "Live 8 Pink Floyd Hyde Park 2005",
+      "source": "https://en.wikipedia.org/wiki/Live_8",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Pink Floyd"
+      ]
+    },
+    {
+      "id": "2005-07-04-deep-impact",
+      "date": "2005-07-04",
+      "topic": "science",
+      "text": "4 July saw the Americans hit a **comet** on purpose. It was called Tempel 1, and it was a long way off and doing no harm. They wanted to see what was **inside**. They let go a lump that weighed as much as five men, and had a great deal of **copper** in it, and got it in the way, and stood back. It went on sending pictures until **three seconds** before. There was far more **dust** than they had thought there would be, so the other half of the machine could not see the hole that it had made. Another one had to go and look at that in **2011**.",
+      "wiki": "Deep Impact (spacecraft)",
+      "youtube": "Deep Impact comet Tempel 1 collision 2005",
+      "source": "https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-07-06-london-wins-2012",
+      "date": "2005-07-06",
+      "topic": "sport",
+      "text": "6 July saw London get the **Olympics** of 2012. It was settled in **Singapore**, and Paris was supposed to be going to have them. New York and Madrid went out, and Moscow before them, and then it was 54 to 50. The man in charge of asking was **Sebastian Coe**, who used to run, and won gold medals for it. An American woman, **Barbara Cassani**, had begun it, and had let him have it halfway through. **Tony Blair** went out there too. Most of it was going to be in **Stratford**, where there was a good deal of old railway and not much else. People were extremely pleased, and it lasted until the next **morning**.",
+      "wiki": "London bid for the 2012 Summer Olympics",
+      "youtube": "London wins 2012 Olympics Singapore announcement",
+      "source": "https://en.wikipedia.org/wiki/London_bid_for_the_2012_Summer_Olympics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-07-london-bombings",
+      "date": "2005-07-07",
+      "topic": "politics",
+      "text": "7 July saw four young men blow themselves up in **London** in the morning rush, three on the Underground and one on a **bus**. They killed **52** people. The three on the trains did it at the same time, just before nine. The bus was in Tavistock Square, nearly an hour later, and the roof came off. The worst was deep down on the Piccadilly line, near **Russell Square**. Three of the four came from round **Leeds**. There was nothing running in the middle of London for most of the day, and thousands of people **walked** home.",
+      "wiki": "7 July 2005 London bombings",
+      "youtube": "7 July 2005 London bombings news",
+      "source": "https://en.wikipedia.org/wiki/7_July_2005_London_bombings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-08-gleneagles",
+      "date": "2005-07-08",
+      "topic": "politics",
+      "text": "8 July saw the end of the meeting at **Gleneagles**, in Scotland, where the heads of eight rich countries had been stopping at a big hotel. Their money men had agreed in June to let eighteen of the poorest off their **debts**, which came to $40 billion, and now they said that they would give a good deal more to **Africa**. **Tony Blair** had to go off to London in the middle, because of the bombs, and came back by helicopter. **President Bush** ran into a policeman on his **bicycle**, and the policeman was the one who was hurt.",
+      "wiki": "31st G8 summit",
+      "youtube": "Gleneagles G8 summit 2005 Africa debt",
+      "source": "https://en.wikipedia.org/wiki/31st_G8_summit",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-07-16-half-blood-prince",
+      "date": "2005-07-16",
+      "topic": "film",
+      "text": "16 July saw ***Harry Potter and the Half-Blood Prince*** come out, at one minute past midnight. It was the sixth. **Nine million** were sold in the first day, all over the world. A shop in Canada sold a few of them a week early, by mistake, and a judge told the people who had bought them that they must not say what was in it, or even **read** it. Somebody very **important** is killed at the end. If you handed yours back unread before the day they gave you a T-shirt. There was one more to come, and it was two years before people got **that**.",
+      "wiki": "Harry Potter and the Half-Blood Prince",
+      "youtube": "Harry Potter Half-Blood Prince midnight launch 2005",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-17-edward-heath",
+      "date": "2005-07-17",
+      "topic": "deaths",
+      "text": "17 July saw **Edward Heath** die at home in Salisbury, aged 89. He was prime minister from **1970** to 1974, and got us into the Common Market, which he had been trying to do since 1960. He had a great deal of trouble with the **miners**, and it finished him. He played the organ, and won the race from Sydney to Hobart in his own **yacht**, and never married. **Margaret Thatcher** threw him out as leader in 1975, and he sat in the House of Commons being cross about it for twenty-six years. They called it the incredible **sulk**.",
+      "wiki": "Edward Heath",
+      "youtube": "Edward Heath obituary 2005",
+      "source": "https://en.wikipedia.org/wiki/Edward_Heath",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-22-de-menezes",
+      "date": "2005-07-22",
+      "topic": "politics",
+      "text": "22 July saw the police kill the wrong man at **Stockwell** tube station. The day before, four more men had tried to blow up London, and their bombs had not gone **off**. One of them lived in the same block as **Jean Charles de Menezes**, a Brazilian electrician of 27, who was on his way to mend a fire alarm. They followed him on to a train and shot him **seven** times in the head. It was said that he had run, and jumped over the barrier. He had not. No policeman was tried for it. The police as a whole were fined, under the law about **health and safety**.",
+      "wiki": "Killing of Jean Charles de Menezes",
+      "youtube": "Jean Charles de Menezes Stockwell 2005",
+      "source": "https://en.wikipedia.org/wiki/Killing_of_Jean_Charles_de_Menezes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "21 July 2005 London attempted bombings"
+      ]
+    },
+    {
+      "id": "2005-07-24-great-american-bash-2005",
+      "date": "2005-07-24",
+      "topic": "wrestling",
+      "text": "24 July saw the **Undertaker** put **Muhammad Hassan** through the stage in Buffalo, and he was never seen again. Hassan was an Arab American, who complained that everyone took him for a terrorist. Early that month they had had some men in **masks** choke the Undertaker with a wire while he prayed. It was shown in America on the seventh of July, the same day as the bombs in **London**. The television people said that they would not have him on any more. He was really **Marc Copani**, an Italian from Syracuse. He gave up wrestling, and became a **headmaster**.",
+      "wiki": "The Great American Bash (2005)",
+      "youtube": "Great American Bash 2005 Muhammad Hassan Undertaker",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Muhammad Hassan (wrestler)"
+      ]
+    },
+    {
+      "id": "2005-07-26-discovery-flies",
+      "date": "2005-07-26",
+      "topic": "science",
+      "text": "26 July saw the **Space Shuttle** go up again, for the first time since the last one had come apart, two and a half years before. That had been because a bit of **foam** fell off and hit the wing. They had spent all the time since then stopping it. When ***Discovery*** went up, a bit of foam fell off. It missed. They said at once that there would be no more until they had really mended it. There were some loose bits sticking out of the **bottom** of it as well, and a man had to go outside and see to them. **Eileen Collins** brought it down safely in California.",
+      "wiki": "STS-114",
+      "youtube": "Space Shuttle Discovery 2005 Eileen Collins",
+      "source": "https://en.wikipedia.org/wiki/STS-114",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-07-28-ira-ends",
+      "date": "2005-07-28",
+      "topic": "politics",
+      "text": "28 July saw the **IRA** say that it had finished. It had gone on for more than thirty years, and killed about seventeen hundred people. A man called **Séanna Walsh**, who had been in the Maze for a long time, read it out on a film, in front of a flag, in a green shirt. Everybody was to put down his gun, and do it all by **politics**. In September a Canadian general said that he had watched them put the lot beyond **use**. There were some who did not agree, and they are at it, in a small way, **still**.",
+      "wiki": "Provisional Irish Republican Army",
+      "youtube": "IRA end armed campaign 2005 statement",
+      "source": "https://en.wikipedia.org/wiki/Provisional_Irish_Republican_Army",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-28-birmingham-tornado",
+      "date": "2005-07-28",
+      "topic": "science",
+      "text": "28 July saw a **tornado** go through Birmingham, in the middle of the afternoon. People do not expect that in **Sparkbrook**. It took the roofs off, and pulled up so many trees that you could not get down some of the streets. **Thirty-nine** people were hurt, and nobody was killed. More than 500 buildings had something wrong with them afterwards, and it cost more than any other that we have ever **had**. There had been a bad one in the same city in **1931**, and there was another that October, less than a **mile** from where this one had been.",
+      "wiki": "2005 Birmingham tornado",
+      "youtube": "Birmingham tornado 2005",
+      "source": "https://en.wikipedia.org/wiki/2005_Birmingham_tornado",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-07-29-tenth-planet",
+      "date": "2005-07-29",
+      "topic": "science",
+      "text": "29 July saw a man in California called **Mike Brown** say that he had found another **planet**, further out than Pluto. It takes 558 years to go round. He called it **Xena**, after a woman with a sword on the television, and its moon Gabrielle, after her friend. NASA said that it was the tenth. Then people began to say that if that was a planet there were going to be dozens. So the next year they all had a **vote**, and decided that it was not one, and that **Pluto** was not either. It is called Eris now, after the goddess of **quarrels**.",
+      "wiki": "Eris (dwarf planet)",
+      "youtube": "Eris tenth planet Mike Brown 2005",
+      "source": "https://en.wikipedia.org/wiki/Eris_(dwarf_planet)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050717/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "You're Beautiful",
+          "by": "James Blunt"
+        },
+        {
+          "pos": 2,
+          "title": "Ghetto Gospel",
+          "by": "2Pac featuring Elton John"
+        },
+        {
+          "pos": 3,
+          "title": "We Belong Together",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 4,
+          "title": "Electricity",
+          "by": "Elton John"
+        },
+        {
+          "pos": 5,
+          "title": "Crazy Chick",
+          "by": "Charlotte Church"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 16 July, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-july-16th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Madagascar",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Destroy All Humans!",
+          "by": "PlayStation 2 / Xbox"
+        },
+        {
+          "pos": 3,
+          "title": "Juiced",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Medal of Honor: European Assault",
+          "by": "PlayStation 2 / Xbox / GameCube"
+        },
+        {
+          "pos": 5,
+          "title": "God of War",
+          "by": "PlayStation 2"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 July 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 July 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050701&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "War of the Worlds",
+          "by": "£8,644,787, new"
+        },
+        {
+          "pos": 2,
+          "title": "Batman Begins",
+          "by": "£1,370,100, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Mr. & Mrs. Smith",
+          "by": "£727,703, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars: Episode III – Revenge of the Sith",
+          "by": "£344,882, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "A Lot Like Love",
+          "by": "£254,883, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "God of War",
+    "developer": "Santa Monica Studio",
+    "publisher": "Sony",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Cross With Everybody",
+    "gameplay": "**Kratos** is a Greek, and is always in a temper. He has two swords on the ends of **chains**, and the chains go round his arms, and he swings them round and round. He is after **Ares**, who tricked him into killing his own family. Between the fights there are things to push and pull and work out, and some long falls. When something very big has had about enough, a **button** comes up on the screen, and if you are quick you pull its head off. The first of these is a sea monster called the **Hydra**.",
+    "reception": "The critics could find next to nothing the matter with it. Several of them said that it made all the others look rather **small**.",
+    "impact": "The man who thought of it, **David Jaffe**, wanted people to feel like a beast that had been let out. There have been a good many since. In the later ones he has a **beard** and a little boy, and is sorry.",
+    "wiki": "God of War (2005 video game)",
+    "youtube": "God of War PS2 2005 trailer",
+    "source": "https://en.wikipedia.org/wiki/God_of_War_(2005_video_game)",
+    "also": [
+      "God of War (2018 video game)"
+    ]
+  }
+}

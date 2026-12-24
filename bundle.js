@@ -49109,3 +49109,2991 @@ window.ALL_DATA['2004-12'] = {
     ]
   }
 };
+window.ALL_DATA['2005-01'] = {
+  "month": "2005-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-01-07-carlisle-floods",
+      "date": "2005-01-07",
+      "topic": "science",
+      "text": "7 January saw the beginning of the storm that put **Carlisle** under water. It came across the Atlantic from **Newfoundland**, and by the next morning about **1,800 homes** in the city were flooded. It went on over the North Sea, and there it was a great deal worse. The Swedes gave it a name, **Gudrun**, and it blew down seventy-five million cubic metres of **trees**. It got to Latvia and Estonia on the ninth. In Britain we did not go in for **names** then, so nobody in Carlisle knew that they had been flooded by a Gudrun.",
+      "wiki": "Cyclone Gudrun",
+      "youtube": "Carlisle floods January 2005",
+      "source": "https://en.wikipedia.org/wiki/Cyclone_Gudrun",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-01-08-jerry-springer-opera",
+      "date": "2005-01-08",
+      "topic": "music",
+      "text": "8 January saw BBC Two put on ***Jerry Springer: The Opera***. It had been in the theatre for some time and nobody had minded much. By the day before it was on, more than **47,000** people had complained about it, which was more than had ever complained about anything, and none of them could have seen it yet. The bother was the second half, which has **Jesus** and the Devil in it, on a chat show. A body called **Christian Voice** stood outside nine BBC offices with placards. Later they tried to have the head of the BBC up for **blasphemy**, and did not manage it.",
+      "wiki": "Jerry Springer: The Opera",
+      "youtube": "Jerry Springer The Opera BBC2 2005",
+      "source": "https://en.wikipedia.org/wiki/Jerry_Springer:_The_Opera",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-01-11-ipod-shuffle",
+      "date": "2005-01-11",
+      "topic": "tech",
+      "text": "11 January saw **Apple** bring out the ***iPod Shuffle***. It weighed less than an ounce, and looked like a packet of chewing gum. There was no **screen** on it, so you could not tell what was coming next, and could not do much about it. They said that this was the point. They had a small **computer** out on the same day, called the Mac mini, and Steve Jobs told everybody that it was the cheapest Mac there had ever been, as if that had been what stopped them. The mini is still going, and the Shuffle is **not**.",
+      "wiki": "IPod Shuffle",
+      "youtube": "iPod shuffle 2005 Steve Jobs Macworld",
+      "source": "https://en.wikipedia.org/wiki/IPod_Shuffle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Mac Mini"
+      ]
+    },
+    {
+      "id": "2005-01-13-prince-harry-costume",
+      "date": "2005-01-13",
+      "topic": "politics",
+      "text": "13 January saw everybody looking at a photograph of **Prince Harry**, who was 20, at a fancy dress party in **Wiltshire**. You were supposed to come as something colonial or native. He had come as a German soldier, one of the ones that were sent to **Africa**, and he had a swastika on his arm. It was a fortnight before the sixtieth anniversary of **Auschwitz**. You would have thought that somebody might have said something as he went out. The newspapers said a good deal. He went to **Sandhurst** himself after that, and was in the Army for ten years, the proper one.",
+      "wiki": "Prince Harry, Duke of Sussex",
+      "youtube": "Prince Harry costume 2005 The Sun",
+      "source": "https://en.wikipedia.org/wiki/Prince_Harry,_Duke_of_Sussex",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Auschwitz concentration camp"
+      ]
+    },
+    {
+      "id": "2005-01-14-huygens-titan",
+      "date": "2005-01-14",
+      "topic": "science",
+      "text": "14 January saw something from Earth come down on **Titan**, which is one of the moons of Saturn. It was called ***Huygens***, and it was European. It had gone all the way out there with an American one, and been let go on **Christmas Day**. It came down by parachute, taking pictures, and landed among some orange pebbles, which were made of **ice**. It went on talking for about **90 minutes**. Nothing had ever been landed so far away, and nothing has been since. The parachutes were made by a British firm that is better known for **ejector seats**.",
+      "wiki": "Huygens (spacecraft)",
+      "youtube": "Huygens landing Titan 2005",
+      "source": "https://en.wikipedia.org/wiki/Huygens_(spacecraft)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Martin-Baker"
+      ]
+    },
+    {
+      "id": "2005-01-18-airbus-a380",
+      "date": "2005-01-18",
+      "topic": "business",
+      "text": "18 January saw the **Airbus A380** let out of its shed in Toulouse. It is the largest thing that has ever carried **passengers** in the air. It has two floors, all the way along, and there is room for 853 people if nobody minds, though it is usually about **525**. It flew for the first time in **April**, with six men in it. The engines on that one were by Rolls-Royce. The people who ride in it are very fond of it, and the people who have to fill it are not. They stopped making it in **2021**.",
+      "wiki": "Airbus A380",
+      "youtube": "Airbus A380 unveiled Toulouse 2005",
+      "source": "https://en.wikipedia.org/wiki/Airbus_A380",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-01-23-johnny-carson",
+      "date": "2005-01-23",
+      "topic": "deaths",
+      "text": "23 January saw **Johnny Carson** die in Los Angeles, aged 79. He did ***The Tonight Show*** in America from 1962 until 1992. He came out from behind a curtain, told some jokes, and then sat at a desk while people came and talked to him, and every other man who has sat at a **desk** since has been doing him. Nobody here saw much of it. He had something wrong with his lungs, and had said so, and had said also that he was **not** dying of it. When he stopped, he stopped altogether, and was hardly **seen** again.",
+      "wiki": "Johnny Carson",
+      "youtube": "Johnny Carson Tonight Show best moments",
+      "source": "https://en.wikipedia.org/wiki/Johnny_Carson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-01-23-celebrity-big-brother-bez",
+      "date": "2005-01-23",
+      "topic": "film",
+      "text": "23 January saw **Bez** win *Celebrity Big Brother*. In the **Happy Mondays** he had not sung or played anything, but danced about and shook things. He got 54 per cent of the vote, and **£50,000**. **Brigitte Nielsen**, who used to be married to Sylvester Stallone, had been in there for some days when the door opened and it was his mother, **Jackie**. They had not been getting on. In the end they made it up. **Germaine Greer** was in it as well, and walked out after a few days, and nobody has ever quite got over her going **in**.",
+      "wiki": "Celebrity Big Brother (British TV series) series 3",
+      "youtube": "Celebrity Big Brother 2005 Bez wins",
+      "source": "https://en.wikipedia.org/wiki/Celebrity_Big_Brother_(British_TV_series)_series_3",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-01-30-royal-rumble-2005",
+      "date": "2005-01-30",
+      "topic": "wrestling",
+      "text": "30 January saw the Royal Rumble come down to **Batista** and **John Cena**, and they fell over the top rope together, and landed at the same moment. That was not what had been arranged. **Vince McMahon**, who owns the lot, came marching down in a rage to sort it out. He caught his knees on the edge of the ring as he got in, and tore the big muscles in **both** his legs, and that had not been arranged either. So they did it **again**, and Batista won.",
+      "wiki": "Royal Rumble (2005)",
+      "youtube": "Royal Rumble 2005 Batista John Cena Vince McMahon",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-01-30-iraq-election",
+      "date": "2005-01-30",
+      "topic": "politics",
+      "text": "30 January saw the people of **Iraq** vote for a parliament. About **8.4 million** of them did, which was 58 in every hundred. That was a good many more than had been expected, as they had been told that they might be killed for it, and some were. You had your finger dipped in **purple** ink, so that you could not do it twice, and people held theirs up for the cameras. But the **Sunnis** mostly stayed at home. In one province, Anbar, it was **two** in every hundred, and that was where the trouble was going to be.",
+      "wiki": "January 2005 Iraqi parliamentary election",
+      "youtube": "Iraq election January 2005 purple finger",
+      "source": "https://en.wikipedia.org/wiki/January_2005_Iraqi_parliamentary_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "One Night/I Got Stung",
+          "by": "Elvis Presley"
+        },
+        {
+          "pos": 2,
+          "title": "Empty Souls",
+          "by": "Manic Street Preachers"
+        },
+        {
+          "pos": 3,
+          "title": "Somebody Told Me",
+          "by": "The Killers"
+        },
+        {
+          "pos": 4,
+          "title": "Against All Odds",
+          "by": "Steve Brookstein"
+        },
+        {
+          "pos": 5,
+          "title": "Staring at the Sun",
+          "by": "Rooster"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 15 January, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-january-15th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Need for Speed: Underground 2",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Grand Theft Auto: San Andreas",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Simpsons: Hit & Run",
+          "by": "PlayStation 2 / Xbox / GameCube / PC"
+        },
+        {
+          "pos": 4,
+          "title": "FIFA Football 2005",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "The Incredibles",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 January 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 January 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050107&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "White Noise",
+          "by": "£1,787,478, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Aviator",
+          "by": "£1,314,946, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Alexander",
+          "by": "£1,200,083, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Incredibles",
+          "by": "£974,056, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Lemony Snicket's A Series of Unfortunate Events",
+          "by": "£969,252, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Resident Evil 4",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "platforms": [
+      "GameCube"
+    ],
+    "genre": "Survival horror",
+    "headline": "The Villagers Are Not Themselves",
+    "gameplay": "**Leon** has been sent to a village in Spain to look for the American president's **daughter**. The people there are cross about something, and they come at you in a crowd. There are always more of them than you thought. The great change was that you look over his **shoulder** now, close to, and point with a red dot. Before that you were watched from up in a corner of the room, and could not see what was coming. When you have found her you have to look after her as well, which is a good deal **harder**.",
+    "reception": "It is on most people's lists of the best games there have **ever** been, and the bit in the village at the beginning is the one that they all go on about.",
+    "impact": "It was only going to be on the **GameCube**, and that lasted until about the end of the year. Almost every game with a gun in it since then has put you behind somebody's **shoulder**. They made the whole thing again in 2023.",
+    "wiki": "Resident Evil 4",
+    "youtube": "Resident Evil 4 GameCube village gameplay",
+    "source": "https://en.wikipedia.org/wiki/Resident_Evil_4",
+    "also": [
+      "Resident Evil 4 (2023 video game)"
+    ]
+  }
+};
+window.ALL_DATA['2005-02'] = {
+  "month": "2005-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-02-02-max-schmeling",
+      "date": "2005-02-02",
+      "topic": "deaths",
+      "text": "2 February saw **Max Schmeling** die, aged **99**. He was a German, and the heavyweight champion of the world from 1930 to 1932. In 1936 he knocked out **Joe Louis**, whom nobody had beaten. He had sat and looked at films of him, over and over, until he saw what he did **wrong**. The Nazis were delighted. In 1938 they did it again, and Louis finished him in the **first round**, and after that the Nazis were not nearly so fond of him. He became friends with **Louis** later on. He did very well out of **Coca-Cola**.",
+      "wiki": "Max Schmeling",
+      "youtube": "Max Schmeling Joe Louis 1936 1938",
+      "source": "https://en.wikipedia.org/wiki/Max_Schmeling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-02-07-ellen-macarthur",
+      "date": "2005-02-07",
+      "topic": "sport",
+      "text": "7 February saw **Ellen MacArthur** get back, having sailed round the world on her own without stopping in **71 days**, 14 hours, 18 minutes and 33 seconds. It was faster than anybody had ever done it. She was 28, and came from **Derbyshire**, which is about as far from the sea as you can get. She had never slept for more than twenty minutes at a time. The boat had three hulls, and was named after a shop that sells **paint**. A Frenchman, Francis Joyon, had had the record before her, and in 2008 he took it **back**. She was made a Dame.",
+      "wiki": "Ellen MacArthur",
+      "youtube": "Ellen MacArthur finishes round the world 2005",
+      "source": "https://en.wikipedia.org/wiki/Ellen_MacArthur",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-02-10-arthur-miller",
+      "date": "2005-02-10",
+      "topic": "deaths",
+      "text": "10 February saw **Arthur Miller** die in Connecticut, aged 89. It was fifty-six years to the day since ***Death of a Salesman*** opened on Broadway. He also wrote *The Crucible*, which is about hunting **witches** in Salem. It is really about a committee in Washington that was hunting **communists** at the time, and they saw that quite well, and sent for him. He would not tell them any names. He was married to **Marilyn Monroe** for five years, and everybody who met him wanted to ask about that, and was too **polite**.",
+      "wiki": "Arthur Miller",
+      "youtube": "Arthur Miller interview Death of a Salesman",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Miller",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Crucible"
+      ]
+    },
+    {
+      "id": "2005-02-14-youtube-begins",
+      "date": "2005-02-14",
+      "topic": "tech",
+      "text": "14 February saw three men who had worked at **PayPal** put down a name for a website, ***YouTube***. They were Chad Hurley, Steve Chen and Jawed Karim. They used to say that they had thought of it after a **dinner party**, when they could not send each other the film of it. Karim says that there was no dinner party, and that he was not at it. The first thing on it was him at the **zoo** in San Diego, and you can still see it. **Google** bought the whole thing the next year for $1.65 billion.",
+      "wiki": "YouTube",
+      "youtube": "Me at the zoo first YouTube video",
+      "source": "https://en.wikipedia.org/wiki/YouTube",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-02-14-hariri-killed",
+      "date": "2005-02-14",
+      "topic": "politics",
+      "text": "14 February saw **Rafic Hariri** killed in Beirut by a bomb in a van, as his cars went by. Twenty-one others died too. He had been prime minister of **Lebanon** for a long time, and had put up a good deal of it again after the war there. Everybody thought that the **Syrians** had had it done. They had had soldiers in the country for about thirty years. So many people came out into the middle of Beirut, day after day, that the soldiers went **home**, by the end of April. Nobody had thought that they would.",
+      "wiki": "Assassination of Rafic Hariri",
+      "youtube": "Rafic Hariri assassination Beirut 2005",
+      "source": "https://en.wikipedia.org/wiki/Assassination_of_Rafic_Hariri",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Cedar Revolution",
+        "Rafic Hariri"
+      ]
+    },
+    {
+      "id": "2005-02-16-kyoto",
+      "date": "2005-02-16",
+      "topic": "science",
+      "text": "16 February saw the **Kyoto Protocol** come into force. It had been written in 1997, and in it a number of rich countries promised to put out less **gas**. It could not start until enough of them had signed, and it was the **Russians** who made up the number, the November before. The **Americans** never did ratify it. The Canadians did, and then thought better of it. Thirty-six countries kept it up to the end. Countries like China had not had to promise **anything**.",
+      "wiki": "Kyoto Protocol",
+      "youtube": "Kyoto Protocol 2005 comes into force",
+      "source": "https://en.wikipedia.org/wiki/Kyoto_Protocol",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-02-18-hunting-ban",
+      "date": "2005-02-18",
+      "topic": "politics",
+      "text": "18 February saw it become against the law to hunt a **fox** with a pack of dogs in England and Wales. The Commons had wanted this for years, and the **Lords** had not. You could still take the dogs out after a **scent** that somebody had laid on the ground, and the hunts said that this was what they were doing. If a fox happened to get in the way it could hardly be helped. When people are asked about it now, about three in every four say that they do not want it **back**.",
+      "wiki": "Hunting Act 2004",
+      "youtube": "fox hunting ban February 2005",
+      "source": "https://en.wikipedia.org/wiki/Hunting_Act_2004",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-02-20-hunter-s-thompson",
+      "date": "2005-02-20",
+      "topic": "deaths",
+      "text": "20 February saw **Hunter S. Thompson** shoot himself at home in Colorado, aged 67. He wrote for magazines, and was sent out to report on things, and generally came back with a story about **himself**. *Fear and Loathing in Las Vegas* is the one that people have read. In August they put his **ashes** in a cannon, on top of a tower 153 feet high in the shape of a **fist**, and fired them off. It cost $3 million, and **Johnny Depp** paid. He said that he only wanted his friend to have what he had **asked** for.",
+      "wiki": "Hunter S. Thompson",
+      "youtube": "Hunter S. Thompson funeral cannon",
+      "source": "https://en.wikipedia.org/wiki/Hunter_S._Thompson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-02-20-no-way-out-2005",
+      "date": "2005-02-20",
+      "topic": "wrestling",
+      "text": "20 February saw a **cage** match in Pittsburgh with **barbed wire** along the top, so that nobody should climb out. **John Bradshaw Layfield** had the title, and was put in with the **Big Show**, who weighs about as much as three people. The Big Show picked him up by the neck, on the top rope, and threw him down so hard that he went through the **floor**. This turned out to be a mistake. It meant that Layfield was **outside** the cage, so he had won.",
+      "wiki": "No Way Out (2005)",
+      "youtube": "No Way Out 2005 barbed wire steel cage JBL Big Show",
+      "source": "https://en.wikipedia.org/wiki/No_Way_Out_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2005-02-27-oscars-million-dollar-baby",
+      "date": "2005-02-27",
+      "topic": "film",
+      "text": "27 February saw ***Million Dollar Baby*** win the Oscar for best picture. It is about a woman who wants to be a **boxer**, and an old man who does not want to teach her, and it is not the sort of film that you think it is going to be. **Clint Eastwood** directed it, and was in it, and wrote the music. **Hilary Swank** won for it. **Martin Scorsese** had made *The Aviator*, and it got more Oscars than anything else that night, but he still had not had one **himself**. Jamie Foxx won for being **Ray Charles**.",
+      "wiki": "77th Academy Awards",
+      "youtube": "Million Dollar Baby Oscars 2005 Clint Eastwood",
+      "source": "https://en.wikipedia.org/wiki/77th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Million Dollar Baby"
+      ]
+    },
+    {
+      "id": "2005-02-27-league-cup-2005",
+      "date": "2005-02-27",
+      "topic": "sport",
+      "text": "27 February saw **Chelsea** win the League Cup against Liverpool in Cardiff, 3–2, after extra time. **José Mourinho** had only been there since the summer. Liverpool had scored inside the first **minute**, and held on to it for more than an hour. Then **Steven Gerrard**, their captain, went up to head a free kick away, and headed it into his own goal. Mourinho put his finger to his **lips**, in front of the Liverpool supporters, and was sent to sit somewhere **else**. He said that he had meant it for the newspapers.",
+      "wiki": "2005 Football League Cup final",
+      "youtube": "Liverpool Chelsea 2005 League Cup final Mourinho",
+      "source": "https://en.wikipedia.org/wiki/2005_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050213/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sometimes You Can't Make It on Your Own",
+          "by": "U2"
+        },
+        {
+          "pos": 2,
+          "title": "Wooden Heart",
+          "by": "Elvis Presley"
+        },
+        {
+          "pos": 3,
+          "title": "Like Toy Soldiers",
+          "by": "Eminem"
+        },
+        {
+          "pos": 4,
+          "title": "Soldier",
+          "by": "Destiny's Child featuring T.I. & Lil Wayne"
+        },
+        {
+          "pos": 5,
+          "title": "Almost Here",
+          "by": "Brian McFadden & Delta Goodrem"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 19 February, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-february-19th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mercenaries: Playground of Destruction",
+          "by": "PlayStation 2 / Xbox"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars: Knights of the Old Republic II – The Sith Lords",
+          "by": "Xbox / PC"
+        },
+        {
+          "pos": 3,
+          "title": "The SpongeBob SquarePants Movie",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Sonic Mega Collection Plus",
+          "by": "PlayStation 2 / Xbox"
+        },
+        {
+          "pos": 5,
+          "title": "Need for Speed: Underground 2",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 February 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 February 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050204&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Meet the Fockers",
+          "by": "£4,588,360, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Ocean's Twelve",
+          "by": "£3,394,100, new"
+        },
+        {
+          "pos": 3,
+          "title": "Racing Stripes",
+          "by": "£1,145,965, new"
+        },
+        {
+          "pos": 4,
+          "title": "Closer",
+          "by": "£513,241, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Sideways",
+          "by": "£401,522, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mercenaries: Playground of Destruction",
+    "developer": "Pandemic Studios",
+    "publisher": "LucasArts",
+    "platforms": [
+      "PlayStation 2",
+      "Xbox"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Fifty-two Cards and an Air Force",
+    "gameplay": "A general has taken over **North Korea**, and has some rockets. You are sent in by a company, for money. There is a **pack of cards** with the faces of all his men on it, as there was in Iraq, and you go round and collect them, and the live ones are worth more. The Chinese, the Russians, the South Koreans and the **Allies** will all give you work, and none of them likes the others. If you get into one of their cars they take you for one of **them**. You can also ring up and have things **bombed**.",
+    "reception": "The critics liked it, and mostly for how well everything blew **up**. One of them said that the explosions were, if anything, a bit too much.",
+    "impact": "It went to **number one** here. There was a second one, in **Venezuela**, in 2008. The people who made both of them were shut down the **next year**.",
+    "wiki": "Mercenaries: Playground of Destruction",
+    "youtube": "Mercenaries Playground of Destruction PS2 trailer",
+    "source": "https://en.wikipedia.org/wiki/Mercenaries:_Playground_of_Destruction",
+    "also": [
+      "Mercenaries 2: World in Flames",
+      "Pandemic Studios"
+    ]
+  }
+};
+window.ALL_DATA['2005-03'] = {
+  "month": "2005-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-03-03-globalflyer",
+      "date": "2005-03-03",
+      "topic": "science",
+      "text": "3 March saw **Steve Fossett** land in Kansas, where he had started from **67 hours** before. In between he had flown round the world, by himself, without stopping and without any more **petrol**. Nobody had done that. He was an American, very rich, and had already done it in a **balloon**, after trying six times. The aeroplane was nearly all fuel tank, and was built by the same man who had just sent one up into **space**. In 2007 he went out for a short flight in Nevada, and did not come **back**.",
+      "wiki": "Virgin Atlantic GlobalFlyer",
+      "youtube": "Steve Fossett GlobalFlyer 2005 landing",
+      "source": "https://en.wikipedia.org/wiki/Virgin_Atlantic_GlobalFlyer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Steve Fossett"
+      ]
+    },
+    {
+      "id": "2005-03-10-dave-allen",
+      "date": "2005-03-10",
+      "topic": "deaths",
+      "text": "10 March saw **Dave Allen** die in his sleep in Kensington, aged 68. He was an Irishman, and sat on a high **stool** with a glass and a cigarette, and told you stories. A good many were about **priests**. The top was missing from one of his fingers. He said that it had been eaten away by strong drink, from being dipped in his glass, but it was most likely a **machine**. At the end he always said good night, and thank you, and may your **God** go with you, and he did not say which one.",
+      "wiki": "Dave Allen (comedian)",
+      "youtube": "Dave Allen at Large best of",
+      "source": "https://en.wikipedia.org/wiki/Dave_Allen_(comedian)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-03-16-school-dinners",
+      "date": "2005-03-16",
+      "topic": "film",
+      "text": "16 March saw the last of ***Jamie's School Dinners***. **Jamie Oliver** had gone to a school in Greenwich to see what the children were given to eat, and it was a thing called a **Turkey Twizzler**. He got them to have something with a vegetable in it, and they would not eat it. The head dinner lady was called **Nora**, and was not afraid of him in the least. By the end of the month **271,677** people had signed something about it, and he took it to Downing Street. The Twizzlers were taken off a good many **menus**.",
+      "wiki": "Jamie's School Dinners",
+      "youtube": "Jamie's School Dinners Turkey Twizzlers 2005",
+      "source": "https://en.wikipedia.org/wiki/Jamie's_School_Dinners",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-03-19-wales-grand-slam",
+      "date": "2005-03-19",
+      "topic": "sport",
+      "text": "19 March saw **Wales** beat Ireland in Cardiff, 32–20, and win the **Grand Slam**. They had not done that since **1978**. They had started off by beating England, 11–9, with a kick by **Gavin Henson**, and they had not beaten England since 1999. They then won in **Rome**, Paris and Edinburgh. Nobody had ever won it before with more games **away** than at home. They had not beaten Ireland in Cardiff for so long that the ground they last did it in had been knocked down.",
+      "wiki": "2005 Six Nations Championship",
+      "youtube": "Wales Grand Slam 2005 Ireland Cardiff",
+      "source": "https://en.wikipedia.org/wiki/2005_Six_Nations_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Gavin Henson"
+      ]
+    },
+    {
+      "id": "2005-03-20-amarillo",
+      "date": "2005-03-20",
+      "topic": "music",
+      "text": "20 March saw ***(Is This the Way to) Amarillo*** go to number one, for **Comic Relief**. **Tony Christie** had first sung it in 1971, and it had not done much here. In the film that went with it you do not hear anybody else, but **Peter Kay** walks along pretending to, with a great many people off the television. Hardly anybody has ever found out what is in Amarillo. It is in **Texas**, and it is a girl called Marie. It stopped at the top for **seven weeks**, and was the best-selling single of the year.",
+      "wiki": "(Is This the Way to) Amarillo",
+      "youtube": "Peter Kay Is This the Way to Amarillo Comic Relief 2005",
+      "source": "https://en.wikipedia.org/wiki/(Is_This_the_Way_to)_Amarillo",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-03-20-eddie-rey",
+      "date": "2005-03-20",
+      "topic": "wrestling",
+      "text": "20 March saw the wrestlers busy pretending to be in **films**. There was a big show coming in Hollywood, and to tell people about it they had done their own versions of the famous ones. There was a ***Pulp Fiction***, and a *Braveheart*, and **Eugene** as Forrest Gump, sitting on a bench. They were a good deal better at it than anybody had expected. The show itself was on the third of April, and **every ticket** had gone in less than a minute. **Batista** was going to have a match with Triple H at it, who used to be his friend.",
+      "wiki": "WrestleMania 21",
+      "youtube": "WrestleMania 21 Goes Hollywood trailers",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_21",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2005-03-24-psp-america",
+      "date": "2005-03-24",
+      "topic": "games",
+      "text": "24 March saw Sony's ***PlayStation Portable*** come out in America. It had a large, beautiful **screen**, and could do nearly what the one under the television did. You could also watch films on it, on a little disc that would not go in anything else, and the first lot of them came with ***Spider-Man 2***. It was going to finish **Nintendo** off. We did not get it until the first of September, when it cost **£179**. They sold about 80 million of them, and Nintendo sold nearly twice as many of **theirs**.",
+      "wiki": "PlayStation Portable",
+      "youtube": "PSP launch 2005 commercial",
+      "source": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Nintendo DS"
+      ]
+    },
+    {
+      "id": "2005-03-26-doctor-who-returns",
+      "date": "2005-03-26",
+      "topic": "film",
+      "text": "26 March saw ***Doctor Who*** come back, after more than fifteen years. **Christopher Eccleston** was the Doctor, and **Billie Piper**, who had been a singer, was a girl called Rose who worked in a shop. The **dummies** in the window come alive and chase her. Nearly eleven million people watched it, and that was more than for any since **1979**. In some places the first few minutes had **Graham Norton** talking over them, from another programme, by mistake. Eccleston had made up his mind to **leave** before any of it had been shown.",
+      "wiki": "Rose (Doctor Who episode)",
+      "youtube": "Doctor Who Rose 2005 trailer",
+      "source": "https://en.wikipedia.org/wiki/Rose_(Doctor_Who_episode)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Doctor Who series 1"
+      ]
+    },
+    {
+      "id": "2005-03-26-james-callaghan",
+      "date": "2005-03-26",
+      "topic": "deaths",
+      "text": "26 March saw **James Callaghan** die, the day before he would have been **93**. No prime minister had ever lived so long. He had left school early and worked for the Inland Revenue, and he had all four of the big jobs, one after another, and nobody else ever has. He was in at Number 10 from **1976** to 1979. In the winter of all the **strikes** he came home from a meeting in Guadeloupe, and the ***Sun*** said that he had said: crisis, what crisis? He had **not**. His wife, Audrey, had died eleven days before him.",
+      "wiki": "James Callaghan",
+      "youtube": "James Callaghan obituary 2005",
+      "source": "https://en.wikipedia.org/wiki/James_Callaghan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-03-31-terri-schiavo",
+      "date": "2005-03-31",
+      "topic": "politics",
+      "text": "31 March saw **Terri Schiavo** die in Florida, aged 41. Her heart had stopped in **1990**, and the doctors said that she would never know anything again. Her husband said that she would not have wanted to be kept like that. Her mother and father said that he and the doctors were **wrong**. It went to one court after another for **seven years**, and the feeding tube was taken out, and put back, and taken out. At the end Congress passed a law just for her, and President **Bush** went back to Washington specially to sign it. The judges did not **change** their minds.",
+      "wiki": "Terri Schiavo case",
+      "youtube": "Terri Schiavo case news 2005",
+      "source": "https://en.wikipedia.org/wiki/Terri_Schiavo_case",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050313/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "All About You/You've Got a Friend",
+          "by": "McFly"
+        },
+        {
+          "pos": 2,
+          "title": "Good Luck Charm",
+          "by": "Elvis Presley"
+        },
+        {
+          "pos": 3,
+          "title": "Falling Stars",
+          "by": "Sunset Strippers"
+        },
+        {
+          "pos": 4,
+          "title": "Dakota",
+          "by": "Stereophonics"
+        },
+        {
+          "pos": 5,
+          "title": "Over and Over",
+          "by": "Nelly featuring Tim McGraw"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 19 March, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-march-19th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gran Turismo 4",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Street",
+          "by": "PlayStation 2 / Xbox / GameCube"
+        },
+        {
+          "pos": 3,
+          "title": "Brothers in Arms: Road to Hill 30",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Championship Manager 5",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Resident Evil 4",
+          "by": "GameCube"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 March 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 March 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050304&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Boogeyman",
+          "by": "£788,439, new"
+        },
+        {
+          "pos": 2,
+          "title": "Hide and Seek",
+          "by": "£674,674, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Meet the Fockers",
+          "by": "£647,542, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Shall We Dance?",
+          "by": "£395,146, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Hotel Rwanda",
+          "by": "£381,601, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gran Turismo 4",
+    "developer": "Polyphony Digital",
+    "publisher": "Sony",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "genre": "Racing",
+    "headline": "Seven Hundred Cars and No Scratches",
+    "gameplay": "There are more than **700 cars** in it, and the oldest is from 1886, and a man could run past it. You begin with something second-hand, and before you can go in for anything good you have to pass your **test**, several times over, by stopping in the right place. If you would sooner not drive you can be the man in the **pits**, and tell somebody else to. You can also take the car off to the **Grand Canyon** and photograph it. People have spent whole weekends on that and not raced at all.",
+    "reception": "The marks were very good. Everybody minded the same thing, which was that you can hit a wall at a hundred miles an hour and there is not a **scratch** on you.",
+    "impact": "It had been put off for more than a **year and a half**, and even then the part where you could race against other people down the telephone had been left out. It was one of the best-selling games here that **year**.",
+    "wiki": "Gran Turismo 4",
+    "youtube": "Gran Turismo 4 PS2 intro",
+    "source": "https://en.wikipedia.org/wiki/Gran_Turismo_4"
+  }
+};
+window.ALL_DATA['2005-04'] = {
+  "month": "2005-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-04-02-john-paul-ii",
+      "date": "2005-04-02",
+      "topic": "deaths",
+      "text": "2 April saw **Pope John Paul II** die in Rome, aged 84. He was a **Pole**, and had been Pope since **1978**, and had been to **129 countries**. In his time he had been an actor, had gone skiing, and had been shot in the stomach by a Turk, whom he went to see in prison. A good many people think that he did as much as anybody to finish off **communism**. About four million came to Rome for the funeral, on the eighth. He was put in three coffins, one inside another, and some of the crowd shouted for him to be made a **saint** at once.",
+      "wiki": "Pope John Paul II",
+      "youtube": "Pope John Paul II funeral 2005",
+      "source": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Death and funeral of Pope John Paul II"
+      ]
+    },
+    {
+      "id": "2005-04-02-bowyer-dyer",
+      "date": "2005-04-02",
+      "topic": "sport",
+      "text": "2 April saw two men sent off for fighting at **Newcastle**, and they were both on the same side. They were **Lee Bowyer** and **Kieron Dyer**, and the match was against Aston Villa, who were winning. Some of the Villa players had to help pull them apart. As there was already another one off, Newcastle finished with **eight**, and lost 3–0. The club fined Bowyer six weeks' money, and later a court had him too. Dyer was not fined, as he had not thrown the **first** one.",
+      "wiki": "Lee Bowyer",
+      "youtube": "Lee Bowyer Kieron Dyer fight 2005",
+      "source": "https://en.wikipedia.org/wiki/Lee_Bowyer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-04-03-wrestlemania-21",
+      "date": "2005-04-03",
+      "topic": "wrestling",
+      "text": "3 April saw **Batista** beat Triple H, and **John Cena** beat John Bradshaw Layfield, at *WrestleMania* in Los Angeles. They were to be the two biggest for years. **Triple H** had wanted Batista to go after the other title, so he had tried to make him think that Layfield had sent a **car** to run him over, and it had not worked. There was also a new sort of match, with six men and a **ladder**. If you got the case down from the top you could have a go at the champion whenever you liked. **Edge** got it.",
+      "wiki": "WrestleMania 21",
+      "youtube": "WrestleMania 21 Batista Triple H John Cena JBL",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_21",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-04-07-piano-man",
+      "date": "2005-04-07",
+      "topic": "politics",
+      "text": "7 April saw a young man found wandering by the sea at **Sheerness**, in Kent. He would not say anything. They gave him some paper, and he drew a **piano**. So they found him one, and he played it. By May he was in newspapers all over the world as the **Piano Man**, and people rang up from everywhere to say that they knew him, and none of them did. In August he spoke. He was called **Andreas Grassl**, he was 20, and his father was a farmer in Bavaria. He went home, and it was all rather **ordinary**.",
+      "wiki": "Andreas Grassl",
+      "youtube": "Piano Man Sheerness 2005",
+      "source": "https://en.wikipedia.org/wiki/Andreas_Grassl",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-04-08-rover-collapse",
+      "date": "2005-04-08",
+      "topic": "business",
+      "text": "8 April saw **MG Rover** give up at Longbridge, in Birmingham. More than **6,000** people lost their jobs, and a great many others who made bits for them. It was the last big British car firm that was owned by the British. Some businessmen had bought it for **£10** in 2000. There was going to have been a deal with the Chinese, and it fell through. After it was dead, another lot of **Chinese** bought what was left, and took a good part of it home. You can still buy an **MG**.",
+      "wiki": "MG Rover Group",
+      "youtube": "MG Rover Longbridge collapse 2005",
+      "source": "https://en.wikipedia.org/wiki/MG_Rover_Group",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-04-09-charles-camilla",
+      "date": "2005-04-09",
+      "topic": "politics",
+      "text": "9 April saw **Prince Charles** marry **Camilla Parker Bowles** at Windsor, more than thirty years after they had met. It was to have been in the castle, and then it was found that it had better not be, so they went down the road to the **Guildhall**. It was to have been the day before, as well, and that turned out to be the Pope's **funeral**. The Queen did not go to the Guildhall. She came to the church part, and gave them a party. Somebody paid £215 for a slice of the **cake**. They have been King and Queen since 2022.",
+      "wiki": "Wedding of Prince Charles and Camilla Parker Bowles",
+      "youtube": "Prince Charles Camilla wedding 2005 Windsor",
+      "source": "https://en.wikipedia.org/wiki/Wedding_of_Prince_Charles_and_Camilla_Parker_Bowles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-04-09-hedgehunter",
+      "date": "2005-04-09",
+      "topic": "sport",
+      "text": "9 April saw **Hedgehunter** win the Grand National by fourteen lengths, with **Ruby Walsh** on him. This time he was the **favourite**, at 7–1. They had put the race back twenty-five minutes, so that nobody would have to choose between that and the **royal wedding**. There was a woman riding, **Carrie Ford**, and people thought that she might really win it, which nobody had ever thought about a woman before. She was second favourite, and came **fifth**, on Forest Gunner. That was better than thirty-five of the others.",
+      "wiki": "2005 Grand National",
+      "youtube": "Grand National 2005 Hedgehunter Ruby Walsh",
+      "source": "https://en.wikipedia.org/wiki/2005_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-04-19-benedict-xvi",
+      "date": "2005-04-19",
+      "topic": "politics",
+      "text": "19 April saw **Joseph Ratzinger** made Pope, on the second day, after four goes at it. He was a German, and had just turned **78**. He called himself **Benedict XVI**. He had been in charge of what the Church is allowed to think, since 1981, and people who wanted it to think something else were not pleased. As a boy he had been in the **Hitler Youth**, because you had to be. In 2013 he **resigned**, saying that he was too old for it. Nobody had done that since 1415.",
+      "wiki": "Pope Benedict XVI",
+      "youtube": "Pope Benedict XVI elected 2005",
+      "source": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-04-28-hitchhikers-film",
+      "date": "2005-04-28",
+      "topic": "film",
+      "text": "28 April saw ***The Hitchhiker's Guide to the Galaxy*** open here. **Douglas Adams** had been trying to have it made into a film since about 1980, and had died in **2001**, in the middle. The Earth is knocked down to make room for a road, and **Martin Freeman**, whose house was going to be knocked down that morning anyway, is the only man who gets off. **Alan Rickman** is the voice of a very gloomy robot, and there is a song at the beginning by the **dolphins**. It took £4.2 million in a week. That was the most of anything, but not enough for them to make **another**.",
+      "wiki": "The Hitchhiker's Guide to the Galaxy (film)",
+      "youtube": "Hitchhiker's Guide to the Galaxy 2005 trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050417/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "(Is This the Way to) Amarillo",
+          "by": "Tony Christie featuring Peter Kay"
+        },
+        {
+          "pos": 2,
+          "title": "Somewhere Else",
+          "by": "Razorlight"
+        },
+        {
+          "pos": 3,
+          "title": "1, 2 Step",
+          "by": "Ciara featuring Missy Elliott"
+        },
+        {
+          "pos": 4,
+          "title": "The Wonder of You",
+          "by": "Elvis Presley"
+        },
+        {
+          "pos": 5,
+          "title": "Switch",
+          "by": "Will Smith"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 23 April, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/pc/uk-sales-chart-week-ending-april-23rd",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Midnight Club 3: DUB Edition",
+          "by": "PlayStation 2 / Xbox"
+        },
+        {
+          "pos": 2,
+          "title": "Lego Star Wars: The Video Game",
+          "by": "PlayStation 2 / Xbox / PC / Game Boy Advance"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA Street",
+          "by": "PlayStation 2 / Xbox / GameCube"
+        },
+        {
+          "pos": 4,
+          "title": "Splinter Cell: Chaos Theory",
+          "by": "PlayStation 2 / Xbox / GameCube / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Gran Turismo 4",
+          "by": "PlayStation 2"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 April 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 April 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050401&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Ring Two",
+          "by": "£2,062,792, new"
+        },
+        {
+          "pos": 2,
+          "title": "Be Cool",
+          "by": "£1,196,884, new"
+        },
+        {
+          "pos": 3,
+          "title": "Hitch",
+          "by": "£1,073,241, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Robots",
+          "by": "£998,046, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Valiant",
+          "by": "£921,359, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Lego Star Wars: The Video Game",
+    "developer": "Traveller's Tales",
+    "publisher": "Eidos and Giant",
+    "platforms": [
+      "PlayStation 2",
+      "Xbox",
+      "PC"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Everybody Falls to Bits",
+    "gameplay": "It is the three newer ***Star Wars*** films, with nobody speaking, and everybody in it is made of **Lego**. You go along hitting things, and they come apart into little round studs, and you pick these up and spend them at a **café** on being allowed to be somebody else. If you are killed you fall in pieces, lose some of your studs, and are put together again. You cannot really **lose**. Two of you can play it, side by side. Only certain people can open certain **doors**, so you have to keep changing over.",
+    "reception": "It was meant for children, and the critics found that they had been playing it for hours by **themselves**. They thought that it was **funny**, too.",
+    "impact": "It came out before the last of the films did, so it gave away the **end**. There was another the next year, of the three old ones. The same people in Cheshire have been doing it ever since, with *Batman*, *Harry Potter* and everybody **else**.",
+    "wiki": "Lego Star Wars: The Video Game",
+    "youtube": "Lego Star Wars The Video Game 2005 trailer",
+    "source": "https://en.wikipedia.org/wiki/Lego_Star_Wars:_The_Video_Game",
+    "also": [
+      "Traveller's Tales"
+    ]
+  }
+};
+window.ALL_DATA['2005-05'] = {
+  "month": "2005-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-05-05-election-2005",
+      "date": "2005-05-05",
+      "topic": "politics",
+      "text": "5 May saw **Tony Blair** win his third election running. No Labour leader had done that before. But his majority came down from more than 160 to **66**, and he had got in with about 35 votes in every hundred, which is not many. A good deal of it was **Iraq**. The Conservatives, under **Michael Howard**, had gone on a good deal about people coming to live here, and about dirty hospitals. The people who stand at the doors with clipboards had got the majority **exactly** right. Howard said the next day that he was off.",
+      "wiki": "2005 United Kingdom general election",
+      "youtube": "2005 UK general election results night Blair",
+      "source": "https://en.wikipedia.org/wiki/2005_United_Kingdom_general_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-05-05-galloway-bethnal-green",
+      "date": "2005-05-05",
+      "topic": "politics",
+      "text": "5 May saw **George Galloway** win Bethnal Green from Labour, who had thrown him out two years before over **Iraq**. He stood for a party of his own called **Respect**, and it was not a polite campaign. Twelve days later he was in **Washington**, in front of a committee of the Senate, who had said that he had been let have oil by Saddam Hussein. He said that he had met Saddam exactly as many times as **Donald Rumsfeld** had, only Rumsfeld went to sell him guns. They are not used to that there, and did not seem to know what to say **next**.",
+      "wiki": "George Galloway",
+      "youtube": "George Galloway US Senate 2005",
+      "source": "https://en.wikipedia.org/wiki/George_Galloway",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-05-12-glazer-united",
+      "date": "2005-05-12",
+      "topic": "business",
+      "text": "12 May saw **Malcolm Glazer** get hold of most of **Manchester United**. He was an American with a reddish beard, who owned a football team in Tampa, of the other sort. It cost about **£790 million**, and a great deal of that was borrowed, and it was the club that had to pay it **back**. The supporters marched about in black, and it made no difference. Some of them went off and started a club of their own, **FC United**, and began in about the tenth division. He never came to see United play. His children have it **still**.",
+      "wiki": "Malcolm Glazer",
+      "youtube": "Glazer takeover Manchester United 2005 protest",
+      "source": "https://en.wikipedia.org/wiki/Malcolm_Glazer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "F.C. United of Manchester"
+      ]
+    },
+    {
+      "id": "2005-05-19-revenge-of-the-sith",
+      "date": "2005-05-19",
+      "topic": "film",
+      "text": "19 May saw the last of the new *Star Wars* films, ***Revenge of the Sith***, and it took more than **£14 million** here in a weekend. Everybody knew what was going to happen. **Anakin Skywalker** goes to the bad, fights **Ewan McGregor** on a planet made of lava, loses, catches fire, and is put into the black suit. **Natalie Portman** has twins, and dies of it, as he had dreamed that she would. That is where the first one of all **begins**, more or less, and it had come out in 1977. In America it was the first of them that small children were not supposed to see **alone**.",
+      "wiki": "Star Wars: Episode III – Revenge of the Sith",
+      "youtube": "Star Wars Revenge of the Sith trailer",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "List of 2005 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2005-05-21-fa-cup-2005",
+      "date": "2005-05-21",
+      "topic": "sport",
+      "text": "21 May saw **Arsenal** beat Manchester United in the Cup final, without having scored. United had most of the ball, and it was still nothing each after two **hours**. It had never gone to **penalties** before. **Paul Scholes** had his saved by Jens Lehmann, and **Patrick Vieira** put the last one in. **José Antonio Reyes** had been sent off just before the end, so they had even finished with **ten**.",
+      "wiki": "2005 FA Cup final",
+      "youtube": "2005 FA Cup final Arsenal Manchester United penalties",
+      "source": "https://en.wikipedia.org/wiki/2005_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-05-21-eurovision-2005",
+      "date": "2005-05-21",
+      "topic": "music",
+      "text": "21 May saw **Greece** win the Eurovision Song Contest in Kyiv, with ***My Number One***, by **Helena Paparizou**, who came from Sweden. It was the first time that they had won in thirty-one years of trying. It was also the fiftieth contest. We sent **Javine**, who had only just missed being in Girls Aloud, and she came **twenty-second**, with 18 points. Javine had beaten **Katie Price** to go there. The hall was in **Kyiv** because Ukraine had won the year before.",
+      "wiki": "Eurovision Song Contest 2005",
+      "youtube": "Helena Paparizou My Number One Eurovision 2005",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2005",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-05-22-judgment-day-2005",
+      "date": "2005-05-22",
+      "topic": "wrestling",
+      "text": "22 May saw **John Cena** and **John Bradshaw Layfield** fight in Minneapolis until one of them said the words: **I quit**. Layfield arrived in a very long white car, and Cena came in on the back of a **lorry**. By the end they had used a good deal of the lorry on each other. Then he pulled the **exhaust pipe** off the lorry and walked up with it, and Layfield thought about it, and said it. Cena hit him anyway, and he went through a sheet of **glass**.",
+      "wiki": "WWE Judgment Day (2005)",
+      "youtube": "Judgment Day 2005 John Cena JBL I Quit",
+      "source": "https://en.wikipedia.org/wiki/WWE_Judgment_Day_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-05-25-istanbul",
+      "date": "2005-05-25",
+      "topic": "sport",
+      "text": "25 May saw **Liverpool** win the European Cup in Istanbul, after being three goals down to **Milan** at half-time. The first had gone in inside a minute. Their supporters went on **singing** all the same. Then **Steven Gerrard** headed one in, and Vladimír Šmicer got one from a long way out, and **Xabi Alonso** missed a penalty and put in what came back. All that took **six minutes**. In the extra time **Jerzy Dudek** stopped two in a row from Shevchenko, from about a yard away. He stopped the last of the penalties as well, and that was **Shevchenko** too. It was their fifth, so they got to keep the cup.",
+      "wiki": "2005 UEFA Champions League final",
+      "youtube": "Liverpool Milan 2005 Istanbul highlights",
+      "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-05-29-french-no",
+      "date": "2005-05-29",
+      "topic": "politics",
+      "text": "29 May saw the **French** asked if they would like the new constitution for Europe, and they said **no**, by 55 to 45. President **Chirac** was for it, and so were nearly all the big parties, and that did it no good. Three days later the **Dutch** said the same, by more. All the countries had to agree, so that was the end of it. **Tony Blair** had promised us a vote as well, and did not have to have it. Most of what was in it came back later under another **name**.",
+      "wiki": "2005 French European Constitution referendum",
+      "youtube": "French referendum European constitution 2005",
+      "source": "https://en.wikipedia.org/wiki/2005_French_European_Constitution_referendum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2005 Dutch European Constitution referendum"
+      ]
+    },
+    {
+      "id": "2005-05-29-crazy-frog",
+      "date": "2005-05-29",
+      "topic": "music",
+      "text": "29 May saw the **Crazy Frog** at number one. It had started with a Swedish boy of 17, doing an impression of a **moped**. Somebody else drew an animal to go with it, and somebody else again sold it to people to have on their **telephones**, and advertised it on the television until you could hear it in your sleep. The tune was from ***Beverly Hills Cop***. There were a number of complaints that you could see more of the frog than you ought to. It stayed at the top for four **weeks**.",
+      "wiki": "Crazy Frog",
+      "youtube": "Crazy Frog Axel F video",
+      "source": "https://en.wikipedia.org/wiki/Crazy_Frog",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Axel F"
+      ]
+    },
+    {
+      "id": "2005-05-31-deep-throat",
+      "date": "2005-05-31",
+      "topic": "politics",
+      "text": "31 May saw a man of 91 in California say that he was the one they used to call **Deep Throat**. His name was **Mark Felt**, and he had been the second man at the FBI. In 1972 and 1973 he had told a reporter from the *Washington Post* called **Bob Woodward** where to look, and in the end President Nixon had to go. If Woodward wanted to see him he moved a **flowerpot** on his balcony. People had been guessing for more than thirty years. He had always said that it was not **him**.",
+      "wiki": "Mark Felt",
+      "youtube": "Mark Felt Deep Throat revealed 2005",
+      "source": "https://en.wikipedia.org/wiki/Mark_Felt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050515/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Lonely",
+          "by": "Akon"
+        },
+        {
+          "pos": 2,
+          "title": "Feel Good Inc",
+          "by": "Gorillaz"
+        },
+        {
+          "pos": 3,
+          "title": "(Is This the Way to) Amarillo",
+          "by": "Tony Christie featuring Peter Kay"
+        },
+        {
+          "pos": 4,
+          "title": "Hate It or Love It",
+          "by": "The Game featuring 50 Cent"
+        },
+        {
+          "pos": 5,
+          "title": "Signs",
+          "by": "Snoop Dogg featuring Charlie Wilson & Justin Timberlake"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 21 May, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-may-21st",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars: Episode III – Revenge of the Sith",
+          "by": "PlayStation 2 / Xbox / Game Boy Advance / Nintendo DS"
+        },
+        {
+          "pos": 2,
+          "title": "Championship Manager 5",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 3,
+          "title": "Forza Motorsport",
+          "by": "Xbox"
+        },
+        {
+          "pos": 4,
+          "title": "Lego Star Wars: The Video Game",
+          "by": "PlayStation 2 / Xbox / PC / Game Boy Advance"
+        },
+        {
+          "pos": 5,
+          "title": "Midnight Club 3: DUB Edition",
+          "by": "PlayStation 2 / Xbox"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 May 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 May 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050506&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Kingdom of Heaven",
+          "by": "£2,530,445, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Hitchhiker's Guide to the Galaxy",
+          "by": "£1,785,683, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "xXx 2: The Next Level",
+          "by": "£555,358, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Wedding Date",
+          "by": "£529,085, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Interpreter",
+          "by": "£508,727, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Forza Motorsport",
+    "developer": "Turn 10",
+    "publisher": "Microsoft",
+    "platforms": [
+      "Xbox"
+    ],
+    "genre": "Racing",
+    "headline": "You Can Have the Paint Off",
+    "gameplay": "This one was made to go up against ***Gran Turismo***, and they did not pretend that it was not. The cars are real ones, and you may paint them how you like, and people have painted some very odd things on them. If you hit something you know about it. The **bumper** hangs off, the window goes, and after a time it does not steer properly. There are more than 200 of them, and a good many real places to drive them round. You can race other people on **Xbox Live**.",
+    "reception": "The critics thought that it was as good as the one it was after, or **better**, and they liked the fact that things broke.",
+    "impact": "It was made by about twenty people to begin with, and they said that it was a very good **sum** and not much fun, until they had done some more to it. It has sold at least 200,000 here, and there have been a great many **since**.",
+    "wiki": "Forza Motorsport (2005 video game)",
+    "youtube": "Forza Motorsport Xbox 2005 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Forza_Motorsport_(2005_video_game)"
+  }
+};
+window.ALL_DATA['2005-06'] = {
+  "month": "2005-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-06-06-apple-intel",
+      "date": "2005-06-06",
+      "topic": "tech",
+      "text": "6 June saw **Steve Jobs** say that Apple's computers were going to have **Intel** chips in them. It was as if the Pope had changed his mind about something. Apple had spent years telling people how much better its own were than the ones that everybody else had. But **IBM**, who made them, had promised him a faster one and had not been able to do it, and the one that they had got could not be put in anything that you could **carry**. The change took about a year. In 2020 they did it all over again, and dropped **Intel**.",
+      "wiki": "Mac transition to Intel processors",
+      "youtube": "Steve Jobs Intel announcement WWDC 2005",
+      "source": "https://en.wikipedia.org/wiki/Mac_transition_to_Intel_processors",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Mac transition to Apple silicon"
+      ]
+    },
+    {
+      "id": "2005-06-06-anne-bancroft",
+      "date": "2005-06-06",
+      "topic": "deaths",
+      "text": "6 June saw **Anne Bancroft** die in New York, aged 73. She was **Mrs Robinson**, in *The Graduate*, who is supposed to be old enough to be Dustin Hoffman's mother, and she was not nearly old enough. She won an Oscar for ***The Miracle Worker***, as the woman who taught Helen Keller, and had already won a prize for it on the stage. She was married to **Mel Brooks** for more than forty years, and nobody could see how those two went together, and they plainly did. She was born **Anna Maria Louisa Italiano**, in the Bronx.",
+      "wiki": "Anne Bancroft",
+      "youtube": "Anne Bancroft The Graduate Mrs Robinson",
+      "source": "https://en.wikipedia.org/wiki/Anne_Bancroft",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "The Graduate"
+      ]
+    },
+    {
+      "id": "2005-06-12-one-night-stand-2005",
+      "date": "2005-06-12",
+      "topic": "wrestling",
+      "text": "12 June saw **ECW** come back for one night, at the Hammerstein Ballroom in New York. It had been the third of the American wrestling firms, and by some way the most **violent**, and had gone broke in 2001. They got most of the old lot together. The **Sandman** came in through the crowd, smoking and hitting himself on the head with a tin of beer, while everybody sang ***Enter Sandman***. Some of the WWE people came along to be rude about it, and there was a real **fight** as well as the other sort. It was so popular that they started the whole thing up again the next year, and then people **stopped** liking it.",
+      "wiki": "ECW One Night Stand (2005)",
+      "youtube": "ECW One Night Stand 2005",
+      "source": "https://en.wikipedia.org/wiki/ECW_One_Night_Stand_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-06-13-michael-jackson-trial",
+      "date": "2005-06-13",
+      "topic": "music",
+      "text": "13 June saw **Michael Jackson** found not guilty, on every one of the charges, by a jury in **Santa Maria**, California. It was about a boy who had stayed at his house. It had gone on for months. One morning he turned up more than an hour late, in his **pyjamas**, with a jacket on top. He was found not guilty of ten things, and of four smaller ones. He left the country soon afterwards, and never lived at **Neverland** again.",
+      "wiki": "Trial of Michael Jackson",
+      "youtube": "Michael Jackson verdict 2005 not guilty",
+      "source": "https://en.wikipedia.org/wiki/Trial_of_Michael_Jackson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-06-16-batman-begins",
+      "date": "2005-06-16",
+      "topic": "film",
+      "text": "16 June saw ***Batman Begins*** come out here. There had not been one for eight years, because the last had gone down so **badly** that nobody dared. This was by **Christopher Nolan**, who is from London, and it was as if it could really happen, more or less. **Christian Bale**, who grew up partly in Bournemouth, was Batman, and **Michael Caine** was his butler. Nolan drove out to Caine's house to give him the script himself. **Cillian Murphy** is the Scarecrow, who sends people mad. There was very little in it to **laugh** at, and people were glad.",
+      "wiki": "Batman Begins",
+      "youtube": "Batman Begins trailer 2005",
+      "source": "https://en.wikipedia.org/wiki/Batman_Begins",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Christian Bale"
+      ]
+    },
+    {
+      "id": "2005-06-24-ahmadinejad",
+      "date": "2005-06-24",
+      "topic": "politics",
+      "text": "24 June saw **Mahmoud Ahmadinejad** elected president of Iran. He was the mayor of **Tehran**, and hardly anybody outside it had heard of him. He had only come second in the first go, a week before. The other man was **Akbar Rafsanjani**, who had been president already, and was very rich, and everybody had taken it for granted that he would get in. His father had kept a **shop**. Before long he was in the news every week. He was there for **eight years**.",
+      "wiki": "2005 Iranian presidential election",
+      "youtube": "Mahmoud Ahmadinejad elected 2005",
+      "source": "https://en.wikipedia.org/wiki/2005_Iranian_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Mahmoud Ahmadinejad"
+      ]
+    },
+    {
+      "id": "2005-06-25-murray-arrives",
+      "date": "2005-06-25",
+      "topic": "sport",
+      "text": "25 June saw a boy of 18 from **Dunblane**, called **Andy Murray**, very nearly beat **David Nalbandian** at Wimbledon. Nalbandian had been in the final there three years before. Murray had only been let in as a favour, and nobody had heard of him on the Monday. He won the first two sets. Then he got **cramp**, and could hardly stand up, and lost. It was found the next year that his bones had not finished **growing**, and that this was the reason. Tim Henman had gone out already. It was eight years before Murray **won** it, and he won it again after that.",
+      "wiki": "Andy Murray",
+      "youtube": "Andy Murray Wimbledon 2005 Nalbandian",
+      "source": "https://en.wikipedia.org/wiki/Andy_Murray",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2005 Wimbledon Championships"
+      ]
+    },
+    {
+      "id": "2005-06-26-richard-whiteley",
+      "date": "2005-06-26",
+      "topic": "deaths",
+      "text": "26 June saw **Richard Whiteley** die in Leeds, aged 61. He had done ***Countdown*** since the first one, in 1982, which was the first thing ever shown on **Channel 4**. He wore frightful ties and made worse jokes, and nobody minded either. He used to read the news in Yorkshire on the same evenings, so he was called **Twice Nightly**. He said that once yearly, nearly, was more like it. In 1977 a **ferret** had got hold of his finger while he was talking to the man who owned it, and would not let go, and they have shown it about once a year **since**.",
+      "wiki": "Richard Whiteley",
+      "youtube": "Richard Whiteley Countdown tribute Carol Vorderman",
+      "source": "https://en.wikipedia.org/wiki/Richard_Whiteley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Countdown (game show)"
+      ]
+    },
+    {
+      "id": "2005-06-28-trafalgar-200",
+      "date": "2005-06-28",
+      "topic": "politics",
+      "text": "28 June saw **167 ships** drawn up in lines for the Queen to look at. It was two hundred years since the battle of **Trafalgar**. They had come from more than thirty countries, and the French sent their biggest, the *Charles de Gaulle*, which was handsome of them. After dark they did the battle again with some old **sailing ships** and ten thousand fireworks. That October the Queen had dinner on board the ***Victory***, and lit a bonfire, and nearly a thousand more were lit all over the country, one after another. Our ships, and the French and the Spanish, went out together to where it had **happened**.",
+      "wiki": "Trafalgar 200",
+      "youtube": "Trafalgar 200 fleet review 2005",
+      "source": "https://en.wikipedia.org/wiki/Trafalgar_200",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050612/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Axel F",
+          "by": "Crazy Frog"
+        },
+        {
+          "pos": 2,
+          "title": "City of Blinding Lights",
+          "by": "U2"
+        },
+        {
+          "pos": 3,
+          "title": "Lonely",
+          "by": "Akon"
+        },
+        {
+          "pos": 4,
+          "title": "Feel Good Inc",
+          "by": "Gorillaz"
+        },
+        {
+          "pos": 5,
+          "title": "1 Thing",
+          "by": "Amerie"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 18 June, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-june-18th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Grand Theft Auto: San Andreas",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Medal of Honor: European Assault",
+          "by": "PlayStation 2 / Xbox / GameCube"
+        },
+        {
+          "pos": 3,
+          "title": "Juiced",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars: Episode III – Revenge of the Sith",
+          "by": "PlayStation 2 / Xbox / Game Boy Advance / Nintendo DS"
+        },
+        {
+          "pos": 5,
+          "title": "Lego Star Wars: The Video Game",
+          "by": "PlayStation 2 / Xbox / PC / Game Boy Advance"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 June 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 June 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050603&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars: Episode III – Revenge of the Sith",
+          "by": "£3,313,328, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Sin City",
+          "by": "£2,452,299, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Pacifier",
+          "by": "£834,179, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The League of Gentlemen's Apocalypse",
+          "by": "£555,996, new"
+        },
+        {
+          "pos": 5,
+          "title": "Monster-in-Law",
+          "by": "£547,006, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Battlefield 2",
+    "developer": "Digital Illusions",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "PC"
+    ],
+    "genre": "Shooter",
+    "headline": "Sixty-four People and Nobody in Charge",
+    "gameplay": "It is a war that has not happened, with the Americans on one side and the Chinese or some Arabs on the other. There can be **64** people in it at once, all over the world, and each lot has to get hold of some **flags** and keep them. You may be a doctor, or somebody who mends tanks, or you can go up in a jet and fly it into a hill. You are put into **squads** of six. Over them all is a **commander**, who can see everything from above, and gives orders, and now and then somebody does what he says.",
+    "reception": "It got some of the best marks of the year. It also wanted a very good **computer**, and a good deal of mending, and there was one lot of mending that made it worse.",
+    "impact": "The people who made it are in **Stockholm**. It sold at least 200,000 here, and there have been a dozen or so *Battlefields* **since**.",
+    "wiki": "Battlefield 2",
+    "youtube": "Battlefield 2 PC 2005 trailer",
+    "source": "https://en.wikipedia.org/wiki/Battlefield_2"
+  }
+};
+window.ALL_DATA['2005-07'] = {
+  "month": "2005-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-07-02-live-8",
+      "date": "2005-07-02",
+      "topic": "music",
+      "text": "2 July saw ***Live 8***, which was ten concerts on the same day, to tell the rich countries to do something about the **poor** ones. **Bob Geldof** got it up, and it was twenty years since the last time. It was free, in Hyde Park, and began with U2 and **Paul McCartney** doing *Sgt Pepper*. **Pink Floyd** had not all been on a stage together for twenty-four years, as two of them could not stand each other, and they did a few songs, very well. There were so few **Africans** in it that they had to have another one, in Cornwall. Before **Madonna** came on there was a young woman who had been a starving child in the first film.",
+      "wiki": "Live 8",
+      "youtube": "Live 8 Pink Floyd Hyde Park 2005",
+      "source": "https://en.wikipedia.org/wiki/Live_8",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Pink Floyd"
+      ]
+    },
+    {
+      "id": "2005-07-04-deep-impact",
+      "date": "2005-07-04",
+      "topic": "science",
+      "text": "4 July saw the Americans hit a **comet** on purpose. It was called Tempel 1, and it was a long way off and doing no harm. They wanted to see what was **inside**. They let go a lump that weighed as much as five men, and had a great deal of **copper** in it, and got it in the way, and stood back. It went on sending pictures until **three seconds** before. There was far more **dust** than they had thought there would be, so the other half of the machine could not see the hole that it had made. Another one had to go and look at that in **2011**.",
+      "wiki": "Deep Impact (spacecraft)",
+      "youtube": "Deep Impact comet Tempel 1 collision 2005",
+      "source": "https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-07-06-london-wins-2012",
+      "date": "2005-07-06",
+      "topic": "sport",
+      "text": "6 July saw London get the **Olympics** of 2012. It was settled in **Singapore**, and Paris was supposed to be going to have them. New York and Madrid went out, and Moscow before them, and then it was 54 to 50. The man in charge of asking was **Sebastian Coe**, who used to run, and won gold medals for it. An American woman, **Barbara Cassani**, had begun it, and had let him have it halfway through. **Tony Blair** went out there too. Most of it was going to be in **Stratford**, where there was a good deal of old railway and not much else. People were extremely pleased, and it lasted until the next **morning**.",
+      "wiki": "London bid for the 2012 Summer Olympics",
+      "youtube": "London wins 2012 Olympics Singapore announcement",
+      "source": "https://en.wikipedia.org/wiki/London_bid_for_the_2012_Summer_Olympics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-07-london-bombings",
+      "date": "2005-07-07",
+      "topic": "politics",
+      "text": "7 July saw four young men blow themselves up in **London** in the morning rush, three on the Underground and one on a **bus**. They killed **52** people. The three on the trains did it at the same time, just before nine. The bus was in Tavistock Square, nearly an hour later, and the roof came off. The worst was deep down on the Piccadilly line, near **Russell Square**. Three of the four came from round **Leeds**. There was nothing running in the middle of London for most of the day, and thousands of people **walked** home.",
+      "wiki": "7 July 2005 London bombings",
+      "youtube": "7 July 2005 London bombings news",
+      "source": "https://en.wikipedia.org/wiki/7_July_2005_London_bombings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-08-gleneagles",
+      "date": "2005-07-08",
+      "topic": "politics",
+      "text": "8 July saw the end of the meeting at **Gleneagles**, in Scotland, where the heads of eight rich countries had been stopping at a big hotel. Their money men had agreed in June to let eighteen of the poorest off their **debts**, which came to $40 billion, and now they said that they would give a good deal more to **Africa**. **Tony Blair** had to go off to London in the middle, because of the bombs, and came back by helicopter. **President Bush** ran into a policeman on his **bicycle**, and the policeman was the one who was hurt.",
+      "wiki": "31st G8 summit",
+      "youtube": "Gleneagles G8 summit 2005 Africa debt",
+      "source": "https://en.wikipedia.org/wiki/31st_G8_summit",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-07-16-half-blood-prince",
+      "date": "2005-07-16",
+      "topic": "film",
+      "text": "16 July saw ***Harry Potter and the Half-Blood Prince*** come out, at one minute past midnight. It was the sixth. **Nine million** were sold in the first day, all over the world. A shop in Canada sold a few of them a week early, by mistake, and a judge told the people who had bought them that they must not say what was in it, or even **read** it. Somebody very **important** is killed at the end. If you handed yours back unread before the day they gave you a T-shirt. There was one more to come, and it was two years before people got **that**.",
+      "wiki": "Harry Potter and the Half-Blood Prince",
+      "youtube": "Harry Potter Half-Blood Prince midnight launch 2005",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-17-edward-heath",
+      "date": "2005-07-17",
+      "topic": "deaths",
+      "text": "17 July saw **Edward Heath** die at home in Salisbury, aged 89. He was prime minister from **1970** to 1974, and got us into the Common Market, which he had been trying to do since 1960. He had a great deal of trouble with the **miners**, and it finished him. He played the organ, and won the race from Sydney to Hobart in his own **yacht**, and never married. **Margaret Thatcher** threw him out as leader in 1975, and he sat in the House of Commons being cross about it for twenty-six years. They called it the incredible **sulk**.",
+      "wiki": "Edward Heath",
+      "youtube": "Edward Heath obituary 2005",
+      "source": "https://en.wikipedia.org/wiki/Edward_Heath",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-22-de-menezes",
+      "date": "2005-07-22",
+      "topic": "politics",
+      "text": "22 July saw the police kill the wrong man at **Stockwell** tube station. The day before, four more men had tried to blow up London, and their bombs had not gone **off**. One of them lived in the same block as **Jean Charles de Menezes**, a Brazilian electrician of 27, who was on his way to mend a fire alarm. They followed him on to a train and shot him **seven** times in the head. It was said that he had run, and jumped over the barrier. He had not. No policeman was tried for it. The police as a whole were fined, under the law about **health and safety**.",
+      "wiki": "Killing of Jean Charles de Menezes",
+      "youtube": "Jean Charles de Menezes Stockwell 2005",
+      "source": "https://en.wikipedia.org/wiki/Killing_of_Jean_Charles_de_Menezes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "21 July 2005 London attempted bombings"
+      ]
+    },
+    {
+      "id": "2005-07-24-great-american-bash-2005",
+      "date": "2005-07-24",
+      "topic": "wrestling",
+      "text": "24 July saw the **Undertaker** put **Muhammad Hassan** through the stage in Buffalo, and he was never seen again. Hassan was an Arab American, who complained that everyone took him for a terrorist. Early that month they had had some men in **masks** choke the Undertaker with a wire while he prayed. It was shown in America on the seventh of July, the same day as the bombs in **London**. The television people said that they would not have him on any more. He was really **Marc Copani**, an Italian from Syracuse. He gave up wrestling, and became a **headmaster**.",
+      "wiki": "The Great American Bash (2005)",
+      "youtube": "Great American Bash 2005 Muhammad Hassan Undertaker",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Muhammad Hassan (wrestler)"
+      ]
+    },
+    {
+      "id": "2005-07-26-discovery-flies",
+      "date": "2005-07-26",
+      "topic": "science",
+      "text": "26 July saw the **Space Shuttle** go up again, for the first time since the last one had come apart, two and a half years before. That had been because a bit of **foam** fell off and hit the wing. They had spent all the time since then stopping it. When ***Discovery*** went up, a bit of foam fell off. It missed. They said at once that there would be no more until they had really mended it. There were some loose bits sticking out of the **bottom** of it as well, and a man had to go outside and see to them. **Eileen Collins** brought it down safely in California.",
+      "wiki": "STS-114",
+      "youtube": "Space Shuttle Discovery 2005 Eileen Collins",
+      "source": "https://en.wikipedia.org/wiki/STS-114",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-07-28-ira-ends",
+      "date": "2005-07-28",
+      "topic": "politics",
+      "text": "28 July saw the **IRA** say that it had finished. It had gone on for more than thirty years, and killed about seventeen hundred people. A man called **Séanna Walsh**, who had been in the Maze for a long time, read it out on a film, in front of a flag, in a green shirt. Everybody was to put down his gun, and do it all by **politics**. In September a Canadian general said that he had watched them put the lot beyond **use**. There were some who did not agree, and they are at it, in a small way, **still**.",
+      "wiki": "Provisional Irish Republican Army",
+      "youtube": "IRA end armed campaign 2005 statement",
+      "source": "https://en.wikipedia.org/wiki/Provisional_Irish_Republican_Army",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-07-28-birmingham-tornado",
+      "date": "2005-07-28",
+      "topic": "science",
+      "text": "28 July saw a **tornado** go through Birmingham, in the middle of the afternoon. People do not expect that in **Sparkbrook**. It took the roofs off, and pulled up so many trees that you could not get down some of the streets. **Thirty-nine** people were hurt, and nobody was killed. More than 500 buildings had something wrong with them afterwards, and it cost more than any other that we have ever **had**. There had been a bad one in the same city in **1931**, and there was another that October, less than a **mile** from where this one had been.",
+      "wiki": "2005 Birmingham tornado",
+      "youtube": "Birmingham tornado 2005",
+      "source": "https://en.wikipedia.org/wiki/2005_Birmingham_tornado",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-07-29-tenth-planet",
+      "date": "2005-07-29",
+      "topic": "science",
+      "text": "29 July saw a man in California called **Mike Brown** say that he had found another **planet**, further out than Pluto. It takes 558 years to go round. He called it **Xena**, after a woman with a sword on the television, and its moon Gabrielle, after her friend. NASA said that it was the tenth. Then people began to say that if that was a planet there were going to be dozens. So the next year they all had a **vote**, and decided that it was not one, and that **Pluto** was not either. It is called Eris now, after the goddess of **quarrels**.",
+      "wiki": "Eris (dwarf planet)",
+      "youtube": "Eris tenth planet Mike Brown 2005",
+      "source": "https://en.wikipedia.org/wiki/Eris_(dwarf_planet)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050717/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "You're Beautiful",
+          "by": "James Blunt"
+        },
+        {
+          "pos": 2,
+          "title": "Ghetto Gospel",
+          "by": "2Pac featuring Elton John"
+        },
+        {
+          "pos": 3,
+          "title": "We Belong Together",
+          "by": "Mariah Carey"
+        },
+        {
+          "pos": 4,
+          "title": "Electricity",
+          "by": "Elton John"
+        },
+        {
+          "pos": 5,
+          "title": "Crazy Chick",
+          "by": "Charlotte Church"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 16 July, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-july-16th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Madagascar",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Destroy All Humans!",
+          "by": "PlayStation 2 / Xbox"
+        },
+        {
+          "pos": 3,
+          "title": "Juiced",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Medal of Honor: European Assault",
+          "by": "PlayStation 2 / Xbox / GameCube"
+        },
+        {
+          "pos": 5,
+          "title": "God of War",
+          "by": "PlayStation 2"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 July 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 July 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050701&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "War of the Worlds",
+          "by": "£8,644,787, new"
+        },
+        {
+          "pos": 2,
+          "title": "Batman Begins",
+          "by": "£1,370,100, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Mr. & Mrs. Smith",
+          "by": "£727,703, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars: Episode III – Revenge of the Sith",
+          "by": "£344,882, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "A Lot Like Love",
+          "by": "£254,883, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "God of War",
+    "developer": "Santa Monica Studio",
+    "publisher": "Sony",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Cross With Everybody",
+    "gameplay": "**Kratos** is a Greek, and is always in a temper. He has two swords on the ends of **chains**, and the chains go round his arms, and he swings them round and round. He is after **Ares**, who tricked him into killing his own family. Between the fights there are things to push and pull and work out, and some long falls. When something very big has had about enough, a **button** comes up on the screen, and if you are quick you pull its head off. The first of these is a sea monster called the **Hydra**.",
+    "reception": "The critics could find next to nothing the matter with it. Several of them said that it made all the others look rather **small**.",
+    "impact": "The man who thought of it, **David Jaffe**, wanted people to feel like a beast that had been let out. There have been a good many since. In the later ones he has a **beard** and a little boy, and is sorry.",
+    "wiki": "God of War (2005 video game)",
+    "youtube": "God of War PS2 2005 trailer",
+    "source": "https://en.wikipedia.org/wiki/God_of_War_(2005_video_game)",
+    "also": [
+      "God of War (2018 video game)"
+    ]
+  }
+};
+window.ALL_DATA['2005-08'] = {
+  "month": "2005-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-08-05-charlie-factory",
+      "date": "2005-08-05",
+      "topic": "film",
+      "text": "5 August saw ***Charlie and the Chocolate Factory*** at the top for its second week, and it was there for four. **Tim Burton** made it, and **Johnny Depp** was Willy Wonka, and he did not seem to like children at all. There had been one in 1971, that **Roald Dahl** did not care for, and this had a good deal more of the book in it. The nuts are sorted by a hundred **squirrels**, and he had wanted them to be real ones. All the Oompa-Loompas are the same man, **Deep Roy**, done over and over.",
+      "wiki": "Charlie and the Chocolate Factory (film)",
+      "youtube": "Charlie and the Chocolate Factory 2005 trailer",
+      "source": "https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of 2005 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2005-08-06-robin-cook",
+      "date": "2005-08-06",
+      "topic": "deaths",
+      "text": "6 August saw **Robin Cook** die on a mountain in Sutherland, called **Ben Stack**, aged 59. He was walking down it when his heart stopped, and he fell, and a helicopter came in half an hour. He had been **Foreign Secretary**. In 2003, when he was Leader of the House, he resigned sooner than vote for the war in **Iraq**. He made a speech about it, and people stood up and **clapped**, which you are not supposed to do in there. He was also very sound on **horses**, and it was said that this was why he got on with the Queen, though he was not at all sure that we ought to have one.",
+      "wiki": "Robin Cook",
+      "youtube": "Robin Cook resignation speech 2003",
+      "source": "https://en.wikipedia.org/wiki/Robin_Cook",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-08-07-edgbaston",
+      "date": "2005-08-07",
+      "topic": "sport",
+      "text": "7 August saw **England** beat Australia at Edgbaston by **two runs**. It was the least that anyone has ever won by between those two. Australia had needed 107 more that morning, with only two men left, and most people had only come to see it finished off. They got nearer and nearer. Then one came off the last man's **glove**. When they looked at it afterwards it was found that he ought not to have been **out**. Nobody minded much, except in Australia. **Andrew Flintoff** had been in the thick of it with both the bat and the ball. **Glenn McGrath** had trodden on a ball an hour before the start, and hurt his ankle, and was not playing.",
+      "wiki": "2005 Ashes series",
+      "youtube": "Edgbaston 2005 Ashes finish Flintoff Brett Lee",
+      "source": "https://en.wikipedia.org/wiki/2005_Ashes_series",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-08-15-gaza-withdrawal",
+      "date": "2005-08-15",
+      "topic": "politics",
+      "text": "15 August saw the **Israelis** begin to take their own people out of **Gaza**. There were twenty-one settlements there, with about eight thousand living in them. It was **Ariel Sharon** who thought of it, and he had been the last man that anybody expected it from. Some went when they were told. Some shut themselves up in a **synagogue**, and some got on the roof of it with barbed wire and threw things. The houses were all knocked down. The last soldier shut the **gate** in September. It did not bring peace, and nobody had quite said that it **would**.",
+      "wiki": "Israeli disengagement from the Gaza Strip",
+      "youtube": "Israel Gaza disengagement 2005",
+      "source": "https://en.wikipedia.org/wiki/Israeli_disengagement_from_the_Gaza_Strip",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-08-19-mo-mowlam",
+      "date": "2005-08-19",
+      "topic": "deaths",
+      "text": "19 August saw **Mo Mowlam** die in Canterbury, aged 55. She was in charge of **Northern Ireland** when they made the agreement there in 1998. It had very nearly not happened, as some of the Loyalist prisoners had voted against it, so she walked into the **Maze** and talked to them, and they changed their minds. She had had a brain **tumour** before she took the job, and said nothing about it until the papers were rude about how she looked. She used to take her **wig** off in front of people, because she said it was such a **bother**, and it put them at their ease, or did not.",
+      "wiki": "Mo Mowlam",
+      "youtube": "Mo Mowlam documentary Good Friday Agreement",
+      "source": "https://en.wikipedia.org/wiki/Mo_Mowlam",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-08-21-robert-moog",
+      "date": "2005-08-21",
+      "topic": "deaths",
+      "text": "21 August saw **Robert Moog** die in North Carolina, aged 71. When he was 14 he made a thing called a **theremin**, which you play by waving your hands near it, and he used to sell them by post from his parents' house. Then in **1964** he made a machine with a keyboard and a lot of wires, that could make nearly any noise you liked, and it was called a **synthesizer**. Somebody played **Bach** on it, in 1968, and sold a million of them. People had thought before that it was only for making peculiar noises with. After that they still thought so, but they all wanted **one**.",
+      "wiki": "Robert Moog",
+      "youtube": "Robert Moog synthesizer documentary",
+      "source": "https://en.wikipedia.org/wiki/Robert_Moog",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Switched-On Bach"
+      ]
+    },
+    {
+      "id": "2005-08-21-summerslam-2005",
+      "date": "2005-08-21",
+      "topic": "wrestling",
+      "text": "21 August saw **Hulk Hogan**, who was 52, beat **Shawn Michaels** in Washington. Michaels had kicked him in the face the month before, when they were supposed to be on the same side. Hogan had been the biggest name that there had ever been in it, twenty years **before**, and Michaels had been the best at it since. When it was over they shook hands. On the same bill **John Cena** beat Chris Jericho, who was sacked the next night, and went off to sing with his **band**.",
+      "wiki": "SummerSlam (2005)",
+      "youtube": "Hulk Hogan Shawn Michaels SummerSlam 2005",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-08-29-katrina",
+      "date": "2005-08-29",
+      "topic": "science",
+      "text": "29 August saw **Hurricane Katrina** come ashore near **New Orleans**. There are banks all round the city to keep the water out, and they **broke**. About four-fifths of it was flooded. Most people had been told to go, and had gone. A great many of the rest were in the football ground, the **Superdome**, and the wind took part of the **roof** off that. The government was extremely **slow**. The man in charge of emergencies had to resign. **1,392** people died, which was more than in any since 1928.",
+      "wiki": "Hurricane Katrina",
+      "youtube": "Hurricane Katrina New Orleans 2005 news",
+      "source": "https://en.wikipedia.org/wiki/Hurricane_Katrina",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050814/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "You're Beautiful",
+          "by": "James Blunt"
+        },
+        {
+          "pos": 2,
+          "title": "Bad Day",
+          "by": "Daniel Powter"
+        },
+        {
+          "pos": 3,
+          "title": "All the Way",
+          "by": "Craig David"
+        },
+        {
+          "pos": 4,
+          "title": "Ooh La La",
+          "by": "Goldfrapp"
+        },
+        {
+          "pos": 5,
+          "title": "Belly Dancer (Bananza)",
+          "by": "Akon"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 20 August, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-august-20th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Brian Lara International Cricket 2005",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Madagascar",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Fantastic 4",
+          "by": "PlayStation 2 / Xbox / GameCube / PC / Game Boy Advance"
+        },
+        {
+          "pos": 4,
+          "title": "Juiced",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Cricket 2005",
+          "by": "PlayStation 2 / Xbox / PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 August 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 August 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050805&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Charlie and the Chocolate Factory",
+          "by": "£4,441,851, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Madagascar",
+          "by": "£854,865, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Wedding Crashers",
+          "by": "£842,270, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Fantastic Four",
+          "by": "£821,595, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Herbie: Fully Loaded",
+          "by": "£774,412, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Brian Lara International Cricket 2005",
+    "developer": "Codemasters",
+    "publisher": "Codemasters",
+    "platforms": [
+      "PlayStation 2",
+      "Xbox",
+      "PC"
+    ],
+    "genre": "Sports",
+    "headline": "The Same Thing, Only You Can Stop for Tea",
+    "gameplay": "It came out on the day that the **Ashes** began, and nobody could have known how that would turn out. You bat by picking a stroke and pressing the button at the right **moment**. If you have been in for a time your man gets more sure of himself. If you bowl the same ball every time they get **used** to it, as they would. It is all done as it is on the television, with the same sort of cameras, and **Hawk-Eye** to show you where it was going, and you can go on arguing just the same.",
+    "reception": "The critics said that it was easy to pick up. Only some of the teams had the right **names**, and the others were very nearly right, and people were fond of that.",
+    "impact": "It was number one for **four weeks**, and the shops had sold all they had within a fortnight. In Australia it was called ***Ricky Ponting***, for some reason.",
+    "wiki": "Brian Lara International Cricket 2005",
+    "youtube": "Brian Lara International Cricket 2005 PS2 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Brian_Lara_International_Cricket_2005"
+  }
+};
+window.ALL_DATA['2005-09'] = {
+  "month": "2005-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-09-07-healy-england",
+      "date": "2005-09-07",
+      "topic": "sport",
+      "text": "7 September saw **Northern Ireland** beat England 1–0 at Windsor Park, in Belfast. **David Healy** got it. He played for **Leeds**, who were not even in the top division at the time. He was not at all a big scorer for them, or for anyone else, but as soon as he had a **green** shirt on he could not stop, and he has got more for Northern Ireland than anybody ever has. England went to the World Cup anyway, at the top of the group, and Healy **did not**.",
+      "wiki": "David Healy (footballer)",
+      "youtube": "Northern Ireland 1-0 England 2005 David Healy",
+      "source": "https://en.wikipedia.org/wiki/David_Healy_(footballer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2006 FIFA World Cup qualification – UEFA Group 6"
+      ]
+    },
+    {
+      "id": "2005-09-07-ipod-nano",
+      "date": "2005-09-07",
+      "topic": "tech",
+      "text": "7 September saw **Steve Jobs** stand on a stage and ask if anybody had ever wondered what that little **pocket** in a pair of jeans is for. Then he took the ***iPod Nano*** out of it. It was less than **seven millimetres** thick. The one before it, the **Mini**, had been selling very well, and he had stopped making it that day. People thought that was mad. They soon found that it **scratched** if you looked at it, and after that it came with a little **sock**.",
+      "wiki": "IPod Nano",
+      "youtube": "Steve Jobs iPod nano pocket 2005",
+      "source": "https://en.wikipedia.org/wiki/IPod_Nano",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-09-12-ashes-won",
+      "date": "2005-09-12",
+      "topic": "sport",
+      "text": "12 September saw **England** win the Ashes, which they had not done for more than **eighteen years**. They only had to not lose at the Oval, and it looked as if they might. Then **Kevin Pietersen** got **158**, and hit a number of them clean over the ropes. He had a white stripe down the middle of his hair. **Shane Warne** went over and said well done to him, which was handsome of him. The next day they went round London on a **bus**, and tens of thousands of people came to look. They were nearly all given **medals** by the Queen.",
+      "wiki": "2005 Ashes series",
+      "youtube": "2005 Ashes Oval Pietersen 158 Trafalgar Square",
+      "source": "https://en.wikipedia.org/wiki/2005_Ashes_series",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-09-18-german-election",
+      "date": "2005-09-18",
+      "topic": "politics",
+      "text": "18 September saw the Germans vote, and at the end of it both sides said that they had **won**. **Gerhard Schröder** was the chancellor, and had called it a year early, by losing a vote on **purpose**. He and **Angela Merkel** had argued with each other on the television a fortnight before, and most people thought that he had won that. It took them two **months** to sort out. In the end the two parties went in together, and she was chancellor. He went off to work for the **Russians**, who have a lot of gas to sell.",
+      "wiki": "2005 German federal election",
+      "youtube": "German election 2005 Merkel Schröder TV",
+      "source": "https://en.wikipedia.org/wiki/2005_German_federal_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Angela Merkel",
+        "Gerhard Schröder"
+      ]
+    },
+    {
+      "id": "2005-09-20-simon-wiesenthal",
+      "date": "2005-09-20",
+      "topic": "deaths",
+      "text": "20 September saw **Simon Wiesenthal** die in Vienna, in his sleep, aged 96. He was a Jewish architect, and had been in one camp after another, the last of them **Mauthausen**. When he was let out he weighed **41 kilograms**. He spent the rest of his life finding the people who had done it, from a small office full of **paper**. He had heard in 1953 that **Adolf Eichmann** was in Buenos Aires, and told the Israelis, though it was a long time before anybody went. Some people say that he made it sound as if he had done **more** than he had.",
+      "wiki": "Simon Wiesenthal",
+      "youtube": "Simon Wiesenthal Nazi hunter documentary",
+      "source": "https://en.wikipedia.org/wiki/Simon_Wiesenthal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-09-20-kate-moss",
+      "date": "2005-09-20",
+      "topic": "business",
+      "text": "20 September saw **H&M** say that it did not want **Kate Moss** after all. Some pictures of her had been in the newspapers, and in them she was taking **cocaine**, or something that looked extremely like it. **Burberry** dropped her too, and so did others. She was from **Croydon**, and had been one of the best-known faces in the world since she was a girl. She said that she was sorry, though she did not say what **for**. A year afterwards she had **eighteen** contracts, which was a good many more than before, and one of them was with **Burberry**.",
+      "wiki": "Kate Moss",
+      "youtube": "Kate Moss 2005 scandal news",
+      "source": "https://en.wikipedia.org/wiki/Kate_Moss",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-09-25-alonso-champion",
+      "date": "2005-09-25",
+      "topic": "sport",
+      "text": "25 September saw **Fernando Alonso** become the champion of the world at motor racing. He was a Spaniard, 24, and drove for **Renault**. Nobody so young had ever done it. **Michael Schumacher** had won the five before that, and people had begun to think that he always would. This year there was a rule that you could not change your **tyres**, and it did not suit Ferrari at all. Alonso won seven of the races, and it was all over with two still to **go**. He won it again the next year. He is still **racing**, and has not won it since.",
+      "wiki": "Fernando Alonso",
+      "youtube": "Fernando Alonso 2005 world champion",
+      "source": "https://en.wikipedia.org/wiki/Fernando_Alonso",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-09-28-walter-wolfgang",
+      "date": "2005-09-28",
+      "topic": "politics",
+      "text": "28 September saw a man of 82 thrown out of the **Labour** conference, in Brighton, for shouting **nonsense**. He was called **Walter Wolfgang**, and had been in the party since 1948. **Jack Straw** was explaining what a good thing it was that we were in Iraq. Some large men picked him up out of his seat. He was held for a time under the **Terrorism Act**. He had come here as a boy to get away from the Nazis. The next day they let him in, and everybody stood up and **clapped**, and Tony Blair said sorry.",
+      "wiki": "Walter Wolfgang",
+      "youtube": "Walter Wolfgang Labour conference 2005 nonsense",
+      "source": "https://en.wikipedia.org/wiki/Walter_Wolfgang",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-09-30-danish-cartoons",
+      "date": "2005-09-30",
+      "topic": "politics",
+      "text": "30 September saw a newspaper in **Denmark** print twelve drawings of the prophet **Muhammad**. A lot of Muslims think that nobody should do that at all, and in one of them he had a bomb in his **turban**. The paper said that it wanted to see if people were frightened to. Not much happened for some time. Then some men took them round the Middle East, and showed them to people, and by **February** there were crowds everywhere, and embassies were on fire, and more than two hundred people had been killed. In some countries they would not buy anything **Danish**.",
+      "wiki": "Jyllands-Posten Muhammad cartoons controversy",
+      "youtube": "Jyllands-Posten cartoons controversy 2005",
+      "source": "https://en.wikipedia.org/wiki/Jyllands-Posten_Muhammad_cartoons_controversy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20050918/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't Cha",
+          "by": "Pussycat Dolls featuring Busta Rhymes"
+        },
+        {
+          "pos": 2,
+          "title": "We Be Burnin'",
+          "by": "Sean Paul"
+        },
+        {
+          "pos": 3,
+          "title": "Dare",
+          "by": "Gorillaz"
+        },
+        {
+          "pos": 4,
+          "title": "Doctor Pressure",
+          "by": "Mylo vs Miami Sound Machine"
+        },
+        {
+          "pos": 5,
+          "title": "Bad Day",
+          "by": "Daniel Powter"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 17 September, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-september-17th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Sims 2: Nightlife",
+          "by": "PC"
+        },
+        {
+          "pos": 2,
+          "title": "Burnout Legends",
+          "by": "PSP"
+        },
+        {
+          "pos": 3,
+          "title": "Fahrenheit",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Brian Lara International Cricket 2005",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 5,
+          "title": "The Incredible Hulk: Ultimate Destruction",
+          "by": "PlayStation 2 / Xbox / GameCube"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 September 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 September 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20050902&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The 40-Year-Old Virgin",
+          "by": "£1,757,540, new"
+        },
+        {
+          "pos": 2,
+          "title": "Red Eye",
+          "by": "£891,582, new"
+        },
+        {
+          "pos": 3,
+          "title": "Charlie and the Chocolate Factory",
+          "by": "£660,671, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "The Dukes of Hazzard",
+          "by": "£618,448, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Business",
+          "by": "£531,267, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Fahrenheit",
+    "developer": "Quantic Dream",
+    "publisher": "Atari",
+    "platforms": [
+      "PlayStation 2",
+      "Xbox",
+      "PC"
+    ],
+    "genre": "Adventure",
+    "headline": "You Seem to Have Killed a Man",
+    "gameplay": "**Lucas** comes to himself in the lavatory of a café in New York, with a knife in his hand, and there is a man on the floor. You must decide what to do next. You may tidy up, or **run** for it. After a time you are the **police** as well, looking for him. When anything exciting happens some signs come up, and you have to press the buttons to **match**. If you let him get too **miserable** it is all over, so you must keep his spirits up.",
+    "reception": "Everybody liked how it **began**. They did not think the same of how it **ended**, and nobody could make head or tail of that.",
+    "impact": "In America it was called ***Indigo Prophecy***. It sold over a **million**. The same people, who are French, went on to make *Heavy Rain*, which is like it only more **so**.",
+    "wiki": "Indigo Prophecy",
+    "youtube": "Fahrenheit 2005 Quantic Dream PS2 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Indigo_Prophecy",
+    "also": [
+      "Heavy Rain"
+    ]
+  }
+};
+window.ALL_DATA['2005-10'] = {
+  "month": "2005-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-10-03-ronnie-barker",
+      "date": "2005-10-03",
+      "topic": "deaths",
+      "text": "3 October saw **Ronnie Barker** die in Oxfordshire, aged 76. He was half of ***The Two Ronnies***, and he was Fletcher in *Porridge*, and Arkwright in *Open All Hours*, who had a **stammer** and hated spending money. He wrote a good deal of it himself, and sent it in under the name of **Gerald Wiley**, so that nobody would be polite about it. In 1987 he stopped, just like that, and opened an **antique shop** with his wife. The one that everybody knows is about a man who goes into a shop and asks for four **candles**, and what he wants is some handles for his forks.",
+      "wiki": "Ronnie Barker",
+      "youtube": "Ronnie Barker Four Candles Two Ronnies",
+      "source": "https://en.wikipedia.org/wiki/Ronnie_Barker",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-10-08-kashmir-earthquake",
+      "date": "2005-10-08",
+      "topic": "science",
+      "text": "8 October saw an **earthquake** in the north of Pakistan, at ten to nine in the morning, when the children had just gone in to **school**. About 17,000 schools came down, or were as good as down, and nineteen thousand children and teachers died in them. More than **80,000** people were killed altogether. The worst of it was near a town called **Muzaffarabad**, up in the mountains, where a good deal of the side of the mountains came down as well. **Winter** was only a few weeks off. India and Pakistan opened the line between them in five **places**, to let things through, and that is not a thing that they do.",
+      "wiki": "2005 Kashmir earthquake",
+      "youtube": "Kashmir earthquake 2005 news",
+      "source": "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-10-10-aardman-fire",
+      "date": "2005-10-10",
+      "topic": "film",
+      "text": "10 October saw a warehouse in **Bristol** burn down, with nearly everything that **Aardman** had ever made inside it. There were thirty years of models in there, and sets, and things from *Chicken Run*. On the same day they heard that ***Wallace & Gromit: The Curse of the Were-Rabbit*** was the most popular film in America. It opened here on the Friday, and took more than **£9 million** in a weekend. The film is about people who grow enormous vegetables, and it won an **Oscar**.",
+      "wiki": "Aardman Animations",
+      "youtube": "Aardman warehouse fire 2005",
+      "source": "https://en.wikipedia.org/wiki/Aardman_Animations",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Wallace & Gromit: The Curse of the Were-Rabbit",
+        "List of 2005 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2005-10-12-shenzhou-6",
+      "date": "2005-10-12",
+      "topic": "science",
+      "text": "12 October saw the **Chinese** send two men up into space, **Fei Junlong** and Nie Haisheng. They had only done it once before, and that was one man, for less than a day. These stopped up for **five**. There were three pairs of them who had learnt how, and only one pair could go, so four men had to stop at home and **watch**. The president came to watch them go. They had their first **dinner** after about two hours. They came down in the grass in Mongolia, at half past four in the morning.",
+      "wiki": "Shenzhou 6",
+      "youtube": "Shenzhou 6 launch 2005",
+      "source": "https://en.wikipedia.org/wiki/Shenzhou_6",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2005-10-13-harold-pinter-nobel",
+      "date": "2005-10-13",
+      "topic": "music",
+      "text": "13 October saw **Harold Pinter** given the Nobel Prize for literature. He had been 75 on the Monday. He wrote plays, such as ***The Birthday Party*** and *The Caretaker*, in which two men come to a boarding house for somebody, and nobody will say **why**, and you get more and more frightened. There is a word for it now, which is **Pinteresque**. He had not been well, and he made his speech on **film** instead of going, and it was nearly all about what he thought of **America**, and he did not think **much** of it.",
+      "wiki": "Harold Pinter",
+      "youtube": "Harold Pinter Nobel lecture 2005",
+      "source": "https://en.wikipedia.org/wiki/Harold_Pinter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Birthday Party (play)"
+      ]
+    },
+    {
+      "id": "2005-10-19-saddam-trial",
+      "date": "2005-10-19",
+      "topic": "politics",
+      "text": "19 October saw **Saddam Hussein** put on trial in Baghdad, for having 148 people killed in a town called **Dujail** after somebody shot at him there in 1982. There was a good deal else that he could have been tried for, but they thought they would begin with that. He said that he was still the president of **Iraq**, and that it was not a proper court, and that he had not done it. It went on for months, with a great deal of **shouting**, and people being put out of the room. He was found guilty, a year later, and they **hanged** him.",
+      "wiki": "Trial of Saddam Hussein",
+      "youtube": "Saddam Hussein trial begins 2005",
+      "source": "https://en.wikipedia.org/wiki/Trial_of_Saddam_Hussein",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-10-24-rosa-parks",
+      "date": "2005-10-24",
+      "topic": "deaths",
+      "text": "24 October saw **Rosa Parks** die in Detroit, aged 92. In December **1955** she was on her way home from work, on a bus in Montgomery, Alabama, and the driver told her to give up her seat to a **white** man. She said no, and was arrested. After that no black person in the town would go on the **buses**, for more than a year, and one of the people who got that up was a young clergyman called **Martin Luther King**. It is always said that she was tired. She said that the only thing she was tired of was giving **in**.",
+      "wiki": "Rosa Parks",
+      "youtube": "Rosa Parks interview bus boycott",
+      "source": "https://en.wikipedia.org/wiki/Rosa_Parks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Montgomery bus boycott"
+      ]
+    },
+    {
+      "id": "2005-10-27-french-riots",
+      "date": "2005-10-27",
+      "topic": "politics",
+      "text": "27 October saw some boys in **Clichy-sous-Bois**, outside Paris, run away from the police, on their way home from football. Three of them hid in a place where they keep the **electricity**, and two were killed. That night people began setting fire to cars. It went on for **three weeks**, and it spread to nearly every big town in France, and nearly nine thousand cars were burnt. The minister in charge of the police was **Nicolas Sarkozy**, and what he had called them did not help. In the end the government had to say that it was an **emergency**, and it stayed one until January.",
+      "wiki": "2005 French riots",
+      "youtube": "French riots 2005 Clichy-sous-Bois",
+      "source": "https://en.wikipedia.org/wiki/2005_French_riots",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-10-30-frauenkirche",
+      "date": "2005-10-30",
+      "topic": "music",
+      "text": "30 October saw the big church in the middle of **Dresden** opened again. We and the Americans had burnt the town in February **1945**, and the church stood up for two days, and then it fell down. The East Germans left it there, in a heap. When they had gone, people sorted the **stones** out, and drew every one on a computer, and put back as many as they could in the right place. They are the black ones. The gold **cross** on the top was paid for by people in Britain, and the man who made it had a father who had been in one of the **bombers**.",
+      "wiki": "Frauenkirche, Dresden",
+      "youtube": "Dresden Frauenkirche reconsecration 2005",
+      "source": "https://en.wikipedia.org/wiki/Frauenkirche,_Dresden",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20051016/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Push the Button",
+          "by": "Sugababes"
+        },
+        {
+          "pos": 2,
+          "title": "Tripping",
+          "by": "Robbie Williams"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Cha",
+          "by": "Pussycat Dolls featuring Busta Rhymes"
+        },
+        {
+          "pos": 4,
+          "title": "All Because of You",
+          "by": "U2"
+        },
+        {
+          "pos": 5,
+          "title": "Baby Goodbye",
+          "by": "Friday Hill"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 15 October, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-october-15th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 06",
+          "by": "PlayStation 2 / Xbox"
+        },
+        {
+          "pos": 2,
+          "title": "Tiger Woods PGA Tour 06",
+          "by": "PlayStation 2 / Xbox / GameCube / PC / PSP"
+        },
+        {
+          "pos": 3,
+          "title": "Spartan: Total Warrior",
+          "by": "PlayStation 2 / Xbox / GameCube"
+        },
+        {
+          "pos": 4,
+          "title": "Ultimate Spider-Man",
+          "by": "PlayStation 2 / Xbox / GameCube / PC / Game Boy Advance / Nintendo DS"
+        },
+        {
+          "pos": 5,
+          "title": "Burnout Revenge",
+          "by": "PlayStation 2 / Xbox"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 October 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 October 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20051007&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Serenity",
+          "by": "£958,816, new"
+        },
+        {
+          "pos": 2,
+          "title": "Pride & Prejudice",
+          "by": "£906,679, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Oliver Twist",
+          "by": "£692,494, new"
+        },
+        {
+          "pos": 4,
+          "title": "A History of Violence",
+          "by": "£665,105, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Kinky Boots",
+          "by": "£623,163, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Nintendogs",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo DS"
+    ],
+    "genre": "Pet simulation",
+    "headline": "It Does Not Need Letting Out",
+    "gameplay": "You get a **puppy**, and you give it a name, and you say this out loud into the thing until it knows who you mean. You must not do that on the bus. You stroke it by rubbing the **screen**, and give it a bath, and take it for a walk, and it will find something disgusting. You can go in for contests, with a **Frisbee**, and there is one for doing as it is told, and one for getting over things. If you do not look at it for a week it is dirty and very **hungry**, and you have only yourself to blame.",
+    "reception": "The critics were rather taken aback. One or two of them wanted to know if it was a **game**, and then went off to see to the dog.",
+    "impact": "In Europe it was the best-selling thing that **Nintendo** had that year. A lot of the people who bought it had never bought one before. **Shigeru Miyamoto**, who did Mario, is said to have thought of it when he got a **dog**.",
+    "wiki": "Nintendogs",
+    "youtube": "Nintendogs Nintendo DS 2005 commercial",
+    "source": "https://en.wikipedia.org/wiki/Nintendogs"
+  }
+};
+window.ALL_DATA['2005-11'] = {
+  "month": "2005-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-11-01-taboo-tuesday-2005",
+      "date": "2005-11-01",
+      "topic": "wrestling",
+      "text": "1 November saw the wrestling where you **vote** come round again, in San Diego. You had to say who should have a go at **John Cena**, along with Kurt Angle, and 46 in every hundred said **Shawn Michaels**. It was between him, the Big Show and Kane. Cena won. Eighty-three in every hundred wanted Triple H and **Ric Flair** shut up in a cage together. Flair had his head run into the bars, and bled all over everything, and got out, and **won**. It was the last one that they had on a Tuesday. After that they had it on a **Sunday**.",
+      "wiki": "Taboo Tuesday (2005)",
+      "youtube": "Taboo Tuesday 2005 John Cena Kurt Angle Shawn Michaels",
+      "source": "https://en.wikipedia.org/wiki/Taboo_Tuesday_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2005-11-02-blunkett-again",
+      "date": "2005-11-02",
+      "topic": "politics",
+      "text": "2 November saw **David Blunkett** resign again. He had only gone the December before, and been let back in after the election, in charge of **pensions**. In between the two he had joined a firm called **DNA Bioscience**, and bought £15,000 worth of it. There is a **committee** that you are supposed to ask first, and he had not asked. On the Monday he was told to say why, and by the Wednesday he had gone. The man at the top of the civil service looked into it, and said that he had done nothing **wrong**. He had been in office this time for not quite six **months**.",
+      "wiki": "David Blunkett",
+      "youtube": "David Blunkett resigns November 2005",
+      "source": "https://en.wikipedia.org/wiki/David_Blunkett",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-11-09-ninety-days",
+      "date": "2005-11-09",
+      "topic": "politics",
+      "text": "9 November saw **Tony Blair** lose a vote in the House of Commons, and he had never done that before, in more than eight years. He wanted the police to be able to keep people for **ninety days** without saying what they had done, if it was to do with bombs. It had been fourteen. It was 322 to 291 against him, and a good many of the 322 were on his own **side**. After that they agreed on **twenty-eight**, which was twice as long as before, and he said that it was not enough. It was a sign that he could not always have what he **wanted** any more.",
+      "wiki": "Terrorism Act 2006",
+      "youtube": "90 days detention vote November 2005 Blair defeat",
+      "source": "https://en.wikipedia.org/wiki/Terrorism_Act_2006",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-11-13-eddie-guerrero",
+      "date": "2005-11-13",
+      "topic": "wrestling",
+      "text": "13 November saw **Eddie Guerrero** found dead in a hotel in Minneapolis, aged 38. His nephew **Chavo** found him, in the bathroom, with a toothbrush in his hand. It was his **heart**. He had taken a great deal of one thing and another when he was younger, and had very nearly **died** of it, and had stopped. He was from a big wrestling family in El Paso. He used to win by **cheating**, and people liked him all the better for it, and he drove into the arena in a very low car. They did the next two programmes that same day, and both of them were all about **him**.",
+      "wiki": "Eddie Guerrero",
+      "youtube": "Eddie Guerrero tribute 2005",
+      "source": "https://en.wikipedia.org/wiki/Eddie_Guerrero",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-11-18-goblet-of-fire",
+      "date": "2005-11-18",
+      "topic": "film",
+      "text": "18 November saw ***Harry Potter and the Goblet of Fire***, and nearly **£15 million** went on it in three days. It was the first one to be made by somebody **British**, which was Mike Newell. Harry has to get an egg away from a **dragon**. There is a dance, and nobody goes with the person they **wanted**. **Ralph Fiennes** turns up at the end as You Know Who, and a boy called Cedric is killed, who was a young man called **Robert Pattinson**. It was the first that you could not see by yourself if you were under **twelve**.",
+      "wiki": "Harry Potter and the Goblet of Fire (film)",
+      "youtube": "Harry Potter Goblet of Fire trailer 2005",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of 2005 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2005-11-22-merkel-chancellor",
+      "date": "2005-11-22",
+      "topic": "politics",
+      "text": "22 November saw **Angela Merkel** made chancellor of Germany, by 397 votes to 217, though 51 of her own side voted against her. She was the first **woman** to do it, and the first who had been brought up in the **East**. Her father was a clergyman, and had gone to live there from the West, when everyone else was going the other way. She used to be a **scientist**. Not many people outside Germany could have told you anything else about **her**. She stopped there for **sixteen years**.",
+      "wiki": "Angela Merkel",
+      "youtube": "Angela Merkel elected chancellor 2005",
+      "source": "https://en.wikipedia.org/wiki/Angela_Merkel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-11-22-xbox-360",
+      "date": "2005-11-22",
+      "topic": "games",
+      "text": "22 November saw the ***Xbox 360*** go on sale in America, and it got here ten days after, on the second of **December**. Microsoft had only had the old one out for four years, and wanted to be in **first** this time. There were not nearly enough of them, here or **there**. You could keep your friends on it, and see who was in, and there were little things to collect to show that you had **finished** something. Then a great many of them went wrong, and showed a ring of three **red lights**. It cost Microsoft more than a billion dollars to put right.",
+      "wiki": "Xbox 360",
+      "youtube": "Xbox 360 launch 2005",
+      "source": "https://en.wikipedia.org/wiki/Xbox_360",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-11-24-24-hour-drinking",
+      "date": "2005-11-24",
+      "topic": "politics",
+      "text": "24 November saw the **pubs** allowed to stop open as long as they liked, if they had asked first. Until then nearly all of them had had to shut at **eleven**, and everybody came out at the same moment. The idea was that they would now go home a few at a time. The newspapers called it **24-hour drinking**, and said that it would be the end of us. In fact hardly any of them asked for that. They had to go to the **council** for it now, and not to the magistrates, and the people who lived next door could **object**.",
+      "wiki": "Licensing Act 2003",
+      "youtube": "24 hour drinking licensing law 2005",
+      "source": "https://en.wikipedia.org/wiki/Licensing_Act_2003",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-11-25-george-best",
+      "date": "2005-11-25",
+      "topic": "deaths",
+      "text": "25 November saw **George Best** die in London, aged 59. He came to Manchester United from **Belfast** at 15, and was so homesick that he went back after two **days**. There was nothing that he could not do with a **ball**. In 1966 he beat Benfica more or less by himself, and in **1968** he scored against them in the European Cup final, and was the best player in Europe. He was all but finished at 27. He said that he had spent a lot of money on drink, girls and fast **cars**, and that the rest he had just **wasted**.",
+      "wiki": "George Best",
+      "youtube": "George Best tribute goals",
+      "source": "https://en.wikipedia.org/wiki/George_Best",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-11-27-survivor-series-2005",
+      "date": "2005-11-27",
+      "topic": "wrestling",
+      "text": "27 November saw the **Undertaker** come back, in Detroit, and he did it in a coffin. It was carried in at the end of the show, by some people in **hoods**, and caught fire, and he got out of it and hit everybody who was standing there. **Randy Orton** and his father had put him in one the month before, and set light to it. Orton had just won the big match for his side, in the place of **Eddie Guerrero**. The two men who run the two programmes had a **match** as well, and somebody called the **Boogeyman** came and helped one of them to win.",
+      "wiki": "Survivor Series (2005)",
+      "youtube": "Survivor Series 2005 Undertaker returns casket",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20051113/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hung Up",
+          "by": "Madonna"
+        },
+        {
+          "pos": 2,
+          "title": "You Raise Me Up",
+          "by": "Westlife"
+        },
+        {
+          "pos": 3,
+          "title": "Ticket Outta Loserville",
+          "by": "Son of Dork"
+        },
+        {
+          "pos": 4,
+          "title": "No Worries",
+          "by": "Simon Webbe"
+        },
+        {
+          "pos": 5,
+          "title": "I Bet You Look Good on the Dancefloor",
+          "by": "Arctic Monkeys"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 12 November, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-november-12th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "WWE SmackDown! vs. Raw 2006",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars: Battlefront II",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA 06",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Grand Theft Auto: Liberty City Stories",
+          "by": "PSP"
+        },
+        {
+          "pos": 5,
+          "title": "Pro Evolution Soccer 5",
+          "by": "PlayStation 2 / Xbox"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 November 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 November 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20051104&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Nanny McPhee",
+          "by": "£1,656,113, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
+          "by": "£1,624,310, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Saw II",
+          "by": "£1,231,066, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Brothers Grimm",
+          "by": "£919,713, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Legend of Zorro",
+          "by": "£676,202, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mario Kart DS",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo DS"
+    ],
+    "genre": "Racing",
+    "headline": "Now You Can Be Hit by a Shell From Abroad",
+    "gameplay": "It is the same as ever, in that you are going along very nicely in front and something **blue** comes and blows you up. There are 32 tracks, and half are out of the old **games**. The map is on the bottom **screen**, so you can see who is behind you, and what they are holding. Up to eight people can play in one room, and only one of them need have **bought** it. The new thing was that you could do it over the air, for nothing, against three people whom you had **never met**.",
+    "reception": "The critics said that it was as good as any of them, or the **best**. Some of them did not care for the **blue** thing.",
+    "impact": "It was the first thing that Nintendo ever did over the **internet** in that way. It was switched off in **2014**, so if you want to be beaten by a stranger now you will have to have him round.",
+    "wiki": "Mario Kart DS",
+    "youtube": "Mario Kart DS 2005 trailer",
+    "source": "https://en.wikipedia.org/wiki/Mario_Kart_DS"
+  }
+};
+window.ALL_DATA['2005-12'] = {
+  "month": "2005-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-12-06-cameron-leader",
+      "date": "2005-12-06",
+      "topic": "politics",
+      "text": "6 December saw **David Cameron** made leader of the Conservatives, with 68 votes in every hundred. He was 39, had been to **Eton**, and had been an MP for four years. In the summer everybody had thought that it would be **David Davis**. Then they all had to make a speech, at the party conference, and Davis was thought to have been rather **bad** at it, and Cameron good. After that it was only a matter of time. He said that he was a compassionate **conservative**, and that he was fed up with the **Punch and Judy** politics of Westminster.",
+      "wiki": "2005 Conservative Party leadership election",
+      "youtube": "David Cameron leadership speech 2005 Blackpool",
+      "source": "https://en.wikipedia.org/wiki/2005_Conservative_Party_leadership_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "David Cameron"
+      ]
+    },
+    {
+      "id": "2005-12-08-narnia-film",
+      "date": "2005-12-08",
+      "topic": "film",
+      "text": "8 December saw ***The Lion, the Witch and the Wardrobe***. Four children are sent away from the bombs to a big house in the country, and there is a wardrobe there with **snow** in the back of it. **Tilda Swinton** is the witch, and is so good that you nearly want her to win. There are some talking **beavers**, and Father Christmas gives the children weapons. **Liam Neeson** is the voice of the lion. The man who made it had done *Shrek*. It took **£8.9 million** in its first weekend, and then *King Kong* came out and knocked it off the **top**.",
+      "wiki": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "youtube": "Narnia Lion Witch Wardrobe 2005 trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of 2005 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2005-12-09-routemaster",
+      "date": "2005-12-09",
+      "topic": "business",
+      "text": "9 December saw the last proper **Routemaster** go to its garage in Brixton, on the **159**. They had been going round London since **1956**, and most of them were a good deal older than the people driving them. You could jump on at the back when it was moving, and there was somebody to take your **fare**. But you could not get a wheelchair on, or a pram, and that was what did for it. The mayor, **Ken Livingstone**, had once been all for keeping them. There were crowds in the road to see it off. Some of them had come to say good **riddance**.",
+      "wiki": "AEC Routemaster",
+      "youtube": "last Routemaster bus route 159 December 2005",
+      "source": "https://en.wikipedia.org/wiki/AEC_Routemaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-12-10-richard-pryor",
+      "date": "2005-12-10",
+      "topic": "deaths",
+      "text": "10 December saw **Richard Pryor** die in Los Angeles, aged 65. He stood on a stage and talked about his own life, which had been **dreadful**, and he made it so funny that people were ill. He had been brought up in a **brothel**, in Peoria, by his grandmother, who ran it. In 1980 he set fire to himself, and ran down the street alight, and he had a **joke** about that too. A great many people say that he was the best there has ever **been**. He made some films with Gene Wilder as well.",
+      "wiki": "Richard Pryor",
+      "youtube": "Richard Pryor Live in Concert",
+      "source": "https://en.wikipedia.org/wiki/Richard_Pryor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-12-11-buncefield",
+      "date": "2005-12-11",
+      "topic": "politics",
+      "text": "11 December saw an oil depot blow up at **Hemel Hempstead**, at a minute past six on a Sunday morning. People heard it in **Holland**. A tank had been filling up with petrol all night, and the thing that says when it is full was **stuck**, and it ran over the top for forty **minutes**. Twenty tanks caught fire, and it burned for days, and the smoke went over the south of **England**. Forty-three people were hurt, and nobody was killed. About two thousand had to go and stay with **somebody**.",
+      "wiki": "Buncefield fire",
+      "youtube": "Buncefield explosion 2005",
+      "source": "https://en.wikipedia.org/wiki/Buncefield_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-12-15-king-kong",
+      "date": "2005-12-15",
+      "topic": "film",
+      "text": "15 December saw ***King Kong*** come out here. **Peter Jackson** had seen the old one, from 1933, when he was a boy, and had wanted to do it ever since. He was going to in 1997, and it was **stopped**. This one goes on for more than three hours, and he is twenty-five feet high, and falls off the **Empire State Building** as he did before. He was really **Andy Serkis**, jumping about, with a computer to do the **rest**. There is a fight with three **dinosaurs**. **Naomi Watts** is the girl, and looks at him as if she was sorry for him, and she **is**.",
+      "wiki": "King Kong (2005 film)",
+      "youtube": "King Kong 2005 trailer Peter Jackson",
+      "source": "https://en.wikipedia.org/wiki/King_Kong_(2005_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-12-18-armageddon-2005",
+      "date": "2005-12-18",
+      "topic": "wrestling",
+      "text": "18 December saw the **Undertaker** and **Randy Orton** finish it, in a cage with a roof on, in Providence, Rhode Island. They had been at it for about **nine months**. It had begun when Orton said that he would be the first to beat him at *WrestleMania*, and he was not. Since then he had been put in a coffin, and set fire to one. Orton's father, **Cowboy Bob**, was there to help, as he had been all the summer. The Undertaker hit Orton with a **chair**, and there was a good deal of blood. Then he turned him upside down and dropped him on his **head**, and that was that.",
+      "wiki": "Armageddon (2005)",
+      "youtube": "Armageddon 2005 Undertaker Randy Orton Hell in a Cell",
+      "source": "https://en.wikipedia.org/wiki/Armageddon_(2005)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2005-12-21-elton-david",
+      "date": "2005-12-21",
+      "topic": "music",
+      "text": "21 December saw **Elton John** and **David Furnish** joined together at the Guildhall in **Windsor**, in the same room as Prince Charles and Camilla. It was the first day that two men could do it in England. Hundreds of others did it too. In **Belfast** they had started two days earlier, because somebody had read the rules in another way. It was called a civil **partnership**, and everybody said that they had got married. In 2014 the law was changed again, so they got married, on the same **date**. They have two sons.",
+      "wiki": "Elton John",
+      "youtube": "Elton John David Furnish civil partnership 2005 Windsor",
+      "source": "https://en.wikipedia.org/wiki/Elton_John",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Civil Partnership Act 2004"
+      ]
+    },
+    {
+      "id": "2005-12-25-shayne-ward",
+      "date": "2005-12-25",
+      "topic": "music",
+      "text": "25 December saw **Shayne Ward** at number one for Christmas with ***That's My Goal***. He was 21, from **Manchester**, and had been in a band that did weddings. He had won *The X Factor* the Saturday before, and it was in the shops by the **Wednesday**. It sold 313,000 in a day, and 742,000 in the week. It was the first time that a winner of the thing had been Christmas number one. It was not the **last**, and after four or five years of it people began to get rather **cross**.",
+      "wiki": "Shayne Ward",
+      "youtube": "Shayne Ward That's My Goal 2005",
+      "source": "https://en.wikipedia.org/wiki/Shayne_Ward",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20051211/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Stickwitu",
+          "by": "Pussycat Dolls"
+        },
+        {
+          "pos": 2,
+          "title": "Hung Up",
+          "by": "Madonna"
+        },
+        {
+          "pos": 3,
+          "title": "Ugly",
+          "by": "Sugababes"
+        },
+        {
+          "pos": 4,
+          "title": "You Raise Me Up",
+          "by": "Westlife"
+        },
+        {
+          "pos": 5,
+          "title": "Juicebox",
+          "by": "The Strokes"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 3 December, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-december-3rd",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Need for Speed: Most Wanted",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Pro Evolution Soccer 5",
+          "by": "PlayStation 2 / Xbox / PC / PSP"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA 06",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Harry Potter and the Goblet of Fire",
+          "by": "PlayStation 2 / Xbox / GameCube / PC / Game Boy Advance / Nintendo DS"
+        },
+        {
+          "pos": 5,
+          "title": "50 Cent: Bulletproof",
+          "by": "PlayStation 2 / Xbox"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 December 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 December 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20051202&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Harry Potter and the Goblet of Fire",
+          "by": "£4,829,804, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Flightplan",
+          "by": "£1,235,995, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Exorcism of Emily Rose",
+          "by": "£765,601, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Keeping Mum",
+          "by": "£645,886, new"
+        },
+        {
+          "pos": 5,
+          "title": "Doom",
+          "by": "£612,087, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Call of Duty 2",
+    "developer": "Infinity Ward",
+    "publisher": "Activision",
+    "platforms": [
+      "PC",
+      "Xbox 360"
+    ],
+    "genre": "Shooter",
+    "headline": "You Will Feel Better in a Minute",
+    "gameplay": "It is the last war again. You are a Russian at **Stalingrad**, and then you are in the desert with the British, and then an American going up a **cliff** in Normandy. There are always a great many other people on your side, shouting. The new thing is that you have no **health** to look at. If you are hit the screen goes red, and if you get behind a wall and keep still for a moment you are quite all right again. Nobody can say how this **works**.",
+    "reception": "The critics thought that it was very good to look at, and extremely **loud**. On the Xbox only **eight** could play against each other, and they minded that.",
+    "impact": "It was the one that most people bought with the new ***Xbox***. Nearly everybody who has made a game with a gun in it since has had you get well by **hiding**.",
+    "wiki": "Call of Duty 2",
+    "youtube": "Call of Duty 2 Xbox 360 trailer",
+    "source": "https://en.wikipedia.org/wiki/Call_of_Duty_2"
+  }
+};

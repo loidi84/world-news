@@ -1,0 +1,238 @@
+{
+  "month": "2005-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2005-10-03-ronnie-barker",
+      "date": "2005-10-03",
+      "topic": "deaths",
+      "text": "3 October saw **Ronnie Barker** die in Oxfordshire, aged 76. He was half of ***The Two Ronnies***, and he was Fletcher in *Porridge*, and Arkwright in *Open All Hours*, who had a **stammer** and hated spending money. He wrote a good deal of it himself, and sent it in under the name of **Gerald Wiley**, so that nobody would be polite about it. In 1987 he stopped, just like that, and opened an **antique shop** with his wife. The one that everybody knows is about a man who goes into a shop and asks for four **candles**, and what he wants is some handles for his forks.",
+      "wiki": "Ronnie Barker",
+      "youtube": "Ronnie Barker Four Candles Two Ronnies",
+      "source": "https://en.wikipedia.org/wiki/Ronnie_Barker",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-10-08-kashmir-earthquake",
+      "date": "2005-10-08",
+      "topic": "science",
+      "text": "8 October saw an **earthquake** in the north of Pakistan, at ten to nine in the morning, when the children had just gone in to **school**. About 17,000 schools came down, or were as good as down, and nineteen thousand children and teachers died in them. More than **80,000** people were killed altogether. The worst of it was near a town called **Muzaffarabad**, up in the mountains, where a good deal of the side of the mountains came down as well. **Winter** was only a few weeks off. India and Pakistan opened the line between them in five **places**, to let things through, and that is not a thing that they do.",
+      "wiki": "2005 Kashmir earthquake",
+      "youtube": "Kashmir earthquake 2005 news",
+      "source": "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2005-10-10-aardman-fire",
+      "date": "2005-10-10",
+      "topic": "film",
+      "text": "10 October saw a warehouse in **Bristol** burn down, with nearly everything that **Aardman** had ever made inside it. There were thirty years of models in there, and sets, and things from *Chicken Run*. On the same day they heard that ***Wallace & Gromit: The Curse of the Were-Rabbit*** was the most popular film in America. It opened here on the Friday, and took more than **£9 million** in a weekend. The film is about people who grow enormous vegetables, and it won an **Oscar**.",
+      "wiki": "Aardman Animations",
+      "youtube": "Aardman warehouse fire 2005",
+      "source": "https://en.wikipedia.org/wiki/Aardman_Animations",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Wallace & Gromit: The Curse of the Were-Rabbit",
+        "List of 2005 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2005-10-12-shenzhou-6",
+      "date": "2005-10-12",
+      "topic": "science",
+      "text": "12 October saw the **Chinese** send two men up into space, **Fei Junlong** and Nie Haisheng. They had only done it once before, and that was one man, for less than a day. These stopped up for **five**. There were three pairs of them who had learnt how, and only one pair could go, so four men had to stop at home and **watch**. The president came to watch them go. They had their first **dinner** after about two hours. They came down in the grass in Mongolia, at half past four in the morning.",
+      "wiki": "Shenzhou 6",
+      "youtube": "Shenzhou 6 launch 2005",
+      "source": "https://en.wikipedia.org/wiki/Shenzhou_6",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2005-10-13-harold-pinter-nobel",
+      "date": "2005-10-13",
+      "topic": "music",
+      "text": "13 October saw **Harold Pinter** given the Nobel Prize for literature. He had been 75 on the Monday. He wrote plays, such as ***The Birthday Party*** and *The Caretaker*, in which two men come to a boarding house for somebody, and nobody will say **why**, and you get more and more frightened. There is a word for it now, which is **Pinteresque**. He had not been well, and he made his speech on **film** instead of going, and it was nearly all about what he thought of **America**, and he did not think **much** of it.",
+      "wiki": "Harold Pinter",
+      "youtube": "Harold Pinter Nobel lecture 2005",
+      "source": "https://en.wikipedia.org/wiki/Harold_Pinter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Birthday Party (play)"
+      ]
+    },
+    {
+      "id": "2005-10-19-saddam-trial",
+      "date": "2005-10-19",
+      "topic": "politics",
+      "text": "19 October saw **Saddam Hussein** put on trial in Baghdad, for having 148 people killed in a town called **Dujail** after somebody shot at him there in 1982. There was a good deal else that he could have been tried for, but they thought they would begin with that. He said that he was still the president of **Iraq**, and that it was not a proper court, and that he had not done it. It went on for months, with a great deal of **shouting**, and people being put out of the room. He was found guilty, a year later, and they **hanged** him.",
+      "wiki": "Trial of Saddam Hussein",
+      "youtube": "Saddam Hussein trial begins 2005",
+      "source": "https://en.wikipedia.org/wiki/Trial_of_Saddam_Hussein",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-10-24-rosa-parks",
+      "date": "2005-10-24",
+      "topic": "deaths",
+      "text": "24 October saw **Rosa Parks** die in Detroit, aged 92. In December **1955** she was on her way home from work, on a bus in Montgomery, Alabama, and the driver told her to give up her seat to a **white** man. She said no, and was arrested. After that no black person in the town would go on the **buses**, for more than a year, and one of the people who got that up was a young clergyman called **Martin Luther King**. It is always said that she was tired. She said that the only thing she was tired of was giving **in**.",
+      "wiki": "Rosa Parks",
+      "youtube": "Rosa Parks interview bus boycott",
+      "source": "https://en.wikipedia.org/wiki/Rosa_Parks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Montgomery bus boycott"
+      ]
+    },
+    {
+      "id": "2005-10-27-french-riots",
+      "date": "2005-10-27",
+      "topic": "politics",
+      "text": "27 October saw some boys in **Clichy-sous-Bois**, outside Paris, run away from the police, on their way home from football. Three of them hid in a place where they keep the **electricity**, and two were killed. That night people began setting fire to cars. It went on for **three weeks**, and it spread to nearly every big town in France, and nearly nine thousand cars were burnt. The minister in charge of the police was **Nicolas Sarkozy**, and what he had called them did not help. In the end the government had to say that it was an **emergency**, and it stayed one until January.",
+      "wiki": "2005 French riots",
+      "youtube": "French riots 2005 Clichy-sous-Bois",
+      "source": "https://en.wikipedia.org/wiki/2005_French_riots",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2005-10-30-frauenkirche",
+      "date": "2005-10-30",
+      "topic": "music",
+      "text": "30 October saw the big church in the middle of **Dresden** opened again. We and the Americans had burnt the town in February **1945**, and the church stood up for two days, and then it fell down. The East Germans left it there, in a heap. When they had gone, people sorted the **stones** out, and drew every one on a computer, and put back as many as they could in the right place. They are the black ones. The gold **cross** on the top was paid for by people in Britain, and the man who made it had a father who had been in one of the **bombers**.",
+      "wiki": "Frauenkirche, Dresden",
+      "youtube": "Dresden Frauenkirche reconsecration 2005",
+      "source": "https://en.wikipedia.org/wiki/Frauenkirche,_Dresden",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20051016/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Push the Button",
+          "by": "Sugababes"
+        },
+        {
+          "pos": 2,
+          "title": "Tripping",
+          "by": "Robbie Williams"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Cha",
+          "by": "Pussycat Dolls featuring Busta Rhymes"
+        },
+        {
+          "pos": 4,
+          "title": "All Because of You",
+          "by": "U2"
+        },
+        {
+          "pos": 5,
+          "title": "Baby Goodbye",
+          "by": "Friday Hill"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 15 October, ELSPA / Chart-Track via Gamasutra)",
+      "kind": "games",
+      "source": "https://www.gamedeveloper.com/game-platforms/uk-sales-chart-week-ending-october-15th",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 06",
+          "by": "PlayStation 2 / Xbox"
+        },
+        {
+          "pos": 2,
+          "title": "Tiger Woods PGA Tour 06",
+          "by": "PlayStation 2 / Xbox / GameCube / PC / PSP"
+        },
+        {
+          "pos": 3,
+          "title": "Spartan: Total Warrior",
+          "by": "PlayStation 2 / Xbox / GameCube"
+        },
+        {
+          "pos": 4,
+          "title": "Ultimate Spider-Man",
+          "by": "PlayStation 2 / Xbox / GameCube / PC / Game Boy Advance / Nintendo DS"
+        },
+        {
+          "pos": 5,
+          "title": "Burnout Revenge",
+          "by": "PlayStation 2 / Xbox"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 October 2005)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 October 2005: https://www.25thframe.co.uk/box-office/box-office.php?chart=20051007&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Serenity",
+          "by": "£958,816, new"
+        },
+        {
+          "pos": 2,
+          "title": "Pride & Prejudice",
+          "by": "£906,679, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Oliver Twist",
+          "by": "£692,494, new"
+        },
+        {
+          "pos": 4,
+          "title": "A History of Violence",
+          "by": "£665,105, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Kinky Boots",
+          "by": "£623,163, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Nintendogs",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Nintendo DS"
+    ],
+    "genre": "Pet simulation",
+    "headline": "It Does Not Need Letting Out",
+    "gameplay": "You get a **puppy**, and you give it a name, and you say this out loud into the thing until it knows who you mean. You must not do that on the bus. You stroke it by rubbing the **screen**, and give it a bath, and take it for a walk, and it will find something disgusting. You can go in for contests, with a **Frisbee**, and there is one for doing as it is told, and one for getting over things. If you do not look at it for a week it is dirty and very **hungry**, and you have only yourself to blame.",
+    "reception": "The critics were rather taken aback. One or two of them wanted to know if it was a **game**, and then went off to see to the dog.",
+    "impact": "In Europe it was the best-selling thing that **Nintendo** had that year. A lot of the people who bought it had never bought one before. **Shigeru Miyamoto**, who did Mario, is said to have thought of it when he got a **dog**.",
+    "wiki": "Nintendogs",
+    "youtube": "Nintendogs Nintendo DS 2005 commercial",
+    "source": "https://en.wikipedia.org/wiki/Nintendogs"
+  }
+}
