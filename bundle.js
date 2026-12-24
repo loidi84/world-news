@@ -1,5 +1,3212 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1984-01'] = {
+  "month": "1984-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-01-03-ftse-100-launch",
+      "date": "1984-01-03",
+      "topic": "business",
+      "text": "3 January saw the London Stock Exchange start a new index, the **FTSE 100**, which follows the hundred most valuable companies listed on the market. It began at a neat **1,000** and was designed to give a better picture of what shares were doing than the exchange already had. It also allows people to trade contracts based on where the whole market is heading, with options due to follow in May. The full title is the *Financial Times Stock Exchange 100 Index*, which nobody was ever going to say twice, so it has quickly become the **Footsie**. It sounds friendlier than it is likely to be.",
+      "wiki": "FTSE 100 Index",
+      "youtube": "FTSE 100 index launch 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/FTSE_100_Index",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-01-04-elsie-tanner-leaves",
+      "date": "1984-01-04",
+      "topic": "film",
+      "text": "4 January saw **Elsie Tanner** leave *Coronation Street* for good. **Pat Phoenix** had played her since the first episode in 1960, apart from a three-year gap in the seventies, and decided last year to move on to other things. She filmed her last scenes in November, the month she turned 60. The programme gave Elsie a kinder exit than most people get in Weatherfield. Her old flame **Bill Gregory** came back after many years to say that he still loved her, and the two of them went off to live in **Portugal**. After three marriages and more than twenty years of the neighbours, she has earned the sunshine.",
+      "wiki": "Elsie Tanner",
+      "youtube": "Elsie Tanner leaves Coronation Street 1984",
+      "source": "https://en.wikipedia.org/wiki/Elsie_Tanner",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Pat Phoenix",
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-01-09-jewel-in-the-crown",
+      "date": "1984-01-09",
+      "topic": "film",
+      "text": "9 January saw ITV begin ***The Jewel in the Crown***, Granada's 14-part drama about the last years of British rule in India. It is taken from **Paul Scott**'s *Raj Quartet* novels and was filmed partly in India, in places including Udaipur, Mysore and Kashmir. The first episode ran to double length and introduced **Daphne Manners**, newly arrived in India, and **Hari Kumar**, played by **Art Malik**. Peggy Ashcroft, Charles Dance, Geraldine James and Tim Pigott-Smith are also in the cast. The novels jump back and forth in time, while the television version puts events in roughly the right order, which will be a relief to anybody who misses a week.",
+      "wiki": "The Jewel in the Crown (TV series)",
+      "youtube": "The Jewel in the Crown ITV 1984",
+      "source": "https://en.wikipedia.org/wiki/The_Jewel_in_the_Crown_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-01-09-sarah-tisdall-charged",
+      "date": "1984-01-09",
+      "topic": "politics",
+      "text": "9 January saw **Sarah Tisdall**, a 23-year-old clerk at the Foreign Office, charged under the **Official Secrets Act**. She had sent *The Guardian* photocopies of documents saying when American cruise missiles would arrive in Britain, and how the defence secretary, Michael Heseltine, planned to handle Parliament. The newspaper was ordered by the courts to give the papers back. Its editor, **Peter Preston**, had been ready to go to prison but was advised a rising fine was likelier, and handed them over. The marks of an office photocopier did the rest. Preston called it the worst day of his editorship and offered to resign, but was turned down.",
+      "wiki": "Sarah Tisdall",
+      "youtube": "Sarah Tisdall Guardian leak 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Sarah_Tisdall",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-01-11-relax-bbc-ban",
+      "date": "1984-01-11",
+      "topic": "music",
+      "text": "11 January saw Radio 1 disc jockey **Mike Read** tell listeners exactly what he thought of ***Relax***, the first single by Liverpool's **Frankie Goes to Hollywood**. He disliked the suggestive sleeve and he disliked the words even more, and two days later the BBC was reported to have banned it from its radio programmes. The record had crept around the lower end of the chart since November and had only just been on *Top of the Pops*. With the ban in place it went to **number one** on the chart of 28 January, pushing aside Paul McCartney's *Pipes of Peace*. Read could hardly have helped more if he had been on commission.",
+      "wiki": "Relax (song)",
+      "youtube": "Frankie Goes to Hollywood Relax BBC ban 1984",
+      "source": "https://en.wikipedia.org/wiki/Relax_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-01-19-the-living-planet",
+      "date": "1984-01-19",
+      "topic": "film",
+      "text": "19 January saw **David Attenborough** return to BBC1 with ***The Living Planet***, a twelve-part follow-up to *Life on Earth*. Each programme takes a different kind of place, from ice and jungle to desert and deep sea, and looks at how living things manage there. The first starts in the **Kali Gandaki** valley in the Himalayas, the deepest in the world, where there was no transport and the crew simply had to walk. In the Sudan they were flown in despite the lack of a runway. A new kind of diving suit with a full face mask even lets the presenter carry on **talking under water**, which will surprise nobody.",
+      "wiki": "The Living Planet",
+      "youtube": "The Living Planet David Attenborough 1984",
+      "source": "https://en.wikipedia.org/wiki/The_Living_Planet",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-01-20-johnny-weissmuller-dies",
+      "date": "1984-01-20",
+      "topic": "deaths",
+      "text": "20 January saw the death of **Johnny Weissmuller**, the swimmer who became the screen's best-known **Tarzan**, at the age of 79. He caught polio as a boy of nine and was told by his doctor to take up swimming. He went on to win **five Olympic gold medals** in 1924 and 1928, and never lost a race as an amateur. Hollywood then put him in a loincloth for twelve Tarzan films, and he originated the famous jungle yell. He died in **Acapulco**, where he had made the last of them. As his coffin was lowered into the ground, a recording of the yell was played.",
+      "wiki": "Johnny Weissmuller",
+      "youtube": "Johnny Weissmuller Tarzan dies 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Johnny_Weissmuller",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-01-23-hulk-hogan-iron-sheik",
+      "date": "1984-01-23",
+      "topic": "wrestling",
+      "text": "23 January saw **Hulk Hogan** beat the **Iron Sheik** at Madison Square Garden in New York to win the WWF World Heavyweight Championship. The Sheik had taken the title from Bob Backlund only 29 days ago, and Backlund had been due to have the rematch until Hogan replaced him. About five minutes in, the Sheik locked on his finishing hold, the **camel clutch**. Hogan stood up with the champion still on his back, rammed him into the turnbuckles and dropped a leg across him for the pin. No wrestler had escaped that hold before. The tan, the moustache and the bandana are all champion now.",
+      "wiki": "Hulk Hogan",
+      "youtube": "Hulk Hogan vs Iron Sheik Madison Square Garden 1984",
+      "source": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Iron Sheik",
+        "1984 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1984-01-24-apple-macintosh",
+      "date": "1984-01-24",
+      "topic": "tech",
+      "text": "24 January saw Apple put the **Macintosh** on sale in America for **$2,495**. The screen, disk drive and workings are all in one beige case with a handle on top, and instead of typing commands you point at little pictures with a **mouse**. It has 128 kilobytes of memory and comes with two programs, *MacWrite* and *MacPaint*. It was announced two days earlier with a Super Bowl advert by **Ridley Scott**, in which a runner hurls a sledgehammer at Big Brother on a giant screen. Apple's own board is said to have hated the advert. Some have called the computer itself a toy, though not one for most people's pocket money.",
+      "wiki": "Macintosh 128K",
+      "youtube": "Steve Jobs unveils Macintosh 1984",
+      "source": "https://en.wikipedia.org/wiki/Macintosh_128K",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 (advertisement)"
+      ]
+    },
+    {
+      "id": "1984-01-25-gchq-union-ban",
+      "date": "1984-01-25",
+      "topic": "politics",
+      "text": "25 January saw the government ban staff at **GCHQ**, the listening station in Cheltenham, from belonging to any **trade union**. Strikes there had affected the gathering of intelligence, and Margaret Thatcher's government said union membership was in conflict with national security. Employees were offered **£1,000** to give it up, and could join an approved staff association instead. The alternative was dismissal. The unions ran a large publicity campaign, failed to change ministers' minds and went to court. It takes a certain nerve to tell a building full of professional eavesdroppers that they are not to be trusted with a meeting.",
+      "wiki": "Council of Civil Service Unions v Minister for the Civil Service",
+      "youtube": "GCHQ trade union ban 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Council_of_Civil_Service_Unions_v_Minister_for_the_Civil_Service",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "GCHQ",
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-01-27-michael-jackson-pepsi-fire",
+      "date": "1984-01-27",
+      "topic": "music",
+      "text": "27 January saw **Michael Jackson** badly burned while filming a **Pepsi** advert in Los Angeles. He and his brothers were performing in front of a full audience at the Shrine Auditorium, using a version of *Billie Jean* with new words, when the fireworks went off and **set his hair alight**. He was left with second-degree burns to his scalp and needed treatment to hide the scars. Jackson had helped to create the advert and had suggested the song himself. He is still in the middle of the most successful spell any singer has had in years, and this was meant to be the easy part of the job.",
+      "wiki": "Michael Jackson",
+      "youtube": "Michael Jackson Pepsi commercial accident 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19840115/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Pipes of Peace",
+          "by": "Paul McCartney"
+        },
+        {
+          "pos": 2,
+          "title": "Relax",
+          "by": "Frankie Goes to Hollywood"
+        },
+        {
+          "pos": 3,
+          "title": "What Is Love?",
+          "by": "Howard Jones"
+        },
+        {
+          "pos": 4,
+          "title": "That's Livin' Alright",
+          "by": "Joe Fagin"
+        },
+        {
+          "pos": 5,
+          "title": "A Rockin' Good Way",
+          "by": "Shaky and Bonnie"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 14 January, all formats, MRIB via Big K)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/big%20k_1984-03-15_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Atic Atac",
+          "by": "Ultimate Play the Game"
+        },
+        {
+          "pos": 2,
+          "title": "Lunar Jetman",
+          "by": "Ultimate Play the Game"
+        },
+        {
+          "pos": 3,
+          "title": "The Pyramid",
+          "by": "Fantasy Software"
+        },
+        {
+          "pos": 4,
+          "title": "Ant Attack",
+          "by": "Quicksilva"
+        },
+        {
+          "pos": 5,
+          "title": "Snooker",
+          "by": "Visions"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (13–15 January 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 January 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19840113&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Trading Places",
+          "by": "£116,433, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "Jaws 3-D",
+          "by": "£63,750, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Never Say Never Again",
+          "by": "£36,191, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "The Jungle Book",
+          "by": "£6,100, week 13"
+        },
+        {
+          "pos": 5,
+          "title": "The Osterman Weekend",
+          "by": "£5,293, week 11"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Atic Atac",
+    "developer": "Ultimate Play the Game",
+    "publisher": "Ultimate Play the Game",
+    "platforms": [
+      "ZX Spectrum"
+    ],
+    "genre": "Action adventure",
+    "headline": "The castle that January cannot leave",
+    "gameplay": "You are shut in a castle and need the three pieces of the Golden Key of ACG to open the front door. Rooms are seen from above, joined by doors that open and close or need a key of the right colour. Monsters appear as you walk in and drain your energy, shown as a roast chicken that is slowly picked to the bone. Food fills it up again and poisonous mushrooms empty it. Most of the skill lies in learning the map, because time spent lost is chicken wasted.",
+    "reception": "*Crash* liked the colour and called the detail in the objects marvellous, though it found joystick control awkward and the instructions vague. *Computer and Video Games* thought it Ultimate's best yet.",
+    "impact": "Top of the all-formats chart for the first two weeks of January. The game later helped to inspire the television series ***Knightmare***.",
+    "wiki": "Atic Atac",
+    "youtube": "Atic Atac ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Atic_Atac"
+  }
+};
+window.ALL_DATA['1984-02'] = {
+  "month": "1984-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-02-01-nissan-britain-deal",
+      "date": "1984-02-01",
+      "topic": "business",
+      "text": "1 February saw the Japanese car maker **Nissan** sign an agreement with the government to build a **factory in Britain**. It has been selling cars here since 1968, for most of that time under the name Datsun, and did well out of a reputation for reliability while British Leyland was having its troubles with strikes and quality. Nissan wants to deal with a **single trade union** at the new plant, which has not been done here before and has caused some argument. The site has still to be named. Several parts of the country with idle shipyards and empty order books are waiting to hear.",
+      "wiki": "Nissan Motor Manufacturing UK",
+      "youtube": "Nissan Sunderland factory announcement 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Nissan_Motor_Manufacturing_UK",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-02-05-el-santo-dies",
+      "date": "1984-02-05",
+      "topic": "wrestling",
+      "text": "5 February saw the death of **El Santo**, the masked Mexican wrestler, from a heart attack at the age of 66. *El Enmascarado de Plata*, the man in the silver mask, had worn it since 1942 and never took it off in public or in company. On tour he even took a different flight from his crew, so that they would not see his face at customs. He also starred in a long run of films and had his own comic book. A week before his death he **lifted the mask** for the only time, on a television programme. About **10,000** people came to the funeral, among the largest Mexico has seen.",
+      "wiki": "El Santo",
+      "youtube": "El Santo funeral 1984 lucha libre",
+      "source": "https://en.wikipedia.org/wiki/El_Santo",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-02-07-first-untethered-spacewalk",
+      "date": "1984-02-07",
+      "topic": "science",
+      "text": "7 February saw the American astronaut **Bruce McCandless** float away from the space shuttle *Challenger* with **nothing connecting him to it**. He was strapped into a flying backpack called the **Manned Maneuvering Unit**, and drifted about 320 feet from the ship before coming back. Robert Stewart then had a turn. Everybody who had walked in space before them had been on a line. McCandless joined the astronauts in the sixties and spoke to Armstrong and Aldrin from mission control while they were on the Moon, and he has waited until now for a flight of his own. It was a long time to spend in the queue, but he did get the view.",
+      "wiki": "Bruce McCandless II",
+      "youtube": "Bruce McCandless untethered spacewalk 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Bruce_McCandless_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "STS-41-B"
+      ]
+    },
+    {
+      "id": "1984-02-09-yuri-andropov-dies",
+      "date": "1984-02-09",
+      "topic": "politics",
+      "text": "9 February saw the death of the Soviet leader **Yuri Andropov** at the age of 69. He had been in charge for only about **15 months**, having taken over from Leonid Brezhnev at the end of 1982, and had suffered kidney failure within three months of getting the job. Before that he ran the **KGB** for fifteen years, and as ambassador in Budapest he took part in crushing the Hungarian uprising of 1956. He is succeeded by **Konstantin Chernenko**. He had tried to bring forward a group of younger, more energetic men. The name to remember among them is **Mikhail Gorbachev**.",
+      "wiki": "Yuri Andropov",
+      "youtube": "Yuri Andropov death 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Yuri_Andropov",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-02-12-tom-keating-dies",
+      "date": "1984-02-12",
+      "topic": "deaths",
+      "text": "12 February saw the death of **Tom Keating**, the art restorer who claimed to have turned out more than **2,000 fakes** in the style of over 100 different painters. He sold off a run of invented **Samuel Palmers** before *The Times* got wind of them in 1976. When the case reached court three years later he fell ill, and was released. He sometimes put a layer of glycerine under the paint so that a picture would fall apart when it was cleaned. He was last seen on Channel 4 showing viewers how the old masters did it, and a second series began **two days after he died**. That one was all his own work.",
+      "wiki": "Tom Keating",
+      "youtube": "Tom Keating art forger documentary",
+      "source": "https://en.wikipedia.org/wiki/Tom_Keating",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-02-12-triumph-cars-to-end",
+      "date": "1984-02-12",
+      "topic": "business",
+      "text": "12 February saw Austin Rover announce that the **Triumph** name will disappear from cars this summer. It started in the 1880s with a German called **Siegfried Bettmann**, who imported bicycles and sold them in London, and later appeared on the Herald, the Spitfire and the TR sports cars. The last of the line is the **Acclaim**, which is a Japanese Honda built under licence in Oxford. Its replacement will also have a good deal of Honda in it but will be called a Rover. It is a quiet finish for a badge that used to be attached to cars with the roof down.",
+      "wiki": "Triumph Motor Company",
+      "youtube": "Triumph Acclaim last Triumph car 1984",
+      "source": "https://en.wikipedia.org/wiki/Triumph_Motor_Company",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in the United Kingdom",
+        "Triumph Acclaim"
+      ]
+    },
+    {
+      "id": "1984-02-12-radio-ga-ga",
+      "date": "1984-02-12",
+      "topic": "music",
+      "text": "12 February saw a new chart with ***Radio Ga Ga*** by **Queen** at number two, held off the top by Frankie Goes to Hollywood. Drummer **Roger Taylor** wrote it, the first time a song credited to him alone has been chosen as the A-side of a Queen single. The video borrows scenes from ***Metropolis***, a silent film made in 1927, and thanks the film by name at the end. The words are about being fond of the wireless in an age when everybody watches the pictures. It has been getting a lot of attention, mostly because of the pictures.",
+      "wiki": "Radio Ga Ga",
+      "youtube": "Queen Radio Ga Ga video 1984",
+      "source": "https://en.wikipedia.org/wiki/Radio_Ga_Ga",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-02-14-torvill-dean-bolero",
+      "date": "1984-02-14",
+      "topic": "sport",
+      "text": "14 February saw **Jayne Torvill** and **Christopher Dean** win Olympic gold in Sarajevo with the most talked-about four minutes of ice dancing anybody can remember. Skating to Ravel's ***Boléro***, the pair from Nottingham were given **twelve perfect sixes**, including one from every judge for artistic impression. Their music ran 18 seconds longer than the rules allow. They had read those rules closely, found that the clock starts only when the skates touch the ice, and began the routine with their blades off it. About **24 million** people watched in Britain on Valentine's Day. Plenty of dinners must have gone cold while the marks came up.",
+      "wiki": "Torvill and Dean",
+      "youtube": "Torvill and Dean Bolero Sarajevo 1984",
+      "source": "https://en.wikipedia.org/wiki/Torvill_and_Dean",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-02-26-spitting-image-begins",
+      "date": "1984-02-26",
+      "topic": "film",
+      "text": "26 February saw the first episode of ***Spitting Image***, a late-evening ITV comedy in which politicians, royalty and celebrities are played by rubber puppets that are not meant to flatter them. **Peter Fluck** and **Roger Law** make the figures. Margaret Thatcher wears a suit, smokes cigars and takes advice from an elderly neighbour in Downing Street who is plainly Adolf Hitler. Many people in television turned the idea down because they thought puppets were for children. Central took it on, and insisted on adding a **laugh track** to the first episode. The people being mocked will no doubt say they enjoyed it, which is what they have to say.",
+      "wiki": "Spitting Image",
+      "youtube": "Spitting Image first series 1984",
+      "source": "https://en.wikipedia.org/wiki/Spitting_Image",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-02-28-thriller-grammys",
+      "date": "1984-02-28",
+      "topic": "music",
+      "text": "28 February saw **Michael Jackson** win **eight Grammy awards** in one night, more than anybody had managed before. He had been nominated for twelve. ***Thriller*** was album of the year and *Beat It* was record of the year, a month after his scalp was burned making a Pepsi commercial. There was something for Britain too. **The Police** won song of the year with *Every Breath You Take*, and **Culture Club** were named best new artist. More than 51 million people watched in America, a record for the ceremony. Most of them seem to own the album already, so the result cannot have come as a great shock.",
+      "wiki": "26th Annual Grammy Awards",
+      "youtube": "Michael Jackson Grammy Awards 1984",
+      "source": "https://en.wikipedia.org/wiki/26th_Annual_Grammy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19840212/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Relax",
+          "by": "Frankie Goes to Hollywood"
+        },
+        {
+          "pos": 2,
+          "title": "Radio Ga Ga",
+          "by": "Queen"
+        },
+        {
+          "pos": 3,
+          "title": "Doctor! Doctor!",
+          "by": "Thompson Twins"
+        },
+        {
+          "pos": 4,
+          "title": "Girls Just Want to Have Fun",
+          "by": "Cyndi Lauper"
+        },
+        {
+          "pos": 5,
+          "title": "Break My Stride",
+          "by": "Matthew Wilder"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (four weeks to about 14 February, BBC Micro and Electron only, via Acorn User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/acorn%20user_1984-05_bbcelectron/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "747 Flight Simulator",
+          "by": "DACC"
+        },
+        {
+          "pos": 2,
+          "title": "Twin Kingdom Valley",
+          "by": "Bug-Byte"
+        },
+        {
+          "pos": 3,
+          "title": "Snooker",
+          "by": "Visions"
+        },
+        {
+          "pos": 4,
+          "title": "The Hobbit",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 5,
+          "title": "Saloon Sally",
+          "by": "Psion"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (10–12 February 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 10–12 February 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19840210&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Scarface",
+          "by": "£412,551, new"
+        },
+        {
+          "pos": 2,
+          "title": "Sudden Impact",
+          "by": "£273,844, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "To Be or Not to Be",
+          "by": "£218,630, new"
+        },
+        {
+          "pos": 4,
+          "title": "Trading Places",
+          "by": "£18,049, week 10"
+        },
+        {
+          "pos": 5,
+          "title": "Jaws 3-D",
+          "by": "£16,765, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Punch-Out!!",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Boxing",
+    "headline": "Nintendo steps into the ring",
+    "gameplay": "You are a boxer with a wireframe body, so you can see straight through yourself to the man trying to flatten you. He fills the screen. Each opponent gives himself away before a punch, sometimes with nothing more than a yellow flash in the whites of his eyes, and you must dodge or block and then hit back. Glass Joe is easy. Bald Bull and Mr. Sandman are not. The cabinet has two screens, one on top of the other, with the fight on the lower one.",
+    "reception": "It was a hit in every region. *Play Meter* reported that it had taken the American arcade market by storm.",
+    "impact": "Released in Japan on 17 February. It became the **top-performing arcade game of 1984** in the United States. Nintendo had too many monitors left over from *Donkey Kong*, which is why the machine has two. It was also composer **Koji Kondo**'s first job there.",
+    "wiki": "Punch-Out!! (arcade game)",
+    "youtube": "Punch-Out!! arcade 1984 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Punch-Out!!_(arcade_game)"
+  }
+};
+window.ALL_DATA['1984-03'] = {
+  "month": "1984-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-03-01-benn-wins-chesterfield",
+      "date": "1984-03-01",
+      "topic": "politics",
+      "text": "1 March saw **Tony Benn** return to Parliament by winning the **Chesterfield by-election** for Labour. He had lost his seat in Bristol at the general election nine months ago. There were **17 names** on the ballot paper, the most ever in a British by-election. The actor Bill Maynard stood as an independent Labour man against Benn and came fourth. Another candidate campaigned for *The Sun* to be classed as a comic. Pat Phoenix, lately of *Coronation Street*, was among those who helped Benn. He first won a by-election in 1950 and has now taken part in several more than most people would think healthy.",
+      "wiki": "1984 Chesterfield by-election",
+      "youtube": "Tony Benn Chesterfield by-election 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/1984_Chesterfield_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Pat Phoenix",
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-03-03-jushin-liger-debut",
+      "date": "1984-03-03",
+      "topic": "wrestling",
+      "text": "3 March saw a 19-year-old called **Keiichi Yamada** have his first professional match in Japan. He faced **Shunji Kosugi** for New Japan Pro-Wrestling, the company run by Antonio Inoki. Yamada lives and trains at its dojo, where new recruits are put through a hard and unglamorous apprenticeship. He has already begun studying other martial arts, because he wants to do something in the ring that nobody else does. It is a small notice at the bottom of a bill, but he seems to be a young man with plans. You may well know the name he takes later, and the mask that goes with it.",
+      "wiki": "Jushin Liger",
+      "youtube": "Keiichi Yamada New Japan 1984 debut",
+      "source": "https://en.wikipedia.org/wiki/Jushin_Liger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1984 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1984-03-12-miners-strike-begins",
+      "date": "1984-03-12",
+      "topic": "politics",
+      "text": "12 March saw **Arthur Scargill**, leader of the National Union of Mineworkers, call for miners all over Britain to join the **strike** already under way in Yorkshire and Scotland. The Coal Board said six days earlier that it would close **20 pits** and shed 20,000 jobs, and men walked out at **Cortonwood** in South Yorkshire. Scargill has decided not to hold a national ballot, which his opponents say makes the strike illegitimate. Most miners in Nottinghamshire are still going to work, and pickets have been driving there to change their minds. The government is strongly against the strike. Neither side looks like the sort to blink.",
+      "wiki": "1984–1985 United Kingdom miners' strike",
+      "youtube": "miners strike begins March 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/1984–1985_United_Kingdom_miners'_strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-03-12-arnold-ridley-dies",
+      "date": "1984-03-12",
+      "topic": "deaths",
+      "text": "12 March saw the death of **Arnold Ridley**, who played gentle old **Private Godfrey** in *Dad's Army*, at the age of 88. Godfrey was old, kindly and a bit of a bumbler. Ridley had served in both wars. He was badly wounded on the **Somme**, left with an almost useless hand, bayoneted in the groin and hit on the head with a rifle butt, which gave him blackouts for years. He was also a successful playwright. *The Ghost Train*, written in the twenties after he was stranded at a station near Bristol, was a success long before Walmington-on-Sea was thought of. Few comic parts can have been played with so much behind them.",
+      "wiki": "Arnold Ridley",
+      "youtube": "Arnold Ridley Private Godfrey Dad's Army",
+      "source": "https://en.wikipedia.org/wiki/Arnold_Ridley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-03-14-gerry-adams-shot",
+      "date": "1984-03-14",
+      "topic": "politics",
+      "text": "14 March saw **Gerry Adams**, the president of Sinn Féin and MP for Belfast West, shot and badly wounded in the centre of Belfast. Gunmen from the **Ulster Defence Association** fired about **20 shots** into the car in which he was travelling. Three other people with him were also seriously hurt. Adams became leader of the party last year, and was elected to Westminster in 1983, although he refuses to take his seat there. Violence in Northern Ireland has rarely been far from the news, but an attack on a sitting MP in daylight in the middle of the city is out of the ordinary even by those standards.",
+      "wiki": "Gerry Adams",
+      "youtube": "Gerry Adams shot Belfast 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Gerry_Adams",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-03-16-colin-baker-doctor-who",
+      "date": "1984-03-16",
+      "topic": "film",
+      "text": "16 March saw **Peter Davison** hand over *Doctor Who* to **Colin Baker** in the last minutes of ***The Caves of Androzani***. The Doctor and his companion Peri have both been poisoned, there is only enough bat's milk left to cure one of them, and he gives it to her. Baker got his first full story six days later in *The Twin Dilemma*, in which the new Doctor is so unsettled that he tries to **strangle** Peri. About 7.6 million watched the first part. Baker had suggested that his Doctor might wear a black suit. He was overruled, and was given something you could see from another planet.",
+      "wiki": "The Caves of Androzani",
+      "youtube": "Peter Davison regenerates into Colin Baker 1984",
+      "source": "https://en.wikipedia.org/wiki/The_Caves_of_Androzani",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Twin Dilemma",
+        "Colin Baker"
+      ]
+    },
+    {
+      "id": "1984-03-18-boat-race-barge",
+      "date": "1984-03-18",
+      "topic": "sport",
+      "text": "18 March saw Oxford win the **Boat Race** for the ninth year running, a day late. On the Saturday the Cambridge cox, **Peter Hobson**, had steered into a moored **barge** during the warm-up and destroyed the front of the boat. The race was put off until the next day and became the first ever held on a Sunday. Cambridge, in a borrowed boat, rowed faster than the old record. Unluckily for them Oxford went faster still, finishing in **16 minutes 45 seconds**. The publicity meant a bigger television audience than usual, so the barge can claim to have done more for the event than anybody in it.",
+      "wiki": "The Boat Race 1984",
+      "youtube": "1984 Boat Race Cambridge hits barge",
+      "source": "https://en.wikipedia.org/wiki/The_Boat_Race_1984",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-03-21-hilda-murrell",
+      "date": "1984-03-21",
+      "topic": "politics",
+      "text": "21 March saw **Hilda Murrell**, a retired rose grower of 78, abducted from her home near Shrewsbury. Her body was found days later in the countryside about five miles away, and West Mercia Police have begun a murder inquiry. She ran the family nursery for many years, helped **Vita Sackville-West** with the white garden at Sissinghurst and supplied roses to the Royal Family. In her retirement she took up campaigning against nuclear power and nuclear weapons. That, and a nephew who used to work in naval intelligence, has already started people wondering whether this was an ordinary burglary. There is nothing yet to show that it was not.",
+      "wiki": "Hilda Murrell",
+      "youtube": "Hilda Murrell murder Shropshire news report",
+      "source": "https://en.wikipedia.org/wiki/Hilda_Murrell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-03-24-the-price-is-right",
+      "date": "1984-03-24",
+      "topic": "film",
+      "text": "24 March saw ITV launch ***The Price Is Right***, a game show borrowed from America and hosted by **Leslie Crowther**. Members of the audience are called down to guess the price of household goods, and the nearest wins the chance to guess the price of larger ones. The Independent Broadcasting Authority limits how much can be given away, so the prizes are more modest than the originals. The noise is not. The Authority also objects to the **big wheel**, on the grounds that spinning it requires no knowledge of what anything costs. It may be the first time that anybody has demanded more shopping in a television programme.",
+      "wiki": "The Price Is Right (British game show)",
+      "youtube": "The Price Is Right Leslie Crowther 1984",
+      "source": "https://en.wikipedia.org/wiki/The_Price_Is_Right_(British_game_show)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-03-27-starlight-express-opens",
+      "date": "1984-03-27",
+      "topic": "music",
+      "text": "27 March saw ***Starlight Express***, the new Andrew Lloyd Webber musical, open at the Apollo Victoria Theatre in London. The cast play **trains**, on roller skates, and race each other round tracks that run out from the stage and among the audience. A six-tonne steel bridge joins the pieces together. **Trevor Nunn** directed it, and the hero is Rusty, an old steam engine who takes on the flashy diesel and the electric in the hope of impressing a first-class carriage called **Pearl**. The idea goes back to a plan for a cartoon of the Reverend W. Awdry's railway books. Awdry's engines have managed so far without wheels on their feet.",
+      "wiki": "Starlight Express",
+      "youtube": "Starlight Express 1984 Apollo Victoria",
+      "source": "https://en.wikipedia.org/wiki/Starlight_Express",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-03-28-merseyside-milk-cup",
+      "date": "1984-03-28",
+      "topic": "sport",
+      "text": "28 March saw Liverpool beat Everton 1–0 at Maine Road to win the **Milk Cup** for the fourth year in a row. **Graeme Souness** scored in the first half. It was a replay, because the first match at Wembley had been a goalless and fairly dour meeting. Everton thought they should have had a **penalty** in that one, when Alan Hansen used his hand to keep Adrian Heath's shot out, and the referee waved it away. Nobody described either game as a classic. Everton can take some comfort from being hard to beat, and there is still an FA Cup to play for.",
+      "wiki": "1984 Football League Cup final",
+      "youtube": "Liverpool Everton Milk Cup final replay 1984",
+      "source": "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19840318/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hello",
+          "by": "Lionel Richie"
+        },
+        {
+          "pos": 2,
+          "title": "99 Red Balloons",
+          "by": "Nena"
+        },
+        {
+          "pos": 3,
+          "title": "Street Dance",
+          "by": "Break Machine"
+        },
+        {
+          "pos": 4,
+          "title": "Joanna/Tonight",
+          "by": "Kool and the Gang"
+        },
+        {
+          "pos": 5,
+          "title": "It's Raining Men",
+          "by": "The Weather Girls"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to about 24 March, all formats, MRIB via Big K)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/big%20k_1984-05-17_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Chequered Flag",
+          "by": "Sinclair"
+        },
+        {
+          "pos": 2,
+          "title": "Manic Miner",
+          "by": "Bug-Byte / Software Projects"
+        },
+        {
+          "pos": 3,
+          "title": "Atic Atac",
+          "by": "Ultimate Play the Game"
+        },
+        {
+          "pos": 4,
+          "title": "Fighter Pilot",
+          "by": "Digital Integration"
+        },
+        {
+          "pos": 5,
+          "title": "Scuba Dive",
+          "by": "Durell"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 March 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 March 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19840316&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Terms of Endearment",
+          "by": "£762,423, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Right Stuff",
+          "by": "£70,719, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Christine",
+          "by": "£57,633, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Scarface",
+          "by": "£30,452, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "To Be or Not to Be",
+          "by": "£12,296, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Jet Set Willy",
+    "developer": "Matthew Smith",
+    "publisher": "Software Projects",
+    "platforms": [
+      "ZX Spectrum"
+    ],
+    "genre": "Platform",
+    "headline": "The morning after the party before",
+    "gameplay": "Miner Willy has spent his fortune on a mansion and given a huge party. Maria, his housekeeper, will not let him go to bed until everything has been tidied away, so you run and jump through 60 rooms picking things up. The rooms join up, and you can go nearly anywhere from the start. Many are full of strange creatures left by the last owner. A card of coloured codes comes in the box, and you must type one in to prove that you have not copied the game.",
+    "reception": "*Your Spectrum* said it was every bit as good and refreshing as the original, *Manic Miner*.",
+    "impact": "It was the **best-selling home game of 1984** in Britain and topped the charts for over three months, although it **could not be finished**. Entering the Attic broke other rooms. The publisher first said they were filled with poison gas, and later issued a correction.",
+    "wiki": "Jet Set Willy",
+    "youtube": "Jet Set Willy ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Jet_Set_Willy"
+  }
+};
+window.ALL_DATA['1984-04'] = {
+  "month": "1984-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-04-01-marvin-gaye-killed",
+      "date": "1984-04-01",
+      "topic": "deaths",
+      "text": "1 April saw the singer **Marvin Gaye** shot dead at his parents' home in Los Angeles, the day before his 45th birthday. His father, **Marvin Gay senior**, has been arrested. The two had been at odds for a long time, and the family says there had been arguments for days over a **mislaid insurance letter**. Gaye stepped in between his parents and it turned into a fight. The gun was a Christmas present, given on the singer's instructions so that his father could protect the house from intruders. He leaves behind *What's Going On*, *I Heard It Through the Grapevine* and, only recently, *Sexual Healing*.",
+      "wiki": "Killing of Marvin Gaye",
+      "youtube": "Marvin Gaye death 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Killing_of_Marvin_Gaye",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Marvin Gaye"
+      ]
+    },
+    {
+      "id": "1984-04-05-bomber-harris-dies",
+      "date": "1984-04-05",
+      "topic": "deaths",
+      "text": "5 April saw the death of **Sir Arthur Harris**, known as *Bomber* Harris, at his home in Goring, eight days before his 92nd birthday. He took over RAF **Bomber Command** in 1942 and sent a thousand aircraft to Cologne in a single night that May. The campaign against German cities that followed, ending with **Dresden** in 1945, has been argued over ever since. Harris defended it, and said that more important people than himself had thought Dresden necessary. Many of the men who flew for him remained very loyal. His own crews had another name for him, which was *Butch*, short for **Butcher**.",
+      "wiki": "Arthur Harris",
+      "youtube": "Bomber Harris RAF Bomber Command documentary",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Harris",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-04-08-pirata-morgan-hair",
+      "date": "1984-04-08",
+      "topic": "wrestling",
+      "text": "8 April saw **Super Halcón** beat **Pirata Morgan** in the main event at Arena México in Mexico City, on a show held to mark the building's 28th birthday. It was a *lucha de apuestas*, a match in which the wrestlers bet something they would hate to lose, and here the stake was **hair**. It was decided over the best of three falls. Morgan lost, and by custom the loser is shaved in the ring in front of everybody. He wrestles as a pirate, eye patch included. A pirate can get by with one eye, but a bald one has to work a little harder.",
+      "wiki": "Pirata Morgan",
+      "youtube": "Pirata Morgan Super Halcon lucha libre 1984",
+      "source": "https://en.wikipedia.org/wiki/Pirata_Morgan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1984 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1984-04-09-terms-of-endearment-oscars",
+      "date": "1984-04-09",
+      "topic": "film",
+      "text": "9 April saw ***Terms of Endearment*** win five Oscars in Los Angeles, including best picture. **Shirley MacLaine** was named best actress and **Jack Nicholson** best supporting actor. **Robert Duvall** won best actor for *Tender Mercies*. **Linda Hunt** was best supporting actress for *The Year of Living Dangerously*. Johnny Carson hosted, and the television audience in America was down by about a fifth on last year. One critic complained that nearly all the awards anybody cares about had been squeezed into the final half hour. It was a long evening even for a film designed to make you cry.",
+      "wiki": "56th Academy Awards",
+      "youtube": "56th Academy Awards 1984 Terms of Endearment",
+      "source": "https://en.wikipedia.org/wiki/56th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-04-11-solar-max-repair",
+      "date": "1984-04-11",
+      "topic": "science",
+      "text": "11 April saw two American astronauts mend a **satellite in space**. **George Nelson** and **James van Hoften** replaced faulty parts in *Solar Max*, launched in 1980 to study the Sun, while it sat in the cargo bay of the shuttle *Challenger*. Getting it there was the hard part. Three days earlier Nelson flew across to it and tried three times to clamp on. When he took hold of a solar panel by hand, the whole thing began to **tumble**. Challenger nearly used up its manoeuvring fuel keeping up with them. The satellite is now back in orbit, mended by hand, which is not something most repair firms can offer.",
+      "wiki": "STS-41-C",
+      "youtube": "Solar Max satellite repair Challenger 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/STS-41-C",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-04-12-telecommunications-act",
+      "date": "1984-04-12",
+      "topic": "business",
+      "text": "12 April saw the **Telecommunications Act** become law, which allows the government to sell **British Telecom** to the public. The company looks after the nation's telephones, including the ones in red boxes, and has belonged to the state for as long as most people can remember. On the same day **Arthur Scargill** ruled out a national ballot on the miners' strike, now five weeks old, so it was a busy day for anybody interested in who ought to own what. The shares are expected later in the year. Until then, anybody with a crossed line owns a small part of it already.",
+      "wiki": "1984 in the United Kingdom",
+      "youtube": "British Telecom privatisation 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/1984_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-04-15-tommy-cooper-dies",
+      "date": "1984-04-15",
+      "topic": "deaths",
+      "text": "15 April saw the death of **Tommy Cooper**, the comedian and magician in the red fez, at the age of 63. He had a heart attack in the middle of his act on ITV's ***Live from Her Majesty's***, in front of 12 million viewers. The host, Jimmy Tarbuck, was behind the curtain waiting to pass him props, and the backstage crew soon realised that he had really collapsed. He was dead by the time the ambulance reached Westminster Hospital. The fez came from Cairo, where he borrowed one from a **passing waiter** and got a huge laugh. His tricks usually went wrong. It took a very good magician to make them do it.",
+      "wiki": "Tommy Cooper",
+      "youtube": "Tommy Cooper tribute 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Tommy_Cooper",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-04-17-yvonne-fletcher",
+      "date": "1984-04-17",
+      "topic": "politics",
+      "text": "17 April saw **WPC Yvonne Fletcher**, who was 25, shot dead outside the **Libyan embassy** in St James's Square in London. She was one of about 30 officers watching a protest against Colonel Gaddafi when somebody fired on the crowd from a first-floor window. Eleven demonstrators were wounded. Her fiancé, also a police officer, was on duty with her. Armed police surrounded the building for **eleven days**. Britain broke off relations with Libya, and on 27 April the people inside were allowed to leave the country under diplomatic rules. Nobody has been arrested for her murder. Many people find that very hard to understand, and it is.",
+      "wiki": "Murder of Yvonne Fletcher",
+      "youtube": "Yvonne Fletcher Libyan embassy siege 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Murder_of_Yvonne_Fletcher",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-04-25-austin-montego",
+      "date": "1984-04-25",
+      "topic": "business",
+      "text": "25 April saw Austin Rover launch the **Montego**, a four-door family saloon meant to take on the Ford Sierra and the Vauxhall Cavalier. It replaces both the Morris Ital and the Austin Ambassador, and shares a good deal with the smaller Maestro. An estate is to follow. The dearer versions have a dashboard that **talks**, giving the driver information and warnings in a synthesised voice. This is meant to show how advanced the car is. Early signs are that the voice can go wrong too, which gives you a car that is not only broken but has **opinions** about it.",
+      "wiki": "Austin Montego",
+      "youtube": "Austin Montego launch 1984",
+      "source": "https://en.wikipedia.org/wiki/Austin_Montego",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-04-28-robin-of-sherwood",
+      "date": "1984-04-28",
+      "topic": "film",
+      "text": "28 April saw ITV begin ***Robin of Sherwood***, a new version of the old story with **Michael Praed** as Robin Hood and **Ray Winstone** as Will Scarlet. It was made by HTV and written by Richard Carpenter. The medieval setting is realistic by the standards of these things, and there is a **Saracen** among the outlaws. Carpenter has also put in some magic. **Herne the Hunter** guides Robin, who carries an enchanted sword, and there are sorcerers and demons to deal with besides the sheriff. The Irish group **Clannad** sing the music. Nobody slaps a thigh, and there is hardly any green felt to be seen.",
+      "wiki": "Robin of Sherwood",
+      "youtube": "Robin of Sherwood 1984 Michael Praed",
+      "source": "https://en.wikipedia.org/wiki/Robin_of_Sherwood",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19840415/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hello",
+          "by": "Lionel Richie"
+        },
+        {
+          "pos": 2,
+          "title": "You Take Me Up",
+          "by": "Thompson Twins"
+        },
+        {
+          "pos": 3,
+          "title": "A Love Worth Waiting For",
+          "by": "Shakin' Stevens"
+        },
+        {
+          "pos": 4,
+          "title": "Against All Odds (Take a Look at Me Now)",
+          "by": "Phil Collins"
+        },
+        {
+          "pos": 5,
+          "title": "I Want to Break Free",
+          "by": "Queen"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 10 April, NOP via Computer & Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20&%20video%20games_1984-04-16_multiformat/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jet Set Willy",
+          "by": "Software Projects"
+        },
+        {
+          "pos": 2,
+          "title": "Manic Miner",
+          "by": "Bug-Byte / Software Projects"
+        },
+        {
+          "pos": 3,
+          "title": "Hunchback (Commodore 64)",
+          "by": "Ocean"
+        },
+        {
+          "pos": 4,
+          "title": "Fighter Pilot",
+          "by": "Digital Integration"
+        },
+        {
+          "pos": 5,
+          "title": "Atic Atac",
+          "by": "Ultimate Play the Game"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (13–15 April 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 April 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19840413&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Greystoke: The Legend of Tarzan, Lord of the Apes",
+          "by": "£794,187, new"
+        },
+        {
+          "pos": 2,
+          "title": "Silkwood",
+          "by": "£557,629, new"
+        },
+        {
+          "pos": 3,
+          "title": "Footloose",
+          "by": "£480,701, new"
+        },
+        {
+          "pos": 4,
+          "title": "Yentl",
+          "by": "£184,299, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Risky Business",
+          "by": "£151,825, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Duck Hunt",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Famicom"
+    ],
+    "genre": "Light gun shooter",
+    "headline": "The dog is laughing at you",
+    "gameplay": "You point a plastic gun at the television and shoot ducks as they fly up out of the grass, with three shots before each target gets away. The other mode has clay pigeons. Hit enough and you go on to a faster round. A hunting dog flushes out the birds at the start and holds up the ones you get. Miss them, and he rises out of the grass and laughs at you. You cannot shoot the dog. Everybody tries.",
+    "reception": "It has sold in very large numbers over the years, though the dog has been named among the most annoying characters in games.",
+    "impact": "Released in Japan on 21 April, and in Europe in 1987. The laughing dog came back in the *Super Smash Bros.* series.",
+    "wiki": "Duck Hunt",
+    "youtube": "Duck Hunt NES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Duck_Hunt"
+  }
+};
+window.ALL_DATA['1984-05'] = {
+  "month": "1984-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-05-02-liverpool-garden-festival",
+      "date": "1984-05-02",
+      "topic": "business",
+      "text": "2 May saw the **International Garden Festival** open in **Liverpool**, on a stretch of derelict industrial land beside the Mersey. It is the first event of its kind in Britain, and the idea came from **Michael Heseltine** when he was environment minister. The city has suffered badly from cutbacks, and the hope is that visitors will come and spend money. There is a small railway, a walk of fame for local stars, a statue of John Lennon, a *Blue Peter* ship and a **Yellow Submarine**. It runs until October. Some people wonder whether Liverpool needed begonias most. It did need something.",
+      "wiki": "International Garden Festival",
+      "youtube": "Liverpool Garden Festival 1984",
+      "source": "https://en.wikipedia.org/wiki/International_Garden_Festival",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-05-04-diana-dors-dies",
+      "date": "1984-05-04",
+      "topic": "deaths",
+      "text": "4 May saw the death of the actress **Diana Dors** at the age of 52. She was born Diana Fluck in Swindon, won a place in a pin-up contest as a teenager and was sold to the public in the fifties as Britain's answer to **Marilyn Monroe**. There was more to her than that, and in later years she turned into a much-liked television personality who could laugh at her own past. She told her son that she had hidden more than **£2 million** in banks around Europe, and gave him a sheet of paper with a **code** to find it. Her husband, Alan Lake, is said to know the key.",
+      "wiki": "Diana Dors",
+      "youtube": "Diana Dors dies 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Diana_Dors",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-05-05-eurovision-1984-boos",
+      "date": "1984-05-05",
+      "topic": "music",
+      "text": "5 May saw Sweden win the **Eurovision Song Contest** in Luxembourg with ***Diggi-Loo Diggi-Ley*** by the **Herreys**. It is the country's second win, ten years after Abba. Britain was represented by **Belle and the Devotions**, whose song was followed by **booing** from the audience, something the contest has hardly ever heard. English football supporters had caused trouble in Luxembourg during a qualifying match, which may be the reason. Others put it down to extra singers who were helping out of sight. The presenter, Désirée Nosbusch, was only **19**. She coped well, considering that she had to be polite to everybody.",
+      "wiki": "Eurovision Song Contest 1984",
+      "youtube": "Eurovision 1984 Herreys Belle and the Devotions",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1984",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-05-06-kerry-von-erich-title",
+      "date": "1984-05-06",
+      "topic": "wrestling",
+      "text": "6 May saw **Kerry Von Erich** beat **Ric Flair** to win the NWA World Heavyweight Championship at **Texas Stadium**, near Dallas. The show was held in memory of his brother David, who died in Tokyo in February at the age of 25, on a wrestling tour of Japan. Their father, **Fritz Von Erich**, runs the company, and the brothers are hugely popular in Texas. The crowd was more than **32,000**, the largest it has ever drawn. Kerry kept the belt for 18 days before losing it back to Flair in Japan. For one day at least, wrestling's most famous family had something to be glad about.",
+      "wiki": "Kerry Von Erich",
+      "youtube": "Kerry Von Erich Ric Flair 1984 Texas Stadium",
+      "source": "https://en.wikipedia.org/wiki/Kerry_Von_Erich",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Parade of Champions",
+        "David Von Erich"
+      ]
+    },
+    {
+      "id": "1984-05-08-thames-barrier-opened",
+      "date": "1984-05-08",
+      "topic": "tech",
+      "text": "8 May saw the Queen open the **Thames Barrier** at Woolwich, a row of steel gates across the river that can be raised to stop London **flooding**. It has taken a while. The North Sea flood of 1953 led to a report the next year that recommended something of the kind. Early ideas included a huge road viaduct with sluice gates. The finished barrier spans **520 metres** and cost about **£535 million**, with another £100 million for the banks downstream. The gates normally lie flat on the river bed so that ships can pass over them. With luck, most Londoners will never have cause to give it a thought.",
+      "wiki": "Thames Barrier",
+      "youtube": "Thames Barrier opening Queen 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Thames_Barrier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-05-08-soviet-olympic-boycott",
+      "date": "1984-05-08",
+      "topic": "sport",
+      "text": "8 May saw the Soviet Union announce that it will not go to the **Los Angeles Olympics** in July. It blamed worries about security and what it called anti-Soviet hysteria in America. The United States led a boycott of the Moscow Games four years ago, so nobody needed the reason explained. Most of the Eastern Bloc is following, including **East Germany**, which will leave some events without their best competitors. **Romania** is the exception and will send a team. The countries staying away plan their own contests later in the summer, to be called the **Friendship Games**. That name was presumably chosen with a straight face.",
+      "wiki": "1984 Summer Olympics boycott",
+      "youtube": "Soviet Union boycott Los Angeles Olympics 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/1984_Summer_Olympics_boycott",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-05-19-everton-fa-cup",
+      "date": "1984-05-19",
+      "topic": "sport",
+      "text": "19 May saw **Everton** beat **Watford** 2–0 at Wembley to win the FA Cup, their first trophy for 14 years. **Graeme Sharp** scored the first. The second is still being argued about. **Andy Gray** went up for a cross with the Watford goalkeeper, **Steve Sherwood**, and appeared to head the ball out of his hands and into the net. The referee allowed it. It was Watford's first Cup final, and their best chances came early, with a mis-hit shot from John Barnes and another from Les Taylor. After losing the Milk Cup final to Liverpool in March, Everton will not mind how the ball went in.",
+      "wiki": "1984 FA Cup final",
+      "youtube": "Everton Watford 1984 FA Cup final",
+      "source": "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-05-19-john-betjeman-dies",
+      "date": "1984-05-19",
+      "topic": "deaths",
+      "text": "19 May saw the death of the Poet Laureate, **Sir John Betjeman**, at his home in Trebetherick in Cornwall. He was 77. He had been Laureate since 1972 and was about as popular as a modern poet can be, partly because his poems **rhyme** and partly because he was so good on television. He loved Victorian buildings when hardly anybody else did, and helped to save **St Pancras station** from being knocked down. In 1937 he published a poem inviting friendly bombs to fall on **Slough**. He later wished that he had not. Slough has shown no sign of forgetting it.",
+      "wiki": "John Betjeman",
+      "youtube": "John Betjeman dies 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/John_Betjeman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-05-23-abbeystead-explosion",
+      "date": "1984-05-23",
+      "topic": "science",
+      "text": "23 May saw an explosion at a waterworks at **Abbeystead** in Lancashire kill **16 people**. A party of 44 was inside the underground valve house for an evening tour, arranged by the water authority to reassure local people who were worried about flooding. The blast came about ten minutes after the tour began. It was caused by **methane gas**, and it threw the concrete beams of the roof upwards before they fell back on those below. Eight were killed at once, and the others in the party were badly hurt. Nobody knows yet what set the gas alight. The visit had been planned as something for families.",
+      "wiki": "Abbeystead disaster",
+      "youtube": "Abbeystead explosion 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Abbeystead_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-05-28-eric-morecambe-dies",
+      "date": "1984-05-28",
+      "topic": "deaths",
+      "text": "28 May saw the death of **Eric Morecambe**, half of *Morecambe and Wise*, at the age of 58. He had been appearing the night before at the **Roses Theatre** in Tewkesbury, in a charity show hosted by his friend Stan Stennett. When he had finished, the musicians came back on, so he rushed out to join them, played several instruments and took **six curtain calls**. He stepped into the wings and collapsed with his third heart attack in 16 years. His wife, in the audience, thought he was on top form. More than 28 million people watched the 1977 Christmas show. He and **Ernie Wise** had been partners since 1941.",
+      "wiki": "Eric Morecambe",
+      "youtube": "Eric Morecambe dies 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Eric_Morecambe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-05-30-liverpool-european-cup-rome",
+      "date": "1984-05-30",
+      "topic": "sport",
+      "text": "30 May saw Liverpool win the **European Cup** for the fourth time, against Roma, on Roma's own ground. **Phil Neal** scored first, **Roberto Pruzzo** equalised before half-time, and it stayed 1–1 through extra time. It came down to penalties. As **Francesco Graziani** prepared to take his, goalkeeper **Bruce Grobbelaar** wobbled his legs on the goal line as though they had turned to rubber. Graziani sent the ball over the bar. **Alan Kennedy** then scored to win the shoot-out 4–2. Liverpool already have the league and the Milk Cup this season. The crowd of nearly 70,000 went home very quietly.",
+      "wiki": "1984 European Cup final",
+      "youtube": "Liverpool Roma 1984 European Cup final penalties",
+      "source": "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19840513/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Reflex",
+          "by": "Duran Duran"
+        },
+        {
+          "pos": 2,
+          "title": "Automatic",
+          "by": "The Pointer Sisters"
+        },
+        {
+          "pos": 3,
+          "title": "Against All Odds (Take a Look at Me Now)",
+          "by": "Phil Collins"
+        },
+        {
+          "pos": 4,
+          "title": "I Want to Break Free",
+          "by": "Queen"
+        },
+        {
+          "pos": 5,
+          "title": "One Love/People Get Ready",
+          "by": "Bob Marley and the Wailers"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 8 May, NOP via Computer & Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20&%20video%20games_1984-05-16_multiformat/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jet Set Willy",
+          "by": "Software Projects"
+        },
+        {
+          "pos": 2,
+          "title": "Fighter Pilot",
+          "by": "Digital Integration"
+        },
+        {
+          "pos": 3,
+          "title": "Manic Miner",
+          "by": "Bug-Byte / Software Projects"
+        },
+        {
+          "pos": 4,
+          "title": "Hunchback (Commodore 64)",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Atic Atac",
+          "by": "Ultimate Play the Game"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (11–13 May 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 11–13 May 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19840511&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Greystoke: The Legend of Tarzan, Lord of the Apes",
+          "by": "£125,061, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "Silkwood",
+          "by": "£65,858, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Footloose",
+          "by": "£43,255, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Terms of Endearment",
+          "by": "£32,568, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "Yentl",
+          "by": "£28,568, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "King's Quest",
+    "developer": "Sierra On-Line",
+    "publisher": "IBM",
+    "platforms": [
+      "IBM PCjr"
+    ],
+    "genre": "Adventure",
+    "headline": "A fairy tale you can walk around in",
+    "gameplay": "You are Sir Graham, a young knight sent to find three magical treasures and become the next king of Daventry. Most adventure games give you words, or words with still pictures. Here you walk Graham about the scenery yourself, behind trees and in front of them, and type short commands when you want him to do something. The places and people come from old fairy tales, and there are plenty of hazards in between them.",
+    "reception": "*K-Power* said there was more movement in it than in any other adventure game. The French magazine *Tilt* praised both its thinking and its looks.",
+    "impact": "Published by IBM in May for its new PCjr computer. **Roberta Williams** designed it, and it took a team of six 18 months. It was the start of a long series.",
+    "wiki": "King's Quest I",
+    "youtube": "King's Quest 1984 Sierra gameplay",
+    "source": "https://en.wikipedia.org/wiki/King's_Quest_I"
+  }
+};
+window.ALL_DATA['1984-06'] = {
+  "month": "1984-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-06-03-senna-monaco-rain",
+      "date": "1984-06-03",
+      "topic": "sport",
+      "text": "3 June saw **Alain Prost** win the **Monaco Grand Prix** in pouring rain, but it was the man behind him who got people talking. **Ayrton Senna**, a Brazilian in his first season, was second in a car nobody expects to see near the front, and he was catching Prost quickly when the race was **stopped early**. It was the first time that Senna had finished on the podium. Nigel Mansell had earlier led for Lotus and then crashed. The rain was heavy, and some thought that stopping was sensible. Others noticed which driver it suited. Prost was given the win and Senna was given a reputation, which may last longer.",
+      "wiki": "1984 Monaco Grand Prix",
+      "youtube": "Ayrton Senna Monaco 1984 rain Toleman",
+      "source": "https://en.wikipedia.org/wiki/1984_Monaco_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "id": "1984-06-06-golden-temple-amritsar",
+      "date": "1984-06-06",
+      "topic": "politics",
+      "text": "6 June saw heavy fighting in Amritsar after the Indian army was sent into the **Golden Temple**, the holiest place in the Sikh religion. The prime minister, **Indira Gandhi**, ordered the operation to remove the preacher **Jarnail Singh Bhindranwale** and his armed followers, who had set themselves up in the buildings. The army had not expected so much resistance and brought in **tanks** and artillery. Reporters were kept out of the city, although one managed to stay. Both sides suffered many deaths, and there were pilgrims inside. Sikhs all over the world, including many in Britain, are deeply angry. It is unlikely to be the end of the matter.",
+      "wiki": "Operation Blue Star",
+      "youtube": "Operation Blue Star Golden Temple 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Operation_Blue_Star",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-06-07-crimewatch-begins",
+      "date": "1984-06-07",
+      "topic": "film",
+      "text": "7 June saw the first edition of ***Crimewatch UK*** on BBC1, in which real unsolved crimes are acted out and viewers are asked to ring in if they know anything. **Nick Ross** and **Sue Cook** present it. The idea came from a West German programme that has been running for years. Only three programmes are planned, because nobody was sure that the police, the victims or the witnesses would want to join in, and just **three forces** out of more than 40 agreed to at first. Ross ends by telling viewers not to have **nightmares**. That works about as well as being told not to think of an elephant.",
+      "wiki": "Crimewatch",
+      "youtube": "Crimewatch UK first episode 1984",
+      "source": "https://en.wikipedia.org/wiki/Crimewatch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-06-10-two-tribes-number-one",
+      "date": "1984-06-10",
+      "topic": "music",
+      "text": "10 June saw ***Two Tribes*** by **Frankie Goes to Hollywood** go straight into the chart at **number one**. It is about nuclear war, with a huge bass line, and it uses the voice of **Patrick Allen**, who read the government's real *Protect and Survive* films on what to do if the bomb drops. The video, by Godley and Creme, has lookalikes of **President Reagan** and the Soviet leader Konstantin Chernenko scrapping in a wrestling ring while the world's delegates look on. It stayed at the top for **nine weeks**, and their earlier hit *Relax* climbed back up to number two behind it. No BBC ban was needed this time.",
+      "wiki": "Two Tribes",
+      "youtube": "Frankie Goes to Hollywood Two Tribes video 1984",
+      "source": "https://en.wikipedia.org/wiki/Two_Tribes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-06-10-barnes-brazil-goal",
+      "date": "1984-06-10",
+      "topic": "sport",
+      "text": "10 June saw **John Barnes** score one of the best goals an England player has ever managed, in a friendly against **Brazil** at the Maracanã in Rio. The 20-year-old Watford winger ran at the Brazilian defence, went past one man after another, took the ball round the goalkeeper and rolled it in. England had failed to qualify for the European Championship, so they were in South America instead. On the plane home Barnes was abused by **National Front** supporters, who said that England had really won by one goal fewer because his didn't count. Most people watching thought it counted rather a lot.",
+      "wiki": "John Barnes",
+      "youtube": "John Barnes goal Brazil 1984 Maracana",
+      "source": "https://en.wikipedia.org/wiki/John_Barnes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-06-13-inoki-hogan-iwgp",
+      "date": "1984-06-13",
+      "topic": "wrestling",
+      "text": "13 June saw **Antonio Inoki** beat **Hulk Hogan** by count-out in Japan. The match was for the **IWGP** title, which Hogan won last year by knocking Inoki out. He has been WWF champion in America since January, so he turned up with two belts to look after. Inoki earned his chance by coming through this year's IWGP League. A count-out means that Hogan was outside the ring for too long, so there was **no pin** and no submission, and plenty of scope for argument. Hogan has been defending his American championship on the same tour. He is a different sort of wrestler over there, and a busier one.",
+      "wiki": "Hulk Hogan",
+      "youtube": "Hulk Hogan Antonio Inoki IWGP 1984",
+      "source": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Antonio Inoki"
+      ]
+    },
+    {
+      "id": "1984-06-18-battle-of-orgreave",
+      "date": "1984-06-18",
+      "topic": "politics",
+      "text": "18 June saw thousands of striking miners and thousands of police clash outside the **Orgreave** coking plant near Rotherham. The miners were trying to stop lorries carrying fuel to the steelworks. Officers with riot shields and others on **horseback** charged the crowd, and there were many injuries on both sides. Seventy-one pickets have been charged with **riot** and 24 with violent disorder. The police say that they were attacked, and the miners say the same about the police. It is one of the most violent scenes in any British industrial dispute, and the strike is only three months old. How it is described rather depends on which end of the field you were standing.",
+      "wiki": "Battle of Orgreave",
+      "youtube": "Battle of Orgreave miners strike 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Orgreave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984–1985 United Kingdom miners' strike"
+      ]
+    },
+    {
+      "id": "1984-06-19-young-ones-final-episode",
+      "date": "1984-06-19",
+      "topic": "film",
+      "text": "19 June saw the last episode of ***The Young Ones*** on BBC2, and it did not leave much room for a third series. The four students were in a **bus crash**, came out of it unhurt, and were then blown up. **Rik Mayall**, **Adrian Edmondson**, **Nigel Planer** and **Christopher Ryan** have been sharing the filthiest house in television since 1982, with Alexei Sayle as their landlord and assorted relations. It was written by Mayall, Ben Elton and Lise Mayer, and often had no plot that anybody could find. Planer has carried on in character as **Neil** the hippy, and has a record coming out. Neil would probably say that it won't sell.",
+      "wiki": "The Young Ones (TV series)",
+      "youtube": "The Young Ones final episode 1984",
+      "source": "https://en.wikipedia.org/wiki/The_Young_Ones_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-06-20-gcse-announced",
+      "date": "1984-06-20",
+      "topic": "politics",
+      "text": "20 June saw the government announce the biggest shake-up in school exams for more than ten years. **O-levels** and **CSEs** will both go, and in their place all pupils will take a new exam, the **GCSE**. At present children are sorted into one or the other, and everybody knows which one counts for more. Trials of a combined exam have already been run in some subjects. **Sir Keith Joseph** is the education secretary in charge of the change. The first courses should begin in 1986, with the first exams two years after that. Those now revising for O-levels will be pleased to hear that it does not affect them in the slightest.",
+      "wiki": "GCSE",
+      "youtube": "Sir Keith Joseph GCSE announcement 1984",
+      "source": "https://en.wikipedia.org/wiki/GCSE",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-06-22-virgin-atlantic-first-flight",
+      "date": "1984-06-22",
+      "topic": "business",
+      "text": "22 June saw **Virgin Atlantic** make its first flight, from Gatwick to **Newark**, just outside New York. **Richard Branson**, whose Virgin business has so far been about records, took over the idea from **Randolph Fields**. Fields had first hoped to fly to the Falkland Islands, until it turned out that the runway there was too short, and then tried for New York. He has sold his share in return for unlimited free travel. The airline has one aircraft, a second-hand **Boeing 747** on lease that used to fly for Aerolíneas Argentinas, now named *Maiden Voyager*. You can buy your ticket in a **Virgin record shop**, and with luck the two departments will be kept apart.",
+      "wiki": "Virgin Atlantic",
+      "youtube": "Virgin Atlantic first flight 1984 Richard Branson",
+      "source": "https://en.wikipedia.org/wiki/Virgin_Atlantic",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-06-27-france-win-euro-84",
+      "date": "1984-06-27",
+      "topic": "sport",
+      "text": "27 June saw **France** win the European Championship in Paris, beating **Spain** 2–0 for their first major trophy. **Michel Platini** scored the opening goal from a free-kick that Spain's goalkeeper, Luis Arconada, seemed to have under control before it crept over the line. France went down to ten men when Yvon Le Roux was sent off, but **Bruno Bellone** added a second in injury time. Platini scored **nine goals** in five matches, including two hat-tricks, and he is a midfielder. England were not there. Platini outscored most of the teams that were, which must have saved the French forwards a good deal of running about.",
+      "wiki": "UEFA Euro 1984",
+      "youtube": "Euro 84 final France Spain Platini",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1984",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "UEFA Euro 1984 final"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19840617/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Two Tribes",
+          "by": "Frankie Goes to Hollywood"
+        },
+        {
+          "pos": 2,
+          "title": "Wake Me Up Before You Go-Go",
+          "by": "Wham!"
+        },
+        {
+          "pos": 3,
+          "title": "Smalltown Boy",
+          "by": "Bronski Beat"
+        },
+        {
+          "pos": 4,
+          "title": "I Won't Let the Sun Go Down on Me",
+          "by": "Nik Kershaw"
+        },
+        {
+          "pos": 5,
+          "title": "Relax",
+          "by": "Frankie Goes to Hollywood"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 5 June, NOP via Computer & Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20&%20video%20games_1984-06-16_multiformat/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jet Set Willy",
+          "by": "Software Projects"
+        },
+        {
+          "pos": 2,
+          "title": "Fighter Pilot",
+          "by": "Digital Integration"
+        },
+        {
+          "pos": 3,
+          "title": "Codename MAT",
+          "by": "Micromega"
+        },
+        {
+          "pos": 4,
+          "title": "Manic Miner",
+          "by": "Bug-Byte / Software Projects"
+        },
+        {
+          "pos": 5,
+          "title": "Atic Atac",
+          "by": "Ultimate Play the Game"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 June 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 June 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19840615&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Indiana Jones and the Temple of Doom",
+          "by": "£1,001,528, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Evil That Men Do",
+          "by": "£23,230, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Silkwood",
+          "by": "£8,507, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "Footloose",
+          "by": "£7,450, week 10"
+        },
+        {
+          "pos": 5,
+          "title": "Greystoke: The Legend of Tarzan, Lord of the Apes",
+          "by": "£6,924, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Sabre Wulf",
+    "developer": "Ultimate Play the Game",
+    "publisher": "Ultimate Play the Game",
+    "platforms": [
+      "ZX Spectrum"
+    ],
+    "genre": "Action adventure",
+    "headline": "No instructions, no mercy, very nice box",
+    "gameplay": "You are Sabreman, an explorer in a pith helmet, lost in a jungle maze of brightly coloured screens. Four pieces of an amulet are hidden in it, and you need them all to get past the guardian at the exit. You swing a sabre at spiders, snakes and hippos. Orchids bloom for a few seconds, and eating one may make you fast, invulnerable or badly confused. The wolf cannot be killed. Stand about for too long and a bush fire comes after you. The game explains none of this.",
+    "reception": "Magazines recommended it widely, liked the graphics and found it hard. *Crash* readers voted it the best maze game of the year.",
+    "impact": "At **£9.95** it cost nearly twice what Ultimate used to charge. The idea was that people who had paid that much would not let their friends make a **copy**. It sold very well and started a series.",
+    "wiki": "Sabre Wulf",
+    "youtube": "Sabre Wulf ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Sabre_Wulf"
+  }
+};
+window.ALL_DATA['1984-07'] = {
+  "month": "1984-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-07-05-dikko-affair",
+      "date": "1984-07-05",
+      "topic": "politics",
+      "text": "5 July saw customs officers at **Stansted Airport** open two large crates and find four men inside. One was **Umaru Dikko**, a former Nigerian minister, who had been snatched near his home in west London. His **secretary** saw it happen and rang the authorities, and ports were told to look out for him. The crates were about to be loaded on to a Nigeria Airways plane as **diplomatic baggage**, which cannot be searched, but nobody had labelled them properly. One officer noticed a smell of medicine. Seventeen people have been arrested, some of them Israelis. It was a careful plan, undone by the paperwork, as so many are.",
+      "wiki": "Dikko affair",
+      "youtube": "Umaru Dikko kidnap Stansted 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Dikko_affair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-07-08-mcenroe-wimbledon-1984",
+      "date": "1984-07-08",
+      "topic": "sport",
+      "text": "8 July saw **John McEnroe** win Wimbledon by beating **Jimmy Connors** 6–1, 6–1, 6–2 in a final that lasted just **80 minutes**. McEnroe made only four unforced errors in the whole match and none in the first set. Some are already calling it the best tennis ever played. It is his third Wimbledon title. **Martina Navratilova** won the women's championship the day before, her fifth, by beating Chris Evert Lloyd. The tournament also marked 100 years of the women's event, and past champions were each given an engraved **crystal vase** on Centre Court. McEnroe did not have to argue with anybody. There was hardly time.",
+      "wiki": "1984 Wimbledon Championships – Men's singles",
+      "youtube": "McEnroe Connors Wimbledon final 1984",
+      "source": "https://en.wikipedia.org/wiki/1984_Wimbledon_Championships_–_Men's_singles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 Wimbledon Championships – Women's singles",
+        "1984 Wimbledon Championships"
+      ]
+    },
+    {
+      "id": "1984-07-09-york-minster-fire",
+      "date": "1984-07-09",
+      "topic": "politics",
+      "text": "9 July saw a fire tear through the south transept of **York Minster** in the early hours. The alarm was raised at about 2.30 am, and staff ran in and out with **wet handkerchiefs** over their faces to save what they could. Firefighters pulled down the burning roof on purpose to stop it spreading to the rest of the building. Repairs are likely to cost over **£2 million**. The most probable cause is lightning. Three days earlier the Minster had been used to consecrate **David Jenkins**, the new Bishop of Durham, whose doubts about the virgin birth had upset many people. Some of them say that this was no accident. The Archbishop of York does not agree.",
+      "wiki": "York Minster fire",
+      "youtube": "York Minster fire 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/York_Minster_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "David Jenkins (bishop)",
+        "York Minster"
+      ]
+    },
+    {
+      "id": "1984-07-12-maxwell-buys-mirror",
+      "date": "1984-07-12",
+      "topic": "business",
+      "text": "12 July saw **Robert Maxwell** buy the ***Daily Mirror*** and its sister papers for more than **£113 million**. He came to Britain as a young refugee from Czechoslovakia, fought in the war, was a Labour MP and built up a large publishing business. He had tried before to get hold of a national newspaper, and more than once lost out to Rupert Murdoch. Maxwell promises that the journalists will be free to report the news without interference. At a staff meeting one of them, **Joe Haines**, said that he could prove the new owner was *a crook and a liar*. It is not the usual way to welcome a boss.",
+      "wiki": "Robert Maxwell",
+      "youtube": "Robert Maxwell buys Daily Mirror 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Robert_Maxwell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-07-14-black-saturday",
+      "date": "1984-07-14",
+      "topic": "wrestling",
+      "text": "14 July saw American viewers switch on for their usual Saturday wrestling and find somebody else's. **Vince McMahon** had bought out the company behind ***World Championship Wrestling***, which has been on Ted Turner's WTBS station for **twelve years**, and put on his own WWF programme instead. The familiar commentator, **Gordon Solie**, was missing. Thousands of people wrote or telephoned to complain. McMahon has been buying television time across the country so that his company can be seen everywhere, when it used to be normal for each promoter to stay in his own area. Fans in the South are calling it **Black Saturday**. Ted Turner is not very happy about it either.",
+      "wiki": "Black Saturday (professional wrestling)",
+      "youtube": "Black Saturday WWF Georgia Championship Wrestling 1984",
+      "source": "https://en.wikipedia.org/wiki/Black_Saturday_(professional_wrestling)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-07-19-llyn-earthquake",
+      "date": "1984-07-19",
+      "topic": "science",
+      "text": "19 July saw the strongest **earthquake** on the British mainland since instruments were invented to measure them. It struck just before 8 am, was centred on the **Llŷn Peninsula** in north-west Wales and measured **5.4** on the Richter scale. People felt it all over Wales, across most of England and in parts of Ireland and Scotland. Chimneys came down in many places, and the most damage was in **Liverpool**, 65 miles away. There were a few minor injuries and some falling rocks. The starting point was unusually deep, about 18 kilometres down, which helps to explain why so many noticed. It is not something that anybody expects before breakfast in Pwllheli.",
+      "wiki": "1984 Llŷn Peninsula earthquake",
+      "youtube": "1984 Wales earthquake news report",
+      "source": "https://en.wikipedia.org/wiki/1984_Llŷn_Peninsula_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-07-23-brawl-to-end-it-all",
+      "date": "1984-07-23",
+      "topic": "wrestling",
+      "text": "23 July saw **Wendi Richter** beat the **Fabulous Moolah** at Madison Square Garden to win the WWF women's title. Moolah had held it for almost **28 years**. It began with the singer **Cyndi Lauper**, who put the wrestling manager **Lou Albano** in one of her videos and then fell out with him over his opinion of women. They settled it by each choosing a wrestler. The match went out live on **MTV**, which normally shows pop videos, and drew a large audience. Hulk Hogan also defended his title against Greg Valentine, but that was not shown there. Wrestling has just been introduced to people who had never thought of watching it.",
+      "wiki": "The Brawl to End It All",
+      "youtube": "Brawl to End It All Wendi Richter Moolah 1984",
+      "source": "https://en.wikipedia.org/wiki/The_Brawl_to_End_It_All",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Wendi Richter"
+      ]
+    },
+    {
+      "id": "1984-07-25-savitskaya-spacewalk",
+      "date": "1984-07-25",
+      "topic": "science",
+      "text": "25 July saw the Soviet cosmonaut **Svetlana Savitskaya** become the first woman to **walk in space**. She spent 3 hours and 35 minutes outside the *Salyut 7* station with **Vladimir Dzhanibekov**, and used the time to test a new tool by cutting and welding pieces of metal. She was a test pilot before this. In 1982 she became only the second woman to go into space, and she is now the first to have been twice. The American space agency plans to send a woman on a spacewalk later in the year. It will be the second one, which may or may not be the reason for the timing.",
+      "wiki": "Svetlana Savitskaya",
+      "youtube": "Svetlana Savitskaya spacewalk 1984",
+      "source": "https://en.wikipedia.org/wiki/Svetlana_Savitskaya",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-07-27-james-mason-dies",
+      "date": "1984-07-27",
+      "topic": "deaths",
+      "text": "27 July saw the death of the actor **James Mason**, in Lausanne in Switzerland, at the age of 75. The son of a Huddersfield wool merchant, he was the biggest box-office draw in British cinemas towards the end of the war, often as a **villain**. He went to Hollywood and made *A Star Is Born*, *North by Northwest* and *Lolita*. He had registered as a **conscientious objector** in the war, and some of his family did not speak to him for years afterwards. He was nominated for three Oscars and never won one. His ashes are to go near the grave of a friend and neighbour, **Charlie Chaplin**.",
+      "wiki": "James Mason",
+      "youtube": "James Mason actor dies 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/James_Mason",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-07-28-los-angeles-olympics-open",
+      "date": "1984-07-28",
+      "topic": "sport",
+      "text": "28 July saw the **Los Angeles Olympics** open in the only way that Los Angeles could have managed. A man called **Bill Suitor** flew into the stadium wearing a **rocket pack**. After him came 84 grand pianos, all playing *Rhapsody in Blue*, and more than 200 dancers. **Gina Hemphill**, granddaughter of Jesse Owens, ran in with the torch, and Rafer Johnson, the decathlon champion of 1960, lit the flame. President Reagan declared the Games open. The Soviet Union and most of its allies are staying away, but **140 nations** have come, which is a record. BBC1 is staying on air through the night to cover them. Work may suffer.",
+      "wiki": "1984 Summer Olympics opening ceremony",
+      "youtube": "Los Angeles 1984 Olympics opening ceremony rocket man",
+      "source": "https://en.wikipedia.org/wiki/1984_Summer_Olympics_opening_ceremony",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 Summer Olympics",
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-07-30-polmont-rail-crash",
+      "date": "1984-07-30",
+      "topic": "politics",
+      "text": "30 July saw 13 people killed when an express train from Edinburgh to Glasgow hit a **cow** near **Polmont** in Scotland. The animal had got on to the line through a damaged fence. All six carriages and the locomotive came off the rails, and 61 people were injured, 17 of them seriously. The train was a *push-pull*, with the **engine at the back** and a lighter carriage with a driver's cab in front, and it was doing about **85 mph**. The accident has started an argument about whether trains should be pushed at that speed. Until now the main thing said about them was that they saved time turning round.",
+      "wiki": "Polmont rail accident",
+      "youtube": "Polmont rail crash 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Polmont_rail_accident",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19840715/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Two Tribes",
+          "by": "Frankie Goes to Hollywood"
+        },
+        {
+          "pos": 2,
+          "title": "Hole in My Shoe",
+          "by": "Neil"
+        },
+        {
+          "pos": 3,
+          "title": "Relax",
+          "by": "Frankie Goes to Hollywood"
+        },
+        {
+          "pos": 4,
+          "title": "Time After Time",
+          "by": "Cyndi Lauper"
+        },
+        {
+          "pos": 5,
+          "title": "When Doves Cry",
+          "by": "Prince"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 31 July, NOP via Computer & Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20&%20video%20games_1984-08-16_multiformat/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sabre Wulf",
+          "by": "Ultimate Play the Game"
+        },
+        {
+          "pos": 2,
+          "title": "Jet Set Willy",
+          "by": "Software Projects"
+        },
+        {
+          "pos": 3,
+          "title": "Beach-Head (Commodore 64)",
+          "by": "US Gold"
+        },
+        {
+          "pos": 4,
+          "title": "Mugsy",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 5,
+          "title": "T.L.L.",
+          "by": "Vortex"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (13–15 July 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 July 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19840713&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Indiana Jones and the Temple of Doom",
+          "by": "£863,575, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "Splash",
+          "by": "£246,239, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Police Academy",
+          "by": "£128,602, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Breakdance: The Movie",
+          "by": "£64,376, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "The Evil That Men Do",
+          "by": "£5,287, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Lords of Midnight",
+    "developer": "Mike Singleton",
+    "publisher": "Beyond",
+    "platforms": [
+      "ZX Spectrum"
+    ],
+    "genre": "Strategy adventure",
+    "headline": "A whole country in 48K",
+    "gameplay": "Doomdark, the Witchking, has locked the Land of Midnight in endless winter. You begin with four characters: Luxor, Corleth, Rorthron and Luxor's son Morkin. You move each of them across a frozen country drawn from where they are standing, and look in whatever direction you like. Lords you meet may join you with their armies. There are two ways to win. You can defeat Doomdark in battle, or send Morkin alone to destroy the Ice Crown, the source of his power.",
+    "reception": "It was well received from the start. *Zzap!64* later called the Commodore version *truly an epic game*.",
+    "impact": "Singleton called the method *landscaping*. He wrote a **novella** to go with it and the program itself in **three months**, and thought there was no way to beat Doomdark before a certain fortress fell. Players soon proved him wrong.",
+    "wiki": "The Lords of Midnight",
+    "youtube": "The Lords of Midnight ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/The_Lords_of_Midnight"
+  }
+};
+window.ALL_DATA['1984-08'] = {
+  "month": "1984-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-08-05-richard-burton-dies",
+      "date": "1984-08-05",
+      "topic": "deaths",
+      "text": "5 August saw the death of **Richard Burton** at the age of 58. He was born Richard Jenkins in the Welsh village of **Pontrhydyfen**, the twelfth of 13 children, and took the name of the schoolmaster who trained his voice. Critics once thought he would succeed Laurence Olivier. He was nominated for **seven Oscars** and never won, and was at least as famous for marrying **Elizabeth Taylor** twice. They made eleven films together. Drink did him no good, and some said that he had wasted his gift. His last cinema role, still to be seen, is the smooth and terrible O'Brien in *Nineteen Eighty-Four*. That voice made even a shopping list worth hearing.",
+      "wiki": "Richard Burton",
+      "youtube": "Richard Burton dies 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Richard_Burton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-08-06-tessa-sanderson-javelin",
+      "date": "1984-08-06",
+      "topic": "sport",
+      "text": "6 August saw **Tessa Sanderson** win the Olympic **javelin** in Los Angeles with a new Olympic record. She is the first black British woman to win an Olympic gold medal. Her great rival **Fatima Whitbread**, also of Britain, took the bronze. The two have been competing against each other for years and are not thought to exchange holiday postcards. It is the first throwing event that Britain has won at any Olympics, and they have been going since **1896**. Sanderson has been to every Games since **Montreal** in 1976. Eight years is a long time to wait for a javelin to come down.",
+      "wiki": "Tessa Sanderson",
+      "youtube": "Tessa Sanderson 1984 Olympics javelin gold",
+      "source": "https://en.wikipedia.org/wiki/Tessa_Sanderson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-08-09-daley-thompson-decathlon",
+      "date": "1984-08-09",
+      "topic": "sport",
+      "text": "9 August saw **Daley Thompson** win the Olympic **decathlon** for the second time running. The West German **Jürgen Hingsen**, who holds the world record, was supposed to be a serious threat. Thompson took the lead in the first of the ten events and never gave it up. He eased off in the last one, the 1,500 metres, and appeared to have missed the **world record by a single point**. He did not seem especially bothered. He celebrated in a **T-shirt** with a rude question about the world's second greatest athlete, which was widely taken to mean Carl Lewis. Ten events in two days leave most men unable to stand up, let alone get changed.",
+      "wiki": "Daley Thompson",
+      "youtube": "Daley Thompson decathlon 1984 Olympics",
+      "source": "https://en.wikipedia.org/wiki/Daley_Thompson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Athletics at the 1984 Summer Olympics – Men's decathlon"
+      ]
+    },
+    {
+      "id": "1984-08-10-decker-budd-collision",
+      "date": "1984-08-10",
+      "topic": "sport",
+      "text": "10 August saw the first women's **3,000 metres** at an Olympics end in tears. The American favourite, **Mary Decker**, was running just behind **Zola Budd**, the barefoot teenager who was South African until this year and now runs for Britain. They collided, and Decker crashed to the ground and could not go on. Budd carried on, faded and finished **seventh**. **Maricica Puică** of Romania won it, and Britain's **Wendy Sly** ran a fine race for the silver medal that hardly anybody has mentioned. Whose fault it was has been argued about ever since. The two people best placed to know were both looking the other way.",
+      "wiki": "Athletics at the 1984 Summer Olympics – Women's 3000 metres",
+      "youtube": "Zola Budd Mary Decker 1984 Olympics collision",
+      "source": "https://en.wikipedia.org/wiki/Athletics_at_the_1984_Summer_Olympics_–_Women's_3000_metres",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Zola Budd"
+      ]
+    },
+    {
+      "id": "1984-08-11-coe-1500-gold",
+      "date": "1984-08-11",
+      "topic": "sport",
+      "text": "11 August saw **Sebastian Coe** win the Olympic **1,500 metres** in Los Angeles, as he did in Moscow. Nobody had successfully defended that title before. **Steve Cram** was second, so Britain had first and second, and with a lap to go all three British runners were in the leading group. **Steve Ovett** then stepped off the track. Coe's time was an Olympic record. He turned to the seats where the newspaper reporters were sitting and jabbed his fingers at them, having read a good deal this summer about being **past his best**. They had written it, and now they had to write this.",
+      "wiki": "Athletics at the 1984 Summer Olympics – Men's 1500 metres",
+      "youtube": "Sebastian Coe 1984 Olympics 1500m",
+      "source": "https://en.wikipedia.org/wiki/Athletics_at_the_1984_Summer_Olympics_–_Men's_1500_metres",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Sebastian Coe"
+      ]
+    },
+    {
+      "id": "1984-08-11-reagan-bombing-joke",
+      "date": "1984-08-11",
+      "topic": "politics",
+      "text": "11 August saw **President Reagan** make a joke that went round the world. He was at his ranch in California, getting ready for his weekly radio talk, when he announced that he had signed a law to **outlaw Russia for ever**, and that the bombing would begin in five minutes. It was not broadcast, but it had been recorded, and within days everybody had heard about it. The **Soviet Union** was not amused. Nor was Walter Mondale, who is standing against him for president in November, although the fuss has done his own chances no harm. Reagan was an actor for many years and ought to know that a microphone is nearly always on.",
+      "wiki": "We begin bombing in five minutes",
+      "youtube": "Reagan we begin bombing in five minutes 1984",
+      "source": "https://en.wikipedia.org/wiki/We_begin_bombing_in_five_minutes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-08-12-careless-whisper-number-one",
+      "date": "1984-08-12",
+      "topic": "music",
+      "text": "12 August saw ***Careless Whisper*** by **George Michael** begin its run at number one, ending nine weeks of *Two Tribes*. It is his first record without the name of **Wham!** on the front, although his partner Andrew Ridgeley helped him to write it. Michael thought of it when he was 17, on the **bus** to his job as a disc jockey at a restaurant near Bushey. He has been fussy about it ever since. He recorded it in Alabama with a famous American producer and threw that version away, and tried one **saxophonist** after another until somebody could play the opening as he heard it in his head. Agadoo is at number two, so standards remain mixed.",
+      "wiki": "Careless Whisper",
+      "youtube": "George Michael Careless Whisper 1984",
+      "source": "https://en.wikipedia.org/wiki/Careless_Whisper",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Agadoo"
+      ]
+    },
+    {
+      "id": "1984-08-14-west-indies-blackwash",
+      "date": "1984-08-14",
+      "topic": "sport",
+      "text": "14 August saw **West Indies** beat England at the Oval to win the Test series **5–0**, which has already been named the **blackwash**. They won all five matches by wide margins. At Lord's England set them 342 to win on the last day, which ought to be safe. **Gordon Greenidge** hit 214 not out and they lost just one wicket. **Paul Terry** had his arm broken at Old Trafford. Allan Lamb kept making hundreds, and it did not make much difference. England did have their moments, though you had to be quick.",
+      "wiki": "West Indian cricket team in England in 1984",
+      "youtube": "West Indies blackwash England 1984 cricket",
+      "source": "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1984",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-08-14-jb-priestley-dies",
+      "date": "1984-08-14",
+      "topic": "deaths",
+      "text": "14 August saw the death of the writer **J. B. Priestley**, a month before his 90th birthday. He was born in **Bradford**, had a huge success in 1929 with *The Good Companions*, and wrote plays that did strange things with time. The best known, ***An Inspector Calls***, has hardly been off a stage somewhere since the forties. In 1940 he gave a series of Sunday evening talks on the wireless that drew audiences of up to **16 million**. Only Churchill was more popular. He turned down a seat in the House of Lords and later accepted the Order of Merit, which has no duties attached. He was a Yorkshireman who said what he thought, if you will forgive the repetition.",
+      "wiki": "J. B. Priestley",
+      "youtube": "JB Priestley documentary",
+      "source": "https://en.wikipedia.org/wiki/J._B._Priestley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-08-30-discovery-first-flight",
+      "date": "1984-08-30",
+      "topic": "science",
+      "text": "30 August saw the space shuttle ***Discovery*** take off for the first time, at the fourth attempt. It joins *Columbia* and *Challenger*. The most alarming of the earlier tries was in June, when the computers **shut down the engines** four seconds before lift-off with the crew strapped in, and a fire that nobody could see broke out near the tail. The crew of six includes **Judith Resnik**, the second American woman in space. They released three communications satellites and tried out a very large folding panel for turning sunlight into electricity. Even this launch was held up, by a **private aircraft** that had wandered into the area for a look.",
+      "wiki": "STS-41-D",
+      "youtube": "Space Shuttle Discovery first launch 1984",
+      "source": "https://en.wikipedia.org/wiki/STS-41-D",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19840812/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Careless Whisper",
+          "by": "George Michael"
+        },
+        {
+          "pos": 2,
+          "title": "Agadoo",
+          "by": "Black Lace"
+        },
+        {
+          "pos": 3,
+          "title": "Two Tribes",
+          "by": "Frankie Goes to Hollywood"
+        },
+        {
+          "pos": 4,
+          "title": "Whatever I Do (Wherever I Go)",
+          "by": "Hazell Dean"
+        },
+        {
+          "pos": 5,
+          "title": "What's Love Got to Do with It",
+          "by": "Tina Turner"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 28 August, NOP via Computer & Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20&%20video%20games_1984-09-16_multiformat/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jet Set Willy",
+          "by": "Software Projects"
+        },
+        {
+          "pos": 2,
+          "title": "Beach-Head (Commodore 64)",
+          "by": "US Gold"
+        },
+        {
+          "pos": 3,
+          "title": "Full Throttle",
+          "by": "Micromega"
+        },
+        {
+          "pos": 4,
+          "title": "T.L.L.",
+          "by": "Vortex"
+        },
+        {
+          "pos": 5,
+          "title": "Sabre Wulf",
+          "by": "Ultimate Play the Game"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (10–12 August 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 10–12 August 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19840810&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Trek III: The Search for Spock",
+          "by": "£180,209, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Indiana Jones and the Temple of Doom",
+          "by": "£102,065, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "Best Defense",
+          "by": "£42,312, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Splash",
+          "by": "£38,399, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "Supergirl",
+          "by": "£29,285, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Wanted: Monty Mole",
+    "developer": "Peter Harrap",
+    "publisher": "Gremlin Graphics",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64"
+    ],
+    "genre": "Platform",
+    "headline": "A mole, a pit and a union leader",
+    "gameplay": "You are a mole in a coal mine. You go round it picking up lumps of coal and various other objects, while keeping clear of a collection of nasties and some well-known crushers. It is a platform game, very much of the sort that *Jet Set Willy* has made popular. The Spectrum version changes one screen at a time and the Commodore one scrolls. One of the characters is a good deal like Arthur Scargill. Lose a life and you hear the hymn *Abide with Me*, which is a considerate touch.",
+    "reception": "*Crash* gave it **92 per cent** and liked the graphics and the colour. *Personal Computer Games* gave it 80.",
+    "impact": "It was the **first release from Gremlin Graphics**, of Sheffield, and sold 20,000 in six weeks. Being about the miners' strike got it into the news as well as the charts.",
+    "wiki": "Wanted: Monty Mole",
+    "youtube": "Wanted Monty Mole ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Wanted:_Monty_Mole"
+  }
+};
+window.ALL_DATA['1984-09'] = {
+  "month": "1984-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-09-03-bbc-six-oclock-news",
+      "date": "1984-09-03",
+      "topic": "film",
+      "text": "3 September saw BBC1 start its new early evening news, the ***Six O'Clock News***, read by **Sue Lawley** and **Nicholas Witchell**. It lasts half an hour and is followed by a longer regional programme. It takes the place of *Sixty Minutes*, which was meant to be a livelier way of doing things and did not last a year. That one ended in July, and viewers have had an old-fashioned bulletin at twenty to six to tide them over since then. The BBC's idea is a serious programme at a time you can remember. The first test will be whether people are home by then, and the second will be whether they can find the **remote control**.",
+      "wiki": "BBC News at Six",
+      "youtube": "BBC Six O'Clock News 1984 Sue Lawley",
+      "source": "https://en.wikipedia.org/wiki/BBC_News_at_Six",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-09-10-dna-fingerprinting",
+      "date": "1984-09-10",
+      "topic": "science",
+      "text": "10 September saw a scientist in **Leicester** look at an X-ray picture and notice something nobody had seen before. **Alec Jeffreys** was studying samples from several members of his technician's family. The picture showed a pattern of bars, a bit like the one on a tin of beans, that was **different for each person** but shared in part between relatives. Within half an hour he had realised what it could be used for. It could prove who somebody's parents were, or settle an immigration case, or show whether a particular person had been at the scene of a crime. He calls it **DNA fingerprinting**. Burglars who have just bought gloves may feel that they have wasted their money.",
+      "wiki": "Alec Jeffreys",
+      "youtube": "Alec Jeffreys DNA fingerprinting discovery",
+      "source": "https://en.wikipedia.org/wiki/Alec_Jeffreys",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "DNA profiling"
+      ]
+    },
+    {
+      "id": "1984-09-10-karpov-kasparov-begins",
+      "date": "1984-09-10",
+      "topic": "sport",
+      "text": "10 September saw **Anatoly Karpov** and **Garry Kasparov** sit down in Moscow to play for the world chess championship. Karpov is the champion and Kasparov is the challenger. The winner will be the first to take **six games**, and draws do not count, however many there are. The longest title match so far took 34 games, in 1927, under the same rules. Karpov started very well and won four of the first nine. After that the two of them began to draw, politely and repeatedly. Nobody has set an end date. They are playing in the Pillar Hall of the House of the Unions, and the lease on that does **run out eventually**.",
+      "wiki": "World Chess Championship 1984–1985",
+      "youtube": "Karpov Kasparov 1984 Moscow world chess",
+      "source": "https://en.wikipedia.org/wiki/World_Chess_Championship_1984–1985",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-09-11-fox-arrested",
+      "date": "1984-09-11",
+      "topic": "politics",
+      "text": "11 September saw police arrest a man in **Kentish Town** in north London after one of the biggest manhunts in years. Over the summer an armed and masked attacker, known in the papers as **the Fox**, had broken into homes on the borders of Bedfordshire, Hertfordshire and Buckinghamshire and carried out a series of rapes and assaults. Many people there had begun to sleep with weapons beside the bed. The arrested man, **Malcolm Fairley**, was traced through tiny flecks of **car paint** left at the scene of a later attack further north. He has been charged. Villages that had been locking every window are able to open some of them again.",
+      "wiki": "Malcolm Fairley",
+      "youtube": "The Fox Malcolm Fairley arrest 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Malcolm_Fairley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-09-14-madonna-mtv-awards",
+      "date": "1984-09-14",
+      "topic": "music",
+      "text": "14 September saw the first **MTV Video Music Awards**, held in New York, and a performance that nobody there will forget. **Madonna** appeared at the top of a wedding cake 17 feet tall, in a white wedding outfit and a belt that said *Boy Toy*. She climbed down, lost her shoes and rolled about on the stage singing ***Like a Virgin***, which has not been released yet. She had wanted to bring a live **tiger**, and MTV said no. Herbie Hancock won the most prizes and The Cars had the best video. Some people in the business thought that Madonna had finished her career that evening. It was certainly a different way to leave a wedding.",
+      "wiki": "1984 MTV Video Music Awards",
+      "youtube": "Madonna Like a Virgin 1984 MTV awards",
+      "source": "https://en.wikipedia.org/wiki/1984_MTV_Video_Music_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Like a Virgin (song)"
+      ]
+    },
+    {
+      "id": "1984-09-15-prince-harry-born",
+      "date": "1984-09-15",
+      "topic": "politics",
+      "text": "15 September saw the Princess of Wales give birth to a second son at **St Mary's Hospital** in Paddington. He is third in line to the throne, after his father and his brother **William**, who is two. The next day the names were announced as **Henry Charles Albert David**. Henry is a good solid royal name with eight kings behind it. The family says that he will be known as **Harry**, so nobody except a bishop is ever likely to use the long version. There were the usual crowds and flowers outside. He slept through nearly all of it, and will probably look back on that as the quietest week he ever had with the press.",
+      "wiki": "Prince Harry, Duke of Sussex",
+      "youtube": "Prince Harry birth 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Prince_Harry,_Duke_of_Sussex",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-09-18-kittinger-atlantic-balloon",
+      "date": "1984-09-18",
+      "topic": "science",
+      "text": "18 September saw **Joe Kittinger** become the first person to cross the **Atlantic** alone in a **gas balloon**. He took off from Caribou in Maine on 14 September and landed four days later, having travelled 5,703 kilometres. Kittinger used to be a colonel in the American air force. In 1960 he rode a balloon up to more than **102,000 feet**, about 31 kilometres, and stepped out. That is still the highest parachute jump that anybody has made. The new balloon is called *Balloon of Peace*. He could not steer it, and simply had to go where the wind was going. After falling from the edge of space, four days of sitting in a basket must have felt like a holiday.",
+      "wiki": "Joseph Kittinger",
+      "youtube": "Joe Kittinger balloon Atlantic 1984",
+      "source": "https://en.wikipedia.org/wiki/Joseph_Kittinger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-09-23-threads-bbc2",
+      "date": "1984-09-23",
+      "topic": "film",
+      "text": "23 September saw BBC2 show ***Threads***, a film about what a **nuclear war** would do to **Sheffield**. It was written by Barry Hines, who wrote *Kes*, and directed by Mick Jackson. It follows two ordinary families while the news in the background gets worse. Then the bombs fall. It does not stop there. It carries on through the hunger, the sickness and the cold for **years afterwards**, and nobody comes to the rescue. Nearly seven million watched, the most for anything on BBC2 that week. About 600 local people were extras, and were told to look miserable. It is one of the most frightening things ever put on British television, and everybody went to work on the Monday looking pale.",
+      "wiki": "Threads (1984 film)",
+      "youtube": "Threads 1984 BBC nuclear war film",
+      "source": "https://en.wikipedia.org/wiki/Threads_(1984_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-09-24-valentine-beats-santana",
+      "date": "1984-09-24",
+      "topic": "wrestling",
+      "text": "24 September saw **Greg Valentine** beat **Tito Santana** in **London**, although it was the one in Ontario, to take the WWF Intercontinental Championship. Santana won the belt in February and had been a very popular champion, the first Mexican-American to hold it. Afterwards Valentine went for his **knee** as well, which was hardly necessary. Valentine, known as *the Hammer*, is the son of the wrestler Johnny Valentine and returned to the company this year because he thought Vince McMahon's plan to go national would work. So far he has been proved right. Santana will be away for a while, and he will want a word when he gets back.",
+      "wiki": "Greg Valentine",
+      "youtube": "Greg Valentine Tito Santana 1984 Intercontinental title",
+      "source": "https://en.wikipedia.org/wiki/Greg_Valentine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Tito Santana",
+        "1984 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1984-09-26-hong-kong-agreement",
+      "date": "1984-09-26",
+      "topic": "politics",
+      "text": "26 September saw Britain and China initial an agreement that **Hong Kong** will be handed back to China in **1997**. Hong Kong Island has been British since 1842, but most of the land around it is held on a **99-year lease** that runs out that year, and the city could hardly manage without it. China promises that Hong Kong will keep its own way of life and its capitalist economy for **50 years** afterwards. Margaret Thatcher is expected to go to Peking to sign the final version in December. The people who live there were not asked to vote. Some are pleased that the matter is settled, and some are looking up the rules on emigration.",
+      "wiki": "Sino-British Joint Declaration",
+      "youtube": "Hong Kong Sino-British agreement 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19840916/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Just Called to Say I Love You",
+          "by": "Stevie Wonder"
+        },
+        {
+          "pos": 2,
+          "title": "Ghostbusters",
+          "by": "Ray Parker Jr."
+        },
+        {
+          "pos": 3,
+          "title": "Careless Whisper",
+          "by": "George Michael"
+        },
+        {
+          "pos": 4,
+          "title": "Pride (In the Name of Love)",
+          "by": "U2"
+        },
+        {
+          "pos": 5,
+          "title": "Agadoo",
+          "by": "Black Lace"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to about 22 September, all formats, MRIB via Big K)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/big%20k_1984-11-20_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daley Thompson's Decathlon",
+          "by": "Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "Full Throttle",
+          "by": "Micromega"
+        },
+        {
+          "pos": 3,
+          "title": "Wanted: Monty Mole",
+          "by": "Gremlin Graphics"
+        },
+        {
+          "pos": 4,
+          "title": "T.L.L.",
+          "by": "Vortex"
+        },
+        {
+          "pos": 5,
+          "title": "Beach-Head",
+          "by": "US Gold"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (14–16 September 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 September 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19840914&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bachelor Party",
+          "by": "£662,024, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Karate Kid",
+          "by": "£381,498, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Cannonball Run II",
+          "by": "£273,665, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Purple Rain",
+          "by": "£259,055, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Romancing the Stone",
+          "by": "£151,671, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Elite",
+    "developer": "David Braben and Ian Bell",
+    "publisher": "Acornsoft",
+    "platforms": [
+      "BBC Micro"
+    ],
+    "genre": "Space trading",
+    "headline": "Eight galaxies on one cassette",
+    "gameplay": "You begin at Lave station with 100 credits and a small trading ship, a Cobra Mark III, and nobody tells you what to do next. Buy goods in one system, fly them to another and sell them for more. Spend the money on lasers and cargo space. You can trade honestly, hunt pirates, become one, or mine asteroids. Ships and stations are drawn in lines and turn in three dimensions. Docking means matching a spinning slot. Now and then the Thargoids drag you out of hyperspace for a fight.",
+    "reception": "Reviews were very positive and it was reported on television news. The BBC version went on to sell nearly **108,000** copies.",
+    "impact": "It invented the open-ended space game. The authors, both students, made up eight galaxies from arithmetic. They threw a whole one away on finding a planet called **Arse**.",
+    "wiki": "Elite (video game)",
+    "youtube": "Elite BBC Micro 1984 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Elite_(video_game)"
+  }
+};
+window.ALL_DATA['1984-10'] = {
+  "month": "1984-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-10-05-leonard-rossiter-dies",
+      "date": "1984-10-05",
+      "topic": "deaths",
+      "text": "5 October saw the death of **Leonard Rossiter**, at the age of 57. He was at the **Lyric Theatre** in London, waiting to go on in Joe Orton's play *Loot*. He had a heart condition. He had worked in an insurance office before he took up acting. Most people knew him as **Rigsby**, the seedy landlord in ***Rising Damp***, or as **Reginald Perrin**, the executive who left his clothes on a beach and tried to start again. He also tipped a good many drinks over Joan Collins in the Cinzano adverts. He learned his trade in repertory, playing about 75 parts, with a new one nearly every week. Nobody has ever talked faster or looked more offended.",
+      "wiki": "Leonard Rossiter",
+      "youtube": "Leonard Rossiter dies 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Leonard_Rossiter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-10-09-thomas-the-tank-engine",
+      "date": "1984-10-09",
+      "topic": "film",
+      "text": "9 October saw ***Thomas the Tank Engine and Friends*** arrive on ITV. The stories come from the railway books by the Reverend **W. Awdry**, and they are filmed with real models on sets. **Britt Allcroft** came across the books in 1978 and has spent years raising the money and persuading people. All the voices are done by **Ringo Starr**, whom she chose because she liked the sound of him, not because he had been in the Beatles. Thomas is cheeky, Gordon is pompous and Henry does not like the rain. It is a fair picture of British Rail, except that they usually **arrive**.",
+      "wiki": "Thomas & Friends",
+      "youtube": "Thomas the Tank Engine 1984 Ringo Starr",
+      "source": "https://en.wikipedia.org/wiki/Thomas_&_Friends",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-10-12-brighton-bomb",
+      "date": "1984-10-12",
+      "topic": "politics",
+      "text": "12 October saw an IRA bomb explode at 2.54 am in the **Grand Hotel** in Brighton, where the prime minister and much of the Cabinet were staying for the Conservative conference. **Five people** died, among them the MP Sir Anthony Berry, and more than thirty were hurt. The bomb had been hidden weeks before under a **bath**. Mrs Thatcher was still up, working, and was not injured. Millions saw the trade secretary, **Norman Tebbit**, being carried out of the rubble on breakfast television, and his wife Margaret was very badly hurt. The conference opened at half past nine as planned. The prime minister changed her speech and gave it. Whatever people think of her politics, that was noticed.",
+      "wiki": "Brighton hotel bombing",
+      "youtube": "Brighton hotel bombing 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Brighton_hotel_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-10-13-john-lowe-nine-darter",
+      "date": "1984-10-13",
+      "topic": "sport",
+      "text": "13 October saw **John Lowe** throw the first **nine-dart finish** ever shown on television. A leg of darts starts at 501 and cannot be done in fewer than nine throws, which makes this the perfect game. He did it against **Keith Deller** at the World Matchplay. It earned him **£102,000**, which works out at more than £11,000 a dart. He also won the tournament, and was given £12,000 for that, so the most valuable thing he did all week was the bit that took under a minute. It was not shown live. ITV put it out in a highlights programme later, by which time Lowe had presumably **counted it again**.",
+      "wiki": "John Lowe (darts player)",
+      "youtube": "John Lowe nine dart finish 1984",
+      "source": "https://en.wikipedia.org/wiki/John_Lowe_(darts_player)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-10-16-the-bill-begins",
+      "date": "1984-10-16",
+      "topic": "film",
+      "text": "16 October saw ITV begin a new police series, ***The Bill***, set in an east London police station called **Sun Hill**. It grew out of a single play last year called *Woodentop*, about a young constable on his first day, which ITV liked so much that it asked for a series. The writer is **Geoff McQueen**, and the name comes from *the Old Bill*. There is a police officer in every single scene. There are 11 hour-long episodes to start with, after the nine o'clock watershed. The rest of the drama on television tends to be about clever detectives, so it is pleasant to see somebody **directing traffic**. The tea looks convincing.",
+      "wiki": "The Bill",
+      "youtube": "The Bill first episode 1984 ITV",
+      "source": "https://en.wikipedia.org/wiki/The_Bill",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in British television"
+      ]
+    },
+    {
+      "id": "1984-10-16-desmond-tutu-nobel",
+      "date": "1984-10-16",
+      "topic": "politics",
+      "text": "16 October saw the **Nobel Peace Prize** go to **Desmond Tutu**, the South African bishop who has become one of the best-known opponents of **apartheid**. He was in New York when he was told. It was his fourth nomination in four years. Tutu heads the South African Council of Churches, argues for change without violence and has asked other countries to put economic pressure on his own. The government in Pretoria has previously taken away his **passport**, which did nothing except make him better known. He is quick to laugh and also quick to cry, and does both in public. Governments are used to opponents who shout, and find that sort much **harder to deal with**.",
+      "wiki": "Desmond Tutu",
+      "youtube": "Desmond Tutu Nobel Peace Prize 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-10-16-shawn-michaels-debut",
+      "date": "1984-10-16",
+      "topic": "wrestling",
+      "text": "16 October saw a 19-year-old called **Michael Hickenbottom** have his first professional match, for **Mid-South Wrestling** in the American South. He used the name **Shawn Michaels**, which fits better on a poster. He lost to **Art Crews**, who caught him with a neckbreaker. Several of the older wrestlers who were watching thought that he looked very good all the same. Four days later he was on television for the first time and lost again, in a tag team. He was trained by the Mexican wrestler José Lothario. Most beginners lose for a year or two before anybody bothers to learn their name. This one is worth writing down.",
+      "wiki": "Shawn Michaels",
+      "youtube": "Shawn Michaels 1984 debut Mid-South Wrestling",
+      "source": "https://en.wikipedia.org/wiki/Shawn_Michaels",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1984 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1984-10-21-niki-lauda-half-point",
+      "date": "1984-10-21",
+      "topic": "sport",
+      "text": "21 October saw **Niki Lauda** become Formula One world champion for the third time, by **half a point**, the smallest margin there has been. His McLaren team-mate **Alain Prost** won the last race, in Portugal, but Lauda came second, and that was just enough. The odd half goes back to June. The **Monaco** race was stopped early in the rain, so only half points were given, and Prost had won it. Lauda nearly died in a burning car in 1976 and was racing again **six weeks** later. He then retired, came back and now has another title. Prost won more races than he did this year. Prost would like people to remember that.",
+      "wiki": "Niki Lauda",
+      "youtube": "Niki Lauda 1984 world champion Estoril",
+      "source": "https://en.wikipedia.org/wiki/Niki_Lauda",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 Portuguese Grand Prix",
+        "1984 Formula One World Championship"
+      ]
+    },
+    {
+      "id": "1984-10-23-ethiopia-famine-report",
+      "date": "1984-10-23",
+      "topic": "politics",
+      "text": "23 October saw the BBC show a report from **Ethiopia** by **Michael Buerk** that people will remember for a long time. His was the first television news crew to show the famine to the world. Buerk called it a ***biblical famine***, now, in the twentieth century, and the closest thing to hell on Earth. It is the worst the country has known for a hundred years, and war has made it harder to get help through. Millions of people need food. Relief agencies such as Save the Children have been swamped with donations. Among those who saw it was the singer **Bob Geldof**, who does not strike anybody as a man who will leave it at that.",
+      "wiki": "1983–1985 famine in Ethiopia",
+      "youtube": "Michael Buerk Ethiopia famine report 1984",
+      "source": "https://en.wikipedia.org/wiki/1983–1985_famine_in_Ethiopia",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Michael Buerk",
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-10-26-baby-fae-heart",
+      "date": "1984-10-26",
+      "topic": "science",
+      "text": "26 October saw surgeons in California give a baby girl the heart of a **baboon**. She is known to the public only as **Baby Fae** and was 12 days old. She was born with a heart that had not grown properly on one side, which is always fatal. **Dr Leonard Bailey** at Loma Linda has carried out more than 150 transplants between animals. She has lived longer than anybody else given an animal's heart, but nobody can say what will happen. There has been a fierce argument about whether it should have been tried, and about how much her parents were told. No baby has yet been saved by a **human heart** either, because there are hardly any small enough. That makes the argument harder than it looks.",
+      "wiki": "Baby Fae",
+      "youtube": "Baby Fae baboon heart transplant 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Baby_Fae",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-10-30-father-popieluszko",
+      "date": "1984-10-30",
+      "topic": "politics",
+      "text": "30 October saw the body of **Father Jerzy Popiełuszko**, a Polish priest, found in a reservoir on the **Vistula**. He had been kidnapped eleven days earlier by men who pretended that their car had broken down. Popiełuszko was 37 and a supporter of the banned trade union **Solidarity**, and huge crowds used to come to hear him preach against the communist government. Three officers of the **security service** have been arrested for his murder, which is almost unheard of. Hundreds of thousands of people are expected at the funeral, Lech Wałęsa among them. A great many Poles want to know who gave the officers their orders, and mean to keep on asking.",
+      "wiki": "Jerzy Popiełuszko",
+      "youtube": "Father Jerzy Popieluszko 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Jerzy_Popiełuszko",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-10-31-indira-gandhi-assassinated",
+      "date": "1984-10-31",
+      "topic": "politics",
+      "text": "31 October saw the Indian prime minister, **Indira Gandhi**, shot dead by two of her own **bodyguards** in the garden of her house in New Delhi. She was on her way to be interviewed by the actor **Peter Ustinov**, who was waiting with a film crew. The two men were Sikhs, and the reason was her order in June to send the army into the **Golden Temple**. Sikh guards had been taken off her staff because of the risk. She had them put back, as she did not want to seem to distrust them. Her son **Rajiv** became prime minister the same day. There have been terrible attacks on Sikhs in Delhi since, and the army has been called out.",
+      "wiki": "Assassination of Indira Gandhi",
+      "youtube": "Indira Gandhi assassination 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Assassination_of_Indira_Gandhi",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19841014/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Freedom",
+          "by": "Wham!"
+        },
+        {
+          "pos": 2,
+          "title": "I Just Called to Say I Love You",
+          "by": "Stevie Wonder"
+        },
+        {
+          "pos": 3,
+          "title": "The War Song",
+          "by": "Culture Club"
+        },
+        {
+          "pos": 4,
+          "title": "No More Lonely Nights",
+          "by": "Paul McCartney"
+        },
+        {
+          "pos": 5,
+          "title": "Together in Electric Dreams",
+          "by": "Giorgio Moroder and Philip Oakey"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 9 October, NOP via Computer & Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20&%20video%20games_1984-10-16_multiformat/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daley Thompson's Decathlon (ZX Spectrum)",
+          "by": "Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "Daley Thompson's Decathlon (Commodore 64)",
+          "by": "Ocean"
+        },
+        {
+          "pos": 3,
+          "title": "Wanted: Monty Mole",
+          "by": "Gremlin Graphics"
+        },
+        {
+          "pos": 4,
+          "title": "Jet Set Willy",
+          "by": "Software Projects"
+        },
+        {
+          "pos": 5,
+          "title": "Full Throttle",
+          "by": "Micromega"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (12–14 October 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 12–14 October 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19841012&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Woman in Red",
+          "by": "£414,594, new"
+        },
+        {
+          "pos": 2,
+          "title": "Nineteen Eighty-Four",
+          "by": "£111,855, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Bounty",
+          "by": "£82,822, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Company of Wolves",
+          "by": "£78,317, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Bachelor Party",
+          "by": "£67,375, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Daley Thompson's Decathlon",
+    "developer": "Ocean",
+    "publisher": "Ocean",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64"
+    ],
+    "genre": "Sport",
+    "headline": "The joystick killer",
+    "gameplay": "All ten events are here, from the 100 metres to the 1,500. To run, you waggle the joystick from side to side, or hammer two keys in turn, as quickly as you can. Then you press another button at the right moment to jump or throw. That is nearly all there is to it, and it is exhausting. Miss the qualifying mark and you lose a life. The 1,500 metres comes last, when your wrist has already given up. ",
+    "reception": "*Sinclair User* gave it 8 out of 10, and *Crash* readers voted it the best arcade game of the year. It quickly became known as a **joystick killer**.",
+    "impact": "Ocean took the idea from Konami's arcade machine *Track & Field*, added the most famous athlete in Britain, and had the biggest seller of the autumn. A *Super-Test* followed in 1985.",
+    "wiki": "Daley Thompson's Decathlon",
+    "youtube": "Daley Thompson's Decathlon ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Daley_Thompson's_Decathlon"
+  }
+};
+window.ALL_DATA['1984-11'] = {
+  "month": "1984-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-11-06-reagan-landslide",
+      "date": "1984-11-06",
+      "topic": "politics",
+      "text": "6 November saw **Ronald Reagan** re-elected as president of the United States by a landslide. He won **49 of the 50 states**. His opponent, **Walter Mondale**, took only his home state of Minnesota, and only by a whisker, along with the District of Columbia. Mondale's running mate, Geraldine Ferraro, was the first woman to be put up for the job by one of the big parties. Reagan is 73, and his age had become a worry after a rambling performance in the first debate. In the second, he promised not to exploit his opponent's **youth and inexperience**. Even Mondale laughed. He has said that he knew at that moment he was in trouble.",
+      "wiki": "1984 United States presidential election",
+      "youtube": "Reagan Mondale 1984 election night news report",
+      "source": "https://en.wikipedia.org/wiki/1984_United_States_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ronald Reagan"
+      ]
+    },
+    {
+      "id": "1984-11-09-nightmare-on-elm-street",
+      "date": "1984-11-09",
+      "topic": "film",
+      "text": "9 November saw ***A Nightmare on Elm Street*** open in the United States. **Wes Craven** wrote and directed it for about a million dollars, after nobody much would touch the script. Teenagers are being killed in their dreams by **Freddy Krueger**, who has a burnt face and a glove with knives on the fingers, and if you die in the dream you die in your bed. So they try to stay awake, which most teenagers do anyway. Craven got the idea from newspaper reports of refugees who had died in the middle of nightmares. One of the young victims is played by a newcomer, **Johnny Depp**. It is not recommended to anybody who has to be up early.",
+      "wiki": "A Nightmare on Elm Street",
+      "youtube": "A Nightmare on Elm Street 1984 trailer",
+      "source": "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-11-15-women-deacons",
+      "date": "1984-11-15",
+      "topic": "politics",
+      "text": "15 November saw the General Synod of the **Church of England** support the ordination of women as **deacons**, although not as priests. It is a step, and depending on whom you ask it is either a small one or the first on a very slippery slope. A deacon can do a good deal of what a vicar does. Celebrating **communion** is not included. Other Anglican churches, in the United States and Canada for example, have been ordaining women as priests since the **1970s**, and the roof does not appear to have come down. In England it will all need more debate. The Synod is extremely good at that, and there is no reason to think it will be hurried.",
+      "wiki": "Ordination of women in the Anglican Communion",
+      "youtube": "Church of England women deacons 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Ordination_of_women_in_the_Anglican_Communion",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-11-15-miss-world-1984",
+      "date": "1984-11-15",
+      "topic": "film",
+      "text": "15 November saw **Astrid Carolina Herrera** of **Venezuela** win **Miss World** at the Royal Albert Hall in London. She was given the crown by last year's winner, Sarah-Jane Hutt from Britain. Canada came second and Australia third. More than **17 million** people watched it on television, which is something like one person in three, and is more than most prime ministers get. The contest has been going for over thirty years and is often described as out of date. People have been saying so for about half of that time. It carries on in much the same way, with evening dresses, swimsuits and a wish to travel. Everybody disapproves of it, and nobody seems to be out that evening.",
+      "wiki": "Miss World 1984",
+      "youtube": "Miss World 1984 Royal Albert Hall",
+      "source": "https://en.wikipedia.org/wiki/Miss_World_1984",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-11-20-bt-share-sale",
+      "date": "1984-11-20",
+      "topic": "business",
+      "text": "20 November saw **British Telecom** shares go on sale, in the biggest share issue there has ever been. The government is selling **50.2 per cent** of the company and keeping the rest for now. About **two million** people have bought some, or one adult in every 20, and that nearly doubles the number of people in Britain who own shares. Ministers say that it will make everybody a capitalist. Critics say that people have been sold something that they already owned. Trading begins on 3 December. It is likely to be a very good day for those who got in, and will not make the slightest difference to how long it takes to have a **telephone** put in the hall.",
+      "wiki": "BT Group",
+      "youtube": "British Telecom privatisation shares 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/BT_Group",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-11-22-starrcade-84",
+      "date": "1984-11-22",
+      "topic": "wrestling",
+      "text": "22 November saw the second ***Starrcade***, held in **Greensboro** in North Carolina and sent by cable to screens in other halls. The champion, **Ric Flair**, wrestled **Dusty Rhodes** for the NWA title and a prize of **one million dollars**. The guest referee was **Joe Frazier**, the former heavyweight boxing champion. Rhodes was cut on the forehead, Frazier stopped it, as he would have in a boxing ring, and Flair kept the title. Rhodes was not consulted and was extremely cross. A cut on the forehead is about as unusual in a Dusty Rhodes match as a bell. Several people who were expected on the bill have left to join the **WWF**, which is getting to be a habit.",
+      "wiki": "Starrcade '84: The Million Dollar Challenge",
+      "youtube": "Starrcade 1984 Ric Flair Dusty Rhodes Joe Frazier",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_'84:_The_Million_Dollar_Challenge",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1984-11-23-oxford-circus-fire",
+      "date": "1984-11-23",
+      "topic": "politics",
+      "text": "23 November saw a fire break out at **Oxford Circus** underground station. It started in a store of materials that builders were using on the northbound **Victoria line** platform, and the platform tunnel was gutted. About a thousand passengers were caught up in it, and some had to walk along the tunnels to the next station, but **nobody was killed**. Fourteen people were taken to hospital with the effects of the smoke. The most likely cause is that somebody pushed a lit **cigarette end** through a grille. Smoking has already been banned on the trains. The stations are another matter, and people light up on their way out. It may be a good time to think about that.",
+      "wiki": "Oxford Circus fire",
+      "youtube": "Oxford Circus tube fire 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Oxford_Circus_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-11-25-band-aid-recording",
+      "date": "1984-11-25",
+      "topic": "music",
+      "text": "25 November saw a crowd of Britain and Ireland's best-known pop stars turn up at **Sarm West Studios** in Notting Hill on a Sunday to make a record for **Ethiopia**. **Bob Geldof** wrote it with **Midge Ure** of Ultravox and rang round until people said yes. They call themselves **Band Aid**. The studio was lent free for 24 hours by the producer Trevor Horn, who had been asked to do the job himself and said he would need six weeks. **Boy George** was in New York the day before, and Geldof kept telephoning until he agreed to get on Concorde. He came in at six in the evening. The record is called *Do They Know It's Christmas?* and will be in the shops within a fortnight.",
+      "wiki": "Do They Know It's Christmas?",
+      "youtube": "Band Aid recording session 1984 Bob Geldof",
+      "source": "https://en.wikipedia.org/wiki/Do_They_Know_It's_Christmas?",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-11-30-david-wilkie-killed",
+      "date": "1984-11-30",
+      "topic": "politics",
+      "text": "30 November saw a taxi driver, **David Wilkie**, killed on his way to **Merthyr Vale** colliery in South Wales. He was 35. He was driving a miner who had gone back to work, with a police escort, when two **striking miners** dropped a concrete block from a footbridge on to the car. The passenger was not badly hurt. There has been a great deal of violence during the strike, some of it by pickets and some by police, but this has shocked people on both sides. Even **Arthur Scargill** said that he was deeply shocked. Mr Wilkie was not a miner, and had no part in the argument. He had driven the same route for **ten days**, because it was his job.",
+      "wiki": "Killing of David Wilkie",
+      "youtube": "David Wilkie taxi driver miners strike 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Killing_of_David_Wilkie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-11-30-channel-tunnel-plan",
+      "date": "1984-11-30",
+      "topic": "business",
+      "text": "30 November saw the British and French governments say that they want a **Channel Tunnel** and would like somebody else to pay for it. They are asking private companies to come forward with plans to build it and run it without **public money**. The idea is not new. It was first proposed in **1802**, and digging has begun more than once. The last attempt was cancelled in **1975**. This time they hope that it might be open by the early 1990s. Those who dislike it worry about rabies, invasion and the ferries, in no special order. The French have mostly asked when it starts, and whether the food will be on their side.",
+      "wiki": "Channel Tunnel",
+      "youtube": "Channel Tunnel plan 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19841118/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Feel for You",
+          "by": "Chaka Khan"
+        },
+        {
+          "pos": 2,
+          "title": "I Should Have Known Better",
+          "by": "Jim Diamond"
+        },
+        {
+          "pos": 3,
+          "title": "The Wild Boys",
+          "by": "Duran Duran"
+        },
+        {
+          "pos": 4,
+          "title": "Never Ending Story",
+          "by": "Limahl"
+        },
+        {
+          "pos": 5,
+          "title": "The Riddle",
+          "by": "Nik Kershaw"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 6 November, NOP via Computer & Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20&%20video%20games_1984-11-16_multiformat/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daley Thompson's Decathlon (ZX Spectrum)",
+          "by": "Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "Elite (BBC Micro)",
+          "by": "Acornsoft"
+        },
+        {
+          "pos": 3,
+          "title": "Daley Thompson's Decathlon (Commodore 64)",
+          "by": "Ocean"
+        },
+        {
+          "pos": 4,
+          "title": "Beach-Head (ZX Spectrum)",
+          "by": "US Gold"
+        },
+        {
+          "pos": 5,
+          "title": "Wanted: Monty Mole",
+          "by": "Gremlin Graphics"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (9–11 November 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 9–11 November 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19841109&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Private Function",
+          "by": "£702,000, new"
+        },
+        {
+          "pos": 2,
+          "title": "Tightrope",
+          "by": "£382,501, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Conan the Destroyer",
+          "by": "£81,002, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "A Christmas Story",
+          "by": "£63,068, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Woman in Red",
+          "by": "£25,913, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Knight Lore",
+    "developer": "Ultimate Play the Game",
+    "publisher": "Ultimate Play the Game",
+    "platforms": [
+      "ZX Spectrum"
+    ],
+    "genre": "Action-adventure",
+    "headline": "A werewolf in three dimensions",
+    "gameplay": "Sabreman was bitten in *Sabre Wulf* and now turns into a werewolf every night. He has 40 days to search a castle, room by room, for the ingredients of a cure and drop them in a wizard's cauldron in the right order. You see each room from a corner, as if it had been cut open, with blocks to climb and push and spikes to avoid. A dial shows the sun and moon going round. When night falls he changes, and some of the creatures only go for him when he is a wolf.",
+    "reception": "It was the *Golden Joystick* **game of the year**. Critics praised the mystery and the graphics, and found it very hard.",
+    "impact": "Its solid-looking rooms were copied by dozens of other games. Ultimate later said it had been **finished a year before** and held back, so as not to spoil sales of *Sabre Wulf*.",
+    "wiki": "Knight Lore",
+    "youtube": "Knight Lore ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Knight_Lore"
+  }
+};
+window.ALL_DATA['1984-12'] = {
+  "month": "1984-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1984-12-03-bhopal-gas-leak",
+      "date": "1984-12-03",
+      "topic": "politics",
+      "text": "3 December saw a cloud of poisonous gas spread over the sleeping city of **Bhopal** in central India. It leaked from a pesticide factory that is mostly owned by the American company **Union Carbide**. The chemical was **methyl isocyanate**, and more than half a million people were exposed to it. Officially 2,259 died straight away, and there are likely to be many more. Tens of thousands have been hurt, and the factory was still telling the police an hour later that **everything was OK**. It is thought to be the worst industrial accident there has ever been. The public siren was turned off soon after it started. There will be a very long argument about who is to pay.",
+      "wiki": "Bhopal disaster",
+      "youtube": "Bhopal disaster 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Bhopal_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1984-12-04-eccles-rail-crash",
+      "date": "1984-12-04",
+      "topic": "politics",
+      "text": "4 December saw an express from Liverpool to Scarborough run into the back of a train of **oil tankers** at **Eccles**, near Manchester. The driver of the express and two of the passengers were killed, and **68** people were hurt. The spilt oil caught fire, and so did the engine and two coaches. The goods train had been held up because men working on the track had put some of the signalling out of action. It appears that the express went past a **signal at danger**, although nobody can now ask the driver why. A guard had been killed in another accident, at Longsight, only the day before. It has been a miserable month for the railways in that part of the world, and it is not over.",
+      "wiki": "1984 Eccles rail crash",
+      "youtube": "Eccles train crash 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/1984_Eccles_rail_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Summit Tunnel fire"
+      ]
+    },
+    {
+      "id": "1984-12-05-beverly-hills-cop",
+      "date": "1984-12-05",
+      "topic": "film",
+      "text": "5 December saw ***Beverly Hills Cop*** open in the United States and take a great deal of money straight away. **Eddie Murphy** is a policeman from **Detroit** who goes to Beverly Hills to find out who killed his best friend, and finds that everybody there is cleaner, richer and more polite than he is. He is 23 and talks his way in and out of everything. The part was first given to **Sylvester Stallone**, who rewrote the script with all of the jokes taken out and then left. You can probably picture that version. It would have had a great deal more shooting, and considerably fewer **bananas**. It should reach Britain in the new year.",
+      "wiki": "Beverly Hills Cop",
+      "youtube": "Beverly Hills Cop 1984 trailer Eddie Murphy",
+      "source": "https://en.wikipedia.org/wiki/Beverly_Hills_Cop",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-12-10-milstein-nobel",
+      "date": "1984-12-10",
+      "topic": "science",
+      "text": "10 December saw **César Milstein** receive the Nobel Prize for medicine, together with Georges Köhler and Niels Jerne. Milstein was born in Argentina and works at the Medical Research Council's laboratory in **Cambridge**. He and Köhler found a way to make **monoclonal antibodies**. The body makes antibodies to fight off germs, thousands of sorts at once. They worked out how to grow one single sort, always exactly the same, in as large a quantity as anyone could want. It has already opened up a great deal of **new research**. They published it in 1975, nine years ago, which is not long to wait for a Nobel Prize. Some people have been known to spend the whole of that time **waiting for the telephone**.",
+      "wiki": "César Milstein",
+      "youtube": "Cesar Milstein Nobel Prize monoclonal antibodies",
+      "source": "https://en.wikipedia.org/wiki/César_Milstein",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1984-12-11-bucks-fizz-crash",
+      "date": "1984-12-11",
+      "topic": "music",
+      "text": "11 December saw a coach carrying the group **Bucks Fizz** crash into an articulated lorry after a sold-out concert in **Newcastle**. All four of them were hurt. Cheryl Baker broke three bones in her spine, Jay Aston hurt her back and Bobby G had whiplash. **Mike Nolan** came off worst, with a serious head injury, and was in a **coma** for three days. Several of the crew were badly injured as well. Bucks Fizz won the Eurovision Song Contest in 1981, with a routine in which the girls' skirts came off, and have been cheering people up ever since. The papers have had it on the front page all week. He came round on the 15th, and is reported to have said that he was **all right**.",
+      "wiki": "Bucks Fizz",
+      "youtube": "Bucks Fizz coach crash 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Bucks_Fizz",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-12-15-band-aid-number-one",
+      "date": "1984-12-15",
+      "topic": "music",
+      "text": "15 December saw ***Do They Know It's Christmas?*** by **Band Aid** at number one, having gone straight in at the top. It sold a **million copies** in its first week, faster than any single before it. The money goes to the hungry in **Ethiopia**, and most shops have agreed to sell it without making a profit. Bob Geldof has promised on the radio that every penny will get there. Wham! are at number two with ***Last Christmas***, which is a rather better song. George Michael sings on both. He and Andrew Ridgeley are giving their royalties to the same cause. In any other year they would have been number one themselves, and they are being very nice about it.",
+      "wiki": "Do They Know It's Christmas?",
+      "youtube": "Band Aid Do They Know It's Christmas video 1984",
+      "source": "https://en.wikipedia.org/wiki/Do_They_Know_It's_Christmas?",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Last Christmas"
+      ]
+    },
+    {
+      "id": "1984-12-16-gorbachev-visits-thatcher",
+      "date": "1984-12-16",
+      "topic": "politics",
+      "text": "16 December saw a senior Russian called **Mikhail Gorbachev** arrive in Britain to meet **Margaret Thatcher**. He is 53, which makes him almost a schoolboy by the standards of the Soviet leadership, and he is the youngest member of its Politburo. The prime minister had heard that he might be somebody who wanted to change things, so she had asked for him to be invited. She said at the end of the visit that she liked Mr Gorbachev and that they could **do business together**. It is the warmest thing that she has said about anybody all year, and that includes quite a few members of her Cabinet.",
+      "wiki": "Mikhail Gorbachev",
+      "youtube": "Gorbachev Thatcher Chequers 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-12-19-ted-hughes-laureate",
+      "date": "1984-12-19",
+      "topic": "politics",
+      "text": "19 December saw **Ted Hughes** named as **Poet Laureate**, in succession to John Betjeman, who died in May. It would be hard to think of two poets less alike. Betjeman wrote about tennis clubs, churches and railway stations. Hughes, from **Mytholmroyd** in Yorkshire, writes about hawks, pike, blood and mud, with the best-known crow in English literature. He was once married to the American poet **Sylvia Plath**. Children know him for his story ***The Iron Man***. **Philip Larkin** was asked first and turned it down. The laureate is supposed to turn out something suitable for royal births and weddings, and it will be interesting to see what he makes of a **christening**.",
+      "wiki": "Ted Hughes",
+      "youtube": "Ted Hughes Poet Laureate 1984",
+      "source": "https://en.wikipedia.org/wiki/Ted_Hughes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1984 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1984-12-19-hong-kong-signed",
+      "date": "1984-12-19",
+      "topic": "politics",
+      "text": "19 December saw **Margaret Thatcher** sign the agreement on **Hong Kong** in Peking, with the Chinese premier, **Zhao Ziyang**. It says that Britain will hand the colony back on 1 July **1997**. China has promised to leave the way of life there as it is for fifty years, which is a policy known as **one country, two systems**. A referendum was turned down, partly because the Chinese were dead against it. Opinion polls have shown that most people in Hong Kong would rather have stayed British. They have been given twelve and a half years to get used to it. It is a long time for a politician and not very long at all if you have a **mortgage**.",
+      "wiki": "Sino-British Joint Declaration",
+      "youtube": "Thatcher signs Hong Kong agreement Peking 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-12-20-summit-tunnel-fire",
+      "date": "1984-12-20",
+      "topic": "science",
+      "text": "20 December saw a goods train carrying **835 tonnes of petrol** come off the rails inside the **Summit Tunnel**, between Littleborough and Todmorden. One of the 13 tankers fell over and began to leak, and it caught fire. The three men on the train got out and ran a mile to the end of the tunnel to telephone. They then went back with the firemen and pulled the engine and the first **three tankers** clear, which took some nerve. When the rest went up, the flames escaped through two of the air shafts and the **bricks melted**. The firemen got out just before the first explosion. The tunnel was built in 1840 and 1841 by **George Stephenson**, who staked his head that it would never fail so as to injure anybody. He can keep it.",
+      "wiki": "Summit Tunnel fire",
+      "youtube": "Summit Tunnel fire 1984",
+      "source": "https://en.wikipedia.org/wiki/Summit_Tunnel_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-12-28-schultz-slaps-stossel",
+      "date": "1984-12-28",
+      "topic": "wrestling",
+      "text": "28 December saw a television reporter find out about wrestling the hard way. **John Stossel** of the American programme *20/20* was backstage at **Madison Square Garden**, making a film about the secrets of the business. He told **David Schultz**, a very large man who wrestles as *Dr D*, that he thought it was all **fake**. Schultz slapped him on the side of the head and knocked him down. When Stossel got up he slapped him again, with the same result. It is likely to end up with the **lawyers**. Schultz says that he was told to do it by the WWF, which is a very odd defence. The slaps, at any rate, were real.",
+      "wiki": "David Schultz (professional wrestler)",
+      "youtube": "David Schultz John Stossel slap 1984",
+      "source": "https://en.wikipedia.org/wiki/David_Schultz_(professional_wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1984-12-31-rick-allen-crash",
+      "date": "1984-12-31",
+      "topic": "music",
+      "text": "31 December saw **Rick Allen**, the drummer of the Sheffield rock group **Def Leppard**, lose his left arm in a car crash. He is 21. He was driving on the **A57** a few miles west of the city with his girlfriend when another car kept slowing down and then speeding up to stop him passing. In the end he put his foot down to get by, lost control and hit a wall, and was **thrown from the car**. Surgeons sewed the arm back on, but it became infected and had to be taken off again. The band has had a huge success in America with its last record. Nobody has any idea what a drummer does next, although it is said that he has **already begun to think about it**.",
+      "wiki": "Rick Allen (drummer)",
+      "youtube": "Rick Allen Def Leppard car crash 1984 news report",
+      "source": "https://en.wikipedia.org/wiki/Rick_Allen_(drummer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19841216/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Do They Know It's Christmas?",
+          "by": "Band Aid"
+        },
+        {
+          "pos": 2,
+          "title": "Last Christmas/Everything She Wants",
+          "by": "Wham!"
+        },
+        {
+          "pos": 3,
+          "title": "We All Stand Together",
+          "by": "Paul McCartney and the Frog Chorus"
+        },
+        {
+          "pos": 4,
+          "title": "Like a Virgin",
+          "by": "Madonna"
+        },
+        {
+          "pos": 5,
+          "title": "The Power of Love",
+          "by": "Frankie Goes to Hollywood"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (two weeks to 18 December, NOP via Computer & Video Games)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/computer%20&%20video%20games_1985-01-16_multiformat/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daley Thompson's Decathlon (ZX Spectrum)",
+          "by": "Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "Ghostbusters (Commodore 64)",
+          "by": "Activision"
+        },
+        {
+          "pos": 3,
+          "title": "Knight Lore",
+          "by": "Ultimate Play the Game"
+        },
+        {
+          "pos": 4,
+          "title": "Elite (BBC Micro)",
+          "by": "Acornsoft"
+        },
+        {
+          "pos": 5,
+          "title": "Daley Thompson's Decathlon (Commodore 64)",
+          "by": "Ocean"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 December 1984)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 December 1984 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19841207&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ghostbusters",
+          "by": "£1,001,600, new"
+        },
+        {
+          "pos": 2,
+          "title": "Gremlins",
+          "by": "£969,082, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Killing Fields",
+          "by": "£316,996, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Give My Regards to Broad Street",
+          "by": "£215,866, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "A Private Function",
+          "by": "£54,144, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Ghostbusters",
+    "developer": "David Crane",
+    "publisher": "Activision",
+    "platforms": [
+      "Commodore 64"
+    ],
+    "genre": "Action strategy",
+    "headline": "Who you gonna load?",
+    "gameplay": "You open a Ghostbusters branch in a city that is filling up with ghosts. You start with a sum of money to spend on a car and some equipment, then drive to any building on the map that is flashing. Two of your men steer the ghost over a trap. Get it wrong and one of them is out of action. Earn more than you spent and you can try to slip past the giant marshmallow man into the temple of Zuul. The game shouts *Ghostbusters!* out loud and plays the song.",
+    "reception": "*Ahoy!* magazine was surprised by how much of the film was in it, and liked the sound even better than the pictures.",
+    "impact": "It was written in **six weeks**, partly out of an unfinished driving game called *Car Wars*. By 1989 it had sold more than **two million** copies.",
+    "wiki": "Ghostbusters (1984 video game)",
+    "youtube": "Ghostbusters Commodore 64 1984 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)"
+  }
+};
 window.ALL_DATA['1985-01'] = {
   "month": "1985-01",
   "region": "UK",
