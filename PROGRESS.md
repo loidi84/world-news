@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1981:** all 12 months complete, added 24/12/2026
   - **1982:** all 12 months complete, added 24/12/2026
   - **1983:** all 12 months complete, added 24/12/2026
   - **1984:** all 12 months complete, added 24/12/2026
@@ -31,8 +32,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 348 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 348 months.
+- **Total Archive Size:** 360 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 360 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -51,9 +52,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (348 total)
+## Completed Months (360 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1981-01 | Done | 10 | 2 | *Asteroids* | yorkshire ripper charged, hitchhikers guide on tv, lennon imagine, new cross fire, reagan and the hostages, gang of four |
+| 1981-02 | Done | 9 | 2 | *Defender* | linwood to close, murdoch buys the times, phil collins face value, stardust fire, shaddap you face, charles and diana engaged |
+| 1981-03 | Done | 12 | 2 | *Scramble* | sinclair zx81, tom baker leaves doctor who, mike hailwood, first london marathon, reagan shot, chariots of fire |
+| 1981-04 | Done | 11 | 2 | *Missile Command* | bucks fizz win eurovision, aldaniti and bob champion, bobby sands elected, brixton riot, first space shuttle, steve davis world champion |
+| 1981-05 | Done | 12 | 2 | *Warlords* | andre breaks his ankle, bobby sands dies, adam ant stand and deliver, bob marley, pope shot, ricky villa cup final |
+| 1981-06 | Done | 11 | 2 | *Ultima* | shergar derby, five young men, israel bombs iraqi reactor, shots at the queen, smokey robinson, for your eyes only |
+| 1981-07 | Done | 12 | 2 | *Donkey Kong* | mcenroe beats borg, toxteth riots, ghost town, bothams test match, royal wedding, raiders of the lost ark |
+| 1981-08 | Done | 12 | 2 | *Frogger* | mtv starts, green door, air traffic controllers sacked, ibm personal computer, voyager 2 at saturn, coe and ovett |
+| 1981-09 | Done | 12 | 2 | *Galaga* | greenham common, tainted love, only fools and horses, gold from the edinburgh, postman pat, bill shankly |
+| 1981-10 | Done | 15 | 2 | *Tempest* | bryan robson record, hunger strike ends, big daddy giant haystacks, anwar sadat killed, chelsea barracks bomb, brideshead revisited |
+| 1981-11 | Done | 13 | 2 | *Qix* | columbia goes again, american werewolf, england beat hungary, under pressure, a hundred tornadoes, shirley williams wins crosby |
+| 1981-12 | Done | 12 | 2 | *3D Monster Maze* | the bbc micro, scargill leads the miners, ali last fight, dont you want me, martial law in poland, penlee lifeboat |
 | 1982-01 | Done | 11 | 2 | *Ms. Pac-Man* | peter davison doctor who, commodore 64, coldest day, steve davis 147, mark thatcher found, three million unemployed |
 | 1982-02 | Done | 11 | 2 | *Zaxxon* | laker airways collapses, next opens, town called malice, thelonious monk, delorean receivership, bbc computer programme |
 | 1982-03 | Done | 11 | 2 | *Pac-Man* | venera 13 on venus, barbican centre opens, john belushi, harry h corbett, jenkins wins hillhead, chariots of fire oscars |
@@ -615,3 +628,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for January, February, May, June and August, so those charts are shorter. It also lists The Draughtsman's Contract in January and February 1982, before the film was released, so that entry was left out as an error.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 12 wrestling stories: Jimmy Snuka, 1982 in professional wrestling, 1982 in professional wrestling, Andy Kaufman, Mark Rocco, Jimmy Snuka, 1982 in professional wrestling, Dynamite Kid, Jack Veneno, Nick Bockwinkel, Andy Kaufman, Kerry Von Erich.
+
+
+## v3.28: all of 1981 added (24/12/2026)
+- **1981:** 141 stories, 12 spotlights and 24 charts. The other 348 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1981, so there are none.
+- **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for January, February, June and December, so those charts are shorter.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 14 wrestling stories: Ric Flair, 1981 in professional wrestling, Pedro Morales, Satoru Sayama, Tommy Rich, André the Giant, Don Muraco, André the Giant, Hulk Hogan, Ric Flair, Shirley Crabtree, Killer Khan, Pedro Morales, World Tag League (NJPW).
