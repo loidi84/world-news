@@ -1,5 +1,2867 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1979-01'] = {
+  "month": "1979-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-01-06-ymca",
+      "date": "1979-01-06",
+      "topic": "music",
+      "text": "6 January saw the **Village People** at number one with ***Y.M.C.A.***, the first new chart-topper of the year. It stayed for three weeks. The New York group dress as a policeman, a cowboy, a construction worker and so on, and the song recommends the hostels of the **Young Men's Christian Association** with more enthusiasm than the Association had been used to. It has sold about **12 million** copies around the world. The arm movements for the four letters have become compulsory at weddings, where the C is usually the point at which somebody's uncle goes the wrong **way**.",
+      "wiki": "Y.M.C.A. (song)",
+      "youtube": "Village People YMCA 1979 video",
+      "source": "https://en.wikipedia.org/wiki/Y.M.C.A._(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-01-07-phnom-penh",
+      "date": "1979-01-07",
+      "topic": "politics",
+      "text": "7 January saw Vietnamese troops capture **Phnom Penh** and end the rule of **Pol Pot** and the **Khmer Rouge** in Cambodia. Vietnam had launched its invasion at Christmas, and the capital fell in about a fortnight. There were few people in it to be freed, because the regime had emptied the towns in 1975 and marched everyone into the countryside to grow rice. Something like a **quarter** of the population had died by execution, hunger or disease. Pol Pot, a former **teacher**, escaped to the jungle near the Thai border, and he went on fighting from there for years.",
+      "wiki": "Pol Pot",
+      "youtube": "Khmer Rouge fall Phnom Penh January 1979",
+      "source": "https://en.wikipedia.org/wiki/Pol_Pot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Cambodian–Vietnamese War"
+      ]
+    },
+    {
+      "id": "1979-01-07-race-slams-andre",
+      "date": "1979-01-07",
+      "topic": "wrestling",
+      "text": "7 January saw NWA world champion **Harley Race** pick up **André the Giant** and body-slam him, something that hardly anyone in wrestling could do. It was the second time in three months. Race had first managed it in October 1978, and this time he did it outside the ring, on the floor. The World Wrestling Federation later built the whole of *WrestleMania III* around **Hulk Hogan** doing the same thing in 1987, and the commentators spoke as though it had never been seen before. Race, a hard man from **Missouri**, had by then been waiting eight years for the credit.",
+      "wiki": "Harley Race",
+      "youtube": "Harley Race slams Andre the Giant 1979",
+      "source": "https://en.wikipedia.org/wiki/Harley_Race",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in professional wrestling",
+        "André the Giant"
+      ]
+    },
+    {
+      "id": "1979-01-10-crisis-what-crisis",
+      "date": "1979-01-10",
+      "topic": "politics",
+      "text": "10 January saw Prime Minister **James Callaghan** fly home from a summit in **Guadeloupe** to a country short of petrol, with lorry drivers on strike and shoppers buying up whatever was left. Asked about it by reporters at Heathrow, he denied that there was any mounting chaos. The next morning's ***Sun*** boiled this down to the headline **CRISIS? WHAT CRISIS?** He never said those words, but they have been quoted as his ever since. An election was due by the autumn, and the headline was worth more than most **posters**.",
+      "wiki": "Winter of Discontent",
+      "youtube": "Crisis What Crisis Callaghan Heathrow January 1979",
+      "source": "https://en.wikipedia.org/wiki/Winter_of_Discontent",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-01-16-the-shah-goes",
+      "date": "1979-01-16",
+      "topic": "politics",
+      "text": "16 January saw the **Shah** of Iran leave **Tehran** with his family, in tears, after months of strikes and enormous street protests against him. It was described as a holiday. He had been on the throne since **1941**, with American backing, a very large army and a feared secret police force, and in the end none of the three was enough. He flew to Egypt, and then moved from one country to another as his welcome ran out. He never went back. His most famous opponent, **Ayatollah Khomeini**, was waiting in Paris for the chance to go the other **way**.",
+      "wiki": "Iranian Revolution",
+      "youtube": "Shah leaves Iran January 1979",
+      "source": "https://en.wikipedia.org/wiki/Iranian_Revolution",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Ruhollah Khomeini"
+      ]
+    },
+    {
+      "id": "1979-01-16-life-on-earth",
+      "date": "1979-01-16",
+      "topic": "film",
+      "text": "16 January saw BBC2 begin ***Life on Earth***, in which **David Attenborough** tells the story of evolution in 13 parts. It had taken three years to make, with filming in about a hundred places around the world. In the best-known scene he went to **Rwanda** to talk to the camera about the thumbs of the **mountain gorilla**, and found himself sitting among a family of them instead. The camera crew were trying to save film, so only part of the encounter was recorded. An audience of around **15 million** watched the series, which made him the natural choice for nearly everything **since**.",
+      "wiki": "Life on Earth (TV series)",
+      "youtube": "Life on Earth 1979 Attenborough gorillas",
+      "source": "https://en.wikipedia.org/wiki/Life_on_Earth_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-01-18-blankety-blank",
+      "date": "1979-01-18",
+      "topic": "film",
+      "text": "18 January saw the first ***Blankety Blank*** on BBC1, with **Terry Wogan** and a long thin microphone. Contestants had to fill in the missing word in a sentence and hope that a panel of **six celebrities** had written down the same one. It was based on the American show *Match Game*, though not on its prize budget. The prizes were so poor that they became the running joke, and losers went home with a **chequebook and pen** that could not be used in any shop. ITV had started ***Give Us a Clue***, which was charades, two weeks **earlier**.",
+      "wiki": "Blankety Blank",
+      "youtube": "Blankety Blank 1979 Terry Wogan",
+      "source": "https://en.wikipedia.org/wiki/Blankety_Blank",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Give Us a Clue",
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-01-19-superman-at-number-one",
+      "date": "1979-01-19",
+      "topic": "film",
+      "text": "19 January saw ***Superman*** still at the top of the British box office after six weeks. It was the most expensive film ever made at the time. **Marlon Brando** had top billing for less than a fortnight of work as Superman's father, and read some of his lines from cue cards. The title role went to the little-known **Christopher Reeve**, who made Clark Kent and Superman look like two different men. Early flying tests in Rome had cost **$2 million** and been thrown away. Most of the sequel was shot at the same time, until the producers and director **Richard Donner** fell **out**.",
+      "wiki": "Superman (1978 film)",
+      "youtube": "Superman 1978 trailer Christopher Reeve",
+      "source": "https://en.wikipedia.org/wiki/Superman_(1978_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-01-22-the-day-of-action",
+      "date": "1979-01-22",
+      "topic": "politics",
+      "text": "22 January saw the biggest day of strikes in Britain since the General Strike of **1926**, as tens of thousands of public sector workers walked out over pay. Many stayed out afterwards. With no dustmen working, Westminster council piled London's rubbish in **Leicester Square**, which was soon renamed Fester Square, and the rats moved in. In **Liverpool** the gravediggers stopped work as well, and bodies had to be stored in a factory. It was also the coldest winter for 16 years. The Conservatives would be reminding voters about the **Winter of Discontent** for decades to **come**.",
+      "wiki": "Winter of Discontent",
+      "youtube": "Winter of Discontent 1979 news strike rubbish",
+      "source": "https://en.wikipedia.org/wiki/Winter_of_Discontent",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-01-27-rhythm-stick",
+      "date": "1979-01-27",
+      "topic": "music",
+      "text": "27 January saw **Ian Dury and the Blockheads** reach number one with ***Hit Me with Your Rhythm Stick***, which knocked *Y.M.C.A.* off the top. Dury was 36 and walked with a limp, the result of catching **polio** as a child, and he was one of the least likely pop stars in the country. The Blockheads heard the news on a car radio, parked outside a cinema in **Kilburn**. Dury was on the beach at Cannes. **Davey Payne** plays his solo on two saxophones at once, and the bass line has frightened bass players ever since. It sold about a **million** and stayed for just one **week**.",
+      "wiki": "Hit Me with Your Rhythm Stick",
+      "youtube": "Ian Dury Hit Me With Your Rhythm Stick 1979",
+      "source": "https://en.wikipedia.org/wiki/Hit_Me_with_Your_Rhythm_Stick",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in British music",
+        "Ian Dury"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19790121/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hit Me with Your Rhythm Stick",
+          "by": "Ian and the Blockheads"
+        },
+        {
+          "pos": 2,
+          "title": "Y.M.C.A.",
+          "by": "Village People"
+        },
+        {
+          "pos": 3,
+          "title": "September",
+          "by": "Earth, Wind & Fire"
+        },
+        {
+          "pos": 4,
+          "title": "A Little More Love",
+          "by": "Olivia Newton-John"
+        },
+        {
+          "pos": 5,
+          "title": "Woman in Love",
+          "by": "The Three Degrees"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (19–21 January 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 January 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19790119&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Superman",
+          "by": "£230,947, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "Jaws 2",
+          "by": "£167,402, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Watership Down",
+          "by": "£26,178, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Piranha",
+          "by": "£6,180, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "Heaven Can Wait",
+          "by": "£2,696, week 13"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Pirate Adventure",
+    "developer": "Scott Adams",
+    "publisher": "Adventure International",
+    "platforms": [
+      "TRS-80"
+    ],
+    "genre": "Text adventure",
+    "headline": "You have to say yoho",
+    "gameplay": "The whole game is played in **words**. It opens in a flat in **London**, where the computer describes the room and waits for a command of one or two words, such as **CLIMB TREE**. Finding the right magic word carries you off to an **island**. From there the job is to build a ship, sail it to a second island and dig up two lots of **treasure**. A pirate is on hand, and he is meant to be on your side, though he does not always see it that way.",
+    "reception": "One magazine reviewer admitted to going round in **circles** for weeks, having been told that it was one of the easy ones.",
+    "impact": "It was the second of Adams's adventures, and his wife **Alexis** had the idea for it. The whole program was later printed in a magazine, so that readers could see how it worked.",
+    "wiki": "Pirate Adventure",
+    "youtube": "Scott Adams Pirate Adventure TRS-80 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Pirate_Adventure",
+    "also": [
+      "Adventureland (video game)",
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-02'] = {
+  "month": "1979-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-02-01-khomeini-comes-back",
+      "date": "1979-02-01",
+      "topic": "politics",
+      "text": "1 February saw **Ayatollah Khomeini** return to Iran after more than **14 years** in exile. A crowd put at several million people turned out in **Tehran** to welcome him. On the chartered Air France plane, an American reporter asked what he felt about coming home, and he replied: **nothing**. People have argued about what he meant ever since. Within ten days the Shah's last government had collapsed. At the end of March a referendum asked whether Iran should become an **Islamic republic**, and the official result was a yes from more than 98 per **cent**.",
+      "wiki": "Ruhollah Khomeini",
+      "youtube": "Khomeini returns to Iran 1 February 1979",
+      "source": "https://en.wikipedia.org/wiki/Ruhollah_Khomeini",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Iranian Revolution"
+      ]
+    },
+    {
+      "id": "1979-02-02-sid-vicious",
+      "date": "1979-02-02",
+      "topic": "deaths",
+      "text": "2 February saw the death of **Sid Vicious** of the **Sex Pistols** in New York, from a heroin overdose. He was 21. He had joined the band in 1977 on the strength of his looks and attitude, as he could barely play the bass. He had just been released on bail from **Rikers Island** prison, and was awaiting trial for the murder of his girlfriend, **Nancy Spungen**, who had been found stabbed in their room at the Chelsea Hotel the previous October. The case was never settled. He got his nickname from Johnny Rotten's **hamster**, which had bitten **him**.",
+      "wiki": "Sid Vicious",
+      "youtube": "Sid Vicious My Way 1978",
+      "source": "https://en.wikipedia.org/wiki/Sid_Vicious",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-02-03-heart-of-glass",
+      "date": "1979-02-03",
+      "topic": "music",
+      "text": "3 February saw **Blondie** at number one for the first time with ***Heart of Glass***, which stayed for four weeks. The New York band had been playing it since the middle of the decade under the working title of the disco song, without finding the right arrangement. Producer **Mike Chapman** picked it out and gave it a drum machine and a shimmering electronic pulse. Some fans of their punk days accused them of selling out. **Debbie Harry** sang it as though none of this was any of her concern. It sold more than a **million** copies in Britain **alone**.",
+      "wiki": "Heart of Glass (song)",
+      "youtube": "Blondie Heart of Glass 1979 video",
+      "source": "https://en.wikipedia.org/wiki/Heart_of_Glass_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British music",
+        "Blondie (band)"
+      ]
+    },
+    {
+      "id": "1979-02-09-the-first-million-pound-footballer",
+      "date": "1979-02-09",
+      "topic": "sport",
+      "text": "9 February saw **Trevor Francis** move from Birmingham City to **Nottingham Forest** and become Britain's first **million-pound** footballer. The previous record was less than half of that. Forest manager **Brian Clough** turned up to the press conference in a red tracksuit, carrying a racquet and in a hurry to play squash. He later said that he had fixed the fee at £999,999, so that the figure of a million would not go to the player's head. VAT and other charges took it well over the line in any case. Francis had to wait until May for the match that justified the **price**.",
+      "wiki": "Trevor Francis",
+      "youtube": "Trevor Francis million pound transfer Brian Clough 1979",
+      "source": "https://en.wikipedia.org/wiki/Trevor_Francis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-02-16-halloween",
+      "date": "1979-02-16",
+      "topic": "film",
+      "text": "16 February saw ***Halloween*** at the top of the British box office, three and a half months after the date in question. A boy murders his sister, and 15 years later he escapes and comes home to find babysitter **Jamie Lee Curtis**. His blank white face is a shop-bought **Captain Kirk** mask with the eyes widened and the whole thing sprayed white. **John Carpenter** directed it on a tiny budget, and he also wrote and played the nagging piano theme himself. It became one of the most profitable independent films ever made, and it started a long queue of masked **imitators**.",
+      "wiki": "Halloween (1978 film)",
+      "youtube": "Halloween 1978 trailer John Carpenter",
+      "source": "https://en.wikipedia.org/wiki/Halloween_(1978_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1979-02-18-antiques-roadshow",
+      "date": "1979-02-18",
+      "topic": "film",
+      "text": "18 February saw the first series of ***Antiques Roadshow*** begin on BBC1. The idea had been tried out at an event in **Hereford** in 1977. Members of the public bring in something from the loft, an expert turns it upside down and says what it is, and then comes the valuation. The owner's face does the rest. The presenters included **Arthur Negus**, already well known from *Going for a Song*. More than forty years later the programme is still on, still on a Sunday, and people are still promising that they would never dream of **selling**.",
+      "wiki": "Antiques Roadshow",
+      "youtube": "Antiques Roadshow 1979 first series Arthur Negus",
+      "source": "https://en.wikipedia.org/wiki/Antiques_Roadshow",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-02-25-worzel-gummidge",
+      "date": "1979-02-25",
+      "topic": "film",
+      "text": "25 February saw ITV begin ***Worzel Gummidge***, with **Jon Pertwee**, not long out of *Doctor Who*, as a scarecrow who comes to life. He has a set of interchangeable **turnip heads** for different occasions, and swapping them was more alarming for small viewers than anything Pertwee had met as the Doctor. Two children befriend him and usually get the blame. He is devoted to **Aunt Sally**, a fairground doll played by **Una Stubbs**, who treats him dreadfully and is mainly interested in cake. It was written by **Keith Waterhouse** and **Willis Hall** from the books by Barbara Euphan **Todd**.",
+      "wiki": "Worzel Gummidge (TV series)",
+      "youtube": "Worzel Gummidge 1979 Jon Pertwee Una Stubbs",
+      "source": "https://en.wikipedia.org/wiki/Worzel_Gummidge_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Worzel Gummidge",
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-02-26-the-last-muggletonian",
+      "date": "1979-02-26",
+      "topic": "deaths",
+      "text": "26 February saw the death of **Philip Noakes**, a Kent farmer who is thought to have been the last of the **Muggletonians**. The sect began in **1651**, when a London tailor said that God had spoken to him, and had named his cousin **Lodowicke Muggleton** as his fellow prophet. Members did not preach or look for converts. They met in pubs, sang songs and occasionally cursed people who mocked them, among them **Sir Walter Scott**. During the Blitz, Noakes had saved the sect's archive from London, taking it home to his farm in his empty fruit **boxes**. It is now in the British **Library**.",
+      "wiki": "Muggletonianism",
+      "youtube": "Muggletonians history last Muggletonian Philip Noakes",
+      "source": "https://en.wikipedia.org/wiki/Muggletonianism",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19790218/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Heart of Glass",
+          "by": "Blondie"
+        },
+        {
+          "pos": 2,
+          "title": "Tragedy",
+          "by": "Bee Gees"
+        },
+        {
+          "pos": 3,
+          "title": "Chiquitita",
+          "by": "Abba"
+        },
+        {
+          "pos": 4,
+          "title": "Woman in Love",
+          "by": "The Three Degrees"
+        },
+        {
+          "pos": 5,
+          "title": "Oliver's Army",
+          "by": "Elvis Costello and the Attractions"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 February 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 February 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19790216&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Halloween",
+          "by": "£170,910, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Damien: Omen II",
+          "by": "£96,962, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Superman",
+          "by": "£20,529, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "Jaws 2",
+          "by": "£15,947, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Watership Down",
+          "by": "£7,101, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Count",
+    "developer": "Scott Adams",
+    "publisher": "Adventure International",
+    "platforms": [
+      "TRS-80"
+    ],
+    "genre": "Text adventure",
+    "headline": "Three days in a castle",
+    "gameplay": "You wake up in **Dracula's** castle, sent there by the local villagers to get rid of him, and you have three **days** to do it. As in all of Adams's adventures, everything is done by typing one or two words at a time. The difference here is the **clock**. After dark there is not much to be done except be bitten, so the daylight has to be spent collecting useful objects and planning a safe night's **sleep**. Mistakes made on the first evening may not show up until the next morning.",
+    "reception": "It was the fifth game in the series, and the first in which events happened to a fixed **timetable**, which made it feel more like a story than a treasure hunt.",
+    "impact": "**Scott Adams** was the first person to sell adventure games for home computers. He tested them by watching over the shoulders of his family and friends.",
+    "wiki": "The Count (video game)",
+    "youtube": "Scott Adams The Count adventure 1979",
+    "source": "https://en.wikipedia.org/wiki/The_Count_(video_game)",
+    "also": [
+      "Adventureland (video game)",
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-03'] = {
+  "month": "1979-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-03-01-devolution",
+      "date": "1979-03-01",
+      "topic": "politics",
+      "text": "1 March saw **Scotland** vote on whether to have its own assembly. The yes side won by 51.6 per cent to 48.4, and lost anyway. An amendment by the Labour MP **George Cunningham** had required the support of 40 per cent of everyone on the electoral register, whether they voted or not, and the yes vote amounted to only **32.9**. **Wales** voted on the same day and turned down its own assembly by about four to one. The furious Scottish National Party then helped to bring down the government, which gave them 18 years of the **Conservatives** **instead**.",
+      "wiki": "1979 Scottish devolution referendum",
+      "youtube": "1979 Scottish devolution referendum news",
+      "source": "https://en.wikipedia.org/wiki/1979_Scottish_devolution_referendum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-03-05-voyager-at-jupiter",
+      "date": "1979-03-05",
+      "topic": "science",
+      "text": "5 March saw the American spacecraft **Voyager 1** make its closest approach to **Jupiter**, 18 months after launch. It sent back detailed pictures of the clouds and storms, including the Great Red Spot. The biggest surprise came from the moon **Io**, which turned out to be covered in active **volcanoes**, the first ever seen anywhere but on Earth. Scientists had expected something cold and cratered, and got something that looked more like a pizza. Voyager used Jupiter's gravity to swing on towards **Saturn**, which it reached in 1980, and it is still going **now**.",
+      "wiki": "Voyager 1",
+      "youtube": "Voyager 1 Jupiter encounter 1979 Io volcano",
+      "source": "https://en.wikipedia.org/wiki/Voyager_1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Io (moon)"
+      ]
+    },
+    {
+      "id": "1979-03-06-valiant-brothers",
+      "date": "1979-03-06",
+      "topic": "wrestling",
+      "text": "6 March saw **Johnny** and **Jerry Valiant** beat **Tony Garea** and **Larry Zbyszko** to become tag team champions. The Valiants were not brothers. Johnny had won the same belts in 1974 with **Jimmy**, and when a new partner was needed for this second reign, he was found and named Jerry. In the same month their employer, the World Wide Wrestling Federation, dropped a word and became the **World Wrestling Federation**. It kept those initials until 2002, when a charity with a **panda** took them **back**.",
+      "wiki": "The Valiant Brothers",
+      "youtube": "Valiant Brothers Jerry Johnny 1979 WWF tag team",
+      "source": "https://en.wikipedia.org/wiki/The_Valiant_Brothers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Johnny Valiant",
+        "1979 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1979-03-16-every-which-way-but-loose",
+      "date": "1979-03-16",
+      "topic": "film",
+      "text": "16 March saw ***Every Which Way but Loose*** at the top of the British box office for a third week. **Clint Eastwood** plays a lorry driver who fights bare-knuckle for money and shares his life with an orang-utan called **Clyde**. His advisers had told him not to make it, the critics hated it, and it became one of the biggest hits of his career. That weekend it took twice as much as ***The Deer Hunter***, a three-hour drama about Vietnam. A few weeks later *The Deer Hunter* won five Oscars, including **Best Picture**. Clyde was not **nominated**.",
+      "wiki": "Every Which Way but Loose",
+      "youtube": "Every Which Way But Loose 1978 trailer Clyde orangutan",
+      "source": "https://en.wikipedia.org/wiki/Every_Which_Way_but_Loose",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "The Deer Hunter"
+      ]
+    },
+    {
+      "id": "1979-03-17-i-will-survive",
+      "date": "1979-03-17",
+      "topic": "music",
+      "text": "17 March saw **Gloria Gaynor** begin four weeks at number one with ***I Will Survive***. It had been put out as a **B-side**. Songwriter **Dino Fekaris** traced it back to being sacked by Motown, and finding that he could get by. Gaynor had troubles of her own, and recorded it in a **back brace** after surgery on her spine, having fallen on stage. When disc jockeys turned the record over, the B-side took off. It has been bringing entire hen parties to their feet ever **since**.",
+      "wiki": "I Will Survive",
+      "youtube": "Gloria Gaynor I Will Survive 1979 video",
+      "source": "https://en.wikipedia.org/wiki/I_Will_Survive",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-03-19-richard-beckinsale",
+      "date": "1979-03-19",
+      "topic": "deaths",
+      "text": "19 March saw the death of **Richard Beckinsale**, at the age of 31. He was one of the best-loved comic actors on television, as the young prisoner Godber alongside **Ronnie Barker** in ***Porridge*** and as Alan, the long-haired student, in ***Rising Damp***. He had been working on a new BBC sitcom, *Bloomers*, and had told friends that he felt tired. He died in his sleep of a heart attack, caused by a condition that had never been spotted. The film of *Porridge*, which he had just finished, came out in the summer. His daughters **Samantha** and **Kate** both became **actors**.",
+      "wiki": "Richard Beckinsale",
+      "youtube": "Richard Beckinsale Porridge Rising Damp",
+      "source": "https://en.wikipedia.org/wiki/Richard_Beckinsale",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-03-24-jack-cohen",
+      "date": "1979-03-24",
+      "topic": "deaths",
+      "text": "24 March saw the death of **Sir Jack Cohen**, the founder of **Tesco**, at the age of 80. The son of a Jewish tailor in the East End, he left the forces after the First World War with £30, spent it on surplus army food and sold that from a stall in **Hackney**. The name came from a batch of tea: he took the initials of the supplier, **T. E. Stockwell**, and added the first two letters of his own surname. He had more than a **hundred** shops by 1939. The later ones had no doors, so that they looked and sounded as much like a market as **possible**.",
+      "wiki": "Jack Cohen (businessman)",
+      "youtube": "Jack Cohen Tesco founder history",
+      "source": "https://en.wikipedia.org/wiki/Jack_Cohen_(businessman)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-03-24-tales-of-the-unexpected",
+      "date": "1979-03-24",
+      "topic": "film",
+      "text": "24 March saw ITV begin ***Tales of the Unexpected***, a series of short plays with a twist at the end, all taken at first from stories by **Roald Dahl**. He introduced most of his own himself, explaining how he had come to think of them. The guest stars included **Joan Collins** and **Sir John Gielgud**. It was made in **Norwich** by Anglia Television, and it is remembered above all for its titles, in which a woman dances to a tune by **Ron Grainer**, who also wrote the one for *Doctor Who*. After a few weeks the viewers naturally began to expect **it**.",
+      "wiki": "Tales of the Unexpected (TV series)",
+      "youtube": "Tales of the Unexpected 1979 opening titles Roald Dahl",
+      "source": "https://en.wikipedia.org/wiki/Tales_of_the_Unexpected_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-03-26-egypt-and-israel",
+      "date": "1979-03-26",
+      "topic": "politics",
+      "text": "26 March saw **Anwar Sadat** of Egypt and **Menachem Begin** of Israel sign a peace treaty in **Washington**, with President **Jimmy Carter** as witness. Their countries had been at war on and off since 1948. Under the deal, first agreed at **Camp David** the previous September, Israel handed back the Sinai desert, and Egypt became the first Arab country to recognise Israel. The rest of the Arab world was outraged, and Egypt was suspended from the **Arab League**. Sadat was assassinated by Egyptian extremists in 1981. The treaty has outlived **him**.",
+      "wiki": "Egypt–Israel peace treaty",
+      "youtube": "Egypt Israel peace treaty 1979 Sadat Begin Carter",
+      "source": "https://en.wikipedia.org/wiki/Egypt–Israel_peace_treaty",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-03-28-one-vote",
+      "date": "1979-03-28",
+      "topic": "politics",
+      "text": "28 March saw the Labour government fall by a single vote. **Margaret Thatcher** had put down a motion of no confidence, and it was carried by **311 to 310**, the first time that a government had been brought down in this way since **1924**. One Labour MP was missing. **Sir Alfred Broughton** was dying, and had offered to be driven to Westminster in an **ambulance**, but **James Callaghan** decided that it was too much to ask. Broughton died five days later. The Prime Minister called an election for 3 May, and told MPs that he would take the case to the **country**.",
+      "wiki": "1979 vote of no confidence in the Callaghan ministry",
+      "youtube": "1979 vote of no confidence Callaghan Thatcher one vote",
+      "source": "https://en.wikipedia.org/wiki/1979_vote_of_no_confidence_in_the_Callaghan_ministry",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-03-28-three-mile-island",
+      "date": "1979-03-28",
+      "topic": "science",
+      "text": "28 March saw a reactor at **Three Mile Island** in Pennsylvania partly **melt down**, in the worst accident in the history of American nuclear power. A valve stuck open at four in the morning and let out the cooling water. The control panel gave no clear sign of it, so the operators did the wrong thing while alarms went off all around them. About 140,000 people left the area. Very little radiation escaped, and nobody was killed. By unhappy timing, ***The China Syndrome***, a thriller about an accident at a nuclear plant, had opened just 12 days **earlier**.",
+      "wiki": "Three Mile Island accident",
+      "youtube": "Three Mile Island accident 1979 news",
+      "source": "https://en.wikipedia.org/wiki/Three_Mile_Island_accident",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-03-30-airey-neave",
+      "date": "1979-03-30",
+      "topic": "politics",
+      "text": "30 March saw the Conservative MP **Airey Neave** killed by a car bomb as he drove out of the car park at the **House of Commons**. He was 63. The Irish National Liberation Army, a republican group which few people had heard of, said that it had planted it. During the war, Neave had been the first British officer to make a successful escape from **Colditz**, walking out in a fake German uniform. He had run **Margaret Thatcher's** campaign for the party leadership, and was expected to become Northern Ireland Secretary if she won the election five weeks **later**.",
+      "wiki": "Airey Neave",
+      "youtube": "Airey Neave 1979 House of Commons car bomb",
+      "source": "https://en.wikipedia.org/wiki/Airey_Neave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19790318/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Will Survive",
+          "by": "Gloria Gaynor"
+        },
+        {
+          "pos": 2,
+          "title": "Oliver's Army",
+          "by": "Elvis Costello and the Attractions"
+        },
+        {
+          "pos": 3,
+          "title": "Lucky Number",
+          "by": "Lene Lovich"
+        },
+        {
+          "pos": 4,
+          "title": "Something Else/Friggin' in the Riggin'",
+          "by": "Sex Pistols"
+        },
+        {
+          "pos": 5,
+          "title": "Can You Feel the Force?",
+          "by": "The Real Thing"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 March 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 March 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19790316&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Every Which Way but Loose",
+          "by": "£502,488, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "The Deer Hunter",
+          "by": "£241,873, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "National Lampoon's Animal House",
+          "by": "£200,915, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Escape to Athena",
+          "by": "£126,131, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Halloween",
+          "by": "£26,079, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Space Invaders Part II",
+    "developer": "Taito",
+    "publisher": "Taito",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "They have learned something",
+    "gameplay": "The basics are unchanged: a gun, four shelters, and rows of aliens that march faster as their numbers fall. This time the **invaders** have been thinking about it. Some of them split into **two** when they are hit. The flying saucer at the top now flashes, and it can only be shot while it is visible. On later screens it drops off **reinforcements**. Finishing a wave brings on a short cartoon in which the last alien limps home with engine trouble, and anyone who beats the high score can enter a **name**.",
+    "reception": "Taito made it partly to get more use out of its huge stock of **leftover** Space Invaders machines.",
+    "impact": "It was again designed by **Tomohiro Nishikado**, who was given two months to do it. In America it was released as ***Space Invaders Deluxe***.",
+    "wiki": "Space Invaders Part II",
+    "youtube": "Space Invaders Part II arcade 1979 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Space_Invaders_Part_II",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-04'] = {
+  "month": "1979-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-04-07-the-last-rt",
+      "date": "1979-04-07",
+      "topic": "business",
+      "text": "7 April saw London say goodbye to the **RT** bus, which ran in service for the last time on route **62** from Barking. The first had appeared in **1939**, and it was the capital's standard double-decker long before the **Routemaster** arrived to take all the credit. Even in the 1960s there were more RTs than Routemasters on the streets. Its film career included ***Summer Holiday***, in which Cliff Richard drives one across Europe to Athens. Crowds of enthusiasts turned out for the final day, and it is safe to assume that notebooks were **carried**.",
+      "wiki": "AEC Regent III RT",
+      "youtube": "Last RT bus London 7 April 1979 Barking route 62",
+      "source": "https://en.wikipedia.org/wiki/AEC_Regent_III_RT",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-04-11-idi-amin-goes",
+      "date": "1979-04-11",
+      "topic": "politics",
+      "text": "11 April saw the Ugandan capital **Kampala** fall to Tanzanian troops and Ugandan exiles, which ended the eight-year dictatorship of **Idi Amin**. He had expelled the country's Asian population in 1972, many of whom settled in Britain, and estimates of the number killed under his rule run into the **hundreds of thousands**. Among the titles he awarded himself was **Conqueror of the British Empire**. He brought about his own fall by sending his army into Tanzania the previous October. He escaped, first to Libya and later to **Saudi Arabia**, where he lived until 2003 without ever facing **trial**.",
+      "wiki": "Idi Amin",
+      "youtube": "Idi Amin Uganda overthrown April 1979 Kampala",
+      "source": "https://en.wikipedia.org/wiki/Idi_Amin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Uganda–Tanzania War"
+      ]
+    },
+    {
+      "id": "1979-04-14-bright-eyes",
+      "date": "1979-04-14",
+      "topic": "music",
+      "text": "14 April saw **Art Garfunkel** begin six weeks at number one with ***Bright Eyes***, which became Britain's best-selling single of the year. It came from ***Watership Down***, the animated film about rabbits that many parents took to be suitable for small children. The song was written by **Mike Batt**, the man behind the Wombles' hits. He had been asked for something about death, and wrote it at home in Surbiton. **Richard Adams**, who wrote the original book, could not stand it. More than a **million** people disagreed with him and bought a **copy**.",
+      "wiki": "Bright Eyes (Art Garfunkel song)",
+      "youtube": "Art Garfunkel Bright Eyes Watership Down 1979",
+      "source": "https://en.wikipedia.org/wiki/Bright_Eyes_(Art_Garfunkel_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Watership Down (film)",
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-04-20-battlestar-galactica",
+      "date": "1979-04-20",
+      "topic": "film",
+      "text": "20 April saw ***Battlestar Galactica*** at the top of the British box office. In America it was a television series, but here the opening episode was cut down and sold as a cinema film. **Lorne Greene** leads a fleet of survivors across space in search of a new home called Earth, with the robotic **Cylons** in pursuit. The makers of ***Star Wars*** thought that it all looked rather familiar, and went to court about it. It was shown in **Sensurround**, which used very low notes to make the seats **shake**.",
+      "wiki": "Battlestar Galactica (1978 TV series)",
+      "youtube": "Battlestar Galactica 1978 trailer Cylons",
+      "source": "https://en.wikipedia.org/wiki/Battlestar_Galactica_(1978_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1979-04-23-blair-peach",
+      "date": "1979-04-23",
+      "topic": "politics",
+      "text": "23 April saw **Blair Peach**, a 33-year-old teacher from **New Zealand**, fatally injured during a protest in **Southall**, west London. The **National Front** was holding an election meeting at the town hall, in the middle of an area with a large Asian population, and thousands of people had come out to object. Witnesses said that Peach was hit on the head by a police officer. No one was ever charged. The Metropolitan Police did not publish its own report until **2010**. It had concluded that he was killed by one of six members of its Special Patrol **Group**.",
+      "wiki": "Blair Peach",
+      "youtube": "Blair Peach Southall 1979",
+      "source": "https://en.wikipedia.org/wiki/Blair_Peach",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-04-28-terry-griffiths",
+      "date": "1979-04-28",
+      "topic": "sport",
+      "text": "28 April saw **Terry Griffiths** win the World Snooker Championship at the Crucible in **Sheffield**, less than a year after turning professional. The Welshman from **Llanelli** had previously worked as a miner, a bus conductor, a postman and an insurance salesman. He came through qualifying, beat **Alex Higgins** in the quarter-finals, and finished off Eddie Charlton in the semi-final at 1.40 in the morning, after which he told the cameras that he was in the final now, you know. There he beat **Dennis Taylor** 24–16. The prize was **£10,000**, which was more than the buses **paid**.",
+      "wiki": "1979 World Snooker Championship",
+      "youtube": "Terry Griffiths 1979 World Snooker Championship final",
+      "source": "https://en.wikipedia.org/wiki/1979_World_Snooker_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Terry Griffiths"
+      ]
+    },
+    {
+      "id": "1979-04-30-the-jubilee-line",
+      "date": "1979-04-30",
+      "topic": "business",
+      "text": "30 April saw **Prince Charles** open London's **Jubilee line**, two years after the Silver Jubilee it was named after. It had been planned as the Fleet line. Much of it was not new at all: the Stanmore branch was simply taken over from the Bakerloo, and only the stretch from Baker Street to **Charing Cross** had to be dug. It was meant to carry on east under the City and the river, but there was no money for it. The line did reach east London in **1999**, by a different route, and its trains stopped calling at Charing **Cross**.",
+      "wiki": "Jubilee line",
+      "youtube": "Jubilee line opening 1979 Prince Charles",
+      "source": "https://en.wikipedia.org/wiki/Jubilee_line",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19790415/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Bright Eyes",
+          "by": "Art Garfunkel"
+        },
+        {
+          "pos": 2,
+          "title": "Some Girls",
+          "by": "Racey"
+        },
+        {
+          "pos": 3,
+          "title": "Cool for Cats",
+          "by": "Squeeze"
+        },
+        {
+          "pos": 4,
+          "title": "Shake Your Body (Down to the Ground)",
+          "by": "The Jacksons"
+        },
+        {
+          "pos": 5,
+          "title": "Hallelujah",
+          "by": "Milk and Honey"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (20–22 April 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 20–22 April 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19790420&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Battlestar Galactica",
+          "by": "£275,030, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Wiz",
+          "by": "£126,075, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Every Which Way but Loose",
+          "by": "£15,703, week 8"
+        },
+        {
+          "pos": 4,
+          "title": "National Lampoon's Animal House",
+          "by": "£4,920, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Escape to Athena",
+          "by": "£3,942, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Head On",
+    "developer": "Lane Hauck",
+    "publisher": "Sega/Gremlin",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Maze",
+    "headline": "Two cars and a lot of dots",
+    "gameplay": "A **car** runs round a set of square tracks, one inside the other, and it never stops. Every lane is lined with **dots**, and the aim is to drive over all of them. Gaps on each of the four sides let you change lanes. The trouble is that a second car is driving the other **way**, and it is not trying to avoid you. Pressing the button makes you go faster, which clears the dots sooner and also brings the crash forward. Clear the screen and it fills up again.",
+    "reception": "It was among the highest-earning arcade games of the year in both **Japan** and the United States.",
+    "impact": "It was the first maze game in which the player picked up dots. The idea went a great deal further a year later, when **Namco** replaced the car with a **mouth**.",
+    "wiki": "Head On (video game)",
+    "youtube": "Head On arcade 1979 Sega Gremlin gameplay",
+    "source": "https://en.wikipedia.org/wiki/Head_On_(video_game)",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-05'] = {
+  "month": "1979-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-05-04-mrs-thatcher-wins",
+      "date": "1979-05-04",
+      "topic": "politics",
+      "text": "4 May saw **Margaret Thatcher** become Britain's first woman Prime Minister. The previous day's general election had given the Conservatives a majority of **43**, on the biggest swing since 1945. They had campaigned with a poster of a long dole queue and the words **Labour Isn't Working**. On the steps of Downing Street she quoted a prayer usually credited to **St Francis of Assisi**, which has been read back to her a good many times since. One of the new Conservative MPs, for Huntingdonshire, was a **Mr John Major**.",
+      "wiki": "1979 United Kingdom general election",
+      "youtube": "Margaret Thatcher 1979 election Downing Street St Francis",
+      "source": "https://en.wikipedia.org/wiki/1979_United_Kingdom_general_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Margaret Thatcher",
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-05-12-the-five-minute-final",
+      "date": "1979-05-12",
+      "topic": "sport",
+      "text": "12 May saw **Arsenal** beat **Manchester United** 3–2 in an FA Cup final that was only exciting for its last five minutes, and then almost unbearably so. Goals from Brian Talbot and Frank Stapleton had put Arsenal 2–0 up by half-time, and they still led by two with four minutes left. **Gordon McQueen** pulled one back, and two minutes later **Sammy McIlroy** wriggled through to equalise. United were still celebrating when **Liam Brady** carried the ball upfield, Graham Rix crossed, and **Alan Sunderland** slid in at the far post to win **it**.",
+      "wiki": "1979 FA Cup final",
+      "youtube": "1979 FA Cup final Arsenal Manchester United Sunderland goal",
+      "source": "https://en.wikipedia.org/wiki/1979_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-05-18-the-warriors",
+      "date": "1979-05-18",
+      "topic": "film",
+      "text": "18 May saw ***The Warriors*** at the top of the British box office. A New York street gang is wrongly blamed for the murder of a rival leader, and has to get home to **Coney Island** through one night, a great many stations and every other gang in the city. The gangs all have their own costumes, including one in baseball kit and face paint. The story goes back to the ancient Greek writer **Xenophon**. The villain's taunt, chanted while clinking three **bottles** together, was made up by the actor **David Patrick Kelly** on the **set**.",
+      "wiki": "The Warriors (film)",
+      "youtube": "The Warriors 1979 trailer come out to play",
+      "source": "https://en.wikipedia.org/wiki/The_Warriors_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1979-05-21-elton-in-russia",
+      "date": "1979-05-21",
+      "topic": "music",
+      "text": "21 May saw **Elton John** play the first of eight concerts in the Soviet Union, in **Leningrad**. He was one of the first Western pop stars to be allowed in to tour, with four nights there and four in **Moscow**. There was no band. He was accompanied only by the percussionist **Ray Cooper**. Four years earlier he had filled Dodger Stadium in Los Angeles for two nights, wearing a sequinned baseball uniform. Later in 1979 he played in Israel as **well**.",
+      "wiki": "Elton John",
+      "youtube": "Elton John Russia 1979 Leningrad Moscow concert",
+      "source": "https://en.wikipedia.org/wiki/Elton_John",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-05-24-thorpe-park",
+      "date": "1979-05-24",
+      "topic": "business",
+      "text": "24 May saw **Thorpe Park** open at **Chertsey** in Surrey, on a set of flooded **gravel pits**. It was not meant for thrills. The first visitors found a kind of outdoor museum about Britain's past, with a Viking camp, a Norman castle, a caveman's cave and some First World War aeroplanes. It was opened by **Lord Mountbatten**. Rides crept in during the 1980s, and it grew into one of the most popular theme parks in the country. Its fastest roller coaster now reaches **80 miles an hour**, and very little is said about the **Normans**.",
+      "wiki": "Thorpe Park",
+      "youtube": "Thorpe Park 1979 opening history",
+      "source": "https://en.wikipedia.org/wiki/Thorpe_Park",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-05-25-flight-191",
+      "date": "1979-05-25",
+      "topic": "politics",
+      "text": "25 May saw an American Airlines **DC-10** crash just after taking off from **Chicago**, killing all 271 people on board and two on the ground. It remains the deadliest aviation accident in the United States. The left engine had torn itself off the wing on the runway. Investigators traced the cause to maintenance work eight weeks before, when the engine and its mounting had been removed in one piece with a **forklift truck** to save time, and cracked. Two weeks after the crash the American authorities **grounded** all of the country's DC-10s. The aircraft itself was later cleared, but its reputation never **recovered**.",
+      "wiki": "American Airlines Flight 191",
+      "youtube": "American Airlines Flight 191 Chicago 1979 news",
+      "source": "https://en.wikipedia.org/wiki/American_Airlines_Flight_191",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-05-26-sunday-girl",
+      "date": "1979-05-26",
+      "topic": "music",
+      "text": "26 May saw **Blondie** at number one for the second time in four months, with ***Sunday Girl***, which stayed for three weeks. Guitarist **Chris Stein** wrote it to cheer up his girlfriend, **Debbie Harry**, whose cat had run away. The cat was called Sunday Man. Nothing in the words gives this away, and most listeners have taken it for a song about a girl who is as cold as ice cream. Harry also recorded a version in **French**. In the United States it was not even released as a **single**.",
+      "wiki": "Sunday Girl",
+      "youtube": "Blondie Sunday Girl 1979",
+      "source": "https://en.wikipedia.org/wiki/Sunday_Girl",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in British music",
+        "Blondie (band)"
+      ]
+    },
+    {
+      "id": "1979-05-30-forest-win-in-munich",
+      "date": "1979-05-30",
+      "topic": "sport",
+      "text": "30 May saw **Nottingham Forest** become champions of Europe, two years after they had been in the Second Division. In the final in **Munich** they beat the Swedish side **Malmö** 1–0, in a match that was easier to admire than to enjoy. The goal came just before half-time, when **John Robertson** beat two men on the left and crossed to the far post for **Trevor Francis** to head in. It was the million-pound man's first European match for the club, because of the rules on eligibility. **Brian Clough's** team kept the trophy the following **year**.",
+      "wiki": "1979 European Cup final",
+      "youtube": "1979 European Cup final Nottingham Forest Malmo Trevor Francis",
+      "source": "https://en.wikipedia.org/wiki/1979_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Trevor Francis",
+        "1979 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19790520/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sunday Girl",
+          "by": "Blondie"
+        },
+        {
+          "pos": 2,
+          "title": "Dance Away",
+          "by": "Roxy Music"
+        },
+        {
+          "pos": 3,
+          "title": "Pop Muzik",
+          "by": "M"
+        },
+        {
+          "pos": 4,
+          "title": "Does Your Mother Know",
+          "by": "Abba"
+        },
+        {
+          "pos": 5,
+          "title": "Reunited",
+          "by": "Peaches & Herb"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 May 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 May 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19790518&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Warriors",
+          "by": "£157,539, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Kentucky Fried Movie",
+          "by": "£87,269, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Battlestar Galactica",
+          "by": "£17,190, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Microsoft Adventure",
+    "developer": "Gordon Letwin",
+    "publisher": "Microsoft",
+    "platforms": [
+      "TRS-80",
+      "Apple II"
+    ],
+    "genre": "Text adventure",
+    "headline": "A cave with 130 rooms in it",
+    "gameplay": "This is a version of the famous **cave** adventure from the big computers of the 1970s, squeezed on to a home machine. Commands are typed in one or two words. There are 130 rooms to explore, **15** treasures to find, 40 objects to pick up and 12 problems to solve, and a **lamp** is strongly recommended. Points are awarded along the way. The whole cave comes on a floppy **disk**, and progress can be saved there as well, so it is possible to stop for dinner and find everything where you left it.",
+    "reception": "It kept most of the original version, which had been played on large **mainframe** computers, and added a few places of its own.",
+    "impact": "It was one of the first games that **Microsoft** published. In 1981 it was one of the first available for the new **IBM** Personal Computer.",
+    "wiki": "Microsoft Adventure",
+    "youtube": "Microsoft Adventure TRS-80 1979 Colossal Cave",
+    "source": "https://en.wikipedia.org/wiki/Microsoft_Adventure",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-06'] = {
+  "month": "1979-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-06-06-gagne-and-vachon",
+      "date": "1979-06-06",
+      "topic": "wrestling",
+      "text": "6 June saw **Verne Gagne** and **Mad Dog Vachon** win the AWA tag team championship from **Pat Patterson** and **Ray Stevens**. It was an unexpected partnership. The two had been bitter rivals since the 1960s, when Vachon, who was billed as a biter, took the world title from Gagne. Both men had been at the 1948 **Olympic Games** in London, Vachon as a wrestler for Canada and Gagne in the American squad. Gagne also happened to own the company, so he did not have to ask permission. They held the belts for more than a **year**.",
+      "wiki": "Verne Gagne",
+      "youtube": "Verne Gagne Mad Dog Vachon AWA tag team 1979",
+      "source": "https://en.wikipedia.org/wiki/Verne_Gagne",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in professional wrestling",
+        "Mad Dog Vachon"
+      ]
+    },
+    {
+      "id": "1979-06-06-the-200th-derby",
+      "date": "1979-06-06",
+      "topic": "sport",
+      "text": "6 June saw the 200th running of the **Derby** at **Epsom**, and **Troy** won it by seven lengths, the widest margin since **1925**. He came into the straight in only thirteenth place. Then **Willie Carson** moved him to the outside, and he went past the whole field. With **£153,980** for the winner, it was also the richest race ever run in Europe. Troy added the Irish Derby and two more of the summer's great races before being retired to **stud**.",
+      "wiki": "1979 Epsom Derby",
+      "youtube": "Troy 1979 Derby Willie Carson",
+      "source": "https://en.wikipedia.org/wiki/1979_Epsom_Derby",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Troy (horse)"
+      ]
+    },
+    {
+      "id": "1979-06-09-paul-daniels",
+      "date": "1979-06-09",
+      "topic": "film",
+      "text": "9 June saw ***The Paul Daniels Magic Show*** begin on BBC1. The magician from **Middlesbrough** had learned his trade in the clubs, where talking fast was as useful as sleight of hand. His catchphrase, which promised that you'll like this, **not a lot**, but you'll like it, was born in a club in Bradford as an answer to a heckler. The show ran until **1994**. **Debbie McGee** became his assistant, and later his wife. He once said that he had lost his hair by **magic**.",
+      "wiki": "Paul Daniels",
+      "youtube": "Paul Daniels Magic Show 1979 BBC1",
+      "source": "https://en.wikipedia.org/wiki/Paul_Daniels",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-06-11-john-wayne",
+      "date": "1979-06-11",
+      "topic": "deaths",
+      "text": "11 June saw the death of **John Wayne**, from stomach cancer, at the age of 72. Born **Marion Morrison** in Iowa, he was better known as Duke. He appeared in dozens of cheap Westerns before ***Stagecoach*** made him a star in 1939, and he went on to be Hollywood's idea of an American for forty years. ***The Searchers*** is usually called his finest film, though it was the one-eyed marshal in ***True Grit*** that won him his only Oscar. In his last, *The Shootist*, he played an old gunfighter who is dying of the same **disease**.",
+      "wiki": "John Wayne",
+      "youtube": "John Wayne tribute True Grit Stagecoach",
+      "source": "https://en.wikipedia.org/wiki/John_Wayne",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-06-15-the-muppet-movie",
+      "date": "1979-06-15",
+      "topic": "film",
+      "text": "15 June saw ***The Muppet Movie*** at the top of the British box office. **Kermit** leaves his swamp for Hollywood, collects the others on the way and is chased by a man who sells frogs' legs. To film the opening, **Jim Henson** spent hours folded into a small metal tank beneath the water, with one arm sticking up into the frog. The sight of Kermit riding a **bicycle** caused more discussion than most films' endings. It was paid for by **Lord Grade's** British company, and Orson Welles plays a mogul named Lew **Lord**.",
+      "wiki": "The Muppet Movie",
+      "youtube": "The Muppet Movie 1979 trailer Rainbow Connection",
+      "source": "https://en.wikipedia.org/wiki/The_Muppet_Movie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-06-16-ring-my-bell",
+      "date": "1979-06-16",
+      "topic": "music",
+      "text": "16 June saw **Anita Ward** at number one with ***Ring My Bell***, which stayed for two weeks and topped the American chart as well. Ward was a former **schoolteacher** from Memphis. The song had been written for an 11-year-old singer, as an innocent number about children chatting on the telephone, and producer **Frederick Knight** rewrote the words for an adult. Its trademark is the electronic drum that goes *pew* throughout, and which is impossible to ignore once noticed. She never had another hit of any **size**.",
+      "wiki": "Ring My Bell",
+      "youtube": "Anita Ward Ring My Bell 1979",
+      "source": "https://en.wikipedia.org/wiki/Ring_My_Bell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-06-18-salt-ii",
+      "date": "1979-06-18",
+      "topic": "politics",
+      "text": "18 June saw President **Jimmy Carter** and Soviet leader **Leonid Brezhnev** sign the **SALT II** treaty in Vienna, which set limits on the two countries' long-range nuclear missiles and bombers. The talks had been going on for most of the decade, since the first agreement in 1972. The treaty never came into force. Six months later the Soviet Union invaded **Afghanistan**, and Carter asked the Senate to put off its vote. In a rare case of good behaviour, both sides kept to the limits anyway for several **years**.",
+      "wiki": "SALT II",
+      "youtube": "SALT II Carter Brezhnev Vienna 1979",
+      "source": "https://en.wikipedia.org/wiki/SALT_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1979-06-22-jeremy-thorpe",
+      "date": "1979-06-22",
+      "topic": "politics",
+      "text": "22 June saw the former Liberal leader **Jeremy Thorpe** acquitted at the **Old Bailey** of conspiracy to murder. The prosecution had said that he wanted **Norman Scott**, who claimed to have been his lover, silenced for good. In 1975 a gunman had confronted Scott on Exmoor, but shot only his dog, a Great Dane called **Rinka**. Thorpe did not give evidence. The judge's summing-up was so hostile to the prosecution witnesses that **Peter Cook** performed a parody of it on stage within days. Thorpe had already lost his seat, and his career was **over**.",
+      "wiki": "Thorpe affair",
+      "youtube": "Jeremy Thorpe trial 1979 Old Bailey acquitted",
+      "source": "https://en.wikipedia.org/wiki/Thorpe_affair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Jeremy Thorpe",
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-06-30-are-friends-electric",
+      "date": "1979-06-30",
+      "topic": "music",
+      "text": "30 June saw **Tubeway Army** at number one with ***Are 'Friends' Electric?***, which stayed for four weeks. The band was really the work of 21-year-old **Gary Numan**. He had gone into a studio to make a punk record, and came across a **Minimoog** synthesiser there by accident. The single that followed runs for more than five minutes and has no real chorus, and he performed it on television with the blank stare of an android. It helped to open the door for the synthesiser bands of the 1980s. He had dropped the group's name by **September**.",
+      "wiki": "Tubeway Army",
+      "youtube": "Gary Numan Tubeway Army Are Friends Electric Top of the Pops 1979",
+      "source": "https://en.wikipedia.org/wiki/Tubeway_Army",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19790617/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ring My Bell",
+          "by": "Anita Ward"
+        },
+        {
+          "pos": 2,
+          "title": "Are 'Friends' Electric?",
+          "by": "Tubeway Army"
+        },
+        {
+          "pos": 3,
+          "title": "Dance Away",
+          "by": "Roxy Music"
+        },
+        {
+          "pos": 4,
+          "title": "Sunday Girl",
+          "by": "Blondie"
+        },
+        {
+          "pos": 5,
+          "title": "Boogie Wonderland",
+          "by": "Earth, Wind & Fire with The Emotions"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (15–17 June 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 June 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19790615&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Muppet Movie",
+          "by": "£125,602, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "The Kentucky Fried Movie",
+          "by": "£10,000, week 7"
+        },
+        {
+          "pos": 3,
+          "title": "The Warriors",
+          "by": "£5,630, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Superman",
+    "developer": "John Dunn",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Action",
+    "headline": "Somebody has blown up the bridge",
+    "gameplay": "**Clark Kent** is on his way to work when **Lex Luthor** blows up the bridge. Changing into **Superman**, you have to find the three missing pieces, fly them back, put Luthor and his five henchmen in prison, change back into Clark and report to the office. A **helicopter** keeps picking things up and dropping them somewhere else. Pieces of **kryptonite** drift about too, and one touch takes away the power of flight until you find Lois Lane. There is no score. The only thing that matters is how **long** it takes.",
+    "reception": "One reviewer called it the best Atari game that he had seen, with excellent **graphics**, though he thought it dear for a single adventure.",
+    "impact": "It was built from an early version of ***Adventure***. **Warren Robinett** did not want to make a Superman game, so he handed his code to a **colleague**.",
+    "wiki": "Superman (1979 video game)",
+    "youtube": "Superman Atari 2600 1979 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Superman_(1979_video_game)",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-07'] = {
+  "month": "1979-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-07-01-walkman",
+      "date": "1979-07-01",
+      "topic": "tech",
+      "text": "1 July saw **Sony** put the first **Walkman** on sale in Japan. The TPS-L2 was a blue and silver cassette player, small enough to be worn while walking about, and it played through headphones. Sony expected to sell about 5,000 a month, and sold more than **30,000** in the first two. It reached Britain under the name of **Stowaway**, because Sony's overseas offices did not care for the Japanese-English original, but Walkman won in the end. A German-Brazilian inventor, **Andreas Pavel**, had thought of a similar device earlier, and was finally paid by Sony in **2004**.",
+      "wiki": "Walkman",
+      "youtube": "Sony Walkman TPS-L2 1979 advert",
+      "source": "https://en.wikipedia.org/wiki/Walkman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-07-05-tynwald",
+      "date": "1979-07-05",
+      "topic": "politics",
+      "text": "5 July was **Tynwald Day** on the Isle of Man, in the year that the island celebrated a **thousand years** of its parliament. The members meet in the open air on a stepped hill at **St John's**, where new laws are announced. Tradition puts the first gathering in the year 979. There is no evidence that anything of the kind took place then, and the date was picked more or less at random, but nobody let that spoil the party. It is on firmer ground as the oldest parliament in the world to have sat without a **break**.",
+      "wiki": "Tynwald",
+      "youtube": "Tynwald Day Isle of Man St John's ceremony",
+      "source": "https://en.wikipedia.org/wiki/Tynwald",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-07-08-battle-of-the-nature-boys",
+      "date": "1979-07-08",
+      "topic": "wrestling",
+      "text": "8 July saw **Ric Flair** beat **Buddy Rogers** in Greensboro, North Carolina, in a match billed as the **Battle of the Nature Boys**. Rogers had been a world champion in the early 1960s, with bleached hair, a strut and a figure-four leglock. Flair had borrowed the lot, along with the nickname. Having two men called Nature Boy in the same ring could not go on for ever, and the older one stepped aside. Flair kept his United States title and had the name to himself from then **on**.",
+      "wiki": "Ric Flair",
+      "youtube": "Ric Flair Buddy Rogers 1979 Nature Boy Greensboro",
+      "source": "https://en.wikipedia.org/wiki/Ric_Flair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Buddy Rogers (wrestler)",
+        "1979 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1979-07-10-sapphire-and-steel",
+      "date": "1979-07-10",
+      "topic": "film",
+      "text": "10 July saw ITV begin ***Sapphire & Steel***, a science fiction serial that explained as little as possible. **Joanna Lumley** and **David McCallum** play two beings in human form who are sent to deal with breaks in the flow of **time**. Who sends them is never made clear. The opening narration lists their colleagues, among them Gold, Lead, Jet and Diamond, as though reading out a chemistry set. The writer, **P. J. Hammond**, had the idea after a night in a supposedly haunted castle. The strike at ITV interrupted the second story **halfway**.",
+      "wiki": "Sapphire & Steel",
+      "youtube": "Sapphire and Steel 1979 opening titles Lumley McCallum",
+      "source": "https://en.wikipedia.org/wiki/Sapphire_&_Steel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-07-11-skylab-falls",
+      "date": "1979-07-11",
+      "topic": "science",
+      "text": "11 July saw the American space station **Skylab** fall out of the sky. It had been empty since 1974, and extra activity on the **Sun** had thickened the upper atmosphere and dragged it down sooner than NASA had planned. The space shuttle that might have saved it was not ready. Controllers aimed for the ocean and missed by about four per cent, so pieces came down in **Western Australia**, to the east of Perth. The Shire of **Esperance** sent NASA a fine of 400 Australian dollars for dropping **litter**.",
+      "wiki": "Skylab",
+      "youtube": "Skylab falls to Earth July 1979 news Esperance",
+      "source": "https://en.wikipedia.org/wiki/Skylab",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-07-12-disco-demolition-night",
+      "date": "1979-07-12",
+      "topic": "music",
+      "text": "12 July saw a baseball promotion in **Chicago** turn into a riot. The White Sox let people in for **98 cents** if they brought a disco record, and between the two games against Detroit the disc jockey **Steve Dahl** blew the collected records up. The club had hoped for a crowd of 20,000 and got at least **50,000**. Many threw their records like flying discs, and after the explosion thousands ran on to the pitch and wrecked it. Riot police cleared them off. The White Sox had to forfeit the second **game**.",
+      "wiki": "Disco Demolition Night",
+      "youtube": "Disco Demolition Night 1979 Comiskey Park Steve Dahl",
+      "source": "https://en.wikipedia.org/wiki/Disco_Demolition_Night",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-07-16-saddam-hussein",
+      "date": "1979-07-16",
+      "topic": "politics",
+      "text": "16 July saw **Saddam Hussein** become President of **Iraq**, after pushing his ailing predecessor, Ahmed Hassan **al-Bakr**, into retirement. Six days later he called a meeting of the ruling **Ba'ath Party** and had it filmed. A prisoner read out the names of 68 people said to be plotting against him, and each one was led out of the hall. Saddam congratulated those who were still in their seats. Of the 68, 22 were sentenced to death, and senior party members were made to join the **firing squad**.",
+      "wiki": "Saddam Hussein",
+      "youtube": "Saddam Hussein 1979 Baath Party purge president",
+      "source": "https://en.wikipedia.org/wiki/Saddam_Hussein",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-07-17-coe-mile",
+      "date": "1979-07-17",
+      "topic": "sport",
+      "text": "17 July saw **Sebastian Coe** break the world record for the **mile** in Oslo, with a time of 3 minutes 48.95 seconds. He had already set a world record for the **800 metres** in the same city that summer. In August he added the **1500 metres** in Zurich, which made three records in 41 days, and no one had ever held those three at the same time. He was 22. His rivalry with **Steve Ovett** would keep the country arguing well into the **1980s**.",
+      "wiki": "Sebastian Coe",
+      "youtube": "Sebastian Coe mile world record Oslo 1979",
+      "source": "https://en.wikipedia.org/wiki/Sebastian_Coe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-07-20-lord-of-the-rings",
+      "date": "1979-07-20",
+      "topic": "film",
+      "text": "20 July saw ***The Lord of the Rings*** at the top of the British box office for a third week. **Ralph Bakshi's** animated film had actors perform the scenes first, and then drew over the footage. **John Hurt** is the voice of Aragorn, and **Anthony Daniels**, better known as C-3PO, is Legolas. It covers only about half of Tolkien's story, and simply stops after the battle of Helm's Deep. The second part was never made. Audiences who wanted to know what happened next had to buy the **book**.",
+      "wiki": "The Lord of the Rings (1978 film)",
+      "youtube": "Lord of the Rings 1978 Ralph Bakshi trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(1978_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1979-07-21-seve",
+      "date": "1979-07-21",
+      "topic": "sport",
+      "text": "21 July saw 22-year-old **Seve Ballesteros** win the Open Championship at **Royal Lytham & St Annes**, three strokes ahead of Jack Nicklaus and Ben Crenshaw. The Spaniard was the first winner from continental Europe since **1907**, and the youngest of the century. He did not always take the recommended route. At the 16th hole in the final round he drove into a **car park**, and still made a birdie. It was the first of his five major titles, and the start of a long love affair with British **crowds**.",
+      "wiki": "1979 Open Championship",
+      "youtube": "Seve Ballesteros 1979 Open Royal Lytham car park shot",
+      "source": "https://en.wikipedia.org/wiki/1979_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Seve Ballesteros"
+      ]
+    },
+    {
+      "id": "1979-07-28-i-dont-like-mondays",
+      "date": "1979-07-28",
+      "topic": "music",
+      "text": "28 July saw the **Boomtown Rats** begin four weeks at number one with ***I Don't Like Mondays***. **Bob Geldof** was giving an interview at a radio station in Atlanta when a report came through on the **telex** about a shooting at a school in San Diego. A 16-year-old girl had fired from her bedroom window, killing two adults and wounding eight children and a police officer. Asked why, she had said that she did not like Mondays. Geldof wrote the song around that answer, and planned at first to use it as a **B-side**.",
+      "wiki": "I Don't Like Mondays",
+      "youtube": "Boomtown Rats I Don't Like Mondays 1979 video",
+      "source": "https://en.wikipedia.org/wiki/I_Don't_Like_Mondays",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Cleveland Elementary School shooting (San Diego)",
+        "1979 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19790715/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Are 'Friends' Electric?",
+          "by": "Tubeway Army"
+        },
+        {
+          "pos": 2,
+          "title": "Silly Games",
+          "by": "Janet Kay"
+        },
+        {
+          "pos": 3,
+          "title": "C'mon Everybody",
+          "by": "Sex Pistols"
+        },
+        {
+          "pos": 4,
+          "title": "Girls Talk",
+          "by": "Dave Edmunds"
+        },
+        {
+          "pos": 5,
+          "title": "Good Times",
+          "by": "Chic"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (20–22 July 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 20–22 July 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19790720&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Lord of the Rings",
+          "by": "£115,906, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "The Muppet Movie",
+          "by": "£3,075, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Lunar Lander",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Simulation",
+    "headline": "One small step, if the fuel lasts",
+    "gameplay": "The screen shows a jagged line of mountains and a small landing craft falling slowly towards them. You can **rotate** the craft and fire its engine, and that is all. The aim is to touch down gently on one of the few flat places. As the ground gets close, the view zooms in. Speed, height and **fuel** are shown at the top, and the fuel only ever goes one way. There is no time limit. When the tank runs low, another coin buys more **fuel**.",
+    "reception": "It is drawn in bright, sharp **vector** lines, the first time that Atari had used them in an arcade game.",
+    "impact": "Games about landing on the Moon had been typed into computers since **1969**. This became the best known of them all.",
+    "wiki": "Lunar Lander (1979 video game)",
+    "youtube": "Lunar Lander arcade 1979 Atari gameplay",
+    "source": "https://en.wikipedia.org/wiki/Lunar_Lander_(1979_video_game)",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-08'] = {
+  "month": "1979-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-08-06-kick-start",
+      "date": "1979-08-06",
+      "topic": "film",
+      "text": "6 August saw ***Kick Start*** begin on BBC1, with **Dave Lee Travis** as presenter. Riders on trials motorcycles have to get round a course of logs, oil drums, water troughs, walls and steep banks against the clock. There is usually a **Volkswagen Beetle** in the way as well, and they ride over it. Putting a foot down costs time, and so does knocking bits off the obstacles. **Peter Purves** of *Blue Peter* took over in 1981, and it ran until 1992. Children all over the country tried it at home with bicycles and somebody's garden **wall**.",
+      "wiki": "Kick Start (TV series)",
+      "youtube": "Kick Start BBC1 motorcycle trials 1979",
+      "source": "https://en.wikipedia.org/wiki/Kick_Start_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-08-10-itv-strike",
+      "date": "1979-08-10",
+      "topic": "film",
+      "text": "10 August saw almost the whole of **ITV** go off the air. A pay dispute with the technicians had closed the network, and it stayed closed for more than **ten weeks**. Viewers got a caption, which apologised that programmes had been interrupted by an industrial dispute. About a **million** people had it on at any one time, in case something happened. Only little **Channel Television** carried on, with local programmes and old films. The BBC had the rest of the country to **itself**.",
+      "wiki": "1979 ITV strike",
+      "youtube": "ITV strike 1979 apology caption We are sorry",
+      "source": "https://en.wikipedia.org/wiki/1979_ITV_strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-08-14-fastnet",
+      "date": "1979-08-14",
+      "topic": "sport",
+      "text": "14 August saw a violent storm hit the yachts taking part in the **Fastnet Race**, between Land's End and the south of Ireland. Of the 303 boats that had set out from Cowes, 24 were **abandoned**, and 15 sailors died. Six people who were following the race also lost their lives. The Royal Navy, RAF aircraft, lifeboats, trawlers and a Dutch warship picked up **125** people from the sea. The winner on handicap was the American **Ted Turner**, in *Tenacious*. The disaster led to a major rethink of safety in ocean **racing**.",
+      "wiki": "1979 Fastnet Race",
+      "youtube": "1979 Fastnet Race storm rescue news",
+      "source": "https://en.wikipedia.org/wiki/1979_Fastnet_Race",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-08-14-john-stonehouse",
+      "date": "1979-08-14",
+      "topic": "politics",
+      "text": "14 August saw the former Labour minister **John Stonehouse** let out of prison, three years into a seven-year sentence for fraud. He had suffered three heart attacks. In 1974, with his companies in trouble, he had left a pile of clothes on a beach in **Miami** and let the world think that he had drowned. The newspapers printed his obituary. He had in fact gone to **Australia** to start a new life with his secretary, using a false name. Police there spotted him, and wondered for a while whether they had found **Lord Lucan** **instead**.",
+      "wiki": "John Stonehouse",
+      "youtube": "John Stonehouse MP faked death documentary",
+      "source": "https://en.wikipedia.org/wiki/John_Stonehouse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-08-17-moonraker",
+      "date": "1979-08-17",
+      "topic": "film",
+      "text": "17 August saw ***Moonraker*** at the top of the British box office, with takings of £776,016 for the weekend. The producers had meant to make *For Your Eyes Only* next, but the success of ***Star Wars*** changed their minds, and they decided that 007 had better go into space. **Roger Moore** hunts for a stolen shuttle and ends up in a laser battle in orbit. **Jaws**, the giant with the steel teeth, comes back and falls in love. It was the highest-grossing Bond film until ***GoldenEye*** in **1995**.",
+      "wiki": "Moonraker (film)",
+      "youtube": "Moonraker 1979 trailer Roger Moore",
+      "source": "https://en.wikipedia.org/wiki/Moonraker_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-08-17-porridge-film",
+      "date": "1979-08-17",
+      "topic": "film",
+      "text": "17 August saw the film of ***Porridge*** at number two in the British box office, with only James Bond ahead of it. **Ronnie Barker** plays old lag Norman Fletcher once more, and finds himself escaping by mistake during a football match against a team of **celebrities**. He then has to break back in before **Mr Mackay** notices. It was shot at **Chelmsford** Prison, which was empty for repairs after a fire. For many people it was a sad film too, as **Richard Beckinsale** had died a few weeks after it was **finished**.",
+      "wiki": "Porridge (film)",
+      "youtube": "Porridge 1979 film trailer Ronnie Barker",
+      "source": "https://en.wikipedia.org/wiki/Porridge_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Richard Beckinsale"
+      ]
+    },
+    {
+      "id": "1979-08-21-dusty-rhodes",
+      "date": "1979-08-21",
+      "topic": "wrestling",
+      "text": "21 August saw **Dusty Rhodes** beat **Harley Race** to become NWA world champion for the first time. Rhodes called himself the American Dream and was billed as the son of a **plumber**. He did not look much like an athlete, and that was the point of him: he spoke for the common man, and nobody in wrestling was better with a microphone. The reign lasted five days. Race won the title back on 26 August, and Rhodes had to wait until **1981** for another **turn**.",
+      "wiki": "Dusty Rhodes (wrestler)",
+      "youtube": "Dusty Rhodes Harley Race 1979 NWA title Tampa",
+      "source": "https://en.wikipedia.org/wiki/Dusty_Rhodes_(wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Harley Race",
+        "1979 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1979-08-24-cortina",
+      "date": "1979-08-24",
+      "topic": "business",
+      "text": "24 August saw Ford bring out the fifth version of the **Cortina**, Britain's best-selling car. Buyers had to look closely to spot the difference, since it was really the fourth version with a tidier face, and Ford's own name for it was the **Cortina 80**. It did not matter. More than **190,000** Cortinas were sold in Britain in 1979, out of a record total of 1.7 million new cars. It was the car of the travelling salesman, and the badge on the boot told the office precisely how well he was **doing**.",
+      "wiki": "Ford Cortina",
+      "youtube": "Ford Cortina 1979 advert Cortina 80",
+      "source": "https://en.wikipedia.org/wiki/Ford_Cortina",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-08-25-we-dont-talk-anymore",
+      "date": "1979-08-25",
+      "topic": "music",
+      "text": "25 August saw **Cliff Richard** at number one for the first time in 11 years with ***We Don't Talk Anymore***. His last had been *Congratulations* in **1968**. **Alan Tarney** had written the song for his own band, but he played a demo of it to **Bruce Welch** of the Shadows, who decided that only one man could sing it and telephoned Cliff's manager. It stayed for four weeks. It was his tenth number one, and his only one of the 1970s. Without it he would have had to leave a **decade** **out**.",
+      "wiki": "We Don't Talk Anymore (Cliff Richard song)",
+      "youtube": "Cliff Richard We Don't Talk Anymore 1979",
+      "source": "https://en.wikipedia.org/wiki/We_Don't_Talk_Anymore_(Cliff_Richard_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-08-27-mountbatten",
+      "date": "1979-08-27",
+      "topic": "politics",
+      "text": "27 August saw the IRA murder **Lord Mountbatten**, the Queen's cousin and the last Viceroy of India, while he was on holiday at **Mullaghmore** in County Sligo. A bomb on his fishing boat was set off by radio just after it left harbour. He was 79. His 14-year-old grandson **Nicholas** and a local boy, **Paul Maxwell**, aged 15, were also killed, and the Dowager Lady Brabourne died the next day. On the same afternoon, two bombs at **Warrenpoint** in Northern Ireland killed 18 British soldiers, the Army's heaviest loss in a single attack of the **Troubles**.",
+      "wiki": "Louis Mountbatten, 1st Earl Mountbatten of Burma",
+      "youtube": "Lord Mountbatten killed 1979 news Mullaghmore",
+      "source": "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Warrenpoint ambush",
+        "1979 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19790819/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "We Don't Talk Anymore",
+          "by": "Cliff Richard"
+        },
+        {
+          "pos": 2,
+          "title": "I Don't Like Mondays",
+          "by": "The Boomtown Rats"
+        },
+        {
+          "pos": 3,
+          "title": "Bang Bang",
+          "by": "B.A. Robertson"
+        },
+        {
+          "pos": 4,
+          "title": "Reasons to Be Cheerful, Part 3",
+          "by": "Ian Dury and the Blockheads"
+        },
+        {
+          "pos": 5,
+          "title": "After the Love Has Gone",
+          "by": "Earth, Wind & Fire"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (17–19 August 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 August 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19790817&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Moonraker",
+          "by": "£776,016, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Porridge",
+          "by": "£335,720, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Lord of the Rings",
+          "by": "£4,948, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "The Muppet Movie",
+          "by": "£1,500, week 12"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Temple of Apshai",
+    "developer": "Jon Freeman",
+    "publisher": "Automated Simulations",
+    "platforms": [
+      "TRS-80",
+      "Commodore PET"
+    ],
+    "genre": "Role-playing",
+    "headline": "More than 200 rooms, all of them occupied",
+    "gameplay": "A lone adventurer goes down into the ruins of a **temple** to collect treasure and hit things. First the **Innkeeper** program creates a character, using six ratings borrowed from *Dungeons & Dragons*, and sells you a sword and armour, and you can haggle over the price. Then the **Dunjonmaster** takes over and draws the rooms from above. There are four levels, more than 200 rooms and 30 kinds of **monster**. Early cassette versions could not save, so players had to write their scores down on paper and type them back in.",
+    "reception": "The cassette was sold with a manual in a plastic **bag**, which counted as unusually professional packaging at the time.",
+    "impact": "It had sold **400,000** copies by 1986, and was one of the first role-playing games to reach home computers.",
+    "wiki": "Temple of Apshai",
+    "youtube": "Temple of Apshai TRS-80 1979 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Temple_of_Apshai",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-09'] = {
+  "month": "1979-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-09-01-pioneer-11",
+      "date": "1979-09-01",
+      "topic": "science",
+      "text": "1 September saw the American probe **Pioneer 11** become the first spacecraft to reach **Saturn**. It had been launched in 1973, and had already passed **Jupiter** on the way. It studied the planet, its **rings** and its moons at close range. Part of the job was to act as a guinea pig: it crossed the plane of the rings to find out whether that could be done safely, before the two **Voyager** probes tried it. It survived, and carried on out of the Solar **System**.",
+      "wiki": "Pioneer 11",
+      "youtube": "Pioneer 11 Saturn flyby 1979",
+      "source": "https://en.wikipedia.org/wiki/Pioneer_11",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-09-01-jimmy-snuka",
+      "date": "1979-09-01",
+      "topic": "wrestling",
+      "text": "1 September saw **Jimmy Snuka** win a tournament for the NWA **United States** championship in the Mid-Atlantic area, which covered the Carolinas and Virginia. He beat **Ricky Steamboat** in the final. Snuka was born in **Fiji**, and is credited with bringing a high-flying style of wrestling to American audiences. The title had belonged to **Ric Flair** in the summer, and the two spent the winter arguing about it. Flair took it back the following **April**.",
+      "wiki": "Jimmy Snuka",
+      "youtube": "Jimmy Snuka 1979 Mid-Atlantic United States champion",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Snuka",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Ric Flair",
+        "1979 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1979-09-03-battle-of-the-planets",
+      "date": "1979-09-03",
+      "topic": "film",
+      "text": "3 September saw ***Battle of the Planets*** reach BBC1. The five young heroes of **G-Force** defend the Earth in costumes that make them look like birds. It began as a Japanese cartoon called ***Gatchaman***, and was bought by an American producer who had noticed how well *Star Wars* was doing. He had the violence cut out. That left a good many holes in the story, and they were filled by new scenes with **7-Zark-7**, a talkative robot who watches from a base under the sea and explains what you would have **seen**.",
+      "wiki": "Battle of the Planets",
+      "youtube": "Battle of the Planets opening titles BBC1",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Planets",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-09-08-andy-gray",
+      "date": "1979-09-08",
+      "topic": "sport",
+      "text": "8 September saw **Wolverhampton Wanderers** break the British transfer record by paying nearly **£1.5 million** to Aston Villa for the Scotland striker **Andy Gray**. The previous record had lasted three days. It was set when Manchester City paid £1,450,000 for **Steve Daley**, and the club that sold him was Wolves, so the money had hardly had time to settle in the bank. It was only seven months since Trevor Francis had become the first man to cost a **million**. By now it looked almost like a **bargain**.",
+      "wiki": "1979 in the United Kingdom",
+      "youtube": "Andy Gray Wolves record transfer 1979",
+      "source": "https://en.wikipedia.org/wiki/1979_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1979-09-10-tinker-tailor",
+      "date": "1979-09-10",
+      "topic": "film",
+      "text": "10 September saw BBC2 begin ***Tinker Tailor Soldier Spy***, with **Alec Guinness** as George Smiley. **John le Carré's** retired spy is called back to find out which of the men at the top of the Secret Service is working for the **Russians**. There are seven episodes, with long silences, raincoats and people looking through files, and much of the audience was not sure what was going on. With ITV off the air, there was plenty of time to work it out. Two months later the unmasking of **Anthony Blunt** made it look like a **documentary**.",
+      "wiki": "Tinker Tailor Soldier Spy (TV series)",
+      "youtube": "Tinker Tailor Soldier Spy 1979 Alec Guinness",
+      "source": "https://en.wikipedia.org/wiki/Tinker_Tailor_Soldier_Spy_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-09-10-mg-closure",
+      "date": "1979-09-10",
+      "topic": "business",
+      "text": "10 September saw **British Leyland** announce that it would stop making **MG** sports cars, and close the factory at **Abingdon** in Oxfordshire. MG had been there since 1929. The name came from Morris Garages, the Oxford business where **Cecil Kimber** had started putting sportier bodies on ordinary Morris cars. The MGB had been in production since 1962 with very little money spent on it. The last one was built in October 1980. The badge lived on, on saloon cars at first, and is now owned by a **Chinese** company.",
+      "wiki": "MG Cars",
+      "youtube": "MG Abingdon factory closure 1979 1980",
+      "source": "https://en.wikipedia.org/wiki/MG_Cars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-09-16-balloon-escape",
+      "date": "1979-09-16",
+      "topic": "politics",
+      "text": "16 September saw two families escape from **East Germany** in a home-made hot-air balloon. **Peter Strelzyk** and **Günter Wetzel** had spent a year and a half on it, buying cloth in small amounts in different towns and stitching it on a 40-year-old sewing machine. A first try in July had come down 180 metres short of the border. This time all eight of them, four of them children, stood on a small iron platform held in by washing line. They flew for **28 minutes** and landed in the **West**. Disney made a film of it, ***Night Crossing***.",
+      "wiki": "East German balloon escape",
+      "youtube": "East German balloon escape 1979 Strelzyk Wetzel",
+      "source": "https://en.wikipedia.org/wiki/East_German_balloon_escape",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-09-21-alien",
+      "date": "1979-09-21",
+      "topic": "film",
+      "text": "21 September saw ***Alien*** at the top of the British box office. The crew of a commercial spaceship follow a signal and bring something back on board. It was directed by **Ridley Scott**, and shot at **Shepperton**. The creature was designed by the Swiss artist **H. R. Giger**. The actors knew that it was going to burst out of **John Hurt's** chest, but nobody had told them how much blood there would be, so the looks of horror are real. **Sigourney Weaver** became a star, for lasting the **longest**.",
+      "wiki": "Alien (film)",
+      "youtube": "Alien 1979 trailer Ridley Scott",
+      "source": "https://en.wikipedia.org/wiki/Alien_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-09-22-cars",
+      "date": "1979-09-22",
+      "topic": "music",
+      "text": "22 September saw **Gary Numan** at number one with ***Cars***, three months after his first. This one was under his own name. He wrote it in half an hour, on a new **bass guitar**, and it was the first thing that he played on it. The words came from an incident in London, when some men in front tried to drag him out of his car, and he locked the doors and got away along the **pavement**. It made him think about how safe people feel in a car. There is no chorus, and nobody seemed to miss **it**.",
+      "wiki": "Cars (song)",
+      "youtube": "Gary Numan Cars 1979 video",
+      "source": "https://en.wikipedia.org/wiki/Cars_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-09-25-milton-keynes",
+      "date": "1979-09-25",
+      "topic": "business",
+      "text": "25 September saw **Margaret Thatcher** open the new shopping centre in **Milton Keynes**, the largest indoor one in the country. It had taken six years to finish. The long, low building with its mirrored walls had room for **130 shops** and six department stores, along two arcades lit by daylight and planted with sub-tropical trees. Architects admired it. Everyone else was pleased to be able to do all of their shopping in the **dry**. It still has a John Lewis at one end and a Marks & Spencer at the **other**.",
+      "wiki": "1979 in the United Kingdom",
+      "youtube": "Milton Keynes shopping centre opening 1979 Thatcher",
+      "source": "https://en.wikipedia.org/wiki/1979_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Central Milton Keynes shopping centre"
+      ]
+    },
+    {
+      "id": "1979-09-25-question-time",
+      "date": "1979-09-25",
+      "topic": "politics",
+      "text": "25 September saw the first ***Question Time*** on BBC1, chaired by **Robin Day**. It was a television version of radio's *Any Questions?*. Members of the audience put their questions to a panel, which on the first night was made up of Labour's **Michael Foot**, the Conservative **Teddy Taylor**, the novelist **Edna O'Brien** and Derek Worlock, the Archbishop of Liverpool. Day stayed in the chair for ten years. The audience has never run out of things to be **cross** about, and it is still **going**.",
+      "wiki": "Question Time (TV programme)",
+      "youtube": "Question Time 1979 Robin Day first edition",
+      "source": "https://en.wikipedia.org/wiki/Question_Time_(TV_programme)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-09-27-gracie-fields",
+      "date": "1979-09-27",
+      "topic": "deaths",
+      "text": "27 September saw the death of **Dame Gracie Fields**, at the age of 81. She had lived for many years on **Capri**, but she was born over a fish and chip shop in **Rochdale**, and by the 1930s was one of the most popular film stars in Britain. When she fell seriously ill in 1939, the public sent her more than **250,000** messages. ***Sally*** was her signature song, and she had to sing it at every performance for almost fifty years. She admitted late in life that she would have liked to **drown** the **girl**.",
+      "wiki": "Gracie Fields",
+      "youtube": "Gracie Fields Sally Sing As We Go",
+      "source": "https://en.wikipedia.org/wiki/Gracie_Fields",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-09-29-message-in-a-bottle",
+      "date": "1979-09-29",
+      "topic": "music",
+      "text": "29 September saw **The Police** reach number one for the first time with ***Message in a Bottle***, which stayed for three weeks. It is about a castaway who throws an SOS into the sea. A year later he wakes up to find a **hundred billion** bottles on the shore, all from people as lonely as he is. **Sting** had been fiddling with the guitar part for some time, on tour in America, with a different tune attached. It was the first of five number ones, and guitarists have been stretching their fingers over it ever **since**.",
+      "wiki": "Message in a Bottle (The Police song)",
+      "youtube": "The Police Message in a Bottle 1979 video",
+      "source": "https://en.wikipedia.org/wiki/Message_in_a_Bottle_(The_Police_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19790916/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Cars",
+          "by": "Gary Numan"
+        },
+        {
+          "pos": 2,
+          "title": "We Don't Talk Anymore",
+          "by": "Cliff Richard"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Bring Me Down",
+          "by": "Electric Light Orchestra"
+        },
+        {
+          "pos": 4,
+          "title": "If I Said You Had a Beautiful Body Would You Hold It Against Me",
+          "by": "The Bellamy Brothers"
+        },
+        {
+          "pos": 5,
+          "title": "Love's Gotta Hold on Me",
+          "by": "Dollar"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (21–23 September 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 21–23 September 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19790921&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Alien",
+          "by": "£835,196, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "The Bitch",
+          "by": "£560,156, new"
+        },
+        {
+          "pos": 3,
+          "title": "Manhattan",
+          "by": "£71,742, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Moonraker",
+          "by": "£50,761, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "Porridge",
+          "by": "£37,525, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Galaxian",
+    "developer": "Kazunori Sawano",
+    "publisher": "Namco",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "The invaders have learned to dive",
+    "gameplay": "The invaders are back in their rows at the top of the screen, but these ones do not wait their turn. Every few seconds one or two of them peel off and **swoop** down at your ship, firing as they come. You can move left and right, and have only one shot in the air at a time, so a miss is expensive. The flagships dive with an **escort**. Everything is in bright **colour**, in front of a drifting field of stars.",
+    "reception": "Namco made it as an answer to ***Space Invaders***, and it was the second biggest arcade game of the year in Japan.",
+    "impact": "It was one of the first games with true colour graphics. A sequel, ***Galaga***, followed in **1981**.",
+    "wiki": "Galaxian",
+    "youtube": "Galaxian arcade 1979 Namco gameplay",
+    "source": "https://en.wikipedia.org/wiki/Galaxian",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-10'] = {
+  "month": "1979-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-10-01-the-pope-in-ireland",
+      "date": "1979-10-01",
+      "topic": "politics",
+      "text": "1 October saw **Pope John Paul II** finish a three-day visit to **Ireland**, and about a quarter of the population had turned out for a single one of his masses. He said it in Dublin on 29 September to **1.25 million** people. The next day 285,000 went to hear him at a youth rally in **Galway**. He then went on to the United States, where he became the first pope to visit the White House, and was welcomed by **Jimmy Carter**. In 1982 he added another first by coming to **Britain**, where he met the Queen and prayed at **Canterbury**.",
+      "wiki": "Pope John Paul II",
+      "youtube": "Pope John Paul II Ireland 1979 Phoenix Park Galway",
+      "source": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in Ireland"
+      ]
+    },
+    {
+      "id": "1979-10-11-hounsfield",
+      "date": "1979-10-11",
+      "topic": "science",
+      "text": "11 October saw **Godfrey Hounsfield** share the **Nobel Prize** for Medicine for inventing the CT scanner, which takes X-rays from many angles and lets a computer build them into a picture of a slice of the body. He was an engineer at **EMI**, better known for the Beatles, and had never been to university. He tried out the first machine on a preserved human brain, then on a fresh one from a cow, supplied by a **butcher**, and then on himself. As a boy on a farm he had nearly blown himself up with **tar barrels**.",
+      "wiki": "Godfrey Hounsfield",
+      "youtube": "Godfrey Hounsfield CT scanner EMI history",
+      "source": "https://en.wikipedia.org/wiki/Godfrey_Hounsfield",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-10-12-hitchhikers-guide",
+      "date": "1979-10-12",
+      "topic": "film",
+      "text": "12 October saw Pan publish the novel of ***The Hitchhiker's Guide to the Galaxy***. **Douglas Adams** adapted it from his own radio series. **Arthur Dent** wakes up to find that the council wants to knock down his house for a bypass, and shortly afterwards the Earth is demolished for much the same reason. It also gives the answer to the great question of life, the universe and everything, which is **42**. Adams had the idea while lying drunk in a field near **Innsbruck**. It sold **250,000** copies in three **months**.",
+      "wiki": "The Hitchhiker's Guide to the Galaxy (novel)",
+      "youtube": "Hitchhikers Guide to the Galaxy Douglas Adams 1979 book",
+      "source": "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy_(novel)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Hitchhiker's Guide to the Galaxy"
+      ]
+    },
+    {
+      "id": "1979-10-16-not-the-nine-oclock-news",
+      "date": "1979-10-16",
+      "topic": "film",
+      "text": "16 October saw the start of ***Not the Nine O'Clock News***, shown on BBC2 as an alternative to the real news on BBC1. It should have begun in April, but the BBC decided that it was too political for an **election** campaign and put on a repeat of *Rhoda*. It made the names of **Rowan Atkinson**, **Mel Smith**, **Pamela Stephenson** and **Griff Rhys Jones**, and Chris Langham was in the first series. The sketches were short and up to date, and if one was no good there would be another along in a **minute**.",
+      "wiki": "Not the Nine O'Clock News",
+      "youtube": "Not the Nine O'Clock News 1979 sketches",
+      "source": "https://en.wikipedia.org/wiki/Not_the_Nine_O'Clock_News",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-10-19-quadrophenia",
+      "date": "1979-10-19",
+      "topic": "film",
+      "text": "19 October saw ***Quadrophenia*** at the top of the British box office. It was based on the 1973 album by **The Who**, and set in 1965. **Phil Daniels** plays Jimmy, a young mod with a dull job in a post room, a scooter, a great many pills and not much luck, who heads for **Brighton** and a fight with the rockers. **Sting** plays the most stylish mod on the seafront, who turns out to work as a hotel **bellboy**. The band are not in it, and nobody sings. The director, **Franc Roddam**, had never made a cinema film **before**.",
+      "wiki": "Quadrophenia (film)",
+      "youtube": "Quadrophenia 1979 trailer Phil Daniels",
+      "source": "https://en.wikipedia.org/wiki/Quadrophenia_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-10-20-video-killed-the-radio-star",
+      "date": "1979-10-20",
+      "topic": "music",
+      "text": "20 October saw **Buggles** at number one with ***Video Killed the Radio Star***. The duo were **Trevor Horn** and **Geoff Downes**. Horn got the idea from a story by **J. G. Ballard**, in which a boy whose job is clearing away old sounds finds a forgotten opera singer living in a sewer. It was at the top for only a week. In August 1981 its video became the first ever shown on **MTV**, which was either a triumph or a warning. The song has sold about **five million** copies around the **world**.",
+      "wiki": "Video Killed the Radio Star",
+      "youtube": "Buggles Video Killed the Radio Star 1979",
+      "source": "https://en.wikipedia.org/wiki/Video_Killed_the_Radio_Star",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-10-22-putski-and-santana",
+      "date": "1979-10-22",
+      "topic": "wrestling",
+      "text": "22 October saw **Ivan Putski** and **Tito Santana** beat **Johnny and Jerry Valiant** at Madison Square Garden, New York, to become World Wrestling Federation tag team champions. Putski was a bodybuilder, born in **Kraków** and known as the Polish Hammer. Santana, from Texas, had once tried his hand at Canadian football and had only been with the company since April. They held the titles until the following spring, when the **Wild Samoans** took them. Santana became one of the most popular men in the business in the **1980s**.",
+      "wiki": "Tito Santana",
+      "youtube": "Ivan Putski Tito Santana Valiant Brothers 1979 MSG",
+      "source": "https://en.wikipedia.org/wiki/Tito_Santana",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Ivan Putski",
+        "1979 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1979-10-23-exchange-controls",
+      "date": "1979-10-23",
+      "topic": "business",
+      "text": "23 October saw the government abolish the last of Britain's **exchange controls**, which had limited the amount of money that people could take or send abroad. Many countries in western Europe had brought in controls of this kind in the years after the **Second World War**, to protect weak currencies, and had been slowly getting rid of them since. **Margaret Thatcher's** government had been in office for less than six months, and it was one of the first clear signs that it meant to leave more to the **market**. Money has been going in and out ever **since**.",
+      "wiki": "1979 in the United Kingdom",
+      "youtube": "exchange controls abolished 1979 Geoffrey Howe",
+      "source": "https://en.wikipedia.org/wiki/1979_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Foreign exchange controls"
+      ]
+    },
+    {
+      "id": "1979-10-24-itv-returns",
+      "date": "1979-10-24",
+      "topic": "film",
+      "text": "24 October saw **ITV** come back, after ten and a half weeks of apologies. A jingle, *Welcome Home to ITV*, was sung by the Mike Sammes Singers. The evening's line-up included *Coronation Street*, *3-2-1* and the first part of a new ***Quatermass***, with **John Mills**. The technicians had won a rise of **45 per cent**, and the strike was reckoned to have cost the companies £100 million. On the same night the BBC began ***Terry and June***, with **Terry Scott** and **June Whitfield**, for anyone who had got used to the other **side**.",
+      "wiki": "1979 ITV strike",
+      "youtube": "ITV returns October 1979 Welcome home to ITV",
+      "source": "https://en.wikipedia.org/wiki/1979_ITV_strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Terry and June",
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-10-25-fawlty-towers",
+      "date": "1979-10-25",
+      "topic": "film",
+      "text": "25 October saw the last episode of ***Fawlty Towers***, on BBC2. It was called *Basil the Rat*, and it had been held up for months by a **strike** at the BBC. **John Cleese** and **Connie Booth**, who also played Basil and Polly, wrote only **12 episodes** in all. They had been inspired by a real hotelier in **Torquay**, Donald Sinclair, whose guests in 1970 had included the Monty Python team. In 2019 a panel of experts chosen by the *Radio Times* named it the best British sitcom ever **made**.",
+      "wiki": "Fawlty Towers",
+      "youtube": "Fawlty Towers Basil the Rat 1979",
+      "source": "https://en.wikipedia.org/wiki/Fawlty_Towers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-10-27-one-day-at-a-time",
+      "date": "1979-10-27",
+      "topic": "music",
+      "text": "27 October saw the Scottish singer **Lena Martell** reach number one with ***One Day at a Time***, a country hymn written by Marijohn Wilkin and **Kris Kristofferson**. It stayed for three weeks. It is a quiet prayer for the strength to get through today, and it had seen off The Police and Buggles, two of the most fashionable groups in the country. It must have been bought largely by people who did not often go into **record shops**. More than **200** artists have recorded the song. Martell never had another **hit**.",
+      "wiki": "One Day at a Time (song)",
+      "youtube": "Lena Martell One Day at a Time 1979",
+      "source": "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-10-29-minder",
+      "date": "1979-10-29",
+      "topic": "film",
+      "text": "29 October saw ITV begin ***Minder***. **Dennis Waterman**, fresh from *The Sweeney*, plays Terry McCann, a former boxer who hires himself out as a bodyguard. **George Cole** is **Arthur Daley**, who does the hiring, and usually keeps most of the money. Arthur deals in goods that nobody should ask about, and drinks large vodka and tonics at the **Winchester Club**. The show was meant to be about Terry, but Arthur gradually helped himself to it. It once drew **16.4 million** **viewers**.",
+      "wiki": "Minder (TV series)",
+      "youtube": "Minder 1979 opening titles Dennis Waterman George Cole",
+      "source": "https://en.wikipedia.org/wiki/Minder_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-10-30-barnes-wallis",
+      "date": "1979-10-30",
+      "topic": "deaths",
+      "text": "30 October saw the death of the engineer **Sir Barnes Wallis**, at the age of 92. He is best known for the **bouncing bomb** used in the Dambusters raid of 1943, which he had worked out by skipping **marbles** across a tank of water in his garden. He also designed the airship R100 and the frame of the **Wellington** bomber. So many airmen were killed on the raid that he resolved never again to put test pilots in danger, and tried out his later ideas on **models**. His later work fed into the design of **Concorde**.",
+      "wiki": "Barnes Wallis",
+      "youtube": "Barnes Wallis bouncing bomb Dambusters",
+      "source": "https://en.wikipedia.org/wiki/Barnes_Wallis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-10-31-giant-baba",
+      "date": "1979-10-31",
+      "topic": "wrestling",
+      "text": "31 October saw **Giant Baba** beat **Harley Race** in Japan to win the NWA world championship. Baba, a former professional **baseball** pitcher, was one of the best-known men in the country. He was also the promoter, the booker and the head trainer of **All Japan Pro Wrestling**, so he had some say in how the evening went. Race won the title back a week later, on 7 November. Baba held it three times in his career, and never for very **long**.",
+      "wiki": "Giant Baba",
+      "youtube": "Giant Baba Harley Race 1979 NWA World title",
+      "source": "https://en.wikipedia.org/wiki/Giant_Baba",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Harley Race",
+        "1979 in professional wrestling"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19791021/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "One Day at a Time",
+          "by": "Lena Martell"
+        },
+        {
+          "pos": 2,
+          "title": "Video Killed the Radio Star",
+          "by": "The Buggles"
+        },
+        {
+          "pos": 3,
+          "title": "When You're in Love with a Beautiful Woman",
+          "by": "Dr. Hook"
+        },
+        {
+          "pos": 4,
+          "title": "Don't Stop 'Til You Get Enough",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 5,
+          "title": "Every Day Hurts",
+          "by": "Sad Café"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (19–21 October 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 October 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19791019&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Quadrophenia",
+          "by": "£899,454, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Bitch",
+          "by": "£207,172, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Scum",
+          "by": "£90,684, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Alien",
+          "by": "£52,200, week 7"
+        },
+        {
+          "pos": 5,
+          "title": "The Concorde ... Airport '79",
+          "by": "£37,590, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Warrior",
+    "developer": "Tim Skelly",
+    "publisher": "Vectorbeam",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Fighting",
+    "headline": "Two knights, one stick each",
+    "gameplay": "Two **knights** fight a duel, drawn in glowing white lines and animated with an early, rough form of **motion capture**. Each player has a single stick. A button switches it between moving the knight and moving the **sword**, so it is not possible to do both at once. The machine could not draw the fighters and the castle at the same time, so the castle is **printed** on a board, and the knights are projected on top of it. The first plan was to give each player two sticks, but there was no money for them.",
+    "reception": "Players found the sticks unresponsive, and the cheap cabinets were always **breaking down**.",
+    "impact": "It was one of the very first one-on-one **fighting** games. Very few of the machines still **work**.",
+    "wiki": "Warrior (arcade game)",
+    "youtube": "Warrior arcade 1979 Vectorbeam gameplay",
+    "source": "https://en.wikipedia.org/wiki/Warrior_(arcade_game)",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-11'] = {
+  "month": "1979-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-11-04-iran-hostages",
+      "date": "1979-11-04",
+      "topic": "politics",
+      "text": "4 November saw Iranian students storm the American embassy in **Tehran** and take **66** people hostage. They were angry that the deposed **Shah** had been let into the United States for medical treatment, and wanted him sent back to be tried. **Ayatollah Khomeini** backed them. Some of the hostages were soon released, but **52** were held for 444 days. It wrecked what was left of **Jimmy Carter's** presidency. They were finally freed on 20 January 1981, minutes after his successor, Ronald **Reagan**, had been sworn **in**.",
+      "wiki": "Iran hostage crisis",
+      "youtube": "Iran hostage crisis 1979 US embassy Tehran news",
+      "source": "https://en.wikipedia.org/wiki/Iran_hostage_crisis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-11-11-to-the-manor-born",
+      "date": "1979-11-11",
+      "topic": "film",
+      "text": "11 November saw **23.95 million** people watch the last episode of the first series of ***To the Manor Born***, one of the largest audiences British television has ever had for anything but a royal or sporting event. **Penelope Keith** plays Audrey fforbes-Hamilton, a widow who has to sell the family estate and move into the lodge. **Peter Bowles** is the supermarket millionaire who buys it, with money that began on a fruit **barrow** in the East End. It had started only on 30 September, when ITV was off the **air**.",
+      "wiki": "To the Manor Born",
+      "youtube": "To the Manor Born 1979 Penelope Keith Peter Bowles",
+      "source": "https://en.wikipedia.org/wiki/To_the_Manor_Born",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-11-13-the-times-returns",
+      "date": "1979-11-13",
+      "topic": "business",
+      "text": "13 November saw ***The Times*** back on sale after nearly a **year**. The owners had shut it down on 1 December 1978 in a dispute with the unions over staffing and new technology. *The Sunday Times* had been away as well. Regular readers had missed the coverage of a general election and the first woman Prime Minister. The owners, the **Thomson** group, soon had enough, and in 1981 they sold both titles to **Rupert Murdoch**.",
+      "wiki": "The Times",
+      "youtube": "The Times newspaper returns November 1979",
+      "source": "https://en.wikipedia.org/wiki/The_Times",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-11-15-anthony-blunt",
+      "date": "1979-11-15",
+      "topic": "politics",
+      "text": "15 November saw **Margaret Thatcher** tell the House of Commons that **Sir Anthony Blunt** had been a Soviet spy. He was one of the country's leading art historians, and had been Surveyor of the **Queen's Pictures**. He was the long-sought fourth man in the Cambridge ring, alongside Burgess, Maclean and Philby, and had passed secrets to Moscow during the war. The authorities had known since **1964**, when he confessed in return for a promise that he would not be prosecuted. He was stripped of his **knighthood** immediately, and later broke down in tears while confessing on **television**.",
+      "wiki": "Anthony Blunt",
+      "youtube": "Anthony Blunt spy 1979 Thatcher fourth man",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Blunt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-11-16-life-of-brian",
+      "date": "1979-11-16",
+      "topic": "film",
+      "text": "16 November saw ***Monty Python's Life of Brian*** at the top of the British box office. EMI had pulled out just before filming, and the money was found by **George Harrison**, who said that he wanted to see the film. **Brian**, born in the stable next door to Jesus, is mistaken for the Messiah. Eleven councils banned it, and Mary **Whitehouse's** supporters protested. On BBC2, **John Cleese** and **Michael Palin** argued about it with Malcolm Muggeridge and the Bishop of Southwark. In Sweden it was advertised as so funny that it was banned in **Norway**.",
+      "wiki": "Monty Python's Life of Brian",
+      "youtube": "Monty Python Life of Brian 1979 trailer",
+      "source": "https://en.wikipedia.org/wiki/Monty_Python's_Life_of_Brian",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-11-16-monkey",
+      "date": "1979-11-16",
+      "topic": "film",
+      "text": "16 November saw ***Monkey*** begin on BBC2. It was made in Japan from a 16th-century Chinese novel, and dubbed into English with a script by **David Weir**. A boy priest, **Tripitaka**, travels to India to fetch holy scriptures, with three companions: Pigsy, Sandy, and the vain and violent **Monkey**, who had been shut under a mountain for 500 years to teach him patience. It did not work. He flies on a **cloud**, and keeps a magic staff in his ear. Playgrounds were unsafe for some time **afterwards**.",
+      "wiki": "Monkey (TV series)",
+      "youtube": "Monkey TV series 1979 BBC2 opening titles",
+      "source": "https://en.wikipedia.org/wiki/Monkey_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in British television"
+      ]
+    },
+    {
+      "id": "1979-11-17-beautiful-woman",
+      "date": "1979-11-17",
+      "topic": "music",
+      "text": "17 November saw **Dr. Hook** at number one with ***When You're in Love with a Beautiful Woman***, a song about how much worry it is. It stayed for three weeks. The writer, **Even Stevens**, had sold it to their producer by following him into the **bathroom** at the studio and singing it to him there. It had been on an album since 1978 before anyone thought of putting it out. One of the group's earlier hits was about how much they wanted to be on the cover of the magazine *Rolling* **Stone**.",
+      "wiki": "When You're in Love with a Beautiful Woman",
+      "youtube": "Dr Hook When You're in Love with a Beautiful Woman 1979",
+      "source": "https://en.wikipedia.org/wiki/When_You're_in_Love_with_a_Beautiful_Woman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-11-23-merle-oberon",
+      "date": "1979-11-23",
+      "topic": "deaths",
+      "text": "23 November saw the death of the film star **Merle Oberon**, at the age of 68. She made her name as Anne Boleyn in ***The Private Life of Henry VIII***, was nominated for an Oscar for *The Dark Angel*, and played Cathy to **Laurence Olivier's** Heathcliff in *Wuthering Heights*. All through her career she told people that she had been born in **Tasmania**. In fact she came from **Bombay**, and her mother's family were from Ceylon. She said that the papers proving otherwise had been lost in a **fire**.",
+      "wiki": "Merle Oberon",
+      "youtube": "Merle Oberon Wuthering Heights 1939",
+      "source": "https://en.wikipedia.org/wiki/Merle_Oberon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1979-11-28-erebus",
+      "date": "1979-11-28",
+      "topic": "politics",
+      "text": "28 November saw an Air New Zealand **DC-10** on a sightseeing trip to **Antarctica** fly into the side of Mount **Erebus**, killing all 257 people on board. The airline had been running the flights since 1977. The route programmed into the aircraft's computer had been corrected the night before, and nobody had told the crew that it now went over the mountain. An inquiry blamed the airline rather than the pilots. The judge, **Peter Mahon**, described its evidence in words that are still quoted in New Zealand: an orchestrated litany of **lies**.",
+      "wiki": "Air New Zealand Flight 901",
+      "youtube": "Mount Erebus disaster 1979 Air New Zealand 901",
+      "source": "https://en.wikipedia.org/wiki/Air_New_Zealand_Flight_901",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-11-30-inoki-beats-backlund",
+      "date": "1979-11-30",
+      "topic": "wrestling",
+      "text": "30 November saw **Antonio Inoki** beat **Bob Backlund** in Tokushima, Japan, to win the World Wrestling Federation championship. Backlund won a rematch six days later, but it was thrown out because **Tiger Jeet Singh** had interfered, and Inoki was told that he was still champion. He handed the title back. It was declared vacant, and Backlund won it again in New York later in December. The company has never put Inoki's reign in its official **records**, so as far as they are concerned none of this **happened**.",
+      "wiki": "Bob Backlund",
+      "youtube": "Antonio Inoki Bob Backlund 1979 Tokushima WWF title",
+      "source": "https://en.wikipedia.org/wiki/Bob_Backlund",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Antonio Inoki",
+        "1979 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1979-11-30-joyce-grenfell",
+      "date": "1979-11-30",
+      "topic": "deaths",
+      "text": "30 November saw the death of **Joyce Grenfell**, at the age of 69. She was best known for her one-woman shows, and above all for the **nursery school** teacher who struggles to keep a class of invisible children in order. Her line to one of them, George, don't do that, was never explained. She had given up hope of becoming an actress when she was invited to do a comic monologue in a West End revue in **1939**. On film she was the policewoman Ruby Gates in the ***St Trinian's*** **comedies**.",
+      "wiki": "Joyce Grenfell",
+      "youtube": "Joyce Grenfell nursery school George don't do that",
+      "source": "https://en.wikipedia.org/wiki/Joyce_Grenfell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19791118/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "When You're in Love with a Beautiful Woman",
+          "by": "Dr. Hook"
+        },
+        {
+          "pos": 2,
+          "title": "Crazy Little Thing Called Love",
+          "by": "Queen"
+        },
+        {
+          "pos": 3,
+          "title": "The Eton Rifles",
+          "by": "The Jam"
+        },
+        {
+          "pos": 4,
+          "title": "Still",
+          "by": "Commodores"
+        },
+        {
+          "pos": 5,
+          "title": "One Day at a Time",
+          "by": "Lena Martell"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 November 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 November 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19791116&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Life of Brian",
+          "by": "£508,270, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Hooper",
+          "by": "£220,065, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Yanks",
+          "by": "£147,140, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Quadrophenia",
+          "by": "£76,788, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Escape from Alcatraz",
+          "by": "£26,765, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Monaco GP",
+    "developer": "Sega",
+    "publisher": "Sega",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "Mind the ice",
+    "gameplay": "The car is seen from **above**, on a road that scrolls down the screen. You have to pass everything in the way before the time runs out. The scenery keeps changing. There is **ice**, there is gravel, and there are puddles and narrow bridges. In the **tunnels** it is dark, and all you can see is what is in your headlights. After 2,000 points the clock is switched off and you play on with a few spare **cars** instead, while the traffic gets quicker and the road gets thinner.",
+    "reception": "It was among the top three arcade earners of the year in **Japan**.",
+    "impact": "It was one of the last big games to be built entirely from separate **chips**, with no microprocessor in it.",
+    "wiki": "Monaco GP (video game)",
+    "youtube": "Monaco GP arcade 1979 Sega gameplay",
+    "source": "https://en.wikipedia.org/wiki/Monaco_GP_(video_game)",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1979-12'] = {
+  "month": "1979-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1979-12-03-the-who-cincinnati",
+      "date": "1979-12-03",
+      "topic": "music",
+      "text": "3 December saw 11 young people die in a crush outside a concert by **The Who** in **Cincinnati**, Ohio. There was confusion about when the show was due to start, and only a few of the doors of the **Riverfront Coliseum** had been opened, so that when the crowd surged forward there was nowhere to go. The concert went ahead, and the band were not told until it was **over**. It was the third show in this part of the tour, which was their first since the death of the drummer **Keith Moon** the year **before**.",
+      "wiki": "The Who concert disaster",
+      "youtube": "The Who Cincinnati 1979 Riverfront Coliseum news",
+      "source": "https://en.wikipedia.org/wiki/The_Who_concert_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-12-08-walking-on-the-moon",
+      "date": "1979-12-08",
+      "topic": "music",
+      "text": "8 December saw **The Police** at number one for the second time in three months, with ***Walking on the Moon***. **Sting** thought of it in a hotel room in Munich, where he was lying on the bed after too much to drink. To stop the room spinning he got up and walked round it, singing walking round the **room**. In the morning he decided that this was a stupid title, and looked for a more stupid one. The video was shot at the **Kennedy Space Center** in Florida, with the band miming among the **rockets**.",
+      "wiki": "Walking on the Moon",
+      "youtube": "The Police Walking on the Moon 1979 video",
+      "source": "https://en.wikipedia.org/wiki/Walking_on_the_Moon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-12-10-mother-teresa",
+      "date": "1979-12-10",
+      "topic": "politics",
+      "text": "10 December saw **Mother Teresa** receive the **Nobel Peace Prize** for her work with the poor and dying of **Calcutta**. She was born in Skopje, joined an order of Irish nuns at 18, and went on to found the Missionaries of Charity. She turned down the usual **banquet**, and asked for its cost, $192,000, to be spent on the poor. Asked what people could do for world peace, she told them to go home and love their **family**. Critics later questioned the standard of care in her **homes**.",
+      "wiki": "Mother Teresa",
+      "youtube": "Mother Teresa Nobel Peace Prize 1979",
+      "source": "https://en.wikipedia.org/wiki/Mother_Teresa",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Nobel Peace Prize"
+      ]
+    },
+    {
+      "id": "1979-12-10-eddie-kidd",
+      "date": "1979-12-10",
+      "topic": "sport",
+      "text": "10 December saw the stunt rider **Eddie Kidd** jump an **80-foot** gap on a motorcycle. He was 20, and had been doing this for a living since he was 14. The same year he had doubled for **Harrison Ford** in the war film ***Hanover Street***, clearing a railway cutting at 90 miles an hour. He later did the same job for Roger Moore, Timothy Dalton and Pierce Brosnan, and in 1993 he jumped over the **Great Wall of China**. An accident in 1996 left him paralysed. He was made an OBE in **2012**.",
+      "wiki": "Eddie Kidd",
+      "youtube": "Eddie Kidd motorcycle jump 1979",
+      "source": "https://en.wikipedia.org/wiki/Eddie_Kidd",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-12-14-london-calling",
+      "date": "1979-12-14",
+      "topic": "music",
+      "text": "14 December saw **The Clash** release ***London Calling***, a double album. It has been called one of the best rock records ever made, and it has much more than punk on it, taking in reggae, rockabilly, jazz and soul. On the cover, **Paul Simonon** is smashing his bass on a New York stage. The photographer thought that the picture was too blurred to use. The pink and green lettering was copied from **Elvis Presley's** first album. The band had written the songs after losing their manager and their rehearsal **room**.",
+      "wiki": "London Calling",
+      "youtube": "The Clash London Calling 1979 video",
+      "source": "https://en.wikipedia.org/wiki/London_Calling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1979-12-15-another-brick-in-the-wall",
+      "date": "1979-12-15",
+      "topic": "music",
+      "text": "15 December saw **Pink Floyd** at number one with ***Another Brick in the Wall (Part 2)***, their first single in Britain since 1968. It stayed for five weeks, as the last number one of the 1970s and the first of the 1980s. The children were pupils of **Islington Green School**, round the corner from the studio. Their music teacher had 40 minutes for it, and thought that it would be a wonderful experience for them. They sang that they did not need no **education**, to a disco beat, and several million people **agreed**.",
+      "wiki": "Another Brick in the Wall",
+      "youtube": "Pink Floyd Another Brick in the Wall Part 2 video",
+      "source": "https://en.wikipedia.org/wiki/Another_Brick_in_the_Wall",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1979 in British music"
+      ]
+    },
+    {
+      "id": "1979-12-20-right-to-buy",
+      "date": "1979-12-20",
+      "topic": "politics",
+      "text": "20 December saw the government publish its **Housing Bill**, which gave council tenants the **right to buy** their homes from the following year. More than **five million** households in Britain were living in council houses at the time. It became law in October 1980. Supporters said that it would let ordinary families own something at last. Opponents wanted to know where the next generation of tenants was going to live. Both sides turned out to have a **point**.",
+      "wiki": "1979 in the United Kingdom",
+      "youtube": "right to buy council houses Thatcher 1979 1980",
+      "source": "https://en.wikipedia.org/wiki/1979_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-12-21-lancaster-house",
+      "date": "1979-12-21",
+      "topic": "politics",
+      "text": "21 December saw an agreement signed at **Lancaster House** in London to end the war in **Rhodesia**. It had taken more than three months of talks, chaired by the Foreign Secretary, **Lord Carrington**. The guerrilla leaders **Robert Mugabe** and **Joshua Nkomo** were on one side, and Bishop Abel Muzorewa and **Ian Smith** on the other. The white minority had declared independence in 1965. Now the country went back to being a British colony for a few months, while free elections were held. Mugabe won, and it became **Zimbabwe** in **1980**.",
+      "wiki": "Lancaster House Agreement",
+      "youtube": "Lancaster House Agreement 1979 Zimbabwe Rhodesia Mugabe",
+      "source": "https://en.wikipedia.org/wiki/Lancaster_House_Agreement",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Rhodesia"
+      ]
+    },
+    {
+      "id": "1979-12-21-star-trek",
+      "date": "1979-12-21",
+      "topic": "film",
+      "text": "21 December saw ***Star Trek: The Motion Picture*** open at the top of the British box office. The television series had been cancelled ten years before, and its fans had never stopped complaining. **William Shatner**, **Leonard Nimoy** and the rest of the crew are sent to stop a gigantic cloud that is eating everything in its path. The film cost **$44 million**, far more than was planned. Critics thought that it was slow and rather too fond of its own effects, but it took $139 million around the world, and a cheaper sequel was **ordered**.",
+      "wiki": "Star Trek: The Motion Picture",
+      "youtube": "Star Trek The Motion Picture 1979 trailer",
+      "source": "https://en.wikipedia.org/wiki/Star_Trek:_The_Motion_Picture",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1979-12-21-the-black-hole",
+      "date": "1979-12-21",
+      "topic": "film",
+      "text": "21 December saw two more big films open in Britain on the same weekend as *Star Trek*. ***The Black Hole*** was Disney's attempt at a grown-up space adventure, with **Maximilian Schell** as a mad scientist, some endearing robots and an ending that seems to take place in **hell**. ***Apocalypse Now*** was **Francis Ford Coppola's** epic about the Vietnam War, filmed in the Philippines, where a typhoon had destroyed the sets. They came second and third at the box office. Families needed to check which **queue** they were **in**.",
+      "wiki": "The Black Hole (1979 film)",
+      "youtube": "The Black Hole 1979 Disney trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Black_Hole_(1979_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Apocalypse Now"
+      ]
+    },
+    {
+      "id": "1979-12-27-afghanistan",
+      "date": "1979-12-27",
+      "topic": "politics",
+      "text": "27 December saw Soviet troops in **Kabul** storm the palace of the Afghan President, **Hafizullah Amin**, and kill him. The Red Army had begun pouring over the border two days earlier. Amin was a communist too, and had asked Moscow for military help, though this was not the kind that he had in mind. The Russians put **Babrak Karmal** in his place. Soviet troops were still there more than **nine years** later. The invasion ended a decade of slowly improving relations with the West, and led to a boycott of the Moscow **Olympics**.",
+      "wiki": "Soviet–Afghan War",
+      "youtube": "Soviet invasion of Afghanistan December 1979 news",
+      "source": "https://en.wikipedia.org/wiki/Soviet–Afghan_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1979-12-31-wetherspoon",
+      "date": "1979-12-31",
+      "topic": "business",
+      "text": "31 December saw out the year in which the first **JD Wetherspoon** pub opened, in Colney Hatch Lane, **Muswell Hill**. **Tim Martin** took the first part of the name from J. D. Hogg, a character in ***The Dukes of Hazzard***, and the second from one of his teachers in New Zealand, a man who could not control his **class**. Martin could not control his pub either, so it seemed to suit. There are now hundreds of them, many in old banks, cinemas and **post** **offices**.",
+      "wiki": "JD Wetherspoon",
+      "youtube": "JD Wetherspoon history Tim Martin first pub",
+      "source": "https://en.wikipedia.org/wiki/JD_Wetherspoon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1979 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19791216/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Another Brick in the Wall",
+          "by": "Pink Floyd"
+        },
+        {
+          "pos": 2,
+          "title": "I Have a Dream",
+          "by": "Abba"
+        },
+        {
+          "pos": 3,
+          "title": "Walking on the Moon",
+          "by": "The Police"
+        },
+        {
+          "pos": 4,
+          "title": "Day Trip to Bangor",
+          "by": "Fiddler's Dram"
+        },
+        {
+          "pos": 5,
+          "title": "I Only Want to Be with You",
+          "by": "The Tourists"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (21–23 December 1979)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 21–23 December 1979 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19791221&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Trek: The Motion Picture",
+          "by": "£915,211, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Black Hole",
+          "by": "£505,305, new"
+        },
+        {
+          "pos": 3,
+          "title": "Apocalypse Now",
+          "by": "£458,284, new"
+        },
+        {
+          "pos": 4,
+          "title": "Rocky II",
+          "by": "£257,185, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Meteor",
+          "by": "£121,333, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Lunar Rescue",
+    "developer": "Taito",
+    "publisher": "Taito",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Six astronauts, one lift home",
+    "gameplay": "Six **astronauts** are stranded on the Moon, and there is a lift home waiting in orbit. First you drop from the **mothership** and steer down through a belt of asteroids, using a limited supply of fuel to slow your fall. If you land on one of the three platforms, an astronaut runs out and climbs aboard. Then you have to get back up. By now the asteroids have turned into **flying saucers**, some of them dropping bombs, and the engine button has become a gun.",
+    "reception": "It was made by **Tomohiro Nishikado** and the rest of the Space Invaders team.",
+    "impact": "It was not nearly as successful as the game that it came from, but few games of any kind **were**.",
+    "wiki": "Lunar Rescue",
+    "youtube": "Lunar Rescue arcade 1979 Taito gameplay",
+    "source": "https://en.wikipedia.org/wiki/Lunar_Rescue",
+    "also": [
+      "1979 in video games"
+    ]
+  }
+};
 window.ALL_DATA['1980-01'] = {
   "month": "1980-01",
   "region": "UK",
