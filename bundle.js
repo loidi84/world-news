@@ -39023,3 +39023,3345 @@ window.ALL_DATA['2001-12'] = {
     "source": "https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)"
   }
 };
+window.ALL_DATA['2002-01'] = {
+  "month": "2002-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-01-01-euro-cash",
+      "date": "2002-01-01",
+      "topic": "business",
+      "text": "1 January saw **euro** notes and coins come into use in twelve countries at once, after three years as a currency nobody could hold. They were valid first on **Réunion**, a French island in the Indian Ocean, where the first official purchase was a kilogram of **lychees**. In Finland the central bank opened for an hour at midnight, and in Athens there was a huge euro pyramid in Syntagma Square. Some 7.4 billion notes and 38.2 billion coins were ready. Britain had an opt-out from the whole business and kept the **pound**. By 2 January most cash machines on the Continent had made the change, with Italy's the slowest.",
+      "wiki": "History of the euro",
+      "youtube": "Euro notes and coins launch January 2002",
+      "source": "https://en.wikipedia.org/wiki/History_of_the_euro",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Euro"
+      ]
+    },
+    {
+      "id": "2002-01-07-imac-g4",
+      "date": "2002-01-07",
+      "topic": "tech",
+      "text": "7 January saw Apple show off the **iMac G4** in San Francisco. The computer was inside a white dome, with a flat screen floating above it on a jointed arm. **Steve Jobs** and his designer, **Jony Ive**, had been talking it over in Jobs's garden, where there were **sunflowers**, and he suggested it should look like one of those. Most people thought it looked like a desk lamp, and in particular like Luxo Jr., the one in the Pixar film. Only the dearest model could be had that month. It sold 1.3 million in its first year, and helped turn round Apple's finances.",
+      "wiki": "IMac G4",
+      "youtube": "iMac G4 Steve Jobs Macworld 2002",
+      "source": "https://en.wikipedia.org/wiki/IMac_G4",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-01-08-footballers-wives",
+      "date": "2002-01-08",
+      "topic": "film",
+      "text": "8 January saw the start of **Footballers' Wives** on ITV, a drama about an imaginary Premier League club called **Earls Park** and the people married to it. The chief of these was **Tanya Turner**, played by Zöe Lucker, whose husband was about to lose his place to an expensive Italian. On the way home from a club dinner there was a drunken brawl, and she put the chairman in a **coma**. Later she married him. There were eight episodes in the first series, watched by nearly six million people on average. It ran until 2006, and Joan Collins joined in towards the end.",
+      "wiki": "Footballers' Wives",
+      "youtube": "Footballers' Wives ITV 2002 Tanya Turner",
+      "source": "https://en.wikipedia.org/wiki/Footballers'_Wives",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-01-11-guantanamo-bay",
+      "date": "2002-01-11",
+      "topic": "politics",
+      "text": "11 January saw the first twenty prisoners from the war on terror brought to **Camp X-Ray**, on the American naval base at **Guantánamo Bay** in Cuba. The government's lawyers had advised that an American court could not properly hear a case from there. **Donald Rumsfeld**, the defence secretary, said it was for extraordinarily dangerous people, though a year later he was writing that they should stop filling it with low-level ones. Three British men, known as the **Tipton Three**, were sent home in 2004 and released at once without charge. Camp X-Ray itself closed in April, and its successors did not. At least 780 people have been held there.",
+      "wiki": "Guantanamo Bay detention camp",
+      "youtube": "Camp X-Ray Guantanamo Bay January 2002",
+      "source": "https://en.wikipedia.org/wiki/Guantanamo_Bay_detention_camp",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-01-12-stanley-unwin",
+      "date": "2002-01-12",
+      "topic": "deaths",
+      "text": "12 January saw the death of **Stanley Unwin**, aged 90, who had made a career out of talking nonsense. He called it **Unwinese**, and it was English with the words bent out of shape. He put it down to his mother, who came home one day and told him that she had *falolloped* over and grazed her *kneeclabbers*. He began at the BBC looking after a transmitter in Daventry. In 1968 he told the story of **Happiness Stan** on the Small Faces' album *Ogdens' Nut Gone Flake*, which reached number one. The gravestone he shares with his wife says **\"Reunitey in the heavenly-bode. Deep Joy!\"**",
+      "wiki": "Stanley Unwin (comedian)",
+      "youtube": "Professor Stanley Unwin Unwinese",
+      "source": "https://en.wikipedia.org/wiki/Stanley_Unwin_(comedian)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2002-01-13-aaliyah-george-harrison",
+      "date": "2002-01-13",
+      "topic": "music",
+      "text": "13 January saw *More Than a Woman* by **Aaliyah** go straight in at number one, five months after she died in a plane crash. No woman had had a number one in Britain after her death before. It sold 32,000 copies, and was there for a week. What replaced it was ***My Sweet Lord*** by **George Harrison**, who had died in November, and one posthumous number one had never followed another either. His record had already been to the top once, in 1971, when it was the biggest-selling single of the year. A court later decided that he had copied its tune from **the Chiffons** without noticing.",
+      "wiki": "More Than a Woman (Aaliyah song)",
+      "youtube": "Aaliyah More Than a Woman video",
+      "source": "https://en.wikipedia.org/wiki/More_Than_a_Woman_(Aaliyah_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "My Sweet Lord",
+        "Aaliyah"
+      ]
+    },
+    {
+      "id": "2002-01-14-foot-and-mouth-over",
+      "date": "2002-01-14",
+      "topic": "politics",
+      "text": "14 January saw Britain declared free of **foot-and-mouth disease**, after eleven months. There had been 2,000 cases, and more than six million cows and sheep had been slaughtered to stop it. The last cull was on New Year's Day, of 2,000 sheep on a farm at Bellingham in **Northumberland**. It was thought to have cost the country £8 billion. The countryside had lost its tourists, the **Cheltenham Festival** had been called off, and so had the TT races on the Isle of Man. Even the general election had been put back a month. There followed three separate inquiries, all of which reported by the end of July.",
+      "wiki": "2001 United Kingdom foot-and-mouth outbreak",
+      "youtube": "Foot and mouth outbreak declared over January 2002",
+      "source": "https://en.wikipedia.org/wiki/2001_United_Kingdom_foot-and-mouth_outbreak",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-01-19-jeff-astle",
+      "date": "2002-01-19",
+      "topic": "deaths",
+      "text": "19 January saw the death of **Jeff Astle**, at 59. He scored 174 goals for **West Bromwich Albion**, where they called him the King, and one of them won the **FA Cup** in 1968, when he scored in every round. He went to the World Cup in 1970, ran an industrial cleaning business afterwards, and turned up with Baddiel and Skinner on *Fantasy Football League*. For about five years his brain had been failing. The coroner found that it had been damaged by **heading** heavy leather footballs, over and over, and recorded death by **industrial injury**. When *Fantasy Football League* next came back, it began with a minute's silence. A foundation in his name now warns other sports about it.",
+      "wiki": "Jeff Astle",
+      "youtube": "Jeff Astle West Brom FA Cup 1968",
+      "source": "https://en.wikipedia.org/wiki/Jeff_Astle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-01-20-royal-rumble-2002",
+      "date": "2002-01-20",
+      "topic": "wrestling",
+      "text": "20 January saw the WWF's **Royal Rumble** in Atlanta, where thirty men went into the ring one after another to be thrown out of it. **Triple H** was the last one left, putting out Kurt Angle, and so earned a match for the title at WrestleMania. The surprise was **Maven**, who threw out **The Undertaker** while he was busy with the Hardy brothers. The Undertaker climbed back in, threw Maven out, chased him out through the crowd and put his head through a **popcorn machine**. Chris Jericho kept the title against The Rock, and **Ric Flair** beat Vince McMahon in his first WWF match for nine years.",
+      "wiki": "Royal Rumble (2002)",
+      "youtube": "WWF Royal Rumble 2002 Maven Undertaker",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-01-21-peggy-lee",
+      "date": "2002-01-21",
+      "topic": "deaths",
+      "text": "21 January saw the death of **Peggy Lee**, aged 81. She was born Norma Deloris Egstrom, sang on local radio, and joined **Benny Goodman**'s big band. ***Fever***, in 1958, had been somebody else's song until she recorded it. In 1969 came *Is That All There Is?*, which won her a Grammy. For Disney's ***Lady and the Tramp*** she did four voices, those of the mistress of the house, a dog called Peg and both of the **Siamese cats**, and she helped with the songs as well. When it came out on video in the 1980s she did not think she had been paid for that, and took Disney to court.",
+      "wiki": "Peggy Lee",
+      "youtube": "Peggy Lee Fever live",
+      "source": "https://en.wikipedia.org/wiki/Peggy_Lee",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-01-28-astrid-lindgren",
+      "date": "2002-01-28",
+      "topic": "deaths",
+      "text": "28 January saw the death of **Astrid Lindgren** at home in Stockholm, aged 94. Her ***Pippi Longstocking*** had been turned down by the first publisher she sent it to. It won a competition at another in 1945, and has been translated into at least a hundred languages. In 1976 it came out that she was being taxed at **102 per cent**. She wrote a fairy story for a newspaper, about a writer called **Pomperipossa** in the land of Monismania, and it became a national scandal. She also spoke up for animals, and against hitting children. A Swedish paper called her funeral the closest thing you could get to a **state funeral**.",
+      "wiki": "Astrid Lindgren",
+      "youtube": "Astrid Lindgren Pippi Longstocking",
+      "source": "https://en.wikipedia.org/wiki/Astrid_Lindgren",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-01-29-axis-of-evil",
+      "date": "2002-01-29",
+      "topic": "politics",
+      "text": "29 January saw **George W. Bush** tell Congress that Iran, Iraq and North Korea were an **axis of evil**. It was his State of the Union address, four months after the September 11 attacks. The phrase was put down to a speechwriter, **David Frum**, who had been asked in December to make the case against **Saddam Hussein** in a few sentences. He had been thinking about the Second World War, and had written of an axis of hatred, which was then improved. Iraq got the hardest words. In May another American official added Cuba, Libya and Syria to the list, and the invasion of Iraq came the year after.",
+      "wiki": "Axis of evil",
+      "youtube": "George W Bush axis of evil State of the Union 2002",
+      "source": "https://en.wikipedia.org/wiki/Axis_of_evil",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20020113/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "More Than a Woman",
+          "by": "Aaliyah"
+        },
+        {
+          "pos": 2,
+          "title": "Addicted to Bass",
+          "by": "Puretone"
+        },
+        {
+          "pos": 3,
+          "title": "Gotta Get Thru This",
+          "by": "Daniel Bedingfield"
+        },
+        {
+          "pos": 4,
+          "title": "Bad Intentions",
+          "by": "Dr. Dre featuring Knoc-turn'al"
+        },
+        {
+          "pos": 5,
+          "title": "The Whistle Song (Blow My Whistle Bitch)",
+          "by": "DJ Aligator Project"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 January, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-01-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Grand Theft Auto III",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "by": "PlayStation / PC / Game Boy Advance"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA 2002",
+          "by": "PlayStation 2 / PlayStation / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Tony Hawk's Pro Skater 3",
+          "by": "PlayStation 2 / PlayStation / Game Boy Color"
+        },
+        {
+          "pos": 5,
+          "title": "James Bond 007: Agent Under Fire",
+          "by": "PlayStation 2"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 January 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 January 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20020104&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Lord of the Rings: The Fellowship of the Ring",
+          "by": "£5,967,910, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "by": "£1,710,045, week 8"
+        },
+        {
+          "pos": 3,
+          "title": "Behind Enemy Lines",
+          "by": "£903,589, new"
+        },
+        {
+          "pos": 4,
+          "title": "Mean Machine",
+          "by": "£795,716, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Princess Diaries",
+          "by": "£721,278, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Advance Wars",
+    "developer": "Intelligent Systems",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "genre": "Turn-based strategy",
+    "headline": "War, but Portable",
+    "gameplay": "Two small countries, **Orange Star** and **Blue Moon**, are at war, and you advise one of the generals. You take turns to move your units about a map, and each has its own range, strength and supply of fuel. Your commanders are all different: **Andy** comes first, and **Max** and **Sami** later, with the choice left to you. In **fog of war** you can only see what your own men see, so it helps to stand infantry on a mountain, and to look in the woods before you walk through them.",
+    "reception": "The reviews gave it an average of **92** out of 100. *Edge* came back to it in 2013 and gave it **ten out of ten**, one of only 23 games to be given that in the magazine's first twenty years.",
+    "impact": "It came out in America on **10 September 2001**, the day before the attacks, and because of them it was held back here until January. Japan did not get it until 2004. It was the seventh in the series and the first to be sold in the West, where it did so well that Nintendo began to send over ***Fire Emblem*** too.",
+    "wiki": "Advance Wars",
+    "youtube": "Advance Wars Game Boy Advance gameplay",
+    "source": "https://en.wikipedia.org/wiki/Advance_Wars"
+  }
+};
+window.ALL_DATA['2002-02'] = {
+  "month": "2002-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-02-01-gosford-park",
+      "date": "2002-02-01",
+      "topic": "film",
+      "text": "1 February saw ***Gosford Park*** open in Britain. It is a country house murder of 1932, by an American director, **Robert Altman**, and it is less interested in who did it than in who carries the trays. Half the cast are upstairs and the rest below, among them **Maggie Smith**, Helen Mirren, Clive Owen and Stephen Fry. Altman used two cameras, both always on the move. It took more than $87 million, and only *M\\*A\\*S\\*H* had done better for him. **Julian Fellowes** won an Oscar for writing it. Later he planned a television series to go with it, which became ***Downton Abbey***.",
+      "wiki": "Gosford Park",
+      "youtube": "Gosford Park 2001 trailer",
+      "source": "https://en.wikipedia.org/wiki/Gosford_Park",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-02-09-princess-margaret",
+      "date": "2002-02-09",
+      "topic": "deaths",
+      "text": "9 February saw the death of **Princess Margaret**, the Queen's younger sister, at 71, after another stroke. She had been the glamorous one. In the 1950s she wanted to marry **Peter Townsend**, a divorced air force officer who had been on her father's staff, and gave him up under pressure from the government and the church. Her wedding in 1960 was the first royal one on television. She smoked from her teens, and kept a house on **Mustique**, on land that came as a wedding present. The funeral was fifty years to the day after her father's. She was **cremated**, which royalty seldom are, at Slough.",
+      "wiki": "Princess Margaret, Countess of Snowdon",
+      "youtube": "Princess Margaret funeral February 2002",
+      "source": "https://en.wikipedia.org/wiki/Princess_Margaret,_Countess_of_Snowdon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-02-09-pop-idol-will-young",
+      "date": "2002-02-09",
+      "topic": "music",
+      "text": "9 February saw **Will Young** win the first ***Pop Idol*** on ITV. He was 23, with a degree, and he had come second to **Gareth Gates** in the voting for much of the way. The two of them had spent the week going round the country in buses with their own faces on the side, asking for votes. He got 4.6 million of them, or 53 per cent. His first single, ***Evergreen***, sold more than 400,000 on its first day and became the fastest-selling debut there had been in Britain. One of the four judges, **Simon Cowell**, was mostly there to be rude, and was soon doing it in America.",
+      "wiki": "Will Young",
+      "youtube": "Pop Idol final 2002 Will Young Gareth Gates",
+      "source": "https://en.wikipedia.org/wiki/Will_Young",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Pop Idol",
+        "Anything Is Possible (Will Young song)"
+      ]
+    },
+    {
+      "id": "2002-02-11-cbeebies",
+      "date": "2002-02-11",
+      "topic": "film",
+      "text": "11 February saw the BBC start two television channels for children. **CBeebies** was for the smallest ones, and **CBBC** for those from six to twelve. The first four programmes on CBeebies were ***Teletubbies***, *Binka*, *Step Inside* and *Bits and Bobs*. It shuts at **seven** in the evening, by which time its viewers are supposed to be in bed, and the space then goes to a channel for grown-ups. For the first three weeks that was BBC Knowledge, and since then it has been BBC Four. There was a website from the first day too, with games, songs and things to print out. The logo lasted 21 years.",
+      "wiki": "CBeebies",
+      "youtube": "CBeebies launch 2002 idents",
+      "source": "https://en.wikipedia.org/wiki/CBeebies",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "2002 in British television"
+      ]
+    },
+    {
+      "id": "2002-02-12-milosevic-trial",
+      "date": "2002-02-12",
+      "topic": "politics",
+      "text": "12 February saw the trial of **Slobodan Milošević** begin in **The Hague**. The former president of Yugoslavia faced 66 counts of genocide, crimes against humanity and war crimes, in **Bosnia**, Croatia and Kosovo. He pleaded not guilty and defended himself, which he did at length. The whole thing had been expected to take two years. The **prosecution** alone called 295 witnesses and showed 5,000 exhibits. He had a bad heart and high blood pressure, and the court sat for four hours a day. There had been 466 days of hearings, and only 40 hours of his defence were left to run, when he was found dead in his cell in March 2006. There was no **verdict**.",
+      "wiki": "Trial of Slobodan Milošević",
+      "youtube": "Slobodan Milosevic trial The Hague 2002",
+      "source": "https://en.wikipedia.org/wiki/Trial_of_Slobodan_Milošević",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-02-16-steven-bradbury",
+      "date": "2002-02-16",
+      "topic": "sport",
+      "text": "16 February saw **Steven Bradbury** win the 1,000 metres short-track speed skating at the Winter Olympics in Salt Lake City, by being too slow to fall over. He was an Australian, the second oldest in the event, and had once broken his neck. Knowing he couldn't keep up, he stayed at the back and hoped for an **accident**. In the final he was well behind when all four of the others went down in a heap on the **last corner**, and he skated past them. It was the first Winter gold for any country in the southern hemisphere. In Australia, an unlikely success is now called **doing a Bradbury**.",
+      "wiki": "Steven Bradbury",
+      "youtube": "Steven Bradbury gold medal 2002 last man standing",
+      "source": "https://en.wikipedia.org/wiki/Steven_Bradbury",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Short-track speed skating at the 2002 Winter Olympics – Men's 1000 metres"
+      ]
+    },
+    {
+      "id": "2002-02-17-no-way-out-2002",
+      "date": "2002-02-17",
+      "topic": "wrestling",
+      "text": "17 February saw the **New World Order** arrive in the WWF, at **No Way Out** in Milwaukee. It was a gang from the rival company, WCW, and its three founders were all there: Hollywood **Hulk Hogan**, Kevin Nash and Scott Hall. In the story, Vince McMahon had hired them to destroy his own business. Hogan told the crowd that they only wanted to be given a chance. In the main event they spoiled Steve Austin's match for the title, and let **Chris Jericho** keep it. Then they held Austin down and sprayed their initials on his back in **paint**. The Rock beat The Undertaker, with some help from a lead pipe.",
+      "wiki": "No Way Out (2002)",
+      "youtube": "WWF No Way Out 2002 nWo return",
+      "source": "https://en.wikipedia.org/wiki/No_Way_Out_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "WrestleMania X8"
+      ]
+    },
+    {
+      "id": "2002-02-19-ford-dagenham",
+      "date": "2002-02-19",
+      "topic": "business",
+      "text": "19 February saw the last car come off the line at **Ford**'s factory in **Dagenham**. It was a Fiesta. The plant had gone up on the marshes by the Thames and opened in 1931, starting with a van, and it had since made 10,980,368 cars. In 1968 the sewing machinists there went on **strike** to be paid the same as the men. More than 2,000 jobs went with the cars, and it ended 90 years of Ford building them in Britain. The new **Fiesta** would come from Germany and Spain. The factory did not shut altogether, and went on making **engines**, of which it could turn out 1.4 million a year.",
+      "wiki": "Ford Dagenham",
+      "youtube": "Last Ford Fiesta Dagenham 2002",
+      "source": "https://en.wikipedia.org/wiki/Ford_Dagenham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in the United Kingdom",
+        "Barbara Castle"
+      ]
+    },
+    {
+      "id": "2002-02-21-john-thaw",
+      "date": "2002-02-21",
+      "topic": "deaths",
+      "text": "21 February saw the death of **John Thaw**, aged 60, from cancer. He was a lorry driver's son from Manchester who got into **RADA** at sixteen, two years too young. In the 1970s he was Jack Regan in ***The Sweeney***, and from 1987 he was ***Inspector Morse***. He had married **Sheila Hancock** on Christmas Eve in 1973, and all three daughters went into acting. A heavy drinker until 1995, he had smoked since he was twelve. The illness was found in June 2001. On the day before he died he signed a new contract with ITV. Morse himself had been killed off in the last episode, in 2000.",
+      "wiki": "John Thaw",
+      "youtube": "John Thaw Inspector Morse The Sweeney",
+      "source": "https://en.wikipedia.org/wiki/John_Thaw",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Inspector Morse (TV series)"
+      ]
+    },
+    {
+      "id": "2002-02-21-curling-gold",
+      "date": "2002-02-21",
+      "topic": "sport",
+      "text": "21 February saw **Rhona Martin** and her team from Scotland win the Olympic **curling** in Salt Lake City. It was Britain's first Winter gold since Torvill and Dean in 1984. They had nearly gone out in the group, and had to beat Sweden and Germany in play-offs to reach the semi-final. The final, against Switzerland, came down to Martin's **last stone**, and it was a difficult one. It went where she wanted. Back home **5.6 million** people were up late with BBC Two to see it. She had been known in Scotland for always losing in finals. In 2014 her medal was stolen from a museum in Dumfries.",
+      "wiki": "Rhona Martin",
+      "youtube": "Rhona Martin curling gold 2002 last stone",
+      "source": "https://en.wikipedia.org/wiki/Rhona_Martin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Curling at the 2002 Winter Olympics",
+        "2002 in British television"
+      ]
+    },
+    {
+      "id": "2002-02-24-blackburn-league-cup",
+      "date": "2002-02-24",
+      "topic": "sport",
+      "text": "24 February saw **Blackburn Rovers** win the League Cup, beating Tottenham 2–1 in Cardiff. There were 72,500 there to see it. **Matt Jansen** scored first, Christian Ziege equalised, and **Andy Cole** got the winner in the 68th minute after Spurs had made a mess of things at the back. **Brad Friedel**, the American goalkeeper, was the man of the match, and stopped Les Ferdinand when he was clean through. Tottenham played in yellow. The League had decided that white and pale blue, which was all they had, would both look too much like Blackburn's blue and white, so a **shirt** was made for the one afternoon.",
+      "wiki": "2002 Football League Cup final",
+      "youtube": "Blackburn Tottenham League Cup final 2002 Andy Cole",
+      "source": "https://en.wikipedia.org/wiki/2002_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-02-27-spike-milligan",
+      "date": "2002-02-27",
+      "topic": "deaths",
+      "text": "27 February saw the death of **Spike Milligan** at 83, the last of the Goons. He was born in India to an Irish father, and wrote most of ***The Goon Show***, which he said had driven him mad. In 1952 he became convinced that he had to kill **Peter Sellers**. There were also seven volumes of war memoirs, beginning with ***Adolf Hitler: My Part in His Downfall***. When Prince Charles sent him a message at an awards show, he called the heir to the throne a little grovelling bastard. He wanted his headstone to say **\"I told you I was ill\"**, and the diocese of Chichester would not have it.",
+      "wiki": "Spike Milligan",
+      "youtube": "Spike Milligan Goon Show I told you I was ill",
+      "source": "https://en.wikipedia.org/wiki/Spike_Milligan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Goon Show"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20020210/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hero",
+          "by": "Enrique Iglesias"
+        },
+        {
+          "pos": 2,
+          "title": "Hey Baby",
+          "by": "No Doubt"
+        },
+        {
+          "pos": 3,
+          "title": "Get the Party Started",
+          "by": "Pink"
+        },
+        {
+          "pos": 4,
+          "title": "Addicted to Bass",
+          "by": "Puretone"
+        },
+        {
+          "pos": 5,
+          "title": "Movies",
+          "by": "Alien Ant Farm"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (19 February, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-02-19.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Monsters, Inc.",
+          "by": "PlayStation 2 / PlayStation / PC / Game Boy Advance"
+        },
+        {
+          "pos": 2,
+          "title": "Grand Theft Auto III",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 3,
+          "title": "Max Payne",
+          "by": "PlayStation 2 / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "by": "PlayStation / PC / Game Boy Advance"
+        },
+        {
+          "pos": 5,
+          "title": "Wipeout Fusion",
+          "by": "PlayStation 2"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 February 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 February 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20020201&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Vanilla Sky",
+          "by": "£1,743,556, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Lord of the Rings: The Fellowship of the Ring",
+          "by": "£1,623,707, week 7"
+        },
+        {
+          "pos": 3,
+          "title": "Shallow Hal",
+          "by": "£1,277,183, new"
+        },
+        {
+          "pos": 4,
+          "title": "Gosford Park",
+          "by": "£837,169, new"
+        },
+        {
+          "pos": 5,
+          "title": "Training Day",
+          "by": "£739,718, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Rez",
+    "developer": "United Game Artists",
+    "publisher": "Sega",
+    "platforms": [
+      "Dreamcast",
+      "PlayStation 2"
+    ],
+    "genre": "Music rail shooter",
+    "headline": "You Can Feel the Music",
+    "gameplay": "You fly through the inside of a **computer**, shooting down what is in the way, and every shot lands on the beat. The further you go the more the **music** builds up, and the pictures, which are mostly bare lines, build up along with it. The controller shakes in time. For those who wanted more, there was a separate gadget called the **Trance Vibrator**, to be put wherever on the body the player chose. It came out in Europe on 20 February.",
+    "reception": "*Edge* reviewed both versions and preferred the one for the **PlayStation 2**, because the Dreamcast sometimes slowed down. It praised the look of the game, and the way the sound and the pictures were blended. Sales were poor nearly everywhere.",
+    "impact": "**Tetsuya Mizuguchi** got the idea at an open-air dance festival in Europe, and dedicated the game to the painter **Wassily Kandinsky**, who had written about senses running into each other. It came back in high definition in 2008, and he made a kind of sequel, *Child of Eden*.",
+    "wiki": "Rez (video game)",
+    "youtube": "Rez Dreamcast PS2 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Rez_(video_game)"
+  }
+};
+window.ALL_DATA['2002-03'] = {
+  "month": "2002-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-03-01-envisat",
+      "date": "2002-03-01",
+      "topic": "science",
+      "text": "1 March saw **Envisat** go up from French Guiana on an **Ariane 5** rocket. It belonged to the European Space Agency, and it was the biggest civilian satellite ever sent to look at the **Earth**. It went round over the poles, about 790 kilometres up, and was meant to last five years. It lasted ten, and then on 8 April 2012 it stopped answering. By that time it had cost 2.5 billion euros. It is still up there, all of it, out of control, and will take about **150 years** to come down. If something hits it first, there may be a very large cloud of **debris** to worry about.",
+      "wiki": "Envisat",
+      "youtube": "Envisat launch Ariane 5 2002",
+      "source": "https://en.wikipedia.org/wiki/Envisat",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2002-03-11-bbc-6-music",
+      "date": "2002-03-11",
+      "topic": "music",
+      "text": "11 March saw **BBC 6 Music** go on the air at seven in the morning, with a show by **Phill Jupitus**. The first record was ***Burn Baby Burn*** by Ash. It was the first national music station the BBC had started for 32 years, and it was only on digital. In 2010 the BBC proposed to **close** it, so as to leave more room for commercial stations, and there was a noisy campaign against it. By the time the BBC Trust said no, five months later, the audience had gone from under 700,000 to more than a **million**. There is no better advertisement than being told that you can't have something.",
+      "wiki": "BBC Radio 6 Music",
+      "youtube": "BBC 6 Music launch Phill Jupitus 2002",
+      "source": "https://en.wikipedia.org/wiki/BBC_Radio_6_Music",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-03-14-xbox-europe",
+      "date": "2002-03-14",
+      "topic": "games",
+      "text": "14 March saw the **Xbox** go on sale in Europe, four months after America. It was made by **Microsoft**, whose previous business had mostly been offices, and no big American company had brought out a console since the Atari Jaguar of 1993. The first controller, known as the **Duke**, was nearly three times the size of Sony's. The game to have was ***Halo***. Microsoft lost about $125 on every machine at the American price, and cut that price in April. In the end it sold 24 million of them, six million in Europe, which was more than the GameCube and far fewer than the **PlayStation 2**.",
+      "wiki": "Xbox (console)",
+      "youtube": "Xbox launch Europe March 2002",
+      "source": "https://en.wikipedia.org/wiki/Xbox_(console)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Halo: Combat Evolved"
+      ]
+    },
+    {
+      "id": "2002-03-17-wrestlemania-x8",
+      "date": "2002-03-17",
+      "topic": "wrestling",
+      "text": "17 March saw **WrestleMania X8** at the SkyDome in Toronto, with a record 68,237 people there. **Hulk Hogan** was supposed to be the villain and **The Rock** the hero, but nobody had told the Canadians, who cheered Hogan for everything he did. Hogan later said the two of them changed the match as they went along to suit. The Rock won, and then asked him to stay and pose for the crowd. John Cena is among the wrestlers who call it the greatest match there has been. The main event had to follow that, and in it **Triple H** beat Chris Jericho for the title. **The Undertaker** beat Ric Flair, and Steve Austin beat Scott Hall.",
+      "wiki": "WrestleMania X8",
+      "youtube": "WrestleMania X8 Hogan vs The Rock",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_X8",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-03-21-milly-dowler",
+      "date": "2002-03-21",
+      "topic": "politics",
+      "text": "21 March saw **Milly Dowler**, who was thirteen, disappear on her way home from school in **Walton-on-Thames**. There was a nationwide search. Her remains were found in September by people picking mushrooms in a wood in Hampshire. It was June 2011 before **Levi Bellfield**, already in prison for two other murders, was convicted. Less than two weeks later it came out that journalists from the ***News of the World*** had listened to the messages on her phone while she was missing. The paper, which was 168 years old, was closed within a week, and there was a public inquiry into the **press**.",
+      "wiki": "Murder of Milly Dowler",
+      "youtube": "Milly Dowler investigation Surrey 2002",
+      "source": "https://en.wikipedia.org/wiki/Murder_of_Milly_Dowler",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "News International phone hacking scandal",
+        "News of the World"
+      ]
+    },
+    {
+      "id": "2002-03-22-ali-g-indahouse",
+      "date": "2002-03-22",
+      "topic": "film",
+      "text": "22 March saw ***Ali G Indahouse*** open, and go in at number one with £3.2 million. **Sacha Baron Cohen** had been playing the part on Channel 4, first in *The 11 O'Clock Show*. Here the council wants to knock down the **John Nike Leisure Centre**, where Ali runs a club, and he ends up standing for Parliament in **Staines**. By the end he has saved the world, and been thrown out for the cannabis. **Martin Freeman** played his friend Ricky C. It took more than £10 million in Britain and Ireland. Baron Cohen also turns up in it as another of his characters, **Borat**, who would have a film to himself in 2006.",
+      "wiki": "Ali G Indahouse",
+      "youtube": "Ali G Indahouse trailer 2002",
+      "source": "https://en.wikipedia.org/wiki/Ali_G_Indahouse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2002-03-23-ben-hollioake",
+      "date": "2002-03-23",
+      "topic": "sport",
+      "text": "23 March saw **Ben Hollioake** killed when his car hit a wall in **Perth**, Western Australia, on the way home from a family party. He was 24, and no England Test cricketer has died younger. He was born in Australia and played for **Surrey**. At nineteen he was sent in at number three against the Australians at **Lord's**, and made 63 in 48 balls. Later that summer he and his brother **Adam** made their Test debuts in the same match, only the third pair of brothers to do that for England. He had been man of the match in a Lord's final again the summer before.",
+      "wiki": "Ben Hollioake",
+      "youtube": "Ben Hollioake Lords 1997 63",
+      "source": "https://en.wikipedia.org/wiki/Ben_Hollioake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-03-24-oscars-2002",
+      "date": "2002-03-24",
+      "topic": "film",
+      "text": "24 March saw **Halle Berry** win the Oscar for best actress, for *Monster's Ball*. No African-American had won it before. **Denzel Washington** was best actor, for *Training Day*, as Sidney Poitier had been for a film of 1963, and nobody else who wasn't white. ***A Beautiful Mind*** beat *The Lord of the Rings*, which had 13 nominations and took four. **Woody Allen**, who had never been to the ceremony, turned up to speak for New York. It lasted a record four hours and 23 minutes. Three years later Berry won a Razzie for *Catwoman*, as the year's worst actress, and went to collect it with the Oscar in her other hand.",
+      "wiki": "74th Academy Awards",
+      "youtube": "Halle Berry Oscar speech 2002",
+      "source": "https://en.wikipedia.org/wiki/74th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Halle Berry"
+      ]
+    },
+    {
+      "id": "2002-03-27-itv-digital-collapse",
+      "date": "2002-03-27",
+      "topic": "business",
+      "text": "27 March saw **ITV Digital** go into administration. It was the television service you got through an ordinary aerial, and it was losing money fast. The main cause was a deal to pay the **Football League** £315 million over three years, for matches that hardly anybody watched. Clubs had already put it in their **budgets**. The rights were sold again, to Sky, for £95 million, and in the next four years **fourteen** clubs went into administration too. The advertisements had **Johnny Vegas** in them and a knitted **Monkey**. You got a Monkey for joining. In 2007 the pair of them came back to sell tea.",
+      "wiki": "ITV Digital",
+      "youtube": "ITV Digital Monkey Johnny Vegas advert",
+      "source": "https://en.wikipedia.org/wiki/ITV_Digital",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-03-27-dudley-moore",
+      "date": "2002-03-27",
+      "topic": "deaths",
+      "text": "27 March saw the death of **Dudley Moore**, aged 66, in New Jersey. He was five feet tall, from **Dagenham**, born with club feet, and won a music scholarship to Oxford. After *Beyond the Fringe* he and **Peter Cook** were Pete and Dud, and then Derek and Clive, whom you could not play to your parents. In 1979 he became a Hollywood star, with ***10***, and *Arthur* got him an Oscar nomination. All the while he was a very good **jazz pianist**. A disease of the brain put a stop to it. The friend holding his hand reported his last words: \"I can hear the **music** all around me.\"",
+      "wiki": "Dudley Moore",
+      "youtube": "Dudley Moore Peter Cook Pete and Dud",
+      "source": "https://en.wikipedia.org/wiki/Dudley_Moore",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-03-27-billy-wilder",
+      "date": "2002-03-27",
+      "topic": "deaths",
+      "text": "27 March saw the death of **Billy Wilder**, aged 95. He was an Austrian who had been a taxi dancer in **Berlin** before he was a writer, and he went on to win seven Academy Awards in Hollywood. He made *Double Indemnity*, *Sunset Boulevard*, *The Apartment* and ***Some Like It Hot***. A Spanish director who won an Oscar in the 1990s said that he would like to believe in **God**, so as to thank him, but he only believed in Billy Wilder. Wilder rang him the next day and said it was God. His gravestone borrows from the last line of *Some Like It Hot*. It says: \"I'm a writer, but then **nobody's perfect**.\"",
+      "wiki": "Billy Wilder",
+      "youtube": "Billy Wilder Some Like It Hot nobody's perfect",
+      "source": "https://en.wikipedia.org/wiki/Billy_Wilder",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-03-30-queen-mother",
+      "date": "2002-03-30",
+      "topic": "deaths",
+      "text": "30 March saw the death of **the Queen Mother** at Royal Lodge in **Windsor**, aged 101. Her surviving daughter, the Queen, was with her, seven weeks after the other had died. She had been a widow for fifty years. In the war she would not leave London, and when Buckingham Palace was bombed she said she could now look the **East End** in the face. She was fond of horses, and of gin and Dubonnet at noon, and was believed to be overdrawn at the bank by about **£4 million**. The BBC had 1,500 complaints about its coverage, most of them from people whose usual programmes had been moved.",
+      "wiki": "Queen Elizabeth The Queen Mother",
+      "youtube": "Queen Mother dies March 2002 BBC News",
+      "source": "https://en.wikipedia.org/wiki/Queen_Elizabeth_The_Queen_Mother",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "2002 in British television",
+        "Princess Margaret, Countess of Snowdon"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20020310/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Anything Is Possible / Evergreen",
+          "by": "Will Young"
+        },
+        {
+          "pos": 2,
+          "title": "Whenever, Wherever",
+          "by": "Shakira"
+        },
+        {
+          "pos": 3,
+          "title": "Hero",
+          "by": "Enrique Iglesias"
+        },
+        {
+          "pos": 4,
+          "title": "How You Remind Me",
+          "by": "Nickelback"
+        },
+        {
+          "pos": 5,
+          "title": "Something",
+          "by": "Lasgo"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 March, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-03-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Metal Gear Solid 2",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "Gran Turismo 3",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 3,
+          "title": "Grand Theft Auto III",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 4,
+          "title": "Monsters, Inc.",
+          "by": "PlayStation 2 / PlayStation / PC / Game Boy Advance"
+        },
+        {
+          "pos": 5,
+          "title": "Medal of Honor: Allied Assault",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 March 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 March 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20020301&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ocean's Eleven",
+          "by": "£2,623,689, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Monsters, Inc.",
+          "by": "£2,330,855, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "A Beautiful Mind",
+          "by": "£1,226,446, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Ali",
+          "by": "£829,333, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Mothman Prophecies",
+          "by": "£762,516, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Halo: Combat Evolved",
+    "developer": "Bungie",
+    "publisher": "Microsoft Game Studios",
+    "platforms": [
+      "Xbox"
+    ],
+    "genre": "First-person shooter",
+    "headline": "The Ring Cycle",
+    "gameplay": "You are the **Master Chief**, a soldier in green armour, and you have crash-landed on a world in the shape of a **ring**. **Cortana**, a computer with a mind of her own, goes with you. The aliens after you are the Covenant, and further in there is something worse, called the **Flood**. You can only carry two weapons, so you have to choose. There are also **vehicles** to drive, from tanks to alien hovercraft. It came out here with the Xbox on 14 March.",
+    "reception": "The average review was **97** out of 100. *Edge* gave it **ten out of ten**, and called it the most important launch game any console had ever had.",
+    "impact": "It was first meant to be a strategy game, and was shown off by **Steve Jobs** in 1999 as something for the **Macintosh**. Then Microsoft bought the company. A million copies had gone in about five months, and more than half of all the Xboxes sold early on went home with one.",
+    "wiki": "Halo: Combat Evolved",
+    "youtube": "Halo Combat Evolved Xbox gameplay",
+    "source": "https://en.wikipedia.org/wiki/Halo:_Combat_Evolved",
+    "also": [
+      "Xbox (console)"
+    ]
+  }
+};
+window.ALL_DATA['2002-04'] = {
+  "month": "2002-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-04-06-bindaree-national",
+      "date": "2002-04-06",
+      "topic": "sport",
+      "text": "6 April saw **Bindaree** win the Grand National at 20/1, in the last hundred yards. **What's Up Boys** had gone past him over the final fence, and was three lengths clear at the **elbow**, the bend in the long run to the finish. That is usually that. But Bindaree, ridden by **Jim Culloty**, came back at him with 75 yards to go and won by a length and three-quarters. The pair of them were 27 lengths ahead of the third. Forty had set out, nine of which got no further than the first fence, and the last to finish was the eleventh.",
+      "wiki": "2002 Grand National",
+      "youtube": "Grand National 2002 Bindaree",
+      "source": "https://en.wikipedia.org/wiki/2002_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-04-09-queen-mother-funeral",
+      "date": "2002-04-09",
+      "topic": "politics",
+      "text": "9 April saw the funeral of **the Queen Mother**, which had been planned under the name of Operation Tay Bridge. The bell of **Westminster Abbey** tolled 101 times, once for each year of her life. For three days before that some 200,000 people had filed past the **coffin**, in a queue that went more than a mile along the Thames and over Lambeth Bridge, and the hall was kept open longer to let them all in. Ten million watched on television. Afterwards the wreath from her coffin was put on the tomb of the **Unknown Warrior**, as she had done with a bouquet on her wedding day in 1923.",
+      "wiki": "Death and funeral of Queen Elizabeth the Queen Mother",
+      "youtube": "Queen Mother funeral April 2002 Westminster Abbey",
+      "source": "https://en.wikipedia.org/wiki/Death_and_funeral_of_Queen_Elizabeth_the_Queen_Mother",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-04-10-beckham-metatarsal",
+      "date": "2002-04-10",
+      "topic": "sport",
+      "text": "10 April saw **David Beckham** break a bone in his left foot, and a whole country learn the word **metatarsal**. It was the second of them, and it went in a Champions League match against Deportivo de La Coruña. The man who had tackled him, **Aldo Duscher**, was from Argentina, and England were to play Argentina at the World Cup in eight weeks' time, so there were newspapers ready to think that he had done it on purpose. Beckham was the England **captain**. He got to Japan, though he missed the rest of the season with Manchester United, and it was he who scored when the two countries met.",
+      "wiki": "David Beckham",
+      "youtube": "David Beckham metatarsal 2002 Deportivo",
+      "source": "https://en.wikipedia.org/wiki/David_Beckham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 FIFA World Cup Group F",
+        "Argentina–England football rivalry"
+      ]
+    },
+    {
+      "id": "2002-04-12-bend-it-like-beckham",
+      "date": "2002-04-12",
+      "topic": "film",
+      "text": "12 April saw ***Bend It Like Beckham*** open in Britain. **Parminder Nagra** played Jess, a girl from a Sikh family in **Hounslow** who wants to play football like David Beckham, and **Keira Knightley** was the friend who gets her into a team. It was directed by **Gurinder Chadha**. The title is about his curling free kicks, and for the Americans, who might not have heard of him, somebody suggested *Move It Like Mia*. It was not taken up. The film did very well there regardless. On Boxing Day in 2010 it was shown on television in **North Korea**, the first Western film ever to be so, according to a British ambassador.",
+      "wiki": "Bend It Like Beckham",
+      "youtube": "Bend It Like Beckham trailer 2002",
+      "source": "https://en.wikipedia.org/wiki/Bend_It_Like_Beckham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-04-14-london-marathon-radcliffe",
+      "date": "2002-04-14",
+      "topic": "sport",
+      "text": "14 April saw **Paula Radcliffe** run a marathon for the first time, in London, and win it by more than three and a half minutes. Her time was two hours, 18 minutes and 56 seconds, and that was only nine seconds outside the **world record**. In the men's race **Khalid Khannouchi** of the United States beat Paul Tergat by ten seconds, with **Haile Gebrselassie** third. Khannouchi took four seconds off a world record that was already his own. In October, in Chicago, Radcliffe got the women's, and by nearly a minute and a half. There were 32,536 people who finished behind or in front of them, most of them in no hurry.",
+      "wiki": "2002 London Marathon",
+      "youtube": "Paula Radcliffe London Marathon 2002",
+      "source": "https://en.wikipedia.org/wiki/2002_London_Marathon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Paula Radcliffe"
+      ]
+    },
+    {
+      "id": "2002-04-18-thor-heyerdahl",
+      "date": "2002-04-18",
+      "topic": "deaths",
+      "text": "18 April saw the death of **Thor Heyerdahl**, aged 87. In 1947 he and five others set out from Peru on a raft made of balsa wood, the ***Kon-Tiki***, to show that people from South America could have got to **Polynesia** that way. They drifted 8,000 kilometres in 101 days, and hit a reef. This proved that it could be done, though not that anybody had. Later he crossed the Atlantic in a boat of **papyrus**, after the first one he tried took in water. All this was done by a man who had nearly drowned twice as a child, and was often afraid on his **rafts**.",
+      "wiki": "Thor Heyerdahl",
+      "youtube": "Thor Heyerdahl Kon-Tiki",
+      "source": "https://en.wikipedia.org/wiki/Thor_Heyerdahl",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-04-21-le-pen-run-off",
+      "date": "2002-04-21",
+      "topic": "politics",
+      "text": "21 April saw **Jean-Marie Le Pen**, of the National Front, come second in the first round of the election for president of **France**. Everybody had expected a final between **Jacques Chirac**, the president, and Lionel Jospin, the prime minister, but there were sixteen candidates and Jospin was third. More than a million people went out on the streets to protest. The parties of the left had to tell their voters to choose Chirac, whom they couldn't stand, and one poster put it as **\"Vote for the Crook, not the Fascist\"**. On 5 May they did, and he won with 82 per cent.",
+      "wiki": "2002 French presidential election",
+      "youtube": "Le Pen second round 21 avril 2002",
+      "source": "https://en.wikipedia.org/wiki/2002_French_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-04-21-backlash-2002",
+      "date": "2002-04-21",
+      "topic": "wrestling",
+      "text": "21 April saw **Hulk Hogan** win the WWF title again, at **Backlash** in Kansas City. He had come back to the company in February as a villain, and the crowds had cheered him all the same. The champion was **Triple H**, who had held the title for five weeks. Chris Jericho ran in to interfere, and so did **The Undertaker**, and at the end Hogan dropped his leg on Triple H and had it. Further down the bill **Brock Lesnar**, who was new, went through Jeff Hardy, until the referee stopped it. By the end of the summer he had the title himself.",
+      "wiki": "WWF Backlash (2002)",
+      "youtube": "WWF Backlash 2002 Hulk Hogan Triple H",
+      "source": "https://en.wikipedia.org/wiki/WWF_Backlash_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "WrestleMania X8",
+        "King of the Ring (2002)",
+        "No Way Out (2002)"
+      ]
+    },
+    {
+      "id": "2002-04-25-lisa-lopes",
+      "date": "2002-04-25",
+      "topic": "deaths",
+      "text": "25 April saw the death of **Lisa Lopes**, aged 30, in a car crash in **Honduras**. She was the rapper in **TLC**, who was called Left Eye, and wore a pair of glasses with one lens covered by a condom to make a point about safe sex. She wrote more of the group's songs than the other two. After a row in 1994 she put a pile of her boyfriend's new **trainers** in the bath and set light to them. The bath was fibreglass, and it melted, and then the house burned down. She was the only one killed in the crash. Some of what she had left behind was used on TLC's next album.",
+      "wiki": "Lisa Lopes",
+      "youtube": "Lisa Left Eye Lopes TLC No Scrubs",
+      "source": "https://en.wikipedia.org/wiki/Lisa_Lopes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-04-25-mark-shuttleworth",
+      "date": "2002-04-25",
+      "topic": "science",
+      "text": "25 April saw **Mark Shuttleworth** become the first African in space, at a cost to himself of about 20 million dollars. He was 28, from **South Africa**, and had sold his internet security business in 1999 for $575 million. He went up on a Russian **Soyuz**, and spent eight days at the International Space Station helping with research on AIDS. While he was there he talked by radio to **Nelson Mandela**, and to Michelle Foster, who was fourteen and dying, and who asked him to marry her. Then he came home, and started **Ubuntu**, a computer system that costs nothing.",
+      "wiki": "Mark Shuttleworth",
+      "youtube": "Mark Shuttleworth first African in space 2002",
+      "source": "https://en.wikipedia.org/wiki/Mark_Shuttleworth",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-04-26-about-a-boy",
+      "date": "2002-04-26",
+      "topic": "film",
+      "text": "26 April saw ***About a Boy*** open in Britain, with **Hugh Grant** as a man who lives without working on the royalties of his father's Christmas song, and says that he is an **island**. He goes after single mothers, and is taken over by one of their sons instead. The boy was **Nicholas Hoult**, and **Toni Collette** played the mother. It came from the novel by **Nick Hornby**, and it was directed by two brothers, Paul and Chris Weitz. Hornby thought that Badly Drawn Boy ought to write the music, and when he met the directors he found that they had already had the same idea. It took $130.5 million.",
+      "wiki": "About a Boy (film)",
+      "youtube": "About a Boy 2002 trailer Hugh Grant",
+      "source": "https://en.wikipedia.org/wiki/About_a_Boy_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-04-28-freak-like-me",
+      "date": "2002-04-28",
+      "topic": "music",
+      "text": "28 April saw the **Sugababes** get their first number one with ***Freak like Me***. It had begun as a bootleg by a producer called **Richard X**, who took an American R&B song and put it together with *Are \"Friends\" Electric?*, by **Gary Numan** and Tubeway Army, from 1979. He couldn't get leave to use the American's voice, so he had the Sugababes sing it instead. Numan was given a share of the credit for the writing. It sold 85,500 copies in its first week. A year before, the group had lost one of its three singers, and brought in **Heidi Range**.",
+      "wiki": "Freak like Me",
+      "youtube": "Sugababes Freak Like Me video",
+      "source": "https://en.wikipedia.org/wiki/Freak_like_Me",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sugababes",
+        "List of UK singles chart number ones of the 2000s"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20020414/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Unchained Melody",
+          "by": "Gareth Gates"
+        },
+        {
+          "pos": 2,
+          "title": "Lazy",
+          "by": "X-Press 2 featuring David Byrne"
+        },
+        {
+          "pos": 3,
+          "title": "Whenever, Wherever",
+          "by": "Shakira"
+        },
+        {
+          "pos": 4,
+          "title": "How You Remind Me",
+          "by": "Nickelback"
+        },
+        {
+          "pos": 5,
+          "title": "I'm Not a Girl, Not Yet a Woman",
+          "by": "Britney Spears"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 April, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-04-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Metal Gear Solid 2",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Sims: On Holiday",
+          "by": "PC"
+        },
+        {
+          "pos": 3,
+          "title": "Gran Turismo 3",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 4,
+          "title": "Grand Theft Auto III",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 5,
+          "title": "Star Wars Jedi Knight II: Jedi Outcast",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 April 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 April 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20020405&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Blade II",
+          "by": "£1,335,594, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Ice Age",
+          "by": "£1,303,006, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Ali G Indahouse",
+          "by": "£849,448, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Crossroads",
+          "by": "£843,489, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Collateral Damage",
+          "by": "£434,639, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Dungeon Siege",
+    "developer": "Gas Powered Games",
+    "publisher": "Microsoft",
+    "platforms": [
+      "PC"
+    ],
+    "genre": "Action role-playing",
+    "headline": "Never Mind the Farm",
+    "gameplay": "You are a **farmer** in the kingdom of **Ehb**, which has been invaded, and you have to walk from one end of it to the other putting a stop to it. You don't choose at the start what sort of hero to be: whatever you do most, with a sword or a bow or magic, you get better at. Others join you on the way. One of them can be a **mule**, which can't fight but carries a great deal of baggage. There are no **loading screens** at all.",
+    "reception": "The critics rated it highly. By the averages on Metacritic it was the third best **role-playing game** on a computer that year.",
+    "impact": "It was the first game from the company set up by **Chris Taylor**. It sold more than 1.7 million copies, and there were sequels. In 2007 it was made into a film by **Uwe Boll**, called *In the Name of the King*, which failed with the critics and with everybody else.",
+    "wiki": "Dungeon Siege",
+    "youtube": "Dungeon Siege 2002 PC gameplay",
+    "source": "https://en.wikipedia.org/wiki/Dungeon_Siege"
+  }
+};
+window.ALL_DATA['2002-05'] = {
+  "month": "2002-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-05-02-hangus-the-monkey",
+      "date": "2002-05-02",
+      "topic": "politics",
+      "text": "2 May saw a **monkey** elected mayor of **Hartlepool**. Inside the suit was **Stuart Drummond**, aged 28, who was H'Angus, the football club's mascot, and stood in the character. His promises included free **bananas** for schoolchildren. In a single day the odds on him went from 100-1 to 4-1. The town's MP, **Peter Mandelson**, was at the count to see the Labour man beaten, and did not look as if he was having a good time. Then the joke went on being funny for eleven years. Drummond was elected twice more, and the children did get their fruit. In 2012 the town voted to have no more mayors.",
+      "wiki": "Stuart Drummond",
+      "youtube": "H'Angus the Monkey mayor Hartlepool 2002",
+      "source": "https://en.wikipedia.org/wiki/Stuart_Drummond",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-05-03-barbara-castle",
+      "date": "2002-05-03",
+      "topic": "deaths",
+      "text": "3 May saw the death of **Barbara Castle**, aged 91. She was a Labour MP for 34 years, and when Harold Wilson made her Minister of Transport she couldn't drive. She brought in the **breathalyser**, made the 70 mile an hour limit permanent, and saw to it that new cars had **seat belts**. One man from the BBC told her on the air that she was only a woman and asked her what she knew about it. In the next year deaths on the roads fell by 16.5 per cent. When the women at Ford's in Dagenham went on strike in 1968 she took their side, and the **Equal Pay Act** followed.",
+      "wiki": "Barbara Castle",
+      "youtube": "Barbara Castle breathalyser 1967",
+      "source": "https://en.wikipedia.org/wiki/Barbara_Castle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-05-03-gamecube-europe",
+      "date": "2002-05-03",
+      "topic": "games",
+      "text": "3 May saw Nintendo's **GameCube** go on sale in Europe, nearly eight months after Japan. It was Nintendo's first console to play games off discs instead of cartridges, which had cost more to make. There was a ghost-hunting game with Mario's brother, ***Luigi's Mansion***, and Nintendo was criticised for not having a proper one with **Mario**. In that month's chart in Britain, all of the top five could be had for it, and four of them were for nothing else. It made money in Europe, though it was always behind the **PlayStation 2**.",
+      "wiki": "GameCube",
+      "youtube": "Nintendo GameCube launch Europe 2002",
+      "source": "https://en.wikipedia.org/wiki/GameCube",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Luigi's Mansion"
+      ]
+    },
+    {
+      "id": "2002-05-06-wwf-becomes-wwe",
+      "date": "2002-05-06",
+      "topic": "wrestling",
+      "text": "6 May saw the **World Wrestling Federation** change its name to World Wrestling Entertainment. The **World Wildlife Fund**, which has the panda, had taken it to court over the letters WWF, and won. The company said that it gave them a chance to put more stress on the entertainment. Two days earlier the last show under the old name had been held in London: at **Insurrextion**, for British viewers only, Triple H beat **The Undertaker**. On the aeroplane home there was so much bad behaviour that it is known as the plane ride from hell, and **Scott Hall** and Curt Hennig were sacked.",
+      "wiki": "WWE",
+      "youtube": "WWF Get The F Out WWE 2002",
+      "source": "https://en.wikipedia.org/wiki/WWE",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Insurrextion (2002)",
+        "World Wide Fund for Nature"
+      ]
+    },
+    {
+      "id": "2002-05-06-pim-fortuyn",
+      "date": "2002-05-06",
+      "topic": "politics",
+      "text": "6 May saw **Pim Fortuyn** shot dead in a car park in **Hilversum**, where he had been giving a radio interview. It was nine days before the Dutch election, in which his new party was doing very well. He was a former professor, 54 and openly gay, who wanted an end to immigration by Muslims. The man who killed him was **Volkert van der Graaf**, a campaigner for the environment and animals, who was given eighteen years. Leaving wars out of it, the **Netherlands** had had no political murder to speak of since 1672. The voting went ahead, and Fortuyn's party came second without him.",
+      "wiki": "Assassination of Pim Fortuyn",
+      "youtube": "Pim Fortuyn assassination 2002 Hilversum",
+      "source": "https://en.wikipedia.org/wiki/Assassination_of_Pim_Fortuyn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Pim Fortuyn"
+      ]
+    },
+    {
+      "id": "2002-05-08-arsenal-double",
+      "date": "2002-05-08",
+      "topic": "sport",
+      "text": "8 May saw **Arsenal** win the league at **Old Trafford**, the ground of Manchester United. **Sylvain Wiltord** scored the only goal, after a shot by Freddie Ljungberg had been saved. Four days before that they had beaten **Chelsea** 2–0 to win the FA Cup, so they had the Double, the third in the club's history and the second in four years. They didn't lose away from home all season, and they scored in every one of their **38** games, which nobody had ever done. In the end they were seven points clear. The season before they had been second to United, by ten.",
+      "wiki": "2001–02 Arsenal F.C. season",
+      "youtube": "Arsenal win league at Old Trafford 2002 Wiltord",
+      "source": "https://en.wikipedia.org/wiki/2001–02_Arsenal_F.C._season",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 FA Cup final"
+      ]
+    },
+    {
+      "id": "2002-05-10-potters-bar-crash",
+      "date": "2002-05-10",
+      "topic": "politics",
+      "text": "10 May saw seven people killed in a train crash at **Potters Bar** in Hertfordshire. The 12.45 from King's Cross to King's Lynn was going over a set of **points** when they moved, and the last carriage left the rails altogether. One of the dead was a woman of 80 who was hit by falling masonry from a bridge. Another was **Austen Kark**, a broadcaster, whose wife, the writer **Nina Bawden**, was badly hurt. Nuts on the points had come loose. **Jarvis**, the firm that looked after them, suggested sabotage, and no good evidence was ever found of that. In 2011 Network Rail was fined £3 million.",
+      "wiki": "Potters Bar rail accidents",
+      "youtube": "Potters Bar rail crash 2002",
+      "source": "https://en.wikipedia.org/wiki/Potters_Bar_rail_accidents",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-05-14-we-will-rock-you",
+      "date": "2002-05-14",
+      "topic": "music",
+      "text": "14 May saw ***We Will Rock You*** open at the Dominion Theatre in London. It had the songs of **Queen** and a story by **Ben Elton**, about some rebels called the Bohemians in a future where nobody is allowed proper music. The critics hated it, nearly all of them. The public were not reading the critics. It ran for twelve years and 4,600 performances, longer than anything else ever put on at the **Dominion**, and closed on 31 May 2014. Now and then **Brian May** would come up through the floor in a cloud of smoke, and play the solo in *Bohemian Rhapsody* himself.",
+      "wiki": "We Will Rock You (musical)",
+      "youtube": "We Will Rock You musical Dominion Theatre 2002",
+      "source": "https://en.wikipedia.org/wiki/We_Will_Rock_You_(musical)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-05-15-zidane-volley",
+      "date": "2002-05-15",
+      "topic": "sport",
+      "text": "15 May saw **Zinedine Zidane** score one of the great goals. It was at **Hampden Park** in Glasgow, in the final of the Champions League, and it was 1–1, with half-time almost there. He hit it on the volley, with his left foot, into the top corner. **Real Madrid** won 2–1, and it was their ninth European Cup. The losers were **Bayer Leverkusen**, who had never been in the final before. They had also come second in the German league that spring, and lost the German cup final, and five of them were about to lose the final of the **World Cup** as well.",
+      "wiki": "2002 UEFA Champions League final",
+      "youtube": "Zidane volley 2002 Champions League final Hampden",
+      "source": "https://en.wikipedia.org/wiki/2002_UEFA_Champions_League_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-05-16-attack-of-the-clones",
+      "date": "2002-05-16",
+      "topic": "film",
+      "text": "16 May saw ***Attack of the Clones*** open, the fifth *Star Wars* film to be made and the second in the story. **George Lucas** had shot it with digital cameras instead of on film. It has a love affair, whose dialogue many of the critics called stiff, and a fight with lightsabers between **Yoda** and **Christopher Lee**, who was in his late seventies and had a stunt double for the energetic parts. Yoda was no longer a puppet, but the computer people made his ears jiggle as if he were. It was the first *Star Wars* film not to be the most successful of its year. ***Spider-Man*** beat it.",
+      "wiki": "Star Wars: Episode II – Attack of the Clones",
+      "youtube": "Star Wars Attack of the Clones trailer",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_–_Attack_of_the_Clones",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in film"
+      ]
+    },
+    {
+      "id": "2002-05-23-roy-keane-saipan",
+      "date": "2002-05-23",
+      "topic": "sport",
+      "text": "23 May saw **Roy Keane** sent home from the World Cup before it had started. He was the captain of the Republic of Ireland, who were training on the Pacific island of **Saipan**, and he had told a newspaper what he thought of the arrangements. The manager, **Mick McCarthy**, had a word with him about it in front of the team, and got a great many back, few of them printable. The prime minister himself tried to make peace. Keane stayed in Cheshire and walked his dog, **Triggs**, past the photographers. There has since been a comic play about it, with Romans, and in 2025 a film with **Steve Coogan**.",
+      "wiki": "Saipan incident",
+      "youtube": "Roy Keane Mick McCarthy Saipan 2002",
+      "source": "https://en.wikipedia.org/wiki/Saipan_incident",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-05-24-falkirk-wheel",
+      "date": "2002-05-24",
+      "topic": "science",
+      "text": "24 May saw the Queen open the **Falkirk Wheel**, which picks up boats from one canal and turns them over to another. There had once been eleven locks to climb between the **Forth and Clyde** and the Union, and nothing at all since the 1930s. Because a floating boat pushes out its own weight of water, the two sides always balance, and half a turn takes about as much power as boiling eight **kettles**. The designer had worked out the gears with his daughter's **Lego**. The opening should have been a month sooner, but vandals had got in and flooded it, and that cost £350,000 to put right.",
+      "wiki": "Falkirk Wheel",
+      "youtube": "Falkirk Wheel opening Queen 2002",
+      "source": "https://en.wikipedia.org/wiki/Falkirk_Wheel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20020512/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "If Tomorrow Never Comes",
+          "by": "Ronan Keating"
+        },
+        {
+          "pos": 2,
+          "title": "Kiss Kiss",
+          "by": "Holly Valance"
+        },
+        {
+          "pos": 3,
+          "title": "DJ",
+          "by": "H & Claire"
+        },
+        {
+          "pos": 4,
+          "title": "One Step Closer",
+          "by": "S Club Juniors"
+        },
+        {
+          "pos": 5,
+          "title": "Follow Da Leader",
+          "by": "Nigel & Marvin"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (13 May, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-05-13.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "2002 FIFA World Cup",
+          "by": "PlayStation 2 / Xbox / PlayStation / GameCube / PC"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars Rogue Squadron II: Rogue Leader",
+          "by": "GameCube"
+        },
+        {
+          "pos": 3,
+          "title": "Luigi's Mansion",
+          "by": "GameCube"
+        },
+        {
+          "pos": 4,
+          "title": "Super Monkey Ball",
+          "by": "GameCube"
+        },
+        {
+          "pos": 5,
+          "title": "Sonic Adventure 2: Battle",
+          "by": "GameCube"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 May 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 May 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20020503&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "About a Boy",
+          "by": "£2,239,288, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Panic Room",
+          "by": "£2,022,582, new"
+        },
+        {
+          "pos": 3,
+          "title": "Bend It Like Beckham",
+          "by": "£839,505, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Scorpion King",
+          "by": "£545,406, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Showtime",
+          "by": "£486,753, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Elder Scrolls III: Morrowind",
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda Softworks",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "genre": "Role-playing",
+    "headline": "Go Anywhere, Read Anything",
+    "gameplay": "You come off a prison ship on to an island called **Vvardenfell**, answer a few questions about who you are, and are let go. There is a main story, about an old **prophecy**, but nobody makes you follow it, and when it is over the game carries on. Whatever you do often, you improve at. There are more than 300 **books** lying about that you can actually read, and some of them make you cleverer. In the middle is a volcano, and its **ash storms** blow over everything.",
+    "reception": "*Xbox Nation* liked the sheer size of it, and thought that was the thing that would **sell** it, but complained about slowness and long journeys.",
+    "impact": "By August 2005 it had sold more than **four million** copies. A year after it came out it was still among the ten best sellers on the Xbox, and only *Halo* had managed that before. Some of the people who love it have been rebuilding the whole thing for modern computers, as a project called **OpenMW**.",
+    "wiki": "The Elder Scrolls III: Morrowind",
+    "youtube": "Morrowind gameplay 2002",
+    "source": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_III:_Morrowind"
+  }
+};
+window.ALL_DATA['2002-06'] = {
+  "month": "2002-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-06-03-party-at-the-palace",
+      "date": "2002-06-03",
+      "topic": "music",
+      "text": "3 June saw **Brian May** play *God Save the Queen* on the electric guitar from the roof of **Buckingham Palace**. It was the start of a pop concert for the Queen's fifty years on the throne. About two million people had applied for tickets, and there was room for 12,000 in the garden. **Ozzy Osbourne** did *Paranoid*, with Phil Collins on the drums. Paul McCartney finished it off. The Prince of Wales called his mother \"Mummy\" from the stage, and the crowd loved it. She was driven to St Paul's in the **Gold State Coach** the next day, and a million people came to the Mall, where **Concorde** flew over.",
+      "wiki": "Party at the Palace",
+      "youtube": "Brian May roof Buckingham Palace 2002 God Save the Queen",
+      "source": "https://en.wikipedia.org/wiki/Party_at_the_Palace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Golden Jubilee of Elizabeth II"
+      ]
+    },
+    {
+      "id": "2002-06-07-england-beat-argentina",
+      "date": "2002-06-07",
+      "topic": "sport",
+      "text": "7 June saw England beat **Argentina** 1–0 at the World Cup in Japan. **Michael Owen** was brought down just before half-time by Mauricio Pochettino, and **David Beckham** took the penalty. Four years before, he had been sent off against the same team and blamed for England going out, and eight weeks before he had broken his foot. It went in, and that was felt to have made up for it. The match was at the **Sapporo Dome**. Argentina had been among the favourites and did not get out of the group. **Sweden** won it, with England second.",
+      "wiki": "2002 FIFA World Cup Group F",
+      "youtube": "Beckham penalty Argentina 2002 Sapporo",
+      "source": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_Group_F",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Argentina–England football rivalry",
+        "David Beckham"
+      ]
+    },
+    {
+      "id": "2002-06-08-lewis-tyson",
+      "date": "2002-06-08",
+      "topic": "sport",
+      "text": "8 June saw **Lennox Lewis** knock out **Mike Tyson** in the eighth round in **Memphis**. At the press conference to announce the fight, in January, there had been a brawl on the stage, during which Tyson bit Lewis on the leg. Lewis had to have a tetanus injection. After that Nevada would not give Tyson a licence, and nor would several other states, until Memphis offered 12 million dollars to have them. Tyson won the first round and not much else. It took $106.9 million from people paying to watch at home in **America**, which was a record at the time.",
+      "wiki": "Lennox Lewis vs. Mike Tyson",
+      "youtube": "Lennox Lewis vs Mike Tyson 2002 knockout",
+      "source": "https://en.wikipedia.org/wiki/Lennox_Lewis_vs._Mike_Tyson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-06-08-saturday-night-takeaway",
+      "date": "2002-06-08",
+      "topic": "film",
+      "text": "8 June saw ITV begin ***Ant & Dec's Saturday Night Takeaway***, a live show with something of *Noel's House Party* about it and something of *Opportunity Knocks*. The prizes were whatever had been in the **adverts** during some programme that week, so that what you could win depended on who had been advertising. Over the years there were tricks on celebrities, and two very young look-alikes called **Little Ant and Dec**. The big ones were also in that week's **singles chart**, at number four, with *We're on the Ball*. The show was still going in 2024, with a gap of four years in the middle.",
+      "wiki": "Ant & Dec's Saturday Night Takeaway",
+      "youtube": "Ant and Dec Saturday Night Takeaway 2002 series 1",
+      "source": "https://en.wikipedia.org/wiki/Ant_&_Dec's_Saturday_Night_Takeaway",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2002-06-10-captain-cyborg",
+      "date": "2002-06-10",
+      "topic": "science",
+      "text": "10 June saw **Kevin Warwick**, a professor at Reading, wired up to his wife. In March surgeons in Oxford had put a hundred tiny electrodes into the nerves of his left wrist. With them he had made a **robot arm** copy the movements of his own, and had been joined to the internet in New York. His wife had a simpler set put in, and this was the first time that the **nervous systems** of two people had been joined by a machine. The idea was that one day it might be a kind of **telepathy**. An earlier implant had opened doors for him and turned on the lights. One website had already named him **Captain Cyborg**.",
+      "wiki": "Kevin Warwick",
+      "youtube": "Kevin Warwick Project Cyborg 2002",
+      "source": "https://en.wikipedia.org/wiki/Kevin_Warwick",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "2002 in science",
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-06-14-spider-man-2002",
+      "date": "2002-06-14",
+      "topic": "film",
+      "text": "14 June saw ***Spider-Man*** open in Britain, where it was number one for three weeks. **Tobey Maguire** played him, and **Kirsten Dunst** kissed him upside down in the rain. In America it had been the first film ever to take 100 million dollars in a weekend. An early poster was withdrawn because it had the **Twin Towers** reflected in his eye. Here it was rated **12**, for its violence, which meant that nobody under twelve could see it at all. At the end of August the rule was changed so that they could go in with a grown-up, as a **12A**, and Sony put the film out again.",
+      "wiki": "Spider-Man (2002 film)",
+      "youtube": "Spider-Man 2002 trailer Tobey Maguire",
+      "source": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-06-16-elvis-vs-jxl",
+      "date": "2002-06-16",
+      "topic": "music",
+      "text": "16 June saw **Elvis Presley** go back to number one, nearly 25 years after his death. *A Little Less Conversation* had been a very minor hit in 1968. A Dutch producer called **Junkie XL** put new drums behind it for a **Nike** advertisement during the World Cup, and it came out as a single. For this one he was only JXL, a name he used where the word junkie might offend people. It was top for four weeks here, and a hit all over the world. In October it was put on the end of an album of Elvis's own **number ones**, as the 31st and last track, at the very last minute.",
+      "wiki": "A Little Less Conversation",
+      "youtube": "Elvis vs JXL A Little Less Conversation",
+      "source": "https://en.wikipedia.org/wiki/A_Little_Less_Conversation",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Tom Holkenborg",
+        "List of UK singles chart number ones of the 2000s"
+      ]
+    },
+    {
+      "id": "2002-06-21-ronaldinho-seaman",
+      "date": "2002-06-21",
+      "topic": "sport",
+      "text": "21 June saw England knocked out of the World Cup by **Brazil**, 2–1, in the quarter-final. **Michael Owen** had put them in front, and Rivaldo equalised just before the interval. Then, early in the second half, **Ronaldinho** took a free kick from forty yards out. It took **David Seaman** completely by surprise. He had come off his line, and it curled over him into the top corner. Ronaldinho was sent off seven minutes later, but against ten men England could do nothing with it. Seaman blamed himself. He was 38, and had won more caps for England than any **goalkeeper** but Peter Shilton.",
+      "wiki": "2002 FIFA World Cup knockout stage",
+      "youtube": "Ronaldinho free kick Seaman 2002",
+      "source": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_knockout_stage",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ronaldinho",
+        "David Seaman"
+      ]
+    },
+    {
+      "id": "2002-06-23-king-of-the-ring-2002",
+      "date": "2002-06-23",
+      "topic": "wrestling",
+      "text": "23 June saw **Brock Lesnar** win the **King of the Ring** tournament in Columbus, Ohio, by beating Rob Van Dam in the final. The prize was a match for the championship at SummerSlam. **Kurt Angle** had lost his hair in a match the month before and was going about in a wig held on with headgear. **Hulk Hogan** pulled it off, but then Angle made him give up in an ankle lock. In the main event **The Undertaker** kept the title against Triple H, though The Rock had come along to join in, and had hit the wrong man with a **chair**.",
+      "wiki": "King of the Ring (2002)",
+      "youtube": "WWE King of the Ring 2002 Brock Lesnar",
+      "source": "https://en.wikipedia.org/wiki/King_of_the_Ring_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Judgment Day (2002)"
+      ]
+    },
+    {
+      "id": "2002-06-25-worldcom",
+      "date": "2002-06-25",
+      "topic": "business",
+      "text": "25 June saw **WorldCom**, the second-biggest long-distance telephone company in America, own up to an enormous **fraud**. Ordinary running costs had been put down as investments, to make it look as if the business was making money. One of its own auditors, **Cynthia Cooper**, had been told to leave the matter alone, so her team went through the computers at night. They found $3.8 billion of it, and the final figure was more like **11 billion**. The company went bankrupt in July. Its boss, **Bernard Ebbers**, was sent to prison for 25 years. The auditors from outside had been Arthur Andersen, who had also done **Enron**.",
+      "wiki": "WorldCom scandal",
+      "youtube": "WorldCom scandal 2002 Bernie Ebbers",
+      "source": "https://en.wikipedia.org/wiki/WorldCom_scandal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "MCI Inc."
+      ]
+    },
+    {
+      "id": "2002-06-27-john-entwistle",
+      "date": "2002-06-27",
+      "topic": "deaths",
+      "text": "27 June saw the death of **John Entwistle**, the bass player of **The Who**, in a hotel room in Las Vegas. He was 57, and the band's American tour was to begin there the next day. It was a heart attack, brought on by **cocaine**. Bill Wyman said he was the quietest man in private and the loudest on stage. He was the only one of them who had been trained in **music**, and played the French horn on the records as well. He wrote ***Boris the Spider***. Four days later the band were on stage at the Hollywood Bowl with another bass player, and his collection of guitars was sold to pay the tax.",
+      "wiki": "John Entwistle",
+      "youtube": "John Entwistle bass solo The Who",
+      "source": "https://en.wikipedia.org/wiki/John_Entwistle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-06-30-world-cup-final-2002",
+      "date": "2002-06-30",
+      "topic": "sport",
+      "text": "30 June saw **Brazil** win the World Cup for the fifth time, beating **Germany** 2–0 in Yokohama. **Ronaldo** scored both. The German goalkeeper, **Oliver Kahn**, had been beaten only once in the whole competition, but he couldn't hold a shot by Rivaldo, and Ronaldo was there. He called it his only mistake in the finals. The second came from a pass that Rivaldo let run through his **legs**. Four years earlier Ronaldo had had a fit a few hours before the final, and Brazil had lost. The two countries had won seven World Cups between them, and until then had never played each other in one.",
+      "wiki": "2002 FIFA World Cup final",
+      "youtube": "2002 World Cup final Ronaldo Brazil Germany",
+      "source": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20020609/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Light My Fire",
+          "by": "Will Young"
+        },
+        {
+          "pos": 2,
+          "title": "Without Me",
+          "by": "Eminem"
+        },
+        {
+          "pos": 3,
+          "title": "Just a Little",
+          "by": "Liberty X"
+        },
+        {
+          "pos": 4,
+          "title": "We're on the Ball",
+          "by": "Ant & Dec"
+        },
+        {
+          "pos": 5,
+          "title": "If Tomorrow Never Comes",
+          "by": "Ronan Keating"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (14 June, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-06-14.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Medal of Honor: Frontline",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "Spider-Man",
+          "by": "PlayStation 2 / Xbox / GameCube / Game Boy Advance"
+        },
+        {
+          "pos": 3,
+          "title": "2002 FIFA World Cup",
+          "by": "PlayStation 2 / Xbox / PlayStation / GameCube / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Grand Theft Auto III",
+          "by": "PlayStation 2 / PC"
+        },
+        {
+          "pos": 5,
+          "title": "Final Fantasy X",
+          "by": "PlayStation 2"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 June 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 June 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20020607&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars: Episode II – Attack of the Clones",
+          "by": "£2,058,716, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Unfaithful",
+          "by": "£779,335, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Time Machine",
+          "by": "£619,921, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "40 Days and 40 Nights",
+          "by": "£612,874, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Snow Dogs",
+          "by": "£561,897, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Medal of Honor: Frontline",
+    "developer": "EA Los Angeles",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "genre": "First-person shooter",
+    "headline": "The Longest Day, Again",
+    "gameplay": "It starts in the sea off **Omaha Beach** on D-Day, with people being shot on every side of you. After that Lieutenant **Jimmy Patterson** goes off on his own. He gets into a U-boat, puts on a **disguise** to rescue an agent from a German headquarters, and chases an SS officer on to an armoured train. At the end there is a secret **jet fighter**, and the best thing to do with it turns out to be to steal it.",
+    "reception": "The reviews were generally favourable. On this site's charts for Britain it is **number one** in June, in July and again in August.",
+    "impact": "It was the first of the series made without **Steven Spielberg**, who had thought it up. By July 2006 it had sold 2.5 million copies in the United States alone, and earned 95 million dollars. The music was by **Michael Giacchino**.",
+    "wiki": "Medal of Honor: Frontline",
+    "youtube": "Medal of Honor Frontline PS2 Omaha Beach gameplay",
+    "source": "https://en.wikipedia.org/wiki/Medal_of_Honor:_Frontline"
+  }
+};
+window.ALL_DATA['2002-07'] = {
+  "month": "2002-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-07-01-uberlingen-collision",
+      "date": "2002-07-01",
+      "topic": "politics",
+      "text": "1 July saw two aircraft collide in the dark over **Überlingen**, in the south of Germany, and all 71 people on them die. One was a cargo plane. The other was Russian, and had 46 schoolchildren from the city of **Ufa** on it, on their way to the seaside in Spain. In the control room in **Zurich** there was one man on duty, Peter Nielsen, because his colleague was having a rest. The telephones were being mended, and he had another plane to deal with. The warning system on the Russian plane said to climb, and he had told it to descend. In 2004 he was murdered by a man whose wife and two **children** had been on board.",
+      "wiki": "2002 Überlingen mid-air collision",
+      "youtube": "Überlingen mid-air collision 2002 documentary",
+      "source": "https://en.wikipedia.org/wiki/2002_Überlingen_mid-air_collision",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-07-03-steve-fossett",
+      "date": "2002-07-03",
+      "topic": "science",
+      "text": "3 July saw **Steve Fossett** float back over **Australia**, having gone all the way round the world alone in a balloon. No one had done that before, in a balloon or in anything else, without stopping. He had set out from the west of the country on 19 June, in ***Spirit of Freedom***, which was ten storeys high, and it took him just over thirteen days. It was his sixth attempt. On an earlier one, in 1998, he fell five miles into the **Coral Sea**, and had to wait 72 hours to be fetched. He was a businessman from Chicago. In 2005 he did it in an **aeroplane** as well. He was killed flying in 2007.",
+      "wiki": "Steve Fossett",
+      "youtube": "Steve Fossett balloon Spirit of Freedom 2002",
+      "source": "https://en.wikipedia.org/wiki/Steve_Fossett",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-07-03-thatcher-statue",
+      "date": "2002-07-03",
+      "topic": "politics",
+      "text": "3 July saw a man knock the head off **Margaret Thatcher**. It was the marble one, in the art gallery at the **Guildhall** in London, and it was worth £150,000. **Paul Kelleher**, who worked in the theatre, had come in with a cricket bat down his trousers. The bat was no use, so he picked up a metal pole that was holding up the rope round it. Then he waited for the police, and told them that he thought it looked better like that. The jury at his first **trial** couldn't agree about it. The second one could, and he got three months. When the next statue was ordered, it was in **bronze**.",
+      "wiki": "Statue of Margaret Thatcher (London Guildhall)",
+      "youtube": "Paul Kelleher Margaret Thatcher statue decapitated",
+      "source": "https://en.wikipedia.org/wiki/Statue_of_Margaret_Thatcher_(London_Guildhall)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-07-07-wimbledon-2002",
+      "date": "2002-07-07",
+      "topic": "sport",
+      "text": "7 July saw **Lleyton Hewitt** win Wimbledon, the first Australian to do so since 1987. He beat **David Nalbandian** of Argentina and lost only six games. It had been a bad fortnight for famous people. **Pete Sampras**, who had won it seven times, went out in the second round to a man ranked 145th, and never came back. Andre Agassi was beaten on his second outing too. **Tim Henman** reached the semi-final, and met Hewitt there. In the women's final **Serena Williams** beat her sister **Venus**, who had won the last two. She became the world number one by doing it, and hadn't lost a set.",
+      "wiki": "2002 Wimbledon Championships",
+      "youtube": "Lleyton Hewitt Wimbledon 2002 final",
+      "source": "https://en.wikipedia.org/wiki/2002_Wimbledon_Championships",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 Wimbledon Championships – Men's singles",
+        "2002 Wimbledon Championships – Women's singles"
+      ]
+    },
+    {
+      "id": "2002-07-13-baltic-gateshead",
+      "date": "2002-07-13",
+      "topic": "science",
+      "text": "13 July saw the **Baltic** open its doors in **Gateshead**, at midnight, because the man in charge thought that would be more dramatic. It is an art gallery on the south bank of the Tyne with no collection of its own, so that everything in it is only visiting. Until 1984 it had been a **flour mill**, built for Joseph Rank. It had taken ten years to plan and cost £50 million, of which £33.4 million came from the **lottery**. More than 35,000 people came in the first week. They had been hoping for 250,000 in a year, and got a **million**. By 2012 there had been four million.",
+      "wiki": "Baltic Centre for Contemporary Art",
+      "youtube": "Baltic Gateshead opening 2002",
+      "source": "https://en.wikipedia.org/wiki/Baltic_Centre_for_Contemporary_Art",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2002-07-19-alan-lomax",
+      "date": "2002-07-19",
+      "topic": "music",
+      "text": "19 July saw the death of **Alan Lomax**, aged 87. He spent his life going about with a machine that filled the boot of his car, recording people who sang and played **folk music** and the blues. In Mississippi he went looking for Robert Johnson, and was told that he was dead, but that there was somebody else he might try, called **Muddy Waters**. He also helped **Woody Guthrie** and **Lead Belly** to be heard. He had a hand in choosing the music that was sent into space on the *Voyager* craft in 1977, in case there was anybody out there. He never made any **money** from it to speak of.",
+      "wiki": "Alan Lomax",
+      "youtube": "Alan Lomax field recordings Lead Belly",
+      "source": "https://en.wikipedia.org/wiki/Alan_Lomax",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-07-21-vengeance-2002",
+      "date": "2002-07-21",
+      "topic": "wrestling",
+      "text": "21 July saw **The Rock** win the championship for a seventh time, which was a record, at **Vengeance** in Detroit. It was a match for three. **The Undertaker** had the title, **Kurt Angle** was the other one, and they all spent some time using each other's favourite moves. The Rock pinned Angle. Earlier **Brock Lesnar**, who had already won himself a chance at the title in August, fought Rob Van Dam and was disqualified when his manager pulled the referee out of the ring. **John Cena**, in his first pay-per-view match, was put in with Chris Jericho, and won.",
+      "wiki": "Vengeance (2002)",
+      "youtube": "WWE Vengeance 2002 The Rock Undertaker Kurt Angle",
+      "source": "https://en.wikipedia.org/wiki/Vengeance_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "King of the Ring (2002)"
+      ]
+    },
+    {
+      "id": "2002-07-22-rio-ferdinand",
+      "date": "2002-07-22",
+      "topic": "sport",
+      "text": "22 July saw **Rio Ferdinand** move from Leeds United to **Manchester United** for about £30 million, a British record. He had been one before. When Leeds bought him from West Ham it was for £18 million, and that was a record too. **Leeds** were in a bad way for money, and he had had a very good World Cup in the middle of England's defence. He said years later that he had sat in the chairman's office for nearly **six hours** until he was let go. He was out for eight months from January 2004, for missing a drugs test. He stayed until 2014.",
+      "wiki": "Rio Ferdinand",
+      "youtube": "Rio Ferdinand signs Manchester United 2002",
+      "source": "https://en.wikipedia.org/wiki/Rio_Ferdinand",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-07-23-rowan-williams",
+      "date": "2002-07-23",
+      "topic": "politics",
+      "text": "23 July saw **Rowan Williams** chosen as the next Archbishop of **Canterbury**. He was already the Archbishop of Wales. No one since the **Reformation** had been given the job from outside the Church of England. He is a theologian and a poet, and translates other people's poems too. Some of the newspapers got hold of the idea that he was mixed up with pagans. It was the **Gorsedd of Bards**, which looks after Welsh writing and holds ceremonies like those of the druids, but isn't a religion. He took over from George Carey in December, was enthroned in February, and did it for **ten years**.",
+      "wiki": "Rowan Williams",
+      "youtube": "Rowan Williams Archbishop of Canterbury 2002",
+      "source": "https://en.wikipedia.org/wiki/Rowan_Williams",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-07-25-commonwealth-games-manchester",
+      "date": "2002-07-25",
+      "topic": "sport",
+      "text": "25 July saw the **Commonwealth Games** open in **Manchester**. **Steve Redgrave** hit a big drum to start it. The baton had been carried round 23 countries and by 5,000 people in Britain, and the last of them was **Kirsty Howard**, who was six and had been born with her heart back to front. **David Beckham** walked with her to give it to the Queen. There were events for **disabled** athletes that counted in the medal table. The swimmer Ian Thorpe won six golds. When it was over the new stadium was turned into a football ground, and **Manchester City** moved in.",
+      "wiki": "2002 Commonwealth Games",
+      "youtube": "Manchester 2002 Commonwealth Games opening ceremony Kirsty Howard",
+      "source": "https://en.wikipedia.org/wiki/2002_Commonwealth_Games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Kirsty Howard",
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-07-26-big-brother-3",
+      "date": "2002-07-26",
+      "topic": "film",
+      "text": "26 July saw **Kate Lawler** win ***Big Brother***, and £70,000, the first woman to do so. Up to ten million people were watching. For part of the time the house had been divided into a rich side and a poor side. The person everyone remembers did not win. **Jade Goody** thought that **Cambridge** was in London, and when she was told that it was in East Anglia she took that for somewhere abroad, and called it East Angular. The newspapers were horrible about her. She went on to have her own programmes, and her own perfume, and to die of **cancer** at 27, very publicly, in 2009.",
+      "wiki": "Big Brother (British TV series) series 3",
+      "youtube": "Big Brother 3 2002 Kate Lawler winner Jade Goody",
+      "source": "https://en.wikipedia.org/wiki/Big_Brother_(British_TV_series)_series_3",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jade Goody",
+        "2002 in British television"
+      ]
+    },
+    {
+      "id": "2002-07-28-quecreek-rescue",
+      "date": "2002-07-28",
+      "topic": "politics",
+      "text": "28 July saw nine coal miners brought up alive from the **Quecreek** mine in Pennsylvania, after 77 hours. They had dug through into an old mine next door, which was full of **water**, and which the map showed wrongly. The rescuers drilled a narrow hole and pumped **air** down it to the men, and then began a wide one, until the drill broke and 18 hours were lost. The miners sat back to back to keep warm, and shared a **corned beef** sandwich that had come floating by, still dry. Then they were hauled up in a steel cage. It was ten miles from where one of the September 11 planes had come down.",
+      "wiki": "Quecreek Mine rescue",
+      "youtube": "Quecreek mine rescue 2002",
+      "source": "https://en.wikipedia.org/wiki/Quecreek_Mine_rescue",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20020714/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Anyone of Us (Stupid Mistake)",
+          "by": "Gareth Gates"
+        },
+        {
+          "pos": 2,
+          "title": "The Logical Song",
+          "by": "Scooter"
+        },
+        {
+          "pos": 3,
+          "title": "A Little Less Conversation",
+          "by": "Elvis vs JXL"
+        },
+        {
+          "pos": 4,
+          "title": "Foolish",
+          "by": "Ashanti"
+        },
+        {
+          "pos": 5,
+          "title": "Here I Am",
+          "by": "Bryan Adams"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 July, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-07-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Medal of Honor: Frontline",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "Spider-Man",
+          "by": "PlayStation 2 / Xbox / GameCube / Game Boy Advance"
+        },
+        {
+          "pos": 3,
+          "title": "Grand Theft Auto III",
+          "by": "PlayStation 2 / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Warcraft III: Reign of Chaos",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "Neverwinter Nights",
+          "by": "PC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 July 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 July 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20020705&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Minority Report",
+          "by": "£4,506,315, new"
+        },
+        {
+          "pos": 2,
+          "title": "Spider-Man",
+          "by": "£1,452,348, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Spirit: Stallion of the Cimarron",
+          "by": "£719,681, new"
+        },
+        {
+          "pos": 4,
+          "title": "Murder by Numbers",
+          "by": "£376,311, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Star Wars: Episode II – Attack of the Clones",
+          "by": "£318,345, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Warcraft III: Reign of Chaos",
+    "developer": "Blizzard Entertainment",
+    "publisher": "Blizzard Entertainment",
+    "platforms": [
+      "PC"
+    ],
+    "genre": "Real-time strategy",
+    "headline": "Orcs, Elves and an Argument",
+    "gameplay": "You collect **gold** and timber, build a base, train an army and send it to knock down somebody else's. There are four sides to choose from, the **Humans** and the Orcs, whom people knew from before, and the **Night Elves** and the Undead. What was new was the **heroes**, who are stronger than the others and learn things as they go. Some of the Night Elves can't be seen after dark if they keep still. It was the first of the series in three dimensions, and it came out here on 5 July.",
+    "reception": "The average review was **92** out of 100. It sold a million copies in its first month, faster than any **computer game** before it, and in all 4.4 million were sent to the shops.",
+    "impact": "It came with a tool for making your own maps, and what people made with it turned out to matter more than the game. One was **Defense of the Ancients**, which led to *Dota 2* and *League of Legends*. Others were about defending a place with towers, and there have been a great many games like that since.",
+    "wiki": "Warcraft III: Reign of Chaos",
+    "youtube": "Warcraft III Reign of Chaos gameplay",
+    "source": "https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos"
+  }
+};
+window.ALL_DATA['2002-08'] = {
+  "month": "2002-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-08-02-barrow-legionnaires",
+      "date": "2002-08-02",
+      "topic": "science",
+      "text": "2 August saw the first death in an outbreak of **Legionnaires' disease** in **Barrow-in-Furness**. There were 172 cases, and seven people died, which made it the second worst in Britain. It came from the air conditioning at **Forum 28**, an arts centre run by the council, which had been badly looked after and blew its steam out over a busy alley in the middle of the town. The borough was the first public body in the country to be charged with corporate **manslaughter**. It was cleared of that in 2006, and so was the council's senior architect, but both were fined, and the coroner had some hard things to say about how the place had been run.",
+      "wiki": "2002 Barrow-in-Furness legionellosis outbreak",
+      "youtube": "Barrow in Furness legionnaires outbreak 2002",
+      "source": "https://en.wikipedia.org/wiki/2002_Barrow-in-Furness_legionellosis_outbreak",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-08-02-men-in-black-2",
+      "date": "2002-08-02",
+      "topic": "film",
+      "text": "2 August saw ***Men in Black II*** open in Britain, and take £6.2 million in its first weekend. **Will Smith** has to find **Tommy Lee Jones**, who has had his memory wiped and forgotten all about aliens, and get it back for him. Frank the Pug was given a bigger part. The ending had been filmed in front of the **World Trade Center**, and after September 11 it had to be done again at the Statue of Liberty. **Michael Jackson** turns up as himself, asking to be made an agent. The critics said it wasn't as good as the first one. It took $445 million regardless.",
+      "wiki": "Men in Black II",
+      "youtube": "Men in Black II trailer 2002",
+      "source": "https://en.wikipedia.org/wiki/Men_in_Black_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "List of 2002 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-08-04-soham",
+      "date": "2002-08-04",
+      "topic": "politics",
+      "text": "4 August saw two girls of ten, **Holly Wells** and **Jessica Chapman**, go missing from **Soham** in Cambridgeshire, during a family barbecue. It was one of the biggest searches there has been in Britain. They were found on 17 August. **Ian Huntley**, a school caretaker, was convicted of murdering them in December 2003, and told that he would serve at least forty years. It then came out that he had been reported to the police before, more than once, and that nobody had passed it on when he got the job. There was a public **inquiry**, and it was hard on two police forces.",
+      "wiki": "Soham murders",
+      "youtube": "Soham investigation 2002 news",
+      "source": "https://en.wikipedia.org/wiki/Soham_murders",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-08-04-darius-colourblind",
+      "date": "2002-08-04",
+      "topic": "music",
+      "text": "4 August saw **Darius Danesh** go to number one with ***Colourblind***, and stay there for two weeks. He had first been seen on television the year before, in *Popstars*, and he hadn't got into the group. After that he was in ***Pop Idol***, and was offered a recording contract by **Simon Cowell**. He said no to it. Instead he signed up with the producer Steve Lillywhite, and *Colourblind* was a song he had written himself. Later he was in *Chicago* and *Guys and Dolls* in the **West End**. When he died in 2022, aged 41, the record went back up the charts for downloads and sales.",
+      "wiki": "Darius Campbell Danesh",
+      "youtube": "Darius Colourblind video",
+      "source": "https://en.wikipedia.org/wiki/Darius_Campbell_Danesh",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-08-12-european-floods",
+      "date": "2002-08-12",
+      "topic": "politics",
+      "text": "12 August saw the main railway station in **Dresden** close, because there was a river in it, five feet deep. It had rained for a week over the middle of Europe, and 232 people were killed in the floods. The **Elbe** rose at Dresden to 9.4 metres, which was a record, and the paintings in the Zwinger palace had to be saved from it. In **Prague** they were thought to be the worst floods the city had ever had. Some 40,000 people were moved out, and 19 stations of the underground were under water. **Gaston**, a seal from the zoo there, swam down the rivers as far as Dresden, where he was caught, and died.",
+      "wiki": "2002 European floods",
+      "youtube": "Prague Dresden floods August 2002",
+      "source": "https://en.wikipedia.org/wiki/2002_European_floods",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Dresden Hauptbahnhof",
+        "Prague Metro",
+        "Prague Zoo"
+      ]
+    },
+    {
+      "id": "2002-08-18-round-round",
+      "date": "2002-08-18",
+      "topic": "music",
+      "text": "18 August saw the **Sugababes** back at number one with ***Round Round***, the second time running, after *Freak like Me* in the spring. It is a record with a lot of people behind it. The beat came from a tune called *Tango Forte* by a German group, **Dublex Inc.**, and the Germans had got part of that from *Whatever Lola Wants*, as played by Les Baxter. So the list of writers was a long one, and it still left him out. Three of the names on it were **Mutya**, Keisha and Heidi. It was there for a week. In time it was a **gold** record, and it did well in Australia too.",
+      "wiki": "Round Round",
+      "youtube": "Sugababes Round Round video",
+      "source": "https://en.wikipedia.org/wiki/Round_Round",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Freak like Me",
+        "Sugababes"
+      ]
+    },
+    {
+      "id": "2002-08-25-im-a-celebrity",
+      "date": "2002-08-25",
+      "topic": "film",
+      "text": "25 August saw ITV put eight celebrities in the jungle and call it ***I'm a Celebrity... Get Me Out of Here!*** Ant and Dec were there to laugh at them. The first of the **trials** went to Tara Palmer-Tomkinson, and in the days that followed they had Buried Alive, Pig Chase, Hell Holes and Sneaky Snake Run, which were much as they sound. **Uri Geller** was the first to be voted out, and hadn't seen it coming. After two weeks the winner was **Tony Blackburn**, who had 55 per cent of the vote and had raised £184,000 for the National Autistic Society.",
+      "wiki": "I'm a Celebrity...Get Me Out of Here! (British TV series) series 1",
+      "youtube": "I'm a Celebrity Get Me Out of Here series 1 2002",
+      "source": "https://en.wikipedia.org/wiki/I'm_a_Celebrity...Get_Me_Out_of_Here!_(British_TV_series)_series_1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Tony Blackburn"
+      ]
+    },
+    {
+      "id": "2002-08-25-summerslam-2002",
+      "date": "2002-08-25",
+      "topic": "wrestling",
+      "text": "25 August saw **Brock Lesnar** beat **The Rock** for the championship at **SummerSlam** on Long Island. Nobody so young had ever held it. The Rock threw his manager, **Paul Heyman**, through a table, which did no good. Also there was **Shawn Michaels**, who had not wrestled for four years because of his back. He and Triple H had a street fight with a ladder, and he won it. Afterwards **Triple H** hit him with a sledgehammer, twice, and he was taken away on a stretcher.",
+      "wiki": "SummerSlam (2002)",
+      "youtube": "SummerSlam 2002 Brock Lesnar The Rock",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-08-26-earth-summit-2002",
+      "date": "2002-08-26",
+      "topic": "politics",
+      "text": "26 August saw the **Earth Summit** begin in **Johannesburg**, ten years after the one in Rio. It went on until 4 September. The day after it opened there was an agreement to bring back the world's **fish** by 2015. President **Bush** stayed away, and some groups of American conservatives wrote to thank him for it. Colin Powell came for the end of it, and gave his speech, it is said, with his aeroplane already on the runway. What was left when they had all gone home was the Johannesburg **Declaration**, and a plan for doing what had been declared.",
+      "wiki": "Earth Summit 2002",
+      "youtube": "Johannesburg World Summit on Sustainable Development 2002",
+      "source": "https://en.wikipedia.org/wiki/Earth_Summit_2002",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-08-26-rush-of-blood",
+      "date": "2002-08-26",
+      "topic": "music",
+      "text": "26 August saw **Coldplay** bring out their second album, ***A Rush of Blood to the Head***. The first had made them famous. For this one Chris Martin and the guitarist, Jonny Buckland, began by themselves in **Liverpool**, and only at weekends. It has *In My Place*, *The Scientist* and ***Clocks*** on it, and it went to number one in twelve countries. Two million were sent out in the first week. *Clocks* won a **Grammy** as the record of the year. In Britain it has sold more than three million, which nothing else of theirs has done, and it was among the ten biggest albums of the century as of 2021.",
+      "wiki": "A Rush of Blood to the Head",
+      "youtube": "Coldplay A Rush of Blood to the Head The Scientist",
+      "source": "https://en.wikipedia.org/wiki/A_Rush_of_Blood_to_the_Head",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-08-31-dick-and-dom",
+      "date": "2002-08-31",
+      "topic": "film",
+      "text": "31 August saw the first ***Dick and Dom in da Bungalow***, which went on for three hours on weekend mornings. There were six children, two presenters who behaved worse than they did, and a great deal of **muck**. Whoever had the fewest points was sent to the toilet to be gunged. In **Bogies**, the two of them would go into a museum or a restaurant and take turns to say the word, a bit louder each time, until one was too embarrassed. In 2005 a Conservative MP, **Peter Luff**, complained about it in the House of Commons. It finished the next year, after five series.",
+      "wiki": "Dick & Dom in da Bungalow",
+      "youtube": "Dick and Dom in da Bungalow Bogies",
+      "source": "https://en.wikipedia.org/wiki/Dick_&_Dom_in_da_Bungalow",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-08-31-lionel-hampton",
+      "date": "2002-08-31",
+      "topic": "deaths",
+      "text": "31 August saw the death of **Lionel Hampton**, aged 94. He was a drummer, until a recording session in 1930 when **Louis Armstrong** heard him copy one of his solos on the **vibraphone**, note for note, and asked him to keep doing it. He joined **Benny Goodman**'s group in the days when black and white musicians did not often appear together, then in 1940 left to have a big band of his own. *Flying Home* was its best-known number. His flat burned down in 1997 with all his **awards** in it, and he got out. The first President Bush spoke at his funeral.",
+      "wiki": "Lionel Hampton",
+      "youtube": "Lionel Hampton Flying Home vibraphone",
+      "source": "https://en.wikipedia.org/wiki/Lionel_Hampton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20020811/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Colourblind",
+          "by": "Darius"
+        },
+        {
+          "pos": 2,
+          "title": "In My Place",
+          "by": "Coldplay"
+        },
+        {
+          "pos": 3,
+          "title": "Like a Prayer",
+          "by": "Mad'House"
+        },
+        {
+          "pos": 4,
+          "title": "Anyone of Us (Stupid Mistake)",
+          "by": "Gareth Gates"
+        },
+        {
+          "pos": 5,
+          "title": "Black Suits Comin' (Nod Ya Head)",
+          "by": "Will Smith featuring Tra-Knox"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (13 August, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-08-13.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Medal of Honor: Frontline",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "Gran Turismo Concept",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 3,
+          "title": "Grand Theft Auto III",
+          "by": "PlayStation 2 / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Spider-Man",
+          "by": "PlayStation 2 / Xbox / GameCube / Game Boy Advance"
+        },
+        {
+          "pos": 5,
+          "title": "Prisoner of War",
+          "by": "PlayStation 2 / Xbox"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 August 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 August 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20020802&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Men in Black II",
+          "by": "£6,191,428, new"
+        },
+        {
+          "pos": 2,
+          "title": "Austin Powers in Goldmember",
+          "by": "£3,232,906, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Scooby-Doo",
+          "by": "£1,162,816, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Minority Report",
+          "by": "£813,593, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Stuart Little 2",
+          "by": "£813,065, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mafia",
+    "developer": "Illusion Softworks",
+    "publisher": "Gathering of Developers",
+    "platforms": [
+      "PC"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Mind the Speed Limit",
+    "gameplay": "It is 1930, and you are **Tommy Angelo**, a taxi driver in the city of **Lost Heaven**, until some gangsters get into your cab with other people shooting at them. After that you work for them. You can drive 51 kinds of car, or take public transport. The **police** will stop you for speeding or going through a red light and give you a fine, and if you hit something it hurts. There are chases, a motor race, a bank to rob, and long talks in between.",
+    "reception": "In the **Czech Republic**, where it was made, the reviews were as good as they could be, and the readers of one website voted it the best game ever made there.",
+    "impact": "By August 2007 it had sold more than **two million** copies. It was moved to the PlayStation 2 and Xbox in 2004, and there have been sequels.",
+    "wiki": "Mafia (video game)",
+    "youtube": "Mafia 2002 PC gameplay",
+    "source": "https://en.wikipedia.org/wiki/Mafia_(video_game)"
+  }
+};
+window.ALL_DATA['2002-09'] = {
+  "month": "2002-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-09-01-atomic-kitten-tide",
+      "date": "2002-09-01",
+      "topic": "music",
+      "text": "1 September saw **Atomic Kitten** go to number one with ***The Tide Is High***, as **Blondie** had done in 1980. It was written by **John Holt**, and his group the Paragons recorded it in Jamaica in 1967. Atomic Kitten put a new bit in the middle and made up a simple dance. One newspaper named it among the five worst **cover versions** there had been, and the public bought 145,000 of it in the first week. It was top for three weeks, and it was the last of the group's three **number ones**. It sold 1.5 million round the world.",
+      "wiki": "The Tide Is High",
+      "youtube": "Atomic Kitten The Tide Is High video",
+      "source": "https://en.wikipedia.org/wiki/The_Tide_Is_High",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "List of UK singles chart number ones of the 2000s"
+      ]
+    },
+    {
+      "id": "2002-09-13-signs",
+      "date": "2002-09-13",
+      "topic": "film",
+      "text": "13 September saw ***Signs*** open in Britain. **Mel Gibson** is a priest who has given up being one since his wife was killed. He lives on a farm with his two children and his brother, who is **Joaquin Phoenix**, and one morning there is an enormous pattern in the maize. It was written and directed by **M. Night Shyamalan**, who had made *The Sixth Sense*, and it's about the end of the world as seen from one farmhouse. The visitors turn out not to like **water**. It took $408 million, though some of the critics were not happy with the plot.",
+      "wiki": "Signs (film)",
+      "youtube": "Signs 2002 trailer Mel Gibson",
+      "source": "https://en.wikipedia.org/wiki/Signs_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "List of 2002 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-09-16-channel-five-five",
+      "date": "2002-09-16",
+      "topic": "film",
+      "text": "16 September saw **Channel 5** drop the word Channel, and the figure, and become **Five**. It was five years old. This cost several million pounds, and **Trevor Beattie**, the advertising man, was in charge of it. There was a new logo that slid in from the left. In 2010 the station was bought by **Richard Desmond**, whose own newspaper asked, \"Five what?\" He put the name back to Channel 5 the following February. Since then it has gone round again, and in 2025 it became just **5**, which is where a person might have started.",
+      "wiki": "Channel 5 (British TV channel)",
+      "youtube": "Channel 5 becomes Five 2002 rebrand",
+      "source": "https://en.wikipedia.org/wiki/Channel_5_(British_TV_channel)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2002-09-22-countryside-march",
+      "date": "2002-09-22",
+      "topic": "politics",
+      "text": "22 September saw some 400,000 people march through London on behalf of the **countryside**. It was called the **Liberty and Livelihood** march, and it was one of the largest of its kind there had been. The **Countryside Alliance** had organised it. It was for rural Britain in general, and against the plan to ban hunting with dogs in particular. The organisers asked the government for a considered response. The government considered it, and the **Hunting Act** became law in 2004 and came in the following February.",
+      "wiki": "Countryside Alliance",
+      "youtube": "Liberty and Livelihood march London 2002",
+      "source": "https://en.wikipedia.org/wiki/Countryside_Alliance",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-09-22-unforgiven-2002",
+      "date": "2002-09-22",
+      "topic": "wrestling",
+      "text": "22 September saw **Brock Lesnar** and **The Undertaker** both be disqualified at **Unforgiven** in Los Angeles, which meant that Lesnar was still the champion. The Undertaker went on hitting him afterwards, and threw him through part of the **set**. By now there were two champions. The company had divided itself into two halves, with a television programme each, and when Lesnar went over to one of them the other had been left without. So **Triple H** had simply been given a new title, on *Raw*, at the beginning of the month. He kept it here against **Rob Van Dam**.",
+      "wiki": "Unforgiven (2002)",
+      "youtube": "WWE Unforgiven 2002 Brock Lesnar Undertaker",
+      "source": "https://en.wikipedia.org/wiki/Unforgiven_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2002-09-24-september-dossier",
+      "date": "2002-09-24",
+      "topic": "politics",
+      "text": "24 September saw Parliament called back to hear about **Iraq**. The government had published a **dossier** on the weapons that Saddam Hussein was supposed to have, and Tony Blair said in the introduction that some of them could be ready within **45 minutes** of an order. *The Sun* told its readers that Britons were 45 minutes from doom. The claim had only been about weapons for the battlefield. The invasion came six months later. In 2003 the BBC reported that the dossier had been made to sound worse than it was, and one of the people it had talked to, **David Kelly**, killed himself. There was an inquiry.",
+      "wiki": "September Dossier",
+      "youtube": "Tony Blair September dossier 2002 45 minutes",
+      "source": "https://en.wikipedia.org/wiki/September_Dossier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-09-28-currie-major",
+      "date": "2002-09-28",
+      "topic": "politics",
+      "text": "28 September saw **Edwina Currie** let the country know that she had had an affair with **John Major**. It had gone on for four years, from 1984 to 1988, when she was a backbencher and he was a government whip, and both were married to other people. It was in her **diaries**, which were being published. Until then she had been best known for resigning over **eggs**. Major said that he was ashamed of it, and that his wife had known for years and forgiven him. Currie said that he hadn't been ashamed of it at the time. In 2004 somebody wrote a **play** about it.",
+      "wiki": "Edwina Currie",
+      "youtube": "Edwina Currie John Major affair 2002",
+      "source": "https://en.wikipedia.org/wiki/Edwina_Currie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "John Major"
+      ]
+    },
+    {
+      "id": "2002-09-29-ryder-cup-2002",
+      "date": "2002-09-29",
+      "topic": "sport",
+      "text": "29 September saw Europe win the **Ryder Cup** at **The Belfry**, by 15½ to 12½. It had been put off for a year because of September 11, though the display boards still said 2001. The sides were level when the last day began. The European captain, **Sam Torrance**, sent his best players out early, and the American one kept his for the end, by which time it was too late to matter. **Phillip Price** beat Phil Mickelson. Then **Paul McGinley** had a putt of ten feet on the last green for the half point that would win it, and in it went.",
+      "wiki": "2002 Ryder Cup",
+      "youtube": "2002 Ryder Cup Paul McGinley winning putt",
+      "source": "https://en.wikipedia.org/wiki/2002_Ryder_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20020915/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Tide Is High (Get the Feeling)",
+          "by": "Atomic Kitten"
+        },
+        {
+          "pos": 2,
+          "title": "Got to Have Your Love",
+          "by": "Liberty X"
+        },
+        {
+          "pos": 3,
+          "title": "Papa Don't Preach",
+          "by": "Kelly Osbourne"
+        },
+        {
+          "pos": 4,
+          "title": "Nessaja",
+          "by": "Scooter"
+        },
+        {
+          "pos": 5,
+          "title": "I Love It When We Do",
+          "by": "Ronan Keating"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (16 September, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-09-16.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Stuntman",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "Turok: Evolution",
+          "by": "PlayStation 2 / Xbox / Game Boy Advance"
+        },
+        {
+          "pos": 3,
+          "title": "Grand Theft Auto III",
+          "by": "PlayStation 2 / PC"
+        },
+        {
+          "pos": 4,
+          "title": "Medieval: Total War",
+          "by": "PC"
+        },
+        {
+          "pos": 5,
+          "title": "TOCA Race Driver",
+          "by": "PlayStation 2"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 September 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 September 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20020906&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Bourne Identity",
+          "by": "£2,150,511, new"
+        },
+        {
+          "pos": 2,
+          "title": "Insomnia",
+          "by": "£841,000, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Guru",
+          "by": "£655,188, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Importance of Being Earnest",
+          "by": "£554,413, new"
+        },
+        {
+          "pos": 5,
+          "title": "Men in Black II",
+          "by": "£472,961, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Battlefield 1942",
+    "developer": "Digital Illusions CE",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "PC"
+    ],
+    "genre": "First-person shooter",
+    "headline": "Room for Everybody",
+    "gameplay": "Two armies fight over a piece of the **Second World War**, such as Wake Island or El Alamein. There are points on the map to capture, and holding one lets your side come back to life there. You can be a scout, an assault soldier, a **medic**, an engineer, or somebody with a rocket for tanks. You can also get into the **tanks**, and the planes. It can be played alone against the computer, but the point of it is to play against other people on the **internet**.",
+    "reception": "The reviews were generally favourable. *IGN* praised it for playing with others, and thought it left **a lot to be desired** if you were alone.",
+    "impact": "It was made in Sweden by a team of **fourteen**, who had wanted to do it for the GameCube. By 2004 it had sold more than three million copies. It was the first of the *Battlefield* games, and there have been many more.",
+    "wiki": "Battlefield 1942",
+    "youtube": "Battlefield 1942 gameplay Wake Island",
+    "source": "https://en.wikipedia.org/wiki/Battlefield_1942"
+  }
+};
+window.ALL_DATA['2002-10'] = {
+  "month": "2002-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-10-07-quaoar",
+      "date": "2002-10-07",
+      "topic": "science",
+      "text": "7 October saw the announcement of a new world, a long way out beyond Neptune. Two American astronomers, **Chad Trujillo** and **Michael Brown**, had found it in June, as a dim thing creeping across some pictures of the stars. It is about half as wide as **Pluto**, and nothing so large had been found in the Solar System since Pluto was. They named it **Quaoar**, which has three syllables, after a creator in the stories of the **Tongva** people of Los Angeles, and they rang up some of the Tongva first to ask if they minded. It has turned out to have a moon and two rings.",
+      "wiki": "Quaoar",
+      "youtube": "Quaoar dwarf planet discovery Mike Brown",
+      "source": "https://en.wikipedia.org/wiki/Quaoar",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-10-12-bali-bombings",
+      "date": "2002-10-12",
+      "topic": "politics",
+      "text": "12 October saw bombs go off in two crowded bars at **Kuta**, on the island of **Bali**, and 202 people killed. Most of them were on holiday. There were 88 **Australians**, 38 Indonesians, and more than twenty people from Britain. A man blew himself up in Paddy's Pub, and when others ran out into the road to see what had happened there was a van full of explosives waiting outside the **Sari Club**. It was the work of Islamist terrorists, and three of them were executed for it in 2008. There was a service at **St Paul's** Cathedral on 25 October. A memorial stands where Paddy's Pub was.",
+      "wiki": "2002 Bali bombings",
+      "youtube": "Bali bombing 2002 memorial Kuta",
+      "source": "https://en.wikipedia.org/wiki/2002_Bali_bombings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-10-13-ketchup-song",
+      "date": "2002-10-13",
+      "topic": "music",
+      "text": "13 October saw ***The Ketchup Song*** go to number one, from a Spanish group called **Las Ketchup**. The chorus is not in Spanish, and it isn't in anything else either. It's about a young man named **Diego** who goes into a nightclub, where the disc jockey puts on his favourite record, *Rapper's Delight*, and he sings along to it, making the words up as best he can. What he comes out with is the chorus. Some people decided that there were messages from the **devil** in it. It was number one in at least twenty countries in Europe, and had sold twelve million by **2014**.",
+      "wiki": "The Ketchup Song (Aserejé)",
+      "youtube": "Las Ketchup The Ketchup Song Aserejé video",
+      "source": "https://en.wikipedia.org/wiki/The_Ketchup_Song_(Aserejé)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "List of UK singles chart number ones of the 2000s"
+      ]
+    },
+    {
+      "id": "2002-10-13-radcliffe-chicago",
+      "date": "2002-10-13",
+      "topic": "sport",
+      "text": "13 October saw **Paula Radcliffe** run the **Chicago Marathon** in 2 hours, 17 minutes and 18 seconds, faster than any woman had before, by a minute and a half. It was her second marathon. She had won the first, in **London** in April, and in between she had won the 5,000 metres at the Commonwealth Games. She has asthma, and took up running at seven because her father did it. In December she was the BBC's **Sports Personality of the Year**. The next April, in London, she took nearly two minutes more off the record, and that one stood for **sixteen years**.",
+      "wiki": "Paula Radcliffe",
+      "youtube": "Paula Radcliffe Chicago Marathon 2002 world record",
+      "source": "https://en.wikipedia.org/wiki/Paula_Radcliffe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in British television"
+      ]
+    },
+    {
+      "id": "2002-10-14-stormont-suspended",
+      "date": "2002-10-14",
+      "topic": "politics",
+      "text": "14 October saw the Northern Ireland Assembly suspended, over a story that the **IRA** had been running a spy ring at **Stormont**. The police had raided the offices of **Sinn Féin** ten days before, and three men were charged. One was **Denis Donaldson**, who ran the party's office there. Three years later the charges were dropped, and it came out that there had been a spy after all. It was Donaldson, and he had been working for the British for twenty years. He said that the ring was a fiction. He was murdered in 2006. The Assembly was shut for nearly **five years**.",
+      "wiki": "Stormontgate",
+      "youtube": "Stormontgate Denis Donaldson 2002 assembly suspended",
+      "source": "https://en.wikipedia.org/wiki/Stormontgate",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-10-19-rooney-arsenal",
+      "date": "2002-10-19",
+      "topic": "sport",
+      "text": "19 October saw **Wayne Rooney** score for **Everton** in the last minute against **Arsenal**, and win the match. He was sixteen, and it was five days before his birthday. Arsenal had not been beaten for thirty games. He was from Croxteth, in Liverpool, and nobody younger had scored in the **Premier League**, though three people have since. He was playing for **England** by February. In time he won the league five times with Manchester United, and he is the only player to have got 200 goals and 100 assists in it.",
+      "wiki": "Wayne Rooney",
+      "youtube": "Wayne Rooney goal v Arsenal 2002 Everton",
+      "source": "https://en.wikipedia.org/wiki/Wayne_Rooney",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "2002–03 Everton F.C. season"
+      ]
+    },
+    {
+      "id": "2002-10-20-top-gear-returns",
+      "date": "2002-10-20",
+      "topic": "film",
+      "text": "20 October saw ***Top Gear*** come back to BBC Two as something different. The old one had mostly reviewed cars. **Jeremy Clarkson** and the producer, Andy Wilman, had thought up a new one, at an **aerodrome** in Surrey, where famous people were timed going round a track in a **Suzuki Liana**. The other presenters were **Richard Hammond** and Jason Dawe, who was gone after one series and replaced by James May. They couldn't find a racing driver who was used to talking on camera, so they had one who never spoke at all, and called him **the Stig**.",
+      "wiki": "Top Gear (2002 TV series)",
+      "youtube": "Top Gear 2002 first episode Jeremy Clarkson",
+      "source": "https://en.wikipedia.org/wiki/Top_Gear_(2002_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "2002 in British television"
+      ]
+    },
+    {
+      "id": "2002-10-20-no-mercy-2002",
+      "date": "2002-10-20",
+      "topic": "wrestling",
+      "text": "20 October saw **Brock Lesnar** beat **The Undertaker** at **No Mercy** in Arkansas, in the kind of match called **Hell in a Cell**. The Undertaker had gone into the match with a broken hand, and there had been an argument beforehand about whether he could wear the **plaster**. He was allowed to, and hit Lesnar with it until he bled. Lesnar kicked the hand, got the plaster off, and won. Earlier **Triple H** beat Kane, and the two titles that they held between them were made into one. **Kurt Angle** and Chris Benoit became the first holders of a new championship for teams.",
+      "wiki": "No Mercy (2002)",
+      "youtube": "WWE No Mercy 2002 Brock Lesnar Undertaker Hell in a Cell",
+      "source": "https://en.wikipedia.org/wiki/No_Mercy_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-10-23-moscow-theatre-siege",
+      "date": "2002-10-23",
+      "topic": "politics",
+      "text": "23 October saw gunmen from **Chechnya** come into a theatre in **Moscow**, during the second act of a show called *Nord-Ost*, and take 912 people prisoner. They wanted the Russian army to leave their country. There were women among them as well as men, and they had bombs. It went on until the morning of 26 October, when the security services put **gas** into the building and then stormed it. All forty of the attackers were killed. So were **132** of the hostages, nearly all by the gas. The authorities would not say at the time what it was. It is thought to have been related to **fentanyl**.",
+      "wiki": "Moscow theater hostage crisis",
+      "youtube": "Moscow theatre siege 2002 Nord-Ost documentary",
+      "source": "https://en.wikipedia.org/wiki/Moscow_theater_hostage_crisis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-10-24-washington-snipers",
+      "date": "2002-10-24",
+      "topic": "politics",
+      "text": "24 October saw the police arrest two people asleep in a car at a rest stop in **Maryland**. For three weeks someone had been shooting strangers round **Washington**, one at a time, as they filled up with petrol, or sat on a bench, or cleaned the car. Ten had been killed. The two were **John Allen Muhammad**, who was 41, and Lee Boyd **Malvo**, who was 17, and the boot of their old blue Chevrolet had been altered so that a person could lie in it and fire. They had killed others before that October. Muhammad was executed in **2009**, and Malvo was sent to prison for life.",
+      "wiki": "D.C. sniper attacks",
+      "youtube": "DC sniper 2002 arrest news",
+      "source": "https://en.wikipedia.org/wiki/D.C._sniper_attacks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-10-25-richard-harris",
+      "date": "2002-10-25",
+      "topic": "deaths",
+      "text": "25 October saw the death of **Richard Harris**, aged 72. He came from **Limerick**, and played rugby there when he was young. He was King Arthur in *Camelot* and Cromwell in *Cromwell*, and in 1968 he had a hit with ***MacArthur Park***, which lasts for seven minutes. Lately he had been **Dumbledore** in the *Harry Potter* films. He said that he took the part because his granddaughter, who was eleven, told him she would never speak to him again if he didn't. The second one had not come out yet. As he was being wheeled out of the **Savoy** Hotel, he remarked that it was the food.",
+      "wiki": "Richard Harris",
+      "youtube": "Richard Harris interview MacArthur Park",
+      "source": "https://en.wikipedia.org/wiki/Richard_Harris",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-10-30-freeview",
+      "date": "2002-10-30",
+      "topic": "tech",
+      "text": "30 October saw **Freeview** begin, very early in the morning. **ITV Digital** had tried to sell people television through an ordinary aerial, and had collapsed in the spring. The **BBC** and a company named Crown Castle took over the space it had left, together with Sky, and gave it away. You needed a box, but if you still had one from ITV Digital that would do. On the first day there were new channels called UK History and The Hits, and people could now see **BBC Parliament** as well as hear it. Almost **ten million** homes were thought to be using Freeview years afterwards.",
+      "wiki": "Freeview (UK)",
+      "youtube": "Freeview launch 2002",
+      "source": "https://en.wikipedia.org/wiki/Freeview_(UK)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in British television",
+        "ITV Digital"
+      ]
+    },
+    {
+      "id": "2002-10-30-deayton-sacked",
+      "date": "2002-10-30",
+      "topic": "film",
+      "text": "30 October saw **Angus Deayton** lose his job on ***Have I Got News for You***, which he had presented since it began in 1990. In May the *News of the World* had said that he took cocaine and went with prostitutes. **Paul Merton** and **Ian Hislop** made fun of him about it on the programme, and he carried on. But in the autumn there was more in the papers, and it's hard to be rude about the news when you are in it. Two days later Merton was in the chair. Since then there has been a different **guest** each week. One of the early ones was **Boris Johnson**.",
+      "wiki": "Angus Deayton",
+      "youtube": "Have I Got News for You Angus Deayton 2002 Paul Merton",
+      "source": "https://en.wikipedia.org/wiki/Angus_Deayton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "2002 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20021013/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Ketchup Song (Aserejé)",
+          "by": "Las Ketchup"
+        },
+        {
+          "pos": 2,
+          "title": "New Direction",
+          "by": "S Club Juniors"
+        },
+        {
+          "pos": 3,
+          "title": "The Long and Winding Road / Suspicious Minds",
+          "by": "Will Young & Gareth Gates"
+        },
+        {
+          "pos": 4,
+          "title": "Complicated",
+          "by": "Avril Lavigne"
+        },
+        {
+          "pos": 5,
+          "title": "All My Life",
+          "by": "Foo Fighters"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (22 October, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-10-22.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hitman 2: Silent Assassin",
+          "by": "PlayStation 2 / Xbox / PC"
+        },
+        {
+          "pos": 2,
+          "title": "The Sims: Unleashed",
+          "by": "PC"
+        },
+        {
+          "pos": 3,
+          "title": "Super Mario Sunshine",
+          "by": "GameCube"
+        },
+        {
+          "pos": 4,
+          "title": "This Is Football 2003",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 5,
+          "title": "Burnout 2: Point of Impact",
+          "by": "PlayStation 2"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 October 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 October 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20021004&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Lilo & Stitch",
+          "by": "£1,516,249, new"
+        },
+        {
+          "pos": 2,
+          "title": "My Big Fat Greek Wedding",
+          "by": "£1,394,953, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Signs",
+          "by": "£1,348,508, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Road to Perdition",
+          "by": "£1,083,416, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "My Little Eye",
+          "by": "£839,633, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Super Mario Sunshine",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "GameCube"
+    ],
+    "genre": "Platform",
+    "headline": "A Working Holiday",
+    "gameplay": "**Mario** goes on holiday to a hot island with Princess Peach, and finds it covered in slime and himself getting the blame. He has to clean it. For this he is given a machine that he wears on his back, called **F.L.U.D.D.** It squirts water, at mess and at enemies, and it can also hold him up in the air for a little while as he crosses a gap. There are 120 **Shine Sprites** to find, and the sun comes back as he gets them.",
+    "reception": "The reviews were very good, though *GameSpot* thought the water was a **gimmick** and called it the most disappointing GameCube game of the year. It was not the only one to complain about the camera.",
+    "impact": "It came out in Europe on 4 October and sold 175,000 copies there in a **week**. By June 2006 it had sold more than five and a half million. It was the second *Super Mario* game in three dimensions, after *Super Mario 64*.",
+    "wiki": "Super Mario Sunshine",
+    "youtube": "Super Mario Sunshine GameCube gameplay",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_Sunshine"
+  }
+};
+window.ALL_DATA['2002-11'] = {
+  "month": "2002-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-11-01-burrell-trial",
+      "date": "2002-11-01",
+      "topic": "politics",
+      "text": "1 November saw the trial of **Paul Burrell** stop, because of something he had once told the **Queen**. He had been butler to **Diana**, Princess of Wales, and was accused of stealing her things. He had wanted to work at Buckingham Palace since he was eight. It turned out that he had told the Queen he was looking after some of them, and once that was known there wasn't a case. He has written books about it, in which he says that Diana called him her **rock**. Her mother did not agree. In 2004 he came second in *I'm a Celebrity... Get Me Out of Here!*",
+      "wiki": "Paul Burrell",
+      "youtube": "Paul Burrell trial collapse 2002 Queen",
+      "source": "https://en.wikipedia.org/wiki/Paul_Burrell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-11-01-28-days-later",
+      "date": "2002-11-01",
+      "topic": "film",
+      "text": "1 November saw ***28 Days Later*** open. **Cillian Murphy** is a bicycle courier who wakes up in hospital, goes outside, and finds nobody in **London** at all. There has been a virus. The people who have it are very angry, and they run. The director, **Danny Boyle**, got his empty streets by filming just after dawn, mostly on Sundays, and having the traffic held up for a few minutes at a time. They put a bus on its side outside **Downing Street** and had taken it away again twenty minutes later. It cost $8 million and took ten times that. He says that it isn't about **zombies**.",
+      "wiki": "28 Days Later",
+      "youtube": "28 Days Later trailer 2002",
+      "source": "https://en.wikipedia.org/wiki/28_Days_Later",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2002-11-03-lonnie-donegan",
+      "date": "2002-11-03",
+      "topic": "deaths",
+      "text": "3 November saw the death of **Lonnie Donegan**, aged 71, in Lincolnshire, half way through a tour. He was the King of **Skiffle**, which was American folk music played fast, on guitars and a **washboard**. *Rock Island Line* made it a craze, and since anybody could do it a great many people did, among them a boy in Liverpool named **John Lennon**. George Harrison said that without Donegan there would have been no Beatles. He had 31 hits, and three number ones. One of those was *My Old Man's a **Dustman***, which the skiffle people did not care for.",
+      "wiki": "Lonnie Donegan",
+      "youtube": "Lonnie Donegan Rock Island Line",
+      "source": "https://en.wikipedia.org/wiki/Lonnie_Donegan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-11-13-firefighters-strike",
+      "date": "2002-11-13",
+      "topic": "politics",
+      "text": "13 November saw the **firefighters** go on strike, at six in the evening, for two days. They wanted about £30,000 a year, which was a rise of nearly 40 per cent. It was the first strike of its kind over the whole country since 1977. The **army** put out the fires instead, in engines called **Green Goddesses**, which had been built in case of a nuclear war, and were slow and didn't hold much water. More strikes were planned, and there was no agreement until the next March, and that was a provisional one. Afterwards the Green Goddesses were sold, and a good many of them went to developing countries.",
+      "wiki": "2002–2003 United Kingdom firefighter dispute",
+      "youtube": "Firefighters strike 2002 Green Goddess",
+      "source": "https://en.wikipedia.org/wiki/2002–2003_United_Kingdom_firefighter_dispute",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-11-15-myra-hindley",
+      "date": "2002-11-15",
+      "topic": "deaths",
+      "text": "15 November saw the death of **Myra Hindley**, aged 60, in hospital in Suffolk. She had been in prison since the **1960s** for her part, with **Ian Brady**, in the murders of children in and around Manchester, some of whom were buried on Saddleworth Moor. She said that she had changed, and tried for years to be let out. One Home Secretary after another said that she never would be. Ten days after she died the **Law Lords** took the power to decide that away from them. It is said that twenty local **undertakers** refused to have anything to do with her funeral.",
+      "wiki": "Myra Hindley",
+      "youtube": "Myra Hindley death 2002 news",
+      "source": "https://en.wikipedia.org/wiki/Myra_Hindley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Moors murders",
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-11-15-chamber-of-secrets",
+      "date": "2002-11-15",
+      "topic": "film",
+      "text": "15 November saw ***Harry Potter and the Chamber of Secrets*** open, and take £18.9 million in Britain by the end of the weekend. It's the one with the flying **Ford Anglia**, and the giant spider, which was nine feet tall and weighed three quarters of a ton, and needed more than fifteen people to work it. **Kenneth Branagh** is a teacher who turns out to be a fraud. Toby Jones is the voice of **Dobby**, an elf who means well. Richard Harris had died three weeks before. It was directed by **Chris Columbus**, and it took $878 million round the world.",
+      "wiki": "Harry Potter and the Chamber of Secrets (film)",
+      "youtube": "Harry Potter and the Chamber of Secrets trailer 2002",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Richard Harris"
+      ]
+    },
+    {
+      "id": "2002-11-17-survivor-series-2002",
+      "date": "2002-11-17",
+      "topic": "wrestling",
+      "text": "17 November saw the first **Elimination Chamber**, at **Survivor Series** in New York. It was a steel cage with a roof, and six men in it. Two of them began, and the others were let out of their pods one by one. **Rob Van Dam** jumped off the top of a pod and landed on **Triple H**'s throat, which was not in the plan. It went on for 39 minutes. **Shawn Michaels**, who had come back only that summer after four years away, was the last one left, and won the title. The same night **Big Show** beat Brock Lesnar for the other one.",
+      "wiki": "Survivor Series (2002)",
+      "youtube": "Survivor Series 2002 first Elimination Chamber Shawn Michaels",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "SummerSlam (2002)"
+      ]
+    },
+    {
+      "id": "2002-11-19-prestige-oil-spill",
+      "date": "2002-11-19",
+      "topic": "politics",
+      "text": "19 November saw an oil tanker, the ***Prestige***, break in half and sink off the coast of **Galicia**, in Spain. One of its tanks had burst in a storm six days before. France, Spain and **Portugal** all refused to let it into a harbour, so it was towed about at sea until it came apart. It was 26 years old and had 77,000 tonnes of heavy fuel oil in it, and most of that came out. More than a thousand **beaches** were spoiled, and the fishing with them. Volunteers cleaned up the Galician ones, and a **monument** was put up to thank them.",
+      "wiki": "Prestige oil spill",
+      "youtube": "Prestige oil tanker sinking 2002 Galicia",
+      "source": "https://en.wikipedia.org/wiki/Prestige_oil_spill",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-11-20-jackson-balcony",
+      "date": "2002-11-20",
+      "topic": "music",
+      "text": "20 November saw **Michael Jackson** hold a baby over the railing of his hotel room in **Berlin**, four floors up. It was his third child, Prince Michael II, who was known as **Blanket**. It was only for a moment, and there was a great deal of criticism. He said afterwards that it had been a terrible mistake. The baby had been born that year, to a mother whose name was not given out. That summer he had been in *Men in Black II*, wanting to be an **agent**. It was the last feature film he was in.",
+      "wiki": "Michael Jackson",
+      "youtube": "Michael Jackson Berlin balcony 2002",
+      "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Men in Black II"
+      ]
+    },
+    {
+      "id": "2002-11-20-von-hagens-autopsy",
+      "date": "2002-11-20",
+      "topic": "science",
+      "text": "20 November saw **Gunther von Hagens** cut up a dead body in a theatre in **London**, in front of 500 people who had bought tickets. It was the first public **autopsy** in Britain for 170 years. The government's Inspector of Anatomy had written to tell him that it would be a crime. He did it all the same, in the black **hat** that he always wore. **Channel 4** showed it, and more than 130 people complained. He was the man behind *Body Worlds*, an exhibition of real people preserved in plastic, by a method that he had begun on in 1977.",
+      "wiki": "Gunther von Hagens",
+      "youtube": "Gunther von Hagens public autopsy 2002 Channel 4",
+      "source": "https://en.wikipedia.org/wiki/Gunther_von_Hagens",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in British television"
+      ]
+    },
+    {
+      "id": "2002-11-20-die-another-day",
+      "date": "2002-11-20",
+      "topic": "film",
+      "text": "20 November saw ***Die Another Day*** open, the twentieth **James Bond** film, forty years after the first. It was the fourth for **Pierce Brosnan**, and his last. **Halle Berry** wears a bikini that was meant to remind people of the one in *Dr. No*. **Madonna** sings the song and teaches fencing. There is a car that can't be seen, and a palace made of ice, and **Roger Moore**, who had been Bond in space, thought it went too far. The Queen had been to the first showing, at the Albert Hall, two days before. It took $432 million.",
+      "wiki": "Die Another Day",
+      "youtube": "Die Another Day trailer 2002",
+      "source": "https://en.wikipedia.org/wiki/Die_Another_Day",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-11-24-greatest-briton",
+      "date": "2002-11-24",
+      "topic": "film",
+      "text": "24 November saw **Winston Churchill** voted the greatest Briton there has ever been, by people watching BBC Two. For a good deal of the time he was losing to **Isambard Kingdom Brunel**, who built railways and bridges, and who had **Jeremy Clarkson** speaking up for him, and also the students of Brunel University, who had got up a campaign. Churchill had Mo Mowlam. He came through in the last week. **Diana**, Princess of Wales, was third, and Charles Darwin fourth. The occultist **Aleister Crowley** was among the hundred, which one expert put down to British eccentricity.",
+      "wiki": "100 Greatest Britons",
+      "youtube": "Great Britons BBC 2002 Churchill",
+      "source": "https://en.wikipedia.org/wiki/100_Greatest_Britons",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in British television"
+      ]
+    },
+    {
+      "id": "2002-11-29-concert-for-george",
+      "date": "2002-11-29",
+      "topic": "music",
+      "text": "29 November saw the friends of **George Harrison** fill the **Albert Hall**, a year to the day after he died. **Eric Clapton** was in charge of the music. Paul McCartney began *Something* by himself on a ukulele, and Ringo Starr was there too, and Tom Petty, and Harrison's son **Dhani**. Some of **Monty Python** came and did *The Lumberjack Song*, with Tom Hanks in the chorus. At the end **Joe Brown** sang *I'll See You in My Dreams*, on the ukulele again, which Harrison had been very fond of. It was filmed.",
+      "wiki": "Concert for George",
+      "youtube": "Concert for George 2002 While My Guitar Gently Weeps",
+      "source": "https://en.wikipedia.org/wiki/Concert_for_George",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20021110/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Unbreakable",
+          "by": "Westlife"
+        },
+        {
+          "pos": 2,
+          "title": "Heaven",
+          "by": "DJ Sammy and Yanou featuring Do"
+        },
+        {
+          "pos": 3,
+          "title": "Dilemma",
+          "by": "Nelly featuring Kelly Rowland"
+        },
+        {
+          "pos": 4,
+          "title": "I'm Gonna Getcha Good!",
+          "by": "Shania Twain"
+        },
+        {
+          "pos": 5,
+          "title": "The Ketchup Song (Aserejé)",
+          "by": "Las Ketchup"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (15 November, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-11-15.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Grand Theft Auto: Vice City",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA Football 2003",
+          "by": "PlayStation 2 / PlayStation / Xbox / PC / GameCube"
+        },
+        {
+          "pos": 3,
+          "title": "The Lord of the Rings: The Two Towers",
+          "by": "PlayStation 2 / Game Boy Advance"
+        },
+        {
+          "pos": 4,
+          "title": "Pro Evolution Soccer 2",
+          "by": "PlayStation 2 / PlayStation"
+        },
+        {
+          "pos": 5,
+          "title": "Colin McRae Rally 3",
+          "by": "PlayStation 2 / Xbox"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 November 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 November 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20021101&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "28 Days Later",
+          "by": "£1,500,079, new"
+        },
+        {
+          "pos": 2,
+          "title": "xXx",
+          "by": "£1,124,457, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Lilo & Stitch",
+          "by": "£1,067,969, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Mr. Deeds",
+          "by": "£879,441, new"
+        },
+        {
+          "pos": 5,
+          "title": "Changing Lanes",
+          "by": "£808,268, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Grand Theft Auto: Vice City",
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Pastel Shades of Crime",
+    "gameplay": "It is **1986**, and you are **Tommy Vercetti**, just out of prison and sent to a hot city that is very like Miami. A drug deal goes wrong, and he sets about getting the money back, and then about getting everything else. You drive about, or this time ride a **motorcycle**, doing jobs for people who are not nice. If you annoy the police enough they send **helicopters**, and after that the army. You can buy property. The car radio plays songs from the 1980s.",
+    "reception": "The average review was **95** out of 100. People liked the freedom of it, and the music, and *IGN* said that no game had had a better list of songs.",
+    "impact": "It came out here on 8 November. It sold 1.4 million in **two days**, faster than any game before it, and it was the best-selling game of the year. By 2008 it had sold 17.5 million.",
+    "wiki": "Grand Theft Auto: Vice City",
+    "youtube": "Grand Theft Auto Vice City PS2 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City"
+  }
+};
+window.ALL_DATA['2002-12'] = {
+  "month": "2002-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2002-12-07-cowgate-fire",
+      "date": "2002-12-07",
+      "topic": "politics",
+      "text": "7 December saw a fire start above a nightclub off the **Cowgate**, in the Old Town of **Edinburgh**. The buildings there are piled up with their doors on streets at different heights, and the fire brigade said that it was a rabbit warren. The **Gilded Balloon**, which was one of the main places to put on a show during the Fringe, was destroyed. So was a library belonging to the **University**, which had one of the best collections in the world on **artificial intelligence**. The work the scientists were doing at the time was mostly safe, because they had kept copies of it somewhere else.",
+      "wiki": "Cowgate",
+      "youtube": "Cowgate fire Edinburgh 2002",
+      "source": "https://en.wikipedia.org/wiki/Cowgate",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-12-07-miss-world-2002",
+      "date": "2002-12-07",
+      "topic": "politics",
+      "text": "7 December saw **Miss World** held at Alexandra Palace in **London**, which was not where it was meant to be. It was to have been in **Nigeria**. Several contestants had already refused to go, because a Nigerian woman, **Amina Lawal**, had been sentenced to be stoned to death for adultery. Then a newspaper there said that the Prophet Muhammad might have chosen a wife from among the contestants. In the riots that followed, in the city of Kaduna, more than 200 people were killed. The winner was **Azra Akın**, the first from Turkey.",
+      "wiki": "Miss World 2002",
+      "youtube": "Miss World 2002 Azra Akin",
+      "source": "https://en.wikipedia.org/wiki/Miss_World_2002",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2002-12-10-cheriegate",
+      "date": "2002-12-10",
+      "topic": "politics",
+      "text": "10 December saw **Cherie Blair** go on television to say that she was sorry. She had bought two flats in **Bristol**, and it was reported that a man named **Peter Foster** had got her some money off. He was an Australian, and he had been convicted of **fraud**. He was also the boyfriend of her friend Carole Caplin, who had introduced her to New Age beliefs. She said that she hadn't thought it was her business to choose her friends' friends. She was a barrister, and the first wife of a British Prime Minister to have a **career** of her own while he was one.",
+      "wiki": "Cheriegate",
+      "youtube": "Cherie Blair statement 2002 Peter Foster flats",
+      "source": "https://en.wikipedia.org/wiki/Cheriegate",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-12-10-sulston-nobel",
+      "date": "2002-12-10",
+      "topic": "science",
+      "text": "10 December saw **John Sulston** and Sydney Brenner collect the **Nobel Prize** in medicine, with the American Robert Horvitz. They got it for a **worm**. It is a very small one, and Sulston, working in Cambridge, had followed it from an egg and written down the order in which every one of its cells divided. It was also the first animal to have all its **genes** read. Then he ran the laboratory in Cambridgeshire that did a large part of the same job on people. He thought that what was found there should be **free** to anyone, and was very rude about the idea of selling it.",
+      "wiki": "John Sulston",
+      "youtube": "John Sulston Nobel Prize C. elegans",
+      "source": "https://en.wikipedia.org/wiki/John_Sulston",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-12-15-armageddon-2002",
+      "date": "2002-12-15",
+      "topic": "wrestling",
+      "text": "15 December saw **Triple H** get the title back from **Shawn Michaels** at **Armageddon** in Florida. It was the best of three, and each one was a different sort of match. The first was a street fight, in which a piece of wood wrapped in barbed wire was set on fire. The second was in a **cage**. The last had **ladders**, and it ended when Michaels was pushed off his and went through four tables. The other championship changed hands too, when **Kurt Angle** beat Big Show, with some help from **Brock Lesnar**.",
+      "wiki": "Armageddon (2002)",
+      "youtube": "WWE Armageddon 2002 Triple H Shawn Michaels Three Stages of Hell",
+      "source": "https://en.wikipedia.org/wiki/Armageddon_(2002)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2002-12-18-two-towers",
+      "date": "2002-12-18",
+      "topic": "film",
+      "text": "18 December saw the second of the *Lord of the Rings* films, ***The Two Towers***. It took £13 million in Britain by the Sunday. This is the one with the great battle at **Helm's Deep**. It is also the one with **Gollum**, who was made by a computer, but whose voice and movements were those of **Andy Serkis**. He was going to be done entirely by the computer, until **Peter Jackson** saw the audition. The extras in the battle passed the time by insulting each other in **Māori**. It took more money than any other film of the year, and won two Oscars.",
+      "wiki": "The Lord of the Rings: The Two Towers",
+      "youtube": "The Two Towers trailer 2002 Gollum",
+      "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of 2002 box office number-one films in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-12-22-girls-aloud",
+      "date": "2002-12-22",
+      "topic": "music",
+      "text": "22 December saw **Girls Aloud** at number one for Christmas with ***Sound of the Underground***. They had been a group for three weeks. ***Popstars: The Rivals*** had asked the public to choose five girls and five boys, and set them against each other. The boys were **One True Voice**, and they came second. The **Cheeky Girls**, who had been on the same programme, came third, with a song about their bottoms. Girls Aloud sold 213,000 and stayed at the top for four weeks. The song had been recorded the year before by another group altogether, who broke up.",
+      "wiki": "Sound of the Underground (song)",
+      "youtube": "Girls Aloud Sound of the Underground video",
+      "source": "https://en.wikipedia.org/wiki/Sound_of_the_Underground_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Popstars: The Rivals",
+        "2002 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "2002-12-22-joe-strummer",
+      "date": "2002-12-22",
+      "topic": "deaths",
+      "text": "22 December saw the death of **Joe Strummer**, aged 50, at home in **Somerset**. There was something wrong with his heart that he had been born with, and nobody had known. He was the singer in **the Clash**, who were political as well as loud. His real name was John Mellor, and he was born in Ankara. In November he had played in London for the **firefighters** who were on strike, and **Mick Jones**, who had been the Clash's guitarist, got up and joined in. They had not been on a stage together since 1983. In March the group went into the **Rock and Roll Hall of Fame**.",
+      "wiki": "Joe Strummer",
+      "youtube": "Joe Strummer The Clash interview",
+      "source": "https://en.wikipedia.org/wiki/Joe_Strummer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2002-12-25-strangers-on-the-shore",
+      "date": "2002-12-25",
+      "topic": "film",
+      "text": "25 December saw 17.4 million people watch ***Only Fools and Horses***, more than watched anything else that year. It was called *Strangers on the Shore*. **Del** and **Rodney** go to France, to a reunion on behalf of Uncle Albert, and notice that a lot of people in the village have the same **beard**. They bring back a lorry with cheap drink in it, and a man they hadn't known was there. They call him **Gary**. There was one more to come, the next **Christmas**, and that was the end of it. It had started in 1981, and John Sullivan wrote all of it.",
+      "wiki": "List of Only Fools and Horses episodes",
+      "youtube": "Only Fools and Horses Strangers on the Shore 2002",
+      "source": "https://en.wikipedia.org/wiki/List_of_Only_Fools_and_Horses_episodes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Only Fools and Horses",
+        "2002 in British television"
+      ]
+    },
+    {
+      "id": "2002-12-27-clonaid-eve",
+      "date": "2002-12-27",
+      "topic": "science",
+      "text": "27 December saw a company called **Clonaid** announce that it had cloned a person. Its head, **Brigitte Boisselier**, told a press conference in Florida that a baby named **Eve** had been born the day before, and was the same as her mother. She did not bring the baby, or the mother, or any proof. Clonaid has links with the **Raëlians**, a religion to do with flying saucers, who think that cloning is a step towards living for ever. There were to be **tests**, done by outside experts, and then there weren't. No scientist was ever allowed to meet Eve, or her mother.",
+      "wiki": "Clonaid",
+      "youtube": "Clonaid Eve human clone claim 2002",
+      "source": "https://en.wikipedia.org/wiki/Clonaid",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20021215/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sorry Seems to Be the Hardest Word",
+          "by": "Blue featuring Elton John"
+        },
+        {
+          "pos": 2,
+          "title": "Cheeky Song (Touch My Bum)",
+          "by": "Cheeky Girls"
+        },
+        {
+          "pos": 3,
+          "title": "Lose Yourself",
+          "by": "Eminem"
+        },
+        {
+          "pos": 4,
+          "title": "If You're Not the One",
+          "by": "Daniel Bedingfield"
+        },
+        {
+          "pos": 5,
+          "title": "What My Heart Wants to Say",
+          "by": "Gareth Gates"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (12 December, ELSPA / Chart-Track via Digitiser)",
+      "kind": "games",
+      "source": "https://www.superpage58.com/digitiser-vault-teletext-screenshot-image-archive-2002-12-12.htm",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Grand Theft Auto: Vice City",
+          "by": "PlayStation 2"
+        },
+        {
+          "pos": 2,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "by": "PlayStation 2 / PlayStation / PC / Game Boy Advance"
+        },
+        {
+          "pos": 3,
+          "title": "FIFA Football 2003",
+          "by": "PlayStation 2 / PlayStation / Xbox / PC / GameCube"
+        },
+        {
+          "pos": 4,
+          "title": "The Lord of the Rings: The Two Towers",
+          "by": "PlayStation 2 / Game Boy Advance"
+        },
+        {
+          "pos": 5,
+          "title": "James Bond 007: Nightfire",
+          "by": "PlayStation 2 / Xbox / GameCube"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 December 2002)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 December 2002: https://www.25thframe.co.uk/box-office/box-office.php?chart=20021206&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Die Another Day",
+          "by": "£3,426,623, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "by": "£2,678,629, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "The Santa Clause 2",
+          "by": "£1,172,062, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Deathwatch",
+          "by": "£334,657, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Quiet American",
+          "by": "£230,179, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Getaway",
+    "developer": "Team Soho",
+    "publisher": "Sony Computer Entertainment",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Mind the Buses",
+    "gameplay": "It is one long day in **London**, and you are **Mark Hammond**, who used to be a gangster and is made to be one again. Later you are a policeman. About sixteen square kilometres of the city are there to be driven round in, in real makes of car. Nothing is written on the screen. If you want to know the way, your **indicators** flash left or right. If you are hurt, you lean on a wall until you feel better.",
+    "reception": "The reviews were mixed, and it came out just after *Vice City*, which did not help. It sold very well in **Britain**.",
+    "impact": "It was supposed to be ready when the PlayStation 2 was, and was more than two years late, because London was so hard to make. **BT** complained about what happened to one of its vans, and to the driver. By 2004 it had sold more than **three million** copies.",
+    "wiki": "The Getaway (video game)",
+    "youtube": "The Getaway PS2 gameplay London",
+    "source": "https://en.wikipedia.org/wiki/The_Getaway_(video_game)"
+  }
+};
