@@ -18,8 +18,9 @@
   - **2000:** January to December (all 12 months complete, added 22/12/2026)
   - **2001:** January to December (all 12 months complete, added 24/12/2026)
   - **2002:** January to December (all 12 months complete, added 24/12/2026)
-- **Total Archive Size:** 187 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 187 months.
+  - **2003:** all 12 months complete, added 24/12/2026
+- **Total Archive Size:** 199 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 199 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -35,10 +36,10 @@
   - Cleaned Settings: Removed obsolete "Edition" dropdown and dummy "Export EPUB" placeholder.
   - Editorial Topic Badges: Replaced generic "RESEARCHED" tag with actual newspaper section slugs (`POLITICS`, `FILM & TV`, `MUSIC`, `GAMES`, `WRESTLING`, etc.).
   - Topic Controls: Simple On / Off toggles in Settings for each topic with `localStorage` persistence.
-  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
+  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (187 total)
+## Completed Months (199 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
 | 1987-06 | Done | 7 | 3 | *Barbarian: The Ultimate Warrior* | thatcher third election, reagan tear down this wall, honky tonk man title, predator release, barbarian c64 top |
@@ -228,6 +229,18 @@
 | 2002-10 | Done | 13 | 3 | *Super Mario Sunshine* | bali bombings, radcliffe chicago, stormont suspended, rooney arsenal, moscow theatre siege, washington snipers |
 | 2002-11 | Done | 13 | 3 | *Grand Theft Auto: Vice City* | burrell trial, lonnie donegan, firefighters strike, myra hindley, chamber of secrets, prestige oil spill |
 | 2002-12 | Done | 10 | 3 | *The Getaway* | cowgate fire, miss world 2002, cheriegate, two towers, girls aloud, joe strummer |
+| 2003-01 | Done | 12 | 3 | *The Sims* | blind date cilla quits, roy jenkins, maurice gibb, stephen oake, 8 mile, serena slam |
+| 2003-02 | Done | 13 | 3 | *Command & Conquer: Generals* | columbia disaster, living with michael jackson, tatu, dolly dies, anti war march, congestion charge |
+| 2003-03 | Done | 12 | 3 | *Metroid Prime* | barry sheene, sars, richard hillman canal, robin cook resigns, iraq invasion, cricket world cup |
+| 2003-04 | Done | 11 | 3 | *Tom Clancy's Splinter Cell* | millionaire major, firdos square, radcliffe world record, human genome, ronaldo old trafford, itunes store |
+| 2003-05 | Done | 13 | 3 | *The Legend of Zelda: The Wind Waker* | mission accomplished, x2, fa cup final, jemini nul points, mccartney red square, gilligan report |
+| 2003-06 | Done | 12 | 3 | *SOCOM: U.S. Navy SEALs* | gregory peck, twenty20, bring me to life, order of the phoenix, lewis klitschko, majar al kabir |
+| 2003-07 | Done | 11 | 3 | *EyeToy: Play* | abramovich chelsea, federer wimbledon, bijani twins, crazy in love, david kelly, ben curtis open |
+| 2003-08 | Done | 13 | 3 | *Soulcalibur II* | hutton inquiry, pirates of the caribbean, hottest day, northeast blackout, idi amin, ronaldo debut |
+| 2003-09 | Done | 12 | 3 | *Star Wars: Knights of the Old Republic* | bullring, david blaine box, dizzee rascal mercury, anna lindh, johnny cash, where is the love |
+| 2003-10 | Done | 11 | 3 | *Max Payne 2: The Fall of Max Payne* | derren brown roulette, schwarzenegger governor, finding nemo, kill bill, shenzhou 5, concorde last flights |
+| 2003-11 | Done | 11 | 3 | *Mario Kart: Double Dash!!* | brookside ends, michael howard leader, section 28, istanbul bombs, michael jackson arrested, rugby world cup |
+| 2003-12 | Done | 13 | 3 | *Deus Ex: Invisible War* | saddam captured, soham verdict, return of the king, mad world, beagle 2, the office special |
 
 ## 1992 sourcing note
 From 1992 onward, games and cinema chart sections list only sourced No. 1s (games by format from the Wikipedia *1992 in video games* table, which cites CVG, Mean Machines and Amiga Power; cinema by week from *List of 1992 box office number-one films in the United Kingdom*). Music keeps the Official Charts top 5.
@@ -326,3 +339,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and sentences were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **Where sources differ:** Britain's curling gold is dated 21 February. The London Miss World is dated 7 December, as its own article has it (the UK year page says 23 November). Michael Jackson's Berlin balcony is dated 20 November, from his own article.
 - **For human review:** no low-confidence items. 12 wrestling stories, at least one a month: Royal Rumble (2002), No Way Out (2002), WrestleMania X8, WWF Backlash (2002), WWE, King of the Ring (2002), Vengeance (2002), SummerSlam (2002), Unforgiven (2002), No Mercy (2002), Survivor Series (2002), Armageddon (2002).
+
+## v3.14: 2003 added (24/12/2026)
+- **2003:** 144 stories, 12 spotlights and 36 charts. The older 187 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** ELSPA / Chart-Track all-formats top 5. January to March from dated *Digitiser* Teletext pages at superpage58.com; April to June from GameSpot; July from gry-online.pl; August from n-europe (gry-online.pl has the same five); September to December from Gamasutra (now gamedeveloper.com).
+- **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s match Wikipedia's weekly list.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **Dates worked out:** *Kill Bill* is dated 10 October, the weekend before 25thframe shows it in its second week.
+- **For human review:** no low-confidence items. 12 wrestling stories: Royal Rumble (2003), No Way Out (2003), WrestleMania XIX, Backlash (2003), WWE Judgment Day (2003), Insurrextion (2003), Vengeance (2003), SummerSlam (2003), Unforgiven (2003), No Mercy (2003), Survivor Series (2003), Armageddon (2003).
