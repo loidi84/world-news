@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1982:** all 12 months complete, added 24/12/2026
   - **1983:** all 12 months complete, added 24/12/2026
   - **1984:** all 12 months complete, added 24/12/2026
   - **1985:** all 12 months complete, added 24/12/2026
@@ -30,8 +31,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 336 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 336 months.
+- **Total Archive Size:** 348 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 348 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -50,9 +51,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (336 total)
+## Completed Months (348 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1982-01 | Done | 11 | 2 | *Ms. Pac-Man* | peter davison doctor who, commodore 64, coldest day, steve davis 147, mark thatcher found, three million unemployed |
+| 1982-02 | Done | 11 | 2 | *Zaxxon* | laker airways collapses, next opens, town called malice, thelonious monk, delorean receivership, bbc computer programme |
+| 1982-03 | Done | 11 | 2 | *Pac-Man* | venera 13 on venus, barbican centre opens, john belushi, harry h corbett, jenkins wins hillhead, chariots of fire oscars |
+| 1982-04 | Done | 10 | 2 | *Dig Dug* | argentina invades falklands, tiswas ends, lawler piledrives kaufman, arthur lowe, zx spectrum, eurovision harrogate |
+| 1982-05 | Done | 12 | 2 | *Robotron: 2084* | belgrano sunk, gilles villeneuve, higgins wins snooker, villa win european cup, goose green, pope in britain |
+| 1982-06 | Done | 12 | 2 | *Football Manager* | israel invades lebanon, falklands surrender, robson goal 27 seconds, roberto calvi, prince william born, flight nine loses all engines |
+| 1982-07 | Done | 11 | 2 | *Moon Patrol* | happy talk, prudom manhunt ends, man in queens bedroom, italy win world cup, hyde park bombs, last ford cortina |
+| 1982-08 | Done | 9 | 2 | *Donkey Kong Jr.* | britoil, prince william christened, tiger mask dynamite kid, come on eileen, henry fonda, ingrid bergman |
+| 1982-09 | Done | 10 | 2 | *Joust* | eye of the tiger, douglas bader, veneno beats flair, blade runner, princess grace, sabra and shatila |
+| 1982-10 | Done | 12 | 2 | *Q*bert* | compact disc, pass the dutchie, boys from the blackstuff, mary rose raised, ford sierra, culture club number one |
+| 1982-11 | Done | 12 | 2 | *Time Pilot* | channel 4 begins, the tube begins, young ones begin, death of brezhnev, vietnam memorial, thriller |
+| 1982-12 | Done | 12 | 2 | *E.T. the Extra-Terrestrial* | artificial heart, only fools chandelier, gandhi, droppin well bomb, et in britain, the snowman |
 | 1983-01 | Done | 9 | 2 | *The Hobbit* | stephen waldorf shot, breakfast time launch, borg retires, iras launched, billy fury dies, seat belts compulsory |
 | 1983-02 | Done | 10 | 2 | *Xevious* | tv am launches, karen carpenter dies, shergar stolen, dennis nilsen arrested, knight rider uk, mash ends |
 | 1983-03 | Done | 10 | 2 | *Gyruss* | billie jean number one, compact disc uk, reagan star wars, motown 25 moonwalk, liverpool league cup, anthony blunt dies |
@@ -593,3 +606,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe top 5 (approximate figures). Not compared with a second source for this year.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 11 wrestling stories: Don Muraco, 1983 in professional wrestling, AWA Super Sunday, Jerry Lawler, Hulk Hogan, Kerry Von Erich, Satoru Sayama, EMLL 50th Anniversary Show, Jimmy Snuka, Starrcade (1983), The Iron Sheik.
+
+
+## v3.27: all of 1982 added (24/12/2026)
+- **1982:** 133 stories, 12 spotlights and 24 charts. The other 336 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1982, so there are none.
+- **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for January, February, May, June and August, so those charts are shorter. It also lists The Draughtsman's Contract in January and February 1982, before the film was released, so that entry was left out as an error.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 12 wrestling stories: Jimmy Snuka, 1982 in professional wrestling, 1982 in professional wrestling, Andy Kaufman, Mark Rocco, Jimmy Snuka, 1982 in professional wrestling, Dynamite Kid, Jack Veneno, Nick Bockwinkel, Andy Kaufman, Kerry Von Erich.

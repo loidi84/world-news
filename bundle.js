@@ -1,5 +1,2909 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1982-01'] = {
+  "month": "1982-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-01-01-central-tv-begins",
+      "date": "1982-01-01",
+      "topic": "film",
+      "text": "1 January saw three new companies start up on **ITV**. The Midlands has **Central** instead of ATV. The south has **TVS** instead of Southern. The south-west has **TSW** instead of Westward. The people who hand out the licences decided that it was time for a change. Central is really the old company, turned inside out and given a new **name**. Most viewers have only noticed that there is something different on the screen before the programmes. ITV also showed ***Close Encounters of the Third Kind*** that night, which has a very good **tune** in it. BBC1 had ***2001: A Space Odyssey***. So if you were at home with a headache on New Year's Day, there was nothing on but **spaceships**.",
+      "wiki": "1982 in British television",
+      "youtube": "ITV January 1982 Central TVS TSW first night",
+      "source": "https://en.wikipedia.org/wiki/1982_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Central Independent Television"
+      ]
+    },
+    {
+      "id": "1982-01-02-ott-begins",
+      "date": "1982-01-02",
+      "topic": "film",
+      "text": "2 January saw ITV begin ***O.T.T.***, which is ***Tiswas*** for people who are allowed to stay up. It goes out at eleven o'clock on a **Saturday night**. **Chris Tarrant** is in charge, with **Lenny Henry**, John Gorman and Bob Carolgees, who has a dog made of felt that **spits**. The letters stand for Over The Top, and that is where it goes. It is rude and noisy, and it is **live**, so nobody can stop it. It has also given a first proper chance on television to **Alexei Sayle**, a comedian who mostly **shouts**. *Tiswas* is still on in the mornings without them. **Sally James** stayed behind to look after it, and it is probably the more **grown up** of the two.",
+      "wiki": "O.T.T. (TV series)",
+      "youtube": "OTT 1982 Chris Tarrant Lenny Henry Alexei Sayle",
+      "source": "https://en.wikipedia.org/wiki/O.T.T._(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Tiswas",
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-01-04-peter-davison-doctor-who",
+      "date": "1982-01-04",
+      "topic": "film",
+      "text": "4 January saw **Peter Davison** begin as the fifth ***Doctor Who***. People know him as **Tristan**, the vet who was always in trouble in *All Creatures Great and Small*. He is 30, he was only 29 when he got the part, and nobody so young has had it before. He takes over from **Tom Baker**, who did it for seven years, with a long scarf and a mad stare. This one is fair-haired and polite, and dresses for **cricket**. His first story is called ***Castrovalva***, and he spends a good deal of it feeling unwell, as people do when they start a new job. The **Daleks** have not said what they think.",
+      "wiki": "Peter Davison",
+      "youtube": "Peter Davison first Doctor Who Castrovalva 1982",
+      "source": "https://en.wikipedia.org/wiki/Peter_Davison",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-01-07-commodore-64",
+      "date": "1982-01-07",
+      "topic": "tech",
+      "text": "7 January saw a new home computer on show at a big fair in **Las Vegas**. It is called the **Commodore 64**, because it has 64K of memory, and that is a great deal. It can do proper **colour**, and it has a chip in it just for making music. It will cost **595 dollars**. One of the men who made it says that the people from **Atari** came round to the stand with their mouths open and asked how it could be done for that. In Britain most people who have a computer have something a good deal **smaller** and cheaper, and you have to plug it into the television. This one plugs into the television as well. It is sure to be used for **homework**, as every single person who wants one has told his mother.",
+      "wiki": "Commodore 64",
+      "youtube": "Commodore 64 1982 advert",
+      "source": "https://en.wikipedia.org/wiki/Commodore_64",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1982-01-10-coldest-day",
+      "date": "1982-01-10",
+      "topic": "science",
+      "text": "10 January saw the temperature at **Braemar** in Scotland fall to **minus 27.2 degrees**, which is as cold as it has ever been anywhere in Britain. The only other time was in **1895**, and that was at Braemar as well. It is a pretty village in the **Highlands**, with mountains round it, and a very good place for finding out how many **pullovers** you have got. To give you an idea, a freezer in a kitchen is generally kept at about minus 18. So if you lived there, and you wanted to stop your peas from getting any **colder**, the thing to do that night was to put them in the freezer and shut the lid.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "January 1982 cold snow Britain news report",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-01-11-steve-davis-147",
+      "date": "1982-01-11",
+      "topic": "sport",
+      "text": "11 January saw **Steve Davis** make a break of **147** in front of the television cameras. It is the most that you can score at snooker without the other man making a mistake first, and nobody had ever done it on television before. He was playing **John Spencer** in **Oldham**. You have to pot fifteen reds, go for the black every single time, and then clear all the colours. The company that puts up the money for the tournament makes **Lada** cars, and it gave him one. Davis is 24 and comes from London, and he hardly ever smiles or misses. He got to the final and lost it by a single frame to **Terry Griffiths**. He did at least have a way of getting **home**.",
+      "wiki": "Steve Davis",
+      "youtube": "Steve Davis 147 break 1982 Lada Classic",
+      "source": "https://en.wikipedia.org/wiki/Steve_Davis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-01-14-mark-thatcher-found",
+      "date": "1982-01-14",
+      "topic": "politics",
+      "text": "14 January saw **Mark Thatcher**, the Prime Minister's son, found safe in the **Sahara** desert, six days after he went missing. He was driving a **Peugeot** in the Paris to Dakar rally with a French co-driver, **Anny-Charlotte Verney**. The car wandered off the course and broke an axle. The other drivers stopped, took a note of where they were, and went on. Mrs Thatcher has insisted on paying **£2,000** of her own money towards the search. Before he set off he said that the rally would be no problem. He had already raced at **Le Mans**. There are more signposts at Le Mans.",
+      "wiki": "Mark Thatcher",
+      "youtube": "Mark Thatcher lost Sahara 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Mark_Thatcher",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-01-16-land-of-make-believe",
+      "date": "1982-01-16",
+      "topic": "music",
+      "text": "16 January saw **Bucks Fizz** at number one with ***The Land of Make Believe***, and it stayed there for two weeks. They are two boys and two girls, and they won the **Eurovision Song Contest** for us last year. At one point in the song the boys pulled the girls' **skirts** off, and there were some shorter ones underneath. Most groups who do that kind of thing are never heard of again. This is a better song, and they have kept their clothes on. The words are by **Peter Sinfield**, who used to be in *King Crimson*. That was a very serious group, who had songs about schizoid men and had hardly any **hits**. It has a very good **tune**, and it is their second number one.",
+      "wiki": "Bucks Fizz",
+      "youtube": "Bucks Fizz The Land of Make Believe 1982",
+      "source": "https://en.wikipedia.org/wiki/Bucks_Fizz",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-01-18-police-complaint-of-rape",
+      "date": "1982-01-18",
+      "topic": "film",
+      "text": "18 January saw BBC1 show the third part of a series called ***Police***. **Roger Graef** and his cameraman were allowed by the Chief Constable to follow the **Thames Valley** force about. In this part a woman comes into the station and says that three men have **raped** her. Three detectives question her. They are rude, they do not believe her, and they talk to her as if she had done something **wrong**. They knew that they were being filmed. It has started a great **argument** about how the police treat women who come to them for help, and they are going to have to change it. It is a pity that it took a **camera** to do it.",
+      "wiki": "Police (TV series)",
+      "youtube": "Police BBC 1982 Roger Graef documentary",
+      "source": "https://en.wikipedia.org/wiki/Police_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-01-26-three-million-unemployed",
+      "date": "1982-01-26",
+      "topic": "business",
+      "text": "26 January saw the number of people out of work go past **three million**, for the first time since the **1930s**. That is more than one in every nine. In the thirties it was about twice as many as that, but it is not much comfort to be told so when you are in the **queue**. The exact figure is **11.5 per cent**. A lot of factories have closed, and when a factory closes, the shops round it are generally the next to feel it. Only five days before this the **miners** voted not to go on strike, and took a rise of 9.3 per cent instead. When three million people would like a job, those who have got one tend to hold on to it with both **hands**.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "Unemployment three million January 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1982-01-31-jimmy-snuka-arrives",
+      "date": "1982-01-31",
+      "topic": "wrestling",
+      "text": "31 January saw the end of the first month in the WWF for a new man called **Jimmy Snuka**. He is from **Fiji**, and he is built like a statue. What he does is to climb up on the top rope and **jump off**, and he comes down flat on the other man from a very great height. They call him **Superfly**. He is supposed to be one of the bad men. He has **Captain Lou Albano** for a manager, a large person in a loud shirt with **rubber bands** stuck to his face, and nobody has ever been able to explain them. The trouble is that you cannot go on booing somebody who can **fly**. He is after **Bob Backlund**, the champion, who generally stays on the ground.",
+      "wiki": "Jimmy Snuka",
+      "youtube": "Jimmy Snuka 1982 WWF debut Lou Albano",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Snuka",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Lou Albano"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19820117/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Land of Make Believe",
+          "by": "Bucks Fizz"
+        },
+        {
+          "pos": 2,
+          "title": "The Model/Computer Love",
+          "by": "Kraftwerk"
+        },
+        {
+          "pos": 3,
+          "title": "Oh Julie",
+          "by": "Shakin' Stevens"
+        },
+        {
+          "pos": 4,
+          "title": "Get Down on It",
+          "by": "Kool and the Gang"
+        },
+        {
+          "pos": 5,
+          "title": "Don't You Want Me",
+          "by": "The Human League"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (15–17 January 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 January 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19820115&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "An American Werewolf in London",
+          "by": "£4,176, week 10"
+        },
+        {
+          "pos": 2,
+          "title": "The French Lieutenant's Woman",
+          "by": "£1,835, week 14"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Ms. Pac-Man",
+    "developer": "General Computer",
+    "publisher": "Midway",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Maze",
+    "headline": "The wife has a go",
+    "gameplay": "You go round a maze eating dots, with four ghosts after you. If you eat one of the big dots the ghosts turn blue, and for a few moments you can eat them instead. Everybody knows that by now. This time it is Pac-Man's wife. There are four mazes in different colours, so it is not the same thing over and over again. The faster you clear them, the faster it all gets, and after a while the big dots hardly work at all.",
+    "reception": "The critics thought that it was **better than *Pac-Man***, and liked it for having a **woman** in the lead. It is one of the most successful arcade games ever made in America.",
+    "impact": "It began as something called ***Crazy Otto***, which was a kit made by a small American company to change the old machines. **Midway** bought it, and the Japanese firm that invented Pac-Man found out **later**. It got its share.",
+    "wiki": "Ms. Pac-Man",
+    "youtube": "Ms Pac-Man 1982 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Ms._Pac-Man"
+  }
+};
+window.ALL_DATA['1982-02'] = {
+  "month": "1982-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-02-01-bingo-in-the-sun",
+      "date": "1982-02-01",
+      "topic": "business",
+      "text": "1 February saw it reported that the popular newspapers are selling many more copies than they did last summer, and that the reason is not the news. It is **bingo**. They push a card through your door, and then you have to buy the paper each day to see if you have got the **numbers**. The *Sun* has done best out of it, and sells more than **four million** a day. It is an odd thing to happen to a newspaper. Somebody who went into the business to find out what the **government** was up to now has to make sure that nobody has printed two fat ladies **twice**. It has at least taught a lot of people to turn past **page three**, because the numbers are generally on one of the others.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "The Sun newspaper bingo 1981 1982 advert",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "The Sun (United Kingdom)"
+      ]
+    },
+    {
+      "id": "1982-02-05-laker-airways-collapses",
+      "date": "1982-02-05",
+      "topic": "business",
+      "text": "5 February saw **Laker Airways** go bust, owing **£270 million**. About 6,000 people were left stranded. **Sir Freddie Laker** was the man who said that an ordinary person ought to be able to fly to **New York**. In 1977 he started his **Skytrain**. You turned up on the day and bought a ticket, and if you wanted a sandwich you paid for it. The big airlines hated him. Then there was a **recession**. He also had to pay for most things in dollars, and what he took was mostly in pounds. He is a great favourite with the public, and with **Mrs Thatcher**. It seems a shame that it was the one airline that **everybody** liked.",
+      "wiki": "Laker Airways",
+      "youtube": "Freddie Laker Laker Airways collapse 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Laker_Airways",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Freddie Laker"
+      ]
+    },
+    {
+      "id": "1982-02-06-queen-thirty-years",
+      "date": "1982-02-06",
+      "topic": "politics",
+      "text": "6 February saw the Queen reach **thirty years** on the throne. She did not make any fuss about it. There was a very large party for the first twenty-five, only five years ago, and some streets have still got the **bunting**. It is thirty years since her father died and she had to come home from **Kenya**. **Churchill** was the prime minister then, tea was on ration, and hardly anybody had a **television**. She has seen off seven prime ministers, and is on her eighth. Thirty years is called a **pearl** jubilee, and there is no need to send any, as she has got some. If she goes on for as long as **Queen Victoria** did, she will still be there in 2015, and that is hardly **likely**.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "Queen Elizabeth II accession 30 years 1982",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Elizabeth II"
+      ]
+    },
+    {
+      "id": "1982-02-12-next-opens",
+      "date": "1982-02-12",
+      "topic": "business",
+      "text": "12 February saw some new clothes shops open, called **Next**. They used to be **Kendall's**, where you went for a raincoat. Kendall's was bought by **Hepworth's**, the men's tailors from Leeds. They have given it to a man named **George Davies** to see what he can do with it. He was supposed to be tidying up Kendall's. He thought that it would be better to start again with a new **name**, new clothes, and all the shops looking alike. It is for women, and Hepworth's will go on doing the **men**. They are going to turn the old shops into new ones a few at a time, and it ought to take them until the end of next year. If it does not work out, they could always go back to **raincoats**.",
+      "wiki": "Next plc",
+      "youtube": "Next shops 1982 George Davies",
+      "source": "https://en.wikipedia.org/wiki/Next_plc",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-02-13-town-called-malice",
+      "date": "1982-02-13",
+      "topic": "music",
+      "text": "13 February saw **The Jam** at number one with ***Town Called Malice***, which went straight in at the top and stayed for **three weeks**. **Paul Weller** wrote it about his home town of **Woking**, where he grew up and could not wait to leave. It is about not having any money, and it is one of the best things to **dance** to for years. The Stranglers were stuck at number two with ***Golden Brown***, an odd, lovely tune with a **harpsichord** in it. Their company complained. The Jam's record came out in two versions, and the fans were buying both. *Golden Brown* is the sort of tune that your grandmother would like, and somebody will have to tell her that it is partly about **heroin**.",
+      "wiki": "Town Called Malice",
+      "youtube": "The Jam Town Called Malice 1982 video",
+      "source": "https://en.wikipedia.org/wiki/Town_Called_Malice",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Golden Brown"
+      ]
+    },
+    {
+      "id": "1982-02-14-abdullah-and-aguayo-beat-inoki",
+      "date": "1982-02-14",
+      "topic": "wrestling",
+      "text": "14 February saw **Antonio Inoki**, who is the biggest name in Japanese wrestling, lose on a trip to **Mexico**. He and **Tatsumi Fujinami** were beaten by **Perro Aguayo** and **Abdullah the Butcher**. It was the main match at the show for the seventh birthday of the **UWA**, near Mexico City. Aguayo is a great hero there. The **Perro** part means dog. The Butcher weighs about as much as a small **car**, and has so many scars on his forehead that you could keep your change in them. It was **St Valentine's Day**. It would have been kinder to send the man a **card**.",
+      "wiki": "1982 in professional wrestling",
+      "youtube": "Perro Aguayo Abdullah the Butcher Inoki Fujinami 1982 UWA",
+      "source": "https://en.wikipedia.org/wiki/1982_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Perro Aguayo"
+      ]
+    },
+    {
+      "id": "1982-02-17-thelonious-monk",
+      "date": "1982-02-17",
+      "topic": "deaths",
+      "text": "17 February saw the death of **Thelonious Monk**, the jazz pianist, at 64, after a stroke. He wrote ***'Round Midnight***, ***Blue Monk*** and ***Straight, No Chaser***, and other musicians will be playing them for as long as there is any jazz. He hit the keys with his fingers held out flat. He left long gaps, and he put in notes that seemed to be **wrong** until you had heard them a few times, and then nothing else would do. He was fond of a **hat**. Sometimes he got up in the middle of a tune and **danced** about while the others went on. For the last few years he had not played at all. There was a **piano** in his room and he did not touch it. He hardly spoke to **anybody** either.",
+      "wiki": "Thelonious Monk",
+      "youtube": "Thelonious Monk Round Midnight live",
+      "source": "https://en.wikipedia.org/wiki/Thelonious_Monk",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-02-19-delorean-receivership",
+      "date": "1982-02-19",
+      "topic": "business",
+      "text": "19 February saw the **DeLorean** car company, outside Belfast, put in the hands of the **receivers**. It only started making cars about a year ago. The government put in a great deal of money, because there are so few **jobs** in that part of the world. The car is made of **stainless steel** and has doors that open upwards like a seagull's wings. It is a wonderful thing to look at. It is not very fast, it costs a lot, and it shows **fingermarks**. They have made thousands more than they have been able to sell to the Americans. **John DeLorean**, who is tall and silver-haired and used to be at General Motors, says that he can save it. The people who work there would very much like to **believe** him.",
+      "wiki": "DeLorean Motor Company",
+      "youtube": "DeLorean factory Belfast receivership 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/DeLorean_Motor_Company",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "DMC DeLorean",
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-02-20-bbc-computer-programme",
+      "date": "1982-02-20",
+      "topic": "tech",
+      "text": "20 February saw a great many people in the middle of ***The Computer Programme***, the BBC's course for those who do not know what a computer is **for**. **Chris Serle** is the one who does not know. **Ian McNaught-Davis**, who is known as Mac, knows everything, and tells him. The BBC decided that it wanted a computer of its own to go with it. A small company from Cambridge called **Acorn** made one, and it is called the **BBC Micro**. The better sort is £399. There was some trouble in making them, so a lot of the people who ordered one are still waiting for it to come, and are learning to work it from the **television**, without one. Schools are getting them too. The children are quite happy to explain it to the **teachers**.",
+      "wiki": "The Computer Programme",
+      "youtube": "The Computer Programme BBC 1982 Chris Serle",
+      "source": "https://en.wikipedia.org/wiki/The_Computer_Programme",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "BBC Micro"
+      ]
+    },
+    {
+      "id": "1982-02-25-european-court-on-the-cane",
+      "date": "1982-02-25",
+      "topic": "politics",
+      "text": "25 February saw the European judges rule that a school in Britain cannot **cane** or strap a child if the parents do not want it to. It does not say that they cannot do it at all. A lot of teachers here still think that it is the only thing that some boys **understand**. The boys say that it is mostly the same ones who get it every week, so it cannot be working very well. The schools now face an odd sort of **list**, with those who may be beaten on one side and those who may not on the other. It will probably be easier to stop **altogether**.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "Corporal punishment schools ban 1982 European Court news report",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-02-27-doyly-carte-closes",
+      "date": "1982-02-27",
+      "topic": "music",
+      "text": "27 February saw the last night of the **D'Oyly Carte** company, which has been doing **Gilbert and Sullivan** for over a hundred years. Richard D'Oyly Carte put the two of them together in **1875**, and built the **Savoy** theatre with what they made. The company has gone round the country ever since with ***The Mikado***, ***The Pirates of Penzance*** and the rest, doing them much as they were always done. That was what people liked about it, and that was what the critics did not. It has been losing money for a long time and asked the **Arts Council** for some, and it did not get any. The last night was at the **Adelphi**, with songs from all the operas, and they made a record of it. Somebody ought to have been put on a **little list**.",
+      "wiki": "D'Oyly Carte Opera Company",
+      "youtube": "D'Oyly Carte Opera Company last night 1982",
+      "source": "https://en.wikipedia.org/wiki/D'Oyly_Carte_Opera_Company",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19820214/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Town Called Malice/Precious",
+          "by": "The Jam"
+        },
+        {
+          "pos": 2,
+          "title": "Golden Brown",
+          "by": "The Stranglers"
+        },
+        {
+          "pos": 3,
+          "title": "Say Hello, Wave Goodbye",
+          "by": "Soft Cell"
+        },
+        {
+          "pos": 4,
+          "title": "Maid of Orleans (The Waltz Joan of Arc)",
+          "by": "Orchestral Manoeuvres in the Dark"
+        },
+        {
+          "pos": 5,
+          "title": "The Model/Computer Love",
+          "by": "Kraftwerk"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (12–14 February 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 12–14 February 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19820212&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Death Wish II",
+          "by": "£983,832, new"
+        },
+        {
+          "pos": 2,
+          "title": "An American Werewolf in London",
+          "by": "£1,500, week 14"
+        },
+        {
+          "pos": 3,
+          "title": "The French Lieutenant's Woman",
+          "by": "£236, week 18"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Zaxxon",
+    "developer": "Sega",
+    "publisher": "Sega",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "The one that leans over",
+    "gameplay": "It looks different from everything else in the arcade, because you see it from above and to one side, as if you were looking down on a model. You fly a little plane into a fortress on an asteroid. You go up and down as well as from side to side, and there are walls with gaps in them that you have to get through. Your shadow on the ground tells you how high you are. You must keep blowing up fuel tanks, because oddly enough that is how you get more fuel. At the end there is a large robot.",
+    "reception": "It was a hit with the **critics** and with everybody else. It was one of the **five** arcade games that took the most money in America that year.",
+    "impact": "It was one of the first games to be drawn at a **slant**, and the name comes from the word for it, which is ***axonometric***. It was also the first arcade game with its own **television advertisement**, which cost $150,000.",
+    "wiki": "Zaxxon",
+    "youtube": "Zaxxon 1982 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Zaxxon"
+  }
+};
+window.ALL_DATA['1982-03'] = {
+  "month": "1982-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-03-01-venera-13-on-venus",
+      "date": "1982-03-01",
+      "topic": "science",
+      "text": "1 March saw a Russian spacecraft called ***Venera 13*** come down on the planet **Venus** and send back **colour pictures** of it. They had expected it to last for about **half an hour**, because the place is hot enough to melt lead. It is 457 degrees, and the air is so heavy that it would crush a submarine. In fact it went on for more than **two hours**. The pictures show a lot of flat rock with some dark, gritty soil in between. It even has a **microphone**. It has picked up the wind, and the sound of its own **lens caps** falling on the ground. For hundreds of years people thought that Venus might be a kind of **jungle**, with ladies in it. It is a good deal more like the inside of an **oven**.",
+      "wiki": "Venera 13",
+      "youtube": "Venera 13 Venus surface photos 1982",
+      "source": "https://en.wikipedia.org/wiki/Venera_13",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-03-03-barbican-centre-opens",
+      "date": "1982-03-03",
+      "topic": "politics",
+      "text": "3 March saw the Queen open the **Barbican Centre** in the City of London. It has a concert hall, two theatres, cinemas, an art gallery and a library. The **London Symphony Orchestra** and the **Royal Shakespeare Company** are to live there. It cost **£161 million**, all paid by the City, which calls it a gift to the nation. It is made of rough grey **concrete**, piled up in layers like a pyramid that somebody has thought better of. Inside, it has so many levels and so many doors that people cannot find the **way in**, or, once they are in, the way out. They have painted **lines** on the ground to follow. If you are going to see *Henry IV*, it would be as well to set out during *Richard II*.",
+      "wiki": "Barbican Centre",
+      "youtube": "Barbican Centre opening 1982 Queen",
+      "source": "https://en.wikipedia.org/wiki/Barbican_Centre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-03-05-john-belushi",
+      "date": "1982-03-05",
+      "topic": "deaths",
+      "text": "5 March saw the death of the comedian **John Belushi**, at only 33, in a hotel in Los Angeles. It was **drugs**. He made his name on American television in a late show called ***Saturday Night Live***, where he was one of the first seven. Here he is best known for the film ***Animal House***, about the worst-behaved students in America. In ***The Blues Brothers*** he and his friend **Dan Aykroyd** wore black suits, dark glasses and hats, and wrecked more police cars than anybody had before. That was only two years ago. He was sacked from *Saturday Night Live* several times, and they always had him **back**. He did everything too much. It was what made him so **funny**, and it is what killed him.",
+      "wiki": "John Belushi",
+      "youtube": "John Belushi Blues Brothers clips",
+      "source": "https://en.wikipedia.org/wiki/John_Belushi",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-03-13-the-lion-sleeps-tonight",
+      "date": "1982-03-13",
+      "topic": "music",
+      "text": "13 March saw **Tight Fit** at number one with ***The Lion Sleeps Tonight***. They are a young man and two girls, and they were put together **after** the record was made. The song is the one that goes *a-weema-weh*, and it has been round the world a few times. A Zulu singer called **Solomon Linda** made it up in South Africa in **1939**. He called it *Mbube*, which means lion, and it was a big hit there. Then the Americans got hold of it, and an American group called **the Tokens** had put English words to it by 1961. There have been a great many since. Hardly any of the money ever got back to **Mr Linda**. It is a good thing to sing in the bath, if you can get up **high** enough.",
+      "wiki": "The Lion Sleeps Tonight",
+      "youtube": "Tight Fit The Lion Sleeps Tonight 1982",
+      "source": "https://en.wikipedia.org/wiki/The_Lion_Sleeps_Tonight",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in British music"
+      ]
+    },
+    {
+      "id": "1982-03-15-von-erichs-texas-death-cage",
+      "date": "1982-03-15",
+      "topic": "wrestling",
+      "text": "15 March saw the brothers **Kevin** and **Kerry Von Erich** fight **King Kong Bundy** and **Gary Hart** in Fort Worth, in what is known as a **Texas Death** match, inside a **steel cage**. You would think that a match with a name like that would have to have a winner. The referee disqualified **both sides**. It is quite hard to see what you have to do to be thrown out of a Texas Death match, but they managed it. Bundy is bald and enormous, and looks like a very large and bad-tempered **baby**. The Von Erichs are the sons of **Fritz**, who runs the company. He was born in Texas, and for years he made his living by pretending to be a **German**. In that family you have to be careful whom you believe about **anything**.",
+      "wiki": "1982 in professional wrestling",
+      "youtube": "Kerry Kevin Von Erich King Kong Bundy 1982 Texas",
+      "source": "https://en.wikipedia.org/wiki/1982_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "King Kong Bundy",
+        "Fritz Von Erich"
+      ]
+    },
+    {
+      "id": "1982-03-18-romans-in-britain-trial",
+      "date": "1982-03-18",
+      "topic": "politics",
+      "text": "18 March saw the end of the trial about ***The Romans in Britain***, after three days, with nobody really winning. The play was on at the **National Theatre** in 1980. In one scene a Roman soldier attacks a young **druid**. **Mary Whitehouse**, who spends her life looking out for that sort of thing, brought a case against the director, **Michael Bogdanov**. She had not been to see it. Her solicitor had, and he said that he had seen something that he should not have. It turned out that he had been in the **back row**, ninety feet away. The barrister on the other side showed the court that it could have been the actor's **thumb**. After that it was hard for anybody to go on with a **straight face**.",
+      "wiki": "The Romans in Britain",
+      "youtube": "The Romans in Britain trial 1982 Mary Whitehouse",
+      "source": "https://en.wikipedia.org/wiki/The_Romans_in_Britain",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-03-19-randy-rhoads",
+      "date": "1982-03-19",
+      "topic": "music",
+      "text": "19 March saw the death of **Randy Rhoads**, the guitarist with **Ozzy Osbourne**, at 25. They were on tour in **Florida**, and the bus had stopped to have something mended at a place with a small **airstrip**. The driver had a pilot's licence and took a little plane up without asking anybody. He took Rhoads and the lady who did the make-up. He flew low over the **bus**, to wake somebody up, and the third time he hit it. All three were killed. Ozzy was **asleep** inside. Rhoads learned to play at his mother's music school, and he liked classical guitar as much as the loud sort, and put the two together. There are a lot of boys in bedrooms trying to work out how he **did** it.",
+      "wiki": "Randy Rhoads",
+      "youtube": "Randy Rhoads Crazy Train guitar solo",
+      "source": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1982-03-21-harry-h-corbett",
+      "date": "1982-03-21",
+      "topic": "deaths",
+      "text": "21 March saw the death of **Harry H. Corbett**, at 57, from a heart attack. He was **Harold** in ***Steptoe and Son***. Harold is a rag-and-bone man who thinks that he was meant for better things. He lives in a yard full of junk with a horse called **Hercules** and his dreadful old father, and he will never get away. It was very funny, and it could be so sad that you had to look at something else. Before that Corbett had been thought of as one of the most promising serious **actors** in the country. After it, nobody ever wanted him to be anything but Harold. He understood exactly how Harold **felt**. He put the **H** in so that he would not be mixed up with the man who had **Sooty**.",
+      "wiki": "Harry H. Corbett",
+      "youtube": "Harry H Corbett Steptoe and Son clip",
+      "source": "https://en.wikipedia.org/wiki/Harry_H._Corbett",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-03-25-jenkins-wins-hillhead",
+      "date": "1982-03-25",
+      "topic": "politics",
+      "text": "25 March saw **Roy Jenkins** win a by-election in **Glasgow Hillhead** and go back to Parliament. He is one of the four people who walked out of the Labour Party last year and started the **Social Democrats**. He was the only one of them without a seat. The Conservatives had held Hillhead ever since it was invented in **1918**, and it is full of professors. Jenkins used to be Home Secretary and Chancellor. After that he went off to run the **European Commission** for four years. He is a rather grand sort of person, although his father was a Welsh **miner**, and he had to go round a great many doorsteps in the rain. The new party still does not have a proper **leader**. He would probably not say no, if somebody asked him.",
+      "wiki": "1982 Glasgow Hillhead by-election",
+      "youtube": "Roy Jenkins Glasgow Hillhead by-election 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/1982_Glasgow_Hillhead_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Roy Jenkins"
+      ]
+    },
+    {
+      "id": "1982-03-27-swap-shop-ends",
+      "date": "1982-03-27",
+      "topic": "film",
+      "text": "27 March saw the last ***Multi-Coloured Swap Shop***, after six years of Saturday mornings on BBC1. It lasted three hours. **Noel Edmonds** sat by the telephone, and children rang up to say that they had a set of *Star Wars* figures and wanted a **pony**. **Keith Chegwin** went out in all weathers to wherever it was that week, where hundreds of children were swapping things with each other. **John Craven** did the news and **Maggie Philbin** did whatever was left. If your parents were nice you watched this, and if you were not, you watched ***Tiswas*** on the other side. The number was **01 811 8055**. A lot of people who cannot tell you their own will still know that when they are **eighty**.",
+      "wiki": "Multi-Coloured Swap Shop",
+      "youtube": "Multi-Coloured Swap Shop last edition 1982",
+      "source": "https://en.wikipedia.org/wiki/Multi-Coloured_Swap_Shop",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-03-29-chariots-of-fire-oscars",
+      "date": "1982-03-29",
+      "topic": "film",
+      "text": "29 March saw ***Chariots of Fire*** win the **Oscar** for best film. It is about two British runners at the **1924 Olympics**. One is a Scottish Christian who will not run on a **Sunday**, and the other is a Jewish student from Cambridge who has something to prove. Nobody was a star, it was made here for very little, and a lot of it is young men in white shorts running on a **beach**. It won four altogether, including one for the music by **Vangelis**. **Colin Welland**, who wrote it, told them all that the **British** were coming. **Henry Fonda** and **Katharine Hepburn** won as well, for *On Golden Pond*. Every school sports day this summer is going to be run in **slow motion**.",
+      "wiki": "54th Academy Awards",
+      "youtube": "Chariots of Fire Oscars 1982 Colin Welland",
+      "source": "https://en.wikipedia.org/wiki/54th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Chariots of Fire"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19820314/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Lion Sleeps Tonight",
+          "by": "Tight Fit"
+        },
+        {
+          "pos": 2,
+          "title": "Seven Tears",
+          "by": "Goombay Dance Band"
+        },
+        {
+          "pos": 3,
+          "title": "Mickey",
+          "by": "Toni Basil"
+        },
+        {
+          "pos": 4,
+          "title": "Love Plus One",
+          "by": "Haircut 100"
+        },
+        {
+          "pos": 5,
+          "title": "It Ain't What You Do It's the Way That You Do It",
+          "by": "Fun Boy Three and Bananarama"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (12–14 March 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 12–14 March 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19820312&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mad Max 2",
+          "by": "£765,625, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Venom",
+          "by": "£179,302, new"
+        },
+        {
+          "pos": 3,
+          "title": "Halloween II",
+          "by": "£96,719, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Death Wish II",
+          "by": "£94,505, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "An American Werewolf in London",
+          "by": "£255, week 18"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Pac-Man",
+    "developer": "Tod Frye",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari VCS"
+    ],
+    "genre": "Maze",
+    "headline": "Not the one you were thinking of",
+    "gameplay": "This is the one that every child with an Atari had been waiting for. You steer Pac-Man round a maze in the usual way, eating things, with ghosts behind you. But the maze is a different shape and has gone brown and blue. The dots are dashes. The ghosts flicker as if the bulb was going, because the machine can only draw one of them at a time. When you eat something it makes a noise like somebody dropping a tray.",
+    "reception": "The critics thought that it was **dreadful**. They did not like the look of it or the sound of it, and said that it was hardly like the real thing at all.",
+    "impact": "It sold more than any other game for the Atari, and **millions** of people had it. **Tod Frye** wrote it by himself in **six months**. People still put it on lists of the worst games ever made, and the ones who had it at the time will generally ***defend*** it.",
+    "wiki": "Pac-Man (Atari 2600 video game)",
+    "youtube": "Pac-Man Atari 2600 1982 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_(Atari_2600_video_game)"
+  }
+};
+window.ALL_DATA['1982-04'] = {
+  "month": "1982-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-04-02-argentina-invades-falklands",
+      "date": "1982-04-02",
+      "topic": "politics",
+      "text": "2 April saw **Argentina** invade the **Falkland Islands**, a British colony in the South Atlantic with fewer than two thousand people on it. A good many people in Britain thought that they were somewhere off **Scotland**. The governor, **Rex Hunt**, was told the day before that there might be some soldiers at dawn. He had a few dozen **Royal Marines** and a pistol. They fought for a few hours round Government House and then had to give up. **General Galtieri** and his friends run Argentina, which is in a mess, and they thought that this would take people's minds off it. They did not expect Britain to do anything about it. On the 5th, the first ships of a **task force** left Portsmouth. It is eight thousand miles, so everybody has time to **think**.",
+      "wiki": "1982 invasion of the Falkland Islands",
+      "youtube": "Argentina invades Falkland Islands 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/1982_invasion_of_the_Falkland_Islands",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Falklands War"
+      ]
+    },
+    {
+      "id": "1982-04-03-grittar-wins-grand-national",
+      "date": "1982-04-03",
+      "topic": "sport",
+      "text": "3 April saw **Grittar** win the Grand National, ridden by a farmer called **Dick Saunders**, who is 48. Nobody as old as that had ever won it. He is not a professional. He does it because he **likes** it, and as soon as he had got off he said that he was giving up. Grittar was the **favourite** at 7–1, so for once the bookmakers did not enjoy it. The other person that everybody cheered was **Geraldine Rees**, who came in last. She was eighth out of eight, and she is the first **woman** ever to get all the way round. Women have been allowed to try for a few years now, and there have been plenty of men who thought that they **should not** be. Most of them had fallen off by the second time round.",
+      "wiki": "1982 Grand National",
+      "youtube": "Grittar 1982 Grand National Dick Saunders",
+      "source": "https://en.wikipedia.org/wiki/1982_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-04-03-tiswas-ends",
+      "date": "1982-04-03",
+      "topic": "film",
+      "text": "3 April saw the last ***Tiswas***, on ITV. It started in the Midlands in **1974** as a few silly things to fill in the gaps between the cartoons on a Saturday morning, and it got out of hand. There were buckets of **water**, custard pies, and a masked man called the **Phantom Flan Flinger**. Members of the public waited for years to be put in a **cage** and soaked. **Lenny Henry** did his Trevor McDonald, and **Spit the Dog** spat. **Sally James** did pop interviews in a tight T-shirt, and a lot of fathers found that they needed to be in the room just then. Chris Tarrant left in the summer to do a late one for **grown-ups**, and it has not been quite the same since. The floor will be **sticky** until about 1990.",
+      "wiki": "Tiswas",
+      "youtube": "Tiswas last episode 1982",
+      "source": "https://en.wikipedia.org/wiki/Tiswas",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-04-05-lawler-piledrives-kaufman",
+      "date": "1982-04-05",
+      "topic": "wrestling",
+      "text": "5 April saw a comedian called **Andy Kaufman** carried out of a wrestling match in **Memphis** in a neck brace. Kaufman is the little foreign mechanic in ***Taxi***. He has been going about offering money to any **woman** who can beat him at wrestling, and he calls himself the champion of the world at it. **Jerry Lawler**, who is the king of the business in Memphis, thought that it was an insult. So they had a match. Lawler picked him up, turned him upside down and dropped him on his **head**, which is called a **piledriver** and is not allowed there. Kaufman says that he is badly hurt and that wrestlers are all idiots. Nobody can tell whether any of it is **real**, and he looks delighted.",
+      "wiki": "Andy Kaufman",
+      "youtube": "Andy Kaufman Jerry Lawler Memphis 1982",
+      "source": "https://en.wikipedia.org/wiki/Andy_Kaufman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Jerry Lawler"
+      ]
+    },
+    {
+      "id": "1982-04-15-arthur-lowe",
+      "date": "1982-04-15",
+      "topic": "deaths",
+      "text": "15 April saw the death of **Arthur Lowe**, at 66. The day before, he had been interviewed on television at lunchtime, and he collapsed in his dressing room at a theatre in **Birmingham** that evening. He was **Captain Mainwaring** in ***Dad's Army***, the bank manager who was sure that he was the only man who could stop **Hitler**. He was small and round and pompous, he was wrong about nearly everything, and yet you knew that he would really have stood there with a shotgun and **not moved**. That was the clever part. He was in *Coronation Street* for years before that. He could get a laugh just by taking off his **glasses**. The play that he was going to be in that night was called ***Home at Seven***.",
+      "wiki": "Arthur Lowe",
+      "youtube": "Arthur Lowe Captain Mainwaring Dad's Army clip",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Lowe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-04-17-canada-constitution",
+      "date": "1982-04-17",
+      "topic": "politics",
+      "text": "17 April saw the Queen go to **Ottawa** and hand **Canada** its own constitution. It may come as a surprise that it did not have one already. It has been running its own affairs for more than a hundred years, but if it wanted to change the most important **laws**, somebody had to ask the Parliament in London. London never minded. It generally just did as it was **asked**. The real reason that it took so long was that the Canadians could not **agree** with each other about how to do it. The paper was signed outside **Parliament**, in front of a very large crowd. She is still the Queen of Canada. She has just been asked not to keep the **papers**.",
+      "wiki": "Canada Act 1982",
+      "youtube": "Queen signs Canada constitution 1982 Ottawa",
+      "source": "https://en.wikipedia.org/wiki/Canada_Act_1982",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-04-23-zx-spectrum",
+      "date": "1982-04-23",
+      "topic": "tech",
+      "text": "23 April saw **Clive Sinclair** bring out a new home computer, called the **ZX Spectrum**. It is **£125**, or £175 if you want more memory. It is black, about the size of a book, and has a **rainbow** across the corner. The keys are made of **rubber**, and it feels rather like typing on a jellyfish. It does colour, which his last one did not. You plug it into the television, and you load the programs off an ordinary **cassette**, with a noise like a very angry fax machine. Then it fails, and you do it all again. The BBC's computer is a good deal more solid, but it costs more than twice as much. At the moment you have to send off for one by **post**, and so many people have done it that they will be waiting for some time.",
+      "wiki": "ZX Spectrum",
+      "youtube": "ZX Spectrum 1982 launch Clive Sinclair",
+      "source": "https://en.wikipedia.org/wiki/ZX_Spectrum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1982-04-24-eurovision-harrogate",
+      "date": "1982-04-24",
+      "topic": "music",
+      "text": "24 April saw the **Eurovision Song Contest** come to **Harrogate**, because we won it last year. The BBC began by showing a map of Europe with the question *Where is Harrogate?* on it. **Jan Leeming** was in charge. It was won by **Germany**, for the first time, after trying every single year since it began. The singer was **Nicole**, who is 17. She had a **white guitar**, and sang ***A Little Peace***. She was miles in front. Then she sang it again in **four languages**. She had only just thought of it, and the people behind her looked very surprised. With the fleet on its way to the South Atlantic, a song about how nice it would be if everybody stopped fighting was bound to go down **well**. Britain's was by **Bardo**, and was very **cheerful**.",
+      "wiki": "Eurovision Song Contest 1982",
+      "youtube": "Nicole A Little Peace Eurovision 1982 Harrogate",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1982",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "A Little Peace"
+      ]
+    },
+    {
+      "id": "1982-04-24-ebony-and-ivory",
+      "date": "1982-04-24",
+      "topic": "music",
+      "text": "24 April saw **Paul McCartney** and **Stevie Wonder** at number one with ***Ebony and Ivory***. It is a song about how the black keys and the white keys live next door to each other on a **piano** and get on perfectly well, so why can't we? You cannot argue with that. It is also the sort of thing that a vicar says on *Thought for the Day*. The two of them were **not together** when they made the video. Between them they have written some of the best songs of the last twenty years, and some people had hoped for something a bit more **difficult**. It was **seven weeks** at the top in America.",
+      "wiki": "Ebony and Ivory",
+      "youtube": "Paul McCartney Stevie Wonder Ebony and Ivory 1982",
+      "source": "https://en.wikipedia.org/wiki/Ebony_and_Ivory",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in British music"
+      ]
+    },
+    {
+      "id": "1982-04-29-first-british-ivf-twins",
+      "date": "1982-04-29",
+      "topic": "science",
+      "text": "29 April saw **Daniel and Christopher Smith** born at the **Royal Free Hospital** in London. They are the first **test-tube twins** in Britain. Their mother and father are **Josephine and Stewart Smith**. It is less than four years since **Louise Brown** was the first baby in the world to be born in this way, when the newspapers behaved as though somebody had built a monster. The egg and the sperm are put together in a **dish**, and put back a couple of days later, and after that it is all perfectly ordinary. Some people in the churches are still against it. There are thousands of couples who have been told that they will never have **children**, and they will have noticed that it works, and that you might get a **spare**.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "test tube twins 1982 Royal Free Hospital news report",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19820418/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ebony and Ivory",
+          "by": "Paul McCartney and Stevie Wonder"
+        },
+        {
+          "pos": 2,
+          "title": "My Camera Never Lies",
+          "by": "Bucks Fizz"
+        },
+        {
+          "pos": 3,
+          "title": "Papa's Got a Brand New Pigbag",
+          "by": "Pigbag"
+        },
+        {
+          "pos": 4,
+          "title": "Give Me Back My Heart",
+          "by": "Dollar"
+        },
+        {
+          "pos": 5,
+          "title": "Ain't No Pleasing You",
+          "by": "Chas and Dave"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 April 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 April 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19820416&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Porky's",
+          "by": "£280,460, new"
+        },
+        {
+          "pos": 2,
+          "title": "Mad Max 2",
+          "by": "£28,320, week 7"
+        },
+        {
+          "pos": 3,
+          "title": "Venom",
+          "by": "£6,226, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Halloween II",
+          "by": "£2,055, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Death Wish II",
+          "by": "£1,441, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Dig Dug",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Maze",
+    "headline": "Blowing them up",
+    "gameplay": "You are a little man in a white suit with a spade, and you dig your own tunnels through the earth. There are things living down there. Some are round and red and wear goggles, and some are green dragons that breathe fire. You stick a pump in them and blow them up until they burst. Or else you dig away under a big rock at just the right time, and let it fall on them. If you do two at once you get more. When there is only one left, it runs for it.",
+    "reception": "The critics liked it for the **playing** and for the funny-looking **monsters**. It took more money in Japan that year than any other arcade game **except one**.",
+    "impact": "Namco sold it as a ***strategic digging game***, and there had not been one before. The bosses asked for a tune that only plays when he **walks**. It was the first game that **Yuriko Keino** did the music for.",
+    "wiki": "Dig Dug",
+    "youtube": "Dig Dug 1982 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Dig_Dug"
+  }
+};
+window.ALL_DATA['1982-05'] = {
+  "month": "1982-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-05-02-belgrano-sunk",
+      "date": "1982-05-02",
+      "topic": "politics",
+      "text": "2 May saw a British submarine, **HMS Conqueror**, sink an Argentine cruiser called the ***General Belgrano***, and **323** men were lost. It fired three torpedoes and two of them hit. The ship was an old American one. In 1941 it was at **Pearl Harbor**, and came out without a scratch. It was outside the zone that Britain had drawn round the islands, and there will be arguments about that for as long as there is anybody left to have them. The *Sun* put one word on its front page, ***GOTCHA***. In the later copies somebody had thought better of it. Two days after that an Argentine aeroplane hit **HMS Sheffield** with a missile called an **Exocet**. Until then a lot of people had hoped that it might all be sorted out by **talking**.",
+      "wiki": "ARA General Belgrano",
+      "youtube": "Belgrano sunk Falklands 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/ARA_General_Belgrano",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-05-04-wogan-begins",
+      "date": "1982-05-04",
+      "topic": "film",
+      "text": "4 May saw **Terry Wogan** begin a chat show on BBC1, called ***Wogan***. He is the Irishman who wakes up half the country on **Radio 2**, and does *Blankety Blank* in the evenings. Now people will come and sit next to him and talk about their new film. It is **live**, which is brave of somebody. It is on a **Tuesday**, for eight weeks to begin with. He has had a go at this before, and nobody took a great deal of notice. He does not look as though he minds much either **way**. There have been people on television who made you feel that you would like to be more **important**. He makes you feel that you would like to have a **sit down**.",
+      "wiki": "Wogan",
+      "youtube": "Wogan 1982 BBC chat show",
+      "source": "https://en.wikipedia.org/wiki/Wogan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1982 in British television",
+        "Terry Wogan"
+      ]
+    },
+    {
+      "id": "1982-05-08-gilles-villeneuve",
+      "date": "1982-05-08",
+      "topic": "sport",
+      "text": "8 May saw the death of the racing driver **Gilles Villeneuve**, in practice for the **Belgian Grand Prix**. He was 32. He was going very fast to try and beat his own team-mate, **Didier Pironi**, came up behind a slow car, and hit it. Two weeks before, Pironi had passed him on the last lap when he thought that they had been told to stay as they were. He was very **angry** about it. Villeneuve came from **Quebec** and started out racing **snowmobiles**. He drove for Ferrari. He only won six races, but he was the one that people went to see, because he was usually **sideways**. He once brought a car all the way back to the pits on **three wheels**.",
+      "wiki": "Gilles Villeneuve",
+      "youtube": "Gilles Villeneuve Zolder 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Gilles_Villeneuve",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-05-15-a-little-peace-number-one",
+      "date": "1982-05-15",
+      "topic": "music",
+      "text": "15 May saw **Nicole** at number one with ***A Little Peace***. She is the German girl who won the **Eurovision Song Contest** last month. It is the **500th** record to get to the top since the charts began, and somebody always has to be. It asks if we could please have a bit of peace. At the moment the news on the other side is all ships on **fire**. It has been a hit nearly everywhere. She has sung it in English, French, Dutch and German, and it is about the only thing this year that everybody in Europe has **agreed** about. It is hard to be rude about it without sounding as if you were in favour of **war**.",
+      "wiki": "A Little Peace",
+      "youtube": "Nicole A Little Peace Top of the Pops 1982",
+      "source": "https://en.wikipedia.org/wiki/A_Little_Peace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in British music"
+      ]
+    },
+    {
+      "id": "1982-05-16-higgins-wins-snooker",
+      "date": "1982-05-16",
+      "topic": "sport",
+      "text": "16 May saw **Alex Higgins** win the world snooker title in Sheffield, ten years after he won it the **first** time. They call him **Hurricane**. He smokes, he twitches, he jumps about, and he plays as though the building was on fire. He beat **Ray Reardon** 18–15. Reardon is 49 and very calm, and had won it six times. They were level at 15 each. Then Higgins won three in a row, and finished with a break of **135**. Then he burst into **tears**. He called for his wife and baby daughter to come down to him, and held the baby and went on crying. Nearly **eleven million** people were watching, and a lot of them did it too. **Steve Davis**, who was the champion, had been knocked out in the first round by **ten frames to one**.",
+      "wiki": "1982 World Snooker Championship",
+      "youtube": "Alex Higgins 1982 World Snooker Championship final baby",
+      "source": "https://en.wikipedia.org/wiki/1982_World_Snooker_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Alex Higgins"
+      ]
+    },
+    {
+      "id": "1982-05-21-hacienda-opens",
+      "date": "1982-05-21",
+      "topic": "music",
+      "text": "21 May saw a new nightclub open in an old warehouse in **Manchester**, where they used to build yachts. It is called the **Haçienda**. It belongs to **Factory Records** and to the group **New Order**, and it has a number, **FAC 51**, as though it was a record. Ben Kelly designed it. There is a stage, a dance floor and a balcony, and the bars downstairs are named after **spies**. For the first night they booked **Bernard Manning**, the fat comedian who tells the sort of jokes that you cannot repeat. The people there did not laugh. He looked round and told them that he had played some terrible places in his time, but that this was really something. Then he gave them their **money** back.",
+      "wiki": "The Haçienda",
+      "youtube": "Hacienda Manchester 1982 opening Factory Records",
+      "source": "https://en.wikipedia.org/wiki/The_Haçienda",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-05-26-villa-win-european-cup",
+      "date": "1982-05-26",
+      "topic": "sport",
+      "text": "26 May saw **Aston Villa** win the **European Cup** in Rotterdam, by beating Bayern Munich **1–0**. After ten minutes their goalkeeper, Jimmy Rimmer, had to go off with a bad shoulder. The man who came on was **Nigel Spink**. He had only ever played for the first team **once**. The Germans threw everything at him, and he stopped the lot. The goal was by **Peter Withe**, from a pass by **Tony Morley** on the left. In Birmingham they will be able to tell you where they were **standing**. That is six years running that an English side has won it. The Germans had the ball in the net near the end, but the flag was **up**. Villa put one in as well at the very end, and that did not count either. **One** was enough.",
+      "wiki": "1982 European Cup final",
+      "youtube": "Aston Villa Bayern Munich 1982 European Cup final Withe goal",
+      "source": "https://en.wikipedia.org/wiki/1982_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1982-05-26-kielder-water",
+      "date": "1982-05-26",
+      "topic": "science",
+      "text": "26 May saw the Queen open **Kielder Water** in Northumberland. It is the biggest lake in Britain that has been made by **people**, and it holds two hundred billion litres. That is a hard thing to picture, but it is as much as you would want. They built a dam across a valley, and it is still filling **up**. There were some farms and a **school** down there, and they had to go. It has the biggest **forest** in England all round it, and that was planted by people as well. The idea was that all the factories in the North-East were going to need an enormous amount of **water**. By the time it was finished, a lot of the **factories** had closed. It is a very nice place for a **picnic**.",
+      "wiki": "Kielder Water",
+      "youtube": "Kielder Water opening 1982 Queen",
+      "source": "https://en.wikipedia.org/wiki/Kielder_Water",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-05-26-tiger-mask-beats-rocco",
+      "date": "1982-05-26",
+      "topic": "wrestling",
+      "text": "26 May saw a man from Manchester lose a wrestling match in **Japan** to somebody dressed as a **tiger**. You can see **Mark Rocco** on ITV on Saturday afternoons. In Japan they put him in a mask and called him **Black Tiger**. The good one is called **Tiger Mask**, and he comes from a **comic**. He is very quick, and he flies about like something out of a cartoon, which is the whole idea. The two of them have met before. The good tiger used to wrestle in **Britain**, where he was called **Sammy Lee** and did not have to dress up. He had to hand in his belt three weeks ago, with a bad **knee**, and now he has got it back.",
+      "wiki": "Mark Rocco",
+      "youtube": "Tiger Mask Black Tiger Mark Rocco 1982",
+      "source": "https://en.wikipedia.org/wiki/Mark_Rocco",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Satoru Sayama",
+        "Tiger Mask"
+      ]
+    },
+    {
+      "id": "1982-05-27-spurs-win-replay",
+      "date": "1982-05-27",
+      "topic": "sport",
+      "text": "27 May saw **Tottenham** win the **FA Cup** for the second year running, but it took them two goes. They drew 1–1 on the Saturday with **Queen's Park Rangers**, who are in the Second Division. **Glenn Hoddle** scored in that one. He also scored in the replay, with a penalty after six minutes, and then there were eighty-four minutes to **sit through**. Two people were missing. **Ossie Ardiles** and **Ricky Villa** are from Argentina, and the crowds have been **shouting** at them because of the war. So they did not play. It was not their idea to invade anything. That makes seven cups for Spurs, which is as many as anybody has. The other lot is **Aston Villa**, who had rather a good **week** too.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "Tottenham QPR 1982 FA Cup Final replay Hoddle penalty",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-05-28-goose-green",
+      "date": "1982-05-28",
+      "topic": "politics",
+      "text": "28 May saw British paratroopers attack a place called **Goose Green** in the Falklands. It was the first proper battle on land. It went on through the night, all the next day, and into the one after. There were a good many more of the Argentines than anybody had thought. **Colonel H. Jones**, who was in charge of the paras, ran up a hill at a machine gun and was killed, and will be given the **Victoria Cross**. The next morning the Argentines gave up. There were more of them than there were of **us**. The troops had landed a week before at **San Carlos**. The navy was being bombed there every day while they got ashore, and the sailors called it **Bomb Alley**.",
+      "wiki": "Battle of Goose Green",
+      "youtube": "Battle of Goose Green 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Goose_Green",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in the United Kingdom",
+        "Falklands War"
+      ]
+    },
+    {
+      "id": "1982-05-28-pope-in-britain",
+      "date": "1982-05-28",
+      "topic": "politics",
+      "text": "28 May saw the **Pope** arrive at Gatwick and kiss the ground. No pope had ever been to Britain before while he had the **job**. He nearly did not come, because we are at war with a Catholic country. So he is going to **Argentina** too, to be fair to everybody. He stayed for six days and went to nine cities. He knelt down in **Canterbury** Cathedral beside the Archbishop, which would have got the pair of them burnt at one time. In **Glasgow** there were 300,000 people, who gave him a football shirt and some whisky. The Catholics had to pay for it all themselves, because he was here for the church and not for the government. More than **two million** people went to see him.",
+      "wiki": "1982 visit by Pope John Paul II to the United Kingdom",
+      "youtube": "Pope John Paul II visit Britain 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/1982_visit_by_Pope_John_Paul_II_to_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19820516/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Little Peace",
+          "by": "Nicole"
+        },
+        {
+          "pos": 2,
+          "title": "Only You",
+          "by": "Yazoo"
+        },
+        {
+          "pos": 3,
+          "title": "I Won't Let You Down",
+          "by": "PhD"
+        },
+        {
+          "pos": 4,
+          "title": "I Love Rock 'n' Roll",
+          "by": "Joan Jett and the Blackhearts"
+        },
+        {
+          "pos": 5,
+          "title": "Goody Two Shoes",
+          "by": "Adam Ant"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (14–16 May 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 May 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19820514&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Porky's",
+          "by": "£20,189, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "Mad Max 2",
+          "by": "£18,000, week 11"
+        },
+        {
+          "pos": 3,
+          "title": "Death Wish II",
+          "by": "£800, week 14"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Robotron: 2084",
+    "developer": "Vid Kidz",
+    "publisher": "Williams",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Everybody is out to get you",
+    "gameplay": "You are one man in the middle of the screen, and there are robots coming at you from every side. There are two joysticks. One moves you and the other one shoots, so you can run away in one direction while you fire in another. That takes some getting used to. There is also a family wandering about, and they are the last people in the world. You have to pick them up before the robots get to them. When you clear the screen, there is another one, and it is worse.",
+    "reception": "The critics liked it for being so **fierce**, and for the way you control it. It did well in the **arcades** too.",
+    "impact": "**Eugene Jarvis** and **Larry DeMar** wanted the player to **panic**, and they managed it. The name comes from ***Nineteen Eighty-Four***, with a hundred years added on. A lot of later games copied the **two sticks**.",
+    "wiki": "Robotron: 2084",
+    "youtube": "Robotron 2084 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Robotron:_2084"
+  }
+};
+window.ALL_DATA['1982-06'] = {
+  "month": "1982-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-06-05-rubiks-cube-championship",
+      "date": "1982-06-05",
+      "topic": "science",
+      "text": "5 June saw the first proper **Rubik's Cube** championship of the world. It was held in **Budapest**, because that is where **Mr Rubik** comes from. There were people from **nineteen** countries. It was won by **Minh Thai**, a Vietnamese student who lives in **Los Angeles**, who did it in **22.95 seconds**. If you have had one since the Christmas before last, and have managed one side, it is best not to think about it. There are about **43 million million million** ways of getting it wrong. The other way of doing it is to peel off the **stickers** and put them back on in the right place. That takes about a **quarter of an hour**.",
+      "wiki": "World Rubik's Cube Championship",
+      "youtube": "Rubik's Cube World Championship 1982 Budapest Minh Thai",
+      "source": "https://en.wikipedia.org/wiki/World_Rubik's_Cube_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Rubik's Cube"
+      ]
+    },
+    {
+      "id": "1982-06-06-israel-invades-lebanon",
+      "date": "1982-06-06",
+      "topic": "politics",
+      "text": "6 June saw **Israel** send its army into **Lebanon**. Three days before, somebody had shot the Israeli ambassador, **Shlomo Argov**, in **London**, and he is still very ill. The men who did it belonged to a gang that hates the **PLO** nearly as much as it hates Israel. All the same, the Israelis said that it was the PLO that had to go. **Yasser Arafat** has his headquarters in **Beirut**. They told everybody that they were only going forty kilometres, and by the middle of the month they were all round the city. Lebanon has been having a **civil war** of its own for seven years, and the Syrians are there as well. It did not need another **army**.",
+      "wiki": "1982 Lebanon War",
+      "youtube": "Israel invades Lebanon June 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/1982_Lebanon_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-06-08-reagan-addresses-parliament",
+      "date": "1982-06-08",
+      "topic": "politics",
+      "text": "8 June saw **Ronald Reagan** speak to both Houses of **Parliament**, and no American president had ever done that before. He said that freedom and democracy were on the march, and that communism would end up on the **ash heap** of history. The American newspapers said that it was only wishful thinking. **Mrs Thatcher** thought that it was a triumph. She generally does think so, when it is him. He used to be an **actor**, and it shows, because he can say a thing like that as though it had just come to him while he was looking for his glasses. On the same day two British ships were bombed in the Falklands, at **Bluff Cove**, and 48 men were killed. It was hard for anyone to think about **history** after that.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "Ronald Reagan Parliament speech 1982 Westminster",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Ronald Reagan"
+      ]
+    },
+    {
+      "id": "1982-06-09-twenty-pence-piece",
+      "date": "1982-06-09",
+      "topic": "business",
+      "text": "9 June saw a new **20p** piece. It has seven sides, like a 50p that has shrunk in the wash. It is small and light. On the back it has a **rose** with a crown on, and on the front there is the Queen, who has been on all of them for so long that she must be able to tell them apart by the **feel**. As always, a lot of people have put the first one that they got in a **drawer**, because it might be worth something. They made **740 million** of them this year, so it might not. That is about thirteen for **everybody** in the country, and it would be nice to know who has got the others.",
+      "wiki": "Twenty pence (British coin)",
+      "youtube": "20p coin 1982 introduced news report",
+      "source": "https://en.wikipedia.org/wiki/Twenty_pence_(British_coin)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-06-10-rainer-werner-fassbinder",
+      "date": "1982-06-10",
+      "topic": "deaths",
+      "text": "10 June saw the death of the German film director **Rainer Werner Fassbinder**, at 37. He made more than **forty** films in about fifteen years, and there were plays and television as well. Most directors like to have a year or two in between. He did not have **anything** in between. ***The Marriage of Maria Braun*** was the one that did best abroad. They are about people who are treated badly, by somebody who was not always very nice to people **himself**. He took a lot of **drugs** to keep going and a lot more to stop, and in the end it was the two together that did it. He had been sitting up in his room, with the television on, making notes for the **next** one. It was going to be about **Rosa Luxemburg**.",
+      "wiki": "Rainer Werner Fassbinder",
+      "youtube": "Fassbinder films documentary",
+      "source": "https://en.wikipedia.org/wiki/Rainer_Werner_Fassbinder",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1982-06-14-falklands-surrender",
+      "date": "1982-06-14",
+      "topic": "politics",
+      "text": "14 June saw the war in the **Falklands** come to an end. The troops had walked right across the island with everything that they owned on their backs, and the marines call that **yomping**. They fought for the hills round **Stanley**, mostly at night. When they looked down at the town, people said that they could see **white flags**. That evening General Menéndez signed a piece of paper for **General Moore**. It took 74 days. **255** British servicemen were killed, and 649 Argentines, and three people who lived there. An Argentine writer, **Borges**, called it two **bald men** fighting over a comb. Mrs Thatcher is suddenly very **popular**. The islands have about as many people on them as an average **secondary school**, and a great many more sheep.",
+      "wiki": "Falklands War",
+      "youtube": "Falklands surrender 14 June 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Falklands_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-06-16-robson-goal-27-seconds",
+      "date": "1982-06-16",
+      "topic": "sport",
+      "text": "16 June saw **England** play in the World Cup for the first time since **1970**, and it took them **27 seconds** to score. It was **Bryan Robson** who got it. A lot of people were still in the kitchen getting a **drink**. It was against **France**, in Bilbao, and only two people have ever scored a quicker one in a World Cup. Robson plays for **Manchester United**, who paid a million and a half for him last year. That made him the dearest player in Britain, and people thought that they were mad. They have gone a little **quiet** now. Scotland are there as well, and Northern Ireland, so there is somebody for nearly **everyone**.",
+      "wiki": "Bryan Robson",
+      "youtube": "Bryan Robson goal 27 seconds England France 1982 World Cup",
+      "source": "https://en.wikipedia.org/wiki/Bryan_Robson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-06-18-roberto-calvi",
+      "date": "1982-06-18",
+      "topic": "business",
+      "text": "18 June saw a man on his way to work find somebody hanging under **Blackfriars Bridge** in London. It turned out to be **Roberto Calvi**, an Italian banker. They call him **God's Banker**, because his bank did a great deal of business with the **Vatican**. He had five bricks in his pockets, and about **14,000 dollars** in three different sorts of money. He had been missing from Rome for a week, with a false **passport**. He was already in trouble with the law over moving money about. The day before, his bank had got rid of him, and his secretary had died after jumping from a **window** there. The first idea was that he did it himself. His **family** do not believe a word of it, and a lot of people agree with them.",
+      "wiki": "Roberto Calvi",
+      "youtube": "Roberto Calvi Blackfriars Bridge 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Roberto_Calvi",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-06-21-prince-william-born",
+      "date": "1982-06-21",
+      "topic": "politics",
+      "text": "21 June saw the Princess of Wales have a **boy**, at three minutes past nine in the evening, at **St Mary's Hospital** in Paddington. He is going to be King, after his father and his grandmother have finished. He is the first one ever to be born in a **hospital**. They generally had it done at home, although home was a **palace**. They have called him **William**, but it took them a week to say so. The rest of it is **Arthur Philip Louis**. Most people have a rough idea of what they will do when they are grown up, and change their minds. He has not got that **trouble**. The hospital is the one where penicillin was discovered, and it is next door to the **station**, so he has at least started off somewhere useful.",
+      "wiki": "William, Prince of Wales",
+      "youtube": "Prince William born 1982 St Marys Hospital news report",
+      "source": "https://en.wikipedia.org/wiki/William,_Prince_of_Wales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in the United Kingdom",
+        "St Mary's Hospital, London"
+      ]
+    },
+    {
+      "id": "1982-06-24-flight-nine-loses-all-engines",
+      "date": "1982-06-24",
+      "topic": "science",
+      "text": "24 June saw a **British Airways** jumbo jet have all four engines stop, one after another, in the middle of the night over the sea near **Java**. There were 248 passengers. The captain, **Eric Moody**, told them that there was a small problem. He said that all four engines had stopped, that they were doing their damnedest to get them going again, and that he trusted that they were not in too much **distress**. They glided down. People wrote notes to their **families**. Then the engines started again. When they came to land they could hardly see out of the front, because the glass had been **scratched** all over. They had flown through the ash from a **volcano**. The engineer got off and kissed the ground. He said that the Pope did it. The captain told him that the Pope flies **Alitalia**.",
+      "wiki": "British Airways Flight 009",
+      "youtube": "British Airways Flight 9 Eric Moody volcanic ash 1982",
+      "source": "https://en.wikipedia.org/wiki/British_Airways_Flight_009",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1982-06-25-northern-ireland-beat-spain",
+      "date": "1982-06-25",
+      "topic": "sport",
+      "text": "25 June saw **Northern Ireland** beat **Spain** 1–0 in the World Cup, in Spain, with the whole of **Valencia** shouting at them. The Spanish only had to turn up. The goal was by **Gerry Armstrong**, who plays for Watford. The Spanish goalkeeper made a **mistake** just after half-time, and there he was. Then **Mal Donaghy** was sent off, and they had to hang on with ten men. The referee let the Spanish kick them as much as they **liked**. It put them through to the next round. One of them is **Norman Whiteside**, who is only 17, and nobody as young as that has ever played in a World Cup before, not even **Pelé**. There are not many things that everybody in Northern Ireland can **cheer** at once.",
+      "wiki": "Gerry Armstrong (footballer)",
+      "youtube": "Northern Ireland Spain 1982 World Cup Gerry Armstrong goal",
+      "source": "https://en.wikipedia.org/wiki/Gerry_Armstrong_(footballer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom",
+        "Norman Whiteside"
+      ]
+    },
+    {
+      "id": "1982-06-28-snuka-leaps-from-cage",
+      "date": "1982-06-28",
+      "topic": "wrestling",
+      "text": "28 June saw **Jimmy Snuka** jump off the top of a **steel cage** at Madison Square Garden in New York, and miss. He was fighting **Bob Backlund** for the WWF title. The cage is there so that nobody can run away, and you win by getting out of it. Snuka could have climbed down the other side. He went up to the very top and looked at Backlund lying on the floor a long way below, and he thought about it. Then he flew. Backlund **rolled over**. After that he only had to crawl out through the door, and he kept the title. It was a very silly thing to do. It is also the only thing that anybody is going to **remember** about it. The people who were there will be telling their **grandchildren**.",
+      "wiki": "Jimmy Snuka",
+      "youtube": "Jimmy Snuka Bob Backlund cage 1982 Madison Square Garden",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Snuka",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bob Backlund"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19820613/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Goody Two Shoes",
+          "by": "Adam Ant"
+        },
+        {
+          "pos": 2,
+          "title": "Torch",
+          "by": "Soft Cell"
+        },
+        {
+          "pos": 3,
+          "title": "I've Never Been to Me",
+          "by": "Charlene"
+        },
+        {
+          "pos": 4,
+          "title": "The Look of Love",
+          "by": "ABC"
+        },
+        {
+          "pos": 5,
+          "title": "House of Fun",
+          "by": "Madness"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (11–13 June 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 11–13 June 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19820611&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Firefox",
+          "by": "£244,311, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Britannia Hospital",
+          "by": "£28,030, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Porky's",
+          "by": "£1,550, week 9"
+        },
+        {
+          "pos": 4,
+          "title": "Mad Max 2",
+          "by": "£650, week 15"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Football Manager",
+    "developer": "Kevin Toms",
+    "publisher": "Addictive Games",
+    "platforms": [
+      "ZX81",
+      "ZX Spectrum"
+    ],
+    "genre": "Sports",
+    "headline": "Eleven names and a bank loan",
+    "gameplay": "You choose a team, and whichever one you choose you begin in the Fourth Division. Then you have to get it up to the First and win the Cup. You do not kick anything. You pick the side, look after the money, and decide who to buy when somebody turns up for sale. The players get tired, and if you do not rest them they get hurt. On the Spectrum you can watch the best bits, with little men. It is nearly all words and numbers, and it is four in the morning before you know it.",
+    "reception": "The magazines liked it very much. It was a **huge** success, and in the next few years it turned up on nearly every sort of **computer** that there was.",
+    "impact": "**Kevin Toms** had made it up as a board game when he was **11**, using the cardboard from **cereal packets**. He gave up his job at the **Open University** to sell it. It was the first of a great many.",
+    "wiki": "Football Manager (1982 video game)",
+    "youtube": "Football Manager 1982 ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Football_Manager_(1982_video_game)"
+  }
+};
+window.ALL_DATA['1982-07'] = {
+  "month": "1982-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-07-03-happy-talk",
+      "date": "1982-07-03",
+      "topic": "music",
+      "text": "3 July saw **Captain Sensible** at number one with ***Happy Talk***. He plays the guitar in a punk group called **The Damned**. He has a red **beret** and white sunglasses, and he is not sensible, and he is not a captain. The song is from ***South Pacific***, and your mother knows the words. Nobody could work out why he had done it. It is quite possible that he could not either. It stayed there for **two weeks**. Punks were supposed to be going to pull down the whole of **civilisation**. It was only about five years ago. Now here is one of them, singing about how you have got to have a **dream**. He seems to be enjoying himself **enormously**.",
+      "wiki": "Captain Sensible",
+      "youtube": "Captain Sensible Happy Talk Top of the Pops 1982",
+      "source": "https://en.wikipedia.org/wiki/Captain_Sensible",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Happy Talk (song)",
+        "1982 in British music"
+      ]
+    },
+    {
+      "id": "1982-07-04-prudom-manhunt-ends",
+      "date": "1982-07-04",
+      "topic": "politics",
+      "text": "4 July saw the end of the biggest **manhunt** that there has ever been in Britain. **Barry Prudom** had killed three people in the north of England in less than two weeks, and two of them were **policemen**. He once trained with the part-time **SAS**, who did not keep him, and he knew how to live in the woods and how to hide. So they sent for the man who had taught people how to do it. **Eddie McGee** used to be an instructor in the SAS, and they call him **Jungle Eddie**. He tracked him down in **Malton**, in Yorkshire. Prudom shot himself. It turned out that he had been to McGee's own **lessons**. He had also read his book, which was called ***No Need to Die***.",
+      "wiki": "Barry Prudom",
+      "youtube": "Barry Prudom manhunt 1982 Malton news report",
+      "source": "https://en.wikipedia.org/wiki/Barry_Prudom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-07-04-connors-beats-mcenroe",
+      "date": "1982-07-04",
+      "topic": "sport",
+      "text": "4 July saw **Jimmy Connors** win Wimbledon for the second time, and it was **eight years** since the first. He beat **John McEnroe** in five sets. McEnroe was the champion, and he was two sets to one up, and in the fourth they had to play a **tie-break**. Connors is 29, and he was taught to play by his **mother** and his grandmother. It is said that some of it was boring and slow, and some of it was brilliant. In the ladies' final **Martina Navratilova** beat **Chris Evert Lloyd**, and that was her **third** one. She won the doubles as well, with **Pam Shriver**. McEnroe lost in the doubles too. He is not a man who keeps that sort of thing to **himself**.",
+      "wiki": "1982 Wimbledon Championships",
+      "youtube": "Connors McEnroe 1982 Wimbledon final",
+      "source": "https://en.wikipedia.org/wiki/1982_Wimbledon_Championships",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-07-04-flair-against-backlund",
+      "date": "1982-07-04",
+      "topic": "wrestling",
+      "text": "4 July saw the two men who both say that they are the wrestling **champion of the world** meet in one ring, in **Atlanta**. You would think that would settle it. **Ric Flair** has very fair hair, and tells everybody how wonderful he is. **Bob Backlund** was a proper wrestler at college, and looks like a games teacher. After all that they both ended up on the floor outside, and the referee counted to ten, and it was a **draw**. So there are still two champions of the world. In fact there are **three**, because there is another one in Minneapolis. It would be a good deal simpler if the people in charge could agree, but then there would be only one lot of **tickets** to sell.",
+      "wiki": "1982 in professional wrestling",
+      "youtube": "Ric Flair Bob Backlund 1982 Atlanta",
+      "source": "https://en.wikipedia.org/wiki/1982_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Ric Flair",
+        "Bob Backlund"
+      ]
+    },
+    {
+      "id": "1982-07-05-england-go-home",
+      "date": "1982-07-05",
+      "topic": "sport",
+      "text": "5 July saw **England** go out of the World Cup without having lost a **match**. They needed to beat Spain by two goals, and it was 0–0. They drew with the **Germans** as well. If you do not let anybody score you cannot really be beaten, but you do have to get one yourself some time, and they had stopped. So they came home. That was the end for the manager, **Ron Greenwood**, who has had the job for five years. The new man is **Bobby Robson**, from **Ipswich**. People there are very sorry to lose him. They have asked him to do it with only two years to go to the **next** thing, and everybody in the country will be ready to help him pick the side.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "England Spain 1982 World Cup Keegan Brooking miss",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 FIFA World Cup"
+      ]
+    },
+    {
+      "id": "1982-07-09-man-in-queens-bedroom",
+      "date": "1982-07-09",
+      "topic": "politics",
+      "text": "9 July saw the Queen wake up at a quarter past seven and find a strange man at the end of her **curtains**. His name is **Michael Fagan**. He had come over the wall, up a drainpipe, and along the corridors, and he had cut his hand on a broken **ashtray**. The alarm went off. The police thought that it was faulty and **turned** it off. The Queen telephoned for a policeman, twice, and nobody came. In the end the footman arrived, who had been out walking the **dogs**. It turns out that he had been there before, in June, and had some of the cheese and half a bottle of wine. The Home Secretary, **Willie Whitelaw**, offered to resign. It would be nice to know who was going to **guard** the rest of us.",
+      "wiki": "Michael Fagan",
+      "youtube": "Michael Fagan Buckingham Palace 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Michael_Fagan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-07-11-italy-win-world-cup",
+      "date": "1982-07-11",
+      "topic": "sport",
+      "text": "11 July saw **Italy** win the World Cup in Madrid, by beating West Germany **3–1**. All the goals came after half-time. **Paolo Rossi** got the first, and he was the top scorer of the whole thing. **Marco Tardelli** hit the second one into the top corner, and then ran away from everybody, **screaming**, with his fists going. He says that he was born with that scream inside him, and that it was just the moment when it came out. **Altobelli** got the third. The Germans had one back near the end, when it did not matter. To get there Italy had to beat **Argentina** and **Brazil**, so nobody can say that it was easy. The last time that they won it was in **1938**.",
+      "wiki": "1982 FIFA World Cup final",
+      "youtube": "1982 World Cup Final Italy West Germany Tardelli goal",
+      "source": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1982-07-12-kenneth-more",
+      "date": "1982-07-12",
+      "topic": "deaths",
+      "text": "12 July saw the death of **Kenneth More**, the actor, at 67. He had **Parkinson's disease**. In the fifties he was about the biggest star that there was in British films. In ***Genevieve*** he raced an old car against a friend, and in ***Doctor in the House*** he was one of the students. He was **Douglas Bader** in ***Reach for the Sky***, and he was in ***A Night to Remember***, about the *Titanic*. He was usually cheerful, and you felt that nothing could go very badly wrong if he was there. In the sixties there was not so much for a cheerful man to **do**. When he was starting out he went to Canada to be a fur **trapper**, and they sent him home, because he had not got the right papers.",
+      "wiki": "Kenneth More",
+      "youtube": "Kenneth More Genevieve Reach for the Sky clips",
+      "source": "https://en.wikipedia.org/wiki/Kenneth_More",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-07-16-pink-floyd-the-wall",
+      "date": "1982-07-16",
+      "topic": "film",
+      "text": "16 July saw the first weekend of ***Pink Floyd The Wall*** at the cinema. It is a film of the record, and there is hardly any talking in it. **Bob Geldof**, from the Boomtown Rats, is a rock star called **Pink**. He sits in a hotel room and goes slowly off his head. We find out why, and it is nearly everybody's **fault**. There is the war, and his mother, and above all there is his **teacher**. The children drop into a **mincer**. **Gerald Scarfe** did the cartoons, and they are the best thing in it, and quite horrible. **Alan Parker** directed it, and Roger Waters wrote it. The three of them did not get on, and Parker says that it was one of the most **miserable** things he has ever had to do.",
+      "wiki": "Pink Floyd – The Wall",
+      "youtube": "Pink Floyd The Wall 1982 film trailer",
+      "source": "https://en.wikipedia.org/wiki/Pink_Floyd_–_The_Wall",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-07-20-hyde-park-bombs",
+      "date": "1982-07-20",
+      "topic": "politics",
+      "text": "20 July saw the IRA let off two **bombs** in London in the middle of the day. The first was in **Hyde Park**, in a car, as the Household Cavalry were riding by to change the guard. Four soldiers were killed, and **seven horses**. Two hours later there was another under the bandstand in **Regent's Park**. The band of the Royal Green Jackets was playing tunes from ***Oliver!***, and seven of the **bandsmen** died. It was the first of the lunchtime concerts, and people had come out to sit in the sun. One of the horses, **Sefton**, was very badly hurt, and he is getting better, and is on television a good deal. People who do not know what to say about the men can at least find something to say about the **horse**.",
+      "wiki": "Hyde Park and Regent's Park bombings",
+      "youtube": "Hyde Park Regents Park bombs 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Hyde_Park_and_Regent's_Park_bombings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-07-22-last-ford-cortina",
+      "date": "1982-07-22",
+      "topic": "business",
+      "text": "22 July saw the last **Ford Cortina** come off the line. They have been making them for twenty years, and there have been five sorts. It was the best-selling car of the **seventies**. If you did not have one yourself, then your next-door neighbour did, or your uncle, or the man who came about the **insurance**. There was a plain one, a Deluxe and a Super, and people really **minded** which. There was nothing very clever about it. It started, it held the family, and any garage could mend it with a **hammer**. There is a new one coming in the autumn, to be called the **Sierra**. They say it is a very funny **shape**.",
+      "wiki": "Ford Cortina",
+      "youtube": "Last Ford Cortina 1982 Dagenham",
+      "source": "https://en.wikipedia.org/wiki/Ford_Cortina",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19820718/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Fame",
+          "by": "Irene Cara"
+        },
+        {
+          "pos": 2,
+          "title": "Da Da Da",
+          "by": "Trio"
+        },
+        {
+          "pos": 3,
+          "title": "Abracadabra",
+          "by": "The Steve Miller Band"
+        },
+        {
+          "pos": 4,
+          "title": "Shy Boy",
+          "by": "Bananarama"
+        },
+        {
+          "pos": 5,
+          "title": "Don't Go",
+          "by": "Yazoo"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 July 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 July 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19820716&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Trek II: The Wrath of Khan",
+          "by": "£1,007,328, new"
+        },
+        {
+          "pos": 2,
+          "title": "Annie",
+          "by": "£850,000, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Pink Floyd – The Wall",
+          "by": "£279,586, new"
+        },
+        {
+          "pos": 4,
+          "title": "Britannia Hospital",
+          "by": "£500, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Porky's",
+          "by": "£500, week 14"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Moon Patrol",
+    "developer": "Irem",
+    "publisher": "Irem",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "A drive on the moon",
+    "gameplay": "You are a policeman on the moon, and you have a car with springy wheels. It goes along by itself from left to right. You can slow it down or speed it up, but you cannot stop. There are holes in the road, and you have to jump over them. There are rocks as well, and you can jump those or shoot them. At the same time there are flying saucers dropping things on you. One button shoots in front and straight up, both together. You go from A to Z, with somewhere to breathe on the way.",
+    "reception": "**Arcade Express** gave it eight out of ten. By the next January it was one of the **five** machines taking the most money in America.",
+    "impact": "Behind the car there are hills, and more hills behind those, and they slide past at different **speeds**. It is often said to be the first game of its kind that did it **properly**. **Takashi Nishiyama** designed it.",
+    "wiki": "Moon Patrol",
+    "youtube": "Moon Patrol 1982 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Moon_Patrol"
+  }
+};
+window.ALL_DATA['1982-08'] = {
+  "month": "1982-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-08-01-britoil",
+      "date": "1982-08-01",
+      "topic": "business",
+      "text": "1 August saw the government set up a new company, called **Britoil**. It has been given the part of the state oil business that actually gets the oil out of the **North Sea**. Later on they are going to sell it, and anybody will be able to buy a bit. The government does not think that it is the business of a government to be in **business**. The people on the other side say that it all belonged to us in the first place, so that we are being asked to buy our own **oil**. It is hard to see quite what is wrong with that, and it is also hard to see what is right with it. If this one goes well, there will be **more**.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "Britoil privatisation 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Britoil"
+      ]
+    },
+    {
+      "id": "1982-08-04-prince-william-christened",
+      "date": "1982-08-04",
+      "topic": "politics",
+      "text": "4 August saw **Prince William** christened at Buckingham Palace. He is six weeks old. **Robert Runcie**, the Archbishop of Canterbury, did it. He did the parents' **wedding** as well, last summer. It was in the **Music Room**. It was the **Queen Mother's** birthday as well, and she was 82, so there will have been cake whatever happened. That is a good day to choose, because nobody in the family can ever say that they have forgotten the date. He has been given **four names**, which is plenty to be going on with: William Arthur Philip Louis. Most babies have to put up with an uncle holding a camera. This one has got every newspaper in the **world**.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "Prince William christening 1982 Buckingham Palace",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "William, Prince of Wales"
+      ]
+    },
+    {
+      "id": "1982-08-05-tiger-mask-dynamite-kid",
+      "date": "1982-08-05",
+      "topic": "wrestling",
+      "text": "5 August saw the **Dynamite Kid** and **Tiger Mask** wrestle each other again in **Tokyo**, and an American newsletter for people who take these things seriously has called it the match of the **year**. The Kid is **Tom Billington**, from Lancashire. He is small, and his arms look as though they had been put on by a **blacksmith**. The other one dresses as a tiger. They go twice as fast as anybody else, and do things off the top rope that you would not do into a swimming pool. The Japanese go very **quiet** when they are watching and then all shout at once. A lot of other wrestlers are going to try to copy it, and some of them will **regret** it.",
+      "wiki": "Dynamite Kid",
+      "youtube": "Dynamite Kid Tiger Mask 1982 Japan",
+      "source": "https://en.wikipedia.org/wiki/Dynamite_Kid",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Satoru Sayama"
+      ]
+    },
+    {
+      "id": "1982-08-06-kessock-bridge",
+      "date": "1982-08-06",
+      "topic": "science",
+      "text": "6 August saw the **Queen Mother** open the **Kessock Bridge** at Inverness. It goes over the **Beauly Firth**, and it takes the main road north. It hangs from cables, like a very large **harp**. There is a crack in the ground that goes right across Scotland, with Loch Ness in it, and it comes out just **there**. So they had to put in some things to stop the bridge falling down if there was an **earthquake**. There are not a great many earthquakes in Inverness. All the same, it is nice to know that somebody was thinking about it. The Queen Mother had been to a **christening** two days before, and had had her 82nd birthday on the same day. She is not one to put her feet **up**.",
+      "wiki": "Kessock Bridge",
+      "youtube": "Kessock Bridge Inverness opening 1982",
+      "source": "https://en.wikipedia.org/wiki/Kessock_Bridge",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-08-07-come-on-eileen",
+      "date": "1982-08-07",
+      "topic": "music",
+      "text": "7 August saw **Dexys Midnight Runners** at number one with ***Come On Eileen***, and it stayed there for a month. The last time that they had a number one, they all wore **donkey jackets** and woolly hats. Now there are fiddles and a banjo, and they are in **dungarees** and scarves. They look as though they had been asked to a wedding on a **farm** and had slept in the barn. **Kevin Rowland** said that these were his best clothes. It is about a boy talking a girl into something. In the middle it slows right down and then gets faster and faster. There is no point in trying to **stay** in your chair. It will be played at weddings until the end of **time**.",
+      "wiki": "Come On Eileen",
+      "youtube": "Dexys Midnight Runners Come On Eileen 1982 video",
+      "source": "https://en.wikipedia.org/wiki/Come_On_Eileen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Dexys Midnight Runners",
+        "1982 in British music"
+      ]
+    },
+    {
+      "id": "1982-08-12-henry-fonda",
+      "date": "1982-08-12",
+      "topic": "deaths",
+      "text": "12 August saw the death of **Henry Fonda**, at 77. He had something wrong with his **heart**. He was tall and slow, and came from **Nebraska**, and he had a face that you would have bought a horse from. In ***The Grapes of Wrath*** he was a poor farmer who had lost his farm. In ***12 Angry Men*** he was the only one on a jury who was not sure, and he had to talk round the other **eleven**. Once he played a villain, in ***Once Upon a Time in the West***, and it gave people a terrible shock. They had never given him an Oscar for acting. In March he won it at last, for ***On Golden Pond***, and he was too ill to go. His daughter **Jane**, who is in it with him, had to fetch it.",
+      "wiki": "Henry Fonda",
+      "youtube": "Henry Fonda 12 Angry Men clip",
+      "source": "https://en.wikipedia.org/wiki/Henry_Fonda",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "54th Academy Awards"
+      ]
+    },
+    {
+      "id": "1982-08-28-top-girls",
+      "date": "1982-08-28",
+      "topic": "film",
+      "text": "28 August saw a new play called ***Top Girls*** open at the Royal Court in London. It is by **Caryl Churchill**. A woman called **Marlene** has just been made the boss of an employment agency, and she gives a dinner for it. The guests are all women out of history. There is a **Pope** who turned out to be a woman, a Victorian lady who travelled, and somebody who is only in a **painting**, in armour. They get drunk and talk at the same time. After that it is all ordinary offices and **kitchens**, and you find out what Marlene did to get where she is. It is about whether it does other women any good when one of them gets to the **top**. There is a Prime Minister who might have a **view** on that.",
+      "wiki": "Top Girls",
+      "youtube": "Top Girls Caryl Churchill play",
+      "source": "https://en.wikipedia.org/wiki/Top_Girls",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-08-29-ingrid-bergman",
+      "date": "1982-08-29",
+      "topic": "deaths",
+      "text": "29 August saw the death of **Ingrid Bergman**, in London, on her **67th birthday**. She had had cancer for eight years, and she kept on working. She was Swedish, and she could act in **five languages**. In ***Casablanca*** she has to choose between two men, and you still hope every time that she will pick the **other** one. She made three films for **Hitchcock**. Then she went off to Italy and had a baby with a director, **Roberto Rossellini**, while they were both married to other people. There was such a fuss about it in America that she stayed away for **years**. When she did come back they gave her another **Oscar**. She won three. The last thing that she did was to play **Golda Meir**, on television.",
+      "wiki": "Ingrid Bergman",
+      "youtube": "Ingrid Bergman Casablanca clip",
+      "source": "https://en.wikipedia.org/wiki/Ingrid_Bergman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1982-08-29-oldest-channel-swimmer",
+      "date": "1982-08-29",
+      "topic": "sport",
+      "text": "29 August saw an American called **Ashby Harper** swim the English **Channel**. He is **65**, and nobody as old as that has ever done it. At 65 a lot of people think twice about swimming a **width**. It is twenty-one miles at the narrowest bit, and it is cold, and it is full of **ships**. There is a perfectly good **ferry**. At his age most people get a **clock**, and are thanked for all their hard work. When you get to the other end you are on a beach in **France** in your swimming trunks, and somebody has to **fetch** you.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "swimming the English Channel 1982",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19820815/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Come On Eileen",
+          "by": "Dexys Midnight Runners with the Emerald Express"
+        },
+        {
+          "pos": 2,
+          "title": "Eye of the Tiger",
+          "by": "Survivor"
+        },
+        {
+          "pos": 3,
+          "title": "Fame",
+          "by": "Irene Cara"
+        },
+        {
+          "pos": 4,
+          "title": "Don't Go",
+          "by": "Yazoo"
+        },
+        {
+          "pos": 5,
+          "title": "It Started with a Kiss",
+          "by": "Hot Chocolate"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (13–15 August 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 August 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19820813&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rocky III",
+          "by": "£223,302, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Star Trek II: The Wrath of Khan",
+          "by": "£70,458, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Annie",
+          "by": "£59,028, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Pink Floyd – The Wall",
+          "by": "£15,500, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Donkey Kong Jr.",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Platform",
+    "headline": "The boot is on the other foot",
+    "gameplay": "Last year there was a gorilla who had run off with a lady, and a little man called Mario had to get her back. Now Mario has put the gorilla in a cage, and you are the gorilla's son. You climb up vines and jump from one to another to reach the key. If you hold on to two vines at once you go up faster, and if you hold one you slide down faster. Snapping things come down after you, and there are birds. You can knock a piece of fruit on their heads. There are four screens, and then it all starts again.",
+    "reception": "It was one of the **ten** arcade games that took the most money in Japan that year. When it came out for people to play at home, one magazine called it the best **copy** there was.",
+    "impact": "It is about the only time that **Mario** has been the **villain**. He has never talked about it.",
+    "wiki": "Donkey Kong Jr.",
+    "youtube": "Donkey Kong Jr 1982 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr."
+  }
+};
+window.ALL_DATA['1982-09'] = {
+  "month": "1982-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-09-04-eye-of-the-tiger",
+      "date": "1982-09-04",
+      "topic": "music",
+      "text": "4 September saw **Survivor** at number one with ***Eye of the Tiger***. It is the tune from ***Rocky III***, where **Sylvester Stallone** goes back to being hungry and knocks out a man with a very odd haircut. What Stallone wanted was ***Another One Bites the Dust***, and **Queen** would not let him have it. So he rang up a group who had made two records that nobody **bought**. He sent them the bit of film with the boxing in, and they made the guitar go **bang** at the same time as the punches. It sold nearly a million here, and it was four weeks at the top. It has got into every gym and every boys' **bedroom** in the country. You run up a flight of **steps** to it, and put your arms in the air at the top, and then you have to sit down.",
+      "wiki": "Eye of the Tiger",
+      "youtube": "Survivor Eye of the Tiger 1982 video",
+      "source": "https://en.wikipedia.org/wiki/Eye_of_the_Tiger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in British music",
+        "Rocky III"
+      ]
+    },
+    {
+      "id": "1982-09-04-late-late-breakfast-show",
+      "date": "1982-09-04",
+      "topic": "film",
+      "text": "4 September saw **Noel Edmonds** start a new show on BBC1 on Saturday evenings, called ***The Late, Late Breakfast Show***. It is live. He used to be on in the mornings, with the swapping, and the children who used to watch that are now old enough to stay up for this. There is some music, there are some jokes, and members of the public do things that they would be better off **not** doing. **John Peel** is in it as well. He plays records on the wireless late at night by groups with no **tunes**, and he looks as though he has come to read the meter. **Leni Harper** is the other one. Edmonds has a beard and a **jumper**, and he never stops.",
+      "wiki": "The Late, Late Breakfast Show",
+      "youtube": "Late Late Breakfast Show 1982 Noel Edmonds",
+      "source": "https://en.wikipedia.org/wiki/The_Late,_Late_Breakfast_Show",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-09-05-douglas-bader",
+      "date": "1982-09-05",
+      "topic": "deaths",
+      "text": "5 September saw the death of **Sir Douglas Bader**, at 72, from a heart attack, in a car on his way through London. In 1931 he was showing off in an aeroplane, too near the ground, and lost both **legs**. They told him that he would never fly again. When the war came they let him try, and he was one of the best **pilots** that they had. He shot down more than twenty. The Germans caught him in the end, and he kept trying to **escape**, legs or no legs. They sent him to **Colditz**. He was not an easy man to get on with. He did a great deal for **disabled** people, and was knighted for it. He played golf, he danced, and he went on flying until three years ago.",
+      "wiki": "Douglas Bader",
+      "youtube": "Douglas Bader interview Reach for the Sky",
+      "source": "https://en.wikipedia.org/wiki/Douglas_Bader",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-09-07-veneno-beats-flair",
+      "date": "1982-09-07",
+      "topic": "wrestling",
+      "text": "7 September saw **Ric Flair** lose the wrestling championship of the world in **Santo Domingo**, and then say that he had not. He was fighting **Jack Veneno**, whose name means poison, and who is the great hero of the **Dominican Republic**. There were about **30,000** people there. Veneno got him round the neck in his sleeper hold, and the place went mad. It is said that Flair took one look at the crowd and told the other man that it would be a very good idea if he **won**. Back in America nobody wrote it down. As far as they are concerned, he was the **champion** all the time. In Santo Domingo they have a different opinion, and it would be a **mistake** to go there and argue about it.",
+      "wiki": "Jack Veneno",
+      "youtube": "Jack Veneno Ric Flair 1982 Santo Domingo",
+      "source": "https://en.wikipedia.org/wiki/Jack_Veneno",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Ric Flair"
+      ]
+    },
+    {
+      "id": "1982-09-10-blade-runner",
+      "date": "1982-09-10",
+      "topic": "film",
+      "text": "10 September saw the first weekend of ***Blade Runner*** at the cinema here. It is Los Angeles in **2019**, and it is dark, and it never stops raining. **Harrison Ford** has to hunt down some robots who look just like people and do not want to die. **Rutger Hauer** is the chief one, and he is better at being alive than anybody else in it. **Ridley Scott** made it, who did *Alien*. It is not so easy to **follow**. They thought so too, and got Ford to explain it in a voice as you go along, and he sounds as if he was reading out a **gas bill**. In America nobody went, because they were all at *E.T.* It comes from a book by **Philip K. Dick**, who died in March, just too **soon**. People may come round to it.",
+      "wiki": "Blade Runner",
+      "youtube": "Blade Runner 1982 trailer",
+      "source": "https://en.wikipedia.org/wiki/Blade_Runner",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Philip K. Dick"
+      ]
+    },
+    {
+      "id": "1982-09-14-princess-grace",
+      "date": "1982-09-14",
+      "topic": "deaths",
+      "text": "14 September saw the death of **Princess Grace** of Monaco, at 52. She was driving down from their house in the hills the day before, with her daughter **Stéphanie**. She seems to have had a small **stroke**, and the car went off the road at a bend and fell a hundred feet. Stéphanie tried to stop it. Before all that she was **Grace Kelly**, from Philadelphia. She was a film star for only about five years, but they were a very good five years. There was ***High Noon***, and three with **Hitchcock**, and an Oscar. She was cool and fair, and rather amused. Then she married a **prince** and never made another film. Hitchcock asked her once, and she nearly said **yes**. The Princess of Wales went to the **funeral**.",
+      "wiki": "Grace Kelly",
+      "youtube": "Princess Grace of Monaco death 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Grace_Kelly",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1982-09-16-sabra-and-shatila",
+      "date": "1982-09-16",
+      "topic": "politics",
+      "text": "16 September saw the start of a **massacre** in Beirut that went on for two days. It was at **Sabra and Shatila**, where thousands of Palestinian refugees live. Two days before, somebody had blown up **Bashir Gemayel**, who had just been elected president, and his militia went into the camps to get their own back. The fighters had already gone. The people who were left were old men, women and **children**. Nobody knows how many were killed. Some say 1,300, and some say more than **three thousand**. The **Israeli** army had the whole place surrounded. It let the militia in, and at night it fired flares so that they could see. People in Israel are as horrified as anybody, and want to know **how** it was allowed to happen.",
+      "wiki": "Sabra and Shatila massacre",
+      "youtube": "Sabra and Shatila 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Sabra_and_Shatila_massacre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 Lebanon War"
+      ]
+    },
+    {
+      "id": "1982-09-30-tylenol-murders",
+      "date": "1982-09-30",
+      "topic": "science",
+      "text": "30 September saw people round **Chicago** being told to throw away their headache pills. They were called **Tylenol**, and in America nearly everybody has them in the bathroom. Seven people had taken one and died. Somebody had been going round the shops, opening the bottles, putting **cyanide** in some of the capsules, and putting them back on the shelf. One man died, and then his brother and his sister-in-law came to the house, and they had a headache, and took some out of the same **bottle**. The makers have taken back every one in the country, and there were thirty-one **million** bottles. Nobody knows who did it, or **why**. When they come back they are going to be **sealed** up three times over. So if you ever need a pair of scissors to get at an aspirin, that is the reason.",
+      "wiki": "Chicago Tylenol murders",
+      "youtube": "Tylenol murders 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-09-30-lord-denning-retires",
+      "date": "1982-09-30",
+      "topic": "politics",
+      "text": "30 September saw **Lord Denning** give his last judgement. He is 83, and has been **Master of the Rolls** for twenty years, which means that he is the top judge for everything that is not a crime. He still talks like a man from **Hampshire** who has come about the hedge. He thought that the law was there to be fair to people. If the law was not fair, then he was inclined to say that it was not the **law**, and the ones above him kept having to put it back. He used very short **sentences**. He once looked into the **Profumo** affair, and people queued up to buy it. He is having to go because he wrote a book this year with some things in it about **jurors** that he ought never to have said.",
+      "wiki": "Tom Denning, Baron Denning",
+      "youtube": "Lord Denning retires 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Tom_Denning,_Baron_Denning",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-09-30-end-of-the-telegram",
+      "date": "1982-09-30",
+      "topic": "business",
+      "text": "30 September saw the end of the **telegram**, after well over a hundred years. After the First World War they sent a hundred **million** of them a year. It is now less than three million, because everybody has a telephone. You paid by the word, so people learned to be short. Good news **STOP** Arriving Tuesday **STOP**. Most of them were birthdays and weddings, but there were two wars as well. If the boy came up the path on his bicycle, you did not know which sort it was, and your grandmother would never **open** it. She would put it on the mantelpiece and look at it. If you want to tell somebody something in a hurry now you will have to ring them up, and hope that they are **in**.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "telegram history Post Office",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19820919/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Eye of the Tiger",
+          "by": "Survivor"
+        },
+        {
+          "pos": 2,
+          "title": "The Bitterest Pill (I Ever Had to Swallow)",
+          "by": "The Jam"
+        },
+        {
+          "pos": 3,
+          "title": "Private Investigations",
+          "by": "Dire Straits"
+        },
+        {
+          "pos": 4,
+          "title": "Walking on Sunshine",
+          "by": "Rocker's Revenge featuring Donnie Calvin"
+        },
+        {
+          "pos": 5,
+          "title": "All of My Heart",
+          "by": "ABC"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (17–19 September 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 September 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19820917&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Poltergeist",
+          "by": "£742,904, new"
+        },
+        {
+          "pos": 2,
+          "title": "Blade Runner",
+          "by": "£211,040, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Thing",
+          "by": "£39,577, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Who Dares Wins",
+          "by": "£24,283, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Rocky III",
+          "by": "£8,615, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Joust",
+    "developer": "Williams",
+    "publisher": "Williams",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Action",
+    "headline": "Knights on ostriches",
+    "gameplay": "You are a knight with a lance, and you ride on an ostrich. It can fly, but only if you keep hitting the button, once for every flap. The others come at you on buzzards. When you bump into one, whoever has the higher lance wins. The loser turns into an egg, and you have to pick it up quickly, before it hatches. There is lava at the bottom, with a hand in it that grabs your feet. If you take too long, a pterodactyl comes. A friend can play too, on a stork, and you can help him or not.",
+    "reception": "People liked it, and so did the **critics**, mostly because there was nothing at all like it, and because **two** could play together.",
+    "impact": "**John Newcomer** wanted a game about flying that was not in **space**, as everything else was. He thought of birds. A good many later games have borrowed the business with the **button**.",
+    "wiki": "Joust (video game)",
+    "youtube": "Joust 1982 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Joust_(video_game)"
+  }
+};
+window.ALL_DATA['1982-10'] = {
+  "month": "1982-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-10-01-compact-disc",
+      "date": "1982-10-01",
+      "topic": "tech",
+      "text": "October saw a new kind of **record** go on sale, but only in **Japan**. It is called a **compact disc**, and it is about the size of a beer mat. It is silver, and you play it with a **laser**, which until now has mostly been used for trying to cut James Bond in half. It does not have a needle. It does not crackle, and it only has one side, so you do not have to get up in the middle. **Philips**, who are Dutch, and **Sony**, who are Japanese, worked it out between them. It holds **74 minutes**. That is all very well, but there is hardly any room on it for the **picture**, and you cannot read the words without your glasses.",
+      "wiki": "Compact disc",
+      "youtube": "first compact disc player 1982 Sony CDP-101",
+      "source": "https://en.wikipedia.org/wiki/Compact_disc",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-10-02-pass-the-dutchie",
+      "date": "1982-10-02",
+      "topic": "music",
+      "text": "2 October saw **Musical Youth** at number one with ***Pass the Dutchie***. They are five boys from **Birmingham**, and they are still at school. There are two pairs of **brothers**, and it was their fathers who got it up. It is an old reggae song about passing round a pipe with something in it that you cannot buy in the shops. That was the **kouchie**. They could not have schoolboys singing about that, so it was changed to a dutchie, which is a kind of cooking **pot**. Now it asks how you feel when you have got no **food**. In the video they are playing by the **Thames**, and a man from the school chases them, falls over, and has them up in **court**.",
+      "wiki": "Pass the Dutchie",
+      "youtube": "Musical Youth Pass the Dutchie 1982 video",
+      "source": "https://en.wikipedia.org/wiki/Pass_the_Dutchie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Musical Youth",
+        "1982 in British music"
+      ]
+    },
+    {
+      "id": "1982-10-04-glenn-gould",
+      "date": "1982-10-04",
+      "topic": "deaths",
+      "text": "4 October saw the death of **Glenn Gould**, the Canadian pianist, a few days after his **50th birthday**. He had had a stroke. He played **Bach**, and he played it so clearly that you could hear every part of it at once. He did it from a very low **chair** that his father had made for him, and he took it with him all over the world. He gave up concerts when he was only **31**, and just made records. He hummed while he played, and you can hear it on the records. He felt the cold, and he wore an overcoat, a hat and gloves in **Florida**, and the police took him for a tramp. His first record was the ***Goldberg Variations***. He did them all again last year, and one critic complained about the **groaning**.",
+      "wiki": "Glenn Gould",
+      "youtube": "Glenn Gould Goldberg Variations 1981",
+      "source": "https://en.wikipedia.org/wiki/Glenn_Gould",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-10-08-commonwealth-games",
+      "date": "1982-10-08",
+      "topic": "sport",
+      "text": "8 October saw the **Commonwealth Games** in **Brisbane** come to their last weekend. **Daley Thompson** won the decathlon. It was his third big one, and he broke the world record twice this year on the way. It was opened by the Duke of Edinburgh and it is being closed by the Queen, so they each got a **day out**. But the one that everybody liked best was **Matilda**. She is a kangaroo, she is **thirteen metres** high, and she goes round the track on wheels and **winks** at people. To show it at home, the BBC tried having television at **breakfast time**. A lot of people found that they could eat toast and look at swimming together, and that they did not feel at all bad about it.",
+      "wiki": "1982 Commonwealth Games",
+      "youtube": "1982 Commonwealth Games Brisbane opening Matilda kangaroo",
+      "source": "https://en.wikipedia.org/wiki/1982_Commonwealth_Games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Daley Thompson",
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-10-09-bockwinkel-beats-wanz",
+      "date": "1982-10-09",
+      "topic": "wrestling",
+      "text": "9 October saw **Nick Bockwinkel** win back one of the big American wrestling **championships**. He had lost it 41 days before to **Otto Wanz**, and hardly anybody could believe it. Wanz comes from **Austria**. He is built like a wardrobe, and he is in the ***Guinness Book of Records*** for tearing up **telephone directories**. It is a good thing to be able to do, but it is not the same thing. Bockwinkel is 47, and never raises his **voice**. He talks to the public as though he was their bank manager and had seen their account. They would pay any money to see somebody **hit** him. So it was a pity when somebody did, as they missed him. Now everything is back as it was, and they can start **hating** him again.",
+      "wiki": "Nick Bockwinkel",
+      "youtube": "Otto Wanz Nick Bockwinkel AWA 1982",
+      "source": "https://en.wikipedia.org/wiki/Nick_Bockwinkel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Otto Wanz"
+      ]
+    },
+    {
+      "id": "1982-10-10-boys-from-the-blackstuff",
+      "date": "1982-10-10",
+      "topic": "film",
+      "text": "10 October saw BBC2 begin ***Boys from the Blackstuff***. **Alan Bleasdale** wrote it. It is about five men in **Liverpool** who used to lay tarmac together, and now there is no work. Each week it is about a different one. The one that nobody will forget is **Yosser Hughes**, played by **Bernard Hill**. He has lost his job, and they are going to take his children, and he is losing his **mind**. He goes into a church and tells the priest that he is desperate. The priest says to call him Dan. So he says, I'm desperate, **Dan**. You laugh, and then you wish that you had not. With over three million out of work, a good many people are watching themselves.",
+      "wiki": "Boys from the Blackstuff",
+      "youtube": "Boys from the Blackstuff Yosser Hughes Gizza job",
+      "source": "https://en.wikipedia.org/wiki/Boys_from_the_Blackstuff",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-10-11-mary-rose-raised",
+      "date": "1982-10-11",
+      "topic": "science",
+      "text": "11 October saw the **Mary Rose** come up out of the sea near Portsmouth. She was one of **Henry VIII's** warships. She went down in **1545**, on her way to fight the French. She leaned over, and the water came in through the holes for the guns. Divers found her in 1971, on her side in the mud. **Prince Charles** has been down to see her, and he was there in a boat this morning. At three minutes past nine some black **wood** came out of the water. Later on, a corner of the frame slipped by a yard, with a dreadful **crunch**, and nobody breathed. It was all right. There is only about half a ship, but they have found longbows, guns and thousands of **arrows**.",
+      "wiki": "Mary Rose",
+      "youtube": "Mary Rose raised 1982 Solent news",
+      "source": "https://en.wikipedia.org/wiki/Mary_Rose",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-10-15-ford-sierra",
+      "date": "1982-10-15",
+      "topic": "business",
+      "text": "15 October saw the **Ford Sierra** go on sale, instead of the **Cortina**. The Cortina was a box with a smaller box at each end, and people understood it. This one is all curves. They call it the **jelly mould**. It is that shape to slip through the air, which saves petrol, and Ford has the **figures** to prove it. That is no help to the man who drives up and down the motorway selling **photocopiers**, and has to park it outside his house. It is a hatchback, and he wanted a **boot**. A lot of people are going round to look at the last few Cortinas. In a year or two all the others will be this shape, and the box will look **funny**.",
+      "wiki": "Ford Sierra",
+      "youtube": "Ford Sierra 1982 launch advert",
+      "source": "https://en.wikipedia.org/wiki/Ford_Sierra",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-10-21-sinn-fein-first-seats",
+      "date": "1982-10-21",
+      "topic": "politics",
+      "text": "21 October saw **Sinn Féin** win seats in the new Northern Ireland **Assembly**. They are the party that goes with the **IRA**, and they had not tried for it before. One of them is **Gerry Adams**, in West Belfast. They say that they are not going to **sit** in it. The other Catholic party says that it will not sit in it either. So the new Assembly will be a large room with half of the people **missing**, and it was invented to get them to talk to each other. A week later the law was changed there about **homosexuals**. It is no longer a **crime** if you are 18 or older. You would think that people could agree to leave each other alone about that, at least.",
+      "wiki": "1982 in the United Kingdom",
+      "youtube": "Northern Ireland Assembly election 1982 Gerry Adams news report",
+      "source": "https://en.wikipedia.org/wiki/1982_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 Northern Ireland Assembly election"
+      ]
+    },
+    {
+      "id": "1982-10-23-culture-club-number-one",
+      "date": "1982-10-23",
+      "topic": "music",
+      "text": "23 October saw **Culture Club** at number one with ***Do You Really Want to Hurt Me***. They only got on *Top of the Pops* because **Shakin' Stevens** dropped out, and they were told the **night before**. The next day it was in all the papers. They wanted to know whether that was a boy or a **girl**. He is called **Boy George**, so somebody had tried to be helpful. Your father says that he does not know what the world is coming to. Your grandmother says that she thinks he has a very nice **voice**, and that he looks clean. It is a sad, slow song, and he sings it as if he **meant** it.",
+      "wiki": "Do You Really Want to Hurt Me",
+      "youtube": "Culture Club Do You Really Want to Hurt Me Top of the Pops 1982",
+      "source": "https://en.wikipedia.org/wiki/Do_You_Really_Want_to_Hurt_Me",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Culture Club",
+        "1982 in British music"
+      ]
+    },
+    {
+      "id": "1982-10-24-star-wars-on-tv",
+      "date": "1982-10-24",
+      "topic": "film",
+      "text": "24 October saw ***Star Wars*** on television for the first time, on ITV. It is only **five years** since the queues went round the block. It is not the same on a small screen. The big spaceship that goes on for ever over your head now goes on for about as long as a **sideboard**. All the same, it is *Star Wars*, and it did not cost anything, and there was a **sandwich**. Every so often it stopped, and there were some people selling **gravy**. **Mark Hamill** looked noble, and **Harrison Ford** did not. Lord Vader breathed. It was a Sunday, so there was still the **homework** to do afterwards.",
+      "wiki": "1982 in British television",
+      "youtube": "Star Wars ITV 1982 first UK television",
+      "source": "https://en.wikipedia.org/wiki/1982_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-10-25-harrys-game",
+      "date": "1982-10-25",
+      "topic": "film",
+      "text": "25 October saw ITV begin ***Harry's Game***, and it was on three nights running. It is about a soldier who is sent to **Belfast** by himself, to live there and find a gunman who has shot a **minister**. Nobody is to know. It comes from a book by **Gerald Seymour**, who used to be a reporter. **Ray Lonnen** is Harry. There is not really anybody to **cheer** for, and that makes a change from most things with a gun in them. What people remember is the **music** at the end. It is by an Irish group called **Clannad**, who wrote it in a couple of hours. It sounds as if it was coming up from the bottom of a **well**. It is going to be a hit, although nobody can hum it.",
+      "wiki": "Harry's Game",
+      "youtube": "Harry's Game 1982 ITV Clannad",
+      "source": "https://en.wikipedia.org/wiki/Harry's_Game",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Theme from Harry's Game",
+        "1982 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19821017/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Do You Really Want to Hurt Me",
+          "by": "Culture Club"
+        },
+        {
+          "pos": 2,
+          "title": "Pass the Dutchie",
+          "by": "Musical Youth"
+        },
+        {
+          "pos": 3,
+          "title": "Starmaker",
+          "by": "The Kids from Fame"
+        },
+        {
+          "pos": 4,
+          "title": "Zoom",
+          "by": "Fat Larry's Band"
+        },
+        {
+          "pos": 5,
+          "title": "Love Me Do",
+          "by": "The Beatles"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 October 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 October 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19821015&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Poltergeist",
+          "by": "£95,269, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "The Entity",
+          "by": "£82,123, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Blade Runner",
+          "by": "£35,552, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "The Thing",
+          "by": "£4,229, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Who Dares Wins",
+          "by": "£2,595, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Q*bert",
+    "developer": "Warren Davis and Jeff Lee",
+    "publisher": "Gottlieb",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Puzzle",
+    "headline": "Mind your language",
+    "gameplay": "There is a pyramid made of cubes. You are a round orange thing with a long nose and no arms. Every time you hop on a cube it changes colour, and you have to do them all. You go from corner to corner, so the stick feels wrong for a while. If you hop off the edge, that is that. There is a purple snake who comes after you, and there are some others who undo what you have done. If you are caught, you say something very rude. It comes up in a balloon, and it is all squiggles.",
+    "reception": "The critics **liked** it and so did the public. The company sold about **25,000** machines, and it was the best that they ever did.",
+    "impact": "**Jeff Lee** drew the cubes after looking at pictures by **Escher**, the Dutchman with the impossible staircases. The voice was made of random bits of **speech**.",
+    "wiki": "Q*bert",
+    "youtube": "Qbert 1982 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Q*bert"
+  }
+};
+window.ALL_DATA['1982-11'] = {
+  "month": "1982-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-11-02-channel-4-begins",
+      "date": "1982-11-02",
+      "topic": "film",
+      "text": "2 November saw a fourth channel begin on television, and it is called **Channel 4**. It came on at a quarter to five. The first person on it was **Richard Whiteley**, in ***Countdown***, where you have to make words out of nine letters, and there are sums. After that came an hour of **news**, and a new soap opera from Liverpool, and four people being very rude about the ***Famous Five***. It is meant to be for all the people that the others do not bother with. As a result some of it is watched by hardly **anybody**. The day before, Wales got its own one, called **S4C**, in Welsh. It started with a bear who has special powers, called ***SuperTed***.",
+      "wiki": "Channel 4",
+      "youtube": "Channel 4 first night 1982 Countdown Richard Whiteley",
+      "source": "https://en.wikipedia.org/wiki/Channel_4",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in British television",
+        "Countdown (game show)"
+      ]
+    },
+    {
+      "id": "1982-11-02-brookside-begins",
+      "date": "1982-11-02",
+      "topic": "film",
+      "text": "2 November saw ***Brookside*** begin on Channel 4. It is about some people who live in a new **close** in Liverpool. There is no pub, and there is no shop with a gossip in it. The walls are not made of cardboard either. **Phil Redmond**, who did *Grange Hill*, went and bought **thirteen** real houses, and they film it in there. The trouble with a real house is that it **echoes**, and you cannot hear what anybody is saying. When you could, it was mostly **swearing**, at eight o'clock at night, and there were a lot of complaints. More than four million people watched the first one. Quite soon it was only **one**. But they argue about jobs and unions and who is going to pay for things, and that is what people do in a **house**.",
+      "wiki": "Brookside (TV series)",
+      "youtube": "Brookside first episode 1982 Channel 4",
+      "source": "https://en.wikipedia.org/wiki/Brookside_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-11-05-the-tube-begins",
+      "date": "1982-11-05",
+      "topic": "music",
+      "text": "5 November saw ***The Tube*** begin on Channel 4. It is a pop programme and it is **live**, all of it, from **Newcastle**. On *Top of the Pops* they stand and pretend. Here, if it goes wrong, it goes **wrong**. **Jools Holland** and **Paula Yates** are in charge of it, as far as anybody is. Neither of them seems to have been told what is coming **next**. It is on a **Friday**, when you are getting ready to go out. If you want to be on the television you have generally had to go to London. Now all the bands are on the train to the **North**.",
+      "wiki": "The Tube (1982 TV series)",
+      "youtube": "The Tube Channel 4 first episode 1982 Jools Holland Paula Yates",
+      "source": "https://en.wikipedia.org/wiki/The_Tube_(1982_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-11-05-jacques-tati",
+      "date": "1982-11-05",
+      "topic": "deaths",
+      "text": "5 November saw the death of **Jacques Tati**, at 75. He was **Monsieur Hulot**, the tall Frenchman with a pipe and a hat, and trousers that stop too soon. In ***Monsieur Hulot's Holiday*** he goes to the seaside, and wherever he goes, something quietly falls to **bits**. He hardly says a word. He was a mime to begin with, in the **music halls**, and did people playing **sports**. He could be a horse and its rider at the same time. He only made a handful of films, because everything had to be right. For ***Playtime*** he built a whole city out of glass and steel, and it took years, and nobody came. It made him **bankrupt**. People go now and say that it is a **masterpiece**. They might have gone at the time.",
+      "wiki": "Jacques Tati",
+      "youtube": "Jacques Tati Monsieur Hulot clip",
+      "source": "https://en.wikipedia.org/wiki/Jacques_Tati",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-11-07-thames-barrier",
+      "date": "1982-11-07",
+      "topic": "science",
+      "text": "7 November saw the **Thames Barrier** shown to the public for the first time. It goes right across the river at **Woolwich**, and it looks like a row of silver helmets. In **1953** there was a terrible flood down the east coast, and some of London had it as well. They have been thinking about it ever since. When there is a very high tide coming, these big steel **gates** turn up from the bottom of the river and shut it out. The four in the middle weigh **3,700 tonnes** each. The rest of the time the ships go over the top. With any luck it will hardly ever have anything to **do**. It is not often that you spend all that money on something and hope that you will never **need** it.",
+      "wiki": "Thames Barrier",
+      "youtube": "Thames Barrier 1982 first raised news report",
+      "source": "https://en.wikipedia.org/wiki/Thames_Barrier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-11-09-young-ones-begin",
+      "date": "1982-11-09",
+      "topic": "film",
+      "text": "9 November saw BBC2 begin ***The Young Ones***. It is about four students who share the most disgusting **house** in London. It is called after a song by **Cliff Richard**. **Rick** writes poems about himself. **Vyvyan** hits people with things, and has a **hamster** from Glasgow that talks. **Neil** is a hippy, and nobody listens to him. **Mike** is supposed to be the cool one. There are puppets, and things **fall** through the ceiling. In the middle of it a band turns up in the front room and plays a **song**. That is so that it counts as **variety**, and gets more money. If you are under twenty you will think that it is the funniest thing there has ever been. If you are over forty you will go and see what is on the **other side**.",
+      "wiki": "The Young Ones (TV series)",
+      "youtube": "The Young Ones first episode 1982 Rik Mayall",
+      "source": "https://en.wikipedia.org/wiki/The_Young_Ones_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in British television"
+      ]
+    },
+    {
+      "id": "1982-11-10-death-of-brezhnev",
+      "date": "1982-11-10",
+      "topic": "politics",
+      "text": "10 November saw the death of **Leonid Brezhnev**, at 75. He had been in charge of the Soviet Union for **eighteen years**. He had been ill for a long time, and had been doing less and less, and nobody liked to mention it. He was very fond of **medals**, and had more than a hundred. He liked fast cars as well. He once put off a meeting about nuclear weapons because he did not want to miss a **football match**. Under him there was not much in the shops, and nothing **changed**. The new man is **Yuri Andropov**, who was the head of the **KGB** for fifteen years. So he will know where **everything** is, and also where everybody was on the night in question.",
+      "wiki": "Leonid Brezhnev",
+      "youtube": "Leonid Brezhnev death 1982 funeral news report",
+      "source": "https://en.wikipedia.org/wiki/Leonid_Brezhnev",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Yuri Andropov"
+      ]
+    },
+    {
+      "id": "1982-11-11-shuttle-goes-to-work",
+      "date": "1982-11-11",
+      "topic": "science",
+      "text": "11 November saw the American **space shuttle** go up for the fifth time, and this time it was working for its living. It took two **satellites** and put them out of the back, for companies that had paid. They are for telephones and **television**. There were four people in it, and nobody had ever sent up as many as that at once. Two of them were supposed to go outside for a walk, but there was something wrong with the **suits**. They came back after five days. Before this, a rocket went up once, and you threw it away. This is the same one that has been up **four** times already, and it looks rather used. It is like a **van**.",
+      "wiki": "STS-5",
+      "youtube": "STS-5 Columbia 1982 satellite launch",
+      "source": "https://en.wikipedia.org/wiki/STS-5",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-11-13-vietnam-memorial",
+      "date": "1982-11-13",
+      "topic": "politics",
+      "text": "13 November saw a memorial opened in **Washington** to the Americans who were killed in **Vietnam**. It is a long black wall in the shape of a V, and it is cut into the **ground**, so that you walk down beside it. It has names on, and nothing else, and there are **57,939** of them. They are in the order in which they died. The stone is so shiny that you can see your own face behind the **names**. **Maya Lin** thought of it. There was a tremendous **row** about it, and they are going to put up a proper statue near it, to make up. Then people came and stood in front of it, and looked for the one that they **knew**, and nobody had very much to say.",
+      "wiki": "Vietnam Veterans Memorial",
+      "youtube": "Vietnam Veterans Memorial dedication 1982",
+      "source": "https://en.wikipedia.org/wiki/Vietnam_Veterans_Memorial",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-11-16-arthur-askey",
+      "date": "1982-11-16",
+      "topic": "deaths",
+      "text": "16 November saw the death of **Arthur Askey**, at 82. He was a very small man from **Liverpool** with big glasses, and he never stopped. Before the war he was in ***Band Waggon***, which was the first comedy series that the **BBC** ever had on the wireless. He came on and said hello, **playmates**, and he said ay-thang-yaw when you clapped. He had a silly song about a **bee**, and he was still doing it more than forty years later. This summer he went into hospital because his legs were bad, and they had to take them off, both of them. He had gone on working right up until then. He was only a little over **five feet**, and he had got more laughs out of it than most people get out of being **tall**.",
+      "wiki": "Arthur Askey",
+      "youtube": "Arthur Askey Bee Song clip",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Askey",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-11-20-kaufman-voted-off",
+      "date": "1982-11-20",
+      "topic": "wrestling",
+      "text": "20 November saw **Andy Kaufman** thrown off American television by the **public**. He is the comedian who goes round wrestling **women**. He has been on ***Saturday Night Live*** a good many times. This time they asked the people at home to ring up and say if they wanted him on it ever **again**. He got **169,186** votes, and **195,544** said no. So that was that. Some of the people on the programme had said on the air how much they **liked** him. It did not help. If you spend a whole year being as annoying as you possibly can, it is nice to know that somebody was **listening**.",
+      "wiki": "Andy Kaufman",
+      "youtube": "Andy Kaufman Saturday Night Live vote 1982",
+      "source": "https://en.wikipedia.org/wiki/Andy_Kaufman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Jerry Lawler"
+      ]
+    },
+    {
+      "id": "1982-11-29-thriller",
+      "date": "1982-11-29",
+      "topic": "music",
+      "text": "29 November saw **Michael Jackson** bring out a new record called ***Thriller***. He is 24. **Quincy Jones** made it with him, as he did the last one. It has got nine songs on it, and not one of them is there to fill up the **space**. There is a loud one, with a guitar solo by a man from a **heavy metal** group. There is a duet with **Paul McCartney**, about which of them a girl likes **best**, and it is far and away the feeblest. Right at the end **Vincent Price** turns up, who used to be in all the horror films, and does something horrible in the **dark**. He did it in two goes, and the man who wrote it was still finishing the words in the **taxi**. It ought to do quite well.",
+      "wiki": "Thriller (album)",
+      "youtube": "Michael Jackson Thriller album 1982 Billie Jean",
+      "source": "https://en.wikipedia.org/wiki/Thriller_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19821114/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Don't Wanna Dance",
+          "by": "Eddy Grant"
+        },
+        {
+          "pos": 2,
+          "title": "Heartbreaker",
+          "by": "Dionne Warwick"
+        },
+        {
+          "pos": 3,
+          "title": "Mad World",
+          "by": "Tears for Fears"
+        },
+        {
+          "pos": 4,
+          "title": "(Sexual) Healing",
+          "by": "Marvin Gaye"
+        },
+        {
+          "pos": 5,
+          "title": "Theme from Harry's Game",
+          "by": "Clannad"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (12–14 November 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 12–14 November 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19821112&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "TRON",
+          "by": "£79,911, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Poltergeist",
+          "by": "£6,213, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "Who Dares Wins",
+          "by": "£2,000, week 12"
+        },
+        {
+          "pos": 4,
+          "title": "The Thing",
+          "by": "£950, week 12"
+        },
+        {
+          "pos": 5,
+          "title": "Rocky III",
+          "by": "£900, week 17"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Time Pilot",
+    "developer": "Yoshiki Okamoto",
+    "publisher": "Konami",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Back to the biplanes",
+    "gameplay": "You are in a jet, in the middle of the screen, and you stay there while the sky moves. You can turn any way you like. It begins in 1910, and you are up against biplanes, which does not seem fair. When you have shot enough of them a big one turns up, and if you get that you go on to 1940. Then it is 1970, then it is now, and after that it is 2001. Now and again somebody comes down on a parachute, and you can pick him up.",
+    "reception": "It was the **fifth** most successful arcade game of its kind in Japan when they added them all up.",
+    "impact": "**Yoshiki Okamoto** thought of it, and his boss said **no**, and told him to make a driving game. So he had it made in secret. Whenever the boss came round, he pretended to be working on a ***car***.",
+    "wiki": "Time Pilot",
+    "youtube": "Time Pilot 1982 arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Time_Pilot"
+  }
+};
+window.ALL_DATA['1982-12'] = {
+  "month": "1982-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1982-12-02-artificial-heart",
+      "date": "1982-12-02",
+      "topic": "science",
+      "text": "2 December saw a man in America given a heart made of **plastic**. He is **Barney Clark**, a dentist from Seattle, and he was dying. They took out the old one at the **University of Utah**, and put in one called a **Jarvik-7**. Nobody had ever been given one to **keep** before. It does not run by itself. He is joined up to a machine that pumps air, and it weighs four hundred pounds, as much as a small **piano**. It has not been **easy** for him, and he has had to go back and be operated on again. We say that you love somebody with all your heart. It turns out that you must do it with something **else**.",
+      "wiki": "Jarvik-7",
+      "youtube": "Barney Clark artificial heart 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Jarvik-7",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-12-02-only-fools-chandelier",
+      "date": "1982-12-02",
+      "topic": "film",
+      "text": "2 December saw the funniest thing that anybody has done on television all year, and it takes about ten **seconds**. It was in ***Only Fools and Horses***. **Del Boy** and **Rodney** have told a lord that they know how to clean a chandelier. They are up two ladders, with a sheet held out between them, to catch it when it comes loose. **Grandad** is upstairs, undoing the screw. He undoes it. There are **two** chandeliers. The other one goes straight down behind them and into ten thousand **pieces**, and they have not moved. They are still holding the sheet. More than **ten million** people saw it. They can never have done it **twice**. If you have not seen it, ask anybody, and they will act it for you, and do all the **voices**.",
+      "wiki": "1982 in British television",
+      "youtube": "Only Fools and Horses A Touch of Glass chandelier",
+      "source": "https://en.wikipedia.org/wiki/1982_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Only Fools and Horses"
+      ]
+    },
+    {
+      "id": "1982-12-02-marty-feldman",
+      "date": "1982-12-02",
+      "topic": "deaths",
+      "text": "2 December saw the death of **Marty Feldman**, at 48. He was in **Mexico**, making a film called ***Yellowbeard***, and he had a heart attack. You always knew him by his **eyes**. They stuck out, and they looked in different directions, and it was because of an illness. But he was a writer first. With **Barry Took** he did ***Round the Horne*** on the wireless, and got a good many things past the **BBC**. He was one of the four who first did the sketch about the **Yorkshiremen** who had been so poor. He went to Hollywood, and in ***Young Frankenstein*** he was **Igor**. Somebody says to him that it is pronounced Fronk-en-steen. So he says that in that case, his is pronounced **Eye-gore**. It was his best **joke**, and it was about his eyes.",
+      "wiki": "Marty Feldman",
+      "youtube": "Marty Feldman Young Frankenstein Igor clip",
+      "source": "https://en.wikipedia.org/wiki/Marty_Feldman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1982-12-03-gandhi",
+      "date": "1982-12-03",
+      "topic": "film",
+      "text": "3 December saw ***Gandhi*** open here. **Richard Attenborough** has been trying to make it for **twenty years**. Somebody got hold of him in 1962 and told him that he **ought** to. It goes from the day that Gandhi is thrown off a train in South Africa to the day that he is **shot**. It is very long, so take a cushion. **Ben Kingsley** plays him, and hardly anybody had heard of him, and after ten minutes you forget that he is not the real one. For the **funeral** they had 300,000 people, and nobody has ever put so many in a film. It is about a small man with a stick who got rid of the British by being **polite** to them and not going away. We come out of it rather **badly**.",
+      "wiki": "Gandhi (film)",
+      "youtube": "Gandhi 1982 film trailer",
+      "source": "https://en.wikipedia.org/wiki/Gandhi_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-12-06-droppin-well-bomb",
+      "date": "1982-12-06",
+      "topic": "politics",
+      "text": "6 December saw a bomb go off at a disco in **Ballykelly**, in Northern Ireland, and **17 people** were killed. The place was called the **Droppin Well**. Soldiers from the barracks nearby used to go there in the evenings, and eleven of the dead were soldiers. The others were people from round about. Five of them were young **women**. One was there for her **engagement** party. It was not a very big bomb, and it would have gone into a **handbag**. It had been put next to a pillar, and when that went, the **roof** came down. It took all night to get to them. It was not the IRA this time, but a smaller lot, called the **INLA**. They put out a statement to say why they had done it.",
+      "wiki": "Droppin Well bombing",
+      "youtube": "Ballykelly Droppin Well bomb 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Droppin_Well_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-12-09-et-in-britain",
+      "date": "1982-12-09",
+      "topic": "film",
+      "text": "9 December saw ***E.T.*** come to Britain at last. The Americans have had it since June. It took more than a **million pounds** in the first weekend, and nothing has ever done that before. A small brown thing from space gets left behind, and a boy hides him in a **cupboard**. He drinks **beer**, he dresses up, and he wants to **phone** home. You know quite well what **Steven Spielberg** is up to. You know that he is going to make you cry, and you sit there with your arms folded and are not having any of it. Then the **bicycle** takes off. It opened with a special showing for **charity**, and there were a lot of important people there, and they all came out with red **eyes**.",
+      "wiki": "E.T. the Extra-Terrestrial",
+      "youtube": "E.T. 1982 UK premiere queue",
+      "source": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1982-12-11-the-jam-split",
+      "date": "1982-12-11",
+      "topic": "music",
+      "text": "11 December saw **The Jam** play their last concert, in **Brighton**. They are the biggest group in the country, and their last record, ***Beat Surrender*** got to number one. It was **Paul Weller** who said that he had had enough. He does not want to go on doing the same thing for ever, just because people like it. The other two, **Bruce Foxton** and **Rick Buckler**, did not want to stop, and nobody asked them. There are boys all over England with the same **haircut** as him, and they are in a terrible state. It is like being told that there will not be any more **Saturdays**. Most groups go on until they are fat, and come back every summer. It is very hard to think of another who stopped at the **top**.",
+      "wiki": "The Jam",
+      "youtube": "The Jam last concert Brighton December 1982",
+      "source": "https://en.wikipedia.org/wiki/The_Jam",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1982-12-12-embrace-the-base",
+      "date": "1982-12-12",
+      "topic": "politics",
+      "text": "12 December saw **30,000 women** go to **Greenham Common**, in Berkshire, and hold hands. It is an air base, and it is where they are going to put the new **cruise missiles**. The fence is **nine miles** long, and they went the whole way round. Some women have been camping there since last **year**. They have been thrown off once already, and they came back in a few days. They call this one **Embrace the Base**. You may think that they are quite right, or you may think that they ought to be at home seeing to the **dinner**, and a number of people have written to the papers to say so. But it is a very long fence, and it was **cold**. It would be hard to get 30,000 men to hold **hands**.",
+      "wiki": "Greenham Common Women's Peace Camp",
+      "youtube": "Greenham Common Embrace the Base 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Greenham_Common_Women's_Peace_Camp",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-12-15-gibraltar-gate-opens",
+      "date": "1982-12-15",
+      "topic": "politics",
+      "text": "15 December saw the gate between **Gibraltar** and Spain opened, for the first time in **thirteen years**. **General Franco** had it locked in 1969. He wanted Gibraltar back, and thought that this would do the trick. It did not. He has been dead for seven years, and it was still **shut**. If you had a sister who lived a mile away, on the other side, you could see her washing, and that was about all. Now you can walk through, if you live there or if you are **Spanish**. You cannot take a **car**. It is a small place, and mostly **rock**, and the people had got rather tired of looking at each other. It is not very often that a government does something for **no** reason but to be nice.",
+      "wiki": "Gibraltar–Spain border",
+      "youtube": "Gibraltar border opened 1982 news report",
+      "source": "https://en.wikipedia.org/wiki/Gibraltar–Spain_border",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1982 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1982-12-18-save-your-love",
+      "date": "1982-12-18",
+      "topic": "music",
+      "text": "18 December saw **Renée and Renato** get to number one for **Christmas**, with ***Save Your Love***. He is an Italian **waiter** who lives in **Sutton Coldfield**. He was on ***New Faces*** seven years ago. The lady in the video is not **Renée**. Renée had gone off to join another group by then, so they got somebody else to stand there and open and shut her **mouth**. They would like you to know that they were never **courting**. It is not cool. No disc jockey can say the title with a straight **face**. It has beaten David Bowie and **Bing Crosby**, and Bing has been dead for five years and is still in better voice than most. Somebody must be buying it. It is quite possible that you will find out who, on **Christmas morning**.",
+      "wiki": "Renée and Renato",
+      "youtube": "Renee and Renato Save Your Love 1982",
+      "source": "https://en.wikipedia.org/wiki/Renée_and_Renato",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1982 in British music"
+      ]
+    },
+    {
+      "id": "1982-12-25-flair-von-erich-christmas-cage",
+      "date": "1982-12-25",
+      "topic": "wrestling",
+      "text": "25 December saw a **wrestling** match in Texas on **Christmas Day**, in a cage. **Kerry Von Erich** was up against **Ric Flair**, for the championship of the world. His friend **Michael Hayes** was in there to help the referee, with another friend, **Terry Gordy**, on the door. Hayes thought that he would do Kerry a **favour**, and knocked Flair down for him. Kerry is a decent boy, and said that he was not going to win by cheating. So they had words. Gordy slammed the cage **door** on his head. It was made of steel. So Flair **won**. The two families, or whatever they are, will never speak to each other **again**, except to arrange the next one. A lot of people have Christmases like **that**.",
+      "wiki": "Kerry Von Erich",
+      "youtube": "Ric Flair Kerry Von Erich Christmas 1982 cage Freebirds",
+      "source": "https://en.wikipedia.org/wiki/Kerry_Von_Erich",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Ric Flair"
+      ]
+    },
+    {
+      "id": "1982-12-26-the-snowman",
+      "date": "1982-12-26",
+      "topic": "film",
+      "text": "26 December saw Channel 4 show ***The Snowman***, from the book by **Raymond Briggs**. A boy makes a snowman, and in the night it comes to life. They go round the house, and then they go **flying**. It is all done in **crayon**, like the book. Nobody says **anything**. There is just the music, by **Howard Blake**, and one song, called ***Walking in the Air***. A boy from the choir at St Paul's sings it. His name is **Peter Auty**, and they forgot to put it at the **end**. They go to the North Pole, and there is a party, and he is given a **scarf**. Only it is not really for children, as you will find out. In the morning he runs outside. A lot of large men had to go and see to something in the **kitchen**.",
+      "wiki": "The Snowman",
+      "youtube": "The Snowman 1982 Channel 4 Walking in the Air",
+      "source": "https://en.wikipedia.org/wiki/The_Snowman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1982 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19821219/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Save Your Love",
+          "by": "Renée and Renato"
+        },
+        {
+          "pos": 2,
+          "title": "The Shakin' Stevens EP",
+          "by": "Shakin' Stevens"
+        },
+        {
+          "pos": 3,
+          "title": "Peace on Earth/Little Drummer Boy",
+          "by": "David Bowie and Bing Crosby"
+        },
+        {
+          "pos": 4,
+          "title": "Time (Clock of the Heart)",
+          "by": "Culture Club"
+        },
+        {
+          "pos": 5,
+          "title": "Our House",
+          "by": "Madness"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (10–12 December 1982)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 10–12 December 1982 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19821210&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "E.T. The Extra-Terrestrial",
+          "by": "£1,017,020, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Best Little Whorehouse in Texas",
+          "by": "£82,487, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "TRON",
+          "by": "£16,516, week 8"
+        },
+        {
+          "pos": 4,
+          "title": "Poltergeist",
+          "by": "£1,000, week 13"
+        },
+        {
+          "pos": 5,
+          "title": "Who Dares Wins",
+          "by": "£200, week 16"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "E.T. the Extra-Terrestrial",
+    "developer": "Howard Scott Warshaw",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari VCS"
+    ],
+    "genre": "Adventure",
+    "headline": "Down the hole again",
+    "gameplay": "You are E.T., and you have to find three bits of a telephone so that you can ring home. They are at the bottom of holes. You fall down a hole, and there is nothing in it, and you put your neck out and float up to the top. Then you touch the edge and fall in again. There is a scientist who wants you for his museum, and a man from the government who takes your things. You are getting tired all the time. The boy will help you, if you have found him enough sweets.",
+    "reception": "The critics thought that it was **one of the worst** that they had ever seen. It sold more than two and a half million all the same, before people had had a go at it. A great many of them came **back**.",
+    "impact": "**Howard Scott Warshaw** had just over **five weeks** to make it in, so that it could be in the shops by Christmas. What they could not sell they buried in the desert in ***New Mexico***.",
+    "wiki": "E.T. the Extra-Terrestrial (video game)",
+    "youtube": "ET Atari 2600 1982 gameplay",
+    "source": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(video_game)"
+  }
+};
 window.ALL_DATA['1983-01'] = {
   "month": "1983-01",
   "region": "UK",
