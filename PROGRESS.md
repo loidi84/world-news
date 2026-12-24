@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1971:** all 12 months complete, added 24/12/2026
   - **1972:** all 12 months complete, added 24/12/2026
   - **1973:** all 12 months complete, added 24/12/2026
   - **1974:** all 12 months complete, added 24/12/2026
@@ -41,8 +42,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 468 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 468 months.
+- **Total Archive Size:** 480 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 480 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -61,9 +62,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (468 total)
+## Completed Months (480 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1971-01 | Done | 10 | 1 | *Uno* | funk brisco st louis, ibrox disaster, open university broadcasts, jackson kidnapped, koloff beats sammartino, amin coup |
+| 1971-02 | Done | 8 | 1 | *Landslide* | rolls royce bankrupt, apollo 14, swiss women vote, morales champion, decimal day, mr benn |
+| 1971-03 | Done | 9 | 1 | *Chainmail* | stones goodbye tour, stairway ulster hall, ali frazier, harold lloyd, get carter, east pakistan |
+| 1971-04 | Done | 7 | 1 | *Baseball* | eurovision dublin, stravinsky, two ronnies, salyut 1, sticky fingers, morris marina |
+| 1971-05 | Done | 10 | 1 | *Speed Circuit* | double barrel, arsenal double, jagger wedding, chelsea cup winners cup, stewart monaco, mariner 9 |
+| 1971-06 | Done | 9 | 1 | *Tractics* | wwwf tag title, hard rock cafe, milk snatcher, ucs liquidation, parkinson begins, soyuz 11 |
+| 1971-07 | Done | 12 | 1 | *Stay Alive* | jim morrison, goolagong wimbledon, louis armstrong, get it on, ucs work in, apollo 15 |
+| 1971-08 | Done | 11 | 1 | *Origins of World War II* | concert for bangladesh, chay blyth, internment, whos next, harvey smith v sign, nixon shock |
+| 1971-09 | Done | 9 | 1 | *Star Trek* | imagine, khrushchev, attica, greenpeace, the persuaders, operation foot |
+| 1971-10 | Done | 11 | 1 | *Computer Space* | ct scan, walt disney world, generation game, maggie may, commons votes for europe, prospero |
+| 1971-11 | Done | 9 | 1 | *Galaxy Game* | led zeppelin iv, duel, coz i luv you, intel 4004, cairngorm disaster, db cooper |
+| 1971-12 | Done | 10 | 1 | *The Oregon Trail* | mcgurks bar, montreux fire, mangrove nine, juliane koepcke, morecambe and wise previn, diamonds are forever |
 | 1972-01 | Done | 10 | 1 | *Mastermind* | rose heilbron old bailey, miners strike begins, queen elizabeth burns, clockwork orange uk, new japan founded, bloody sunday |
 | 1972-02 | Done | 11 | 1 | *Fireball* | dublin embassy burned, hereford beat newcastle, wings nottingham, ziggy at the toby jug, saltley gate, nixon in china |
 | 1972-03 | Done | 9 | 1 | *Killer Shark* | pioneer 10, stoke league cup, nilsson without you, the godfather, direct rule, tutankhamun exhibition |
@@ -850,3 +863,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** none. The source used for later years, 25thframe, has nothing before December 1973, and Wikipedia's old list of 1970s UK number-one films was withdrawn there as unreliable.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 12 wrestling stories: New Japan Pro-Wrestling, Nick Bockwinkel, New Japan Pro-Wrestling, Ray Mendoza, Chief Jay Strongbow, Dory Funk Jr., The Fabulous Moolah, Dino Bravo, Pedro Morales, All Japan Pro Wrestling, Gino Brito, Ric Flair.
+
+
+## v3.41: all of 1971 added (24/12/2026)
+- **1971:** 115 stories, 12 spotlights and 12 charts. The other 468 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1971, so there are none.
+- **Cinema:** none. The source used for later years, 25thframe, has nothing before December 1973, and Wikipedia's old list of 1970s UK number-one films was withdrawn there as unreliable.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 13 wrestling stories: Dory Funk Jr., Ivan Koloff, Pedro Morales, Antonio Inoki, NWA Americas Heavyweight Championship, Red Bastien, World Tag Team Championship (WWE, 1971–2010), Hercules Cortez, Freddie Blassie, EMLL 38th Anniversary Show, WWA World Heavyweight Championship (Indianapolis), WWF International Tag Team Championship, Karl Gotch.
