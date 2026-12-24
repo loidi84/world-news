@@ -1,5 +1,3152 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1981-01'] = {
+  "month": "1981-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-01-05-yorkshire-ripper-charged",
+      "date": "1981-01-05",
+      "topic": "politics",
+      "text": "5 January saw a lorry driver from Bradford called **Peter Sutcliffe** charged with being the **Yorkshire Ripper**. He is 34. Thirteen women have been murdered in the north of England since 1975, and the police have been looking all that time. In the end it was done by two of them on an ordinary night in **Sheffield**. They stopped a car in a drive, and its number plates were **false**. He asked if he could go behind an oil tank for a minute. The next day a sergeant had a **hunch**, and went back to look, and there were a hammer and a knife. Women in Leeds and Bradford have been frightened to walk home for more than **five years**.",
+      "wiki": "Peter Sutcliffe",
+      "youtube": "Yorkshire Ripper arrest 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Peter_Sutcliffe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-01-05-hitchhikers-guide-on-tv",
+      "date": "1981-01-05",
+      "topic": "film",
+      "text": "5 January saw ***The Hitchhiker's Guide to the Galaxy*** start on BBC2. It has been on the radio already, and it has been a book, a record and a play. It is by **Douglas Adams**. The Earth is knocked down to make room for a road, and **Arthur Dent** gets off just in time. Some people at the BBC thought that you could never **film** it. The best bits are when the book itself talks, with coloured words and diagrams racing about on the screen. It looks as though a very clever **computer** is doing it. In fact somebody drew all of it by **hand**. The robot, **Marvin**, is as fed up as he ever was.",
+      "wiki": "The Hitchhiker's Guide to the Galaxy (TV series)",
+      "youtube": "Hitchhiker's Guide to the Galaxy 1981 BBC opening",
+      "source": "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-01-05-triangle-on-a-ferry",
+      "date": "1981-01-05",
+      "topic": "film",
+      "text": "5 January saw the BBC start a new serial called ***Triangle***. It is on twice a week, and it all happens on a **ferry**. They film it on a real one, going backwards and forwards across the **North Sea**. It goes from Felixstowe to Gothenburg, and from Gothenburg to Amsterdam. To make it a triangle there would have to be a boat from **Amsterdam to Felixstowe**, and the ferry company does not run one, so they have had to pretend. **Terry Wogan** makes fun of it on the radio in the mornings. In the first one **Kate O'Mara** has to sunbathe on the deck, and you can see that it is freezing. Mostly you look at the sky behind them, and it is **grey**.",
+      "wiki": "Triangle (1981 TV series)",
+      "youtube": "Triangle BBC 1981 ferry soap opera",
+      "source": "https://en.wikipedia.org/wiki/Triangle_(1981_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-01-06-a-j-cronin",
+      "date": "1981-01-06",
+      "topic": "deaths",
+      "text": "6 January saw the death of **A. J. Cronin**, who wrote ***The Citadel***. He was 84. He was a Scottish **doctor** before he was a writer, and he knew what he was talking about. In *The Citadel* a young doctor goes to a mining village in **Wales**, and does some good. Then he goes to London and is paid a lot of money, and finds out how **greedy** some of the doctors there are. It made people think about whether that was fair, and it is supposed to have helped us to get the **Health Service**. He also thought up **Dr Finlay**, who was on the BBC for years with his casebook. So a good many people who never read a book by him knew all his **patients**.",
+      "wiki": "A. J. Cronin",
+      "youtube": "A. J. Cronin Dr Finlay's Casebook clip",
+      "source": "https://en.wikipedia.org/wiki/A._J._Cronin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1981-01-10-lennon-imagine",
+      "date": "1981-01-10",
+      "topic": "music",
+      "text": "10 January saw **John Lennon** at number one with ***Imagine***. It is ten years old, nearly, and it never got there while he was alive. He was **shot** outside his house in New York in December, and people have not known what to do except buy his records. It is just him and a **piano**, more or less. It was top for **four weeks**. Then a new one called ***Woman*** came along and knocked it off, and that was him as well. He wrote that one for **Yoko**, and he whispers something at the start. In the middle of January there were two of his in the top three. He would have been **pleased**, and he would have said something rude.",
+      "wiki": "Imagine (John Lennon song)",
+      "youtube": "John Lennon Imagine video",
+      "source": "https://en.wikipedia.org/wiki/Imagine_(John_Lennon_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Woman (John Lennon song)",
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-01-16-bernard-lee",
+      "date": "1981-01-16",
+      "topic": "deaths",
+      "text": "16 January saw the death of **Bernard Lee**, at 73, from cancer. He was **M**, the man behind the desk who tells James Bond what he has to do and does not laugh at his jokes. He did it in every one of the **eleven** films so far. He was in more than a hundred films altogether. A lot of the time he was a policeman or an officer, and in ***The Third Man*** he was a sergeant. He first went on the stage when he was **six**. They had just started making the next Bond when he fell ill. They are not going to put somebody else in his chair. They will say that M is on **leave**.",
+      "wiki": "Bernard Lee",
+      "youtube": "Bernard Lee M James Bond scenes",
+      "source": "https://en.wikipedia.org/wiki/Bernard_Lee",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1981-01-18-new-cross-fire",
+      "date": "1981-01-18",
+      "topic": "politics",
+      "text": "18 January saw a terrible fire at a **birthday party** in New Cross, in south-east London. It started early on the Sunday morning, in the front room. Thirteen young black people were killed, and the youngest was **fourteen**. Nobody knows how it began. A lot of people think that it was done on **purpose**, and that if they had been white there would have been a great deal more fuss. So on 2 March about **twenty thousand** people marched across London for eight hours. Some of the placards said **Thirteen Dead, Nothing Said**. When there was an inquest in May the jury could not decide either, and it was left **open**.",
+      "wiki": "New Cross house fire",
+      "youtube": "New Cross fire 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/New_Cross_house_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-01-20-reagan-and-the-hostages",
+      "date": "1981-01-20",
+      "topic": "politics",
+      "text": "20 January saw **Ronald Reagan** made President of the United States, and he used to be in **films**. He put his hand on his mother's old Bible. He is the oldest man who has ever started the job. While it was going on the other big story ended as well. **Iran** let go the fifty-two Americans who had been held there since the embassy was stormed. They had been shut up for **444 days**. It was a terrible time for **Jimmy Carter**, who tried everything to get them out, and they came out in the very hour that he **stopped** being President. The BBC showed it all live. Not many actors have had an opening day like **that**.",
+      "wiki": "First inauguration of Ronald Reagan",
+      "youtube": "Reagan inauguration 1981 Iran hostages released news report",
+      "source": "https://en.wikipedia.org/wiki/First_inauguration_of_Ronald_Reagan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Iran hostage crisis",
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-01-25-gang-of-four",
+      "date": "1981-01-25",
+      "topic": "politics",
+      "text": "25 January saw four well-known **Labour** people stand on a little bridge in Limehouse and say that they had had enough. They are **Roy Jenkins**, **David Owen**, **Bill Rodgers** and **Shirley Williams**. All four used to be in the Cabinet, and the papers call them the **Gang of Four**. The day before, Labour had voted to let the trade unions have the biggest say in picking its leader. They have set up a **Council for Social Democracy**, and everybody expects a new party to come out of it. It was arranged in a rush. Somebody was sent to the **Savoy Hotel** to get the statement photocopied, and to Mrs Williams's flat to find her something to **wear**.",
+      "wiki": "Limehouse Declaration",
+      "youtube": "Gang of Four Limehouse Declaration 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Limehouse_Declaration",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-01-27-piper-beats-flair",
+      "date": "1981-01-27",
+      "topic": "wrestling",
+      "text": "27 January saw **Ric Flair** lose his belt to **Roddy Piper**. It is the one for the champion of the United States, and it is the fifth time that Flair has had it. Piper had a belt of his own, for being the **television** champion, and both of them were put up, so whoever won would take the lot. Flair has yellow hair and thinks that he is **marvellous**. Piper says that he is Scottish, and wears a **kilt**. They fought each other all through the rest of the year, and Flair never got it back. He was going to have to find himself a **bigger** one.",
+      "wiki": "Ric Flair",
+      "youtube": "Roddy Piper Ric Flair 1981 United States title",
+      "source": "https://en.wikipedia.org/wiki/Ric_Flair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Roddy Piper"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19810118/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Imagine",
+          "by": "John Lennon"
+        },
+        {
+          "pos": 2,
+          "title": "Antmusic",
+          "by": "Adam & The Ants"
+        },
+        {
+          "pos": 3,
+          "title": "Woman",
+          "by": "John Lennon"
+        },
+        {
+          "pos": 4,
+          "title": "In the Air Tonight",
+          "by": "Phil Collins"
+        },
+        {
+          "pos": 5,
+          "title": "Do Nothing/Maggie's Farm",
+          "by": "The Specials"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (16–18 January 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 January 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19810116&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Any Which Way You Can",
+          "by": "£881,047, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Flash Gordon",
+          "by": "£737,778, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "The Blue Lagoon",
+          "by": "£42,100, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Asteroids",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Rocks in the dark",
+    "gameplay": "You are a little white triangle in the middle of space, and there are big rocks floating about. You can turn round, you can shoot, and you can push yourself forward. Once you get going it is hard to stop. If you shoot a big rock it breaks into two smaller ones, and they go faster. If you go off one side of the screen you come back on the other. Now and then a flying saucer comes along to spoil things. There is a button that makes you vanish and turn up somewhere else, which might be on top of a rock.",
+    "reception": "It came out at the end of 1979, and one American trade paper still had it as the machine taking the most money in **January 1981**. It was top there in February and March as well.",
+    "impact": "There is a thump like a **heartbeat**, and it gets quicker as you go. If you did well you could leave your three **initials** on the machine, for the next person to hate.",
+    "wiki": "Asteroids (video game)",
+    "youtube": "Asteroids arcade 1979 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Asteroids_(video_game)",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-02'] = {
+  "month": "1981-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-02-08-masked-man-draws",
+      "date": "1981-02-08",
+      "topic": "wrestling",
+      "text": "8 February saw a big night of wrestling at **Naucalpan**, near Mexico City, for the birthday of one of the companies there. It was **six**. In Mexico the wrestlers like to wear masks, and they do not take them off to go to the shops. **El Solitario** means the lonely one. He was the light heavyweight champion of the world, or at any rate of **theirs**. He had to fight **Villano III**, and there really is a Villano I and a Villano II, because they are **brothers**. They went on until the time ran out, and nobody had won. So El Solitario kept his belt, and everybody went home without knowing what anybody **looked** like.",
+      "wiki": "1981 in professional wrestling",
+      "youtube": "El Solitario Villano III lucha libre",
+      "source": "https://en.wikipedia.org/wiki/1981_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1,
+      "also": [
+        "El Solitario",
+        "Villano III"
+      ]
+    },
+    {
+      "id": "1981-02-11-linwood-to-close",
+      "date": "1981-02-11",
+      "topic": "business",
+      "text": "11 February saw the people at the car factory in **Linwood**, near Glasgow, told that it is going to **shut**. It is the only car factory in **Scotland**. It opened eighteen years ago, when it belonged to the Rootes people. They were followed by Chrysler, and now it is **Peugeot**, who are French and put the name **Talbot** on everything. They do not want it. They make the **Avenger** there, which is a car that nobody hates and nobody dreams about. Unemployment is well over two million already. Ten days later **thirty thousand** people marched through Glasgow about not having any work, and there will be some more of them **now**.",
+      "wiki": "1981 in the United Kingdom",
+      "youtube": "Linwood Talbot car plant closure 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/1981_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Hillman Avenger"
+      ]
+    },
+    {
+      "id": "1981-02-12-murdoch-buys-the-times",
+      "date": "1981-02-12",
+      "topic": "business",
+      "text": "12 February saw **Rupert Murdoch** get ***The Times***, and ***The Sunday Times*** with it. He is the Australian who has got ***The Sun***, so you can see why some people had to sit down. The owners had had enough. They kept having trouble with the unions, and a while ago there was no *Times* at all for nearly a **year**. A lot of rich men wanted it. He got the unions to agree to have fewer people and some new **machines**. **Harold Evans**, who has been editing the Sunday one, is going to be moved over to do the daily one. It is hard to think what the people who write to the **letters page** are going to say about it.",
+      "wiki": "Rupert Murdoch",
+      "youtube": "Rupert Murdoch buys The Times 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Rupert_Murdoch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Times",
+        "Harold Evans",
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-02-13-phil-collins-face-value",
+      "date": "1981-02-13",
+      "topic": "music",
+      "text": "13 February saw **Phil Collins** bring out a record all by himself, called ***Face Value***. He is the drummer in **Genesis**, and he does the singing as well since the last singer left. His wife went, and he sat at home and wrote songs about it. The first one, ***In the Air Tonight***, has been number two. For a long time nothing happens at all, and he sounds as if he was in the next room. Then the **drums** come in, and it is like a wardrobe falling down the stairs. There are not many people who can hear it and keep their hands **still**. The LP went to number one for **three weeks**.",
+      "wiki": "Face Value (album)",
+      "youtube": "Phil Collins In the Air Tonight video",
+      "source": "https://en.wikipedia.org/wiki/Face_Value_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-02-14-stardust-fire",
+      "date": "1981-02-14",
+      "topic": "politics",
+      "text": "14 February saw a disaster at a dance in **Dublin**, on St Valentine's night. There were more than **eight hundred** people at the Stardust club, and most of them were young. At first there was only a small fire on some seats behind a curtain. A few minutes later it was everywhere. The lights went out. Some of the ways out had **chains** and padlocks on them, and there were bars on the windows. **Forty-eight** people died, and more than two hundred were hurt. The people at another do in the same **building** all got out. It is hard to read about, and a great deal harder if you know that they had only gone out to **dance**.",
+      "wiki": "Stardust fire",
+      "youtube": "Stardust nightclub fire 1981 RTE news report",
+      "source": "https://en.wikipedia.org/wiki/Stardust_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1981-02-15-football-on-a-sunday",
+      "date": "1981-02-15",
+      "topic": "sport",
+      "text": "15 February saw the first **Football League** matches ever to be played on a **Sunday**. Until now it has been Saturday afternoon, three o'clock, or else a night in the week. If you go on Sunday you can still do your **shopping** on Saturday. Some people think that it is wrong, because Sunday is for church. Some think that it is wrong because Sunday is for **dinner**, and it will be spoiled. The men who play in the park on a Sunday morning will tell you that they have been doing it for years, and with a worse **headache**.",
+      "wiki": "1981 in the United Kingdom",
+      "youtube": "1981 Football League news report",
+      "source": "https://en.wikipedia.org/wiki/1981_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1981-02-18-thatcher-and-the-pits",
+      "date": "1981-02-18",
+      "topic": "politics",
+      "text": "18 February saw **Mrs Thatcher's** government change its mind about the **pits**. Five days before, the Coal Board had said that it was going to close a lot of them. Then there were talks with the **union**, and now twenty-three pits have been let off. It is not often that you see her go backwards. Last autumn she told her party that if they wanted to turn they could, but the lady was not for **turning**. It looks as though she might be a lady for waiting. Nobody thinks that this is the **end** of it, and the miners do not think so either.",
+      "wiki": "1981 in the United Kingdom",
+      "youtube": "1981 miners pit closures Thatcher news report",
+      "source": "https://en.wikipedia.org/wiki/1981_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Margaret Thatcher"
+      ]
+    },
+    {
+      "id": "1981-02-21-shaddap-you-face",
+      "date": "1981-02-21",
+      "topic": "music",
+      "text": "21 February saw **Joe Dolce** at number one with ***Shaddap You Face***. It is a joke record, about an Italian boy who will not do as he is told, and it is all in broken English. He is an American, really, and he says that it is how his **family** used to talk. In **Australia** it has sold more than any other single ever. The one that it kept out was ***Vienna***, by **Ultravox**, which is very grand and sad, with a viola in it. That was second for **four weeks**, and never got any further. A lot of young men in long coats are taking it very hard. So if anybody ever tells you that the best one always wins, you can just say **Joe Dolce**.",
+      "wiki": "Shaddap You Face",
+      "youtube": "Joe Dolce Shaddap You Face Top of the Pops 1981",
+      "source": "https://en.wikipedia.org/wiki/Shaddap_You_Face",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Vienna (Ultravox song)",
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-02-24-charles-and-diana-engaged",
+      "date": "1981-02-24",
+      "topic": "politics",
+      "text": "24 February saw it made official that **Prince Charles** is going to marry **Lady Diana Spencer**. He is 32 and she is 19. She has been helping at a **nursery school** in Pimlico, and living in a flat with three friends. He asked her three weeks ago, in the nursery at **Windsor Castle**, and told her to think it over. She did not need to, and then they had to keep it **quiet**. She says that they had only met about **thirteen times**. She moved out of the flat the next day. Every shop in the country is going to be selling **mugs**, and there are five months of it to go. She looks very nice, and rather **shy**.",
+      "wiki": "Wedding of Prince Charles and Lady Diana Spencer",
+      "youtube": "Charles and Diana engagement 1981 interview",
+      "source": "https://en.wikipedia.org/wiki/Wedding_of_Prince_Charles_and_Lady_Diana_Spencer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Diana, Princess of Wales",
+        "1981 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19810215/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Shaddup You Face",
+          "by": "Joe Dolce Music Theatre"
+        },
+        {
+          "pos": 2,
+          "title": "Vienna",
+          "by": "Ultravox"
+        },
+        {
+          "pos": 3,
+          "title": "Woman",
+          "by": "John Lennon"
+        },
+        {
+          "pos": 4,
+          "title": "I Surrender",
+          "by": "Rainbow"
+        },
+        {
+          "pos": 5,
+          "title": "In the Air Tonight",
+          "by": "Phil Collins"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (13–15 February 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 February 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19810213&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Prom Night",
+          "by": "£295,925, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Jazz Singer",
+          "by": "£266,250, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Flash Gordon",
+          "by": "£84,432, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "The Blue Lagoon",
+          "by": "£1,643, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Defender",
+    "developer": "Williams",
+    "publisher": "Williams",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Five buttons and a stick",
+    "gameplay": "You fly along over some mountains, and there are ten little men standing on the ground. Green things come down and pick them up. If they get one to the top of the screen it turns into something nasty and comes after you. If you shoot it in time the man falls, and you have to catch him and put him down again. There is a stick for up and down, and five buttons for everything else. You can turn round, go faster, shoot, or let off a bomb. You can also vanish and hope for the best.",
+    "reception": "An American trade paper asked its readers which machine they liked. In March it was **ninth**, and by May it was **second**.",
+    "impact": "**Williams** used to make pinball tables, and it made them a **fortune**. One man wrote that people who had never tried it before hardly ever lasted more than **ten seconds**.",
+    "wiki": "Defender (1981 video game)",
+    "youtube": "Defender arcade 1981 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Defender_(1981_video_game)",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-03'] = {
+  "month": "1981-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-03-03-first-homebase",
+      "date": "1981-03-03",
+      "topic": "business",
+      "text": "3 March saw **Sainsbury's** open a new sort of shop in **Croydon**, called **Homebase**. It is laid out like a **supermarket**, only it is full of paint and planks. There is a garden part as well. Until now you had to go to a shop with a man in a brown coat, and ask him for a thing with a sort of a **thread** on it, and he would go out to the back. Now you can walk round and find it yourself, or **not** find it. They did it with some people from **Belgium**. If it works there will be a lot of them. It will be somewhere for fathers to go on a **Sunday**, if the law ever lets them.",
+      "wiki": "Homebase",
+      "youtube": "Homebase history Sainsbury 1981",
+      "source": "https://en.wikipedia.org/wiki/Homebase",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-03-05-sinclair-zx81",
+      "date": "1981-03-05",
+      "topic": "tech",
+      "text": "5 March saw **Clive Sinclair** bring out another computer, called the **ZX81**. It costs **£69.95**. If you are good with a soldering iron you can have it in bits for £49.95. It is a little black thing about the size of a **book**, and you plug it into the television. There are only four chips in it. The keys do not go up and down, because it is really just a flat piece of **plastic** with letters on. It remembers about as much as you could write on one side of a sheet of paper. You can buy a box to stick on the back that remembers more, but it **wobbles**, and then you lose everything. Dads are saying that it is for the **children's** homework.",
+      "wiki": "ZX81",
+      "youtube": "Sinclair ZX81 1981 advert",
+      "source": "https://en.wikipedia.org/wiki/ZX81",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-03-12-ronnie-corbett-sorry",
+      "date": "1981-03-12",
+      "topic": "film",
+      "text": "12 March saw **Ronnie Corbett** start in a new comedy called ***Sorry!*** He is **Timothy**, and he works in a library. He is 41, and he still lives with his **mother**. She will not hear of him going anywhere. Every time that he meets a girl she finds some way to stop it. His father mostly keeps out of the way, except that when he thinks he has heard a rude word he says **Language, Timothy!** It is always something quite ordinary. Then Timothy says sorry. It is very funny, and it is also a bit **sad**, and there must be some men who watch it with their mother in the room and do not know where to **look**.",
+      "wiki": "Sorry! (TV series)",
+      "youtube": "Sorry Ronnie Corbett BBC sitcom language Timothy",
+      "source": "https://en.wikipedia.org/wiki/Sorry!_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-03-14-jealous-guy",
+      "date": "1981-03-14",
+      "topic": "music",
+      "text": "14 March saw **Roxy Music** at number one with ***Jealous Guy***. It is one of **John Lennon's**. They were in Germany when he was killed, and they started to do it on stage, and it went so well that they made a record. **Bryan Ferry** sings it as though he had been up all night in a very good suit. They did not write it, and nobody could say that they had not **meant** it. It is the only time that Roxy Music have ever been top. Just behind them was a new girl called **Kim Wilde**, with ***Kids in America***. She is from **London**, and her dad is **Marty Wilde**, who used to be a rock and roll singer.",
+      "wiki": "Jealous Guy",
+      "youtube": "Roxy Music Jealous Guy 1981 video",
+      "source": "https://en.wikipedia.org/wiki/Jealous_Guy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Kids in America",
+        "Kim Wilde",
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-03-21-tom-baker-leaves-doctor-who",
+      "date": "1981-03-21",
+      "topic": "film",
+      "text": "21 March saw **Tom Baker** stop being **Doctor Who**. He has done it for seven years, which is longer than anybody. He had the scarf, and the hat, and the bag of **jelly babies**. In the last one there is a man in white who keeps standing about a long way off, watching. The **Master** is trying to hold the whole universe to ransom, and the Doctor falls off a very big **telescope**. All his friends stand round him, and his face goes fuzzy, and then it is somebody else. The new one is **Peter Davison**, the vet with the fair hair out of ***All Creatures Great and Small***. There are children of ten who have never known a **different** one.",
+      "wiki": "Logopolis",
+      "youtube": "Tom Baker regeneration Logopolis 1981",
+      "source": "https://en.wikipedia.org/wiki/Logopolis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Doctor Who",
+        "Peter Davison",
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-03-23-mike-hailwood",
+      "date": "1981-03-23",
+      "topic": "deaths",
+      "text": "23 March saw the death of **Mike Hailwood**. They called him **Mike the Bike**. He was champion of the world **nine** times on motorcycles, and won fourteen races at the Isle of Man TT. Then he drove racing cars. Once he ran into a burning one to help another driver out of it, and his own clothes were on fire, and he got the **George Medal**. So he had done nearly everything that can kill you. He was 40. On the Saturday night he took his two children out in the car for some **fish and chips**, and a lorry turned across the road in front of them. His daughter **Michelle**, who was nine, was killed as well. His little boy is all **right**.",
+      "wiki": "Mike Hailwood",
+      "youtube": "Mike Hailwood Isle of Man TT 1978",
+      "source": "https://en.wikipedia.org/wiki/Mike_Hailwood",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-03-24-ronnie-biggs-kidnapped",
+      "date": "1981-03-24",
+      "topic": "politics",
+      "text": "24 March saw **Ronnie Biggs**, the train robber, turn up in **Barbados** on a broken-down boat. He has been living in **Brazil** for years, and the police cannot get him there. So some men who used to be British soldiers went and **kidnapped** him. They were hoping that there would be a reward. Then the boat stopped working, and the coastguard had to tow them all in. It turned out that you cannot send people home from Barbados **either**. So he was put on a plane and went back to **Brazil**, and he kissed the ground when he got there. It must be the first time that a robber has ever been rescued by the **police**.",
+      "wiki": "Ronnie Biggs",
+      "youtube": "Ronnie Biggs kidnapped 1981 Barbados news report",
+      "source": "https://en.wikipedia.org/wiki/Ronnie_Biggs",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-03-26-sdp-launched",
+      "date": "1981-03-26",
+      "topic": "politics",
+      "text": "26 March saw the **Gang of Four** turn themselves into a real party. It is called the **Social Democratic Party**, or the SDP for short. They all used to be in the **Labour** party, and now they think that it has gone too far to the left. It wants to give up our nuclear bombs and come out of the **Common Market**, and they do not. They say that you should not have to choose between **Mrs Thatcher** and **Michael Foot**. A lot of people who have never joined anything seem to agree with them. They have got nice manners, and plenty of friends on the television. What they have not got is much of an idea who is going to be the **leader**.",
+      "wiki": "Social Democratic Party (UK)",
+      "youtube": "SDP launch 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(UK)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-03-26-hogan-loses-to-morales",
+      "date": "1981-03-26",
+      "topic": "wrestling",
+      "text": "26 March saw a very big blond man called **Hulk Hogan** try to win a belt from **Pedro Morales**, and not get it. Morales is from **Puerto Rico**, and he has got the one called the Intercontinental, which sounds like a hotel. He had the better of it all the way through. In the end Hogan was still on the floor when the referee got to **ten**. Hogan was a **villain** at the time. He is about the size of a wardrobe, and people paid to see him lose. Just the same there was something about him, and he had a small part coming up in a **film**, about boxing. He did not have to wait long before they were cheering for him **instead**.",
+      "wiki": "Pedro Morales",
+      "youtube": "Hulk Hogan Pedro Morales 1981",
+      "source": "https://en.wikipedia.org/wiki/Pedro_Morales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Hulk Hogan"
+      ]
+    },
+    {
+      "id": "1981-03-29-first-london-marathon",
+      "date": "1981-03-29",
+      "topic": "sport",
+      "text": "29 March saw the first **London Marathon**. Twenty thousand people asked to be in it, and there was only room for about seven thousand. It is **twenty-six miles**, and more than six thousand of them got to the end. Two men were in front, an American called **Dick Beardsley** and a Norwegian called **Inge Simonsen**. Instead of racing each other at the finish they held **hands** and went over the line together, so they both won it. The first lady was **Joyce Smith**, and she is British. Some people in it had never run for anything but a **train**. By the next morning half of them were finding out that you have to come downstairs **backwards**.",
+      "wiki": "1981 London Marathon",
+      "youtube": "First London Marathon 1981 Beardsley Simonsen",
+      "source": "https://en.wikipedia.org/wiki/1981_London_Marathon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-03-30-reagan-shot",
+      "date": "1981-03-30",
+      "topic": "politics",
+      "text": "30 March saw somebody shoot **President Reagan** outside a hotel in Washington. He has only been in the job for ten weeks. He came out waving, and there were some bangs, and they threw him into the car. He did not know that he had been **hit**. He lost more than half his blood, and nearly died. Even so he told his wife, **Honey, I forgot to duck**. He took off his oxygen mask in front of the doctors to say that he hoped they were all **Republicans**. Three other men were hurt, and one of them, **James Brady**, very badly. The man who did it is called **John Hinckley**. He wanted to impress **Jodie Foster**, who had never met him.",
+      "wiki": "Attempted assassination of Ronald Reagan",
+      "youtube": "Reagan shot 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Attempted_assassination_of_Ronald_Reagan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1981-03-30-chariots-of-fire",
+      "date": "1981-03-30",
+      "topic": "film",
+      "text": "30 March saw the first night of ***Chariots of Fire***. It was picked for the **Royal Film Performance**. It is about two men who ran in the **1924 Olympics**. **Harold Abrahams** is Jewish, and he runs to show people. **Eric Liddell** is a Scottish Christian, and he runs because he thinks that God likes it. He will not race on a **Sunday**, not even for the Prince of Wales. At the beginning they all run along a **beach**, and there is some music by a Greek called **Vangelis**. You will never be able to run for a **bus** again without humming it.",
+      "wiki": "Chariots of Fire",
+      "youtube": "Chariots of Fire 1981 trailer beach running",
+      "source": "https://en.wikipedia.org/wiki/Chariots_of_Fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19810315/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jealous Guy",
+          "by": "Roxy Music"
+        },
+        {
+          "pos": 2,
+          "title": "This Ole House",
+          "by": "Shakin' Stevens"
+        },
+        {
+          "pos": 3,
+          "title": "Kids in America",
+          "by": "Kim Wilde"
+        },
+        {
+          "pos": 4,
+          "title": "Kings of the Wild Frontier",
+          "by": "Adam & The Ants"
+        },
+        {
+          "pos": 5,
+          "title": "(Do) The Hucklebuck",
+          "by": "Coast to Coast"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (13–15 March 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 March 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19810313&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Private Benjamin",
+          "by": "£503,125, new"
+        },
+        {
+          "pos": 2,
+          "title": "Ordinary People",
+          "by": "£456,391, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Raging Bull",
+          "by": "£25,612, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Battle Beyond the Stars",
+          "by": "£20,399, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Flash Gordon",
+          "by": "£14,339, week 14"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Scramble",
+    "developer": "Konami",
+    "publisher": "Stern",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Keep going, you have no choice",
+    "gameplay": "You fly a jet from left to right, and the ground goes by underneath whether you like it or not. You can shoot in front, and you can drop bombs. Rockets come up at you. You are always running out of petrol, and the way to get some more is to blow up the tanks, which does not make a lot of sense when you think about it. There are six parts, all joined together. There are flying saucers as well. If you get to the last bit there is a base to bomb, and they give you a little flag for it. Then it all starts again, only the petrol goes faster.",
+    "reception": "It was the machine that took the most money in America in **June 1981**, in one of the trade papers.",
+    "impact": "***Computer and Video Games*** said that it was the first one in the arcades to send you on a **mission**. Before that you just stood there until something **got** you.",
+    "wiki": "Scramble (video game)",
+    "youtube": "Scramble arcade 1981 Konami gameplay",
+    "source": "https://en.wikipedia.org/wiki/Scramble_(video_game)",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-04'] = {
+  "month": "1981-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-04-04-bucks-fizz-win-eurovision",
+      "date": "1981-04-04",
+      "topic": "music",
+      "text": "4 April saw us win the **Eurovision Song Contest**, in Dublin. We were called **Bucks Fizz**, and the song was ***Making Your Mind Up***. There are two boys and two girls, and in January there was no such **group**. In the middle of it the boys pulled the girls' skirts off, and there was another skirt underneath, only shorter. A great many people think that it was the **skirts** that did it. One of the girls says that she was so nervous that she sang it too **high**. **Germany** was second. It went to number one here for three weeks. For the rest of the year, nobody's little sister could be trusted near a **curtain**.",
+      "wiki": "Making Your Mind Up",
+      "youtube": "Bucks Fizz Making Your Mind Up Eurovision 1981",
+      "source": "https://en.wikipedia.org/wiki/Making_Your_Mind_Up",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Eurovision Song Contest 1981",
+        "Bucks Fizz"
+      ]
+    },
+    {
+      "id": "1981-04-04-aldaniti-and-bob-champion",
+      "date": "1981-04-04",
+      "topic": "sport",
+      "text": "4 April saw the **Grand National** won by **Aldaniti**, and there was not a dry eye anywhere. The jockey is called **Bob Champion**, and that is his real name. Two years ago the doctors told him that he had **cancer**. He was very ill indeed from the cure. The horse was not much better. He had broken down so badly that nobody thought that he would **race** again. So there were the two of them, out in front, with the winning post coming. The one behind was the **favourite**, and he was ridden by a grandfather of **54**. If you put it in a film nobody would believe it. They are bound to put it in a **film**.",
+      "wiki": "1981 Grand National",
+      "youtube": "Aldaniti Bob Champion Grand National 1981",
+      "source": "https://en.wikipedia.org/wiki/1981_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bob Champion",
+        "Aldaniti"
+      ]
+    },
+    {
+      "id": "1981-04-04-sue-brown-boat-race",
+      "date": "1981-04-04",
+      "topic": "sport",
+      "text": "4 April saw a **girl** in the Boat Race, for the first time since it started in **1829**. She is **Sue Brown**, and she steered for Oxford. She is 23, and she is doing **biology**. The cox is the little one at the end, who faces the right way and does the shouting. Oxford won by **eight lengths**, which is more than anybody has won by since 1898. Eight large men spent the winter being told what to do by a young **lady**, and went faster than they had for eighty-three years. There are plenty of wives who could have **told** them that.",
+      "wiki": "The Boat Race 1981",
+      "youtube": "Sue Brown cox Boat Race 1981",
+      "source": "https://en.wikipedia.org/wiki/The_Boat_Race_1981",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-04-07-kit-lambert",
+      "date": "1981-04-07",
+      "topic": "deaths",
+      "text": "7 April saw the death of **Kit Lambert**, at 45. He fell down the **stairs** at his mother's house. He used to look after **The Who**. His father was a composer, and he was very well spoken, and had been an officer. His godmother was **Margot Fonteyn**. He was not the sort of person that you would expect to find in a room full of noise and broken **guitars**. He was looking for a group to put in a film, and he found them, and stayed. When **Pete Townshend** had some bits of songs about a deaf, dumb and blind boy, he helped him make it into a whole **opera**. That was ***Tommy***. In the end they fell out about **money**.",
+      "wiki": "Kit Lambert",
+      "youtube": "The Who Tommy Kit Lambert",
+      "source": "https://en.wikipedia.org/wiki/Kit_Lambert",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-04-09-bobby-sands-elected",
+      "date": "1981-04-09",
+      "topic": "politics",
+      "text": "9 April saw a man in prison elected to **Parliament**. He is **Bobby Sands**, and he is in the IRA, and he is in the Maze, near Belfast. He has not eaten anything since the first of **March**. He and the others say that they are not ordinary criminals, and ought not to be treated like it. The government says that a crime is a **crime**. The old member for Fermanagh and South Tyrone had died, and somebody put his name down. He got just over **thirty thousand** votes, and beat the other man by about fourteen hundred. He is 27, and that makes him the **youngest** one there. He is not going to be able to go. He died twenty-six days **later**.",
+      "wiki": "April 1981 Fermanagh and South Tyrone by-election",
+      "youtube": "Bobby Sands by-election 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/April_1981_Fermanagh_and_South_Tyrone_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bobby Sands",
+        "1981 Irish hunger strike"
+      ]
+    },
+    {
+      "id": "1981-04-11-brixton-riot",
+      "date": "1981-04-11",
+      "topic": "politics",
+      "text": "11 April saw the worst day of a **riot** in Brixton, in south London, that lasted for three. It has been coming for a long time. There is not much work there, and the young black people say that the police never leave them **alone**. For days there had been policemen in ordinary clothes stopping nearly everybody. Then a boy was **stabbed**, and a story went round that the police had let him lie there. People threw bricks and **petrol bombs**. Almost three hundred policemen were hurt, and more than a hundred cars and vans were burnt. A judge called **Lord Scarman** has been asked to find out why. A good many people who live there could tell him for **nothing**.",
+      "wiki": "1981 Brixton riot",
+      "youtube": "Brixton riot 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/1981_Brixton_riot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Scarman report",
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-04-12-first-space-shuttle",
+      "date": "1981-04-12",
+      "topic": "science",
+      "text": "12 April saw the first **Space Shuttle** go up, from Florida. It is called ***Columbia***. Until now a rocket could only be used once, and the last bit came down in the **sea**. This one has wings, and comes home, and they mean to use it **again**. **John Young** was in charge, and he has walked on the Moon. **Robert Crippen** had never been up before. They went round the world **thirty-seven** times in two days, and then came down and landed like an aeroplane. It was twenty years to the very day since **Yuri Gagarin**. That was a complete accident. It ought to have gone on the Friday, and a **computer** would not have it.",
+      "wiki": "STS-1",
+      "youtube": "Space Shuttle Columbia first launch 1981",
+      "source": "https://en.wikipedia.org/wiki/STS-1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Space Shuttle Columbia",
+        "Yuri Gagarin"
+      ]
+    },
+    {
+      "id": "1981-04-12-joe-louis",
+      "date": "1981-04-12",
+      "topic": "deaths",
+      "text": "12 April saw the death of **Joe Louis**, at 66. They called him the **Brown Bomber**. He was the heavyweight champion of the world from 1937 until **1949**, and nobody else has ever had it for so long at one go. He was born in a shack in **Alabama**. In 1938 he fought a German, **Max Schmeling**, who had beaten him once. There was a war coming, and all of America wanted him to win, white people as well as black. He did it in the first **round**. Later on he had to pay a great deal of tax, and he had a job in **Las Vegas** saying hello to people as they came into the hotel.",
+      "wiki": "Joe Louis",
+      "youtube": "Joe Louis Max Schmeling 1938 fight",
+      "source": "https://en.wikipedia.org/wiki/Joe_Louis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1981-04-20-steve-davis-world-champion",
+      "date": "1981-04-20",
+      "topic": "sport",
+      "text": "20 April saw **Steve Davis** win the world snooker championship at the Crucible, for the first time. He is only **23**. He beat **Doug Mountjoy**, who is Welsh, by 18 frames to 12. He won the first **six**. A lot of snooker players let you know what they are thinking. This one sits in his chair and does not move his **face**, and some people say that he is boring. You can be as boring as you like if you do not **miss**. Afterwards his manager, **Barry Hearn**, ran in and picked him up off the floor. Mountjoy said that Davis was the one to **beat** from now on. It looks as if they are going to have to get used to **trying**.",
+      "wiki": "1981 World Snooker Championship",
+      "youtube": "Steve Davis 1981 World Snooker final Mountjoy",
+      "source": "https://en.wikipedia.org/wiki/1981_World_Snooker_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Steve Davis"
+      ]
+    },
+    {
+      "id": "1981-04-23-first-tiger-mask",
+      "date": "1981-04-23",
+      "topic": "wrestling",
+      "text": "23 April saw a man dressed as a **tiger** come out to wrestle in **Tokyo**, and some of the people laughed. **Tiger Mask** is a cartoon. The company wanted more children to watch, so they found a real wrestler to be him, called **Satoru Sayama**. He had been in **England** just before that, where he was known as Sammy Lee. They put him in with the **Dynamite Kid**, who is from Lancashire and not a man to play games. Then it started, and nobody was laughing any more. He bounced off the ropes and spun round in the air as if he weighed **nothing**. The tiger won it. By the next morning every small boy in Japan wanted the **mask**.",
+      "wiki": "Satoru Sayama",
+      "youtube": "Tiger Mask Dynamite Kid debut 1981 Tokyo",
+      "source": "https://en.wikipedia.org/wiki/Satoru_Sayama",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dynamite Kid"
+      ]
+    },
+    {
+      "id": "1981-04-27-tommy-rich-four-days",
+      "date": "1981-04-27",
+      "topic": "wrestling",
+      "text": "27 April saw a young man called **Tommy Rich** become the wrestling champion of the world, in **Augusta**, Georgia. He is fair, and he is very popular round there. The one he beat was **Harley Race**, who has had the belt so many times that he must have worn a **groove**. There was a great deal of excitement. Then, four days later, in a place called **Gainesville**, they did it again, and Race won it **back**. So he was champion of the world for less than a week. That is about as long as a tin of paint. Even so it is in the list for **good**, and nobody can ever take that bit away from **him**.",
+      "wiki": "Tommy Rich",
+      "youtube": "Tommy Rich NWA champion 1981 Augusta",
+      "source": "https://en.wikipedia.org/wiki/Tommy_Rich",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Harley Race"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19810419/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Making Your Mind Up",
+          "by": "Bucks Fizz"
+        },
+        {
+          "pos": 2,
+          "title": "Chi Mai (Theme from 'The Life and Times of David Lloyd George')",
+          "by": "Ennio Morricone"
+        },
+        {
+          "pos": 3,
+          "title": "This Ole House",
+          "by": "Shakin' Stevens"
+        },
+        {
+          "pos": 4,
+          "title": "Good Thing Going",
+          "by": "Sugar Minott"
+        },
+        {
+          "pos": 5,
+          "title": "Lately",
+          "by": "Stevie Wonder"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (17–19 April 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 April 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19810417&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Superman II",
+          "by": "£1,009,166, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Popeye",
+          "by": "£437,044, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Tess",
+          "by": "£331,250, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "9 to 5",
+          "by": "£235,926, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Private Benjamin",
+          "by": "£64,648, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Missile Command",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Shooter",
+    "headline": "The end of the world, in the front room",
+    "gameplay": "You have cities along the bottom of the screen, and somebody is dropping missiles on them. You do not know who, or what you did. You move a little cross about in the sky, and press the button, and one of your own goes up and makes a big puff. Anything that flies into the puff is finished. So you have to aim at where it is going to be, not at where it is. You run out of missiles, and they do not. In the arcade it has a ball to roll. At home you have to do it with the stick.",
+    "reception": "The machine in the arcade came out last year. It was a hit straight away, and they sold nearly **twenty thousand** of them.",
+    "impact": "The man who made it, **Dave Theurer**, started to have **nightmares** about bombs. There is no way to win. You only find out how long you can put it **off**.",
+    "wiki": "Missile Command",
+    "youtube": "Missile Command Atari 2600 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Missile_Command"
+  }
+};
+window.ALL_DATA['1981-05'] = {
+  "month": "1981-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-05-02-andre-breaks-his-ankle",
+      "date": "1981-05-02",
+      "topic": "wrestling",
+      "text": "2 May saw **André the Giant** get a broken ankle. He is supposed to be more than **seven feet** tall, and he is French, and hardly anybody ever beats him. He was wrestling a man called **Killer Khan**, in Rochester, near New York. Khan is meant to be from **Mongolia**, and he is really from Japan. He jumped off the top rope and landed on him, and everybody saw it go. That was the **story**. What really happened was that André had done it that morning, getting out of **bed**. They thought that it was a pity to waste it. The two of them went on to fight all over America about it, and it was called the best match of the **year**.",
+      "wiki": "André the Giant",
+      "youtube": "Andre the Giant Killer Khan 1981",
+      "source": "https://en.wikipedia.org/wiki/André_the_Giant",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Killer Khan"
+      ]
+    },
+    {
+      "id": "1981-05-05-bobby-sands-dies",
+      "date": "1981-05-05",
+      "topic": "politics",
+      "text": "5 May saw the death of **Bobby Sands**, in the hospital at the Maze prison. He had not eaten for **sixty-six days**, and he was 27, and he was a member of **Parliament**. He wanted the IRA men in there to be treated as prisoners of war. **Mrs Thatcher** would not give way. There was rioting in Belfast for several days, and about a **hundred thousand** people came out for his funeral. Three more had died before the end of the month. Some people think that he was a **hero**, and some think that he was a man who chose to do it, when the people that the IRA killed did not get any choice. In Northern Ireland you mostly know which one your neighbour **thinks**.",
+      "wiki": "Bobby Sands",
+      "youtube": "Bobby Sands funeral 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Bobby_Sands",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 Irish hunger strike",
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-05-07-ken-livingstone-gets-london",
+      "date": "1981-05-07",
+      "topic": "politics",
+      "text": "7 May saw **Labour** win the elections for the **Greater London Council**, and then they changed their leader straight away. The one that people thought that they were voting for was **Andrew McIntosh**, who is quite quiet. The new one is **Ken Livingstone**, and he is not. He wants to make the tubes and the buses **cheaper**. The papers call him **Red Ken**. He put up a big sign on the front of County Hall with the number of people out of work, and it is straight across the river from **Mrs Thatcher**. When he is at home he keeps **newts**. There cannot be many newts who have been in the paper so **often**.",
+      "wiki": "Ken Livingstone",
+      "youtube": "Ken Livingstone GLC leader 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Ken_Livingstone",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Greater London Council",
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-05-09-adam-ant-stand-and-deliver",
+      "date": "1981-05-09",
+      "topic": "music",
+      "text": "9 May saw **Adam and the Ants** go to number one with ***Stand and Deliver***, and they stayed there for **five weeks**. He is dressed up as a highwayman. In the film that goes with it he holds people up, and then he shows them a **mirror**, so that they can see how badly dressed they are. At the end they try to hang him, and his friends help him get **away**. The song before last got stuck at number two, because of **John Lennon**, so this is the first time that they have been top. There are boys all over the country who want to be a highwayman when they leave **school**. It is not a job that you can get at the Labour **Exchange**.",
+      "wiki": "Stand and Deliver (Adam and the Ants song)",
+      "youtube": "Adam and the Ants Stand and Deliver video 1981",
+      "source": "https://en.wikipedia.org/wiki/Stand_and_Deliver_(Adam_and_the_Ants_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Adam and the Ants",
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-05-10-mitterrand-wins",
+      "date": "1981-05-10",
+      "topic": "politics",
+      "text": "10 May saw the French choose **François Mitterrand** to be their President. He is a **Socialist**, and they have not had one of those before, not since they changed the rules in 1958. He got just under fifty-two per cent. The one who lost was **Valéry Giscard d'Estaing**. He was the first President of France ever to ask for a second go and be told **no**. So now they are going one way while we and the **Americans** are going the other. It will be interesting to see who is right. If you live in **Dover** you will be able to see it from there.",
+      "wiki": "1981 French presidential election",
+      "youtube": "Mitterrand 1981 election Bastille",
+      "source": "https://en.wikipedia.org/wiki/1981_French_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "François Mitterrand"
+      ]
+    },
+    {
+      "id": "1981-05-11-bob-marley",
+      "date": "1981-05-11",
+      "topic": "deaths",
+      "text": "11 May saw the death of **Bob Marley**, in Miami, on his way home. He was only **36**. He had **cancer**, and it started four years ago. He did more than anybody to get the rest of the world to listen to **reggae**. His first big hit here was ***No Woman, No Cry***, and that was made at a **concert**, with the people singing. He was a Rastafarian, and he had long **dreadlocks**, and he sang about God, and people being free, and being in love. Some of it was angry, and somehow it always made you feel **better**. In Jamaica they gave him the sort of funeral that you would give to a **king**.",
+      "wiki": "Bob Marley",
+      "youtube": "Bob Marley No Woman No Cry live",
+      "source": "https://en.wikipedia.org/wiki/Bob_Marley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1981-05-11-cats-opens",
+      "date": "1981-05-11",
+      "topic": "film",
+      "text": "11 May saw a new musical called ***Cats*** start at the **New London** theatre. It is by **Andrew Lloyd Webber**. The words are out of a book of poems by **T. S. Eliot**, and everybody in it is a cat. That is it, more or less. The people with money thought that it was a silly idea, and would not **pay** for it. He had to borrow on his own house. **Judi Dench** was going to be the sad old one, and then she hurt herself, and **Elaine Paige** came in at the last minute. She has got the song that everybody goes home with, which is ***Memory***. It has done very well, so he is going to be able to keep the **house**.",
+      "wiki": "Cats (musical)",
+      "youtube": "Cats musical 1981 London original cast",
+      "source": "https://en.wikipedia.org/wiki/Cats_(musical)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-05-13-pope-shot",
+      "date": "1981-05-13",
+      "topic": "politics",
+      "text": "13 May saw somebody shoot the **Pope**. He was going round St Peter's Square in his open car, with thousands of people there to see him. A Turk called **Mehmet Ali Ağca** had been sitting there writing **postcards**. He fired four times, and two of them hit. He was running away when a **nun** got hold of him, and some other people. The Pope lost a terrible amount of blood, and his heart **stopped**, and they got it going again. He is sixty, and he has turned out to be very tough. Afterwards he asked everybody to **pray** for the man, and said that he had already forgiven him. Nobody has got to the bottom of who sent **him**.",
+      "wiki": "Attempted assassination of Pope John Paul II",
+      "youtube": "Pope John Paul II shot 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Attempted_assassination_of_Pope_John_Paul_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Pope John Paul II"
+      ]
+    },
+    {
+      "id": "1981-05-14-ricky-villa-cup-final",
+      "date": "1981-05-14",
+      "topic": "sport",
+      "text": "14 May saw **Spurs** win the FA Cup, and it took them two goes. It was the **hundredth** final. On the Saturday they drew 1–1 with **Manchester City**, and the same man, **Tommy Hutchison**, scored for both sides. **Ricky Villa**, who is from Argentina, was taken off, and it was not his day at **all**. They picked him again for the **Thursday**. He got the first goal, and then it was 2–2. Near the end he got the ball and went past one man, and another, and then there did not seem to be anybody left, and he put it **in**. It was 3–2. People will still be talking about that one when they have forgotten who else was **playing**.",
+      "wiki": "1981 FA Cup final",
+      "youtube": "Ricky Villa goal 1981 FA Cup Final replay",
+      "source": "https://en.wikipedia.org/wiki/1981_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ricky Villa"
+      ]
+    },
+    {
+      "id": "1981-05-22-ripper-sentenced",
+      "date": "1981-05-22",
+      "topic": "politics",
+      "text": "22 May saw **Peter Sutcliffe**, the Yorkshire Ripper, sent to prison for **life**. The judge said that he should do at least thirty years. He never said that he had not done it. What he said was that he had heard the voice of **God**, telling him to. Some doctors believed that he was mad. The jury did not think that that was good enough, and they called it **murder**, thirteen times. It has also come out that the police had talked to him **nine times** before, and let him go. They had been sent a tape by a man with a different **accent**, and they went looking for him instead. People in Yorkshire are glad that it is over. They are not **pleased** with anybody.",
+      "wiki": "Peter Sutcliffe",
+      "youtube": "Peter Sutcliffe trial verdict 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Peter_Sutcliffe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-05-24-jack-warner",
+      "date": "1981-05-24",
+      "topic": "deaths",
+      "text": "24 May saw the death of **Jack Warner**, at 85. For more than twenty years he was **George Dixon**, the policeman in ***Dixon of Dock Green***. At the start he always used to say a few words to **you**, before the story. The funny thing is that he was dead before it **began**. He was in a film first, called ***The Blue Lamp***, and he was shot in it by **Dirk Bogarde**. The BBC brought him back to life, and he went on until he was **eighty**. By then he did not run after anybody. He sat behind the desk. Real policemen used to say that it was not much like it, but a lot of them wished that it **was**.",
+      "wiki": "Jack Warner (actor)",
+      "youtube": "Dixon of Dock Green Jack Warner evening all",
+      "source": "https://en.wikipedia.org/wiki/Jack_Warner_(actor)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "The Blue Lamp"
+      ]
+    },
+    {
+      "id": "1981-05-27-liverpool-third-european-cup",
+      "date": "1981-05-27",
+      "topic": "sport",
+      "text": "27 May saw **Liverpool** win the European Cup, in Paris. That is **three** of them now, and no other British club has done that. They beat **Real Madrid** 1–0. Real have won it six times, but they have not won it since the **sixties**. It was not much of a match, and with nine minutes to go nobody had scored. Then **Alan Kennedy**, who is a full back and is not supposed to do that sort of thing, ran on to a **throw-in** and kept going, and hit it. The manager is **Bob Paisley**. He is the first one ever to win it three times. He looks like somebody who has come to see about the **boiler**.",
+      "wiki": "1981 European Cup final",
+      "youtube": "1981 European Cup Final Liverpool Real Madrid Alan Kennedy",
+      "source": "https://en.wikipedia.org/wiki/1981_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19810517/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Stand and Deliver",
+          "by": "Adam & The Ants"
+        },
+        {
+          "pos": 2,
+          "title": "You Drive Me Crazy",
+          "by": "Shakin' Stevens"
+        },
+        {
+          "pos": 3,
+          "title": "Stars on 45",
+          "by": "Star Sound"
+        },
+        {
+          "pos": 4,
+          "title": "Chequered Love",
+          "by": "Kim Wilde"
+        },
+        {
+          "pos": 5,
+          "title": "Ossie's Dream (Spurs Are on Their Way to Wembley)",
+          "by": "Tottenham Hotspur F.A. Cup Final Squad"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 May 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 May 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19810515&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Chariots of Fire",
+          "by": "£856,058, new"
+        },
+        {
+          "pos": 2,
+          "title": "Superman II",
+          "by": "£655,730, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "Tess",
+          "by": "£56,640, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Popeye",
+          "by": "£33,536, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "9 to 5",
+          "by": "£18,104, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Warlords",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Action",
+    "headline": "Four in a front room",
+    "gameplay": "There is a castle in each corner, and a king in each castle, and you are one of them. A ball of fire bounces round between you. When it hits a wall it takes a bit out of it. You have a shield, and you slide it round your corner to knock the ball at somebody else. You can also catch it, and hold on to it, and then throw it hard, but it burns your own wall while you have got it. If it gets through to your king you are out. The last one left has won. Four people can play at once, all shouting.",
+    "reception": "An American magazine said that if you wanted something for a lot of people, this was **it**. If there were only one or two of you, it said not to **bother**.",
+    "impact": "It was the **second** best seller in the world that year for playing at home, after *Space Invaders*. They sold more than **nine hundred thousand**.",
+    "wiki": "Warlords (1981 video game)",
+    "youtube": "Warlords Atari 2600 four player",
+    "source": "https://en.wikipedia.org/wiki/Warlords_(1981_video_game)",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-06'] = {
+  "month": "1981-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-06-03-shergar-derby",
+      "date": "1981-06-03",
+      "topic": "sport",
+      "text": "3 June saw **Shergar** win the Derby, by **ten lengths**, and nobody has ever won it by as much as that. It was like watching a horse in a race with some other horses who were in a **different** race. He belongs to the **Aga Khan**. The jockey was **Walter Swinburn**, and he is nineteen, and it was his first go at it. He looked about twelve. Shergar has a big white **blaze** down his face, so you could always see where he was, which was in front. He won the Irish one as well, three weeks later. After this year he is going to go and live in a field in **Ireland** and be a father. It is hard to see how anything can go **wrong**.",
+      "wiki": "Shergar",
+      "youtube": "Shergar 1981 Derby Walter Swinburn",
+      "source": "https://en.wikipedia.org/wiki/Shergar",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 Epsom Derby"
+      ]
+    },
+    {
+      "id": "1981-06-05-five-young-men",
+      "date": "1981-06-05",
+      "topic": "science",
+      "text": "5 June saw a short piece in a medical paper that hardly anybody read. It comes out every week in **America**, for doctors. It said that five young men in **Los Angeles** had caught a rare kind of **pneumonia**. All five of them were homosexual, and nobody could see what else they had in common. It did not have a **name**. It was not in the papers here. By the end of the year there had been a case in **London**. If you wanted to pick the most important thing that happened in June, it was probably **that**.",
+      "wiki": "Timeline of HIV/AIDS",
+      "youtube": "first AIDS report 1981 CDC",
+      "source": "https://en.wikipedia.org/wiki/Timeline_of_HIV/AIDS",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-06-07-israel-bombs-iraqi-reactor",
+      "date": "1981-06-07",
+      "topic": "politics",
+      "text": "7 June saw **Israel** send some aeroplanes to bomb a nuclear power station in **Iraq**. It was near **Baghdad**, and it was not finished. The French were building it. They say that it was only for science. The Israelis said that it was for making a **bomb**, and that they were not going to sit there and wait for it. They flew very low over other people's countries, and it was all over in less than **two minutes**. Nobody had ever done such a thing before. The United Nations said that it was quite wrong, and so did the **Americans**, who had sold them the planes. It is a hard one. If you wait until you are sure, it may be too **late**.",
+      "wiki": "Operation Opera",
+      "youtube": "Osirak reactor bombing 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Operation_Opera",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1981-06-11-natwest-tower",
+      "date": "1981-06-11",
+      "topic": "business",
+      "text": "11 June saw the **Queen** open the **NatWest Tower**, in the City. It is six hundred feet high, and it is the tallest building in the **country**. It belongs to a bank. If you were a bird, and looked straight down at it, you would see that it is the same shape as the **badge** on your cheque book. It took them most of the **seventies** to put it up. You cannot get away from it, because wherever you are in London it is there behind something. In **New York** they would not think that it was very much. For us it is really quite a surprise, and there are people who would like it to stop **there**.",
+      "wiki": "Tower 42",
+      "youtube": "NatWest Tower London 1981 opening",
+      "source": "https://en.wikipedia.org/wiki/Tower_42",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-06-13-shots-at-the-queen",
+      "date": "1981-06-13",
+      "topic": "politics",
+      "text": "13 June saw a young man fire six shots at the **Queen**. She was riding down the Mall to the **Trooping the Colour**, on a horse called **Burmese**, who is nineteen. They were blanks, but she could not have known that. The horse gave a jump. She got it under control, and went on to the parade as though somebody had dropped a **tray**. He is called **Marcus Sarjeant**, and he is from Kent. A soldier pulled him over the barrier. He said that he wanted to be **famous**. He had sent a letter to the Palace telling her not to go, and it came three days after. In September he got **five years**. Nobody remembers his name as well as they do the **horse's**.",
+      "wiki": "Marcus Sarjeant",
+      "youtube": "Queen shots fired Trooping the Colour 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Marcus_Sarjeant",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-06-13-smokey-robinson",
+      "date": "1981-06-13",
+      "topic": "music",
+      "text": "13 June saw **Smokey Robinson** at number one with ***Being with You***. He has been doing it for more than twenty years, and he has got a voice like warm **milk**. He had written it for somebody else. He took it to a man who had made a record with **Kim Carnes**, thinking that she might like it, and the man told him to sing it **himself**. So he did. In America it was number two, and the one that kept it off the top was by **Kim Carnes**. After two weeks here it was knocked off by **Michael Jackson**, with a slow one that he had made when he was **sixteen**.",
+      "wiki": "Being with You (song)",
+      "youtube": "Smokey Robinson Being With You 1981",
+      "source": "https://en.wikipedia.org/wiki/Being_with_You_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "One Day in Your Life (Michael Jackson song)",
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-06-16-alliance-with-the-liberals",
+      "date": "1981-06-16",
+      "topic": "politics",
+      "text": "16 June saw the **Liberals** and the new **SDP** agree not to fight each other. There is no point in both of them standing in the same place, and letting somebody else in. So they are going to share them out, and it is to be called the **Alliance**. The Liberals have been about for more than a hundred years, and have not been in charge since before most people were **born**. The others have been going for less than three months, and have been on television a great deal more. It is a bit like an old firm being taken over by some people with a new **van**. Both of them think that they are the one who is **driving**.",
+      "wiki": "1981 in the United Kingdom",
+      "youtube": "SDP Liberal Alliance 1981 Steel Jenkins news report",
+      "source": "https://en.wikipedia.org/wiki/1981_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Social Democratic Party (UK)"
+      ]
+    },
+    {
+      "id": "1981-06-17-pink-floyd-last-wall",
+      "date": "1981-06-17",
+      "topic": "music",
+      "text": "17 June saw **Pink Floyd** do ***The Wall*** at **Earls Court** for the last time. It is not an ordinary concert. While they are playing, some men build a real **wall** across the front of the stage, out of big white bricks. By the time that they are half-way through you cannot see the **group**. Then at the end the whole lot comes **down**. There is an **aeroplane** as well, which flies over your head and blows up when it hits it. One night it set fire to the curtain. It turned out that it was the last one that **Roger Waters** would do with them for a very long time. If you do not want to look at the people that you work with, there are not many jobs where you can have a **wall** built.",
+      "wiki": "The Wall Tour (1980–1981)",
+      "youtube": "Pink Floyd The Wall Earls Court 1981",
+      "source": "https://en.wikipedia.org/wiki/The_Wall_Tour_(1980–1981)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-06-20-muraco-beats-morales",
+      "date": "1981-06-20",
+      "topic": "wrestling",
+      "text": "20 June saw **Don Muraco** beat **Pedro Morales** in Philadelphia, and take the Intercontinental belt off him. Muraco is from **Hawaii**. He is good-looking, and he knows it, and he is as rude as he can be to the people who have paid to come in. They hate him. That is his **job**. The man who does his talking for him wears sunglasses and a turban, and is called the **Grand Wizard**. Morales has been a champion for years, and everybody likes him, and it was not a nice evening for them. The two of them kept on at it all through the **summer**. It was not going to be over until somebody had got **hurt**.",
+      "wiki": "Don Muraco",
+      "youtube": "Don Muraco Pedro Morales 1981 Philadelphia",
+      "source": "https://en.wikipedia.org/wiki/Don_Muraco",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Pedro Morales",
+        "1981 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1981-06-21-goodge-street-fire",
+      "date": "1981-06-21",
+      "topic": "politics",
+      "text": "21 June saw a **fire** at Goodge Street underground station, in London. One man was killed, and sixteen people were hurt. It was some **rubbish** that had caught light. You can smoke on the platforms, and in some of the carriages, and there is always paper and fluff blowing about under the **stairs**. Afterwards it was said that they ought to stop people smoking down there altogether. It will need somebody to make up their mind about it, and that takes a **long** time. A tunnel full of people is not really the place for a lighted **match**.",
+      "wiki": "Goodge Street tube station",
+      "youtube": "London Underground smoking ban 1980s",
+      "source": "https://en.wikipedia.org/wiki/Goodge_Street_tube_station",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-06-24-for-your-eyes-only",
+      "date": "1981-06-24",
+      "topic": "film",
+      "text": "24 June saw the new **James Bond**, called ***For Your Eyes Only***. In the last one he went into **space**. They must have thought that there was nowhere to go after that, so this time there are not so many gadgets. His good car blows up, and he has to get away from the villains in a little **Citroën**, which is much funnier. It is still **Roger Moore**. There is a lot of skiing, and climbing up a rock, and a **parrot** who knows the secret. At the very end **Mrs Thatcher** rings up to say well done, and it is the parrot who talks to her. **Sheena Easton** sings the song. There is no M, because **Bernard Lee** had died.",
+      "wiki": "For Your Eyes Only (film)",
+      "youtube": "For Your Eyes Only 1981 trailer",
+      "source": "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bernard Lee",
+        "1981 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19810614/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Being with You",
+          "by": "Smokey Robinson"
+        },
+        {
+          "pos": 2,
+          "title": "One Day in Your Life",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 3,
+          "title": "More Than in Love",
+          "by": "Kate Robbins and Beyond"
+        },
+        {
+          "pos": 4,
+          "title": "Teddy Bear",
+          "by": "Red Sovine"
+        },
+        {
+          "pos": 5,
+          "title": "How 'Bout Us",
+          "by": "Champaign"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (12–14 June 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 12–14 June 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19810612&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Superman II",
+          "by": "£138,891, week 10"
+        },
+        {
+          "pos": 2,
+          "title": "Chariots of Fire",
+          "by": "£102,496, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "9 to 5",
+          "by": "£1,389, week 12"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Ultima",
+    "developer": "Richard Garriott",
+    "publisher": "California Pacific",
+    "platforms": [
+      "Apple II"
+    ],
+    "genre": "Role-playing",
+    "headline": "A whole world in a plastic bag",
+    "gameplay": "You are somebody from another world, and a wizard called Mondain has got a magic jewel, so that he cannot be killed. First you decide what you are. You can be a human, an elf, a dwarf or a bobbit, and you can be a fighter, a priest, a wizard or a thief. Then you walk about on a map, seen from above. When you go down into a dungeon you see it as if you were in it. You have to find a time machine and kill him before he gets the jewel. For part of it you are in a spaceship.",
+    "reception": "***Softline*** said that it seemed to be the **best** one that you could get for the Apple. It was $39.95, and they thought that it was worth it.",
+    "impact": "It is one of the first that let you go **anywhere** you liked. There were a great many more of them **later**.",
+    "wiki": "Ultima I: The First Age of Darkness",
+    "youtube": "Ultima I Apple II 1981 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Ultima_I:_The_First_Age_of_Darkness",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-07'] = {
+  "month": "1981-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-07-04-mcenroe-beats-borg",
+      "date": "1981-07-04",
+      "topic": "sport",
+      "text": "4 July saw **John McEnroe** win Wimbledon, and beat **Björn Borg**, who had won it five times running. It was in four sets, and two of them went to a **tie-break**. Borg never makes any noise at all. McEnroe makes enough for two. On the first day the umpire said that a ball was out, and he shouted, **You cannot be serious!** He told another one that he was the pits of the world, and they fined him $1,500. Every child in the country has been doing it when it is time for **bed**. **Chris Evert Lloyd** won the ladies', and she did not lose a set. She did not shout at **anybody**.",
+      "wiki": "1981 Wimbledon Championships – Men's singles",
+      "youtube": "McEnroe Borg 1981 Wimbledon final",
+      "source": "https://en.wikipedia.org/wiki/1981_Wimbledon_Championships_–_Men's_singles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "John McEnroe",
+        "1981 Wimbledon Championships – Women's singles"
+      ]
+    },
+    {
+      "id": "1981-07-05-toxteth-riots",
+      "date": "1981-07-05",
+      "topic": "politics",
+      "text": "5 July saw the worst night of the **riots** in Toxteth, in Liverpool. It had started on the Friday, when the police stopped a young man, and a crowd came out to watch. The people there say that they are stopped for nothing, over and over **again**. It went on for nine days. In the early hours of the Monday the police fired **CS gas**, and that had never been done before in England, only in Northern Ireland. Nearly five hundred policemen were hurt, and at least **seventy** buildings were burnt so badly that they had to come down. By the next weekend it was all over the place, in **Manchester** and Birmingham and Leeds, and towns that you would never have thought of.",
+      "wiki": "1981 Toxteth riots",
+      "youtube": "Toxteth riots 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/1981_Toxteth_riots",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 England riots",
+        "1981 Moss Side riot",
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-07-07-solar-challenger",
+      "date": "1981-07-07",
+      "topic": "science",
+      "text": "7 July saw an aeroplane come across the **Channel** with no petrol in it at all. It is called the ***Solar Challenger***, and it goes by **sunshine**. There are more than sixteen thousand little solar cells on top of the wings, and they work two very small motors. An American called **Stephen Ptacek** flew it. He started from north of **Paris** and landed in **Kent**, and it took him nearly five and a half hours. You could do it quicker with the boat and a **train**. It weighs hardly anything, and you would not want to go up in it in a wind. It cannot fly at **night**, and there must be some people who are surprised that it could find enough sun to get to **England**.",
+      "wiki": "Solar Challenger",
+      "youtube": "Solar Challenger Channel crossing 1981",
+      "source": "https://en.wikipedia.org/wiki/Solar_Challenger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1981-07-11-ghost-town",
+      "date": "1981-07-11",
+      "topic": "music",
+      "text": "11 July saw **The Specials** at number one with ***Ghost Town***. They are from **Coventry**. It is about a town where all the clubs have shut, and nobody has got a job, and people keep fighting. There is an organ that sounds like a haunted **fairground**. They made it in a very small studio in Leamington, before any of it had happened. Then it came out, and the week that it got to the top there were **riots** nearly everywhere, and you could hear it coming out of the windows. It was there for **three weeks**. It is not often that a record is about what is on the news that same **night**. The group had fallen out while they were making it.",
+      "wiki": "Ghost Town (The Specials song)",
+      "youtube": "The Specials Ghost Town video 1981",
+      "source": "https://en.wikipedia.org/wiki/Ghost_Town_(The_Specials_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 England riots",
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-07-16-warrington-by-election",
+      "date": "1981-07-16",
+      "topic": "politics",
+      "text": "16 July saw **Roy Jenkins** nearly win **Warrington** for the new party, and nobody thought that he would get anywhere near it. Labour has had it since **1945**. It is not his kind of place. He used to be the Chancellor, and he has just come back from a big job in **Brussels**, and he sounds like it. All the same, people **voted** for him. In the end Labour only just held on. So he had lost, and he looked like the man who had **won**. The Labour man had won, and he looked as though somebody had stolen his **bicycle**. If they can do that **there**, they can do it nearly anywhere.",
+      "wiki": "1981 Warrington by-election",
+      "youtube": "Roy Jenkins Warrington by-election 1981 SDP",
+      "source": "https://en.wikipedia.org/wiki/1981_Warrington_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Roy Jenkins",
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-07-17-humber-bridge",
+      "date": "1981-07-17",
+      "topic": "science",
+      "text": "17 July saw the **Queen** open the **Humber Bridge**. It has got the longest single stretch of any bridge in the **world**. The two towers stand up perfectly straight, but they are an inch and a half further apart at the top than they are at the bottom, because the world is **round**. If it is windy the middle can move sideways by more than ten feet, and it is supposed to. Before that you had to go on a **ferry**, or drive all the way round. They have been asking for it since the thirties. There is only one thing the matter with it, which is that there are not a great many people who want to go from **Hull** to Barton. It is there if they **do**.",
+      "wiki": "Humber Bridge",
+      "youtube": "Humber Bridge opening 1981 Queen",
+      "source": "https://en.wikipedia.org/wiki/Humber_Bridge",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-07-17-hotel-walkways-fall",
+      "date": "1981-07-17",
+      "topic": "science",
+      "text": "17 July saw something dreadful happen at a **tea dance** in a hotel in Kansas City. It was quite a new hotel. There were some long bridges hanging up across the hall, one above another, so that you could look **down** on it. People were standing on them to watch the dancing. Two of them fell. **A hundred and fourteen** people died, and more than two hundred were hurt. It turned out that somebody had changed the way that the steel **rods** were put together, because it was easier to do, and nobody had worked it out again. It was not strong enough to hold itself up properly, never mind a lot of people. Everybody thought that somebody else had **checked**.",
+      "wiki": "Hyatt Regency walkway collapse",
+      "youtube": "Hyatt Regency walkway collapse 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1981-07-20-andre-comes-back",
+      "date": "1981-07-20",
+      "topic": "wrestling",
+      "text": "20 July saw **André the Giant** get his hands on **Killer Khan**, in Madison Square Garden in New York. It was Khan who was supposed to have broken his **ankle**, back in May. So everybody had come to see him squashed. It did not work out like that. They made such a mess of each other, and took so little notice of the referee, that he threw **both** of them out. It is a clever way of doing it, if you think about it. Nobody won, and nobody lost, and nobody was satisfied, so they would all have to buy a ticket for the **next** one. They went on doing it up and down the coast until **November**.",
+      "wiki": "André the Giant",
+      "youtube": "Andre the Giant Killer Khan Madison Square Garden 1981",
+      "source": "https://en.wikipedia.org/wiki/André_the_Giant",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Killer Khan"
+      ]
+    },
+    {
+      "id": "1981-07-21-bothams-test-match",
+      "date": "1981-07-21",
+      "topic": "sport",
+      "text": "21 July saw England beat **Australia** at Headingley, when nobody on earth thought that they could. **Ian Botham** had just stopped being captain. He had not won once in twelve matches, and in the last one he got nought **twice**. England were so far behind that they had to bat again straight away, and they were still losing. Then Botham came in and started to **hit** it. He got **149**, and he was not out. Even so the Australians only needed 130, and they had got 56 of them for one man out. So **Mike Brearley** gave the ball to **Bob Willis**, at the other end. He took eight wickets, and never even smiled. England won by **eighteen** runs.",
+      "wiki": "1981 Ashes series",
+      "youtube": "Botham Headingley 1981 149 Willis 8 for 43",
+      "source": "https://en.wikipedia.org/wiki/1981_Ashes_series",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Botham's Ashes",
+        "Bob Willis",
+        "Ian Botham"
+      ]
+    },
+    {
+      "id": "1981-07-27-ken-and-deirdre",
+      "date": "1981-07-27",
+      "topic": "film",
+      "text": "27 July saw a very big wedding on television, two days before the other one. **Ken Barlow** married **Deirdre Langton**, in ***Coronation Street***. It was done on **purpose**, to get in first. He has been married twice before. She has got big **glasses**, and she has had plenty of trouble of her own. He does not look it, but he has had a great many **girlfriends**. She could do worse, and she has. There were some people who thought that this was the one that really **mattered**, because after all they have known these two for years, and they had only just met Lady **Diana**.",
+      "wiki": "Ken Barlow",
+      "youtube": "Ken and Deirdre wedding Coronation Street 1981",
+      "source": "https://en.wikipedia.org/wiki/Ken_Barlow",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Deirdre Barlow",
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-07-29-royal-wedding",
+      "date": "1981-07-29",
+      "topic": "politics",
+      "text": "29 July saw **Prince Charles** marry **Lady Diana Spencer** in St Paul's Cathedral. We all had the day off. About **750 million** people watched it, all over the world, which must be the most ever for somebody getting married. The dress was silk, and there was so much of it that she and her father could hardly get it into the **coach**. She was nervous, and got his names in the wrong order, so for a moment she was marrying **Philip**. He got something wrong as well. She did not promise to **obey** him, and that made a fuss. Then they came out on the balcony and he kissed her. There were **twenty-seven** cakes. There were tables down the middle of the street in most places, and paper hats.",
+      "wiki": "Wedding of Prince Charles and Lady Diana Spencer",
+      "youtube": "Charles and Diana wedding 1981 St Pauls",
+      "source": "https://en.wikipedia.org/wiki/Wedding_of_Prince_Charles_and_Lady_Diana_Spencer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Diana, Princess of Wales",
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-07-31-raiders-of-the-lost-ark",
+      "date": "1981-07-31",
+      "topic": "film",
+      "text": "31 July saw the first weekend of ***Raiders of the Lost Ark*** here. It is by the man who made ***Jaws*** and the man who made ***Star Wars***, and it is meant to be like the old serials on a Saturday **morning**. **Harrison Ford** is a professor with a hat and a whip. He wants to find the box with the Ten Commandments in it before the **Nazis** do. In the first ten minutes he is nearly squashed by an enormous round **rock**, and it goes on from there. There is a whole room full of **snakes**, and you know that he is going to have to go down there. A man comes at him with a great big sword, and he just gets out his gun and **shoots** him. It was made at **Elstree**, a lot of it.",
+      "wiki": "Raiders of the Lost Ark",
+      "youtube": "Raiders of the Lost Ark 1981 trailer",
+      "source": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19810719/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ghost Town",
+          "by": "The Specials"
+        },
+        {
+          "pos": 2,
+          "title": "Stars on 45 (Volume 2)",
+          "by": "Starsound"
+        },
+        {
+          "pos": 3,
+          "title": "Can Can",
+          "by": "Bad Manners"
+        },
+        {
+          "pos": 4,
+          "title": "Chant No. 1 (I Don't Need This Pressure On)",
+          "by": "Spandau Ballet"
+        },
+        {
+          "pos": 5,
+          "title": "Body Talk",
+          "by": "Imagination"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (17–19 July 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 July 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19810717&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "For Your Eyes Only",
+          "by": "£879,321, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Arthur",
+          "by": "£326,923, new"
+        },
+        {
+          "pos": 3,
+          "title": "Altered States",
+          "by": "£172,643, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Superman II",
+          "by": "£68,924, week 15"
+        },
+        {
+          "pos": 5,
+          "title": "Time Bandits",
+          "by": "£32,478, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Donkey Kong",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Platform",
+    "headline": "A gorilla, a girl and a little man",
+    "gameplay": "There is a big gorilla at the top of a building that is not finished, and he has got your girlfriend. You are the little man at the bottom. You go up the ladders and along the girders, and he throws barrels at you. They roll down, and you have to jump over them. If you can get hold of a hammer you can smash them for a bit. There are four different parts, one after another, with moving belts and lifts. In the last one you pull out the bolts, and the whole thing falls down, and he lands on his head.",
+    "reception": "It took more money than any other machine in **Japan** that year. ***Computer and Video Games*** said that it was a bit like *King Kong*, and that it would probably be a **success**.",
+    "impact": "It was made to use up two thousand old machines that nobody in America wanted. The little man was called after the **landlord** of the warehouse, who was Mr **Segale**. His first name was **Mario**.",
+    "wiki": "Donkey Kong (arcade game)",
+    "youtube": "Donkey Kong arcade 1981 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Donkey_Kong_(arcade_game)",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-08'] = {
+  "month": "1981-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-08-01-mtv-starts",
+      "date": "1981-08-01",
+      "topic": "music",
+      "text": "1 August saw a new television station start in **America**, at one minute past midnight, and it does not show anything except **pop records**. It is called **MTV**. Instead of a man playing them on the radio, you get a little film to go with each one. The first one that they put on was ***Video Killed the Radio Star***, by **The Buggles**, and they are British, and it is two years old. Hardly anybody could get it. You had to have the **cable**. They have got people to talk in between, and they are called **video jockeys**. Some people think that nobody is going to sit and look at pop records all day long. Those people have not got a **teenager**.",
+      "wiki": "MTV",
+      "youtube": "MTV first hour 1981 Buggles",
+      "source": "https://en.wikipedia.org/wiki/MTV",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Video Killed the Radio Star"
+      ]
+    },
+    {
+      "id": "1981-08-01-green-door",
+      "date": "1981-08-01",
+      "topic": "music",
+      "text": "1 August saw **Shakin' Stevens** at number one with ***Green Door***, and it was there for four weeks. He had another one in the spring, called ***This Ole House***. He is Welsh, and really he is called **Michael Barratt**. The song is from **1956**. There is a man who cannot sleep because of the noise at a club, and he goes and knocks, and they will not let him in. We never find out what is going on behind the **door**. Mothers like him because he reminds them of when they were young. Little girls like him because he is Shaky. It is only the ones in the **middle** who go and stand in the garden.",
+      "wiki": "Green Door",
+      "youtube": "Shakin Stevens Green Door 1981",
+      "source": "https://en.wikipedia.org/wiki/Green_Door",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-08-01-suzuki-cars",
+      "date": "1981-08-01",
+      "topic": "business",
+      "text": "1 August was about when **Suzuki** started to sell their cars here. Until now it has all been **motorcycles**. The first one is called the **Alto**, and it is tiny. You can have it with three doors or with five. It is meant to be for the sort of person who might have had a **Mini**, or one of those French ones that look like a tin shed. It is quite something to come in now, when half the car factories that we have got are being **shut**. A lot of people already trust them for a motorbike. You could find that you have bought one because your **son** has got the other.",
+      "wiki": "1981 in the United Kingdom",
+      "youtube": "Suzuki Alto 1981 car",
+      "source": "https://en.wikipedia.org/wiki/1981_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1,
+      "also": [
+        "Suzuki Alto"
+      ]
+    },
+    {
+      "id": "1981-08-01-hogan-joins-the-awa",
+      "date": "1981-08-01",
+      "topic": "wrestling",
+      "text": "1 August was about when **Hulk Hogan** turned up in **Minneapolis**, with a different lot of wrestlers. He had been working in **New York**. Then **Sylvester Stallone** wanted him for a film. It was ***Rocky III***. The man in charge did not want his wrestlers going off to be in **films**. Hogan went and did it anyway, so that was the end of that **job**. They meant him to be a villain in the new place too. He was not there long before he ran in to help somebody who was being beaten up, and the people went **mad**. After that there was no **stopping** it.",
+      "wiki": "Hulk Hogan",
+      "youtube": "Hulk Hogan AWA 1981",
+      "source": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "American Wrestling Association"
+      ]
+    },
+    {
+      "id": "1981-08-03-air-traffic-controllers-sacked",
+      "date": "1981-08-03",
+      "topic": "politics",
+      "text": "3 August saw nearly all the people who tell the aeroplanes where to go in **America** walk out. There were about **thirteen thousand** of them. They wanted more money and fewer hours, because it is a job that makes you ill. **President Reagan** said that it was against the law for them to strike. He gave them **forty-eight hours** to come back. Hardly any did, so he sacked the rest, more than **eleven thousand** of them. They got in some people from the air force, and the bosses had to do it themselves. The aeroplanes kept going, though not as many of them. A lot of other bosses were watching to see what happened, and so were a lot of **unions**. Over here so was **somebody else**.",
+      "wiki": "1981 Professional Air Traffic Controllers Organization strike",
+      "youtube": "Reagan air traffic controllers strike 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/1981_Professional_Air_Traffic_Controllers_Organization_strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1981-08-12-ibm-personal-computer",
+      "date": "1981-08-12",
+      "topic": "tech",
+      "text": "12 August saw **IBM** bring out a computer for people to have on a desk. They are the biggest there is, and until now they have made huge things, for banks. This one costs **$1,565**, and it does not come with anywhere to put a disk. It is a plain sort of box, the colour of **porridge**. They were in such a hurry that they bought most of the bits from other people, instead of making them. The program that tells it what to do came from a small firm called **Microsoft**. In the adverts there is a man dressed as **Charlie Chaplin**, so that you will not be frightened of it. It means that anybody else could copy it, if they felt like **trying**.",
+      "wiki": "IBM Personal Computer",
+      "youtube": "IBM PC 1981 Charlie Chaplin advert",
+      "source": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "MS-DOS"
+      ]
+    },
+    {
+      "id": "1981-08-19-jessie-matthews",
+      "date": "1981-08-19",
+      "topic": "deaths",
+      "text": "19 August saw the death of **Jessie Matthews**, at 74. In the thirties she was the biggest star that we had in British films. She could sing, and she could dance, and she could **act** as well. She was born over a butcher's shop in **Berwick Street**, in Soho, and there were sixteen of them. The best one is ***Evergreen***. The Americans called her the **Dancing Divinity**, and they kept asking her to go to Hollywood. The people that she worked for would not let her go. Then it was over quite quickly. Years later she came back, on the radio, as **Mrs Dale**, the doctor's wife. Your mother will remember one, and your grandmother will remember the **other**.",
+      "wiki": "Jessie Matthews",
+      "youtube": "Jessie Matthews Over My Shoulder Evergreen",
+      "source": "https://en.wikipedia.org/wiki/Jessie_Matthews",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1981-08-24-lennons-killer-sentenced",
+      "date": "1981-08-24",
+      "topic": "politics",
+      "text": "24 August saw the man who shot **John Lennon** sent to prison, for **twenty years** at the very least, and it may be for the rest of his life. He is called **Mark Chapman**. He said that he was guilty, and that God had told him to say so. After he had done it he did not run away. He sat down and read a book, ***The Catcher in the Rye***. In the afternoon he had asked Lennon to **sign** a record for him, and Lennon did. There does not seem to be any more to understand than that. Some people would rather that nobody used his **name**. He would have liked to be famous, and it is hard to know how to put it in the paper without **helping** him.",
+      "wiki": "Mark David Chapman",
+      "youtube": "John Lennon Mark Chapman sentence 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Mark_David_Chapman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-08-26-voyager-2-at-saturn",
+      "date": "1981-08-26",
+      "topic": "science",
+      "text": "26 August saw **Voyager 2** go past **Saturn**. It left here four years ago, and it has already been to Jupiter. It got to about a **hundred thousand** miles away, which is close if you are Saturn. It took pictures of the rings and of all the moons, and sent them back on the radio. It used Saturn to give it a pull, like swinging round a lamp-post, and it is on its way to **Uranus**. It will not be there until **1986**. Then there is Neptune, in 1989. If you know a child of six, it will be nearly **grown up**.",
+      "wiki": "Voyager 2",
+      "youtube": "Voyager 2 Saturn 1981 images",
+      "source": "https://en.wikipedia.org/wiki/Voyager_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1981-08-27-moira-stuart",
+      "date": "1981-08-27",
+      "topic": "film",
+      "text": "27 August saw the BBC say that **Moira Stuart** is going to read the news. She is **31**. She will be the first black lady that they have ever had doing it on the **television**. She has been reading it on the radio already. She will be on in the middle of the day, on a new programme called ***News After Noon***. She has a very calm sort of voice, and you feel that if there was going to be a **war** you would rather hear about it from her. After this summer it is not a small thing to see a black face on the news who is not being chased by a **policeman**. Some people will write in. She will still be **there**.",
+      "wiki": "Moira Stuart",
+      "youtube": "Moira Stuart BBC News 1980s",
+      "source": "https://en.wikipedia.org/wiki/Moira_Stuart",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in the United Kingdom",
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-08-28-coe-and-ovett",
+      "date": "1981-08-28",
+      "topic": "sport",
+      "text": "28 August saw **Sebastian Coe** run a mile in three minutes and **47.33** seconds, in Brussels, and nobody has ever done it faster. He had only just done it the week before. Then **Steve Ovett** beat that, and so he had to do it all over **again**. That was three records in nine days, and we had all of them. They are both English, and they do not see a lot of each other. They did not run in the same **race** once all year. You are supposed to pick **one**, and stick up for him. It would be nice to have them both on the same track one day, and then we should **know**.",
+      "wiki": "Sebastian Coe",
+      "youtube": "Coe Ovett mile world record 1981",
+      "source": "https://en.wikipedia.org/wiki/Sebastian_Coe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Steve Ovett"
+      ]
+    },
+    {
+      "id": "1981-08-29-japanese-boy",
+      "date": "1981-08-29",
+      "topic": "music",
+      "text": "29 August saw **Aneka** at number one with ***Japanese Boy***. She gets herself up to look like a lady from **Japan**. She is really **Mary Sandeman**, and she is from Scotland. The rest of the time she sings old Scottish songs, and some of them are in **Gaelic**, and she has won a gold medal for it. She thought that she had better have a different name for this one, so she found it in the **telephone book**. It was only there for a week. People in Japan did not care for it much. They thought that it sounded **Chinese**. All the same it is not everybody who can have a number one and still go home and be somebody **else**.",
+      "wiki": "Aneka",
+      "youtube": "Aneka Japanese Boy Top of the Pops 1981",
+      "source": "https://en.wikipedia.org/wiki/Aneka",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Japanese Boy",
+        "1981 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19810816/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Green Door",
+          "by": "Shakin' Stevens"
+        },
+        {
+          "pos": 2,
+          "title": "Hooked on Classics",
+          "by": "Royal Philharmonic Orchestra"
+        },
+        {
+          "pos": 3,
+          "title": "Love Action (I Believe in Love)",
+          "by": "The Human League"
+        },
+        {
+          "pos": 4,
+          "title": "Japanese Boy",
+          "by": "Aneka"
+        },
+        {
+          "pos": 5,
+          "title": "Girls on Film",
+          "by": "Duran Duran"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (14–16 August 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 August 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19810814&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Raiders of the Lost Ark",
+          "by": "£212,782, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Arthur",
+          "by": "£114,904, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "For Your Eyes Only",
+          "by": "£83,764, week 8"
+        },
+        {
+          "pos": 4,
+          "title": "Herbie Goes Bananas",
+          "by": "£35,586, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Superman II",
+          "by": "£5,500, week 19"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Frogger",
+    "developer": "Konami",
+    "publisher": "Sega",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Action",
+    "headline": "Why did the frog cross the road?",
+    "gameplay": "You are a frog, and you want to go home. First there is a road, with cars and lorries going both ways, and you have to hop across it without being squashed. Then there is a river. You would think that a frog would like a river, but if you fall in you are dead. You have to jump on to logs, and on the backs of turtles, and some of them go under. There are crocodiles as well. At the top there are five holes, and you must get a frog into every one. Then it starts again and it is quicker.",
+    "reception": "It was one of the machines that took the most money in **America** that year. The people who ran the arcades said that **women** liked it, because you do not have to shoot anybody.",
+    "impact": "***Computer and Video Games*** gave it a good write-up in one of its first numbers. By 2005 they had sold **twenty million** copies for playing at home.",
+    "wiki": "Frogger",
+    "youtube": "Frogger arcade 1981 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Frogger",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-09'] = {
+  "month": "1981-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-09-05-greenham-common",
+      "date": "1981-09-05",
+      "topic": "politics",
+      "text": "5 September saw some women get to **Greenham Common**, in Berkshire. They had walked there all the way from **Cardiff**. The Americans have an air base there, and the government is going to let them keep some new **nuclear missiles** in it. The women do not want them. Walking there did not get them much **notice**. Thirty-six of them **chained** themselves to the fence. Then it dawned on them that everybody would forget about it as soon as they went home, so they did not **go** home. They put up some tents by the gate. It is a wet place to spend the autumn. The soldiers inside thought that they would give it a **week**.",
+      "wiki": "Greenham Common Women's Peace Camp",
+      "youtube": "Greenham Common 1981 womens peace camp news report",
+      "source": "https://en.wikipedia.org/wiki/Greenham_Common_Women's_Peace_Camp",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-09-05-tainted-love",
+      "date": "1981-09-05",
+      "topic": "music",
+      "text": "5 September saw **Soft Cell** at number one with ***Tainted Love***. There are only two of them. **Marc Almond** does the singing, and looks as if he had not been out in the **daylight** for a while. The other one, **Dave Ball**, stands at the back behind some machines and does not move at all. It is an old song, from **1964**, by **Gloria Jones**. Nobody bought it then, except people who go dancing all night in the north of **England**. Now it goes **bink bink**, and you cannot get rid of it. Their first record did not get anywhere, and the company had told them that this was probably going to be their last **chance**.",
+      "wiki": "Tainted Love",
+      "youtube": "Soft Cell Tainted Love 1981 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Tainted_Love",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Soft Cell",
+        "1981 in British music"
+      ]
+    },
+    {
+      "id": "1981-09-08-only-fools-and-horses",
+      "date": "1981-09-08",
+      "topic": "film",
+      "text": "8 September saw a new comedy on BBC1, called ***Only Fools and Horses***. It is about two brothers in **Peckham** who are trying to get rich. **Del Boy** is the big one, and he will sell you anything, and you had better look at it when you get it home. That is **David Jason**. His little brother **Rodney** has got two exams and a long face. That is **Nicholas Lyndhurst**. They live in a flat with their **grandad**. **John Sullivan** wrote it. He was going to call it ***Readies***, and nobody at the BBC could see what the new name meant. It comes from an old saying about who **works** for a living. Not a lot of people watched it, so it may not be on for very **long**.",
+      "wiki": "Only Fools and Horses",
+      "youtube": "Only Fools and Horses Big Brother 1981",
+      "source": "https://en.wikipedia.org/wiki/Only_Fools_and_Horses",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom",
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-09-15-gold-from-the-edinburgh",
+      "date": "1981-09-15",
+      "topic": "science",
+      "text": "15 September saw some divers find a bar of **gold** from the bottom of the sea, north of Norway. It was in **HMS Edinburgh**, which went down in 1942. The **Russians** were sending it to us, to pay for guns and tanks. There were **465** bars of it, in wooden boxes, in the bomb room. It is **eight hundred feet** down. A lot of sailors died in her, so they did not want to use explosives. They cut a hole in the side. When the weather got too bad to go on, in October, they had got **431** of them, and it came to about **forty million pounds**. It was **thirty-nine** years late, and nobody asked for the guns and tanks back.",
+      "wiki": "HMS Edinburgh (16)",
+      "youtube": "HMS Edinburgh gold salvage 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/HMS_Edinburgh_(16)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-09-16-postman-pat",
+      "date": "1981-09-16",
+      "topic": "film",
+      "text": "16 September saw ***Postman Pat*** start on the BBC. He has a red van and a big nose, and a black and white cat called **Jess**. He lives in **Greendale**, which is not a real place, but it is very like one near **Kendal**. The man who wrote it, **John Cunliffe**, used to live there. Pat has some letters to deliver. Then he meets somebody who has lost something, or is stuck, and he stops to help, so he is always **late**. Nobody ever writes in to complain. They are all puppets, and somebody has to move them a tiny bit at a **time**. There is a song, and once you have heard it you have got it for the **day**.",
+      "wiki": "Postman Pat",
+      "youtube": "Postman Pat 1981 opening",
+      "source": "https://en.wikipedia.org/wiki/Postman_Pat",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-09-16-leonard-beats-hearns",
+      "date": "1981-09-16",
+      "topic": "sport",
+      "text": "16 September saw **Sugar Ray Leonard** beat **Tommy Hearns** in Las Vegas, and people are saying that it was one of the best fights there has ever been. They were both champions already, and now there is only one. Hearns is long and thin, and hard to get near. After twelve rounds Leonard was losing, and one of his eyes was nearly **shut**. His trainer, **Angelo Dundee**, who used to do it for Ali, told him, **You're blowing it now, son!** So he went out and started to hit him with everything. In the **fourteenth** the referee stopped it. The judges had Hearns in front at the time. It shows that it is always worth having somebody in the corner who will be **rude** to you.",
+      "wiki": "Sugar Ray Leonard vs. Thomas Hearns",
+      "youtube": "Leonard Hearns 1981 fight highlights",
+      "source": "https://en.wikipedia.org/wiki/Sugar_Ray_Leonard_vs._Thomas_Hearns",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Thomas Hearns"
+      ]
+    },
+    {
+      "id": "1981-09-17-flair-champion-of-the-world",
+      "date": "1981-09-17",
+      "topic": "wrestling",
+      "text": "17 September saw **Ric Flair** become the wrestling champion of the world for the first time, in **Kansas City**. The one he beat was **Dusty Rhodes**, who is the son of a **plumber**, and looks it, and people love him. Flair has got a robe with sparkles all over it, and he will tell you what it **cost**. The referee was **Lou Thesz**, who used to be the champion himself, so there was not going to be any nonsense. In January somebody had taken away the belt that he had before. He said that he was going to get a better one, and it is very annoying when people like that turn out to be **right**. He would have it, on and off, for a very long **time**.",
+      "wiki": "Ric Flair",
+      "youtube": "Ric Flair Dusty Rhodes 1981 Kansas City world title",
+      "source": "https://en.wikipedia.org/wiki/Ric_Flair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dusty Rhodes"
+      ]
+    },
+    {
+      "id": "1981-09-19-simon-and-garfunkel-in-the-park",
+      "date": "1981-09-19",
+      "topic": "music",
+      "text": "19 September saw **Simon and Garfunkel** sing together again, in **Central Park** in New York. They have not been friends for years. It was free, and about **five hundred thousand** people came. They were there from first thing in the morning, with blankets. The grass has got into a terrible state, and the city has not got any **money**, so the idea was to raise some to mend it. They did ***The Sound of Silence*** and ***Mrs. Robinson*** and ***The Boxer***, and all the rest. They only said that they were going to do it about a **week** before. If you had not known, you would have thought that they had never been apart. Really they had **fought** all the way through the practising.",
+      "wiki": "The Concert in Central Park",
+      "youtube": "Simon and Garfunkel Concert in Central Park 1981",
+      "source": "https://en.wikipedia.org/wiki/The_Concert_in_Central_Park",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1981-09-21-sandra-day-oconnor",
+      "date": "1981-09-21",
+      "topic": "politics",
+      "text": "21 September saw the Senate say yes to **Sandra Day O'Connor** as a judge on the **Supreme Court** in America. There are nine of them, and there has never been a **woman** before. It has only taken a hundred and ninety-one years. She grew up on a **ranch** in Arizona, nine miles from the nearest proper road. When she had got her law degree she could not get a job, because she was a woman, so she worked for **nothing** to start with. In the Senate it was 99 for her and **nobody** against. She has been a judge at home for some time. When she got there they had to find her a **lavatory**.",
+      "wiki": "Sandra Day O'Connor",
+      "youtube": "Sandra Day O Connor sworn in 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Sandra_Day_O'Connor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1981-09-27-the-tgv",
+      "date": "1981-09-27",
+      "topic": "science",
+      "text": "27 September saw the French start running a very fast train from **Paris** to **Lyon**. It is called the **TGV**, which only means very fast train. They have built a whole new line for it, with nothing else on it, so that it does not have to stop behind a load of **coal**. It costs the same as the ordinary one. In this country we have got one that **tilts**. It goes round the corners leaning over, so that they do not need to build a new line. It has not started yet. When it does there are going to be some people who wish that they had not had the **breakfast**.",
+      "wiki": "TGV",
+      "youtube": "TGV 1981 Paris Lyon first train",
+      "source": "https://en.wikipedia.org/wiki/TGV",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1981-09-28-danger-mouse-and-bullseye",
+      "date": "1981-09-28",
+      "topic": "film",
+      "text": "28 September saw two good things start on ITV on the same day. ***Danger Mouse*** is a cartoon. He is a secret agent, with an eye-patch, and he lives in a **pillar box** in Baker Street. He has got a friend called **Penfold**, who is a coward. The man who does his voice is **David Jason**, and he is on the other side as well, being Del Boy. The second one is ***Bullseye***. It is a quiz, with **darts**. One of you knows things, and the other one can throw. **Jim Bowen** is in charge of it, and he used to be a teacher. There is a cartoon bull in a stripy shirt. If you lose they show you the **speedboat** that you would have had.",
+      "wiki": "Danger Mouse (1981 TV series)",
+      "youtube": "Danger Mouse 1981 opening titles",
+      "source": "https://en.wikipedia.org/wiki/Danger_Mouse_(1981_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bullseye (British game show)",
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-09-29-bill-shankly",
+      "date": "1981-09-29",
+      "topic": "deaths",
+      "text": "29 September saw the death of **Bill Shankly**, at 68, from a heart attack. When he went to **Liverpool** they were in the Second Division. By the time that he had finished they were the best in the country, and had won the League **three** times. He came from a mining village in **Scotland**. He said that somebody told him that football was a matter of life and death to him. He said, **Listen, it's more important than that**. He was mostly joking. In 1974 he went and **retired**, and nobody could believe it, and he was sorry almost at once. There are grown men in Liverpool who could not go to work **today**.",
+      "wiki": "Bill Shankly",
+      "youtube": "Bill Shankly interview Liverpool",
+      "source": "https://en.wikipedia.org/wiki/Bill_Shankly",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19810920/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Prince Charming",
+          "by": "Adam & The Ants"
+        },
+        {
+          "pos": 2,
+          "title": "Tainted Love",
+          "by": "Soft Cell"
+        },
+        {
+          "pos": 3,
+          "title": "Hands Up (Give Me Your Heart)",
+          "by": "Ottawan"
+        },
+        {
+          "pos": 4,
+          "title": "Souvenir",
+          "by": "Orchestral Manoeuvres in the Dark"
+        },
+        {
+          "pos": 5,
+          "title": "Pretend",
+          "by": "Alvin Stardust"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (18–20 September 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 September 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19810918&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Omen III: The Final Conflict",
+          "by": "£614,141, new"
+        },
+        {
+          "pos": 2,
+          "title": "Stripes",
+          "by": "£153,535, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Arthur",
+          "by": "£46,307, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "Raiders of the Lost Ark",
+          "by": "£35,500, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "The Watcher in the Woods",
+          "by": "£10,417, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Galaga",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Get your own ship back",
+    "gameplay": "It is like *Space Invaders*, only they have got insects. They come swooping in from the sides in long curly lines, and settle down in rows at the top. Then they start diving at you. You slide along the bottom and shoot. Four of them are bigger, and one of those can come down and switch on a sort of beam. If it catches you, it takes your ship up to the top and keeps it. When you have got another one you can go and shoot it down, and then you have two ships side by side, and twice as many bullets.",
+    "reception": "It was **sixth** in the list of what took the most money in Japan that year, and **third** the year after that.",
+    "impact": "It is the next one after ***Galaxian***, and more people liked it. Good players let themselves be caught on **purpose**. It was still in the American lists in **1987**.",
+    "wiki": "Galaga",
+    "youtube": "Galaga arcade 1981 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Galaga",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-10'] = {
+  "month": "1981-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-10-01-bryan-robson-record",
+      "date": "1981-10-01",
+      "topic": "sport",
+      "text": "1 October saw **Bryan Robson** go from West Bromwich Albion to **Manchester United** for **£1.5 million**. Nobody in Britain has ever cost so much. He is twenty-four, and he plays in midfield. Two days later he signed his contract out on the pitch at **Old Trafford**, before the game with Wolves, so there was no getting out of it. **Ron Atkinson** was his manager at West Bromwich, and went to Manchester in the summer, and must have decided that he could not do without him. It is a great deal of **money** for one man.",
+      "wiki": "Bryan Robson",
+      "youtube": "Bryan Robson signs for Manchester United Old Trafford pitch 1981",
+      "source": "https://en.wikipedia.org/wiki/Bryan_Robson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom",
+        "Ron Atkinson"
+      ]
+    },
+    {
+      "id": "1981-10-03-hunger-strike-ends",
+      "date": "1981-10-03",
+      "topic": "politics",
+      "text": "3 October saw the end of the hunger strike at the **Maze Prison** in Northern Ireland. It had gone on for seven months. **Ten** men had starved themselves to death. The last six to stop had been without food for between 13 and 55 days. What finished it was the **families**, who had begun to say that they would let the doctors step in once their sons could not speak for themselves. The prisoners had wanted to be treated as political prisoners, and wear their own **clothes**. Mrs Thatcher had said no all the way through. While it was going on **sixty-one** people were killed outside the prison, and more than half of them were ordinary civilians.",
+      "wiki": "1981 Irish hunger strike",
+      "youtube": "1981 hunger strike ends Maze Prison news report",
+      "source": "https://en.wikipedia.org/wiki/1981_Irish_hunger_strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-10-04-big-daddy-giant-haystacks",
+      "date": "1981-10-04",
+      "topic": "wrestling",
+      "text": "4 October saw **Big Daddy** and **Giant Haystacks** at **Wembley Arena**. They used to be partners, and then they fell out, and they have been cross about it ever since. There were to be no rounds and it had to be a **knockout**. Big Daddy won. He is fifty, and his real name is **Shirley**, after his father, who was also called Shirley. It used to be a man's name, and then Charlotte Brontë wrote a book. He comes out in a top hat and a **Union Jack** jacket, and the children all shout for him. They shout at Haystacks as well, but not the same **words**.",
+      "wiki": "Shirley Crabtree",
+      "youtube": "Big Daddy v Giant Haystacks Wembley 1981 wrestling",
+      "source": "https://en.wikipedia.org/wiki/Shirley_Crabtree",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Giant Haystacks",
+        "1981 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1981-10-06-anwar-sadat-killed",
+      "date": "1981-10-06",
+      "topic": "politics",
+      "text": "6 October saw President **Sadat** of Egypt shot dead at a parade in **Cairo**. Some jets went over, and everybody looked up. One of the army lorries stopped, and a lieutenant got down and came towards him, and he stood up to be **saluted**. He thought that it was part of the show. It took about two minutes, and ten other people died. He was the one who made **peace** with Israel, and he got half of a Nobel Prize for it, and there were a lot of people in his own part of the world who never forgave him. **Hosni Mubarak** is to take over.",
+      "wiki": "Assassination of Anwar Sadat",
+      "youtube": "Anwar Sadat assassination 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Assassination_of_Anwar_Sadat",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Anwar Sadat",
+        "Hosni Mubarak"
+      ]
+    },
+    {
+      "id": "1981-10-07-triumph-acclaim",
+      "date": "1981-10-07",
+      "topic": "business",
+      "text": "7 October saw British Leyland bring out the **Triumph Acclaim**. It is a small, neat saloon with four doors, and it is really a **Honda**. The Japanese call it the Ballade, and you cannot buy that one here. The two firms have got together, and it is put together at **Cowley**, in Oxford, by the people who used to put together the other sort. The odd thing about it is that it works. It is well put **together**, and people have been quite taken aback. There will not be another Triumph car after this one. It is a bit sad for a name like that to finish up on somebody else's **car**. All the same, it is a good one to go out on.",
+      "wiki": "Triumph Acclaim",
+      "youtube": "Triumph Acclaim 1981 advert British Leyland Honda",
+      "source": "https://en.wikipedia.org/wiki/Triumph_Acclaim",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-10-08-jaws-on-itv",
+      "date": "1981-10-08",
+      "topic": "film",
+      "text": "8 October saw ***Jaws*** on the television for the first time, on **ITV**. About **twenty-three million** people watched it. That is getting on for half of the country sitting there with its feet tucked up on the settee. **Roy Scheider** is the policeman who does not like the water, and **Robert Shaw** is the fisherman, and **Richard Dreyfuss** is the one who knows about sharks. You do not see much of the shark for a long time. That is because the mechanical one kept **breaking down**, so Steven Spielberg had to manage without it, and it was a lot more frightening. It came out six years ago. Nobody should have been in much danger of going in the **sea** in October, but still.",
+      "wiki": "Jaws (film)",
+      "youtube": "Jaws 1975 trailer ITV 1981",
+      "source": "https://en.wikipedia.org/wiki/Jaws_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-10-10-chelsea-barracks-bomb",
+      "date": "1981-10-10",
+      "topic": "politics",
+      "text": "10 October saw the **IRA** let off a bomb outside **Chelsea Barracks** in London. It was hidden in a **laundry van** by the side of the road. They were waiting for some buses with the **Irish Guards** in them, and it went off beside the first one. Forty people were hurt, and twenty-three of them were soldiers. The two who were **killed** were not soldiers at all. One was a lady of fifty-nine called **Nora Field**, and the other was **John Breslin**, who was eighteen. It is the worst thing that the IRA has done in England since the bomb at the London **Hilton**. The hunger strike had been over for a **week**.",
+      "wiki": "Chelsea Barracks bombing",
+      "youtube": "Chelsea Barracks bomb 1981 news report",
+      "source": "https://en.wikipedia.org/wiki/Chelsea_Barracks_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-10-12-brideshead-revisited",
+      "date": "1981-10-12",
+      "topic": "film",
+      "text": "12 October saw the start of ***Brideshead Revisited*** on ITV. It is out of the book by **Evelyn Waugh**, and it will go on until nearly Christmas. **Jeremy Irons** is Charles, who goes to Oxford and meets **Anthony Andrews**, who is Lord Sebastian, and is taken home to see the house. The house is **Castle Howard**, in Yorkshire, and you would want to go back as well. Nothing much happens, very slowly and very beautifully. They had to stop in the middle of making it because the **technicians** went on strike, and when they came back they needed a new director. He was called **Charles Sturridge**. He had hardly done anything before, and the actors thought that it was some sort of **insurance** trick.",
+      "wiki": "Brideshead Revisited (TV serial)",
+      "youtube": "Brideshead Revisited 1981 ITV Jeremy Irons Anthony Andrews opening",
+      "source": "https://en.wikipedia.org/wiki/Brideshead_Revisited_(TV_serial)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-10-15-on-his-bike",
+      "date": "1981-10-15",
+      "topic": "politics",
+      "text": "15 October saw **Norman Tebbit** tell the Conservatives about his **father**. Somebody had said that if people have not got jobs it is only natural that they will riot. Mr Tebbit said that his father was out of work in the thirties, and he did not riot. He got on his **bike** and looked for work, and he kept looking till he found it. He is the one in charge of **employment**, and there is not a great deal of it. He did not actually tell anybody else to get on a bike, but that is what everybody heard. There are not nearly enough **bicycles**.",
+      "wiki": "Norman Tebbit",
+      "youtube": "Norman Tebbit got on his bike speech 1981 Conservative conference",
+      "source": "https://en.wikipedia.org/wiki/Norman_Tebbit",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-10-17-piquet-in-the-car-park",
+      "date": "1981-10-17",
+      "topic": "sport",
+      "text": "17 October saw the last **Grand Prix** of the year, in the **car park** of a hotel in Las Vegas. It is not the usual thing. It went round the wrong way too, against the clock, and that is very bad for your **neck**, because drivers' necks have got used to the other. **Carlos Reutemann** was a point in front for the championship, and he started first. He finished eighth. **Nelson Piquet**, who is Brazilian, came in fifth, and he had been ill with the heat all weekend, and it was just enough. He won the championship by one **point**. **Alan Jones** won the race itself, and nobody took a lot of notice, which is a **shame**.",
+      "wiki": "1981 Caesars Palace Grand Prix",
+      "youtube": "1981 Caesars Palace Grand Prix Las Vegas Piquet Reutemann",
+      "source": "https://en.wikipedia.org/wiki/1981_Caesars_Palace_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "id": "1981-10-17-its-my-party",
+      "date": "1981-10-17",
+      "topic": "music",
+      "text": "17 October saw ***It's My Party*** at number one. **Lesley Gore** had it out in 1963, when she was upset about a boy called Johnny. This one is by **Dave Stewart and Barbara Gaskin**, and it is done on a lot of electronic machines, so it sounds as though the party was on a **spaceship**. He used to be in a group called **Hatfield and the North**, who called themselves after a road sign. It will be there for four weeks. He is not the Dave Stewart with the beard, who is in another group, and he has probably had to say so quite often. Really it is a very sad song. She is the one having the **birthday**, and somebody else has gone off with her boyfriend.",
+      "wiki": "It's My Party (Lesley Gore song)",
+      "youtube": "Dave Stewart Barbara Gaskin It's My Party 1981",
+      "source": "https://en.wikipedia.org/wiki/It's_My_Party_(Lesley_Gore_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Dave Stewart (musician, born 1950)",
+        "Barbara Gaskin"
+      ]
+    },
+    {
+      "id": "1981-10-18-o-superman",
+      "date": "1981-10-18",
+      "topic": "music",
+      "text": "18 October saw ***O Superman*** at number two, and it is the oddest thing that has ever been there. It is by **Laurie Anderson**, who is an artist from New York. All the way through there is somebody saying **ha**. That is the tune. There is a mother leaving a message on an **answering machine**, and there is an American plane, and she sings it through a machine that makes her sound like a choir of robots. **John Peel** started playing it. She had been posting the copies out herself, and then somebody rang up from England and asked her for another **eighty thousand**. It is rather beautiful, but you would not want to **dance** to it.",
+      "wiki": "O Superman",
+      "youtube": "Laurie Anderson O Superman 1981 video",
+      "source": "https://en.wikipedia.org/wiki/O_Superman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1981-10-18-bergerac",
+      "date": "1981-10-18",
+      "topic": "film",
+      "text": "18 October saw the start of ***Bergerac*** on BBC1. **John Nettles** is a detective in **Jersey**. He has been away, because he drank too much and he broke his leg very badly, and now he is back at work, and he has got to be sensible. He is in a special office for **foreigners**, who are the people on the island who are not from there. He drives about in an old dark red **Triumph** from 1947. It is a small island, and you would think that he would have run out of roads. **Terence Alexander** is Charlie Hungerford, who has got a good deal of **money**. It ought to do the hotels no harm at all.",
+      "wiki": "Bergerac (TV series)",
+      "youtube": "Bergerac 1981 BBC opening titles John Nettles",
+      "source": "https://en.wikipedia.org/wiki/Bergerac_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-10-24-cnd-march",
+      "date": "1981-10-24",
+      "topic": "politics",
+      "text": "24 October saw **250,000** people come to London to say that they did not want any nuclear bombs. It is a very big crowd. It was **CND**, which had gone rather quiet for a long time, and now it has got busy again. The Americans are going to put new **cruise missiles** here, and at Greenham Common there are women who have been camping outside the gate since **September**. Nobody in the government said that they had changed their mind. Still, a quarter of a million people is a great many to have in the street, and somebody must have had to look out of a **window**.",
+      "wiki": "Campaign for Nuclear Disarmament",
+      "youtube": "CND march London October 1981 Hyde Park",
+      "source": "https://en.wikipedia.org/wiki/Campaign_for_Nuclear_Disarmament",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in the United Kingdom",
+        "Greenham Common Women's Peace Camp"
+      ]
+    },
+    {
+      "id": "1981-10-26-queen-greatest-hits",
+      "date": "1981-10-26",
+      "topic": "music",
+      "text": "26 October saw **Queen** bring out their ***Greatest Hits***. There are seventeen of them, and it starts with ***Bohemian Rhapsody*** and ends with ***We Are the Champions***. In between there are ***Killer Queen*** and ***Fat Bottomed Girls*** and ***Don't Stop Me Now***. It is a good idea for somebody who likes a bit of Queen but has not got room for all the LPs. **Lord Snowdon** took the picture on the front, at his house, with no lights on, only the **daylight**. It will go to number one, and then it will just not stop. There is going to be a copy of it in nearly every house in the country, and nobody will be able to remember **buying** it.",
+      "wiki": "Greatest Hits (Queen album)",
+      "youtube": "Queen Greatest Hits 1981 advert",
+      "source": "https://en.wikipedia.org/wiki/Greatest_Hits_(Queen_album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19811018/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "It's My Party",
+          "by": "Dave Stewart with Barbara Gaskin"
+        },
+        {
+          "pos": 2,
+          "title": "O Superman",
+          "by": "Laurie Anderson"
+        },
+        {
+          "pos": 3,
+          "title": "The Birdie Song (Birdie Dance)",
+          "by": "Tweets"
+        },
+        {
+          "pos": 4,
+          "title": "Thunder in the Mountains",
+          "by": "Toyah"
+        },
+        {
+          "pos": 5,
+          "title": "Happy Birthday",
+          "by": "Altered Images"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 October 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 October 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19811016&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Endless Love",
+          "by": "£626,815, new"
+        },
+        {
+          "pos": 2,
+          "title": "Heaven's Gate",
+          "by": "£63,351, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Omen III: The Final Conflict",
+          "by": "£34,815, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "The French Lieutenant's Woman",
+          "by": "£22,120, new"
+        },
+        {
+          "pos": 5,
+          "title": "Stripes",
+          "by": "£19,684, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Tempest",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Things coming up out of a hole",
+    "gameplay": "You are looking down into a sort of tunnel, drawn in thin bright lines, and things are coming up it to get you. You are a sort of claw, and you go round the edge at the top. There is no joystick. There is a **knob**, and you spin it. You have to shoot them before they get out. Once in every round you can press the **Superzapper**, and it gets rid of everything on the screen. If you press it a second time it only gets one. There are sixteen different shapes, and some go round in a circle and some do not.",
+    "reception": "One writer said that it frightens off a lot of **beginners**, because it looks as if you cannot possibly win. But it gets harder so smoothly that you keep putting in another **coin**.",
+    "impact": "The man who made it is called **Dave Theurer**. He had a **nightmare** once about monsters crawling out of a hole in the ground, and he made that into a game. Later on *Next Generation* put it at number 74 in its hundred best games of all time.",
+    "wiki": "Tempest (video game)",
+    "youtube": "Tempest arcade 1981 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Tempest_(video_game)",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-11'] = {
+  "month": "1981-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-11-02-tv-licence-goes-up",
+      "date": "1981-11-02",
+      "topic": "business",
+      "text": "2 November saw the **television licence** go up from £34 to **£46**. That is if yours is in colour. If it is black and white it is going up from £12 to **£15**, and it is very good for looking at snooker, as long as you do not mind not knowing which one is **pink**. It is a lot to have to find all at once. The BBC does not have any adverts, so somebody has got to pay for it, and it is you. You have to have one even if you only watch the other side. If you add it up it is about twelve and a half pence a **day**, and there are nights when it is worth that and there are nights when you would like some of it **back**.",
+      "wiki": "Television licensing in the United Kingdom",
+      "youtube": "BBC television licence 1981 detector van",
+      "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-11-12-columbia-goes-again",
+      "date": "1981-11-12",
+      "topic": "science",
+      "text": "12 November saw **Columbia** go up again. Nobody had ever had a spaceship come home, with people in it, and then gone up in the same one **again**. **Joe Engle** and **Richard Truly** were driving it. They had a long mechanical arm to try out. They were supposed to be up there for five days, but one of the things that make the **electricity** and the drinking water broke, so they were told to come home after two, and not to bother about the arm. They were also told to get some sleep. They stayed up instead, and played with the **arm** whenever they were round the side where nobody at home could hear them. It was Richard Truly's **birthday**. You would have done the same.",
+      "wiki": "STS-2",
+      "youtube": "Space Shuttle Columbia STS-2 launch November 1981",
+      "source": "https://en.wikipedia.org/wiki/STS-2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1981-11-12-meg-leaves-crossroads",
+      "date": "1981-11-12",
+      "topic": "film",
+      "text": "12 November saw the last of Meg Richardson in ***Crossroads***. **Noele Gordon** has been running that motel since 1964, and she has won the TV Times award **eight** times. And they **sacked** her. The motel burned down, and for a while everybody thought that she had been inside it. Then it turned out that she was on the **QE2**, going off to start again somewhere else, and you could breathe out. She was the only one of them who had a proper contract. People do go on about the walls wobbling. But there are millions who had their tea with her for **seventeen years**, and you do not get rid of somebody like that because you have moved the **furniture**.",
+      "wiki": "Noele Gordon",
+      "youtube": "Noele Gordon Meg Richardson leaves Crossroads 1981 QE2",
+      "source": "https://en.wikipedia.org/wiki/Noele_Gordon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Crossroads (UK TV series)",
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-11-12-william-holden",
+      "date": "1981-11-12",
+      "topic": "deaths",
+      "text": "12 November saw the last of **William Holden**. He was sixty-three. He had been drinking on his own at home in California, and he slipped on a **rug** and hit his head on a table, and he did not ring for anybody. It was four days before they found him. He was in ***Sunset Boulevard***, where he is dead in the swimming pool when it starts and tells you the rest. He won the Oscar for ***Stalag 17***, and all that he said was thank you, **twice**. He was in ***The Bridge on the River Kwai*** and ***The Wild Bunch*** and ***Network***. He made a film in **Africa** once, and it got hold of him, and he was never really over it.",
+      "wiki": "William Holden",
+      "youtube": "William Holden Sunset Boulevard Stalag 17 tribute",
+      "source": "https://en.wikipedia.org/wiki/William_Holden",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1981-11-13-american-werewolf",
+      "date": "1981-11-13",
+      "topic": "film",
+      "text": "13 November saw ***An American Werewolf in London*** get here. Two American students go into a pub on the moors, and it goes quiet, and they are told to keep to the **road**. They do not keep to the road. One of them is killed, though he keeps turning up afterwards for a chat, looking a bit worse each time. The other one goes to stay with a nurse called **Jenny Agutter**, and then there is a full moon. You see him **change**, all of it, and nobody looks **away**. It was done by **Rick Baker**. They were allowed to smash up cars in **Piccadilly Circus** in the middle of the night, because the director had shown three hundred policemen *The Blues Brothers*. It is very funny, and it is horrible, both at the same **time**.",
+      "wiki": "An American Werewolf in London",
+      "youtube": "An American Werewolf in London 1981 trailer",
+      "source": "https://en.wikipedia.org/wiki/An_American_Werewolf_in_London",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1981-11-14-andre-and-killer-khan",
+      "date": "1981-11-14",
+      "topic": "wrestling",
+      "text": "14 November saw **André the Giant** settle up with **Killer Khan** in **Philadelphia**. It was a **stretcher match**, and you win one of those by leaving the other man so that he has to be carried out. Earlier in the year André's **ankle** was broken, and Khan went about telling everybody that he had done it, by jumping on it off the top rope. Really André had got out of **bed** the wrong way. But you cannot sell many tickets for that. He is **enormous**, and they must have had to think about the size of the stretcher. It was not needed for him. It was Khan who went out on **it**.",
+      "wiki": "Killer Khan",
+      "youtube": "Andre the Giant vs Killer Khan 1981 stretcher match",
+      "source": "https://en.wikipedia.org/wiki/Killer_Khan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "André the Giant"
+      ]
+    },
+    {
+      "id": "1981-11-18-england-beat-hungary",
+      "date": "1981-11-18",
+      "topic": "sport",
+      "text": "18 November saw England beat **Hungary** 1–0 at Wembley, and that means that they are going to the **World Cup** in Spain. They have not been to one since **1970**. It has been a funny sort of a year. They went to Switzerland and lost, and then they went to Hungary and **won**, and then they went to Norway and lost, and that one was a shock. It looked as though they had thrown it away. But the other people in the group had been doing some odd things to one another as well. The goal was by **Paul Mariner**, who plays for **Ipswich**. **Ron Greenwood** is the manager. He used to be at West Ham, and he has got a face like somebody's nice **uncle**. He can stop looking worried until the **summer**.",
+      "wiki": "Paul Mariner",
+      "youtube": "England v Hungary 1981 Wembley Paul Mariner goal World Cup qualifier",
+      "source": "https://en.wikipedia.org/wiki/Paul_Mariner",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Ron Greenwood",
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-11-21-under-pressure",
+      "date": "1981-11-21",
+      "topic": "music",
+      "text": "21 November saw ***Under Pressure*** at number one. It is **Queen** and **David Bowie**, both together. They were all in **Montreux**, in Switzerland, where Queen have a studio, and he dropped in to sing on something else, and they ended up making up this one. You can hear it in places, where **Freddie Mercury** is just going *dee dah day*. They did it all in one long **evening**. The bit that goes round and round on the bass is **John Deacon's**. He had been playing it over and over, and then they went out for something to eat, and when they came back he had **forgotten** it. Somebody else had to remember it for him.",
+      "wiki": "Under Pressure",
+      "youtube": "Queen David Bowie Under Pressure 1981",
+      "source": "https://en.wikipedia.org/wiki/Under_Pressure",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Queen (band)",
+        "David Bowie"
+      ]
+    },
+    {
+      "id": "1981-11-23-a-hundred-tornadoes",
+      "date": "1981-11-23",
+      "topic": "science",
+      "text": "23 November saw **104 tornadoes** in Britain before it was even time for tea. It took five hours and twenty-six minutes. Nobody in Europe has ever written down so many in one day. It was very cold air coming down from the north and warm wet air coming up from the south, and they met over **here**. It started in **Anglesey**, and one in Holyhead damaged about twenty houses. They were nearly all small **ones**. They went across the Midlands and on towards Norfolk, taking off **roofs** as they went. The other bad one was at **Stoneleigh**, in Warwickshire.",
+      "wiki": "1981 United Kingdom tornado outbreak",
+      "youtube": "1981 UK tornado outbreak 23 November",
+      "source": "https://en.wikipedia.org/wiki/1981_United_Kingdom_tornado_outbreak",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1981-11-23-pedro-morales-gets-it-back",
+      "date": "1981-11-23",
+      "topic": "wrestling",
+      "text": "23 November saw **Pedro Morales** get his belt back off **Don Muraco**, at **Madison Square Garden** in New York. It is the Intercontinental belt, which is the second best one. Muraco had taken it off him in June. So they had a **Texas Death match**. Nobody died, and it was not in Texas. Morales pinned him, and that was that. He comes from **Puerto Rico**, and there are a lot of people from there in New York, and when he wins they make a very great deal of **noise**. He used to be the proper champion ten years ago. He is the first man who has ever had all **three** of the belts that you can have there.",
+      "wiki": "Pedro Morales",
+      "youtube": "Pedro Morales vs Don Muraco Texas Death Match 1981 MSG",
+      "source": "https://en.wikipedia.org/wiki/Pedro_Morales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Don Muraco",
+        "1981 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1981-11-25-the-scarman-report",
+      "date": "1981-11-25",
+      "topic": "politics",
+      "text": "25 November saw **Lord Scarman** say what he thought had gone wrong in **Brixton**. He is a judge, and he had been asked to find out after the riots in April. He said that it was not planned. It was people who had got very angry, because there were no jobs, and the houses were bad, and in the week before it the police had been **stopping** people in the street all day long. He wants more **black** policemen, and he wants them all trained better. He said that there is no such thing as racism running all through the police, and there are some who think that he is **wrong** about that. He says that something has got to be done, and quickly. Mrs Thatcher's people have said thank you very **much**.",
+      "wiki": "Scarman Report",
+      "youtube": "Scarman Report Brixton riots 1981 news",
+      "source": "https://en.wikipedia.org/wiki/Scarman_Report",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-11-26-shirley-williams-wins-crosby",
+      "date": "1981-11-26",
+      "topic": "politics",
+      "text": "26 November saw **Shirley Williams** win the by-election at **Crosby**, just outside Liverpool. It is one of those places where you could put up a coat stand for the Conservatives and it would get in. They had won it by nearly **twenty thousand**. She is one of the four who left Labour in the spring to start the **Social Democrats**, and she is the first one to be voted in under that name. Her mother was **Vera Brittain**, who wrote *Testament of Youth*. A month ago a Liberal called **Bill Pitt** won in Croydon, and hardly anybody had heard of him. There was a student standing as well, who had changed his name to something out of **Monty Python**, and it took a good while to **read out**.",
+      "wiki": "1981 Crosby by-election",
+      "youtube": "Shirley Williams wins Crosby by-election 1981 SDP",
+      "source": "https://en.wikipedia.org/wiki/1981_Crosby_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Shirley Williams",
+        "Bill Pitt (politician)",
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-11-29-natalie-wood",
+      "date": "1981-11-29",
+      "topic": "deaths",
+      "text": "29 November saw **Natalie Wood** drowned, off **Catalina Island** in California. She was forty-three. She was on the boat for the weekend with her husband, **Robert Wagner**, and with **Christopher Walken**, who was in the film that she was making. Nobody has ever been able to say how she got into the **water**. She had been in pictures since she was four or so. She was the little girl who does not believe in Father Christmas in ***Miracle on 34th Street***, and she was with James Dean in ***Rebel Without a Cause***, and she was Maria in ***West Side Story***. She married Robert Wagner twice, with another one in the middle. It was not enough of a **life**, really, for all that she did in it.",
+      "wiki": "Natalie Wood",
+      "youtube": "Natalie Wood tribute West Side Story Rebel Without a Cause",
+      "source": "https://en.wikipedia.org/wiki/Natalie_Wood",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19811115/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Under Pressure",
+          "by": "Queen and David Bowie"
+        },
+        {
+          "pos": 2,
+          "title": "Every Little Thing She Does Is Magic",
+          "by": "The Police"
+        },
+        {
+          "pos": 3,
+          "title": "Begin the Beguine (Volver a Empezar)",
+          "by": "Julio Iglesias"
+        },
+        {
+          "pos": 4,
+          "title": "Favourite Shirts (Boy Meets Girl)",
+          "by": "Haircut 100"
+        },
+        {
+          "pos": 5,
+          "title": "Joan of Arc",
+          "by": "Orchestral Manoeuvres in the Dark"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (13–15 November 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 November 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19811113&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "An American Werewolf in London",
+          "by": "£867,487, new"
+        },
+        {
+          "pos": 2,
+          "title": "The French Lieutenant's Woman",
+          "by": "£323,309, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Endless Love",
+          "by": "£58,572, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Heaven's Gate",
+          "by": "£5,550, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Stripes",
+          "by": "£1,099, week 11"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Qix",
+    "developer": "Taito America",
+    "publisher": "Taito",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Puzzle",
+    "headline": "Drawing boxes round a thing",
+    "gameplay": "There is an empty box on the screen, and a bunch of coloured sticks whirling about in the middle of it. That is the **Qix**. You have a little marker, and you go out from the edge and draw a line, and come back, and the piece that you have cut off is yours, and it fills in. You have got to take three quarters of it. If the Qix touches your line before you have finished, you have had it. You can draw slowly for double points. There are sparks that run round the edges, and if you stop in the middle of a line there is a **fuse**, and it burns along after you.",
+    "reception": "It was a **hit** straight away, because there was nothing else like it. In Japan it was fifth for the whole **year**.",
+    "impact": "A year later people had mostly forgotten it. A man at Taito said that it was too **mystifying**, and that once the novelty had worn off the game faded. It was made by a husband and wife, **Randy and Sandy Pfeiffer**.",
+    "wiki": "Qix",
+    "youtube": "Qix arcade 1981 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Qix",
+    "also": [
+      "1981 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1981-12'] = {
+  "month": "1981-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1981-12-01-the-bbc-micro",
+      "date": "1981-12-01",
+      "topic": "tech",
+      "text": "December saw the **BBC** bring out a **computer**. They are going to have some programmes about how to work one, and they thought that people would need one to practise on. A small firm in Cambridge called **Acorn** wanted to be the one to make it, and they had less than a **week** to build one to show them. There is a Model A for **£235** and a Model B for **£335**, and the B is the one that you want. They thought that they might sell twelve thousand. So many people have asked that they cannot make them fast enough, and you may have to wait until next year. They will be all over the **schools** before long.",
+      "wiki": "BBC Micro",
+      "youtube": "BBC Micro 1981 launch Acorn Computer Programme",
+      "source": "https://en.wikipedia.org/wiki/BBC_Micro",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Acorn Computers"
+      ]
+    },
+    {
+      "id": "1981-12-08-scargill-leads-the-miners",
+      "date": "1981-12-08",
+      "topic": "politics",
+      "text": "8 December saw **Arthur Scargill** voted in to lead the **miners**. He got about seventy per cent, so nobody can say that it was close. He takes over from **Joe Gormley** next year. He is from Yorkshire, and he left school at **fifteen** and went down the pit, and he was there for nineteen years. When he was young he was in the **Young Communists**. In the strike in 1972 he was one of the ones outside the gates at **Saltley**, in Birmingham, with a great many other people. He is not very keen on having things settled by a few men round a table. He would sooner have a great big **meeting**. You will be able to hear him from the back. Mrs Thatcher will be able to hear him from **London**.",
+      "wiki": "Arthur Scargill",
+      "youtube": "Arthur Scargill elected NUM president 1981",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Scargill",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-12-10-andre-and-goulet",
+      "date": "1981-12-10",
+      "topic": "wrestling",
+      "text": "10 December saw **André the Giant** and **René Goulet** win the **MSG Tag League** in **Tokyo**. It is for pairs, and they all have to wrestle each other. In the final they beat **Antonio Inoki** and **Tatsumi Fujinami**, who are the two that the people there had come to see. René Goulet is a **Canadian**, and he is known for wearing a glove on one hand and not the other. He and André have been friends for a long time. He is not as big a star as the others. If you want to win something for pairs, though, you could do a lot worse than turn up with a **giant**. Last year it was Inoki who won it, with Bob **Backlund**.",
+      "wiki": "World Tag League (NJPW)",
+      "youtube": "Andre the Giant Rene Goulet MSG Tag League 1981 final",
+      "source": "https://en.wikipedia.org/wiki/World_Tag_League_(NJPW)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Rene Goulet",
+        "1981 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1981-12-11-ali-last-fight",
+      "date": "1981-12-11",
+      "topic": "sport",
+      "text": "11 December saw **Muhammad Ali** fight for the last time. It was in the **Bahamas**, because nobody in America would give him a licence. He was nearly forty. It was two hours late to start. Somebody had lost the **key** to the gate, so the people could not get in, and then there were no gloves, and there was no bell, so they had to use a **cowbell**. He lost to **Trevor Berbick** after ten rounds. He had a few good moments in the fifth. By the end he was so tired that it was not nice to **watch**. He said that it was Father Time that had done it. It is not how you want to remember him, so **do not**.",
+      "wiki": "Muhammad Ali vs. Trevor Berbick",
+      "youtube": "Muhammad Ali vs Trevor Berbick 1981 last fight",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Trevor_Berbick",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Muhammad Ali"
+      ]
+    },
+    {
+      "id": "1981-12-12-dont-you-want-me",
+      "date": "1981-12-12",
+      "topic": "music",
+      "text": "12 December saw ***Don't You Want Me*** go to number one, and it is going to be there for Christmas. It is **the Human League**, from Sheffield. **Phil Oakey** sings his side of it, and then **Susan Ann Sulley** sings hers, and they do not **match**. He got the idea out of a photo-story in a girls' **magazine**. He did not like how it came out at all. He did not want it to be a single, and he only gave in if they would put a **poster** in with it, so that nobody would feel cheated. It has sold more than anything else this year. He has probably come round to it by **now**.",
+      "wiki": "Don't You Want Me",
+      "youtube": "Human League Don't You Want Me 1981 video",
+      "source": "https://en.wikipedia.org/wiki/Don't_You_Want_Me",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Dare (album)"
+      ]
+    },
+    {
+      "id": "1981-12-13-martial-law-in-poland",
+      "date": "1981-12-13",
+      "topic": "politics",
+      "text": "13 December saw the people in **Poland** wake up and find **tanks** in the streets. The telephones did not work. The general in charge is **Jaruzelski**, who always wears dark glasses, because the snow in Siberia hurt his eyes when he was young. He has said that it is now **martial law**. It is to stop **Solidarity**, which is the union that began at a shipyard in Gdańsk, and has got ten million people in it. They came round for them in the middle of the night, and they have locked up **Lech Wałęsa** too, who is an electrician. You cannot go out after seven, and you cannot go to another town without a piece of **paper**.",
+      "wiki": "Martial law in Poland",
+      "youtube": "Martial law in Poland 13 December 1981 Jaruzelski",
+      "source": "https://en.wikipedia.org/wiki/Martial_law_in_Poland",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Solidarity (Polish trade union)",
+        "Lech Wałęsa",
+        "Wojciech Jaruzelski"
+      ]
+    },
+    {
+      "id": "1981-12-13-big-freeze",
+      "date": "1981-12-13",
+      "topic": "science",
+      "text": "13 December saw it go down to minus **25.2** at **Shawbury**, in Shropshire. England has never had a colder night in any December that has been written **down**. It has been snowing since the eighth. It is one of the coldest Decembers that we have ever **had**. It is the same cold air that made all those tornadoes last month, only now there is nothing from the south to get in its way. People have not seen so much snow in a December since the **1870s**. There was a train crash in it, at **Seer Green** in Buckinghamshire, and four people died. It is supposed to go on until after **Christmas**, and it is not going to be any better in **January**.",
+      "wiki": "1981–82 United Kingdom cold wave",
+      "youtube": "December 1981 snow blizzard UK",
+      "source": "https://en.wikipedia.org/wiki/1981–82_United_Kingdom_cold_wave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-12-19-penlee-lifeboat",
+      "date": "1981-12-19",
+      "topic": "deaths",
+      "text": "19 December saw the **Penlee lifeboat** go out from **Mousehole**, in Cornwall. A ship called the **Union Star** had lost her engines in a terrible storm, with eight people on board. The captain had his wife and her two daughters with him. The lifeboat was the ***Solomon Browne***, and she was made of wood. They got alongside, and got **four** of them off. Then they went back for the rest. Nobody from either boat was seen alive again. There were **sixteen** altogether, and eight of them were the lifeboatmen. **Trevelyan Richards**, the coxswain, had turned one young man away, because he would not take two from the same **family**. The helicopter pilot said that they were the bravest eight men he had ever **seen**.",
+      "wiki": "Penlee lifeboat disaster",
+      "youtube": "Penlee lifeboat disaster 1981 Solomon Browne news report",
+      "source": "https://en.wikipedia.org/wiki/Penlee_lifeboat_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1981 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1981-12-21-blakes-seven-ends",
+      "date": "1981-12-21",
+      "topic": "film",
+      "text": "21 December saw the last ever ***Blake's 7*** on BBC1. It has been about some people in a spaceship trying to fight the ones in charge, who are very much better **equipped**. Blake himself has not been in it much for a while. They found him, and then **Avon**, who has never trusted anybody, thought that he had sold them all, and shot him. And he had **not**. Then the guards came in and shot everyone else, one after another. Avon was left in the middle on his own, with the guns all round him, and he **smiled**. Then it went black, and you heard the shooting. It was four days before **Christmas**. There must have been some very quiet **houses** that night.",
+      "wiki": "Blake's 7",
+      "youtube": "Blake's 7 final episode 1981 BBC1 ending",
+      "source": "https://en.wikipedia.org/wiki/Blake's_7",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-12-24-kenny-everett-bbc",
+      "date": "1981-12-24",
+      "topic": "film",
+      "text": "24 December saw ***The Kenny Everett Television Show*** begin on **BBC1**. He was doing it on the other side before, and they did not get on. The BBC sacked him once, off the radio, in 1970, for a joke about a minister's **wife**. Now they have had him **back**. He does a man who does **DIY** and always hurts himself, and he does a film star with a very large front and a **beard**. She crosses her legs right over and says that it is all done in the best possible taste. It is **not**. It is on Christmas Eve, when half of the people watching will have their mothers sitting next to them, and some of the mothers will be laughing **more**.",
+      "wiki": "Kenny Everett",
+      "youtube": "Kenny Everett Television Show 1981 BBC1 Cupid Stunt",
+      "source": "https://en.wikipedia.org/wiki/Kenny_Everett",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-12-26-gone-with-the-wind-on-tv",
+      "date": "1981-12-26",
+      "topic": "film",
+      "text": "26 December saw ***Gone with the Wind*** on British television for the very first time. It is on **BBC1**, and it is so long that you will need to plan your **sandwiches**. It is from 1939. **Vivien Leigh** is Scarlett O'Hara, who wants the wrong man all the way through, and **Clark Gable** is the right one, who gets fed up in the end. She was picked out of about fourteen hundred. The way that it goes on about **slaves**, as though they did not mind, will make you wince. But you cannot say that it is not big. **Hattie McDaniel** got an Oscar for it, and was the first black person who **had**.",
+      "wiki": "Gone with the Wind (film)",
+      "youtube": "Gone with the Wind trailer Clark Gable Vivien Leigh",
+      "source": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1981 in British television"
+      ]
+    },
+    {
+      "id": "1981-12-27-hoagy-carmichael",
+      "date": "1981-12-27",
+      "topic": "deaths",
+      "text": "27 December saw the last of **Hoagy Carmichael**. He was eighty-two. He wrote ***Stardust***, and that is one of the most **recorded** songs that there has ever been. He wrote ***Georgia on My Mind*** and ***Heart and Soul***, and that is the one that two people play on the **piano** when neither of them can play the piano. He was supposed to be a **lawyer**. He turned up in films too, usually at a **piano**. He is in ***To Have and Have Not***, with Bogart and Bacall. When **Ian Fleming** wanted you to know what James Bond looked like, he said that he was a bit like Hoagy Carmichael. So it was not Roger **Moore** at all.",
+      "wiki": "Hoagy Carmichael",
+      "youtube": "Hoagy Carmichael Stardust Georgia on My Mind tribute",
+      "source": "https://en.wikipedia.org/wiki/Hoagy_Carmichael",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19811220/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't You Want Me",
+          "by": "The Human League"
+        },
+        {
+          "pos": 2,
+          "title": "Daddy's Home",
+          "by": "Cliff Richard"
+        },
+        {
+          "pos": 3,
+          "title": "One of Us",
+          "by": "Abba"
+        },
+        {
+          "pos": 4,
+          "title": "Ant Rap",
+          "by": "Adam & The Ants"
+        },
+        {
+          "pos": 5,
+          "title": "The Land of Make Believe",
+          "by": "Bucks Fizz"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 December 1981)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 December 1981 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19811218&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "An American Werewolf in London",
+          "by": "£60,796, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "The French Lieutenant's Woman",
+          "by": "£14,315, week 10"
+        },
+        {
+          "pos": 3,
+          "title": "Endless Love",
+          "by": "£2,000, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "3D Monster Maze",
+    "developer": "Malcolm Evans",
+    "publisher": "J. K. Greye Software",
+    "platforms": [
+      "ZX81"
+    ],
+    "genre": "Survival horror",
+    "headline": "He is hunting for you",
+    "gameplay": "You are in a maze, and you can see the walls going away in front of you as if you were really there. There is a **Tyrannosaurus rex** in it as well. You cannot see him to start with. Words come up at the bottom of the screen. They say REX LIES IN WAIT. You take a step, and they say **HE IS HUNTING FOR YOU**, and then FOOTSTEPS APPROACHING, and you go a bit cold. Then he comes round the corner, and he gets bigger, and all you can do is **run**. You are faster than he is, so you will be all right unless it is a dead end. Somewhere there is a way out.",
+    "reception": "One magazine called it the best game that it had seen for the **ZX81**. Another one just said brilliant three times.",
+    "impact": "He is only made of **blocks**, and there is no sound at all, and people still jumped. It was one of the first games in **3D** on a computer at home, and people went on playing it even after they had got a **Spectrum**.",
+    "wiki": "3D Monster Maze",
+    "youtube": "3D Monster Maze ZX81 gameplay",
+    "source": "https://en.wikipedia.org/wiki/3D_Monster_Maze",
+    "also": [
+      "ZX81"
+    ]
+  }
+};
 window.ALL_DATA['1982-01'] = {
   "month": "1982-01",
   "region": "UK",
