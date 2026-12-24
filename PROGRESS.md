@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1972:** all 12 months complete, added 24/12/2026
   - **1973:** all 12 months complete, added 24/12/2026
   - **1974:** all 12 months complete, added 24/12/2026
   - **1975:** all 12 months complete, added 24/12/2026
@@ -40,8 +41,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 456 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 456 months.
+- **Total Archive Size:** 468 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 468 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -60,9 +61,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (456 total)
+## Completed Months (468 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1972-01 | Done | 10 | 1 | *Mastermind* | rose heilbron old bailey, miners strike begins, queen elizabeth burns, clockwork orange uk, new japan founded, bloody sunday |
+| 1972-02 | Done | 11 | 1 | *Fireball* | dublin embassy burned, hereford beat newcastle, wings nottingham, ziggy at the toby jug, saltley gate, nixon in china |
+| 1972-03 | Done | 9 | 1 | *Killer Shark* | pioneer 10, stoke league cup, nilsson without you, the godfather, direct rule, tutankhamun exhibition |
+| 1972-04 | Done | 9 | 1 | *Empire* | newsround, ford granada, sorry i havent a clue, amazing grace pipes, apollo 16, rowing the pacific |
+| 1972-05 | Done | 11 | 1 | *Table Tennis* | leeds win fa cup, derby champions, spurs first uefa cup, qe2 bomb threat, spaghetti junction, duke of windsor |
+| 1972-06 | Done | 10 | 1 | *4000 A.D.* | napalm photograph, eltham rail crash, ziggy stardust album, watergate break in, staines air disaster, atari founded |
+| 1972-07 | Done | 8 | 1 | *Outdoor Survival* | first gay pride march, women at the garden, donny osmond puppy love, wimbledon sunday, trevino muirfield, bloody friday |
+| 1972-08 | Done | 6 | 1 | *Chess 3.0* | ugandan asians expelled, superstar west end, schools out, dino bravo grand prix, prince william gloucester, olga korbut |
+| 1972-09 | Done | 14 | 1 | *Magnavox Odyssey* | fischer beats spassky, mary peters gold, spitz seven golds, munich massacre, mastermind begins, showdown at shea |
+| 1972-10 | Done | 10 | 1 | *Spacewar!* | pebble mill at one, betjeman laureate, andes crash, mouldy old dough, emmerdale farm, gordon banks crash |
+| 1972-11 | Done | 8 | 1 | *Pong* | ezra pound, wage freeze, nixon landslide, clair, first england womens match, my ding a ling |
+| 1972-12 | Done | 12 | 1 | *Blackmoor* | angry brigade verdict, apollo 17, jean mcconville, ric flair debut, poseidon adventure, managua earthquake |
 | 1973-01 | Done | 12 | 1 | *Lemonade Stand* | uk joins eec, last of the summer wine pilot, aloha from hawaii, foreman beats frazier, roe v wade, paris peace accords |
 | 1973-02 | Done | 6 | 1 | *Moonlander* | the wombles, some mothers do ave em, thalidomide court of appeal, valentine in japan, block buster union, wounded knee |
 | 1973-03 | Done | 14 | 1 | *Paddle Battle* | dark side of the moon, cum on feel the noize, old bailey bomb, border poll, are you being served, red rum first national |
@@ -828,3 +841,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe (approximate figures; not compared with a second source) for December only, where it lists two films. It has nothing before December 1973. Wikipedia's old list of 1970s UK number-one films was withdrawn there as unreliable, so it was not used.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 12 wrestling stories: Johnny Valentine, Johnny Valentine, André the Giant, El Faraón, Harley Race, Dory Funk, Jack Brisco, World Wrestling Council, Fishman (wrestler), Jimmy Snuka, Stan Stasiak, Bruno Sammartino.
+
+
+## v3.40: all of 1972 added (24/12/2026)
+- **1972:** 118 stories, 12 spotlights and 12 charts. The other 456 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1972, so there are none.
+- **Cinema:** none. The source used for later years, 25thframe, has nothing before December 1973, and Wikipedia's old list of 1970s UK number-one films was withdrawn there as unreliable.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 12 wrestling stories: New Japan Pro-Wrestling, Nick Bockwinkel, New Japan Pro-Wrestling, Ray Mendoza, Chief Jay Strongbow, Dory Funk Jr., The Fabulous Moolah, Dino Bravo, Pedro Morales, All Japan Pro Wrestling, Gino Brito, Ric Flair.
