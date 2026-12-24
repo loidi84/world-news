@@ -58161,3 +58161,3128 @@ window.ALL_DATA['2007-12'] = {
     ]
   }
 };
+window.ALL_DATA['2008-01'] = {
+  "month": "2008-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-01-11-edmund-hillary",
+      "date": "2008-01-11",
+      "topic": "deaths",
+      "text": "11 January saw **Sir Edmund Hillary** die, aged 88. He kept **bees**. That was in the summer, and in the winter he climbed things. In 1953 he and **Tenzing Norgay** were the first two people to stand on the top of Everest, and be able to come down again and say so, and when he met his friend George on the way he told him that they had knocked the **bastard** off. We heard about it on the day of the Coronation. He went to the South Pole later on, and then to the North one, and nobody had done all three. When he was at school he was small, and shy, and spent more than three hours a day getting **there**.",
+      "wiki": "Edmund Hillary",
+      "youtube": "Edmund Hillary Everest 1953 interview",
+      "source": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-01-13-now-youre-gone",
+      "date": "2008-01-13",
+      "topic": "music",
+      "text": "13 January saw **Basshunter** at number one. He was a Swede, and his real name was Jonas, and he had done it all on his **computer**. It had been a song in Swedish to start with, about somebody he met in a chat room, and he thought that she was a **bot**, which is a sort of machine, and she was a girl. It was given some English words, about something else altogether, and it was another man who **sang** them. There it stayed for five weeks. Britney Spears was behind it, and so was Leon Jackson, who had been there for Christmas. If you were anywhere near a bus with some boys at the **back**, you have not forgotten it.",
+      "wiki": "Now You're Gone (Basshunter song)",
+      "youtube": "Basshunter Now You're Gone video",
+      "source": "https://en.wikipedia.org/wiki/Now_You're_Gone_(Basshunter_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Boten Anna",
+        "Basshunter"
+      ]
+    },
+    {
+      "id": "2008-01-17-flight-38",
+      "date": "2008-01-17",
+      "topic": "business",
+      "text": "17 January saw an aeroplane from **China** come down on the grass at Heathrow. There were 152 people in it. It was very nearly there, and quite low, and the pilots asked for more power, and there was not **any**. It went over the road with the traffic on it, and got over the fence, and sat down about 270 metres short of where it should have. Nobody was **killed**. People thought that it might have been the Prime Minister's cars, with their wireless, as he was there too, going to China. It turned out to be **ice**, in the fuel, and there had never been one of those lost before. The captain was called **Burkill**.",
+      "wiki": "British Airways Flight 38",
+      "youtube": "British Airways Flight 38 Heathrow crash landing 2008",
+      "source": "https://en.wikipedia.org/wiki/British_Airways_Flight_38",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-01-17-bobby-fischer",
+      "date": "2008-01-17",
+      "topic": "deaths",
+      "text": "17 January saw **Bobby Fischer** die in Iceland, aged 64, and there are sixty-four squares on the board. He was the champion of America at fourteen. In **1972** he went to Iceland and played Boris Spassky, who was a Russian, and more people took notice of that than of any chess before or since. He won. Then they could not agree about the rules for the next one, and he would not play, and he went off, and was hardly **seen**. In 1992 he played Spassky again, in Yugoslavia, and his own government said that he must not. He said some horrible things about **Jews**, and his mother was one. In the end the Icelanders took him in.",
+      "wiki": "Bobby Fischer",
+      "youtube": "Bobby Fischer Spassky 1972 Reykjavik",
+      "source": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-01-22-heath-ledger",
+      "date": "2008-01-22",
+      "topic": "deaths",
+      "text": "22 January saw **Heath Ledger** die, in New York, aged 28. It was some pills that a doctor had given him, and he had not meant to. He was from **Perth**, in Australia. He had been in *10 Things I Hate About You*, and then *Brokeback Mountain*, where he hardly said anything, and he was up for an Oscar. He liked **chess**, and used to go and play it with whoever was sitting about in Washington Square. A few months before, he had finished being the **Joker**. Nobody had seen it. When it came out in the summer everyone went, and he won the **Oscar** that time, and there was nobody to give it to.",
+      "wiki": "Heath Ledger",
+      "youtube": "Heath Ledger Joker The Dark Knight interview",
+      "source": "https://en.wikipedia.org/wiki/Heath_Ledger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-01-24-peter-hain-goes",
+      "date": "2008-01-24",
+      "topic": "politics",
+      "text": "24 January saw **Peter Hain** give up two jobs at once. He was the one for Work and Pensions, and he was the one for **Wales** as well. The year before, he had tried to be the deputy leader of the Labour party, and came fifth out of six, and it had cost a good deal. There was more than £100,000 of it that he had not **told** anybody about. He said that it was an administrative failing, and that he was very sorry. They gave him Wales back the next **year**. When he was young he used to go and stop the South Africans playing cricket. Before that, when he was ten, and lived **there**, the police had come and searched his bedroom.",
+      "wiki": "Peter Hain",
+      "youtube": "Peter Hain resigns 2008",
+      "source": "https://en.wikipedia.org/wiki/Peter_Hain",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "2008-01-24-jerome-kerviel",
+      "date": "2008-01-24",
+      "topic": "business",
+      "text": "24 January saw a French bank say that it had lost 4.9 billion **euros**, and that it was one man. He was called **Jérôme Kerviel**. He was thirty-one, and his mother was a hairdresser, and his father was a blacksmith, and he had got a good way up from where he began. He had been betting with it, and a great deal more than that at one time, and there were rules about how much you could. They had to get rid of it all in **three days**, just when everything else was going down. He said that they had known quite well. He was told to give it all **back**, and years later another judge said that perhaps he need not.",
+      "wiki": "2008 Société Générale trading loss",
+      "youtube": "Jerome Kerviel Societe Generale 2008",
+      "source": "https://en.wikipedia.org/wiki/2008_Société_Générale_trading_loss",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jérôme Kerviel"
+      ]
+    },
+    {
+      "id": "2008-01-27-royal-rumble-2008",
+      "date": "2008-01-27",
+      "topic": "wrestling",
+      "text": "27 January saw thirty men come out one at a time, at **Madison Square Garden**, and the last one was a surprise. **John Cena** had torn a muscle in his chest in October, and nobody was expecting him for months. The music went, and there he **was**. He threw Triple H out, and won it. Two of the others were Roddy Piper and Jimmy Snuka, who had been doing that in the eighties, and Kane put them both over. **Hornswoggle** spent most of it hiding underneath. Before that **Ric Flair** had to win his match or give up for good, and he won, and so he could go on for a bit **longer**.",
+      "wiki": "Royal Rumble (2008)",
+      "youtube": "Royal Rumble 2008 John Cena returns number 30",
+      "source": "https://en.wikipedia.org/wiki/Royal_Rumble_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-01-30-jeremy-beadle",
+      "date": "2008-01-30",
+      "topic": "deaths",
+      "text": "30 January saw **Jeremy Beadle** die, aged 59. He was the one with the beard. You would come out and your van would be in the **sea**, and there was a policeman being unhelpful, and after a few minutes he took his beard off, and he had got another beard **underneath**, and it was him. That was ***Beadle's About***. Then he did *You've Been Framed!*, with people falling off **things**. He had one hand that had never **grown**. He was thrown out of school. He raised **millions** for charities, and most of us did not hear about that until he had gone.",
+      "wiki": "Jeremy Beadle",
+      "youtube": "Jeremy Beadle Beadle's About best pranks",
+      "source": "https://en.wikipedia.org/wiki/Jeremy_Beadle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Beadle's About"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20080113/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Now You're Gone",
+          "by": "Basshunter featuring DJ Mental Theo's Bazzheadz"
+        },
+        {
+          "pos": 2,
+          "title": "Piece of Me",
+          "by": "Britney Spears"
+        },
+        {
+          "pos": 3,
+          "title": "Crank That (Soulja Boy)",
+          "by": "Soulja Boy Tell'em"
+        },
+        {
+          "pos": 4,
+          "title": "Rockstar",
+          "by": "Nickelback"
+        },
+        {
+          "pos": 5,
+          "title": "When You Believe",
+          "by": "Leon Jackson"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 26 January, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-huge-total-for-burnout",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Burnout Paradise",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Mario & Sonic at the Olympic Games",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Call of Duty 4: Modern Warfare",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Wii Play",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Dr Kawashima's Brain Training",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 January 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 January 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20080104&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Am Legend",
+          "by": "£3,740,369, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "P.S. I Love You",
+          "by": "£1,791,011, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Enchanted",
+          "by": "£1,490,517, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "St Trinian's",
+          "by": "£1,371,575, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Golden Compass",
+          "by": "£1,327,498, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Burnout Paradise",
+    "developer": "Criterion Games",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3"
+    ],
+    "genre": "Racing",
+    "headline": "You Are Supposed to Hit Things",
+    "gameplay": "There is a whole **city**, and you may drive where you like in it. You stop at any traffic light and there is a **race**. If you hit something, it goes very slowly, so that you can have a good look at the front of your car folding **up**. You can do that on purpose as well, and bounce along the street for points. It keeps a note of who did the biggest one in every **road**, and it is generally somebody whom you know, and then you have to go back.",
+    "reception": "The critics gave it 88. They said that it went at an **amazing** rate.",
+    "impact": "In October there were advertisements put up in it for **Barack Obama**. He had paid for them, and nobody who wanted to be the president had ever done that in a game before. The people who made it were from **Guildford**.",
+    "wiki": "Burnout Paradise",
+    "youtube": "Burnout Paradise 2008 trailer",
+    "source": "https://en.wikipedia.org/wiki/Burnout_Paradise",
+    "also": [
+      "Criterion Games"
+    ]
+  }
+};
+window.ALL_DATA['2008-02'] = {
+  "month": "2008-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-02-01-cloverfield",
+      "date": "2008-02-01",
+      "topic": "film",
+      "text": "1 February saw ***Cloverfield***, and nobody knew what it was going to be. The summer before, there had been a bit of film with a party in it, and then a bang, and the head of the **Statue of Liberty** came down the street. It did not even say what it was **called**. It is all supposed to be done by somebody with his own camera, who is called Hud, and is not very good at it, and will not put it **down**. There is a thing the size of a building knocking New York over. You hardly get to see it. It was number one here that **weekend**, and took £3.5 million.",
+      "wiki": "Cloverfield",
+      "youtube": "Cloverfield trailer 2008 Statue of Liberty head",
+      "source": "https://en.wikipedia.org/wiki/Cloverfield",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-02-17-no-way-out-2008",
+      "date": "2008-02-17",
+      "topic": "wrestling",
+      "text": "17 February saw six men shut up in a **cage** in Las Vegas, twice in the same night. There were two of them already in the middle, and the other four were in glass boxes, and they let one out every so often. **Triple H** won one, and the last man he had to get rid of was **Jeff Hardy**. The Undertaker won the other. **John Cena** had been told that he could have his turn at the championship at *WrestleMania*, and he would not wait. So he fought **Randy Orton** there, and Orton got himself thrown out on **purpose**, because you do not lose the belt if you do that. Everybody was very cross.",
+      "wiki": "No Way Out (2008)",
+      "youtube": "No Way Out 2008 Elimination Chamber Triple H Jeff Hardy",
+      "source": "https://en.wikipedia.org/wiki/No_Way_Out_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-02-17-kosovo",
+      "date": "2008-02-17",
+      "topic": "politics",
+      "text": "17 February saw **Kosovo** say that it was a country. It was a Sunday. There were two million people there, and most of them were **Albanians**, and it had belonged to Serbia, and there had been a war about it in 1999. After that the **United Nations** had been looking after it. They wrote it all down, and there were not many there who voted against, as the Serbs had stayed **away**. We said the next day that it was all right with us, and so did the Americans, and the French. Serbia said that it had never **happened**, and Russia said the same. They are still not agreed about it.",
+      "wiki": "2008 Kosovo declaration of independence",
+      "youtube": "Kosovo independence declared 2008 Pristina celebrations",
+      "source": "https://en.wikipedia.org/wiki/2008_Kosovo_declaration_of_independence",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-02-19-hd-dvd-gives-up",
+      "date": "2008-02-19",
+      "topic": "tech",
+      "text": "19 February saw **Toshiba** say that they would not make any more *HD DVD* players. There had been two sorts of disc for two years, and they were the same size, and neither would go in the other's **machine**. It was ***VHS*** and *Betamax* all over again, and Sony had been on the wrong side that time. So people had waited, very sensibly, and bought neither. Then in January **Warner Brothers** said that they would only do *Blu-ray*, and that was the end. Everybody who had got a ***PlayStation 3*** had one of those already. By the time that it was settled we had begun to get our films down the **telephone**.",
+      "wiki": "High-definition optical disc format war",
+      "youtube": "Toshiba HD DVD discontinued February 2008 Blu-ray wins",
+      "source": "https://en.wikipedia.org/wiki/High-definition_optical_disc_format_war",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-02-19-castro-steps-down",
+      "date": "2008-02-19",
+      "topic": "politics",
+      "text": "19 February saw **Fidel Castro** say that he would not be president of Cuba any more. He wrote it in a letter. He had been running it since **1959**. He was 81, and he had been ill, and he said that he would be letting them down if he took on a thing that he was not **fit** for. The Americans had tried to have him killed, and to have him thrown out, and they had stopped trading with him, and he had seen off a good many presidents. His brother **Raúl** had it after him. So he sat at home and wrote things for the newspaper. He lived until **2016**, and was 90.",
+      "wiki": "Fidel Castro",
+      "youtube": "Fidel Castro steps down 2008",
+      "source": "https://en.wikipedia.org/wiki/Fidel_Castro",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-02-22-northern-rock-nationalised",
+      "date": "2008-02-22",
+      "topic": "business",
+      "text": "22 February saw the government buy a **bank**. It was **Northern Rock**, that people had queued up outside in September. Mr Darling had been trying to get somebody else to have it. **Richard Branson** wanted to, and so did some of the people who were there already, and he said that neither of them would do it for a sensible price. So now it was ours. Nobody had done that sort of thing for years and years, and it was not supposed to be what **Labour** did any more. The people who had bought shares in it got nothing for them at **all**. It was only going to be for a little while.",
+      "wiki": "Nationalisation of Northern Rock",
+      "youtube": "Northern Rock nationalised Alistair Darling 2008",
+      "source": "https://en.wikipedia.org/wiki/Nationalisation_of_Northern_Rock",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Northern Rock"
+      ]
+    },
+    {
+      "id": "2008-02-27-market-rasen",
+      "date": "2008-02-27",
+      "topic": "science",
+      "text": "27 February saw a proper **earthquake**, and most people were in bed. It was four minutes to one in the morning. It was at **Market Rasen**, in Lincolnshire, and it was 5.2, and it went on for about ten seconds. You could feel it in Hampshire, and in Newcastle, and in Wales, and they felt it in **Belgium**. A chimney came down near **Barnsley**, and somebody was hurt. There were nine more little ones after it. The firemen were sent for in fifty places, and there was only one fire. The next day everybody said where they had been when it **happened**, and it was always asleep.",
+      "wiki": "2008 Lincolnshire earthquake",
+      "youtube": "Market Rasen earthquake 2008 news",
+      "source": "https://en.wikipedia.org/wiki/2008_Lincolnshire_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-02-28-harry-in-afghanistan",
+      "date": "2008-02-28",
+      "topic": "politics",
+      "text": "28 February saw it come out that **Prince Harry** had been in Afghanistan. He was in Helmand, and it was his job to tell the **aeroplanes** where to go. The newspapers here all knew, and they had agreed that they would not **say**. Then a magazine in Australia did, and one in Germany, and after that everybody. So they had to bring him home at once, as people would have been looking for him. He had done ten **weeks**. No one from the family had been in a war since Prince Andrew had been in the **Falklands**. They gave him a **medal** for it, and it was his aunt who did it.",
+      "wiki": "Prince Harry, Duke of Sussex",
+      "youtube": "Prince Harry Afghanistan Helmand 2008 footage",
+      "source": "https://en.wikipedia.org/wiki/Prince_Harry,_Duke_of_Sussex",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20080210/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Now You're Gone",
+          "by": "Basshunter featuring DJ Mental Theo's Bazzheadz"
+        },
+        {
+          "pos": 2,
+          "title": "Rockstar",
+          "by": "Nickelback"
+        },
+        {
+          "pos": 3,
+          "title": "Chasing Pavements",
+          "by": "Adele"
+        },
+        {
+          "pos": 4,
+          "title": "Don't Stop the Music",
+          "by": "Rihanna"
+        },
+        {
+          "pos": 5,
+          "title": "Sun Goes Down",
+          "by": "David Jordan"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 9 February, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/?p=111446",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Devil May Cry 4",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Mario & Sonic at the Olympic Games",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Turok",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Burnout Paradise",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Wii Play",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 February 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 February 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20080201&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Cloverfield",
+          "by": "£3,485,956, new"
+        },
+        {
+          "pos": 2,
+          "title": "Sweeney Todd: The Demon Barber of Fleet Street",
+          "by": "£1,702,252, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Over Her Dead Body",
+          "by": "£995,690, new"
+        },
+        {
+          "pos": 4,
+          "title": "Penelope",
+          "by": "£769,840, new"
+        },
+        {
+          "pos": 5,
+          "title": "No Country for Old Men",
+          "by": "£712,346, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Devil May Cry 4",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "PC"
+    ],
+    "genre": "Action",
+    "headline": "He Has Got a Very Funny Arm",
+    "gameplay": "You are a boy called **Nero**, with white hair, and one of his arms is not like the other. A man called **Dante** kills the head of the order that you belong to, and he is who you were in the other ones. So you go after him. You have a big **sword** that you can wind up, and you have to do a different thing every time, without being hit, and it tells you how **smart** you look. The arm comes out and gets hold of people from across the room. Later on you turn into **Dante**, and go back over all the same ground.",
+    "reception": "The critics mostly liked it. They did not care for doing it all **twice**.",
+    "impact": "It was number one here in its first week. It sold more than three million, and that was more than any of the ones **before** it.",
+    "wiki": "Devil May Cry 4",
+    "youtube": "Devil May Cry 4 trailer Nero",
+    "source": "https://en.wikipedia.org/wiki/Devil_May_Cry_4"
+  }
+};
+window.ALL_DATA['2008-03'] = {
+  "month": "2008-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-03-09-duffy-mercy",
+      "date": "2008-03-09",
+      "topic": "music",
+      "text": "9 March saw **Duffy** in her fourth week at number one, with ***Mercy***, and she had five in all. She was from **Nefyn**, right up on the end in North Wales, and it is not a place that you go through on the way to anywhere. It sounded as though somebody had found it in a box from 1965, and people danced to it as if they were in **Wigan**. The man from ***The Times*** said that it was slight, but catchy. It sold more than five hundred thousand. The people who write about records kept on comparing her with **Amy Winehouse**. Hardly anybody from Wales had ever been up there for so **long**.",
+      "wiki": "Mercy (Duffy song)",
+      "youtube": "Duffy Mercy video",
+      "source": "https://en.wikipedia.org/wiki/Mercy_(Duffy_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Duffy (singer)"
+      ]
+    },
+    {
+      "id": "2008-03-14-shannon-matthews",
+      "date": "2008-03-14",
+      "topic": "politics",
+      "text": "14 March saw the police in Dewsbury find **Shannon Matthews**, who was nine, and had been missing for twenty-four days. She was in the bottom of a **bed**, in a flat, and it was in the next town. There were more than two hundred **policemen** looking. The man who had the flat was the uncle of the mother's **boyfriend**. Then it came out that her mother had been in it all along. They were going to wait until there was a big enough **reward**, and he would find her, and they would have half each. They both got eight years. Shannon was given a new **name**.",
+      "wiki": "Kidnapping of Shannon Matthews",
+      "youtube": "Shannon Matthews found alive 2008 Dewsbury",
+      "source": "https://en.wikipedia.org/wiki/Kidnapping_of_Shannon_Matthews",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-03-15-wales-grand-slam",
+      "date": "2008-03-15",
+      "topic": "sport",
+      "text": "15 March saw **Wales** beat France in Cardiff, and that was a **Grand Slam**, and it was their second in four years. They had got a new man in charge, called **Warren Gatland**. The first match was at Twickenham, and they had not won there for **twenty** years, and they did. After that nobody could get past them. In five matches they only let in two **tries**, and nobody had ever let in as few. The one who ran round everybody was **Shane Williams**, who was very small, and had been told that he was too small.",
+      "wiki": "2008 Six Nations Championship",
+      "youtube": "Wales Grand Slam 2008 Shane Williams France",
+      "source": "https://en.wikipedia.org/wiki/2008_Six_Nations_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Shane Williams"
+      ]
+    },
+    {
+      "id": "2008-03-18-anthony-minghella",
+      "date": "2008-03-18",
+      "topic": "deaths",
+      "text": "18 March saw **Anthony Minghella** die, aged 54. He had had an operation the week before. His people made ice cream on the **Isle of Wight**, and they still do. He began by looking after the scripts for ***Grange Hill***. Then he did three of *Inspector Morse*, and *Truly, Madly, Deeply*, that everybody has cried at. After that it was *The English Patient*, and he won the Oscar for it. He did *The Talented Mr. Ripley*, and *Cold Mountain*, and an **opera**. He was the first that a good many people had heard of who came from **Ryde**.",
+      "wiki": "Anthony Minghella",
+      "youtube": "Anthony Minghella The English Patient Truly Madly Deeply",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Minghella",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-03-19-arthur-c-clarke",
+      "date": "2008-03-19",
+      "topic": "deaths",
+      "text": "19 March saw **Arthur C. Clarke** die in Sri Lanka, aged 90. He wrote ***2001***, with Stanley Kubrick. In 1945 he had written a piece to say that if you put a thing up in the sky, at just the right height, it would go round as fast as we do, and stay **there**, and you could bounce a telephone call off it. That is how it is done. He went to live in Ceylon because he liked going **under** the water. He did a programme called *Arthur C. Clarke's Mysterious World*, and a good many of us were rather frightened of it. At his birthday, in December, he had made a recording for everybody, to say **goodbye**.",
+      "wiki": "Arthur C. Clarke",
+      "youtube": "Arthur C. Clarke Mysterious World opening",
+      "source": "https://en.wikipedia.org/wiki/Arthur_C._Clarke",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-03-19-paul-scofield",
+      "date": "2008-03-19",
+      "topic": "deaths",
+      "text": "19 March saw **Paul Scofield** die, aged 86, and it was the same day as Arthur C. Clarke. Not many people have ever been better at **Shakespeare**. He was **Sir Thomas More**, in *A Man for All Seasons*, on the stage in New York, and then in the film, and he won the **Oscar** for it. He did not make a fuss. They wanted to give him a knighthood in 1968, and 1974, and 1987, and he said no, thank you, all three **times**. In the war they would not have him in the army, as he had crossed **toes**, and could not wear the boots. He told somebody that he had been very ashamed.",
+      "wiki": "Paul Scofield",
+      "youtube": "Paul Scofield A Man for All Seasons",
+      "source": "https://en.wikipedia.org/wiki/Paul_Scofield",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-03-20-brian-wilde",
+      "date": "2008-03-20",
+      "topic": "deaths",
+      "text": "20 March saw **Brian Wilde** die, aged 80. He was **Mr Barrowclough** in ***Porridge***, and he was the nice one. He would not have hurt anybody, and Ronnie Barker could get him to do anything at all. Then he was **Foggy** in *Last of the Summer Wine*, and he did that on and off for twenty-one **years**. He was very tall. He had a **face** like a wet afternoon, and it was on the television, one way and another, for forty years. He had been brought up in **Devon** and Hertfordshire. We still think of him in the uniform, saying that he did not think that they ought to.",
+      "wiki": "Brian Wilde",
+      "youtube": "Brian Wilde Barrowclough Porridge Foggy",
+      "source": "https://en.wikipedia.org/wiki/Brian_Wilde",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-03-27-terminal-5",
+      "date": "2008-03-27",
+      "topic": "business",
+      "text": "27 March saw **Terminal 5** open, at Heathrow. It had cost £4 billion, and there had been twenty years of it, and the longest **inquiry** that we have ever had. The Queen had been to say that it was open a fortnight before. The first people came in from Hong Kong at ten to five in the morning. Then the **bags** stopped. The men who worked there could not find anywhere to park, and the **computers** went wrong. In ten days there were 42,000 bags that did not go with the people they belonged to, and five hundred flights that did not go at **all**. Two of the men in charge had to leave.",
+      "wiki": "Heathrow Terminal 5",
+      "youtube": "Heathrow Terminal 5 opening chaos bags 2008",
+      "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-03-30-wrestlemania-24",
+      "date": "2008-03-30",
+      "topic": "wrestling",
+      "text": "30 March saw **Ric Flair** lose, out of doors, in Florida, and that meant that he had to stop. He was 59. He had been a champion sixteen times, and some people make it **more**. It was Shawn Michaels who beat him, and he had been told that the next one that he lost would be the **last**. The same night **Floyd Mayweather**, who had just beaten Ricky Hatton, fought the **Big Show**, who is about three times the size of him, and he won, too. The **Undertaker** beat Edge by holding on to him until he gave up, and that made sixteen that he had won at *WrestleMania*, and none lost. More than a million people paid to **watch**.",
+      "wiki": "WrestleMania XXIV",
+      "youtube": "WrestleMania 24 Shawn Michaels Ric Flair I'm sorry I love you",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_XXIV",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ric Flair"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20080309/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mercy",
+          "by": "Duffy"
+        },
+        {
+          "pos": 2,
+          "title": "What's It Gonna Be",
+          "by": "H \"Two\" O featuring Platnum"
+        },
+        {
+          "pos": 3,
+          "title": "Rockstar",
+          "by": "Nickelback"
+        },
+        {
+          "pos": 4,
+          "title": "Stop and Stare",
+          "by": "OneRepublic"
+        },
+        {
+          "pos": 5,
+          "title": "Come On Girl",
+          "by": "Taio Cruz featuring Luciana"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 8 March, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-army-of-two-is-no-1",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Army of Two",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Mario & Sonic at the Olympic Games",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Dr Kawashima's Brain Training",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Bully: Scholarship Edition",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Call of Duty 4: Modern Warfare",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 March 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 March 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20080307&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Vantage Point",
+          "by": "£1,454,636, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Other Boleyn Girl",
+          "by": "£954,994, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Game Plan",
+          "by": "£767,143, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Bank Job",
+          "by": "£668,456, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Accidental Husband",
+          "by": "£491,494, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gran Turismo 5 Prologue",
+    "developer": "Polyphony Digital",
+    "publisher": "Sony",
+    "platforms": [
+      "PlayStation 3"
+    ],
+    "genre": "Racing",
+    "headline": "The One That You Buy While You Wait",
+    "gameplay": "It is not *Gran Turismo 5*. It is what they had finished of it. There are some very beautiful **cars**, and you can get in, and look about, and all the dials work, and there is a mirror with the road behind you in it. You can have sixteen of them on the track at once. One of the places is **London**. Another goes up by the Eiger, and it was a footpath, and they have made it into a **road**. You must slow down for the corners, and you will not. It is for people who do not think that it is funny to **crash**.",
+    "reception": "The critics liked it very much, and said that there was not a great deal **of** it.",
+    "impact": "A million had been ordered before it was even in the shops here. It went straight to number one. It sold five million altogether, and nothing on that machine did better except the **real** one, when they had done it.",
+    "wiki": "Gran Turismo 5 Prologue",
+    "youtube": "Gran Turismo 5 Prologue trailer London",
+    "source": "https://en.wikipedia.org/wiki/Gran_Turismo_5_Prologue"
+  }
+};
+window.ALL_DATA['2008-04'] = {
+  "month": "2008-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-04-05-grand-national",
+      "date": "2008-04-05",
+      "topic": "sport",
+      "text": "5 April saw a horse called **Comply or Die** win the Grand National, at Aintree. He was ridden by **Timmy Murphy**, from Ireland, who had been round in ten of them already and had never won. There were forty horses. The favourite for weeks had been *Cloudy Lane*, and then just before they set off everybody changed their minds, and there were two favourites, at 7 to 1. He won by four lengths, from *King John's Castle*, which is a good name for a horse, but it takes a long time to shout. It is a better system when you have your pound on the one with the silly **name**.",
+      "wiki": "2008 Grand National",
+      "youtube": "2008 Grand National Comply or Die",
+      "source": "https://en.wikipedia.org/wiki/2008_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-04-05-charlton-heston",
+      "date": "2008-04-05",
+      "topic": "deaths",
+      "text": "5 April saw **Charlton Heston** die, at eighty-four. He was Moses in *The Ten Commandments*, and he was *Ben-Hur*, with the chariots, and they gave him the Oscar for that. Then there was *Planet of the Apes*, where he finds out where he has been all the **time**. Nobody else could have worn so little and looked so much in charge. He had spoken up for civil rights when he was younger. Later on he was the president of the people in America who like **guns**, for five years, and he held a rifle over his head and said that they could have it from his cold, dead hands. He had told everybody about the Alzheimer's himself.",
+      "wiki": "Charlton Heston",
+      "youtube": "Charlton Heston Ben-Hur chariot race",
+      "source": "https://en.wikipedia.org/wiki/Charlton_Heston",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-04-06-olympic-torch",
+      "date": "2008-04-06",
+      "topic": "politics",
+      "text": "6 April saw the Olympic **torch** come through London, on the way to China. It was going round the world, and it was supposed to be a cheerful sort of thing. But there were a great many people in the streets who were cross about **Tibet**, and it had to be put on a bus, and then they stopped the **bus**. The next day it went to Paris, and it was worse there, and the Chinese put it out themselves, several times, to keep it **safe**. They said afterwards that the people who had done it were despicable. You could not help feeling a bit sorry for whoever was holding it.",
+      "wiki": "2008 Summer Olympics torch relay",
+      "youtube": "2008 Olympic torch relay London protests",
+      "source": "https://en.wikipedia.org/wiki/2008_Summer_Olympics_torch_relay",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-04-07-mark-speight",
+      "date": "2008-04-07",
+      "topic": "deaths",
+      "text": "7 April saw **Mark Speight** go missing, and he was found some days later. He had taken his own life. He was forty-two. He had been on *SMart*, which was the children's art programme, for fourteen years, and he had met his fiancée, **Natasha Collins**, on another programme, called *See It Saw It*. She had died in January, and it was he who had found her. He had left school at sixteen to draw cartoons, and he got into television by building the sets. He used to do a thing for children who painted on **pavements**, too, for a charity. A good many people who are grown up now can draw because of him.",
+      "wiki": "Mark Speight",
+      "youtube": "Mark Speight SMart CBBC",
+      "source": "https://en.wikipedia.org/wiki/Mark_Speight",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-04-11-mario-kart-wii",
+      "date": "2008-04-11",
+      "topic": "games",
+      "text": "11 April saw ***Mario Kart Wii*** come out here, and it came with a **steering wheel**. It was white, and it was plastic, and it was not joined on to anything. You put the controller in the middle, and held it up in front of you, and leaned. There were motorbikes as well as go-karts, this time, and there were twelve of you in a race, and a **baby** might win it. The people who write about games did not like how unfair it was. Whoever is at the back gets the best things to throw. That is why your aunt could play it. It sold thirty-seven **million**.",
+      "wiki": "Mario Kart Wii",
+      "youtube": "Mario Kart Wii gameplay Wii Wheel",
+      "source": "https://en.wikipedia.org/wiki/Mario_Kart_Wii",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-04-25-humphrey-lyttelton",
+      "date": "2008-04-25",
+      "topic": "deaths",
+      "text": "25 April saw **Humphrey Lyttelton** die, at eighty-six. He was the chairman of *I'm Sorry I Haven't a Clue*, on the wireless, and he always sounded as if he would sooner have been somewhere else. He read out the rudest things that have ever been on Radio 4, and you could never prove **it**. He had been a Guards officer, and he went ashore at Salerno with a pistol in one hand and a **trumpet** in the other. *Bad Penny Blues* was his, in 1956. He hated the telephone, and if anybody found out the number he had it changed. People started leaving flowers at **Mornington Crescent** station.",
+      "wiki": "Humphrey Lyttelton",
+      "youtube": "Humphrey Lyttelton I'm Sorry I Haven't a Clue",
+      "source": "https://en.wikipedia.org/wiki/Humphrey_Lyttelton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-04-26-fritzl-case",
+      "date": "2008-04-26",
+      "topic": "politics",
+      "text": "26 April saw a man called **Josef Fritzl** arrested, in a town in Austria called Amstetten. He had kept his own daughter, **Elisabeth**, in a cellar underneath the house for twenty-four years, and he had told the police that she had joined a cult. It only came out because one of the children down there was very ill, and had to go to the **hospital**, and the doctor there thought that something was not right. He pleaded guilty to all of it, the year after, and they sent him to prison for life. There is nothing else that anybody needs to know about him.",
+      "wiki": "Fritzl case",
+      "youtube": "Amstetten 2008 news report",
+      "source": "https://en.wikipedia.org/wiki/Fritzl_case",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-04-27-backlash",
+      "date": "2008-04-27",
+      "topic": "wrestling",
+      "text": "27 April saw *Backlash*, in **Baltimore**. There were four of them after the big belt, all at the same time, and it was Randy Orton's to begin with. He had been going round saying that it was the Age of **Orton**. Then there were John Cena, and JBL, who is a very rich Texan, or he is on Mondays, and **Triple H**, and it was Triple H who went home with it. The Undertaker beat Edge again. Also, the Big Show met the Great Khali, and they are both about the size of a wardrobe, and one of them picked the other one **up**, and put him down.",
+      "wiki": "Backlash (2008)",
+      "youtube": "WWE Backlash 2008 Triple H Orton Cena JBL",
+      "source": "https://en.wikipedia.org/wiki/Backlash_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-04-29-albert-hofmann",
+      "date": "2008-04-29",
+      "topic": "deaths",
+      "text": "29 April saw **Albert Hofmann** die, in Switzerland, at a hundred and two. He was a chemist, and he is the man who found LSD. He had made it before the war, and put it away for five **years**. Then he got it out again, in 1943, and some of it got into him by accident, and he went rather peculiar. Most people would have washed their hands. He waited three days and took some on **purpose**, and it was a good deal more than he needed, and then he tried to go home on his bicycle. He wrote a book about it all, and he called it his **problem child**.",
+      "wiki": "Albert Hofmann",
+      "youtube": "Albert Hofmann LSD bicycle day",
+      "source": "https://en.wikipedia.org/wiki/Albert_Hofmann",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20080413/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "American Boy",
+          "by": "Estelle featuring Kanye West"
+        },
+        {
+          "pos": 2,
+          "title": "Black & Gold",
+          "by": "Sam Sparro"
+        },
+        {
+          "pos": 3,
+          "title": "Low",
+          "by": "Flo Rida featuring T-Pain"
+        },
+        {
+          "pos": 4,
+          "title": "4 Minutes",
+          "by": "Madonna featuring Justin Timberlake"
+        },
+        {
+          "pos": 5,
+          "title": "Touch My Body",
+          "by": "Mariah Carey"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 12 April, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/?p=111803",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mario Kart Wii",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Gran Turismo 5 Prologue",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Mario & Sonic at the Olympic Games",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Pro Evolution Soccer 2008",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Rainbow Six: Vegas 2",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 April 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 April 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20080404&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "27 Dresses",
+          "by": "£1,028,661, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Son of Rambow",
+          "by": "£897,089, new"
+        },
+        {
+          "pos": 3,
+          "title": "Step Up 2: The Streets",
+          "by": "£884,829, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Never Back Down",
+          "by": "£845,530, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Spiderwick Chronicles",
+          "by": "£826,099, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Grand Theft Auto IV",
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360"
+    ],
+    "genre": "Action-adventure",
+    "headline": "A man gets off a boat and his cousin rings him up",
+    "gameplay": "You are **Niko**, who has been in a war, in the east of Europe, and has come to start again. It is New York, only they call it **Liberty City**. Your cousin has told you that he is doing very well, and he is not. He has a taxi firm. You steal cars, and do jobs for unpleasant men, and hide behind things and shoot. And you have a mobile telephone, and it **rings**. It is generally somebody who wants to go bowling. If you go, they like you more. You can also drink too much, and try to drive.",
+    "reception": "Nearly everybody gave it full marks, and there was a good deal of fuss about the drinking and driving.",
+    "impact": "It sold **631,000** here in a day, which was more than anything had. In a week it had taken more than $500 million. It was made in Scotland, by people who have never let you win at **bowling**.",
+    "wiki": "Grand Theft Auto IV",
+    "youtube": "Grand Theft Auto IV gameplay PS3",
+    "source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_IV",
+    "also": [
+      "Rockstar North"
+    ]
+  }
+};
+window.ALL_DATA['2008-05'] = {
+  "month": "2008-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-05-01-boris-johnson-mayor",
+      "date": "2008-05-01",
+      "topic": "politics",
+      "text": "1 May saw **Boris Johnson** become the Mayor of London. Most people knew him from *Have I Got News for You*, where he did not seem to know what was going on, and was much cleverer about it than he **looked**. He beat Ken Livingstone, who had been it ever since there was one. The Conservatives had not had charge of London since 1977. He said that he would get rid of the long bendy **buses**, and bring back one that you could jump on the back of. The bicycles that everybody calls after him were **Ken's** idea.",
+      "wiki": "2008 London mayoral election",
+      "youtube": "Boris Johnson wins London mayor 2008",
+      "source": "https://en.wikipedia.org/wiki/2008_London_mayoral_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Boris Johnson"
+      ]
+    },
+    {
+      "id": "2008-05-02-cyclone-nargis",
+      "date": "2008-05-02",
+      "topic": "politics",
+      "text": "2 May saw a **cyclone** come ashore in Burma, and it was the worst thing of the kind that has ever happened there. It pushed the sea forty kilometres up the **Irrawaddy**, where it is all flat, and a great many people live. At least 138,000 of them died, and that may not be all, because it was said that the men in charge had stopped **counting**. They were generals, and they did not care for visitors. The other countries wanted to send food, and tents, and doctors, and for days they would not have them. Then ten days afterwards there was the earthquake, next door in **China**.",
+      "wiki": "Cyclone Nargis",
+      "youtube": "Cyclone Nargis Burma 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Cyclone_Nargis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-05-11-man-utd-league-title",
+      "date": "2008-05-11",
+      "topic": "sport",
+      "text": "11 May saw **Manchester United** win the League again. It had gone on until the very last day, and they and Chelsea had started it with the same number of **points**. It was their tenth since it was called the Premier League, and their seventeenth altogether. At the other end of the table there was Derby County, who had won **once**, all season, and had got eleven points. Nobody has ever done worse. Their supporters kept on turning up, and that ought to be worth something. A man would need to be fond of his **scarf**.",
+      "wiki": "2007–08 Premier League",
+      "youtube": "Manchester United 2008 title Wigan Giggs",
+      "source": "https://en.wikipedia.org/wiki/2007–08_Premier_League",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-05-12-sichuan-earthquake",
+      "date": "2008-05-12",
+      "topic": "politics",
+      "text": "12 May saw an **earthquake** in Sichuan, in China, at half past two in the afternoon. It was an 8. They felt it in Peking and in Shanghai, where the office blocks were swaying, and even in Bangkok. More than **69,000** people were killed. It was the time of day when the children were at school, and a great many of the schools came down, and the parents wanted to know why it was the **schools**. It brought two hundred thousand landslides with it, and some of those blocked up the rivers, and made more than eight hundred new lakes, and then everybody had to worry about **them**.",
+      "wiki": "2008 Sichuan earthquake",
+      "youtube": "2008 Sichuan earthquake news",
+      "source": "https://en.wikipedia.org/wiki/2008_Sichuan_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-05-17-fa-cup-portsmouth",
+      "date": "2008-05-17",
+      "topic": "sport",
+      "text": "17 May saw **Portsmouth** win the FA Cup, for the first time since 1939. They had beaten Cardiff City 1–0. **Kanu** got it, after thirty-seven minutes, and he did not look as if he was hurrying. They had won nearly every other round 1–0 as well, so nobody could say that they had not been warned. Cardiff had not won it since 1927. There were 89,874 people there, and it is still the most that there have ever been at the new Wembley for a football match. It is not thought to have been much talked about in **Southampton**.",
+      "wiki": "2008 FA Cup final",
+      "youtube": "2008 FA Cup final Portsmouth Cardiff Kanu",
+      "source": "https://en.wikipedia.org/wiki/2008_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-05-18-judgment-day",
+      "date": "2008-05-18",
+      "topic": "wrestling",
+      "text": "18 May saw *Judgment Day*, in **Omaha**. They shut Triple H and Randy Orton up in a cage, so that nobody could interfere, and it was Triple H who won, and he kept his belt. The other belt had nobody in it at all. The **Undertaker** and Edge had to fight for it, and Edge was counted out, so the Undertaker had won. And he did not get the belt. You cannot win it by counting, it is in the **rules**. It is the only sport where the small print does the most **damage**.",
+      "wiki": "WWE Judgment Day (2008)",
+      "youtube": "WWE Judgment Day 2008 Triple H Orton steel cage",
+      "source": "https://en.wikipedia.org/wiki/WWE_Judgment_Day_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-05-21-champions-league-final-moscow",
+      "date": "2008-05-21",
+      "topic": "sport",
+      "text": "21 May saw **Manchester United** and Chelsea play for the European Cup, in Moscow, and it was the first time that it had been two English sides. It finished 1–1. Ronaldo had scored, with his head, and then Lampard. Didier Drogba was sent off for a **slap**. So it was penalties, and Ronaldo missed. All that **John Terry** had to do was put his in, and Chelsea had won it. He ran up, and his foot went from under him, and it hit the post. Then Anelka's was saved. It was fifty years since the **Munich** aeroplane. Terry has had to look at that film ever since.",
+      "wiki": "2008 UEFA Champions League final",
+      "youtube": "2008 Champions League final John Terry slip penalty",
+      "source": "https://en.wikipedia.org/wiki/2008_UEFA_Champions_League_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-05-22-indiana-jones-crystal-skull",
+      "date": "2008-05-22",
+      "topic": "film",
+      "text": "22 May saw **Indiana Jones** come back, after nineteen years. It was called *Indiana Jones and the Kingdom of the Crystal Skull*, and that will not go on a bus ticket. It was 1957 now, and it was Russians instead of Nazis, and **Karen Allen** was in it again, and he had got a **son**. Then somebody lets off an atomic bomb, and he gets into a **refrigerator**, and shuts the door. It is lead-lined. It does him no harm. After that there was a man from **space**. It made $786 million, and some people have still not forgiven **anybody**.",
+      "wiki": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "youtube": "Indiana Jones and the Kingdom of the Crystal Skull trailer",
+      "source": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Kingdom_of_the_Crystal_Skull",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-05-24-eurovision-belgrade",
+      "date": "2008-05-24",
+      "topic": "music",
+      "text": "24 May saw **Russia** win the Eurovision Song Contest, in Belgrade. It was a man called Dima Bilan, and he had somebody skating round him while he sang it, and that was **Plushenko**, who had a gold medal for it. The skating was very good. We had sent **Andy Abraham**, who used to be on the bins, and he sang very nicely, and he came last. Ireland had sent a turkey. It was a puppet, called **Dustin**, and he did not get to the final. It was Terry Wogan's last one. He had been getting crosser about the voting, and he had been doing it since he was **young**.",
+      "wiki": "Eurovision Song Contest 2008",
+      "youtube": "Eurovision 2008 Andy Abraham Even If",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2008",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dima Bilan",
+        "Andy Abraham",
+        "Terry Wogan"
+      ]
+    },
+    {
+      "id": "2008-05-25-phoenix-mars",
+      "date": "2008-05-25",
+      "topic": "science",
+      "text": "25 May saw a thing called **Phoenix** come down on Mars, near the top, where it is cold. It had a parachute, and then it had legs. It had an arm as well, for digging, and it dug a little trench, and there were some bright bits in the bottom of it, about as big as **dice**. Four days later they had gone. That was how they knew that it was **ice**. They had come four hundred and twenty million dollars to watch something melt. Also, it looked up, and it was snowing. Then the winter came on, and there was not enough sun to keep it going, and it stopped, in **November**.",
+      "wiki": "Phoenix (spacecraft)",
+      "youtube": "NASA Phoenix Mars landing 2008",
+      "source": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-05-28-beryl-cook",
+      "date": "2008-05-28",
+      "topic": "deaths",
+      "text": "28 May saw **Beryl Cook** die, in Plymouth, at eighty-one. She painted large ladies having a nice **time**. They were in the pub, or out on a hen night, or in the shops, or having a picnic. She had a guest house on the Hoe, and she had no lessons, and she did the first ones on bits of driftwood. One of the guests told **somebody**. The people in charge of Art would not have her in at any price. She was very **shy** herself, and you would not have guessed it from the pictures.",
+      "wiki": "Beryl Cook",
+      "youtube": "Beryl Cook painter documentary",
+      "source": "https://en.wikipedia.org/wiki/Beryl_Cook",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-05-31-george-sampson",
+      "date": "2008-05-31",
+      "topic": "music",
+      "text": "31 May saw a boy called **George Sampson** win *Britain's Got Talent*. He was fourteen, and he danced to *Singin' in the Rain*, and they had got a machine that rained on him. It was the noisy one, out of the **motor car** advertisement. He had been in for it the year **before**. There were two boys called Signature who came second. The week after, the record went to number one, by some people called Mint Royale, and they had put it out three years **before**, when it got to number twenty. Nobody told them that it needed a wet **child**.",
+      "wiki": "George Sampson",
+      "youtube": "George Sampson Singin in the Rain Britain's Got Talent",
+      "source": "https://en.wikipedia.org/wiki/George_Sampson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Singin' in the Rain (song)",
+        "Mint Royale"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20080511/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "4 Minutes",
+          "by": "Madonna featuring Justin Timberlake"
+        },
+        {
+          "pos": 2,
+          "title": "Wearing My Rolex",
+          "by": "Wiley"
+        },
+        {
+          "pos": 3,
+          "title": "Black & Gold",
+          "by": "Sam Sparro"
+        },
+        {
+          "pos": 4,
+          "title": "Heartbreaker",
+          "by": "will.i.am featuring Cheryl Cole"
+        },
+        {
+          "pos": 5,
+          "title": "Love in This Club",
+          "by": "Usher featuring Young Jeezy"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 17 May, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-gta-4-drops-41",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Grand Theft Auto IV",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Mario Kart Wii",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Mario & Sonic at the Olympic Games",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Wii Play",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (2–4 May 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 2–4 May 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20080502&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Iron Man",
+          "by": "£5,465,103, new"
+        },
+        {
+          "pos": 2,
+          "title": "Forgetting Sarah Marshall",
+          "by": "£1,328,895, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Nim's Island",
+          "by": "£820,218, new"
+        },
+        {
+          "pos": 4,
+          "title": "Made of Honor",
+          "by": "£749,611, new"
+        },
+        {
+          "pos": 5,
+          "title": "The Eye",
+          "by": "£366,298, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Race Driver: GRID",
+    "developer": "Codemasters",
+    "publisher": "Codemasters",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "PC"
+    ],
+    "genre": "Racing",
+    "headline": "You hit the wall, and then you have not hit it",
+    "gameplay": "You have your own racing team, and you are the driver, because nobody else has **applied**. You do a few jobs for other people first, for the money. Then you can hire somebody to go round with you. You race all over the world, in Milan, and in San Francisco, and up a mountain in Japan, and there is a **demolition derby**. At the end of each season you do Le Mans. And if you go into a wall, you can press a button, and it goes back **ten seconds**, and you did not. You only get so many of those.",
+    "reception": "*Edge* said that it blew the cobwebs out of the whole thing. It won a **BAFTA**, for sport.",
+    "impact": "It was made in **Warwickshire**. They did another one, five years afterwards. Nobody has managed the button in a real **car**.",
+    "wiki": "Race Driver: Grid",
+    "youtube": "Race Driver GRID gameplay",
+    "source": "https://en.wikipedia.org/wiki/Race_Driver:_Grid",
+    "also": [
+      "Codemasters"
+    ]
+  }
+};
+window.ALL_DATA['2008-06'] = {
+  "month": "2008-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-06-01-yves-saint-laurent",
+      "date": "2008-06-01",
+      "topic": "deaths",
+      "text": "1 June saw **Yves Saint Laurent** die, in Paris, at seventy-one. He was twenty-one when Dior died, and they put him in charge of the whole **lot**. Then the army sent for him, and he had nineteen days of it, and it made him **ill**, and he was in the hospital when he heard that his job had gone, so he took them to court, and won, and started again with his own name on the door. He put women into a dinner **jacket**, and trousers with it, and that was 1966, and in one restaurant they would not let them in. There was the dress with the coloured squares, like the painting. He is supposed to have been the last of the **grand** ones.",
+      "wiki": "Yves Saint Laurent (designer)",
+      "youtube": "Yves Saint Laurent Le Smoking documentary",
+      "source": "https://en.wikipedia.org/wiki/Yves_Saint_Laurent_(designer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-06-02-bo-diddley",
+      "date": "2008-06-02",
+      "topic": "deaths",
+      "text": "2 June saw **Bo Diddley** die, at seventy-nine. He had a guitar that was oblong, and he had one **rhythm**. It goes bom, ba-bom, ba-bom, bom-bom, and everybody else has borrowed it. He had learnt the violin to start with. In 1955 he was on the *Ed Sullivan Show*, and they had asked him to do *Sixteen Tons*, and he did the one with his own name in it, and Mr Sullivan was **furious**, and said that he would not last six months. He sold the rights in his songs for hardly anything, and went years without being paid. Then he was a deputy **sheriff**, for a bit, in New Mexico.",
+      "wiki": "Bo Diddley",
+      "youtube": "Bo Diddley Ed Sullivan Show 1955",
+      "source": "https://en.wikipedia.org/wiki/Bo_Diddley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-06-05-frank-blackmore",
+      "date": "2008-06-05",
+      "topic": "deaths",
+      "text": "5 June saw **Frank Blackmore** die, at ninety-two. He invented the mini **roundabout**. He was born in Algeria, where his father was a missionary, and then he was in the RAF in the war, and once he had to put an aeroplane down on a beach in Scotland, and they gave him a medal. After that he did **roads**. He found that if you bent the way in, everybody would have to slow down, and they did. Then he made one so small that it was only paint. Nobody knows who goes first at them, even now, and everybody waves. They gave him an **OBE**, all the same.",
+      "wiki": "Frank Blackmore",
+      "youtube": "mini roundabout Swindon Magic Roundabout",
+      "source": "https://en.wikipedia.org/wiki/Frank_Blackmore",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2008-06-12-david-davis-resigns",
+      "date": "2008-06-12",
+      "topic": "politics",
+      "text": "12 June saw **David Davis** walk out of Parliament on purpose. He was the Shadow Home Secretary, and nobody had asked him to **go**. The government wanted to be able to lock people up for forty-two days without saying what they had done, and he thought that it was a disgrace, and so he gave up his seat, and said that he would stand for it again, and everybody could argue about it. But Labour said that they would not play, and neither would the Liberal Democrats. So he had to have an election against **himself**, more or less. His own side were very polite about it, and gave his job to somebody **else**.",
+      "wiki": "David Davis (British politician)",
+      "youtube": "David Davis resigns 42 days 2008",
+      "source": "https://en.wikipedia.org/wiki/David_Davis_(British_politician)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2008 Haltemprice and Howden by-election"
+      ]
+    },
+    {
+      "id": "2008-06-17-cyd-charisse",
+      "date": "2008-06-17",
+      "topic": "deaths",
+      "text": "17 June saw **Cyd Charisse** die, at eighty-six. She had the best **legs** in Hollywood, and they were supposed to have been insured for five million dollars. She had had polio when she was little, and they sent her to dancing to get her strong again. She danced with Fred Astaire, and with **Gene Kelly**, and there is a bit in *Singin' in the Rain* where she does not say anything at all, and you forget who else is in it. The name was her brother's fault. He was trying to say *Sis*. After that she got married to a man whose own name was **Charisse**, so that was all right.",
+      "wiki": "Cyd Charisse",
+      "youtube": "Cyd Charisse Singin' in the Rain Broadway Melody",
+      "source": "https://en.wikipedia.org/wiki/Cyd_Charisse",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-06-22-george-carlin",
+      "date": "2008-06-22",
+      "topic": "deaths",
+      "text": "22 June saw **George Carlin** die, at seventy-one. He was an American, and he was very funny, and he was nearly always cross. He had made a list of seven **words** that you could not say on the television. Then he said them, on a stage, and they arrested him for it. Later on somebody played it on the wireless, and that went all the way to the **Supreme Court**, and nine judges had to **think** about them. You will have heard him, too, if you had small children, in America. He told the stories on *Thomas the Tank* **Engine**.",
+      "wiki": "George Carlin",
+      "youtube": "George Carlin seven words you can never say on television",
+      "source": "https://en.wikipedia.org/wiki/George_Carlin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2008-06-27-bill-gates-leaves",
+      "date": "2008-06-27",
+      "topic": "tech",
+      "text": "27 June saw **Bill Gates** have his last proper day at Microsoft. He had started it with Paul Allen, when he was nineteen, and he had left Harvard to do it, without finishing. The first program that he ever wrote was noughts and **crosses**. Before Microsoft the two of them had a business that counted motor cars, and nobody remembers that one. He was going off to give his money **away**, on things like malaria and polio, and there is so much of it that it is quite hard work. He stayed on as chairman. Your computer still wanted to restart itself just when you were **busy**.",
+      "wiki": "Bill Gates",
+      "youtube": "Bill Gates last day at Microsoft video",
+      "source": "https://en.wikipedia.org/wiki/Bill_Gates",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-06-27-mandela-90th-concert",
+      "date": "2008-06-27",
+      "topic": "music",
+      "text": "27 June saw a birthday party for **Nelson Mandela**, in Hyde Park. He was nearly ninety. They let in 46,664 people, because his number in the prison had been **466/64**, and it was £65 to get in. There had been one for him at Wembley, twenty years before, and he could not come to that, because he was still locked up. This time he walked out on the stage, and said a few words, and everybody **roared**. Will Smith introduced it, with his wife. Amy Winehouse was there, and there was Leona Lewis, and a choir from Soweto. He did not have to blow anything **out**.",
+      "wiki": "Nelson Mandela 90th Birthday Tribute",
+      "youtube": "Mandela 90th birthday concert Hyde Park Amy Winehouse",
+      "source": "https://en.wikipedia.org/wiki/Nelson_Mandela_90th_Birthday_Tribute",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-06-29-euro-2008-final",
+      "date": "2008-06-29",
+      "topic": "sport",
+      "text": "29 June saw **Spain** win the European Championship, in Vienna. They had beaten Germany 1–0, and it was **Fernando Torres**, after thirty-three minutes. They had not won anything since 1964, and everybody used to say that they would always make a mess of it, and after this one they hardly stopped **winning**. None of our lot had got there. England had been expected to, and had not. In one of the semi-finals there was a thunderstorm, and the television went off all over the **world**, and by the time it came back the Germans had scored. You could just sit and watch the football, for once.",
+      "wiki": "UEFA Euro 2008 final",
+      "youtube": "Euro 2008 final Spain Germany Torres goal",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "UEFA Euro 2008"
+      ]
+    },
+    {
+      "id": "2008-06-29-night-of-champions",
+      "date": "2008-06-29",
+      "topic": "wrestling",
+      "text": "29 June saw *Night of Champions*, in **Dallas**, and the idea was that every belt they had got would be fought for, all on the one night. There were eight of them. People had been swapped about between the programmes the week before, and so nobody was sure which belt belonged **where**. Triple H beat **John Cena**. Edge beat Batista, and Edge kept his as well, and then the very next night on the television he lost it, to a man called **CM Punk**, who had a piece of paper in a briefcase that said that he could have a go whenever he **liked**. Edge was lying down already.",
+      "wiki": "Night of Champions (2008)",
+      "youtube": "WWE Night of Champions 2008 Triple H Cena",
+      "source": "https://en.wikipedia.org/wiki/Night_of_Champions_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "CM Punk"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20080608/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Singin' in the Rain",
+          "by": "Mint Royale"
+        },
+        {
+          "pos": 2,
+          "title": "Take a Bow",
+          "by": "Rihanna"
+        },
+        {
+          "pos": 3,
+          "title": "That's Not My Name",
+          "by": "The Ting Tings"
+        },
+        {
+          "pos": 4,
+          "title": "Warwick Avenue",
+          "by": "Duffy"
+        },
+        {
+          "pos": 5,
+          "title": "Closer",
+          "by": "Ne-Yo"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 7 June, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-lego-indy-knocks-down-gta",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "LEGO Indiana Jones: The Original Adventures",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Grand Theft Auto IV",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Race Driver: GRID",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Mario & Sonic at the Olympic Games",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Wii Play",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 June 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 June 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20080606&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sex and the City",
+          "by": "£3,085,231, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Indiana Jones and the Kingdom of the Crystal Skull",
+          "by": "£2,671,885, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Superhero Movie",
+          "by": "£851,353, new"
+        },
+        {
+          "pos": 4,
+          "title": "Prom Night",
+          "by": "£507,985, new"
+        },
+        {
+          "pos": 5,
+          "title": "Gone Baby Gone",
+          "by": "£351,127, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Metal Gear Solid 4: Guns of the Patriots",
+    "developer": "Kojima Productions",
+    "publisher": "Konami",
+    "platforms": [
+      "PlayStation 3"
+    ],
+    "genre": "Stealth",
+    "headline": "Snake has got old and his back hurts",
+    "gameplay": "You are **Snake** again, and something has gone wrong with him, and he has got old, all at once. There is one more job, and then he can stop. You go through other people's wars, and you try not to be **noticed** by either side. You have a suit that turns the colour of whatever you are lying on, like an octopus. He has nerves, as well. If it is too hot, or it smells, or people are after him, he goes to **pieces**, and he has to sit down and have a cigarette. There is an iPod, for the **music**.",
+    "reception": "Nearly everybody said it was the best thing on the machine. *Edge* gave it 8, and some people thought that there was more **film** in it than game.",
+    "impact": "It sold **six million**, and sold a good many PlayStations while it was about it. You could learn how to fight a robot, and still not know what it was **about**.",
+    "wiki": "Metal Gear Solid 4: Guns of the Patriots",
+    "youtube": "Metal Gear Solid 4 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_4:_Guns_of_the_Patriots"
+  }
+};
+window.ALL_DATA['2008-07'] = {
+  "month": "2008-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-07-02-operation-jaque",
+      "date": "2008-07-02",
+      "topic": "politics",
+      "text": "2 July saw fifteen people got out of the **jungle**, in Colombia, and one of them was *Ingrid Betancourt*, who had been going to stand for president when they took her, six years before. The army had done it. They did it without a shot. They got a **helicopter**, and dressed up as people who had come to help, and some of them wore Che Guevara T-shirts, and they had all been to **acting** lessons for a week and a half. They landed, and said that they had come to move the prisoners. And the people guarding them helped them on board. It was on the ground for twenty-two **minutes**. Then they told them.",
+      "wiki": "Operation Jaque",
+      "youtube": "Operation Jaque Ingrid Betancourt rescue",
+      "source": "https://en.wikipedia.org/wiki/Operation_Jaque",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-07-04-charles-wheeler",
+      "date": "2008-07-04",
+      "topic": "deaths",
+      "text": "4 July saw **Charles Wheeler** die, at eighty-five. He was a reporter for the BBC, and he had joined in **1947**, and he was abroad for it longer than anybody has ever been. They sent him to Berlin first of all, because his German was good. Then he was in Hungary, in 1956, and in India, and he was in America for all of the **civil rights**, and for Watergate, and got to do *Newsnight* as well. He stood in front of whatever it was and told you quietly how **bad** it had got. He was still at it when he died. There are not many of those.",
+      "wiki": "Charles Wheeler (journalist)",
+      "youtube": "Charles Wheeler BBC journalist tribute",
+      "source": "https://en.wikipedia.org/wiki/Charles_Wheeler_(journalist)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-07-06-nadal-federer-final",
+      "date": "2008-07-06",
+      "topic": "sport",
+      "text": "6 July saw the best game of **tennis** that anybody has ever seen, or so they say. It was the men's final at Wimbledon. *Roger Federer* had won it five times running, and **Rafael Nadal** won the first two sets, and then it rained, and Federer won the next two. It rained again. It went on for four hours and forty-eight minutes, and by the end it was nearly **dark**. Nadal got it, 9–7. They put a roof on the place the year after. People who had only sat down for ten minutes had missed their **tea**.",
+      "wiki": "2008 Wimbledon Championships – Men's singles final",
+      "youtube": "Nadal Federer 2008 Wimbledon final highlights",
+      "source": "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_–_Men's_singles_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-07-06-hamilton-silverstone",
+      "date": "2008-07-06",
+      "topic": "sport",
+      "text": "6 July saw **Lewis Hamilton** win the British Grand Prix, at Silverstone, in the wet. Everybody else was going off, and spinning round, and he went round as if he had been given a different **road**. He started fourth, and by the fifth lap he was in front, and he won it by sixty-eight seconds. *Nick Heidfeld* was second, and he had not done anything wrong. Rubens Barrichello was third, in a **Honda**, and that was the best that a Honda did all year. It is not often that the rain at Silverstone turns out to have been a good **idea**.",
+      "wiki": "2008 British Grand Prix",
+      "youtube": "Lewis Hamilton Silverstone 2008 wet race",
+      "source": "https://en.wikipedia.org/wiki/2008_British_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-07-06-dizzee-rascal-dance-wiv-me",
+      "date": "2008-07-06",
+      "topic": "music",
+      "text": "6 July saw **Dizzee Rascal** get to number one, and he had never had one before. It was called *Dance wiv Me*. He had been very serious, up to then, and a bit **alarming**, and the people who liked that sort of thing liked him very much. This was him asking a girl to dance. It had *Calvin Harris* on it, who is a tall Scotchman, and a man called Chrome. The record company that he used to be with had not wanted it, so he brought it out on his own **label**. It stayed there for four weeks. You could play it at a wedding. Your nan would have thought that he sounded quite **nice**.",
+      "wiki": "Dance wiv Me",
+      "youtube": "Dizzee Rascal Dance Wiv Me official video",
+      "source": "https://en.wikipedia.org/wiki/Dance_wiv_Me",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-07-10-haltemprice-by-election",
+      "date": "2008-07-10",
+      "topic": "politics",
+      "text": "10 July saw the **by-election** that David Davis had asked for, in Yorkshire. Labour had not come, and neither had the Liberal Democrats. But everybody else had. There were **twenty-six** of them, which was the most that there had ever been, and it must have been a long piece of paper. There was David Icke, who had nothing written next to his name. One man had shut his market stall in **Northampton** for a month to come and do it. Davis got 71.6 per cent. About a third of the people went and voted. He was back where he had started, and somebody else had got his **desk**.",
+      "wiki": "2008 Haltemprice and Howden by-election",
+      "youtube": "Haltemprice and Howden by-election 2008 David Davis",
+      "source": "https://en.wikipedia.org/wiki/2008_Haltemprice_and_Howden_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "David Davis (British politician)"
+      ]
+    },
+    {
+      "id": "2008-07-10-mamma-mia-film",
+      "date": "2008-07-10",
+      "topic": "film",
+      "text": "10 July saw *Mamma Mia!* open at the pictures. It is the one with all the **Abba** in it. There is a girl getting married on a Greek island, and she has got three men who might be her father, and she asks them all. **Meryl Streep** is the mother, and has a hotel. The other thing about it is *Pierce Brosnan*, who sings. The people who write for the papers were not **kind**. One said a water buffalo, and one said a donkey, and one said a wounded raccoon. It cost fifty-two million dollars. Everybody's mother went, and then she went **again**.",
+      "wiki": "Mamma Mia! (film)",
+      "youtube": "Mamma Mia! film trailer 2008",
+      "source": "https://en.wikipedia.org/wiki/Mamma_Mia!_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-07-11-iphone-3g-app-store",
+      "date": "2008-07-11",
+      "topic": "tech",
+      "text": "11 July saw the second **iPhone** come out, in twenty-two countries, all on the one day. It was quicker than the first one, and it knew where you **were**. But the thing that mattered had been the day before, and that was a **shop**, only it was inside the telephone. It was called the App Store, and it opened with five hundred things in it. They were little programs, and you pressed one, and you had got it. There turned out to be more than two million of them, in the end. Nobody has ever got to the bottom of the **list**.",
+      "wiki": "IPhone 3G",
+      "youtube": "iPhone 3G launch 2008 App Store",
+      "source": "https://en.wikipedia.org/wiki/IPhone_3G",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "App Store (Apple)"
+      ]
+    },
+    {
+      "id": "2008-07-14-hugh-lloyd",
+      "date": "2008-07-14",
+      "topic": "deaths",
+      "text": "14 July saw **Hugh Lloyd** die, at eighty-five. He had a sad face, and he was in nearly everything. He is the other man in *The Blood Donor*, with **Tony Hancock**, and he is the one who goes off with the wine gums. He had started on the newspaper in Chester. Then he was in one with Terry Scott, called *Hugh and I*, and after that the two of them were in one where they were garden **gnomes**. He was in Hancock's programme twenty-five times altogether, and it is the wine gums that people **remembered**.",
+      "wiki": "Hugh Lloyd",
+      "youtube": "Hugh Lloyd Hancock The Blood Donor",
+      "source": "https://en.wikipedia.org/wiki/Hugh_Lloyd",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2008-07-20-great-american-bash",
+      "date": "2008-07-20",
+      "topic": "wrestling",
+      "text": "20 July saw *The Great American Bash*, in **New York**, more or less. Triple H beat Edge, and kept his belt, and Edge had only been married two days before. It was to **Vickie Guerrero**, who was in charge of the programme, and it had been off, and then on again. CM Punk and Batista had a match and nobody won it. *Shawn Michaels* and Chris Jericho had one, too, and Michaels had a cut over his **eye**, and Jericho would not leave it alone. They stopped it, in the end, and gave it to Jericho. It did not make anybody like him any **better**.",
+      "wiki": "The Great American Bash (2008)",
+      "youtube": "WWE Great American Bash 2008 Jericho Michaels",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-07-21-karadzic-arrested",
+      "date": "2008-07-21",
+      "topic": "politics",
+      "text": "21 July saw it given out that they had caught **Radovan Karadžić**. He had been in charge of the Serbs in Bosnia, in the war, and he had been hiding for **twelve** years. He had been in Belgrade. He had grown a big **beard**, and called himself *Dr Dabić*, and he was doing alternative **medicine**. He had cards printed. They took him to The Hague, and it was a very long trial, and it was for Srebrenica, among the rest. In the end he got life. He is doing it on the **Isle of Wight**.",
+      "wiki": "Radovan Karadžić",
+      "youtube": "Radovan Karadzic arrested disguise Dragan Dabic",
+      "source": "https://en.wikipedia.org/wiki/Radovan_Karadžić",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-07-22-estelle-getty",
+      "date": "2008-07-22",
+      "topic": "deaths",
+      "text": "22 July saw **Estelle Getty** die, at eighty-four. She was *Sophia*, in *The Golden Girls*, with the handbag, and she said what she **liked**. She was the mother, and she was meant to be over eighty. And she was a year younger than **Bea Arthur**, who was supposed to be her daughter, so they had to put it on with a trowel. She had not got anywhere much until she was nearly **sixty**. Then she got the Emmy, and the Golden Globe, all in a rush. Before that she had been the mother in a play in New York, and the man had written it for **her**. She was nearly always somebody's mother.",
+      "wiki": "Estelle Getty",
+      "youtube": "Estelle Getty Golden Girls Sophia",
+      "source": "https://en.wikipedia.org/wiki/Estelle_Getty",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2008-07-24-the-dark-knight",
+      "date": "2008-07-24",
+      "topic": "film",
+      "text": "24 July saw *The Dark Knight* open here. It is **Batman**, but he does not say so in the name. *Christian Bale* does him, and he has got a very sore throat, and all that anybody talked about was the other one. **Heath Ledger** is the Joker, with his face all coming off, and he does a trick with a pencil. He had died in January, before anybody saw it. They gave him the Oscar, the next year, and he was not there to **get** it. They turned a proper lorry over for it, end over end, and no film took more that year. You came out feeling that you had been told **off**.",
+      "wiki": "The Dark Knight",
+      "youtube": "The Dark Knight trailer 2008",
+      "source": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-07-24-mosley-privacy",
+      "date": "2008-07-24",
+      "topic": "politics",
+      "text": "24 July saw **Max Mosley** win his case against the *News of the World*. He was the man in charge of motor racing, and they had taken a film of him, with some ladies, and put it all over the front, and said that it was to do with **Nazis**. The judge said that it was not. He said that it was only the other thing, and that it was none of our **business**. They had to give Mosley **£60,000**, and that is not a great deal, for a newspaper. There are not many people who would stand up in a court and have it all read **out**.",
+      "wiki": "Mosley v News Group Newspapers Ltd",
+      "youtube": "Max Mosley News of the World privacy case",
+      "source": "https://en.wikipedia.org/wiki/Mosley_v_News_Group_Newspapers_Ltd",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20080713/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Dance wiv Me",
+          "by": "Dizzee Rascal featuring Calvin Harris & Chrome"
+        },
+        {
+          "pos": 2,
+          "title": "All I Ever Wanted",
+          "by": "Basshunter"
+        },
+        {
+          "pos": 3,
+          "title": "No Air",
+          "by": "Jordin Sparks featuring Chris Brown"
+        },
+        {
+          "pos": 4,
+          "title": "Closer",
+          "by": "Ne-Yo"
+        },
+        {
+          "pos": 5,
+          "title": "Stay with Me",
+          "by": "Ironik"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 5 July, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/?p=111875",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Super Smash Bros. Brawl",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Battlefield: Bad Company",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "LEGO Indiana Jones: The Original Adventures",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Big Beach Sports",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Beijing 2008",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (4–6 July 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 4–6 July 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20080704&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hancock",
+          "by": "£9,589,095, new"
+        },
+        {
+          "pos": 2,
+          "title": "Kung Fu Panda",
+          "by": "£6,069,679, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Chronicles of Narnia: Prince Caspian",
+          "by": "£2,044,904, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Wanted",
+          "by": "£1,240,801, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Sex and the City",
+          "by": "£282,561, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Soulcalibur IV",
+    "developer": "Project Soul",
+    "publisher": "Namco Bandai",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360"
+    ],
+    "genre": "Fighting",
+    "headline": "A small green man with a sword beats up a pirate",
+    "gameplay": "Two people have a fight, with **swords**, or a big stick, or whatever they have got. You go round and round each other. You can bash their **clothes** off, too, a bit at a time. You can make up a person of your own, and dress them. And somebody rang up the *Star Wars* people. So there is **Darth Vader**, if you have the one machine, and Yoda, if you have the other. He is very short, and you cannot throw him, because you cannot get **hold** of him.",
+    "reception": "It was much liked, for how it looked, and for the dressing up. Some of them thought that **Yoda** was absurd.",
+    "impact": "You could play it against somebody in another **house**, and they had been asking for that. If you paid, you could have the other one of the two, later **on**.",
+    "wiki": "Soulcalibur IV",
+    "youtube": "Soulcalibur IV gameplay Yoda Darth Vader",
+    "source": "https://en.wikipedia.org/wiki/Soulcalibur_IV"
+  }
+};
+window.ALL_DATA['2008-08'] = {
+  "month": "2008-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-08-01-barry-george-acquitted",
+      "date": "2008-08-01",
+      "topic": "politics",
+      "text": "1 August saw **Barry George** let off. He had been in prison for shooting **Jill Dando**, on her own front step, in 1999, and now they had had it all over again, and the jury said that he had not done it. A good deal of the first one had been about a speck out of a gun, in his pocket, that was too small to see. When they looked at that again it did not tell you **anything**. He asked for some money, for the years, and they said no. Nobody else has ever been **caught**.",
+      "wiki": "Barry George",
+      "youtube": "Barry George acquitted Jill Dando 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Barry_George",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jill Dando"
+      ]
+    },
+    {
+      "id": "2008-08-03-aleksandr-solzhenitsyn",
+      "date": "2008-08-03",
+      "topic": "deaths",
+      "text": "3 August saw **Aleksandr Solzhenitsyn** die, in Moscow, at eighty-nine. He was a Russian officer, in the war, and he was rude about **Stalin** in a letter to a friend, and somebody opened it. That was eight years in the camps. So he wrote it down, in *One Day in the Life of Ivan Denisovich*, and then in *The Gulag Archipelago*, and they gave him the **Nobel** Prize, and threw him out of the country. He lived in America, in the snow, for years, and he told the Americans what was wrong with **them** as well. Then he went home. He had outlasted the whole thing, and that must have been worth **having**.",
+      "wiki": "Aleksandr Solzhenitsyn",
+      "youtube": "Aleksandr Solzhenitsyn obituary One Day in the Life",
+      "source": "https://en.wikipedia.org/wiki/Aleksandr_Solzhenitsyn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-08-08-beijing-opening",
+      "date": "2008-08-08",
+      "topic": "sport",
+      "text": "8 August saw the **Olympics** begin, in China, on the eighth of the eighth, at eight o'clock at night, because eight is supposed to be lucky. There were 2,008 men with **drums**, all at the same time. There were fifteen thousand people in it altogether. A man went up on a wire and ran round the inside of the roof, in the air, with the **torch**. It had been going to rain, so they fired rockets at the clouds until it did not. It went on for more than four hours, and it was thought to have cost a hundred million dollars. Everybody at home looked at it and thought that it was us **next**.",
+      "wiki": "2008 Summer Olympics opening ceremony",
+      "youtube": "Beijing 2008 opening ceremony drummers",
+      "source": "https://en.wikipedia.org/wiki/2008_Summer_Olympics_opening_ceremony",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-08-08-russia-georgia-war",
+      "date": "2008-08-08",
+      "topic": "politics",
+      "text": "8 August saw a **war**, on the same day as all the drums. Georgia is a small country next to Russia, and there is a piece of it called **South Ossetia**, that wanted to leave. The Georgian army and the Russian army were both in there, and the Russians did not stop at the edge. It was over in about five days, and there were ships in it, and aeroplanes, and 192,000 people had to **run** for it. The French president went and got them to sign something. The Russians said that the piece was a **country**, after that.",
+      "wiki": "Russo-Georgian War",
+      "youtube": "Russia Georgia war August 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Russo-Georgian_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-08-10-isaac-hayes",
+      "date": "2008-08-10",
+      "topic": "deaths",
+      "text": "10 August saw **Isaac Hayes** die, at sixty-five. He wrote the music for *Shaft*, and it is a good while before anybody **sings** anything. They gave him an Oscar for it. He was only the third black person who had ever had **one**. Before that he used to write them for other people, and *Soul Man* was his. Then there was a programme, *South Park*, and it was a cartoon, and he was the school **cook**, and gave the children advice, and had a number one with it here, about something that he had cooked. He left, and there had been one that made fun of his **religion**.",
+      "wiki": "Isaac Hayes",
+      "youtube": "Isaac Hayes Theme from Shaft live",
+      "source": "https://en.wikipedia.org/wiki/Isaac_Hayes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-08-10-katy-perry-i-kissed-a-girl",
+      "date": "2008-08-10",
+      "topic": "music",
+      "text": "10 August saw **Katy Perry** go to number one, with *I Kissed a Girl*, and she was there for **five** weeks. It was to try it, she said, and she hoped that her boyfriend would not mind. There were a good many people who did mind, and not all for the same **reason**. Her mother and father were both preachers. Her first record had been hymns, more or less, and hardly anybody bought it. In America it was the one-thousandth number one that they had had since there was **rock and roll**. Nobody ever says who the other girl **was**.",
+      "wiki": "I Kissed a Girl",
+      "youtube": "Katy Perry I Kissed a Girl official video",
+      "source": "https://en.wikipedia.org/wiki/I_Kissed_a_Girl",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Katy Perry"
+      ]
+    },
+    {
+      "id": "2008-08-16-adlington-and-the-swimmers",
+      "date": "2008-08-16",
+      "topic": "sport",
+      "text": "16 August saw **Rebecca Adlington** win the 800 metres, in the swimming, and she had already won the 400. She was nineteen, and came from **Mansfield**. Nobody from here had won a swimming one for twenty **years**. The record that she broke was as old as she was. When she got home the mayor gave her a pair of gold **shoes**. The day after, in the same water, *Michael Phelps* got his eighth, and nobody had ever had eight before at one go. He had won one of them by a hundredth of a second, and that is about the length of a **finger**.",
+      "wiki": "Rebecca Adlington",
+      "youtube": "Rebecca Adlington 800m Beijing 2008 gold",
+      "source": "https://en.wikipedia.org/wiki/Rebecca_Adlington",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Michael Phelps"
+      ]
+    },
+    {
+      "id": "2008-08-16-usain-bolt-beijing",
+      "date": "2008-08-16",
+      "topic": "sport",
+      "text": "16 August saw **Usain Bolt** run a hundred metres in 9.69 seconds. It was the fastest that anybody had ever done it, and he had not even done it **properly**. He looked round, and there was nobody there, and so he put his arms out, and slapped himself on the chest, and more or less walked the last bit. One of his laces was **undone**. He is from Jamaica, and he would sooner have been a cricketer, until they saw him **run**. Four days later he did the two hundred, and that was a record as well. All the others had trained for years, **too**.",
+      "wiki": "Usain Bolt",
+      "youtube": "Usain Bolt 100m Beijing 2008 9.69",
+      "source": "https://en.wikipedia.org/wiki/Usain_Bolt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-08-17-summerslam",
+      "date": "2008-08-17",
+      "topic": "wrestling",
+      "text": "17 August saw *SummerSlam*, in **Indianapolis**. The Undertaker and Edge had a match with a cage over it, and a lid on, and it had been coming for months. The *Undertaker* won, and then he went back and threw Edge off a ladder, right through the floor of the ring, and some **flames** came up out of the hole. That was so that you would know where he had gone. Batista beat **John Cena**. *Triple H* beat the Great Khali. The man whose job it is to mend the ring must have a very sad **August**.",
+      "wiki": "SummerSlam (2008)",
+      "youtube": "WWE SummerSlam 2008 Undertaker Edge Hell in a Cell",
+      "source": "https://en.wikipedia.org/wiki/SummerSlam_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-08-24-olympics-gold-rush",
+      "date": "2008-08-24",
+      "topic": "sport",
+      "text": "24 August saw the Olympics finish, and we had got **nineteen** gold medals. We were fourth. Nobody knew where to **look**. A great deal of it was bicycles. *Chris Hoy* won three all by himself, and he is from Edinburgh, and he only took it up because of *E.T.* His first bicycle had cost five pounds. There was the rowing, too, and the sailing, and the **swimming**. At the end of it a London bus drove in, and there was David Beckham, because it was going to be us **next**.",
+      "wiki": "Great Britain at the 2008 Summer Olympics",
+      "youtube": "Chris Hoy Beijing 2008 gold medals",
+      "source": "https://en.wikipedia.org/wiki/Great_Britain_at_the_2008_Summer_Olympics",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Chris Hoy",
+        "2008 Summer Olympics closing ceremony"
+      ]
+    },
+    {
+      "id": "2008-08-29-geoffrey-perkins",
+      "date": "2008-08-29",
+      "topic": "deaths",
+      "text": "29 August saw **Geoffrey Perkins** die, at fifty-five. You may not know the **name**. He was the producer of *The Hitchhiker's Guide to the Galaxy*, on the wireless, and he had to go and sit with the man until he had finished writing it. He is one of the people who thought of **Mornington Crescent**. Then he was in charge of all the comedy at the BBC, and there was *The Fast Show*, and *The Royle Family*, and *Father Ted* before that. He got *Only Fools and Horses* to come back. He was in *Radio Active* himself, as **well**.",
+      "wiki": "Geoffrey Perkins",
+      "youtube": "Geoffrey Perkins Radio Active KYTV",
+      "source": "https://en.wikipedia.org/wiki/Geoffrey_Perkins",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-08-31-ken-campbell",
+      "date": "2008-08-31",
+      "topic": "deaths",
+      "text": "31 August saw **Ken Campbell** die, at sixty-six. He was from Essex, and he put on **plays**. Most plays are about two hours. He did one that was nine hours, called *Illuminatus!*, and then he did one that was **twenty-two** hours, and it is in the *Guinness Book of Records*. He used to go round with a lot of actors, called the Roadshow, and two of them were *Bob Hoskins* and Sylvester McCoy. He was in *Fawlty Towers*, as well, for one of them. He had done his first show in the **bathroom**, when he was three.",
+      "wiki": "Ken Campbell",
+      "youtube": "Ken Campbell theatre maverick documentary",
+      "source": "https://en.wikipedia.org/wiki/Ken_Campbell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20080810/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Kissed a Girl",
+          "by": "Katy Perry"
+        },
+        {
+          "pos": 2,
+          "title": "All Summer Long",
+          "by": "Kid Rock"
+        },
+        {
+          "pos": 3,
+          "title": "Dance wiv Me",
+          "by": "Dizzee Rascal featuring Calvin Harris & Chrome"
+        },
+        {
+          "pos": 4,
+          "title": "The Man Who Can't Be Moved",
+          "by": "The Script"
+        },
+        {
+          "pos": 5,
+          "title": "Love Is Noise",
+          "by": "The Verve"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 2 August, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-soulcalibur-4-is-top",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Soulcalibur IV",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Mario Kart Wii",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "WALL-E",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Big Beach Sports",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (1–3 August 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 1–3 August 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20080801&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Dark Knight",
+          "by": "£6,737,306, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Mamma Mia!",
+          "by": "£3,167,377, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "WALL-E",
+          "by": "£2,052,270, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The X-Files: I Want to Believe",
+          "by": "£887,209, new"
+        },
+        {
+          "pos": 5,
+          "title": "Angus, Thongs and Perfect Snogging",
+          "by": "£716,344, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Braid",
+    "developer": "Number None",
+    "publisher": "Microsoft Game Studios",
+    "platforms": [
+      "Xbox 360"
+    ],
+    "genre": "Puzzle platformer",
+    "headline": "A small man in a tie goes back and does it again",
+    "gameplay": "You are a small man in a **suit**, and there is a princess, and you are too late. You run, and jump on things, like the old ones. But you cannot die, not to matter, because you hold a button down and it all goes **backwards**, as far as you like. You are looking for bits of a jigsaw. Then it gets clever. Each place has its own sort of **time**, and it does not work the same way twice. At the end of it somebody comes out and tells you that the princess is in another castle.",
+    "reception": "It got **93** out of a hundred, and there was hardly anything else on the machine that had done better.",
+    "impact": "One man made it, with somebody to do the pictures, and it cost him $200,000. A good many people have written about what it **means**. They do not agree.",
+    "wiki": "Braid (video game)",
+    "youtube": "Braid gameplay Xbox Live Arcade",
+    "source": "https://en.wikipedia.org/wiki/Braid_(video_game)"
+  }
+};
+window.ALL_DATA['2008-09'] = {
+  "month": "2008-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-09-01-robinho-man-city",
+      "date": "2008-09-01",
+      "topic": "sport",
+      "text": "1 September saw **Manchester City** get some money. In the morning they were the other lot, the ones that you felt sorry for, and by the end of the day they had been bought by some people from **Abu Dhabi**. It was the last day that you could buy anybody. So they bought *Robinho*, from Real Madrid, for £32.5 million, and that is a great deal for a footballer. He had thought that he was going to **Chelsea**. He told everybody so. He was there for a season and a half, and then he went back to his **old** club, in Brazil, for a rest.",
+      "wiki": "Robinho",
+      "youtube": "Robinho Manchester City signing 2008",
+      "source": "https://en.wikipedia.org/wiki/Robinho",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-09-02-google-chrome",
+      "date": "2008-09-02",
+      "topic": "tech",
+      "text": "2 September saw **Google** bring out something to look at the internet with, and it was called *Chrome*. You had got one of those already. It came with the computer, and it had a blue **e** on it, and you had not thought about it. They had had a man draw a comic, thirty-eight pages long, to explain it, and it went out **early** by mistake, and somebody in Germany put it on his website, so then they had to get on with it. There was hardly anything to **it**. Now nearly everybody has it, and nobody can remember saying **yes**.",
+      "wiki": "Google Chrome",
+      "youtube": "Google Chrome launch 2008",
+      "source": "https://en.wikipedia.org/wiki/Google_Chrome",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-09-07-unforgiven",
+      "date": "2008-09-07",
+      "topic": "wrestling",
+      "text": "7 September saw *Unforgiven*, in **Cleveland**. They had thought of a new sort of match, called a Scramble, and it was twenty minutes by the clock, and whoever had won last when the time ran out was the **champion**. You could be it for about a minute and a half. CM Punk had got the belt, and somebody jumped on him beforehand, so he could not be in it. So they put **Chris Jericho** in, and he had already had a fight that night, and lost. He came in and **won** it. He looked as if he had found it on a bus.",
+      "wiki": "Unforgiven (2008)",
+      "youtube": "WWE Unforgiven 2008 Championship Scramble Jericho",
+      "source": "https://en.wikipedia.org/wiki/Unforgiven_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-09-10-large-hadron-collider",
+      "date": "2008-09-10",
+      "topic": "science",
+      "text": "10 September saw them switch on the **Large Hadron Collider**. It is a tunnel, under France and Switzerland, and it is twenty-seven kilometres round, and they send very small things round it very fast, and bang them into each other. It cost **billions**. There were some people who thought that it might do for all of us, and everybody waited, and it was fine. Nine days later it **broke**. A magnet went, and then more than fifty of them, and it was more than a year before they had got it mended. They did find what they were looking for, in **2012**.",
+      "wiki": "Large Hadron Collider",
+      "youtube": "Large Hadron Collider switch on 10 September 2008",
+      "source": "https://en.wikipedia.org/wiki/Large_Hadron_Collider",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-09-12-xl-airways",
+      "date": "2008-09-12",
+      "topic": "business",
+      "text": "12 September saw **XL** go bust. It was an aeroplane company, from Crawley, and it was the one that a lot of people went on their holidays with. So there were 90,000 people, in fifty different places, with a **suntan** and no way home. The name was on the front of the West Ham shirts, as well. It had been the price of the oil, they said. They had to send other people's aeroplanes to fetch everybody. There was one lot in **Egypt**, and they got on, and the man who was flying it was *Bruce Dickinson*, and he is the singer in **Iron Maiden**. It is his other job.",
+      "wiki": "XL Airways UK",
+      "youtube": "XL Airways collapse September 2008 news",
+      "source": "https://en.wikipedia.org/wiki/XL_Airways_UK",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-09-14-sex-on-fire",
+      "date": "2008-09-14",
+      "topic": "music",
+      "text": "14 September saw **Kings of Leon** go to number one, with *Sex on Fire*. They were three brothers and a cousin, from Tennessee, and their father was a **preacher**, and he cannot have been altogether pleased. The one who sings it, *Caleb*, had thought that it was terrible, and they very nearly threw it **away**. It got there before you could buy it in a shop, just from people pressing a **button**. You have heard it since at every wedding, about eleven o'clock, sung by a man with his **tie** round his head.",
+      "wiki": "Sex on Fire",
+      "youtube": "Kings of Leon Sex on Fire official video",
+      "source": "https://en.wikipedia.org/wiki/Sex_on_Fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Kings of Leon"
+      ]
+    },
+    {
+      "id": "2008-09-15-lehman-brothers",
+      "date": "2008-09-15",
+      "topic": "business",
+      "text": "15 September saw **Lehman Brothers** go bust. It was a bank, in New York, and it had been there since 1850. It had bought a great many **mortgages**, off people who could not pay them. It had asked *Barclays* if they would like it. The American government said that they would not **help**. So it went. Nothing so big has ever gone **bust** in America. There were twenty-five thousand people working for it. Then every other bank stopped trusting every other bank, and it got as far as your **sofa**.",
+      "wiki": "Bankruptcy of Lehman Brothers",
+      "youtube": "Lehman Brothers collapse September 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-09-15-richard-wright",
+      "date": "2008-09-15",
+      "topic": "deaths",
+      "text": "15 September saw **Richard Wright** die, at sixty-five. He was the one at the back, in *Pink Floyd*, with the keyboards. He wrote *The Great Gig in the Sky*, where the lady **howls**, and he wrote *Us and Them*. He never made any fuss. Roger Waters had him put out of the band, once, and then they went on tour, and he had to be paid a **wage**. The tour lost a fortune, and it was the other three who had to find it, so he was the only one of them who made any **money**. He came back in the end. They had all played together once more, in Hyde Park, in 2005.",
+      "wiki": "Richard Wright (musician)",
+      "youtube": "Richard Wright Pink Floyd Great Gig in the Sky",
+      "source": "https://en.wikipedia.org/wiki/Richard_Wright_(musician)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-09-16-hirst-auction",
+      "date": "2008-09-16",
+      "topic": "business",
+      "text": "16 September saw **Damien Hirst** finish having a sale. It was at Sotheby's, and it took two days, and he had not gone through a **shop** at all, which was thought to be bad manners. There was a calf in a tank, with gold hoofs, and there was a shark, and a zebra, and a lot of butterflies, and some spots. It came to **£111 million**. There were 218 things. The first day of it had been the same day as Lehman Brothers. So on one side of the world a bank was going down the drain, and on the other side somebody was giving ten million pounds for a **cow**.",
+      "wiki": "Beautiful Inside My Head Forever",
+      "youtube": "Damien Hirst Sotheby's auction 2008 Golden Calf",
+      "source": "https://en.wikipedia.org/wiki/Beautiful_Inside_My_Head_Forever",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-09-18-hbos-lloyds",
+      "date": "2008-09-18",
+      "topic": "business",
+      "text": "18 September saw **Lloyds** say that it was going to have HBOS. That was the *Halifax*, and the Bank of **Scotland**, all in one. The shares had been over eleven pounds the year **before**. Now nobody wanted them. There are rules, about one bank having so much, and the government said that never mind the rules. *Alex Salmond* was very cross, and said that it was spivs. There had been a man inside it who told them, four years before, that they were taking too many **chances**, and they had got rid of him. Lloyds had been quite all right, up to **then**.",
+      "wiki": "HBOS",
+      "youtube": "HBOS Lloyds TSB takeover 2008 news",
+      "source": "https://en.wikipedia.org/wiki/HBOS",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Lloyds Banking Group"
+      ]
+    },
+    {
+      "id": "2008-09-26-paul-newman",
+      "date": "2008-09-26",
+      "topic": "deaths",
+      "text": "26 September saw **Paul Newman** die, at eighty-three. There was *Butch Cassidy and the Sundance Kid*, and *The Hustler*, and there was *Cool Hand Luke*, where he will not do as he is **told**. They did not give him the Oscar until 1987. He drove racing cars, properly, and he was second at Le Mans, in **1979**. And he made a salad dressing, and put it in bottles, and people bought it. He gave all the money **away**, and it has come to more than six hundred million dollars. He had been married to *Joanne Woodward* for fifty years.",
+      "wiki": "Paul Newman",
+      "youtube": "Paul Newman Butch Cassidy Cool Hand Luke",
+      "source": "https://en.wikipedia.org/wiki/Paul_Newman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-09-29-bradford-and-bingley",
+      "date": "2008-09-29",
+      "topic": "business",
+      "text": "29 September saw the government take over the **Bradford & Bingley**, and that was two in a year. It had been a building society, in Yorkshire, with a **bowler hat** on everything. Then it turned itself into a bank, and everybody got some shares. It had lent a great deal of money to people who wanted to be **landlords**. The Spanish had the savings, and the shops, and we got the **rest**. It had bought a bowler hat that used to belong to *Stan Laurel*. It is not known who has **that**.",
+      "wiki": "Bradford & Bingley",
+      "youtube": "Bradford & Bingley nationalised 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Bradford_&_Bingley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20080914/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Sex on Fire",
+          "by": "Kings of Leon"
+        },
+        {
+          "pos": 2,
+          "title": "I Kissed a Girl",
+          "by": "Katy Perry"
+        },
+        {
+          "pos": 3,
+          "title": "Thank You for a Lifetime",
+          "by": "Cliff Richard"
+        },
+        {
+          "pos": 4,
+          "title": "When I Grow Up",
+          "by": "The Pussycat Dolls"
+        },
+        {
+          "pos": 5,
+          "title": "Disturbia",
+          "by": "Rihanna"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 13 September, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-ea-mercs-the-competition",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mercenaries 2: World in Flames",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Tiger Woods PGA Tour 09",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Spore",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Mario & Sonic at the Olympic Games",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Wii Fit",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 September 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 September 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20080905&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "RocknRolla",
+          "by": "£1,565,439, new"
+        },
+        {
+          "pos": 2,
+          "title": "Mamma Mia!",
+          "by": "£1,431,775, week 9"
+        },
+        {
+          "pos": 3,
+          "title": "The Duchess",
+          "by": "£1,402,200, new"
+        },
+        {
+          "pos": 4,
+          "title": "Step Brothers",
+          "by": "£1,105,342, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Disaster Movie",
+          "by": "£925,655, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Spore",
+    "developer": "Maxis",
+    "publisher": "Electronic Arts",
+    "platforms": [
+      "PC",
+      "Mac"
+    ],
+    "genre": "Life simulation",
+    "headline": "You start off as a germ and it gets out of hand",
+    "gameplay": "You are a very small thing in a **puddle**, and you go round eating the ones that are smaller. When you have had enough, you grow some legs, and walk out. Then you can put on whatever you **like**. You can have six arms, and a beak in the wrong place. Next there is a tribe of you, and they get a drum. Next there are towns, and you can either shoot at the others, or preach at them, or buy them. And then you get into a **spaceship**, and go off, and find that somebody has made something worse.",
+    "reception": "They loved making the animals. A good many of them thought that there was not a lot to do when you had **made** one.",
+    "impact": "There was a lock on it, so that you could only put it on three **computers**, and people were so **cross** that it was one of the most stolen games there had ever been.",
+    "wiki": "Spore (2008 video game)",
+    "youtube": "Spore gameplay creature creator",
+    "source": "https://en.wikipedia.org/wiki/Spore_(2008_video_game)"
+  }
+};
+window.ALL_DATA['2008-10'] = {
+  "month": "2008-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-10-03-mandelson-returns",
+      "date": "2008-10-03",
+      "topic": "politics",
+      "text": "3 October saw **Peter Mandelson** come back into the government. He had been in it twice already, and he had had to leave it **twice**. The first time it was about a house, and the second time it was about a passport. Then they had sent him to Brussels, to see to the trade, and everybody thought that that was that. But there was all this going on with the banks, and *Gordon Brown* wanted **somebody**. They had to put him in the House of Lords, because he was not in the other one. A cat is supposed to get nine of them. He did not stop at **three**, either.",
+      "wiki": "Peter Mandelson",
+      "youtube": "Peter Mandelson returns to cabinet October 2008",
+      "source": "https://en.wikipedia.org/wiki/Peter_Mandelson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-10-05-no-mercy",
+      "date": "2008-10-05",
+      "topic": "wrestling",
+      "text": "5 October saw *No Mercy*, in **Portland**, which is right over on the other side. *Shawn Michaels* and Chris Jericho had a match with ladders, and the belt was hanging up over the ring on a hook. They had been at it since the summer, those two, and it had not been **friendly**. Jericho got it down. He had been the champion for a month, and there he still was. In the other one Triple H beat **Jeff Hardy**, and it was very close. Batista beat JBL. Nobody has ever explained why they do not just use a shorter **hook**.",
+      "wiki": "No Mercy (2008)",
+      "youtube": "WWE No Mercy 2008 Jericho Michaels ladder match",
+      "source": "https://en.wikipedia.org/wiki/No_Mercy_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-10-07-spotify",
+      "date": "2008-10-07",
+      "topic": "tech",
+      "text": "7 October saw a thing from Sweden start up properly, and it was called **Spotify**. It was all the music there is, more or less, and you did not buy any of it. You just pressed it, and it **played**. A man called Daniel Ek had thought of it, with a friend, two years before, because everybody was stealing it by then anyhow. If you did not mind an advertisement now and again, you did not pay. You had spent a good deal of money, over the years, on **records**. It has got more than three hundred million people paying now, and the ones who make the music still say that they have not seen much of **it**.",
+      "wiki": "Spotify",
+      "youtube": "Spotify 2008 launch",
+      "source": "https://en.wikipedia.org/wiki/Spotify",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-10-08-bank-rescue",
+      "date": "2008-10-08",
+      "topic": "business",
+      "text": "8 October saw the government say that it would save the **banks**. It was £500 billion, all told, what with lending it, and promising it, and buying the things outright. That is five hundred thousand **millions**. *Alistair Darling* was the Chancellor, and had the sums to do. The *Royal Bank of Scotland* was one of them, and HBOS, and Lloyds, and by the time they had finished we owned a good part of the high **street**. It was meant to be so that they would go on **lending**. Most people never noticed any difference, except that it has been mentioned a good many times **since**.",
+      "wiki": "2008 United Kingdom bank rescue package",
+      "youtube": "UK bank bailout October 2008 Gordon Brown Alistair Darling",
+      "source": "https://en.wikipedia.org/wiki/2008_United_Kingdom_bank_rescue_package",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-10-08-icelandic-banks",
+      "date": "2008-10-08",
+      "topic": "business",
+      "text": "8 October saw a lot of people find out where their **savings** were. They were in Iceland. There was a thing called *Icesave*, that you did on the computer, and it gave you more than the building society did, and 300,000 people here had put four billion pounds in it. Then all the big banks in **Iceland** fell over in the same week. Kent County Council had got fifty million in there as well. The government froze what it could, and it used a law that was meant for **terrorists**, and the Icelanders were very **hurt** about that. The savers were paid back. It went on being argued about until **2013**.",
+      "wiki": "Icesave dispute",
+      "youtube": "Icesave collapse October 2008 UK savers",
+      "source": "https://en.wikipedia.org/wiki/Icesave_dispute",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "2008–2011 Icelandic financial crisis"
+      ]
+    },
+    {
+      "id": "2008-10-17-levi-stubbs",
+      "date": "2008-10-17",
+      "topic": "deaths",
+      "text": "17 October saw **Levi Stubbs** die, at seventy-two. He was the one out in front, in the *Four Tops*, and it was he who did *Reach Out I'll Be There*, and *Bernadette*. He was a **baritone**. It always sounds as if he has just run up the stairs. There were four of them, and they stayed the same four until one of them **died**. People were always telling him to go off on his own. They offered him a film, with Diana Ross, and he said no, because of the others. He was the **plant**, in *Little Shop of Horrors*.",
+      "wiki": "Levi Stubbs",
+      "youtube": "Four Tops Reach Out I'll Be There live",
+      "source": "https://en.wikipedia.org/wiki/Levi_Stubbs",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-10-18-sachsgate",
+      "date": "2008-10-18",
+      "topic": "politics",
+      "text": "18 October saw **Russell Brand** and Jonathan Ross ring up *Andrew Sachs*, on Radio 2. He was Manuel, in *Fawlty Towers*, and he was seventy-eight. He did not answer. So they left some messages, and they were about his **granddaughter**, and they were not the sort of thing that you leave. Nobody took much notice for a week. Then it was in the paper, and the Prime Minister said something, and more people **complained** than had ever complained about anything. Brand resigned, and so did the lady in charge of Radio 2. Ross was sent home for twelve weeks, without any money. The BBC was fined **£150,000**.",
+      "wiki": "The Russell Brand Show prank calls",
+      "youtube": "Russell Brand Jonathan Ross Andrew Sachs 2008 news",
+      "source": "https://en.wikipedia.org/wiki/The_Russell_Brand_Show_prank_calls",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Andrew Sachs"
+      ]
+    },
+    {
+      "id": "2008-10-26-cyber-sunday",
+      "date": "2008-10-26",
+      "topic": "wrestling",
+      "text": "26 October saw *Cyber Sunday*, in **Phoenix**, and it was the one where the people at home were in charge. You went on the computer, and you **voted**. You could say who would be in it, or what sort of a match it was going to be. The *Undertaker* had to meet the Big Show, and there were **three** sorts to choose from, and one was that somebody had to be knocked out, and one was that somebody had to say that he gave up, and one was that somebody could not get up. Nobody was offered a nice sit down. They have not done one since. It is not a good idea to let everybody **vote** on things.",
+      "wiki": "Cyber Sunday (2008)",
+      "youtube": "WWE Cyber Sunday 2008",
+      "source": "https://en.wikipedia.org/wiki/Cyber_Sunday_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2008-10-31-quantum-of-solace",
+      "date": "2008-10-31",
+      "topic": "film",
+      "text": "31 October saw *Quantum of Solace* open, and it is a **James Bond**, though you would not know it from that. They had got the name off an old story by Ian Fleming. It starts very soon after the last one stopped, and *Daniel Craig* has still got the man in the **car**. After that everybody chases everybody, and it is cut up so small that you cannot always tell who has been hit. The villain does not want to blow anything up. He wants all the **water** in Bolivia. There is a good bit at an **opera**. People came out of it asking each other who had been who.",
+      "wiki": "Quantum of Solace",
+      "youtube": "Quantum of Solace trailer",
+      "source": "https://en.wikipedia.org/wiki/Quantum_of_Solace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-10-31-bitcoin-paper",
+      "date": "2008-10-31",
+      "topic": "tech",
+      "text": "31 October saw somebody called **Satoshi Nakamoto** send a message to some people who liked codes. It had a paper with it, about a new sort of money, that did not have a bank in it anywhere. It was called **Bitcoin**. Nobody took a great deal of notice, and nobody has ever found out who he was, or if he was only one person. It got going in January. Then a man in America bought two **pizzas** with it, and he gave ten thousand of them for that. It is not kind to work out what those would be worth **now**. You could say that he paid a bit over the odds, but there it is. He did have his **dinner**.",
+      "wiki": "Bitcoin",
+      "youtube": "Satoshi Nakamoto bitcoin white paper explained",
+      "source": "https://en.wikipedia.org/wiki/Bitcoin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20081012/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "So What",
+          "by": "Pink"
+        },
+        {
+          "pos": 2,
+          "title": "Sex on Fire",
+          "by": "Kings of Leon"
+        },
+        {
+          "pos": 3,
+          "title": "Girls",
+          "by": "Sugababes"
+        },
+        {
+          "pos": 4,
+          "title": "Disturbia",
+          "by": "Rihanna"
+        },
+        {
+          "pos": 5,
+          "title": "Never Miss a Beat",
+          "by": "Kaiser Chiefs"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 11 October, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/?p=111576",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 09",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "LEGO Batman: The Videogame",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Wii Fit",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars: The Force Unleashed",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Brothers in Arms: Hell's Highway",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 October 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 October 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20081003&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "How to Lose Friends & Alienate People",
+          "by": "£1,154,607, new"
+        },
+        {
+          "pos": 2,
+          "title": "Taken",
+          "by": "£1,096,324, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Tropic Thunder",
+          "by": "£987,191, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Mamma Mia!",
+          "by": "£771,647, week 13"
+        },
+        {
+          "pos": 5,
+          "title": "Death Race",
+          "by": "£448,059, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Fallout 3",
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda Softworks",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "PC"
+    ],
+    "genre": "Action RPG",
+    "headline": "You go out to look for your father and there is no outside",
+    "gameplay": "There was a war, with the big **bombs**, two hundred years ago, and you live in a hole in the ground. Then your father goes out one day and does not say why. He is *Liam Neeson*. So you go up after him, and it is **Washington**, or it was. You can go anywhere that you like. If there is something coming for you, you can stop it all, and choose which bit of it to shoot at, and then sit and **watch**. You have a wireless on your arm. It plays the sort of thing your grandmother danced to, while something horrible is coming up the road.",
+    "reception": "They thought that it was wonderful, and that there was enough of it to last you until **spring**.",
+    "impact": "It sold nearly five million in the first **week**. There is a town built round a bomb that has not gone off, and you may see to it, one way or the **other**.",
+    "wiki": "Fallout 3",
+    "youtube": "Fallout 3 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Fallout_3"
+  }
+};
+window.ALL_DATA['2008-11'] = {
+  "month": "2008-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-11-02-hamilton-world-champion",
+      "date": "2008-11-02",
+      "topic": "sport",
+      "text": "2 November saw **Lewis Hamilton** win the world championship, on the last corner of the last lap of the last race. It was in **Brazil**. *Felipe Massa*, who came from there, had won it, and for a little while everybody in the **Ferrari** garage thought that he was the champion. All that Hamilton had to do was come fifth. It had come on to rain again, and he was sixth, and a man called **Timo Glock** was in front of him with the wrong tyres on, going slower and slower, and he got past him. He did it by one point. He was twenty-three, and nobody had ever done it so **young**. Somebody had to go and tell the garage.",
+      "wiki": "2008 Brazilian Grand Prix",
+      "youtube": "Lewis Hamilton 2008 Brazil Glock last corner",
+      "source": "https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-11-04-barack-obama",
+      "date": "2008-11-04",
+      "topic": "politics",
+      "text": "4 November saw **Barack Obama** voted in as the President of America. He was the first black one that they had ever had. He had 365 of the votes that count, and John McCain had 173. He was born in **Hawaii**, and his father was from Kenya, and he had only been in the Senate since 2005. That night he made a speech in a **park**, in Chicago, and there were hundreds of thousands of people there. His two girls went with him to live there, and they did get a **dog**, called Bo. A lot of people here stopped up for it, and were no use at work.",
+      "wiki": "2008 United States presidential election",
+      "youtube": "Barack Obama victory speech Grant Park 2008",
+      "source": "https://en.wikipedia.org/wiki/2008_United_States_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Barack Obama"
+      ]
+    },
+    {
+      "id": "2008-11-04-michael-crichton",
+      "date": "2008-11-04",
+      "topic": "deaths",
+      "text": "4 November saw **Michael Crichton** die, at sixty-six. He wrote *Jurassic Park*, and if you look at his books it is always the same thing. Some very clever people make something, and it gets **out**. He had been to Harvard to be a doctor, and he used that up as well, because he thought of *ER*. Before that he made a film, called *Westworld*, and it was the first one to have a picture in it done by a **computer**. He was six feet nine. It had made him rather lonely, when he was a boy. He sold more than two hundred million **books**.",
+      "wiki": "Michael Crichton",
+      "youtube": "Michael Crichton interview Jurassic Park",
+      "source": "https://en.wikipedia.org/wiki/Michael_Crichton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-11-09-miriam-makeba",
+      "date": "2008-11-09",
+      "topic": "deaths",
+      "text": "9 November saw **Miriam Makeba** sing in a small town in Italy. She was seventy-six. It was for a writer who had been rude about the **gangsters** there. She did *Pata Pata*, which was the one that everybody knew, and then she was taken ill, and she died. She was from Johannesburg. When she wanted to go back for her mother's **funeral**, in 1960, they had cancelled her passport, and it was thirty years before she could go home. She told the United Nations about it. She was one of the first people from **Africa** that everybody everywhere had heard sing. There are worse ways of finishing.",
+      "wiki": "Miriam Makeba",
+      "youtube": "Miriam Makeba Pata Pata live",
+      "source": "https://en.wikipedia.org/wiki/Miriam_Makeba",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-11-11-baby-p",
+      "date": "2008-11-11",
+      "topic": "politics",
+      "text": "11 November saw a trial finish, at the Old Bailey, about a little boy in **Haringey**. He was called Peter. They could only call him *Baby P*, at the time. He was seventeen months old, and he had died the summer before. People from the council, and from the hospital, had seen him again and again, for eight **months**, and he had more than fifty injuries, and nobody had taken him away. Two men and his **mother** were sent to prison. It was very like what had happened to *Victoria Climbié*, in the same **place**. The lady in charge of the children there was made to go. It was all looked into again, after that.",
+      "wiki": "Killing of Peter Connelly",
+      "youtube": "Baby P Haringey 2008 news report",
+      "source": "https://en.wikipedia.org/wiki/Killing_of_Peter_Connelly",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-11-12-mitch-mitchell",
+      "date": "2008-11-12",
+      "topic": "deaths",
+      "text": "12 November saw **Mitch Mitchell** die, in a hotel in Portland, at sixty-two. He was the drummer in the *Jimi Hendrix* Experience. He had been on the television when he was a boy, and he was *Jennings*, at the school. Then he had a Saturday job in a drum **shop**, and it belonged to Jim Marshall, who made the big loudspeakers. There were two of them that would do, and they tossed a **coin**, and it was him. He played as if it was jazz, and there was a great deal of it, and it fitted. He had just finished a **tour**, playing it all again.",
+      "wiki": "Mitch Mitchell",
+      "youtube": "Mitch Mitchell Jimi Hendrix Experience Fire live",
+      "source": "https://en.wikipedia.org/wiki/Mitch_Mitchell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2008-11-16-reg-varney",
+      "date": "2008-11-16",
+      "topic": "deaths",
+      "text": "16 November saw **Reg Varney** die, at ninety-two. He was *Stan*, in *On the Buses*, who drove the bus, and he was well over **fifty** by then. They made three films of it, as well. Before that he had been in the *Rag Trade*, and before that he played the **piano** in clubs. And he was the first person in the world to get money out of a wall. It was at the Barclays in **Enfield**, in 1967, and he lived there, so they asked him to come and have his picture taken doing it. He did not know what he was starting.",
+      "wiki": "Reg Varney",
+      "youtube": "Reg Varney On the Buses",
+      "source": "https://en.wikipedia.org/wiki/Reg_Varney",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-11-19-john-sergeant-strictly",
+      "date": "2008-11-19",
+      "topic": "film",
+      "text": "19 November saw **John Sergeant** give up *Strictly Come Dancing*. He used to be on the news, and he was sixty-four, and he could not **dance**. The judges put him at the bottom, nearly every week, and then everybody at home rang up and kept him in. The judges got very cross. So he went, because he said that there was a danger that he might **win**, and that was taking the joke too far. He had been the BBC's man at Westminster, and he used to follow *Mrs Thatcher* about. *Tom Chambers* won it, in the **end**.",
+      "wiki": "John Sergeant (journalist)",
+      "youtube": "John Sergeant Strictly Come Dancing paso doble",
+      "source": "https://en.wikipedia.org/wiki/John_Sergeant_(journalist)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Strictly Come Dancing series 6"
+      ]
+    },
+    {
+      "id": "2008-11-23-survivor-series",
+      "date": "2008-11-23",
+      "topic": "wrestling",
+      "text": "23 November saw *Survivor Series*, in **Boston**, and that is as near as makes no difference to where John Cena comes from. He had been away since August with his neck, and he came back, and beat *Chris Jericho*, and got the belt. You would have thought that they had **planned** it. In the other one there was going to be Jeff Hardy, but he had been found lying on some **stairs**, so they said. Triple H and a very big man called Vladimir Kozlov went on without him. And then *Edge* walked in, who had not been seen for three months, and he won it. It had been that sort of a **night**.",
+      "wiki": "Survivor Series (2008)",
+      "youtube": "WWE Survivor Series 2008 John Cena returns",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-11-26-mumbai-attacks",
+      "date": "2008-11-26",
+      "topic": "politics",
+      "text": "26 November saw ten young men come ashore at **Mumbai**, in rubber boats, in the evening. Some fishermen asked them who they were, and they told them to mind their own business. They had guns, and they split up. They went to the railway station, and a café, and a hospital, and a Jewish centre, and two big hotels, and one of them was the **Taj**. It went on for three days, and it was all on the television. 166 people were killed. At one of the hospitals the staff heard them coming, and locked the wards, and put all the **lights** out. Only one of the ten was taken alive. They had come from **Karachi**.",
+      "wiki": "2008 Mumbai attacks",
+      "youtube": "Mumbai attacks November 2008 news",
+      "source": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-11-26-mfi-goes",
+      "date": "2008-11-26",
+      "topic": "business",
+      "text": "26 November saw **MFI** go bust. It was the furniture shop, out on the ring road, and it was one of the biggest there was for kitchens, and bedrooms. There can hardly be anybody who has not had a **wardrobe** from there. It had been going since 1964, and the letters were for *Mullard Furniture Industries*, and that was somebody's wife's name. They shut all **111** of them, the week before Christmas, and there were 1,200 people who had not got a job. Nobody thinks that it was the best furniture in the world. It did for a great many first **flats**.",
+      "wiki": "MFI (retailer)",
+      "youtube": "MFI adverts 1980s",
+      "source": "https://en.wikipedia.org/wiki/MFI_(retailer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-11-26-woolworths-goes-under",
+      "date": "2008-11-26",
+      "topic": "business",
+      "text": "26 November saw **Woolworths** go into the hands of the accountants, the same day as MFI. There had been one in nearly every town since 1909, when Mr Woolworth came over from America and opened up in **Liverpool**. You went there for a light bulb, or a school shirt, or a record, or some **sweets**. That was the trouble. You could get it all somewhere else by then. There were 807 of them, and 27,000 people. They sold everything off, and then they sold the shelves, and by the sixth of January there was not one left. You can still tell which shop it used to be, in your **town**.",
+      "wiki": "Woolworths (United Kingdom)",
+      "youtube": "Woolworths closing down 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Woolworths_(United_Kingdom)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20081109/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hero",
+          "by": "X Factor Finalists 2008"
+        },
+        {
+          "pos": 2,
+          "title": "If I Were a Boy",
+          "by": "Beyoncé"
+        },
+        {
+          "pos": 3,
+          "title": "The Promise",
+          "by": "Girls Aloud"
+        },
+        {
+          "pos": 4,
+          "title": "Womanizer",
+          "by": "Britney Spears"
+        },
+        {
+          "pos": 5,
+          "title": "Forgive Me",
+          "by": "Leona Lewis"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 8 November, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-gears-2-beats-lbp",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gears of War 2",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA 09",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Fallout 3",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "LittleBigPlanet",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "WWE SmackDown vs. Raw 2009",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 November 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 November 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20081107&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Quantum of Solace",
+          "by": "£9,221,744, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "High School Musical 3: Senior Year",
+          "by": "£1,518,469, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Ghost Town",
+          "by": "£714,965, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Saw V",
+          "by": "£493,123, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Pride and Glory",
+          "by": "£396,691, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "LittleBigPlanet",
+    "developer": "Media Molecule",
+    "publisher": "Sony Computer Entertainment",
+    "platforms": [
+      "PlayStation 3"
+    ],
+    "genre": "Platformer",
+    "headline": "A small man made of sacking runs about in a sewing box",
+    "gameplay": "You are a doll, and you are made out of **sacking**, with a zip. You run, and jump, and hold on to things, and it all looks as if somebody has made it on the kitchen table out of what was in the **drawer**. There can be four of you, and then somebody always gets left behind. *Stephen Fry* tells you what to do, very kindly. And when you have done all theirs, you can make one of your own, and put it up for everybody else to have a go **at**.",
+    "reception": "They nearly all loved it, and it won a great many prizes. It has been put on lists of the best ones **ever**.",
+    "impact": "They had to fetch it all back, just before it came out, because one of the songs had some words from the **Koran** in it. It sold four and a half **million**.",
+    "wiki": "LittleBigPlanet (2008 video game)",
+    "youtube": "LittleBigPlanet PS3 gameplay",
+    "source": "https://en.wikipedia.org/wiki/LittleBigPlanet_(2008_video_game)"
+  }
+};
+window.ALL_DATA['2008-12'] = {
+  "month": "2008-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-12-04-shannon-matthews-verdict",
+      "date": "2008-12-04",
+      "topic": "politics",
+      "text": "4 December saw the end of the trial about **Shannon Matthews**, in Leeds. She was the girl from Dewsbury, who had been missing for twenty-four days in the spring, and it was her own **mother** who was in the dock, and a man called Michael Donovan. They had meant somebody to find her, once there was a big enough **reward**, and then share it. They were both found guilty, and they got eight years each. Two hundred policemen had been out looking for her, and all the time she was in the next town, underneath a **bed**. Shannon went to live with some other people, and has another name, and that is quite right.",
+      "wiki": "Kidnapping of Shannon Matthews",
+      "youtube": "Shannon Matthews trial verdict 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Kidnapping_of_Shannon_Matthews",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-12-04-lapland-new-forest",
+      "date": "2008-12-04",
+      "topic": "business",
+      "text": "4 December saw **Lapland New Forest** close down, and it had only been open a week. It was going to be a winter wonderland. It was a field. You had to queue for four hours to see Father Christmas, and it was mostly **mud**, and there were some husky dogs tied up in it, and a market with four stalls. It was £25 to get in. A father hit *Father Christmas*, and a mother slapped an **elf**, and there was a fight in the gingerbread house. They had sold fifty thousand tickets. The two brothers whose idea it was got thirteen months. Later on some judges said that the trial had not been right, and let them **off**.",
+      "wiki": "Lapland New Forest",
+      "youtube": "Lapland New Forest theme park 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Lapland_New_Forest",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-12-06-irish-pork",
+      "date": "2008-12-06",
+      "topic": "business",
+      "text": "6 December saw the Irish ask for all of their **pork** back. It was every bit, bacon and sausages and all, that anybody had sold since the first of September, and it had gone to twenty-three **countries**. Some pigs had been given the wrong sort of food, with a chemical in it. It was only nine farms, but once it is a sausage you cannot tell where it has **been**. It was nearly Christmas, and there was a whole country sitting looking at an empty **frying pan**. ",
+      "wiki": "2008 Irish pork crisis",
+      "youtube": "Irish pork recall December 2008 news",
+      "source": "https://en.wikipedia.org/wiki/2008_Irish_pork_crisis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2008-12-08-oliver-postgate",
+      "date": "2008-12-08",
+      "topic": "deaths",
+      "text": "8 December saw **Oliver Postgate** die, at eighty-three. If you are of a certain age he is the voice in your head. He made *Ivor the Engine*, and *Noggin the Nog*, and the *Clangers*, and *Bagpuss*, and he did it with a man called **Peter Firmin**, in a cowshed, near Canterbury. Postgate thought of them, and Firmin made them, and then Postgate moved them, a bit at a time, and took a picture, and told you the story. There were only thirteen of *Bagpuss*. In 1999 people voted it the best children's programme that there has ever been. And of course when Bagpuss goes to sleep, all his friends go to **sleep** too.",
+      "wiki": "Oliver Postgate",
+      "youtube": "Bagpuss opening Oliver Postgate",
+      "source": "https://en.wikipedia.org/wiki/Oliver_Postgate",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bagpuss"
+      ]
+    },
+    {
+      "id": "2008-12-11-bernie-madoff",
+      "date": "2008-12-11",
+      "topic": "business",
+      "text": "11 December saw a man called **Bernie Madoff** arrested, in New York. He had looked after people's money for years, and it always went up a bit, whatever happened, and everybody was very pleased, and told their **friends**. He had not been doing anything with it at all. He had been giving it to whoever asked for theirs back. That works very well as long as nobody **asks**. He told his sons, and they told the police. On paper it was about sixty-five billion dollars. There had been a man called Harry Markopolos, writing to the people in charge for years, to say that it could not be **true**. They took no notice. Madoff got a hundred and fifty years.",
+      "wiki": "Madoff investment scandal",
+      "youtube": "Bernie Madoff arrested December 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Madoff_investment_scandal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bernie Madoff"
+      ]
+    },
+    {
+      "id": "2008-12-11-bettie-page",
+      "date": "2008-12-11",
+      "topic": "deaths",
+      "text": "11 December saw **Bettie Page** die, at eighty-five. She had her picture taken a good deal, in the 1950s, generally with not much on, and she always looked as if she was having a lovely **time**. She had a black fringe, and half the girls who are in a band have got it now. Then she stopped, all at once, and went to **church**, and nobody knew what had become of her. She had a very hard time of it. When people started to like the pictures again, in the 1980s, nobody had **told** her. It was years before she had any money for it, and there was a book. *Hugh Hefner* said that she was a remarkable lady.",
+      "wiki": "Bettie Page",
+      "youtube": "Bettie Page Queen of Pinups documentary",
+      "source": "https://en.wikipedia.org/wiki/Bettie_Page",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2008-12-13-kathy-staff",
+      "date": "2008-12-13",
+      "topic": "deaths",
+      "text": "13 December saw **Kathy Staff** die, at eighty. She was *Nora Batty*, in *Last of the Summer Wine*, with the wrinkled **stockings**. *Compo* was in love with her, and it did him no good. She was really called Minnie Higginbottom, and you would think that somebody had made that up as well. She was in *Crossroads*, as well, for years, and she was *Mrs Blewett* in *Open All Hours*, and she had been in *Coronation **Street***. They had lost *Foggy* the same year. There is a screen in her church with her name on it, because she always went.",
+      "wiki": "Kathy Staff",
+      "youtube": "Kathy Staff Nora Batty Last of the Summer Wine",
+      "source": "https://en.wikipedia.org/wiki/Kathy_Staff",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-12-14-bush-shoes",
+      "date": "2008-12-14",
+      "topic": "politics",
+      "text": "14 December saw a man throw his **shoes** at the President of America. It was in Baghdad, and *George Bush* had gone to say goodbye, and there were a lot of reporters, and one of them stood up and took off a shoe. He said that it was a farewell **kiss**. It was a good shot, and Bush ducked, and it went over. Then he did the other one. He missed with that as well, and hit the **flag**. Bush said that if you wanted the facts, it was a size ten. There is not much that is ruder than that, over there. They gave the man three years, and he was out in nine **months**. Somebody offered him a **job**, on the television.",
+      "wiki": "Bush shoeing incident",
+      "youtube": "Bush shoe throwing Baghdad 2008",
+      "source": "https://en.wikipedia.org/wiki/Bush_shoeing_incident",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-12-14-armageddon",
+      "date": "2008-12-14",
+      "topic": "wrestling",
+      "text": "14 December saw *Armageddon*, in **Buffalo**, and Jeff Hardy won it at last. He was the one with the paint on his face, and he had nearly had it at *No Mercy*, and then he had been found on the **stairs**. This time there were three of them, and it was Triple H and *Edge* who were the other two. The whole place went **up**. John Cena beat Chris Jericho, and kept his, on the same night. It is a hard thing to be the one that everybody wants to **win**.",
+      "wiki": "Armageddon (2008)",
+      "youtube": "WWE Armageddon 2008 Jeff Hardy wins title",
+      "source": "https://en.wikipedia.org/wiki/Armageddon_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-12-21-hallelujah-christmas-number-one",
+      "date": "2008-12-21",
+      "topic": "music",
+      "text": "21 December saw **Alexandra Burke** get the Christmas number one, with *Hallelujah*. She had won *The X Factor*, the week before, and she had been in for it three years earlier and been sent **home**. It sold 105,000 on the first day. It is by *Leonard Cohen*, and he had written about eighty verses, and thrown most of them **away**. A good many people thought that she ought not to be let near it. So they all went and bought the one by **Jeff Buckley**, to make a point, and he came second with it, and he had been dead for eleven years. Mr Cohen's own one got to number **thirty-six**.",
+      "wiki": "Hallelujah (Leonard Cohen song)",
+      "youtube": "Alexandra Burke Hallelujah X Factor",
+      "source": "https://en.wikipedia.org/wiki/Hallelujah_(Leonard_Cohen_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Alexandra Burke"
+      ]
+    },
+    {
+      "id": "2008-12-24-harold-pinter",
+      "date": "2008-12-24",
+      "topic": "deaths",
+      "text": "24 December saw **Harold Pinter** die, at seventy-eight. He wrote *The Birthday Party*, and *The Caretaker*, and *The Homecoming*. People sit in a room, and somebody comes in, and they talk about nothing much, and it is **frightening**. He was the first person to put in the bits where nobody says anything. *The Birthday Party* was off again after eight goes. They gave him the **Nobel** Prize, in 2005. He was from Hackney, and his father made ladies' clothes. He liked **cricket** very much, and he acted a bit, and he would not do his National Service, and they fined him.",
+      "wiki": "Harold Pinter",
+      "youtube": "Harold Pinter The Caretaker The Birthday Party",
+      "source": "https://en.wikipedia.org/wiki/Harold_Pinter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-12-24-zavvi",
+      "date": "2008-12-24",
+      "topic": "business",
+      "text": "24 December saw **Zavvi** go bust, and it was Christmas Eve. It was the record shop that used to be *Virgin*. The people who ran it had bought it, only the year before, for a **pound**, and thought of a new **name**. They got all their records, and films, from somebody who belonged to *Woolworths*, and when Woolworths fell over there was nobody to send them any. So they had a big shop, and it was Christmas, and nothing to put in it. It is not often that one shop pulls another one down after it. The last of them shut in February. There was a record shop in every **town**, once.",
+      "wiki": "Zavvi Entertainment Group",
+      "youtube": "Zavvi closing down 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Zavvi_Entertainment_Group",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-12-25-wallace-gromit-loaf-and-death",
+      "date": "2008-12-25",
+      "topic": "film",
+      "text": "25 December saw **Wallace and Gromit** on the television, in *A Matter of Loaf and Death*, and there were more than fourteen million people watching. They had a **bakery**, this time. Somebody was going round doing in the bakers. There had been twelve. Wallace meets a lady called *Piella Bakewell*, who used to be the girl in the bread **advertisements**, and he thinks that she is lovely, and *Gromit* does not say anything, because he never does, and nobody **listens**. It takes them months and months to do one, a bit at a time, with their thumbs. It was the last one that *Peter Sallis* did the **voice** for.",
+      "wiki": "A Matter of Loaf and Death",
+      "youtube": "Wallace and Gromit A Matter of Loaf and Death",
+      "source": "https://en.wikipedia.org/wiki/A_Matter_of_Loaf_and_Death",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Peter Sallis"
+      ]
+    },
+    {
+      "id": "2008-12-25-eartha-kitt",
+      "date": "2008-12-25",
+      "topic": "deaths",
+      "text": "25 December saw **Eartha Kitt** die, and she was the one who sang *Santa Baby*. So there it was, on the wireless, all day. She was eighty-one. She came from South Carolina, and it was a very hard start, and she never knew for certain who her **father** was. She ended up speaking four languages, and she sang in seven. *Orson Welles* said that she was the most exciting woman in the world. She was *Catwoman*, in *Batman*, for a year. Then she was asked to lunch at the White House, in 1968, and she told the President's **wife** what she thought about the war, and nobody in America would give her any work. It was ten years before she got back on *Broadway*.",
+      "wiki": "Eartha Kitt",
+      "youtube": "Eartha Kitt Santa Baby",
+      "source": "https://en.wikipedia.org/wiki/Eartha_Kitt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20081214/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Run",
+          "by": "Leona Lewis"
+        },
+        {
+          "pos": 2,
+          "title": "Use Somebody",
+          "by": "Kings of Leon"
+        },
+        {
+          "pos": 3,
+          "title": "Little Drummer Boy/Peace on Earth",
+          "by": "BandAged"
+        },
+        {
+          "pos": 4,
+          "title": "Womanizer",
+          "by": "Britney Spears"
+        },
+        {
+          "pos": 5,
+          "title": "Greatest Day",
+          "by": "Take That"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 20 December, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/?p=111499",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "FIFA 09",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "Call of Duty: World at War",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Mario Kart Wii",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "Need for Speed: Undercover",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "Dr Kawashima's Brain Training",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 December 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 December 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20081205&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Madagascar: Escape 2 Africa",
+          "by": "£6,342,997, new"
+        },
+        {
+          "pos": 2,
+          "title": "Four Christmases",
+          "by": "£1,498,592, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Transporter 3",
+          "by": "£958,615, new"
+        },
+        {
+          "pos": 4,
+          "title": "Changeling",
+          "by": "£721,221, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Quantum of Solace",
+          "by": "£720,390, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Prince of Persia",
+    "developer": "Ubisoft Montreal",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "PC"
+    ],
+    "genre": "Action-adventure",
+    "headline": "A man falls off a cliff and a lady catches him",
+    "gameplay": "You are a **thief**, really, and you have lost your donkey, and you meet a princess. She is called *Elika*, and she can do magic. Her father has let something dreadful out, and everywhere has gone black. You run along the walls, and swing on things, and slide down, and it looks like a **painting**. If you fall off she puts her hand out and fetches you back. She does it every time. So you cannot lose. You clean up one place, and then the grass comes back, and then you go on and do the next one.",
+    "reception": "It was thought to be very pretty. *Eurogamer* did not care for it. A lot of them said that it was too **easy**, if you could not die.",
+    "impact": "It sold two and a half **million**. The end of it, where you find out what you have done, is quite a **shock**. The donkey is called *Farah*.",
+    "wiki": "Prince of Persia (2008 video game)",
+    "youtube": "Prince of Persia 2008 gameplay Elika",
+    "source": "https://en.wikipedia.org/wiki/Prince_of_Persia_(2008_video_game)"
+  }
+};
