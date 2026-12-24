@@ -1,5 +1,1431 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1987-01'] = {
+  "month": "1987-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1987-01-06-inspector-morse",
+      "date": "1987-01-06",
+      "topic": "film",
+      "text": "6 January saw **John Thaw** drive into Oxford as *Inspector **Morse***, on ITV, with Kevin Whately as the patient Sergeant Lewis. Morse came from the novels of Colin Dexter, and he liked Wagner, real ale, poetry and the crossword a good deal more than he liked people. The first film was *The Dead of Jericho*, and his old **Jaguar** was badly knocked about before it was over. Even the theme tune was a puzzle, since Barrington Pheloung had tapped out the name MORSE in Morse code. There were thirty-three films in all, the last of them in 2000, and Dexter turned up somewhere in nearly every one.",
+      "wiki": "Inspector Morse (TV series)",
+      "youtube": "Inspector Morse The Dead of Jericho 1987 opening",
+      "source": "https://en.wikipedia.org/wiki/Inspector_Morse_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1987-01-07-filthy-rich-and-catflap",
+      "date": "1987-01-07",
+      "topic": "film",
+      "text": "7 January saw three of *The **Young Ones*** back on BBC2 in *Filthy Rich & Catflap*. **Rik Mayall** was Richie Rich, a dreadful actor who believed he was a star, with Nigel Planer as his agent and Adrian Edmondson as the minder. **Ben Elton** wrote it, and it was very rude about show business, although the Nolans, Midge Ure and Anne Diamond were all good sports and came on as themselves. Viewers were told at the end that it would be back the following year. It was not. Mayall and Elton had **fallen out** over who was in charge, and six episodes were all there ever were.",
+      "wiki": "Filthy Rich & Catflap",
+      "youtube": "Filthy Rich and Catflap Rik Mayall Ade Edmondson",
+      "source": "https://en.wikipedia.org/wiki/Filthy_Rich_&_Catflap",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1987-01-09-the-last-resort",
+      "date": "1987-01-09",
+      "topic": "film",
+      "text": "9 January saw a new chat show on Channel 4 on Friday nights, ***The Last Resort***. Its host was a 26-year-old television researcher called **Jonathan Ross**, who had thought up the programme with a colleague, Alan Marke, and had not meant to present it at all. He did, and it was the making of him. **Ross** went on to present the BBC's *Film* programme, a show on Radio 2 and then *Friday Night* on BBC1, and he has seldom been off the air **since**, except when he was in trouble.",
+      "wiki": "Jonathan Ross",
+      "youtube": "The Last Resort with Jonathan Ross 1987 Channel 4",
+      "source": "https://en.wikipedia.org/wiki/Jonathan_Ross",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in British television"
+      ]
+    },
+    {
+      "id": "1987-01-12-big-freeze-1987",
+      "date": "1987-01-12",
+      "topic": "science",
+      "text": "12 January saw the South East of England stuck fast in the **snow**. It had begun coming in off the North Sea the day before, on an icy wind from Siberia, and in parts of Kent, Essex and Surrey it was more than half a metre deep. On the North Downs it was 75 centimetres. Trains stopped, roads were shut, and the **Isle of Sheppey** was cut off altogether and had to be supplied from the air. The thermometer stayed below freezing in the middle of the day. It was the heaviest fall those counties had seen since the winter of **1981**, and it was over a week before it let go.",
+      "wiki": "1987 United Kingdom and Ireland cold wave",
+      "youtube": "January 1987 snow Kent Essex big freeze news",
+      "source": "https://en.wikipedia.org/wiki/1987_United_Kingdom_and_Ireland_cold_wave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-01-13-prince-edward-marines",
+      "date": "1987-01-13",
+      "topic": "politics",
+      "text": "13 January saw **Prince Edward** leave the **Royal Marines**, a third of the way through a year of commando training. He was 22, and the Marines were said to have helped to pay for his time at Cambridge on the understanding that he would join them afterwards. Buckingham Palace said that he went with great regret, but did not want to make a career of it. The newspapers decided that his father was furious, as **Prince Philip** was the head of the Marines. Edward has always said that he was nothing of the kind, and had backed him. That June he turned to television, and to *It's a Royal **Knockout***.",
+      "wiki": "Prince Edward, Duke of Edinburgh",
+      "youtube": "Prince Edward leaves Royal Marines 1987 news",
+      "source": "https://en.wikipedia.org/wiki/Prince_Edward,_Duke_of_Edinburgh",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1987-01-16-jools-holland-tube-swears",
+      "date": "1987-01-16",
+      "topic": "film",
+      "text": "16 January saw **Jools Holland** do a live trailer for ***The Tube***, and he told everybody to be there or be ungroovy, with a very rude word on the end. It went out on ITV, and it was the middle of children's television. Channel 4's pop show came from Newcastle every Friday, with Holland and **Paula Yates**, and it had been the first place a lot of people saw Frankie Goes to Hollywood. It was taken off the air for three weeks as a punishment. It came back, but not for long, and the last one of all was shown on 24 April, after five series.",
+      "wiki": "The Tube (1982 TV series)",
+      "youtube": "Jools Holland The Tube 1987 trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Tube_(1982_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in British television"
+      ]
+    },
+    {
+      "id": "1987-01-20-terry-waite-kidnapped",
+      "date": "1987-01-20",
+      "topic": "politics",
+      "text": "20 January saw **Terry Waite** go to a meeting in **Beirut** and not come back. He worked for the Archbishop of Canterbury, and he had flown out eight days before to bargain for the hostages held by Islamic Jihad. Their captors promised him safe conduct, and said that some of the men were ill and that he could visit them. It was a trap, and he became a hostage himself. He was held for **1,763 days**, and he spent the first four years of them entirely alone. He was let go in November **1991**. He has said since that bitterness only does harm to the person who is bitter.",
+      "wiki": "Terry Waite",
+      "youtube": "Terry Waite kidnapped Beirut 1987 news report",
+      "source": "https://en.wikipedia.org/wiki/Terry_Waite",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1987-01-24-jack-your-body",
+      "date": "1987-01-24",
+      "topic": "music",
+      "text": "24 January saw *Jack Your **Body*** at the top of the charts, and a good many people over thirty wondering when the song was going to start. It was by Steve 'Silk' Hurley, from **Chicago**, and it was the first **house** record to be No. 1 in Britain. Hurley was busy with an album and never came over to promote it. It should not really have been there at all. The twelve-inch single ran for longer than the 25 minutes that the rules allowed, so its sales ought not to have counted, but nobody told the people who compiled the chart until it had already **won**.",
+      "wiki": "Jack Your Body",
+      "youtube": "Steve Silk Hurley Jack Your Body video",
+      "source": "https://en.wikipedia.org/wiki/Jack_Your_Body",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in British music"
+      ]
+    },
+    {
+      "id": "1987-01-26-hart-foundation-win-tag-titles",
+      "date": "1987-01-26",
+      "topic": "wrestling",
+      "text": "26 January saw the **Hart Foundation** win the WWF tag team titles from the **British Bulldogs**, in Tampa, Florida. Bret Hart and Jim Neidhart were brothers-in-law, and very good, but on this occasion it was the referee who did the work. His name was **Danny Davis**, and a referee is not supposed to have a favourite. He helped the Harts to win, and afterwards he gave up refereeing and joined them. The Bulldogs were Davey Boy Smith and the Dynamite Kid. Viewers did not see any of it until 7 February, when the match was shown on *Superstars*.",
+      "wiki": "Hart Foundation",
+      "youtube": "Hart Foundation vs British Bulldogs 1987 Danny Davis",
+      "source": "https://en.wikipedia.org/wiki/Hart_Foundation",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1987-01-29-alasdair-milne-forced-out",
+      "date": "1987-01-29",
+      "topic": "politics",
+      "text": "29 January saw the **BBC** lose its Director-General. Alasdair **Milne** was in a meeting of the governors when the new chairman, Marmaduke Hussey, told him that they wanted him to go, and he went at once, without a word to the press. There had been years of rows with Mrs Thatcher's government. The latest was over a film by the journalist Duncan Campbell about a secret spy satellite called **Zircon**. Two days later the police raided the BBC in Glasgow over it, and stayed for 28 hours. Milne later called the governors a bunch of **amateurs**. His time had also brought *EastEnders*, breakfast television and Live Aid.",
+      "wiki": "Alasdair Milne",
+      "youtube": "Alasdair Milne BBC Director General Zircon 1987",
+      "source": "https://en.wikipedia.org/wiki/Alasdair_Milne",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Zircon affair"
+      ]
+    },
+    {
+      "id": "1987-01-30-johnnie-cradock",
+      "date": "1987-01-30",
+      "topic": "deaths",
+      "text": "30 January saw **Johnnie Cradock** die, at the age of 82. He was the one with the monocle. He used to stand about at the back of television kitchens, waiting for orders, while **Fanny** Cradock told him that he was too slow. He was really a major in the Royal Artillery, and very fond of wine. Between them they had written about restaurants in the *Daily Telegraph*, and been the first cooks on **ITV**. The Two Ronnies did them, and so did Benny Hill. Not many people knew that they had never been free to **marry**, although they had gone through with it regardless.",
+      "wiki": "Johnnie Cradock",
+      "youtube": "Fanny and Johnnie Cradock cookery BBC",
+      "source": "https://en.wikipedia.org/wiki/Johnnie_Cradock",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Fanny Cradock"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19870118/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Jack Your Body",
+          "by": "Steve \"Silk\" Hurley"
+        },
+        {
+          "pos": 2,
+          "title": "Reet Petite",
+          "by": "Jackie Wilson"
+        },
+        {
+          "pos": 3,
+          "title": "Is This Love?",
+          "by": "Alison Moyet"
+        },
+        {
+          "pos": 4,
+          "title": "C'est la Vie",
+          "by": "Robbie Nevil"
+        },
+        {
+          "pos": 5,
+          "title": "No More the Fool",
+          "by": "Elkie Brooks"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 17 January, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1987-02-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gauntlet",
+          "by": "US Gold / Atari"
+        },
+        {
+          "pos": 2,
+          "title": "Paperboy",
+          "by": "Elite Systems / Atari"
+        },
+        {
+          "pos": 3,
+          "title": "180",
+          "by": "Mastertronic Added Dimension"
+        },
+        {
+          "pos": 4,
+          "title": "Konami's Coin-Op Hits",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 5,
+          "title": "Footballer of the Year",
+          "by": "Gremlin"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 January 1987)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 January 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870116&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Crocodile Dundee",
+          "by": "£1,184,922, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "Heartbreak Ridge",
+          "by": "£379,583, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Golden Child",
+          "by": "£359,181, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Heartburn",
+          "by": "£161,645, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Mission",
+          "by": "£38,651, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Zelda II: The Adventure of Link",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Famicom Disk System",
+      "NES"
+    ],
+    "genre": "Action role-playing",
+    "headline": "Link Turns Sideways",
+    "gameplay": "Princess **Zelda** has been put into an enchanted sleep, and Link has to wake her. The first game had been seen entirely from above, but here that view is kept for the map, and as soon as you meet anything it changes to a **side** view, with jumping, ducking and proper sword fights. Link earns experience as he goes, learns spells and pays for them from a magic meter, and has only so many lives. At the end, after a great bird called **Thunderbird**, he has to fight his own shadow. It came out in Japan on 14 January, and took until September 1988 to reach Europe.",
+    "reception": "It was praised and sold well, some 4.38 million copies, though there were complaints, chiefly from people who wanted the first one **again**.",
+    "impact": "Nintendo never made another quite like it. The magic meter and **Dark Link** both came back, and other companies borrowed the rest.",
+    "wiki": "Zelda II: The Adventure of Link",
+    "youtube": "Zelda II The Adventure of Link NES gameplay",
+    "source": "https://en.wikipedia.org/wiki/Zelda_II:_The_Adventure_of_Link"
+  }
+};
+window.ALL_DATA['1987-02'] = {
+  "month": "1987-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1987-02-02-alistair-maclean",
+      "date": "1987-02-02",
+      "topic": "deaths",
+      "text": "2 February saw **Alistair MacLean** die, at the age of 64. He wrote *The Guns of **Navarone***, *Ice Station Zebra* and a good many more, and they are thought to have sold 150 million copies. He had been in the Navy during the war, in the ranks, and put it into his first book, *HMS **Ulysses***. The odd thing is that he did not care for writing, and called it boring and lonely. In 1963 he gave it up and bought the **Jamaica Inn**, on Bodmin Moor, and two more hotels to go with it. They were not a success. So he went back to blowing things up, for the money.",
+      "wiki": "Alistair MacLean",
+      "youtube": "Alistair MacLean Where Eagles Dare Guns of Navarone",
+      "source": "https://en.wikipedia.org/wiki/Alistair_MacLean",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1987-02-04-liberace",
+      "date": "1987-02-04",
+      "topic": "deaths",
+      "text": "4 February saw **Liberace** die, in California, at the age of 67. He played the piano in rhinestones and furs, with a **candelabra** on the lid, and there was a time when he was the best-paid entertainer in the world. The critics were sniffy about his playing, and it was he who said that he had cried all the way to the **bank**. In 1959 he sued the *Daily Mirror* for hinting that he was homosexual, and he won. He went on denying it for the rest of his life. It then came out that what he had died of was **AIDS**. There was a museum, with the clothes.",
+      "wiki": "Liberace",
+      "youtube": "Liberace piano candelabra live show",
+      "source": "https://en.wikipedia.org/wiki/Liberace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-02-04-americas-cup-1987",
+      "date": "1987-02-04",
+      "topic": "sport",
+      "text": "4 February saw **Dennis Conner** win back the America's Cup, off **Fremantle**, by four races to none. In 1983 he had become the first American skipper to lose it, after the Cup had been in the same country through 24 challenges and well over a century, and he had not been allowed to forget it. So he went to Western Australia and spent the summer beating everybody else for the right to have another try. His boat was *Stars & Stripes*. The Australians had *Kookaburra III*, with Iain **Murray**, and she never got a race. Nobody before Conner had ever lost the Cup and then won it **back**.",
+      "wiki": "1987 America's Cup",
+      "youtube": "1987 America's Cup Fremantle Dennis Conner Stars and Stripes",
+      "source": "https://en.wikipedia.org/wiki/1987_America's_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "America's Cup"
+      ]
+    },
+    {
+      "id": "1987-02-05-princess-anne-question-of-sport",
+      "date": "1987-02-05",
+      "topic": "film",
+      "text": "5 February saw the 200th edition of *A **Question of Sport***, and Princess **Anne** came on it. A few weeks earlier the team captain, Emlyn **Hughes**, had been shown a photograph of a muddy person on a horse, and had said with great confidence that it was the jockey John Reid. It was the Princess. So there she was, and there was he. It drew the biggest **audience** that the programme had ever had. She was better qualified than most of the guests, as she had ridden for Britain at the **Olympics**, in Montreal, in 1976. It was not held against Hughes, who was a captain on the programme until 1988, and the mistake is remembered longer than any of his right answers.",
+      "wiki": "A Question of Sport",
+      "youtube": "Princess Anne Emlyn Hughes A Question of Sport 1987",
+      "source": "https://en.wikipedia.org/wiki/A_Question_of_Sport",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in British television",
+        "Anne, Princess Royal"
+      ]
+    },
+    {
+      "id": "1987-02-11-british-airways-privatised",
+      "date": "1987-02-11",
+      "topic": "business",
+      "text": "11 February saw **British Airways** sold to the public. The government had told it to get ready as long ago as 1981, and by 1984 it had new paint, and a new look, to go with the plan. Now the shares went on the London Stock Exchange. It was part of a much bigger plan of Mrs **Thatcher's**, to sell off a good deal of what the state had been running. BA had been put together in the early 1970s out of **BOAC** and BEA, which between them had flown to nearly everywhere. In 2011 it joined up with **Iberia**, and the company that owns them both is registered in Madrid.",
+      "wiki": "British Airways",
+      "youtube": "British Airways privatisation 1987 shares news",
+      "source": "https://en.wikipedia.org/wiki/British_Airways",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1987-02-11-cynthia-payne-acquitted",
+      "date": "1987-02-11",
+      "topic": "politics",
+      "text": "11 February saw **Cynthia Payne** walk free from court, to general delight. She had been famous since 1978, when the police burst into her house in Ambleside Avenue, **Streatham**, and found a party going on at which the gentlemen were paying in **luncheon vouchers**. She went to prison that time. In 1986 they raided her again, at another party, held to mark the end of filming on a picture about her life. The trial went on for weeks, and the public could hardly get enough of it, and the jury found her not guilty. She wrote a book of **party** hints before the year was out.",
+      "wiki": "Cynthia Payne",
+      "youtube": "Cynthia Payne acquitted 1987 news Madam Cyn",
+      "source": "https://en.wikipedia.org/wiki/Cynthia_Payne",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1987-02-21-savage-steele-snme",
+      "date": "1987-02-21",
+      "topic": "wrestling",
+      "text": "21 February saw Randy **Savage** and George 'The Animal' **Steele** at it again, in Detroit, on *Saturday Night's Main Event*. Steele used to tear up the padding with his teeth, and had a green tongue, which was done with breath mints, and he had fallen in love with **Miss Elizabeth**, who looked after Savage. It had been meant to last a couple of months, but the public liked it so much that it had been going for over a year. Whoever won this was to have her as his manager. Savage won it, by a count-out. In real life she was his **wife**, and Steele was a teacher.",
+      "wiki": "Randy Savage",
+      "youtube": "Randy Savage George Steele Saturday Night's Main Event 1987 Miss Elizabeth",
+      "source": "https://en.wikipedia.org/wiki/Randy_Savage",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "George Steele",
+        "1987 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1987-02-22-andy-warhol",
+      "date": "1987-02-22",
+      "topic": "deaths",
+      "text": "22 February saw **Andy Warhol** die, in New York, at the age of 58. He had gone into hospital for an operation on his gall bladder, and his heart gave out afterwards. He was the son of immigrants, from Pittsburgh. In 1962 he painted **soup** cans, one after another, and after that Marilyn Monroe, and people have been arguing about it ever since. He ran a studio called the Factory, and he looked after the **Velvet Underground** for a time. In 1968 a woman called Valerie Solanas shot him, and very nearly killed him. He is credited with saying that everyone would be famous for **fifteen** minutes.",
+      "wiki": "Andy Warhol",
+      "youtube": "Andy Warhol documentary soup cans Factory",
+      "source": "https://en.wikipedia.org/wiki/Andy_Warhol",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-02-22-stand-by-me-levis",
+      "date": "1987-02-22",
+      "topic": "music",
+      "text": "22 February saw the two best-selling records in Britain both come out of the 1960s, and both off the back of an advertisement for **jeans**. *Stand by Me*, by Ben E. **King**, was No. 1. He had written it with Leiber and Stoller, and first put it out in 1961, when it had been a hit in America. Now there was a film with the same name, and **Levi's** had it in a commercial for their 501s. Percy Sledge's *When a Man Loves a Woman* was at No. 2. King had been 22 when he sang it, and he was 48 by the time that it got to the **top** here.",
+      "wiki": "Stand by Me (Ben E. King song)",
+      "youtube": "Levi's 501 advert 1987 Stand By Me",
+      "source": "https://en.wikipedia.org/wiki/Stand_by_Me_(Ben_E._King_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in British music",
+        "Ben E. King",
+        "Percy Sledge"
+      ]
+    },
+    {
+      "id": "1987-02-24-supernova-1987a",
+      "date": "1987-02-24",
+      "topic": "science",
+      "text": "24 February saw a star **explode**, or at any rate it was then that somebody noticed. **Ian Shelton** and Oscar Duhalde were at an observatory in the mountains of Chile, and there was a star where there had not been one before. It was in the Large Magellanic Cloud, about 168,000 light-years away, so that it had really happened a very long time ago. It was the nearest that anybody had seen since **1604**, when there were no telescopes. A few hours before the light arrived, detectors under the ground had picked up a burst of tiny particles called **neutrinos** from it. By May it was quite easy to see, from the southern half of the world.",
+      "wiki": "SN 1987A",
+      "youtube": "Supernova 1987A discovery Ian Shelton",
+      "source": "https://en.wikipedia.org/wiki/SN_1987A",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-02-24-hardwicke-house",
+      "date": "1987-02-24",
+      "topic": "film",
+      "text": "24 February saw the start of ***Hardwicke House***, on ITV, and the next night saw the end of it. It was a comedy about a dreadful comprehensive school. One of the teachers was a murderer, the deputy head was after the boys, and there was a man from **Iceland** whose own school would not have him back. There had been seven episodes made, the summer before. Two were shown. The critics hated them, and so many viewers did as well that ITV simply took it **off**, and the other five have never been broadcast. It has been famous ever since, for something that hardly anybody can have **seen**.",
+      "wiki": "Hardwicke House",
+      "youtube": "Hardwicke House 1987 ITV sitcom Roy Kinnear",
+      "source": "https://en.wikipedia.org/wiki/Hardwicke_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1987 in British television"
+      ]
+    },
+    {
+      "id": "1987-02-26-synod-women-priests",
+      "date": "1987-02-26",
+      "topic": "politics",
+      "text": "26 February saw the Church of England's General **Synod** vote for women to become **priests**. That did not mean that there were any. The Church had been arguing about it for years, and it went on arguing about it for several more, and there were those who said that they would leave. In **1994** the first 32 were ordained, and some people did. The Synod was asking for the law to be drawn up, and in the Church of England that is not a thing to be done in a hurry. The first woman to be a **bishop** here came another twenty years after that.",
+      "wiki": "Ordination of women in the Anglican Communion",
+      "youtube": "Church of England women priests General Synod vote 1987",
+      "source": "https://en.wikipedia.org/wiki/Ordination_of_women_in_the_Anglican_Communion",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1987 in the United Kingdom",
+        "Libby Lane"
+      ]
+    },
+    {
+      "id": "1987-02-28-joan-greenwood",
+      "date": "1987-02-28",
+      "topic": "deaths",
+      "text": "28 February saw **Joan Greenwood** die, in London, just short of her 66th birthday. It was the voice that everybody remembered, low and **husky**, and in no hurry at all. She used it on Dennis Price in *Kind Hearts and **Coronets***, where she was Sibella, and up to no good. She was in *Whisky Galore!* and *The Man in the White Suit* as well, and she was Gwendolen in *The Importance of Being **Earnest***. Most of her work was on the stage. In 1968 they thought that Anita Pallenberg did not sound right in *Barbarella*, and so it is Joan Greenwood's voice that comes **out**.",
+      "wiki": "Joan Greenwood",
+      "youtube": "Joan Greenwood Kind Hearts and Coronets Sibella",
+      "source": "https://en.wikipedia.org/wiki/Joan_Greenwood",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19870222/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Stand By Me",
+          "by": "Ben E. King"
+        },
+        {
+          "pos": 2,
+          "title": "When a Man Loves a Woman",
+          "by": "Percy Sledge"
+        },
+        {
+          "pos": 3,
+          "title": "Down to Earth",
+          "by": "Curiosity Killed the Cat"
+        },
+        {
+          "pos": 4,
+          "title": "Male Stripper",
+          "by": "Man 2 Man Meets Man Parrish"
+        },
+        {
+          "pos": 5,
+          "title": "I Knew You Were Waiting (For Me)",
+          "by": "George Michael & Aretha Franklin"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (week to about 28 February, Gallup via Popular Computing Weekly)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-03-20_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Feud",
+          "by": "Mastertronic / Bulldog"
+        },
+        {
+          "pos": 2,
+          "title": "BMX Simulator",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 3,
+          "title": "180",
+          "by": "Mastertronic Added Dimension"
+        },
+        {
+          "pos": 4,
+          "title": "Gauntlet",
+          "by": "US Gold / Atari"
+        },
+        {
+          "pos": 5,
+          "title": "Bomb Jack II",
+          "by": "Elite Systems / Tecmo"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 February 1987)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 February 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870206&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Crocodile Dundee",
+          "by": "£737,639, week 9"
+        },
+        {
+          "pos": 2,
+          "title": "The Mosquito Coast",
+          "by": "£642,887, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Name of the Rose",
+          "by": "£198,964, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Golden Child",
+          "by": "£44,898, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Heartburn",
+          "by": "£35,921, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Contra",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Run and gun",
+    "headline": "Two Men, One Army, No Shirt",
+    "gameplay": "Bill and Lance are commandos, one of them in a vest and the other without so much as that. They run from left to right, jump, and **shoot** at everything, and it shoots back. Now and then the view changes and they are going into the screen, down a corridor. There are seven stages, with a **snowfield** and a power station on the way, and at the end it turns out that the people in helmets were only working for something out of a horror film. Two could play at once, but not in Europe, where it was called *Gryzor*, and you had to take **turns**.",
+    "reception": "It was one of the biggest-earning new arcade machines of the year in America, and in Japan it was No. 1 that **April**.",
+    "impact": "The NES version was the one that people really took to. When it got here, in 1990, it had yet another name, *Probotector*.",
+    "wiki": "Contra (video game)",
+    "youtube": "Contra arcade 1987 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Contra_(video_game)"
+  }
+};
+window.ALL_DATA['1987-03'] = {
+  "month": "1987-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1987-03-03-tutti-frutti",
+      "date": "1987-03-03",
+      "topic": "film",
+      "text": "3 March saw the first of ***Tutti Frutti***, a comedy from BBC Scotland by the painter and playwright John **Byrne**. The Majestics have been going round the halls for twenty-five years, playing rock 'n' roll, and on the eve of the anniversary tour their singer is killed in a car crash. So his brother Danny, home from New York for the funeral, is talked into taking his place. Robbie **Coltrane** was both of them. **Emma Thompson** had the guitar. It won six BAFTAs, and was repeated once, and then vanished. For years nobody would say why, and it did not come out on DVD until **2009**.",
+      "wiki": "Tutti Frutti (1987 TV series)",
+      "youtube": "Tutti Frutti 1987 Robbie Coltrane Emma Thompson",
+      "source": "https://en.wikipedia.org/wiki/Tutti_Frutti_(1987_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-03-03-danny-kaye",
+      "date": "1987-03-03",
+      "topic": "deaths",
+      "text": "3 March saw **Danny Kaye** die, in Los Angeles, at the age of 76. In 1948 he came to the London **Palladium**, and the reception was so tremendous that the royal family left the royal box, which they had never done before, and sat in the front row. He could sing faster than most people can think. He was *Hans Christian **Andersen***, and Walter Mitty, and was in *White Christmas* and *The Court Jester*. He was a very good cook, too. He conducted great **orchestras**, for charity, having learned the music by ear. From 1954 he went all over the world for UNICEF, which had never had an ambassador before.",
+      "wiki": "Danny Kaye",
+      "youtube": "Danny Kaye Court Jester vessel with the pestle",
+      "source": "https://en.wikipedia.org/wiki/Danny_Kaye",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-03-06-herald-of-free-enterprise",
+      "date": "1987-03-06",
+      "topic": "politics",
+      "text": "6 March saw the ***Herald of Free Enterprise*** turn over just outside the harbour at **Zeebrugge**. She was a car ferry, bound for Dover, and 193 passengers and crew were killed. She had sailed with her bow **doors** open. The man who should have shut them was asleep in his cabin, and nobody had checked. The sea came in over the car deck, and about four minutes after she passed the harbour wall she was on her side, in shallow water. It then came out that a sister ship had once sailed with her doors open too, for the same reason, in **1983**, and had got away with it.",
+      "wiki": "Herald of Free Enterprise",
+      "youtube": "Herald of Free Enterprise Zeebrugge 1987 news report",
+      "source": "https://en.wikipedia.org/wiki/Herald_of_Free_Enterprise",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "1987-03-09-the-joshua-tree",
+      "date": "1987-03-09",
+      "topic": "music",
+      "text": "9 March saw **U2** bring out *The Joshua **Tree***. It was their fifth album, and the one that made them enormous. It was produced by Brian **Eno** and Daniel Lanois, and it was all about America, which the four of them had been touring for years, and could not decide whether to love or not. On the sleeve they stand about in the **desert**, looking worried. Eno got so tired of one of the songs that he planned to wipe the tape, by accident, and make them begin again. The first single was *With or Without You*, and it was in the top five here early in **April**.",
+      "wiki": "The Joshua Tree",
+      "youtube": "U2 With or Without You video 1987",
+      "source": "https://en.wikipedia.org/wiki/The_Joshua_Tree",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "With or Without You"
+      ]
+    },
+    {
+      "id": "1987-03-09-french-and-saunders",
+      "date": "1987-03-09",
+      "topic": "film",
+      "text": "9 March saw **Dawn French** and **Jennifer Saunders** get a show of their own, on BBC2. It was done as if it were a variety show without any money, in which the two of them were always about to do something spectacular that did not come off. There were some very old **dancers**, called the Hot Hoofers. There was a band called **Raw Sex**, who were supposed to be a man and his stepson, on the bongos and the keyboard. There were six of them that first year. Later on they had so much money for making fun of other people's films that it was among the biggest budgets in **BBC** comedy.",
+      "wiki": "French and Saunders",
+      "youtube": "French and Saunders series 1 1987 BBC2",
+      "source": "https://en.wikipedia.org/wiki/French_and_Saunders",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-03-28-patrick-troughton",
+      "date": "1987-03-28",
+      "topic": "deaths",
+      "text": "28 March saw **Patrick Troughton** die, in Columbus, Georgia, three days after he was 67. He was there for a *Doctor **Who*** convention. In 1966 he had been the second man to play the Doctor, and if he had not been any good there would never have been a third. He left after three years, as he did not want to do the same thing for ever, and years later he told Peter **Davison** to do likewise. He had been in the Navy in the war, and in films with **Olivier**. That January he had been in the very first *Inspector Morse*. He was still turning up in new things that **May**.",
+      "wiki": "Patrick Troughton",
+      "youtube": "Patrick Troughton Doctor Who Second Doctor clips",
+      "source": "https://en.wikipedia.org/wiki/Patrick_Troughton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1987-03-28-boat-race-mutiny",
+      "date": "1987-03-28",
+      "topic": "sport",
+      "text": "28 March saw **Oxford** win the Boat Race with what was, more or less, the wrong crew. There had been a **mutiny**. The coach, Dan Topolski, and the president, a Scotsman called Donald Macdonald, had fallen out with the Americans in the squad over who should have which seat, and in February a number of them walked out, and the cox with them. So most of their places went to the reserves. **Cambridge** were the favourites. There was a thunderstorm, and the start was held up when the umpire's launch would not go. Oxford won by four lengths. Macdonald was the **oldest** man who had ever rowed in it.",
+      "wiki": "The Boat Race 1987",
+      "youtube": "1987 Boat Race Oxford mutiny Topolski Macdonald",
+      "source": "https://en.wikipedia.org/wiki/The_Boat_Race_1987",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1987-03-28-maria-von-trapp",
+      "date": "1987-03-28",
+      "topic": "deaths",
+      "text": "28 March saw **Maria von Trapp** die, in Vermont, at the age of 82. She was the real one. She had married the captain, and brought up his children, and the family did sing, and they did leave Austria. They toured the world, and they had ten **children** in the end, one of whom was born in the middle of a tour. She wrote a book about it in 1949. There were two German films, and then *The Sound of **Music***, on Broadway and on the screen, and if you look very hard you can see her go by in that. She had about 500,000 dollars out of the **film**.",
+      "wiki": "Maria von Trapp",
+      "youtube": "Maria von Trapp interview Sound of Music real",
+      "source": "https://en.wikipedia.org/wiki/Maria_von_Trapp",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1987-03-29-wrestlemania-iii",
+      "date": "1987-03-29",
+      "topic": "wrestling",
+      "text": "29 March saw **Hulk Hogan** pick up **André the Giant**, at *WrestleMania III*, in the Pontiac Silverdome near Detroit, and drop him. Then he pinned him, and kept his title. The WWF said that there were **93,173** people there, which would have been a record for anything indoors, and people have been quarrelling about the sum ever since. The match that wrestlers talk about was a different one. Ricky **Steamboat** beat Randy Savage for the Intercontinental title, and it is still held up as one of the best that there has ever been. Aretha Franklin sang at the beginning. There were twelve matches in all.",
+      "wiki": "WrestleMania III",
+      "youtube": "WrestleMania III Hulk Hogan slams Andre the Giant",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_III",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1987-03-30-sunflowers-sold",
+      "date": "1987-03-30",
+      "topic": "business",
+      "text": "30 March saw one of **Van Gogh**'s *Sunflowers* sold at Christie's, in London, for 24,750,000 **pounds**. No picture had ever fetched anything like it. He had painted it at Arles, where he had done several of them to cheer up the spare bedroom before his friend **Gauguin** came to stay. The buyer was Yasuo **Goto**, who was in insurance, in Tokyo, and it hangs in a museum there. It did not hold the record for long, as in November somebody paid 53.9 million dollars in New York for a picture of some irises. That was by Van Gogh too. He is not known for having made much out of it **himself**.",
+      "wiki": "Sunflowers (Van Gogh series)",
+      "youtube": "Van Gogh Sunflowers Christie's auction 1987 news",
+      "source": "https://en.wikipedia.org/wiki/Sunflowers_(Van_Gogh_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19870315/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Everything I Own",
+          "by": "Boy George"
+        },
+        {
+          "pos": 2,
+          "title": "Respectable",
+          "by": "Mel & Kim"
+        },
+        {
+          "pos": 3,
+          "title": "I Get the Sweetest Feeling",
+          "by": "Jackie Wilson"
+        },
+        {
+          "pos": 4,
+          "title": "The Great Pretender",
+          "by": "Freddie Mercury"
+        },
+        {
+          "pos": 5,
+          "title": "Live It Up",
+          "by": "Mental As Anything"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (week to about 14 March, Gallup via Popular Computing Weekly)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-04-03_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Feud",
+          "by": "Mastertronic / Bulldog"
+        },
+        {
+          "pos": 2,
+          "title": "BMX Simulator",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 3,
+          "title": "Gauntlet",
+          "by": "US Gold / Atari"
+        },
+        {
+          "pos": 4,
+          "title": "Konami's Coin-Op Hits",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 5,
+          "title": "Footballer of the Year",
+          "by": "Gremlin"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 March 1987)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 March 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870306&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Fly",
+          "by": "£560,127, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "The Color of Money",
+          "by": "£497,253, new"
+        },
+        {
+          "pos": 3,
+          "title": "Children of a Lesser God",
+          "by": "£371,619, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Gothic",
+          "by": "£125,025, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "Castaway",
+          "by": "£82,069, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Feud",
+    "developer": "Binary Design",
+    "publisher": "Mastertronic / Bulldog",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64",
+      "Amstrad CPC",
+      "MSX",
+      "Atari 8-bit"
+    ],
+    "genre": "Action adventure",
+    "headline": "A Brother with a Grudge and a Garden",
+    "gameplay": "You are **Learic**, who is a wizard, with a white robe, and you have a brother called Leanoric, who is another, and he wants you dead. So you go round the village picking **herbs**, and take them home, and boil them up in a cauldron. One lot makes fireballs, and another makes lightning, or hides you, or turns the villagers into **zombies**. All the time your brother is doing exactly the same, and there is a compass that tells you where he has got to. Some of the best things are in a garden, and there is a **gardener**. He is slow, but he does not like it.",
+    "reception": "*Crash* called it brilliant. *Atari User* thought that it looked fantastic, and liked the **price**.",
+    "impact": "It was the first game on the Bulldog label, and John **Pickford** drew it all up on paper before anybody else touched it. It was No. 1 here that month.",
+    "wiki": "Feud (video game)",
+    "youtube": "Feud ZX Spectrum Bulldog gameplay",
+    "source": "https://en.wikipedia.org/wiki/Feud_(video_game)"
+  }
+};
+window.ALL_DATA['1987-04'] = {
+  "month": "1987-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1987-04-02-buddy-rich",
+      "date": "1987-04-02",
+      "topic": "deaths",
+      "text": "2 April saw **Buddy Rich** die, in Los Angeles, at the age of 69. He was the best drummer in the world, and would have been the first to say so. He had begun at the age of two. He played for Tommy **Dorsey**, Artie Shaw and Count Basie, and when he wanted a band of his own Frank Sinatra put up the money. He had a dreadful **temper**, and one of the musicians had secretly recorded him shouting at them on the bus. The day before he died Mel Tormé went to see him, and said afterwards that one of the last things he had asked for was to hear those **tapes**.",
+      "wiki": "Buddy Rich",
+      "youtube": "Buddy Rich drum solo live",
+      "source": "https://en.wikipedia.org/wiki/Buddy_Rich",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1987-04-03-duchess-of-windsor-jewels",
+      "date": "1987-04-03",
+      "topic": "business",
+      "text": "3 April saw the end of a sale at Sotheby's in **Geneva**, and it was the jewels of the **Duchess of Windsor**. She had died the year before. The Duke had been showering her with them since 1935, when he was still Prince of Wales, and before anybody in the British newspapers was allowed to mention it. They were expected to do well, and they fetched 31 million **pounds**, some six or seven times the estimate. The money went to the Pasteur Institute, in Paris, for medical research. Some of her things had been stolen in 1946, from a house in England, and had never been **seen** again.",
+      "wiki": "Wallis Simpson",
+      "youtube": "Duchess of Windsor jewels auction Geneva 1987",
+      "source": "https://en.wikipedia.org/wiki/Wallis_Simpson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1987-04-03-through-the-keyhole",
+      "date": "1987-04-03",
+      "topic": "film",
+      "text": "3 April saw *Through the **Keyhole*** begin on ITV on Friday nights. **Loyd Grossman** went round some well-known person's house when they were out, drawing attention to the curtains. Then **David Frost**, in the studio, asked three other well-known people to say whose it was. It had started as a small item on TV-am in 1983, on the first morning that there was any TV-am, and Frost had taken it to Yorkshire Television. It hardly sounds like enough for half an hour. It was on ITV for eight **years**, then on Sky, and then on the BBC, and in 2013 ITV took it back again.",
+      "wiki": "Through the Keyhole",
+      "youtube": "Through the Keyhole David Frost Loyd Grossman 1987",
+      "source": "https://en.wikipedia.org/wiki/Through_the_Keyhole",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-04-04-maori-venture-grand-national",
+      "date": "1987-04-04",
+      "topic": "sport",
+      "text": "4 April saw **Maori Venture** win the Grand National at 28 to 1, by five lengths. Steve **Knight** rode him, and it was only his second National. The trainer was Andy Turnell, who had ridden in it a dozen times himself and never done better than third. The grey, **Dark Ivy**, had been one of those that everybody fancied, and he was killed in a fall at Becher's Brook. **Aldaniti** and Bob Champion, who had won it in 1981, went past the stands before the start. That should have been Red Rum's job, but he was 22, and had something the matter with a back leg.",
+      "wiki": "1987 Grand National",
+      "youtube": "1987 Grand National Maori Venture",
+      "source": "https://en.wikipedia.org/wiki/1987_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-04-05-arsenal-league-cup-1987",
+      "date": "1987-04-05",
+      "topic": "sport",
+      "text": "5 April saw **Arsenal** win the League Cup, for the first time, by beating **Liverpool** 2–1 at Wembley in front of 96,000 people. Ian **Rush** scored first, and that was supposed to be that. Liverpool had never once lost a game in which he had scored, and he had scored in 144 of them. Then Charlie **Nicholas** got one out of a scramble, and in the second half he had a shot that was going nowhere until it struck Ronnie Whelan and went in the other corner. It was the first thing that Arsenal had won since 1979. George Graham had been the manager for less than a **year**.",
+      "wiki": "1987 Football League Cup final",
+      "youtube": "1987 League Cup final Arsenal Liverpool Charlie Nicholas",
+      "source": "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in the United Kingdom",
+        "1986–87 Arsenal F.C. season"
+      ]
+    },
+    {
+      "id": "1987-04-06-hagler-leonard",
+      "date": "1987-04-06",
+      "topic": "sport",
+      "text": "6 April saw Sugar Ray **Leonard** beat Marvelous Marvin **Hagler**, in Las Vegas, and there are people who will still not have it. Leonard had fought only once in five years, and had retired twice. Then he had gone to watch Hagler and thought that he was slowing down. Hagler had held the middleweight title for a very long time, and did not much want the match. It went the full distance, and the three **judges** did not agree, two of them giving it to Leonard. Hagler asked for another. He waited for fourteen months, got tired of waiting, and **retired**. He never fought again.",
+      "wiki": "Marvin Hagler vs. Sugar Ray Leonard",
+      "youtube": "Hagler vs Leonard 1987 highlights",
+      "source": "https://en.wikipedia.org/wiki/Marvin_Hagler_vs._Sugar_Ray_Leonard",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1987-04-09-diana-broderip-ward",
+      "date": "1987-04-09",
+      "topic": "politics",
+      "text": "9 April saw the **Princess of Wales** open the Broderip Ward, at the Middlesex Hospital in London. It was the first in the country for people with **AIDS**. It was a time when many people believed that you could catch it from a cup. She shook hands with the patients, and she did not wear **gloves**. That was all she did, and it was in newspapers all over the world. None of the men would be in the photographs with their faces showing, as they did not dare to let anybody know. She went on visiting such places for years. In 1991 she took Barbara **Bush** there with her.",
+      "wiki": "Broderip Ward",
+      "youtube": "Princess Diana AIDS ward Middlesex Hospital 1987",
+      "source": "https://en.wikipedia.org/wiki/Broderip_Ward",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Diana, Princess of Wales"
+      ]
+    },
+    {
+      "id": "1987-04-11-primo-levi",
+      "date": "1987-04-11",
+      "topic": "deaths",
+      "text": "11 April saw **Primo Levi** die, in Turin, at the age of 67, after a fall from the landing outside his flat. He was a chemist. In 1944 he was sent to **Auschwitz**, where his number was 174517, and he was there for eleven months, until the Russians came. He wrote it all down in *If This Is a **Man***, which is a very quiet book. He wrote another called *The Periodic **Table***, in which each of the chapters is a different element. His death was put down as suicide, but not everybody has believed it, and one friend said that a chemist would have known a better **way**.",
+      "wiki": "Primo Levi",
+      "youtube": "Primo Levi interview Auschwitz If This Is a Man",
+      "source": "https://en.wikipedia.org/wiki/Primo_Levi",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1987-04-11-crockett-cup-1987",
+      "date": "1987-04-11",
+      "topic": "wrestling",
+      "text": "11 April saw Dusty **Rhodes** and Nikita **Koloff** win the Crockett Cup, in **Baltimore**. They called themselves the Super Powers, as Koloff was supposed to be a Russian. It was a tournament for tag teams, held over two evenings, and anybody who lost was out. The prize was said to be a million dollars. In the last match they beat Tully **Blanchard** and Lex Luger. The Cup was named after old Jim Crockett, whose family ran the show. They held it only three **times**, and by the end of 1988 they had sold the whole business to Ted **Turner**.",
+      "wiki": "Crockett Cup",
+      "youtube": "Crockett Cup 1987 Dusty Rhodes Nikita Koloff",
+      "source": "https://en.wikipedia.org/wiki/Crockett_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1987 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1987-04-18-ferry-aid",
+      "date": "1987-04-18",
+      "topic": "music",
+      "text": "18 April saw ***Let It Be*** still near the top of the charts, after three weeks at No. 1, and the Beatles were not on it. Or one of them was. It was for the families of those who had been drowned at **Zeebrugge**, and was got up by *The Sun*, which had been selling its readers cheap tickets for the ferry that day. Not everybody was keen to work with *The Sun*, but Boy **George**, Kate Bush and Mark Knopfler all came. So did Paul **McCartney**, although it turned out that he had only lent them his voice off the old record. Stock, Aitken and Waterman produced it.",
+      "wiki": "Ferry Aid",
+      "youtube": "Ferry Aid Let It Be 1987 video",
+      "source": "https://en.wikipedia.org/wiki/Ferry_Aid",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1987-04-19-the-simpsons-first-short",
+      "date": "1987-04-19",
+      "topic": "film",
+      "text": "19 April saw a family with yellow skin put their children to bed, on American television. It was in the middle of *The Tracey **Ullman** Show*, and it was called *Good Night*, and it was very short. The father was **Homer**. Matt Groening had handed in some rough sketches, thinking that the animators would tidy them up, but they simply traced over them, and so everybody looks a bit **peculiar**. There were 48 of these, over three years. The voices are the same ones that they have still got. In 1989 they were given half an hour to themselves, and *The **Simpsons*** has not stopped since.",
+      "wiki": "The Simpsons shorts",
+      "youtube": "The Simpsons Good Night 1987 Tracey Ullman Show short",
+      "source": "https://en.wikipedia.org/wiki/The_Simpsons_shorts",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Simpsons"
+      ]
+    },
+    {
+      "id": "1987-04-25-prisoner-cell-block-h",
+      "date": "1987-04-25",
+      "topic": "film",
+      "text": "25 April saw ***Prisoner: Cell Block H*** reach the Midlands, late at night. It was Australian, and was about a women's prison, called **Wentworth**. It had finished being made in the December before. Viewers in Yorkshire had been watching since 1984, and kept quiet about it. ITV had just begun to stay on the air into the small hours, and there was nothing to put on, and here were 692 **episodes** of this. It was made for very little. One of the announcers used to talk about the wobbly walls of Wentworth. It was four and a half years before Central had got to the end of it.",
+      "wiki": "Prisoner (TV series)",
+      "youtube": "Prisoner Cell Block H opening titles",
+      "source": "https://en.wikipedia.org/wiki/Prisoner_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19870412/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Let It Be",
+          "by": "Ferry Aid"
+        },
+        {
+          "pos": 2,
+          "title": "La Isla Bonita",
+          "by": "Madonna"
+        },
+        {
+          "pos": 3,
+          "title": "Lean on Me",
+          "by": "Club Nouveau"
+        },
+        {
+          "pos": 4,
+          "title": "Can't Be with You Tonight",
+          "by": "Judy Boucher"
+        },
+        {
+          "pos": 5,
+          "title": "Let's Wait a While",
+          "by": "Janet Jackson"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (week to about 18 April, Gallup via Popular Computing Weekly)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-05-01_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "BMX Simulator",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 2,
+          "title": "Feud",
+          "by": "Mastertronic / Bulldog"
+        },
+        {
+          "pos": 3,
+          "title": "6-Pak",
+          "by": "Elite Systems / Hit Pak"
+        },
+        {
+          "pos": 4,
+          "title": "Football Manager",
+          "by": "Prism Leisure / Addictive"
+        },
+        {
+          "pos": 5,
+          "title": "Four Great Games Volume 1",
+          "by": "Tynesoft / Micro Value"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 April 1987)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 April 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870403&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Over the Top",
+          "by": "£1,226,621, new"
+        },
+        {
+          "pos": 2,
+          "title": "84 Charing Cross Road",
+          "by": "£402,904, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Little Shop of Horrors",
+          "by": "£326,181, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "The Fourth Protocol",
+          "by": "£160,604, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Color of Money",
+          "by": "£106,393, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Head over Heels",
+    "developer": "Jon Ritman and Bernie Drummond",
+    "publisher": "Ocean Software",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64",
+      "Amstrad CPC",
+      "MSX"
+    ],
+    "genre": "Isometric puzzle",
+    "headline": "Two Halves of the Same Spy",
+    "gameplay": "**Head** and **Heels** are two spies, from a planet called Freedom, and between them they make about one whole one. Head can jump, and steer himself through the air, and fire doughnuts out of a horn. Heels can run, and carry things. They begin in separate cells, and have to find each other, and then Head sits on top. It is seen from a corner, like a set of toy **rooms**, and everything in them is out to stop you. There are stairs made of **dogs**, and there are robots with the head of the Prince of Wales. Then there are five crowns to be found.",
+    "reception": "*Crash* gave it 97 per cent. *Zzap!64* gave it 98, which was as high as it had ever gone.",
+    "impact": "Readers of *Your **Sinclair*** voted it the best game of the year. Nobody ever explained the dogs.",
+    "wiki": "Head over Heels (video game)",
+    "youtube": "Head Over Heels ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Head_over_Heels_(video_game)"
+  }
+};
+window.ALL_DATA['1987-05'] = {
+  "month": "1987-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1987-05-02-curt-hennig-awa-champion",
+      "date": "1987-05-02",
+      "topic": "wrestling",
+      "text": "2 May saw **Curt Hennig** become the champion of the AWA, at the Cow Palace just outside San Francisco. He was the son of a wrestler, Larry 'The Axe', and he was very good indeed. The man he beat was Nick **Bockwinkel**, who was 52, and had been champion four times. Another wrestler, Larry **Zbyszko**, was hanging about at the side. Near the end he slipped Hennig a roll of coins, to hold in his fist, and it was enough to do the job. After that he was one of the bad ones. In the WWF he became **Mr Perfect**. It was the only world title that he ever had.",
+      "wiki": "SuperClash II",
+      "youtube": "Curt Hennig vs Nick Bockwinkel SuperClash II 1987",
+      "source": "https://en.wikipedia.org/wiki/SuperClash_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Curt Hennig",
+        "Nick Bockwinkel"
+      ]
+    },
+    {
+      "id": "1987-05-04-everton-champions-1987",
+      "date": "1987-05-04",
+      "topic": "sport",
+      "text": "4 May saw **Everton** win the League championship, and it was the ninth time. They ended with 86 points, and **Liverpool** were second. That was how it went in the middle of the 1980s, and between them the two clubs had won every one since 1982. English teams were still not allowed to play in **Europe**, because of what had happened at Heysel, and so once again there was no European Cup for Everton, who had never had a side more likely to win it. Howard **Kendall**, the manager, went off to Spain that summer to work at Athletic Bilbao. They have not been champions **since**.",
+      "wiki": "1986–87 Everton F.C. season",
+      "youtube": "Everton champions 1987 First Division title",
+      "source": "https://en.wikipedia.org/wiki/1986–87_Everton_F.C._season",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in the United Kingdom",
+        "Everton F.C.",
+        "Howard Kendall"
+      ]
+    },
+    {
+      "id": "1987-05-04-davis-johnson-1987",
+      "date": "1987-05-04",
+      "topic": "sport",
+      "text": "4 May saw Steve **Davis** win the World Snooker Championship, at the **Crucible**, and he beat Joe Johnson, 18–14. The year before it had been the same two, and Johnson had won, at 150 to 1, and everybody had been delighted except Davis. He had won hardly a thing since. Then he came back to Sheffield, and he got all the way to the **final** again, which nobody who had won it for the first time there had managed. Davis was 80,000 pounds better off. It was his **fourth**, and he won the next two as well. He was so good, in those days, that people held it against him.",
+      "wiki": "1987 World Snooker Championship",
+      "youtube": "1987 World Snooker final Steve Davis Joe Johnson",
+      "source": "https://en.wikipedia.org/wiki/1987_World_Snooker_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Joe Johnson (snooker player)",
+        "Steve Davis"
+      ]
+    },
+    {
+      "id": "1987-05-08-loughgall",
+      "date": "1987-05-08",
+      "topic": "politics",
+      "text": "8 May saw eight men of the **IRA** set out to blow up the police station at **Loughgall**, in County Armagh. They had done the same at another one, the year before. They put a bomb in the bucket of a **digger**, drove it through the fence, and lit the fuse, while the rest of them came up in a van. The SAS had been told. There were soldiers in the station and in the trees, and they killed all **eight**. It was the most that the IRA had lost at one time. Two brothers were driving home from work, and were fired on as well, and one of them, Anthony **Hughes**, died.",
+      "wiki": "Loughgall ambush",
+      "youtube": "Loughgall SAS IRA 1987 news report",
+      "source": "https://en.wikipedia.org/wiki/Loughgall_ambush",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "1987-05-09-johnny-logan-hold-me-now",
+      "date": "1987-05-09",
+      "topic": "music",
+      "text": "9 May saw **Johnny Logan** win the Eurovision Song Contest for Ireland, in **Brussels**. He had won it before, in 1980, and nobody had ever done it twice. This time he had written the song himself. It was *Hold Me **Now***, and it went to No. 2 in the British charts and sold a million altogether. There were 22 countries in it, more than there had ever been. The Belgians could not agree which half of **Belgium** should put it on, so that most of the film between the songs was of the French-speaking part. In 1992 he wrote another, for somebody else, and that won **too**.",
+      "wiki": "Eurovision Song Contest 1987",
+      "youtube": "Johnny Logan Hold Me Now Eurovision 1987",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1987",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Johnny Logan (singer)"
+      ]
+    },
+    {
+      "id": "1987-05-10-escape-from-sobibor",
+      "date": "1987-05-10",
+      "topic": "film",
+      "text": "10 May saw *Escape from **Sobibor***, which ran for nearly three hours, on ITV. It was a British film for television, about the rising at the death camp there, when the prisoners turned on the guards and ran for the **woods**. Alan Arkin was one of the prisoners. **Rutger Hauer** was a Russian officer, and it made a change, as he was generally asked to be the villain. It was made in Yugoslavia, and there were 600 extras for the escape. One of the men who had really been there was on the set, and he got so carried away that he ran off with the rest of them. It took hours to **find** him.",
+      "wiki": "Escape from Sobibor",
+      "youtube": "Escape from Sobibor 1987 trailer Rutger Hauer",
+      "source": "https://en.wikipedia.org/wiki/Escape_from_Sobibor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1987-05-11-thatcher-calls-election",
+      "date": "1987-05-11",
+      "topic": "politics",
+      "text": "11 May saw Mrs **Thatcher** go to see the Queen, and the election was fixed for 11 June. She did not need to have one until the following year. Inflation was down to 4 per cent, and unemployment was at last coming down too, and most of the polls said that she would win. **Labour** had Neil Kinnock, for the first time. There was a **film** about him, by Hugh Hudson, who had done *Chariots of Fire*, and people took to calling it *Kinnock: The Movie*. Then there were the Liberals and the Social Democrats, who had **two** leaders between them.",
+      "wiki": "1987 United Kingdom general election",
+      "youtube": "Margaret Thatcher calls election May 1987 news",
+      "source": "https://en.wikipedia.org/wiki/1987_United_Kingdom_general_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1987-05-11-klaus-barbie-trial",
+      "date": "1987-05-11",
+      "topic": "politics",
+      "text": "11 May saw **Klaus Barbie** go on trial, at last, in **Lyon**. He had been the head of the Gestapo there, and he was called the Butcher of Lyon, as he had tortured people with his own hands. In 1944 he had sent 44 Jewish **children** to Auschwitz, from the home where they were being hidden. After the war the Americans had found him useful, and had helped him to get away to **Bolivia**. He was there for more than thirty years. When the people who had known him came to give evidence he said that he had nothing to say. He was sent to prison for life, and died there in **1991**.",
+      "wiki": "Klaus Barbie",
+      "youtube": "Klaus Barbie trial Lyon 1987 news report",
+      "source": "https://en.wikipedia.org/wiki/Klaus_Barbie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 1
+    },
+    {
+      "id": "1987-05-14-rita-hayworth",
+      "date": "1987-05-14",
+      "topic": "deaths",
+      "text": "14 May saw **Rita Hayworth** die, in New York, at the age of 68. Her name was Margarita Cansino, and she had danced with her father. In *Gilda* she took off one **glove**, and it is still the thing that people mean by taking something off. The American soldiers had her picture up on the wall, all through the war, and only Betty Grable's was more popular. She married Orson **Welles**, and then Prince Aly Khan. It was said that they had stuck her picture on an atomic **bomb**, in 1946. For the last few years she had **Alzheimer's**, and because it was her, people began to talk about it, and to give money.",
+      "wiki": "Rita Hayworth",
+      "youtube": "Rita Hayworth Gilda Put the Blame on Mame",
+      "source": "https://en.wikipedia.org/wiki/Rita_Hayworth",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1987-05-16-coventry-win-fa-cup",
+      "date": "1987-05-16",
+      "topic": "sport",
+      "text": "16 May saw **Coventry City** win the FA Cup, against **Spurs**, who had never lost a final. Coventry had never been in one. Clive **Allen** scored for Tottenham in the second minute, and it was his 49th goal of the season. Dave Bennett got it back. Tottenham went in front again, and then there was Keith **Houchen**, flat out in the air, to head it in, and you have seen that one. In extra time it came off Gary **Mabbutt**'s knee, over his own goalkeeper, and that was 3–2. Half of the Tottenham team had come out with the wrong shirts on, without the name of the **brewery**.",
+      "wiki": "1987 FA Cup final",
+      "youtube": "1987 FA Cup final Coventry Tottenham Keith Houchen diving header",
+      "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1987-05-22-first-rugby-world-cup",
+      "date": "1987-05-22",
+      "topic": "sport",
+      "text": "22 May saw the first match of the first **Rugby** World Cup, in New Zealand and Australia. There were sixteen teams. Nobody had had to qualify, as they had simply been **asked**. South Africa could not come, because of apartheid, and the Russians would not, as they objected to South Africa being in the union at all. The All **Blacks** had been expected to win it, and they did, by miles, and beat France 29–9 in the final. **Wales** were third, which is the best that they have done. The BBC had it, and it was the only time that they ever **did**.",
+      "wiki": "1987 Rugby World Cup",
+      "youtube": "1987 Rugby World Cup John Kirwan try Italy",
+      "source": "https://en.wikipedia.org/wiki/1987_Rugby_World_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in British television",
+        "Rugby World Cup"
+      ]
+    },
+    {
+      "id": "1987-05-24-hermione-gingold",
+      "date": "1987-05-24",
+      "topic": "deaths",
+      "text": "24 May saw **Hermione Gingold** die, in New York, at the age of 89. A critic once said that her voice was like powdered glass in deep **syrup**. She had been on the stage since she was a child, and in the 1930s and 1940s she was in one revue after another. She often shared the bill with Hermione **Baddeley**, and they were supposed not to be able to stand each other, and made the most of it. In 1958 she was the grandmother in ***Gigi***, and sang *I Remember It Well* with Maurice **Chevalier**. She said that he made her feel like the greatest prima donna in the world.",
+      "wiki": "Hermione Gingold",
+      "youtube": "Hermione Gingold Maurice Chevalier I Remember It Well Gigi",
+      "source": "https://en.wikipedia.org/wiki/Hermione_Gingold",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1987-05-28-mathias-rust",
+      "date": "1987-05-28",
+      "topic": "politics",
+      "text": "28 May saw a West German boy of 18 land an aeroplane beside **Red Square**. **Mathias Rust** had hired a small Cessna, taken out some of the seats, and put in extra petrol. He had told Helsinki that he was going to Stockholm. Then he turned left, and flew to **Moscow**. The Russians saw him more than once, and sent up a fighter to have a look, and every time somebody decided that he must be one of their own. He came down on a bridge, near the Kremlin. He did 14 months in prison. It suited Mr **Gorbachev** very well, as he could now get rid of a good many **generals**.",
+      "wiki": "Mathias Rust",
+      "youtube": "Mathias Rust lands Cessna Red Square 1987",
+      "source": "https://en.wikipedia.org/wiki/Mathias_Rust",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19870510/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Nothing's Gonna Stop Us Now",
+          "by": "Starship"
+        },
+        {
+          "pos": 2,
+          "title": "Can't Be with You Tonight",
+          "by": "Judy Boucher"
+        },
+        {
+          "pos": 3,
+          "title": "A Boy from Nowhere",
+          "by": "Tom Jones"
+        },
+        {
+          "pos": 4,
+          "title": "(Something Inside) So Strong",
+          "by": "Labi Siffre"
+        },
+        {
+          "pos": 5,
+          "title": "Living in a Box",
+          "by": "Living in a Box"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (week to about 9 May, Gallup via Popular Computing Weekly)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/popular%20computing%20weekly_1987-05-22_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "BMX Simulator",
+          "by": "Codemasters"
+        },
+        {
+          "pos": 2,
+          "title": "Feud",
+          "by": "Mastertronic / Bulldog"
+        },
+        {
+          "pos": 3,
+          "title": "Enduro Racer",
+          "by": "Activision / Sega"
+        },
+        {
+          "pos": 4,
+          "title": "Four Great Games Volume 1",
+          "by": "Tynesoft / Micro Value"
+        },
+        {
+          "pos": 5,
+          "title": "Football Manager",
+          "by": "Prism Leisure / Addictive"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (8–10 May 1987)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 8–10 May 1987 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19870508&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Platoon",
+          "by": "£618,759, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Personal Services",
+          "by": "£373,609, new"
+        },
+        {
+          "pos": 3,
+          "title": "Jumpin' Jack Flash",
+          "by": "£213,232, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Star Trek IV: The Voyage Home",
+          "by": "£61,922, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Tough Guys",
+          "by": "£55,655, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "BMX Simulator",
+    "developer": "Richard Darling",
+    "publisher": "Codemasters",
+    "platforms": [
+      "Commodore 64",
+      "ZX Spectrum",
+      "Amstrad CPC",
+      "Atari 8-bit"
+    ],
+    "genre": "Racing",
+    "headline": "Two Boys, Two Bikes, £1.99",
+    "gameplay": "You look **down** on it, as if from a balloon. There is a track, with humps and bends in it, and two boys on bicycles, and one of them is you. The other can be a friend, or the computer can do it. There are **seven** tracks, and there is a clock as well, so that it is not enough only to win. When you have finished you can have it all over again in slow motion, to see who pushed **whom**. You could have paid a lot of money to do something of the sort at the arcade, in a car. This was done by one of the brothers who started the **firm**.",
+    "reception": "*Sinclair User* called it a full price game in budget clothing. *ZX Computing* made it a Monster **Hit**.",
+    "impact": "It sold 345,423 copies, and was No. 1 here in April and in May. Codemasters put **Simulator** on the end of nearly everything after that.",
+    "wiki": "BMX Simulator",
+    "youtube": "BMX Simulator Codemasters ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/BMX_Simulator",
+    "also": [
+      "Codemasters"
+    ]
+  }
+};
 window.ALL_DATA['1987-06'] = {
   "month": "1987-06",
   "region": "UK",
