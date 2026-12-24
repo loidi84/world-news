@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1973:** all 12 months complete, added 24/12/2026
   - **1974:** all 12 months complete, added 24/12/2026
   - **1975:** all 12 months complete, added 24/12/2026
   - **1976:** all 12 months complete, added 24/12/2026
@@ -39,8 +40,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 444 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 444 months.
+- **Total Archive Size:** 456 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 456 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -59,9 +60,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (444 total)
+## Completed Months (456 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1973-01 | Done | 12 | 1 | *Lemonade Stand* | uk joins eec, last of the summer wine pilot, aloha from hawaii, foreman beats frazier, roe v wade, paris peace accords |
+| 1973-02 | Done | 6 | 1 | *Moonlander* | the wombles, some mothers do ave em, thalidomide court of appeal, valentine in japan, block buster union, wounded knee |
+| 1973-03 | Done | 14 | 1 | *Paddle Battle* | dark side of the moon, cum on feel the noize, old bailey bomb, border poll, are you being served, red rum first national |
+| 1973-04 | Done | 10 | 1 | *Hunt the Wumpus* | vat, first mobile call, world trade center, pablo picasso, invicta crash, tie a yellow ribbon |
+| 1973-05 | Done | 10 | 1 | *Empire* | sunderland fa cup, the ascent of man, skylab, lambton jellicoe, race beats funk, tubular bells |
+| 1973-06 | Done | 7 | 1 | *Trek73* | concordski crash, dory funk sr dies, tt boycott, secretariat belmont, can the can, rubber bullets |
+| 1973-07 | Done | 10 | 1 | *Space Race* | ziggy retires, live and let die, wimbledon boycott, bruce lee, brisco beats race, markham colliery |
+| 1973-08 | Done | 8 | 1 | *101 BASIC Computer Games* | summerland, james beck, hip hop party, american graffiti, bloody sunday inquest, stockholm syndrome |
+| 1973-09 | Done | 7 | 1 | *Pong Doubles* | jrr tolkien, puerto rico capitol, chile coup, big biba, battle of the sexes, wh auden |
+| 1973-10 | Done | 14 | 1 | *Gotcha* | goodbye yellow brick road, yom kippur war, dont look now wicker man, england poland, sydney opera house, saturday night massacre |
+| 1973-11 | Done | 7 | 1 | *Elimination!* | cod war ends, miners overtime ban, princess anne wedding, snuka beats ramos, skylab 4, athens polytechnic |
+| 1973-12 | Done | 9 | 2 | *Maze* | stasiak beats morales, pioneer 10 jupiter, sunningdale, british nobel prizes, sammartino regains title, merry xmas everybody |
 | 1974-01 | Done | 7 | 2 | *Dungeons & Dragons* | three day week, it aint half hot mum, tiswas, valiants first title, the sting, tiger feet |
 | 1974-02 | Done | 9 | 2 | *Rebound* | ronnie biggs found, m62 coach bomb, patty hearst, bagpuss, solzhenitsyn expelled, february election |
 | 1974-03 | Done | 9 | 2 | *Spasim* | turkish airlines 981, hiroo onoda, the exorcist, princess anne kidnap, terracotta army, british airways |
@@ -806,3 +819,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for May to November (only one for November), so those charts are shorter.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 13 wrestling stories: Valiant Brothers, Abdullah the Butcher, G1 Climax, Valiant Brothers, Ric Flair, Don Muraco, Jerry Lawler, World of Sport (British TV programme), Dr. Wagner, Billy Robinson, Dino Bravo, Giant Baba, Fishman (wrestler).
+
+
+## v3.39: all of 1973 added (24/12/2026)
+- **1973:** 114 stories, 12 spotlights and 13 charts. The other 444 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1973, so there are none.
+- **Cinema:** 25thframe (approximate figures; not compared with a second source) for December only, where it lists two films. It has nothing before December 1973. Wikipedia's old list of 1970s UK number-one films was withdrawn there as unreliable, so it was not used.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 12 wrestling stories: Johnny Valentine, Johnny Valentine, André the Giant, El Faraón, Harley Race, Dory Funk, Jack Brisco, World Wrestling Council, Fishman (wrestler), Jimmy Snuka, Stan Stasiak, Bruno Sammartino.
