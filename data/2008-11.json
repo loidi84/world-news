@@ -1,0 +1,270 @@
+{
+  "month": "2008-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "2008-11-02-hamilton-world-champion",
+      "date": "2008-11-02",
+      "topic": "sport",
+      "text": "2 November saw **Lewis Hamilton** win the world championship, on the last corner of the last lap of the last race. It was in **Brazil**. *Felipe Massa*, who came from there, had won it, and for a little while everybody in the **Ferrari** garage thought that he was the champion. All that Hamilton had to do was come fifth. It had come on to rain again, and he was sixth, and a man called **Timo Glock** was in front of him with the wrong tyres on, going slower and slower, and he got past him. He did it by one point. He was twenty-three, and nobody had ever done it so **young**. Somebody had to go and tell the garage.",
+      "wiki": "2008 Brazilian Grand Prix",
+      "youtube": "Lewis Hamilton 2008 Brazil Glock last corner",
+      "source": "https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-11-04-barack-obama",
+      "date": "2008-11-04",
+      "topic": "politics",
+      "text": "4 November saw **Barack Obama** voted in as the President of America. He was the first black one that they had ever had. He had 365 of the votes that count, and John McCain had 173. He was born in **Hawaii**, and his father was from Kenya, and he had only been in the Senate since 2005. That night he made a speech in a **park**, in Chicago, and there were hundreds of thousands of people there. His two girls went with him to live there, and they did get a **dog**, called Bo. A lot of people here stopped up for it, and were no use at work.",
+      "wiki": "2008 United States presidential election",
+      "youtube": "Barack Obama victory speech Grant Park 2008",
+      "source": "https://en.wikipedia.org/wiki/2008_United_States_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Barack Obama"
+      ]
+    },
+    {
+      "id": "2008-11-04-michael-crichton",
+      "date": "2008-11-04",
+      "topic": "deaths",
+      "text": "4 November saw **Michael Crichton** die, at sixty-six. He wrote *Jurassic Park*, and if you look at his books it is always the same thing. Some very clever people make something, and it gets **out**. He had been to Harvard to be a doctor, and he used that up as well, because he thought of *ER*. Before that he made a film, called *Westworld*, and it was the first one to have a picture in it done by a **computer**. He was six feet nine. It had made him rather lonely, when he was a boy. He sold more than two hundred million **books**.",
+      "wiki": "Michael Crichton",
+      "youtube": "Michael Crichton interview Jurassic Park",
+      "source": "https://en.wikipedia.org/wiki/Michael_Crichton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-11-09-miriam-makeba",
+      "date": "2008-11-09",
+      "topic": "deaths",
+      "text": "9 November saw **Miriam Makeba** sing in a small town in Italy. She was seventy-six. It was for a writer who had been rude about the **gangsters** there. She did *Pata Pata*, which was the one that everybody knew, and then she was taken ill, and she died. She was from Johannesburg. When she wanted to go back for her mother's **funeral**, in 1960, they had cancelled her passport, and it was thirty years before she could go home. She told the United Nations about it. She was one of the first people from **Africa** that everybody everywhere had heard sing. There are worse ways of finishing.",
+      "wiki": "Miriam Makeba",
+      "youtube": "Miriam Makeba Pata Pata live",
+      "source": "https://en.wikipedia.org/wiki/Miriam_Makeba",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-11-11-baby-p",
+      "date": "2008-11-11",
+      "topic": "politics",
+      "text": "11 November saw a trial finish, at the Old Bailey, about a little boy in **Haringey**. He was called Peter. They could only call him *Baby P*, at the time. He was seventeen months old, and he had died the summer before. People from the council, and from the hospital, had seen him again and again, for eight **months**, and he had more than fifty injuries, and nobody had taken him away. Two men and his **mother** were sent to prison. It was very like what had happened to *Victoria Climbié*, in the same **place**. The lady in charge of the children there was made to go. It was all looked into again, after that.",
+      "wiki": "Killing of Peter Connelly",
+      "youtube": "Baby P Haringey 2008 news report",
+      "source": "https://en.wikipedia.org/wiki/Killing_of_Peter_Connelly",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-11-12-mitch-mitchell",
+      "date": "2008-11-12",
+      "topic": "deaths",
+      "text": "12 November saw **Mitch Mitchell** die, in a hotel in Portland, at sixty-two. He was the drummer in the *Jimi Hendrix* Experience. He had been on the television when he was a boy, and he was *Jennings*, at the school. Then he had a Saturday job in a drum **shop**, and it belonged to Jim Marshall, who made the big loudspeakers. There were two of them that would do, and they tossed a **coin**, and it was him. He played as if it was jazz, and there was a great deal of it, and it fitted. He had just finished a **tour**, playing it all again.",
+      "wiki": "Mitch Mitchell",
+      "youtube": "Mitch Mitchell Jimi Hendrix Experience Fire live",
+      "source": "https://en.wikipedia.org/wiki/Mitch_Mitchell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "2008-11-16-reg-varney",
+      "date": "2008-11-16",
+      "topic": "deaths",
+      "text": "16 November saw **Reg Varney** die, at ninety-two. He was *Stan*, in *On the Buses*, who drove the bus, and he was well over **fifty** by then. They made three films of it, as well. Before that he had been in the *Rag Trade*, and before that he played the **piano** in clubs. And he was the first person in the world to get money out of a wall. It was at the Barclays in **Enfield**, in 1967, and he lived there, so they asked him to come and have his picture taken doing it. He did not know what he was starting.",
+      "wiki": "Reg Varney",
+      "youtube": "Reg Varney On the Buses",
+      "source": "https://en.wikipedia.org/wiki/Reg_Varney",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-11-19-john-sergeant-strictly",
+      "date": "2008-11-19",
+      "topic": "film",
+      "text": "19 November saw **John Sergeant** give up *Strictly Come Dancing*. He used to be on the news, and he was sixty-four, and he could not **dance**. The judges put him at the bottom, nearly every week, and then everybody at home rang up and kept him in. The judges got very cross. So he went, because he said that there was a danger that he might **win**, and that was taking the joke too far. He had been the BBC's man at Westminster, and he used to follow *Mrs Thatcher* about. *Tom Chambers* won it, in the **end**.",
+      "wiki": "John Sergeant (journalist)",
+      "youtube": "John Sergeant Strictly Come Dancing paso doble",
+      "source": "https://en.wikipedia.org/wiki/John_Sergeant_(journalist)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Strictly Come Dancing series 6"
+      ]
+    },
+    {
+      "id": "2008-11-23-survivor-series",
+      "date": "2008-11-23",
+      "topic": "wrestling",
+      "text": "23 November saw *Survivor Series*, in **Boston**, and that is as near as makes no difference to where John Cena comes from. He had been away since August with his neck, and he came back, and beat *Chris Jericho*, and got the belt. You would have thought that they had **planned** it. In the other one there was going to be Jeff Hardy, but he had been found lying on some **stairs**, so they said. Triple H and a very big man called Vladimir Kozlov went on without him. And then *Edge* walked in, who had not been seen for three months, and he won it. It had been that sort of a **night**.",
+      "wiki": "Survivor Series (2008)",
+      "youtube": "WWE Survivor Series 2008 John Cena returns",
+      "source": "https://en.wikipedia.org/wiki/Survivor_Series_(2008)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "2008-11-26-mumbai-attacks",
+      "date": "2008-11-26",
+      "topic": "politics",
+      "text": "26 November saw ten young men come ashore at **Mumbai**, in rubber boats, in the evening. Some fishermen asked them who they were, and they told them to mind their own business. They had guns, and they split up. They went to the railway station, and a café, and a hospital, and a Jewish centre, and two big hotels, and one of them was the **Taj**. It went on for three days, and it was all on the television. 166 people were killed. At one of the hospitals the staff heard them coming, and locked the wards, and put all the **lights** out. Only one of the ten was taken alive. They had come from **Karachi**.",
+      "wiki": "2008 Mumbai attacks",
+      "youtube": "Mumbai attacks November 2008 news",
+      "source": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "2008-11-26-mfi-goes",
+      "date": "2008-11-26",
+      "topic": "business",
+      "text": "26 November saw **MFI** go bust. It was the furniture shop, out on the ring road, and it was one of the biggest there was for kitchens, and bedrooms. There can hardly be anybody who has not had a **wardrobe** from there. It had been going since 1964, and the letters were for *Mullard Furniture Industries*, and that was somebody's wife's name. They shut all **111** of them, the week before Christmas, and there were 1,200 people who had not got a job. Nobody thinks that it was the best furniture in the world. It did for a great many first **flats**.",
+      "wiki": "MFI (retailer)",
+      "youtube": "MFI adverts 1980s",
+      "source": "https://en.wikipedia.org/wiki/MFI_(retailer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "2008-11-26-woolworths-goes-under",
+      "date": "2008-11-26",
+      "topic": "business",
+      "text": "26 November saw **Woolworths** go into the hands of the accountants, the same day as MFI. There had been one in nearly every town since 1909, when Mr Woolworth came over from America and opened up in **Liverpool**. You went there for a light bulb, or a school shirt, or a record, or some **sweets**. That was the trouble. You could get it all somewhere else by then. There were 807 of them, and 27,000 people. They sold everything off, and then they sold the shelves, and by the sixth of January there was not one left. You can still tell which shop it used to be, in your **town**.",
+      "wiki": "Woolworths (United Kingdom)",
+      "youtube": "Woolworths closing down 2008 news",
+      "source": "https://en.wikipedia.org/wiki/Woolworths_(United_Kingdom)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/20081109/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Hero",
+          "by": "X Factor Finalists 2008"
+        },
+        {
+          "pos": 2,
+          "title": "If I Were a Boy",
+          "by": "Beyoncé"
+        },
+        {
+          "pos": 3,
+          "title": "The Promise",
+          "by": "Girls Aloud"
+        },
+        {
+          "pos": 4,
+          "title": "Womanizer",
+          "by": "Britney Spears"
+        },
+        {
+          "pos": 5,
+          "title": "Forgive Me",
+          "by": "Leona Lewis"
+        }
+      ]
+    },
+    {
+      "section": "UK All-Formats Top 5 (week to 8 November, ELSPA / Chart-Track via VideoGamer)",
+      "kind": "games",
+      "source": "https://www.videogamer.com/news/uk-video-game-chart-gears-2-beats-lbp",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gears of War 2",
+          "by": "All formats"
+        },
+        {
+          "pos": 2,
+          "title": "FIFA 09",
+          "by": "All formats"
+        },
+        {
+          "pos": 3,
+          "title": "Fallout 3",
+          "by": "All formats"
+        },
+        {
+          "pos": 4,
+          "title": "LittleBigPlanet",
+          "by": "All formats"
+        },
+        {
+          "pos": 5,
+          "title": "WWE SmackDown vs. Raw 2009",
+          "by": "All formats"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 November 2008)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 November 2008: https://www.25thframe.co.uk/box-office/box-office.php?chart=20081107&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Quantum of Solace",
+          "by": "£9,221,744, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "High School Musical 3: Senior Year",
+          "by": "£1,518,469, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Ghost Town",
+          "by": "£714,965, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Saw V",
+          "by": "£493,123, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Pride and Glory",
+          "by": "£396,691, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "LittleBigPlanet",
+    "developer": "Media Molecule",
+    "publisher": "Sony Computer Entertainment",
+    "platforms": [
+      "PlayStation 3"
+    ],
+    "genre": "Platformer",
+    "headline": "A small man made of sacking runs about in a sewing box",
+    "gameplay": "You are a doll, and you are made out of **sacking**, with a zip. You run, and jump, and hold on to things, and it all looks as if somebody has made it on the kitchen table out of what was in the **drawer**. There can be four of you, and then somebody always gets left behind. *Stephen Fry* tells you what to do, very kindly. And when you have done all theirs, you can make one of your own, and put it up for everybody else to have a go **at**.",
+    "reception": "They nearly all loved it, and it won a great many prizes. It has been put on lists of the best ones **ever**.",
+    "impact": "They had to fetch it all back, just before it came out, because one of the songs had some words from the **Koran** in it. It sold four and a half **million**.",
+    "wiki": "LittleBigPlanet (2008 video game)",
+    "youtube": "LittleBigPlanet PS3 gameplay",
+    "source": "https://en.wikipedia.org/wiki/LittleBigPlanet_(2008_video_game)"
+  }
+}
