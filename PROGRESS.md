@@ -16,8 +16,9 @@
   - **1998:** January to December (all 12 months complete)
   - **1999:** January to December (all 12 months complete, added 22/12/2026)
   - **2000:** January to December (all 12 months complete, added 22/12/2026)
-- **Total Archive Size:** 163 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 163 months.
+  - **2001:** January to December (all 12 months complete, added 24/12/2026)
+- **Total Archive Size:** 175 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 175 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -33,10 +34,10 @@
   - Cleaned Settings: Removed obsolete "Edition" dropdown and dummy "Export EPUB" placeholder.
   - Editorial Topic Badges: Replaced generic "RESEARCHED" tag with actual newspaper section slugs (`POLITICS`, `FILM & TV`, `MUSIC`, `GAMES`, `WRESTLING`, etc.).
   - Topic Controls: Simple On / Off toggles in Settings for each topic with `localStorage` persistence.
-  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
+  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (163 total)
+## Completed Months (175 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
 | 1987-06 | Done | 7 | 3 | *Barbarian: The Ultimate Warrior* | thatcher third election, reagan tear down this wall, honky tonk man title, predator release, barbarian c64 top |
@@ -202,6 +203,18 @@
 | 2000-10 | Done | 10 | 3 | *Command & Conquer: Red Alert 2* | hatfield crash, last mini, old wembley closes, milosevic overthrown, kurt angle champion |
 | 2000-11 | Done | 10 | 3 | *The Legend of Zelda: Majora's Mask* | dome raid, bush v gore vote, playstation 2 uk, judith keppel, victor meldrew, damilola taylor |
 | 2000-12 | Done | 10 | 3 | *Shenmue* | bush v gore, bob the builder number one, equitable life, rebellion sheffield, dome closes |
+| 2001-01 | Done | 12 | 3 | *RuneScape* | itunes, eriksson starts, popstars, wikipedia, bush inaugurated, royal rumble, lockerbie verdict, dreamcast ends |
+| 2001-02 | Done | 12 | 3 | *Phantasy Star Online* | corus cuts, ellen macarthur, foot-and-mouth, bradman, no way out, great heck crash |
+| 2001-03 | Done | 12 | 3 | *Oni* | bamiyan buddhas, bluebird raised, eden project, mir, wwf buys wcw, gorillaz |
+| 2001-04 | Done | 11 | 3 | *Black & White* | wrestlemania x-seven, who shot phil, red marauder, bridget jones, dennis tito, jedi census |
+| 2001-05 | Done | 10 | 3 | *Alone in the Dark: The New Nightmare* | insurrextion, ronnie biggs, douglas adams, liverpool treble, prescott punch |
+| 2001-06 | Done | 12 | 3 | *Operation Flashpoint: Cold War Crisis* | nepal royal family, general election, game boy advance, king of the ring, shrek, lions |
+| 2001-07 | Done | 12 | 3 | *Gran Turismo 3: A-Spec* | ivanisevic, the office, archer jailed, genoa, invasion, brass eye |
+| 2001-08 | Done | 11 | 3 | *Max Payne* | st mary's stadium, 21 seconds, summerslam, butcher 173, air transat glider, aaliyah |
+| 2001-09 | Done | 12 | 3 | *Mario Kart: Super Circuit* | germany 1 england 5, september 11, duncan smith, unforgiven, kylie |
+| 2001-10 | Done | 12 | 3 | *Grand Theft Auto III* | beckham v greece, afghanistan, railtrack, no mercy, ipod, windows xp |
+| 2001-11 | Done | 12 | 3 | *Silent Hill 2* | psni, concorde returns, fall of kabul, xbox, harry potter, survivor series, george harrison |
+| 2001-12 | Done | 11 | 3 | *Devil May Cry* | enron, segway, vengeance, tower of pisa, fellowship of the ring, only fools and horses |
 
 ## 1992 sourcing note
 From 1992 onward, games and cinema chart sections list only sourced No. 1s (games by format from the Wikipedia *1992 in video games* table, which cites CVG, Mean Machines and Amiga Power; cinema by week from *List of 1992 box office number-one films in the United Kingdom*). Music keeps the Official Charts top 5.
@@ -282,5 +295,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **January 1993:** the games chart is now the Gallup cartridge top 5 for the week to 16 January, from retrogamecharts.blogspot.com, in place of one shop's list (Virgin Games Centre). It was checked against *Mega*'s printed Gallup Mega Drive chart (April 1993 issue), which has the same three Mega Drive games in the same order. February 1993 still uses the Virgin list.
 - **Monthly files:** all 163 files in `data/` were rewritten from `bundle.js`, so the two match again and `scripts/validate.ps1` is safe to run. Any later change to `bundle.js` must be made in `data/` too.
 
-## v3.12: February 1993 games chart (23/12/2026)
+## v3.12: 2001 added, and February 1993 games chart (24/12/2026)
 - **February 1993:** the games chart is now the Gallup cartridge top 5 for the week to 20 February, from retrogamecharts.blogspot.com, in place of one shop's list (Virgin Games Centre). It agrees with the blog's separate Mega Drive and SNES charts for that week and with the "last week" columns of the charts for 27 February. *Mega*'s printed Gallup chart (May 1993 issue, monthly) also has *PGA Tour Golf II* new at No. 1 and the same other Mega Drive games in its top 5, in a different order.
+- **2001:** 139 stories, 12 spotlights and 36 charts. Apart from February 1993, the older 163 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week. Its September page misprints N-Trance's *Set You Free* as "Reset You Free".
+- **Games:** ELSPA / Chart-Track "Leisure Software All Formats" top 5 from dated *Digitiser* Teletext pages at superpage58.com, page 486 on weekdays (page 487 in November and December). Two titles are given their proper names: *Mario Kart Advance* is *Mario Kart: Super Circuit*, and *Alone in the Dark 4* is *The New Nightmare*. In October the all-formats page prints *Code: Veronica* as PlayStation / Dreamcast; the console page of the same day has PlayStation 2 / Dreamcast, which is right and is used here.
+- **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s and grosses match Wikipedia's weekly list.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names and numbers were compared with the pages by script and the rest reviewed by eye; some linking details are general knowledge. Further source pages are linked under the story.
+- **Where sources differ:** the Ealing bomb is dated 3 August, as its own article has it (the BBC bomb article says 2 August). Audience figures for the Christmas *Only Fools and Horses* differ slightly, so the text says more than 21 million.
+- **For human review:** no low-confidence items. 12 wrestling stories, at least one a month: Royal Rumble, No Way Out, the sale of WCW, WrestleMania X-Seven, Insurrextion, King of the Ring, Invasion, SummerSlam, Unforgiven, No Mercy, Survivor Series and Vengeance.
