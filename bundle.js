@@ -1,5 +1,2343 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1973-01'] = {
+  "month": "1973-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-01-01-uk-joins-eec",
+      "date": "1973-01-01",
+      "topic": "politics",
+      "text": "1 January saw the United Kingdom join the **European Communities**, together with **Ireland** and **Denmark**. That made nine members instead of six. It should have been ten, but **Norway** had held a referendum in September 1972 and voted no. Ireland and Denmark held referendums as well, and voted yes. The British were not asked until **1975**, when they had been in for more than two years. **Gibraltar** went in with Britain and **Greenland** with Denmark, but the Channel Islands, the Isle of Man and the Faroes stayed out. Greenland left in **1985**. Britain held a second referendum in **2016**, and left too, which makes this one of the few marriages to begin and end with paperwork.",
+      "wiki": "1973 enlargement of the European Communities",
+      "youtube": "Britain joins EEC 1 January 1973 news",
+      "source": "https://en.wikipedia.org/wiki/1973_enlargement_of_the_European_Communities",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1975 United Kingdom European Communities membership referendum"
+      ]
+    },
+    {
+      "id": "1973-01-04-last-of-the-summer-wine-pilot",
+      "date": "1973-01-04",
+      "topic": "film",
+      "text": "4 January saw BBC1's ***Comedy Playhouse*** try out a script by **Roy Clarke** about three elderly men with nothing to do. **Bill Owen** was the scruffy one, **Compo**; **Peter Sallis** was the easy-going **Clegg**; and **Michael Bates** was **Blamire**, who disapproved of both. It was filmed around **Holmfirth**, in Yorkshire. The BBC ordered a series, which began on **12 November**. Bates left through illness after two, and the third man was replaced several times. Peter Sallis did not need replacing. ***Last of the Summer Wine*** ended on **29 August 2010**, after **295** episodes and 31 series, as the longest-running sitcom in the world. It was about men who refused to grow up, and took 37 years over it.",
+      "wiki": "Last of the Summer Wine",
+      "youtube": "Last of the Summer Wine 1973 pilot Comedy Playhouse",
+      "source": "https://en.wikipedia.org/wiki/Last_of_the_Summer_Wine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in British television"
+      ]
+    },
+    {
+      "id": "1973-01-09-likely-lads-return",
+      "date": "1973-01-09",
+      "topic": "film",
+      "text": "9 January saw ***Whatever Happened to the Likely Lads?*** begin on BBC1. **Dick Clement** and **Ian La Frenais** had written ***The Likely Lads*** in black and white in the 1960s. Now it was in colour, and the lads had drifted apart. **Terry** (**James Bolam**) has been in the army. **Bob** (**Rodney Bewes**) has a white-collar job, a house in the suburbs and a fiancée, **Thelma**, a librarian, and works for her father. Terry thinks he has betrayed his class. It ran for two series and **26** episodes, and won the BAFTA for best situation comedy in **1974**. A film followed in 1976. Around then the two actors **fell out**, and they never spoke to each other again.",
+      "wiki": "Whatever Happened to the Likely Lads?",
+      "youtube": "Whatever Happened to the Likely Lads 1973 BBC opening",
+      "source": "https://en.wikipedia.org/wiki/Whatever_Happened_to_the_Likely_Lads?",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in British television"
+      ]
+    },
+    {
+      "id": "1973-01-11-open-university-degrees",
+      "date": "1973-01-11",
+      "topic": "science",
+      "text": "11 January saw the **Open University** award its first degrees. It had been planned since **1965** under **Harold Wilson's** government, with **Jennie Lee** as the minister in charge, and it took its first students in **January 1971**. The planning committee had been made up of vice-chancellors, educationalists and **television** people, as part of the teaching was to be broadcast. Its students work **at home**, wherever that happens to be. The university is based at **Walton Hall**, in Milton Keynes, on a campus of 45 hectares with very few students on it. The first of them had got from enrolment to a degree in **two years**. It was the only university in the country that could be reached by turning on the set, provided that one was up early enough.",
+      "wiki": "Open University",
+      "youtube": "Open University 1970s BBC television lecture",
+      "source": "https://en.wikipedia.org/wiki/Open_University",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in British television"
+      ]
+    },
+    {
+      "id": "1973-01-14-aloha-from-hawaii",
+      "date": "1973-01-14",
+      "topic": "music",
+      "text": "14 January saw **Elvis Presley** sing in **Honolulu**, live by satellite to Asia and Oceania. His manager, **Colonel Tom Parker**, got the idea from **Richard Nixon's** visit to China in 1972, which had been televised in much the same way. Europe saw it later, and so did the United States: the same day was **Super Bowl VII**, so **NBC** kept its version until **4 April**. It was the network's most-watched programme of the year. The concert raised money for a **cancer fund** named after a Hawaiian songwriter, **Kui Lee**. A rehearsal concert had been filmed two days before. So, for once, the rest of the world saw an American **star** first, and the Americans waited for the repeat.",
+      "wiki": "Aloha from Hawaii via Satellite",
+      "youtube": "Elvis Presley Aloha from Hawaii 1973",
+      "source": "https://en.wikipedia.org/wiki/Aloha_from_Hawaii_via_Satellite",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-01-18-clay-cross-councillors",
+      "date": "1973-01-18",
+      "topic": "politics",
+      "text": "18 January saw **eleven** Labour councillors from **Clay Cross**, in Derbyshire, ordered to pay **£6,985**. The **Housing Finance Act** of 1972 told councils to put up their rents, and theirs had refused. It would have added about **£1** a week to each tenant's bill. The council had been threatened with the **auditor** in December, and the auditor had now sent the account to the councillors themselves. The local Labour Party stood by the policy, but left the eleven off its list of approved candidates. Two other councils had been told to obey in November, at **Eccles** and at Halstead. It worked out at **£635** for each man or woman, which was a good many weeks of a **pound**.",
+      "wiki": "Clay Cross",
+      "youtube": "Clay Cross rent rebellion 1970s councillors",
+      "source": "https://en.wikipedia.org/wiki/Clay_Cross",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-01-19-valentine-missouri-title",
+      "date": "1973-01-19",
+      "topic": "wrestling",
+      "text": "19 January saw **Johnny Valentine** beat **Harley Race** for the Missouri heavyweight title. Race was its first holder, having won a tournament for it. Valentine kept it until the next month, when he lost to **Terry Funk**, who hit him with a **chair** in full view of the referee. The crowd demanded a rematch. Valentine could not give them one, because he had **heart** trouble, so **Gene Kiniski** took his place, and beat Funk on **16 March**. That made four champions by the middle of March. Valentine's real name was **John Wisniski**, and his son wrestled later as **Greg \"The Hammer\" Valentine**, which at least kept the surname in the family.",
+      "wiki": "Johnny Valentine",
+      "youtube": "Johnny Valentine wrestler 1970s NWA St. Louis",
+      "source": "https://en.wikipedia.org/wiki/Johnny_Valentine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Gene Kiniski"
+      ]
+    },
+    {
+      "id": "1973-01-22-foreman-beats-frazier",
+      "date": "1973-01-22",
+      "topic": "sport",
+      "text": "22 January saw **George Foreman** win the world heavyweight title from **Joe Frazier** in **Kingston, Jamaica**. Neither had ever lost. Frazier had won **29** fights out of 29, one of them against **Muhammad Ali**, and Foreman was the leading challenger. Foreman knocked him down **six times** in less than five minutes, and it was stopped after 1 minute 35 seconds of the **second** round. **Howard Cosell**, for American television, shouted \"Down goes Frazier!\" three times running, which was half of what was needed. Foreman was reported to have warned Frazier's trainer, **Yancey Durham**, that he would kill him if it went on. He defended the title twice, and lost it in **1974**, to Ali.",
+      "wiki": "Joe Frazier vs. George Foreman",
+      "youtube": "George Foreman vs Joe Frazier 1973 Kingston Down goes Frazier",
+      "source": "https://en.wikipedia.org/wiki/Joe_Frazier_vs._George_Foreman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "George Foreman"
+      ]
+    },
+    {
+      "id": "1973-01-22-roe-v-wade",
+      "date": "1973-01-22",
+      "topic": "politics",
+      "text": "22 January saw the American **Supreme Court** rule that the Constitution protected a woman's right to choose an **abortion**, before the point at which the child could live outside her. Many states' laws were struck down at once. \"**Jane Roe**\" was **Norma McCorvey**, of Texas, where it was legal only to save the mother's life. She had been pregnant in **1969**, and cases take longer than that. The baby, a girl, was born in June 1970 and adopted, two and a half years before the judges **decided**. The argument it was supposed to settle has gone on ever since. In **2022** the court, with different judges, changed its mind, and gave the question back to the **states**.",
+      "wiki": "Roe v. Wade",
+      "youtube": "Roe v Wade 1973 Supreme Court decision news",
+      "source": "https://en.wikipedia.org/wiki/Roe_v._Wade",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-01-22-lyndon-johnson",
+      "date": "1973-01-22",
+      "topic": "deaths",
+      "text": "22 January saw the death of **Lyndon B. Johnson**, the former American president, at **64**. He had been vice-president until **John F. Kennedy** was shot in 1963, and took over the same day. He was a Texan with great skill at getting laws passed, and used it to pass a great many, including the **Civil Rights Act** of 1964. He had also sent more than **200,000** soldiers to **Vietnam** by the end of 1965, and in 1968, with the war going badly, he announced that he would not stand again. The agreement to end it was signed five days after he **died**.",
+      "wiki": "Lyndon B. Johnson",
+      "youtube": "Lyndon B Johnson death January 1973 news Cronkite",
+      "source": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Paris Peace Accords"
+      ]
+    },
+    {
+      "id": "1973-01-27-paris-peace-accords",
+      "date": "1973-01-27",
+      "topic": "politics",
+      "text": "27 January saw the **Paris Peace Accords** signed, to end the war in **Vietnam**. The United States, North Vietnam, South Vietnam and the communists in the South all put their names to it, and a ceasefire began at midnight, London time. The Americans would go home, and their **prisoners** would be released. **Henry Kissinger** and **Lê Đức Thọ** had done the bargaining, and were awarded the **Nobel Peace Prize** for it. Lê refused his share, on the ground that there was no peace. He was in a position to know. The fighting between the Vietnamese went on, and in **1975** the North took Saigon and won.",
+      "wiki": "Paris Peace Accords",
+      "youtube": "Paris Peace Accords signing January 1973",
+      "source": "https://en.wikipedia.org/wiki/Paris_Peace_Accords",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-01-27-block-buster",
+      "date": "1973-01-27",
+      "topic": "music",
+      "text": "27 January saw ***Block Buster!***, by **the Sweet**, get to No. 1, for the first of **five** weeks. **Nicky Chinn** and **Mike Chapman** wrote it, and **Phil Wainman** produced it. The guitar riff is very like the one on **David Bowie's** *The Jean Genie*, which was in the top five at the same moment, on the same record label. All concerned said it was a coincidence, and both owed a good deal to **Muddy Waters**. The Sweet had many more hits, but this was their only British **No. 1**. On *Top of the Pops* that Christmas the bass player, **Steve Priest**, came on in a German helmet and a painted **Hitler** moustache.",
+      "wiki": "Block Buster!",
+      "youtube": "The Sweet Block Buster 1973 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Block_Buster!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19730121/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Block Buster!",
+          "by": "The Sweet"
+        },
+        {
+          "pos": 2,
+          "title": "Long Haired Lover from Liverpool",
+          "by": "Little Jimmy Osmond"
+        },
+        {
+          "pos": 3,
+          "title": "The Jean Genie",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 4,
+          "title": "You're So Vain",
+          "by": "Carly Simon"
+        },
+        {
+          "pos": 5,
+          "title": "Do You Wanna Touch Me? (Oh Yeah!)",
+          "by": "Gary Glitter"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Lemonade Stand",
+    "developer": "Bob Jamison",
+    "publisher": "Minnesota Educational Computing Consortium",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Business simulation",
+    "headline": "A drinks business, run over a telephone line",
+    "gameplay": "***Lemonade Stand*** puts the player in charge of a stall for **12 rounds**. Each one begins with a statement of the money in hand, and then three decisions: how much stock to make, how much advertising to buy, and what to charge. The computer works out how many cups were sold and prints the result. Sales depend on the price and the advertising, but also on things no manager can control, among them **thunderstorms** and street closures. **Bob Jamison** wrote it for the Minnesota Educational Computing Consortium, which ran time-shared mainframes. At the end of the twelfth round the player gets a summary of the business, and the stall closes, whether or not it was doing well.",
+    "reception": "In 1982 **David Ahl**, in *Creative Computing*, found it simpler than most business games, but a good way to teach children about them.",
+    "impact": "**Charlie Kellner** moved it to the Apple II in **1979**. Apple gave it away with its computers through the 1980s.",
+    "wiki": "Lemonade Stand",
+    "youtube": "Lemonade Stand Apple II MECC gameplay",
+    "source": "https://en.wikipedia.org/wiki/Lemonade_Stand"
+  }
+};
+window.ALL_DATA['1973-02'] = {
+  "month": "1973-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-02-05-the-wombles",
+      "date": "1973-02-05",
+      "topic": "film",
+      "text": "5 February saw ***The Wombles*** begin on BBC1, in five-minute films made with moving puppets. **Elisabeth Beresford** had written the books, after a walk on **Wimbledon Common** on which her daughter **Kate** kept calling it Wombledon. The Wombles live there in a burrow, and collect what people leave behind, on the principle of **\"Make Good Use of Bad Rubbish\"**. **Bernard Cribbins** told the stories and did all the voices. The theme tune was by **Mike Batt**, who then dressed up as a Womble and had a run of hit records. It was all very sound on the subject of litter, some years before most governments were.",
+      "wiki": "The Wombles",
+      "youtube": "The Wombles 1973 BBC Bernard Cribbins episode",
+      "source": "https://en.wikipedia.org/wiki/The_Wombles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in British television",
+        "Bernard Cribbins"
+      ]
+    },
+    {
+      "id": "1973-02-15-some-mothers-do-ave-em",
+      "date": "1973-02-15",
+      "topic": "film",
+      "text": "15 February saw the first episode of ***Some Mothers Do 'Ave 'Em***, on BBC1. **Michael Crawford** plays **Frank Spencer**, in a beret and a mackintosh, who looks for a job, gets one, and generally destroys the building. **Michele Dotrice** is **Betty**, his wife, who is fond of him. **Raymond Allen** wrote it, and Crawford did his own **stunts**, which became steadily more alarming. The audience reached **25 million**, and it was sold to 60 countries. Impressionists all over Britain learned to say **\"Ooh, Betty\"**. Frank himself may have said it in only **one** episode, so they got a good deal more use out of it than he did.",
+      "wiki": "Some Mothers Do 'Ave 'Em",
+      "youtube": "Some Mothers Do 'Ave 'Em 1973 Frank Spencer Michael Crawford",
+      "source": "https://en.wikipedia.org/wiki/Some_Mothers_Do_'Ave_'Em",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in British television"
+      ]
+    },
+    {
+      "id": "1973-02-16-thalidomide-court-of-appeal",
+      "date": "1973-02-16",
+      "topic": "business",
+      "text": "16 February saw the **Court of Appeal** decide that ***The Sunday Times*** could print what it knew about **thalidomide**. The drug had been sold to pregnant women, many of whose babies were born with damaged limbs. The **Distillers Company** had sold it in Britain, and the parents had been suing for years. The law said that a newspaper must not discuss a case until it was over, and this one had no sign of ever being over. The **House of Lords** took the other side in July, and stopped the article again. By then the campaign had done its work. On **30 July** a settlement of **£20 million** was announced, after **eleven** years.",
+      "wiki": "1973 in the United Kingdom",
+      "youtube": "Thalidomide Sunday Times 1973 campaign Harold Evans",
+      "source": "https://en.wikipedia.org/wiki/1973_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1973-02-22-valentine-in-japan",
+      "date": "1973-02-22",
+      "topic": "wrestling",
+      "text": "22 February saw **Johnny Valentine** win the International Tag Team title in **Japan**. On **2 March** he added another belt, the United National. He lost the first on **6 March** and the second on **8 March**, so the whole collection had lasted a fortnight. The company was the **Japan Wrestling Association**, the first in the country, which had begun in 1953 under **Rikidōzan**. Its two biggest names, **Giant Baba** and **Antonio Inoki**, had both left to start companies of their own. It closed on **14 April**. Valentine was back in America by then, collecting other belts. He had come all the way from **Maple Valley**, Washington, to be one of its last champions.",
+      "wiki": "Johnny Valentine",
+      "youtube": "Johnny Valentine wrestler Japan 1973",
+      "source": "https://en.wikipedia.org/wiki/Johnny_Valentine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1973 in professional wrestling",
+        "Japan Pro Wrestling Alliance"
+      ]
+    },
+    {
+      "id": "1973-02-24-block-buster-union",
+      "date": "1973-02-24",
+      "topic": "music",
+      "text": "24 February saw ***Part of the Union***, by the **Strawbs**, in the top three while real unions were getting ready to walk out. On **27 February** railwaymen and civil servants went on strike. The song is sung by a man who says that he can close the factory whenever he likes, and the listener had to decide whether that was a boast or a complaint. Trade unionists took it up as an unofficial **anthem**, and the band have since said that they meant it. **Richard Hudson** and **John Ford**, who wrote it, had first meant to put it out under the name of **the Brothers**, without the band's leader, **Dave Cousins**. It got to **No. 2**. It was the Strawbs' biggest hit, and sounded nothing like the rest of them.",
+      "wiki": "Part of the Union",
+      "youtube": "Strawbs Part of the Union 1973 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Part_of_the_Union",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-02-27-wounded-knee",
+      "date": "1973-02-27",
+      "topic": "politics",
+      "text": "27 February saw about **200** Oglala Lakota and members of the **American Indian Movement** take over the village of **Wounded Knee**, in South Dakota. American soldiers had massacred the Lakota there in **1890**, and it was chosen for that reason. They wanted their tribal president, **Richard Wilson**, removed, as they said he was corrupt, and they wanted the old **treaties** to be kept. Federal marshals and the FBI surrounded the place. Both sides fired. Two of the occupiers, **Frank Clearwater** and **Buddy Lamont**, were killed, and a marshal was paralysed. It lasted **71 days**. **Marlon Brando** mentioned it to a rather larger audience in March, by not turning up to collect an **Oscar**.",
+      "wiki": "Wounded Knee Occupation",
+      "youtube": "Wounded Knee 1973 occupation American Indian Movement news",
+      "source": "https://en.wikipedia.org/wiki/Wounded_Knee_Occupation",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "45th Academy Awards"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19730218/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Block Buster!",
+          "by": "The Sweet"
+        },
+        {
+          "pos": 2,
+          "title": "Part of the Union",
+          "by": "Strawbs"
+        },
+        {
+          "pos": 3,
+          "title": "Do You Wanna Touch Me? (Oh Yeah!)",
+          "by": "Gary Glitter"
+        },
+        {
+          "pos": 4,
+          "title": "Sylvia",
+          "by": "Focus"
+        },
+        {
+          "pos": 5,
+          "title": "Cindy Incidentally",
+          "by": "The Faces"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Moonlander",
+    "developer": "Jack Burness",
+    "publisher": "Digital Equipment Corporation",
+    "platforms": [
+      "DEC GT40"
+    ],
+    "genre": "Simulation",
+    "headline": "The Moon, in green lines, with somewhere to eat",
+    "gameplay": "***Moonlander*** asks the player to put an **Apollo** lunar module down on the Moon. Earlier versions of the game were all numbers: you typed in how much fuel to burn, and were told what had happened. **Jack Burness** drew it instead, in lines of light, moving in **real time**. The throttle and the angle of the craft are set with a **light pen**, on the screen itself. Get too low too fast, and it crashes; get it wrong the other way, and it flies off into space. Near the surface the picture changes to a close-up. After a good landing an **astronaut** climbs out and walks about. He finished it on **25 February**, after ten days' work.",
+    "reception": "Digital used it to show off its **GT40** terminal at trade shows. It was also sent out with the computers themselves.",
+    "impact": "Atari's arcade ***Lunar Lander***, in **1979**, was the same idea with a coin slot. Fly along the surface far enough and there is a **McDonald's**, thought to be the first hidden joke in any game.",
+    "wiki": "Lunar Lander (video game genre)",
+    "youtube": "Moonlander 1973 DEC GT40 Lunar Lander",
+    "source": "https://en.wikipedia.org/wiki/Lunar_Lander_(video_game_genre)",
+    "also": [
+      "1973 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1973-03'] = {
+  "month": "1973-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-03-01-dark-side-of-the-moon",
+      "date": "1973-03-01",
+      "topic": "music",
+      "text": "1 March saw ***The Dark Side of the Moon***, by **Pink Floyd**, released in the United States; Britain got it on **16 March**. It was the band's eighth album, made at the **EMI Studios** in Abbey Road, and is about time, money, death and madness, the last with **Syd Barrett** in mind, their first singer. They had already been playing it on stage for a year. **Richard Wright** asked for a sleeve that was \"simple and bold\", and **Storm Thorgerson** gave him the prism, with no name on the front. The singles were ***Money*** and ***Us and Them***. It has sold over **45 million** copies, for a record on which one of the subjects is the uselessness of having more **money**.",
+      "wiki": "The Dark Side of the Moon",
+      "youtube": "Pink Floyd The Dark Side of the Moon 1973 Money",
+      "source": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-03-03-cum-on-feel-the-noize",
+      "date": "1973-03-03",
+      "topic": "music",
+      "text": "3 March saw **Slade** go straight to No. 1 with ***Cum On Feel the Noize***. No record had managed it in its first week since the **Beatles'** *Get Back* in **1969**. It was planned. **Chas Chandler**, their manager, had it played on the radio before it was in the shops, so that people ordered it in advance, and it sold **500,000** in three weeks. **Noddy Holder** and **Jim Lea** wrote it, about the row at their own concerts. It had been called *Cum On Hear the Noize*, until Holder noticed that he could **feel** it. It was their **fourth** No. 1. The spelling was not one of the things that had been planned to **improve**.",
+      "wiki": "Cum On Feel the Noize",
+      "youtube": "Slade Cum On Feel the Noize 1973 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Cum_On_Feel_the_Noize",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-03-03-spurs-league-cup",
+      "date": "1973-03-03",
+      "topic": "sport",
+      "text": "3 March saw **Tottenham Hotspur** beat **Norwich City** 1–0 at Wembley in the **League Cup** final. **Ralph Coates**, who had begun the match as a substitute, scored after **72 minutes**, with a low shot from just outside the penalty area. The competition was in its **13th** season, and twelve different clubs had won it in the first twelve. Tottenham became the first to win it **twice**, so the League Cup had at last produced something that had happened before.",
+      "wiki": "1973 Football League Cup final",
+      "youtube": "Tottenham Norwich 1973 League Cup Final Ralph Coates goal",
+      "source": "https://en.wikipedia.org/wiki/1973_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-03-08-old-bailey-bomb",
+      "date": "1973-03-08",
+      "topic": "politics",
+      "text": "8 March saw a car bomb go off outside the **Old Bailey** in London, and another near **Whitehall**. They were the **Provisional IRA's** first big attack in England since the Troubles began. About **200** people were hurt, and **Frederick Milton**, who was 60, died of a heart attack. A warning had been telephoned **an hour** beforehand, and two more bombs were found and made safe. The bombers had come over from **Belfast**, eleven of them, and were on their way home by the time anything happened. Ten were stopped at **Heathrow** before the explosions, because the police had been told to expect something. All ten gave false names, which did not match their papers. **Dolours Price**, 22, and her sister **Marian**, 19, were among those convicted on **14 November**. One of the eleven got **away**.",
+      "wiki": "1973 Old Bailey bombing",
+      "youtube": "Old Bailey bomb 1973 news London",
+      "source": "https://en.wikipedia.org/wiki/1973_Old_Bailey_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-03-08-border-poll",
+      "date": "1973-03-08",
+      "topic": "politics",
+      "text": "8 March saw **Northern Ireland** vote on whether to stay in the United Kingdom or join the **Republic of Ireland**. **98.9 per cent** of the votes were for staying. The nationalists had been advised by their own parties not to take part, and hardly any did. The turnout was **58.7 per cent**. That still meant that **57.5 per cent** of everyone entitled to vote had chosen the United Kingdom, so the boycott had not made any difference to the answer. It was the first big **referendum** held in any part of the country. It showed that most people in Northern Ireland wanted what they had been known to want beforehand.",
+      "wiki": "1973 Northern Ireland border poll",
+      "youtube": "Northern Ireland border poll 1973 news",
+      "source": "https://en.wikipedia.org/wiki/1973_Northern_Ireland_border_poll",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1973-03-10-bermuda-governor",
+      "date": "1973-03-10",
+      "topic": "politics",
+      "text": "10 March saw **Sir Richard Sharples**, the Governor of **Bermuda**, shot dead outside Government House. He had been giving a small dinner party, and had gone out to walk the dog. His aide, **Captain Hugh Sayers**, was killed with him, and so was the dog, a Great Dane called **Horsa**. Sharples had been an MP and a minister at the Home Office, and a sailing friend of **Edward Heath**, and had taken the post only in **1972**. The men who did it were connected with a small group called the **Black Beret Cadre**. The executions that followed, in **1977**, were the last anywhere under British rule.",
+      "wiki": "Richard Sharples",
+      "youtube": "Bermuda 1973 governor Richard Sharples assassination",
+      "source": "https://en.wikipedia.org/wiki/Richard_Sharples",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-03-14-are-you-being-served",
+      "date": "1973-03-14",
+      "topic": "film",
+      "text": "14 March saw ***Are You Being Served?*** begin its first series on BBC1. It is set in **Grace Brothers**, a London department store that has not noticed the last thirty years. **Jeremy Lloyd** and **David Croft** wrote it. **Mollie Sugden** is **Mrs Slocombe**, of ladies' clothing, and **John Inman** is **Mr Humphries**, of gentlemen's, and those two got the most laughs, so in time they got the most lines. **\"I'm free!\"** became Inman's own. In the pilot it had been said by Mrs Slocombe. It ran for **ten** series, until **1985**, when shops like Grace Brothers had begun to notice and were closing down.",
+      "wiki": "Are You Being Served?",
+      "youtube": "Are You Being Served 1973 series 1 BBC",
+      "source": "https://en.wikipedia.org/wiki/Are_You_Being_Served?",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in British television"
+      ]
+    },
+    {
+      "id": "1973-03-17-new-london-bridge",
+      "date": "1973-03-17",
+      "topic": "business",
+      "text": "17 March saw the **Queen** open the new **London Bridge**. It is made of concrete and steel, and has no particular decoration. The one before had been there since **1831**, and had been sinking by about an inch every **eight years**. It was sold to an American, **Robert McCulloch**, who took it to pieces, carried it to **Lake Havasu City**, in Arizona, and had it put up again over a channel dug for the purpose. The **Lord Mayor of London** had gone out for that ceremony, in October 1971. So the old bridge had been open again for well over a year before the **new** one was, though not to anyone who needed to get to Southwark.",
+      "wiki": "London Bridge",
+      "youtube": "London Bridge opening 1973 Queen",
+      "source": "https://en.wikipedia.org/wiki/London_Bridge",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-03-21-lofthouse-colliery",
+      "date": "1973-03-21",
+      "topic": "business",
+      "text": "21 March saw water burst into **Lofthouse Colliery**, near Wakefield, where men were cutting a new coalface. They had come too near an old shaft from the **19th century**, which was flooded. **Three million gallons** came in, and **seven** men were trapped. The rescuers went on for **six days**, and found one body, that of **Charles Cotton**. The Coal Board knew about the shaft, but believed that it was not so deep. There were **geological records** that showed otherwise, and they had not been looked at. **Arthur Scargill**, who dealt with compensation for the miners' union in Yorkshire, became better known through what followed, and later its **president**. New rules came in **1979**, so that old plans must be checked before anyone starts digging.",
+      "wiki": "Lofthouse Colliery disaster",
+      "youtube": "Lofthouse Colliery disaster 1973 news",
+      "source": "https://en.wikipedia.org/wiki/Lofthouse_Colliery_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1973-03-24-andre-wwwf-debut",
+      "date": "1973-03-24",
+      "topic": "wrestling",
+      "text": "24 March saw **André the Giant** wrestle for the first time in the **WWWF**, in **Philadelphia**. He faced two opponents at once, **Frank Valois** and **Bull Pometti**, and beat them. Two days later he was at **Madison Square Garden**, against **Buddy Wolfe**, and won that too. His name was **André Roussimoff**, he was French, and he was 26. **Vincent J. McMahon** did not keep him in one place, but hired him out to promoters all over America and in **Japan**, for a fee, so that each town saw him only now and then, and had no time to get used to him. It was later announced that he had not lost for **15 years**. That was not true, but few people cared to raise it.",
+      "wiki": "André the Giant",
+      "youtube": "Andre the Giant 1973 WWWF Madison Square Garden",
+      "source": "https://en.wikipedia.org/wiki/André_the_Giant",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1973-03-26-women-stock-exchange",
+      "date": "1973-03-26",
+      "topic": "business",
+      "text": "26 March saw **women** allowed on to the floor of the **London Stock Exchange** for the first time as members. It had been going since **1801**. The **Monopolies and Mergers Commission** had recommended that both women and people born abroad should be let in. The change came in the same month that the London exchange merged with the **eleven** others in Britain and Ireland. There was work for them to do. On **22 January** British shares had lost **£4,000 million** in a single day, and that had been managed entirely by **men**.",
+      "wiki": "London Stock Exchange",
+      "youtube": "London Stock Exchange first women members 1973",
+      "source": "https://en.wikipedia.org/wiki/London_Stock_Exchange",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-03-26-noel-coward",
+      "date": "1973-03-26",
+      "topic": "deaths",
+      "text": "26 March saw the death of **Sir Noël Coward**, at **73**. He had first appeared on a professional stage at **eleven**, and went on to write more than **50** plays, among them ***Private Lives***, ***Hay Fever*** and ***Blithe Spirit***, with hundreds of songs, and films such as ***In Which We Serve***. In the war he ran a propaganda office in **Paris**, and worked for the Secret Service. In the 1950s he started again as a cabaret singer, in London and then in **Las Vegas**, and was a great success. He was knighted in **1970**. ***Time*** magazine admired his mixture of \"cheek and chic\".",
+      "wiki": "Noël Coward",
+      "youtube": "Noel Coward 1973 death tribute",
+      "source": "https://en.wikipedia.org/wiki/Noël_Coward",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1973-03-27-brando-refuses-oscar",
+      "date": "1973-03-27",
+      "topic": "film",
+      "text": "27 March saw **Marlon Brando** win the Oscar for best actor, for ***The Godfather***, and refuse it. He sent **Sacheen Littlefeather**, an actress and campaigner, to explain that it was because of the way that films treated **American Indians**. Some people clapped, and some jeered. ***The Godfather*** was named best film. ***Cabaret*** won **eight**, more than any other film has done without winning that one. **Charlie Chaplin** won for the music in ***Limelight***, which he had made **20 years** earlier. It had not been shown in **Los Angeles** until 1972, so it counted as new. It was the only Oscar he ever won in a contest, the others having been honorary.",
+      "wiki": "45th Academy Awards",
+      "youtube": "Sacheen Littlefeather Marlon Brando Oscar 1973",
+      "source": "https://en.wikipedia.org/wiki/45th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1973-03-31-red-rum-first-national",
+      "date": "1973-03-31",
+      "topic": "sport",
+      "text": "31 March saw **Red Rum** win the **Grand National** for the first time, by catching a horse that had seemed certain to win. **Crisp**, an Australian, was carrying twelve stone, and led by **20 lengths** after the first circuit and still by **15** at the last fence. Then he began to run out of strength. **Brian Fletcher**, on Red Rum, had 23 pounds less to carry, and got past him two strides from the post, to win by **three-quarters of a length**. The time was **9 minutes 1.9 seconds**, a record until 1990. **Ginger McCain** trained Red Rum behind a used-car showroom in **Southport**. Crisp's jockey, **Richard Pitman**, has been asked about it ever since.",
+      "wiki": "1973 Grand National",
+      "youtube": "1973 Grand National Red Rum Crisp",
+      "source": "https://en.wikipedia.org/wiki/1973_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ginger McCain",
+        "Red Rum"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19730318/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Cum On Feel the Noize",
+          "by": "Slade"
+        },
+        {
+          "pos": 2,
+          "title": "The Twelfth of Never",
+          "by": "Donny Osmond"
+        },
+        {
+          "pos": 3,
+          "title": "20th Century Boy",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 4,
+          "title": "Power to All Our Friends",
+          "by": "Cliff Richard"
+        },
+        {
+          "pos": 5,
+          "title": "Feel the Need in Me",
+          "by": "Detroit Emeralds"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Paddle Battle",
+    "developer": "Allied Leisure",
+    "publisher": "Allied Leisure",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Sports",
+    "headline": "The sincerest form of flattery sells 17,000",
+    "gameplay": "***Paddle Battle*** has two bats, one ball and a line down the middle. Each player turns a knob to move a bat up or down, and tries to send the ball past the other one. Anyone who had been near an American bar since the previous autumn would have known it at once, because it is ***Pong***. **Atari** had only just begun selling its own machine through distributors all over the country, and could not keep up with the demand. **Allied Leisure**, a small company in Florida that made other arcade machines, had copied it by **March**. Two others, ***Volly*** by **Ramtek** and ***Rally*** by **For-Play**, came out in the same month. The rules needed no explaining, which was handy, since none of the three had invented them.",
+    "reception": "Allied Leisure sold more than **17,000**. Its next one, ***Tennis Tourney***, let **four** people play, and sold 5,000.",
+    "impact": "In **1980** the company became **Centuri**, and paid other people for their games.",
+    "wiki": "Centuri",
+    "youtube": "Paddle Battle 1973 Allied Leisure arcade",
+    "source": "https://en.wikipedia.org/wiki/Centuri",
+    "also": [
+      "1973 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1973-04'] = {
+  "month": "1973-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-04-01-vat",
+      "date": "1973-04-01",
+      "topic": "business",
+      "text": "1 April saw Britain begin to pay **VAT**, or value-added tax, at **10 per cent**. It came with membership of the European Community, and replaced **Purchase Tax**, which had been going since **1940** and which had different rates according to how much one was thought to need the thing. The Chancellor, **Anthony Barber**, wanted a single rate on nearly everything. That lasted until **1974**, when his successor, **Denis Healey**, cut it to 8 and then brought in a rate of 25 for **petrol**. In 1979 it became 15. Purchase Tax was charged at the factory, where few people saw it. VAT was charged at the till, and shopkeepers had to work it out, which made them all unpaid tax collectors from All Fools' **Day**.",
+      "wiki": "Value-added tax in the United Kingdom",
+      "youtube": "VAT introduced Britain April 1973 news",
+      "source": "https://en.wikipedia.org/wiki/Value-added_tax_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-04-03-first-mobile-call",
+      "date": "1973-04-03",
+      "topic": "tech",
+      "text": "3 April saw **Martin Cooper**, of **Motorola**, make the first public call on a hand-held portable telephone, from a pavement in **Manhattan**. He rang **Joel Engel**, who was in charge of the same work for the rival firm, **AT&T**. \"Joel, this is Marty,\" he said, and told him what he was calling on. A base station had been put on a roof nearby for the purpose, and joined to the ordinary network. Telephones in cars already existed, but needed about **30 pounds** of equipment in the boot. He made several more calls, one of them while crossing the road and talking to a reporter, and has called that one of the most dangerous things he ever did. The public could buy one in **1983**.",
+      "wiki": "Martin Cooper (inventor)",
+      "youtube": "Martin Cooper first mobile phone call 1973 DynaTAC",
+      "source": "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-04-04-world-trade-center",
+      "date": "1973-04-04",
+      "topic": "business",
+      "text": "4 April saw the **World Trade Center** dedicated, in New York. Its two towers had **110** storeys each, and were the tallest buildings in the world, the north one by six feet. Work had begun in **1966** and was not quite finished: the last of the seven buildings in the original plan came later. There were more than **13 million** square feet of offices. The windows were made **narrow**, and the towers held the record for only a short time, as **Chicago** was already putting up something taller. They stayed the tallest twin skyscrapers until the **Petronas Towers**, in Malaysia, in 1996. Terrorists destroyed them on **11 September 2001**.",
+      "wiki": "World Trade Center (1973–2001)",
+      "youtube": "World Trade Center 1973 Twin Towers construction",
+      "source": "https://en.wikipedia.org/wiki/World_Trade_Center_(1973–2001)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1973-04-07-eurovision-1973",
+      "date": "1973-04-07",
+      "topic": "music",
+      "text": "7 April saw **Cliff Richard** come third in the **Eurovision Song Contest**, in **Luxembourg**, with ***Power to All Our Friends***. BBC viewers had chosen it by post, out of six that he sang on **Cilla Black's** programme. He had been second in **1968**. Luxembourg won for the second year running, with **Anne-Marie David**. **Israel** took part for the first time, only months after its athletes had been attacked at the **Munich Olympics**, and the guards were armed. The audience were told not to **stand up**, as they might be shot. It must have been the best-behaved crowd in the history of the contest. *Power to All Our Friends* got to **No. 4** at home, one place lower than it had managed in **Luxembourg**.",
+      "wiki": "Eurovision Song Contest 1973",
+      "youtube": "Cliff Richard Power to All Our Friends Eurovision 1973",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1973",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Power to All Our Friends"
+      ]
+    },
+    {
+      "id": "1973-04-08-pablo-picasso",
+      "date": "1973-04-08",
+      "topic": "deaths",
+      "text": "8 April saw the death of **Pablo Picasso**, at **91**, in the south of France. He was a Spaniard who had lived in France for most of his life. With **Georges Braque** he invented **Cubism**, which showed a thing from several sides at the same time, and he helped to invent collage as well. ***Guernica***, of 1937, was about the bombing of a Spanish town by German and Italian aircraft. He made about **50,000** works, counting the pots. Styles that would have lasted another painter for life, he used up in three years or so. He lived in large **villas**, and was as famous as a film star. He died without a **will**, which led to a feud over what he had left, and that was a good deal.",
+      "wiki": "Pablo Picasso",
+      "youtube": "Pablo Picasso death 1973 news",
+      "source": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-04-10-invicta-crash",
+      "date": "1973-04-10",
+      "topic": "politics",
+      "text": "10 April saw an aircraft from **Bristol** fly into a wooded hillside near **Hochwald**, in Switzerland, in snow. **108** of the 145 people aboard were killed. Many of the passengers were from the **Axbridge Ladies Guild**, in Somerset, on a charter flight to **Basel**. The crash left **55** children without a mother. The pilots had confused two **radio beacons**. One of them, **Anthony Dorman**, had failed his British instrument-flying test **eight** times. A boy from a farm found the survivors, who had been singing **hymns** to keep up their spirits, and took them home. Britain made the rules for pilots stricter afterwards. It is still the worst air accident on **Swiss** soil.",
+      "wiki": "Invicta International Airlines Flight 435",
+      "youtube": "Invicta Flight 435 1973 Basel air crash Axbridge",
+      "source": "https://en.wikipedia.org/wiki/Invicta_International_Airlines_Flight_435",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-04-17-austin-allegro",
+      "date": "1973-04-17",
+      "topic": "business",
+      "text": "17 April saw British Leyland introduce the **Austin Allegro**, to take over from the **1100** and **1300**. The company had decided not to give it a hatchback, because it already made the **Maxi**, which had one. What it gave the first Allegros instead was a steering wheel that was nearly **square**. This was called a **\"quartic\"** wheel, and was supposed to leave more space for the driver's legs. Buyers hated it, and it was dropped in **1974**, but it has never been forgotten. **642,350** Allegros were built by 1982, mostly for Britain. That was less than a third of what the 1100 and 1300 had managed in **11** years.",
+      "wiki": "Austin Allegro",
+      "youtube": "Austin Allegro 1973 launch quartic steering wheel",
+      "source": "https://en.wikipedia.org/wiki/Austin_Allegro",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-04-21-tie-a-yellow-ribbon",
+      "date": "1973-04-21",
+      "topic": "music",
+      "text": "21 April saw ***Tie a Yellow Ribbon Round the Ole Oak Tree***, by **Tony Orlando and Dawn**, get to No. 1, where it stayed for **four** weeks. **Irwin Levine** and **L. Russell Brown** wrote it. A man is on a bus, coming home after his time in prison. He has asked his girl to tie a ribbon to the tree if she still wants him, and dare not look. There are a **hundred** of them, and all the passengers cheer. It was the best-selling single of the year in Britain and in America. Yellow ribbons have since been tied to trees in **earnest**, for prisoners and soldiers. They were also taken up by a political party in the **Philippines**, which got rid of **Ferdinand Marcos**.",
+      "wiki": "Tie a Yellow Ribbon Round the Ole Oak Tree",
+      "youtube": "Tony Orlando and Dawn Tie a Yellow Ribbon 1973",
+      "source": "https://en.wikipedia.org/wiki/Tie_a_Yellow_Ribbon_Round_the_Ole_Oak_Tree",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-04-23-faraon-loses-mask",
+      "date": "1973-04-23",
+      "topic": "wrestling",
+      "text": "23 April saw **Fishman** and **El Faraón** wrestle in Mexico, with each staking his **mask** on the result. It was Fishman's win, so El Faraón had to take his off, in front of everyone, for good. In Mexican wrestling this matters more than a championship, as a title can be won back and a face cannot be covered up again. He was only in his **first year** as El Faraón, which means \"the Pharaoh\". He did rather better without the mask than he had with it, and in the **1980s** won three middleweight and light heavyweight titles. Fishman won his own first title on **3 October**. He kept his mask on, and went on collecting other people's.",
+      "wiki": "El Faraón",
+      "youtube": "El Faraon luchador lucha libre Fishman",
+      "source": "https://en.wikipedia.org/wiki/El_Faraón",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Fishman (wrestler)"
+      ]
+    },
+    {
+      "id": "1973-04-28-liverpool-champions",
+      "date": "1973-04-28",
+      "topic": "sport",
+      "text": "28 April saw **Liverpool** become champions of England, **three points** ahead of Arsenal. It was their first trophy for **seven years**. **Bill Shankly** had taken apart his team of the 1960s and built another, with **Kevin Keegan** and **Ray Clemence** in it. In May they won the **UEFA Cup** as well, by beating **Borussia Mönchengladbach** 3–2 over two matches. The previous winners, **Tottenham**, had gone out to them in the semi-final. They had won **21** league games in a row at Anfield. On the same day **Celtic** became champions of Scotland, by a single point, for the **eighth** time running. That had long since stopped being a surprise, except perhaps to **Rangers**, who had to go through it every spring.",
+      "wiki": "1972–73 Liverpool F.C. season",
+      "youtube": "Liverpool 1973 league champions Shankly Kop",
+      "source": "https://en.wikipedia.org/wiki/1972–73_Liverpool_F.C._season",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1972–73 Celtic F.C. season",
+        "1973 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19730415/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Tie a Yellow Ribbon Round the Old Oak Tree",
+          "by": "Dawn featuring Tony Orlando"
+        },
+        {
+          "pos": 2,
+          "title": "Hello! Hello! I'm Back Again",
+          "by": "Gary Glitter"
+        },
+        {
+          "pos": 3,
+          "title": "Get Down",
+          "by": "Gilbert O'Sullivan"
+        },
+        {
+          "pos": 4,
+          "title": "Tweedle Dee",
+          "by": "Little Jimmy Osmond"
+        },
+        {
+          "pos": 5,
+          "title": "I'm a Clown / Some Kind of Summer",
+          "by": "David Cassidy"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Hunt the Wumpus",
+    "developer": "Gregory Yob",
+    "publisher": "People's Computer Company",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Adventure",
+    "headline": "Twenty caves, five arrows and a smell",
+    "gameplay": "***Hunt the Wumpus*** is played entirely in the dark. There are **20 caves**, each joined to three others, and a monster called the **Wumpus** is asleep in one of them. Two more contain bottomless pits, and two contain **super bats**, which pick the player up and drop them somewhere else. The computer gives the number of the cave, and says what can be noticed from there: a draught means a pit, and a smell means the Wumpus. The player has **five** arrows, which can go round corners. One that hits the Wumpus wins. One that misses may wake it, or come back and hit the person who fired it, and there is no one else to blame.",
+    "reception": "**Gregory Yob** wrote it early in the year, because he was tired of hide-and-seek games in which everything was laid out in a **grid**.",
+    "impact": "The tape was sold by **post**, and Yob had done two sequels almost at once. *Time* put it in its list of the 100 greatest games in 2012.",
+    "wiki": "Hunt the Wumpus",
+    "youtube": "Hunt the Wumpus TI-99 BASIC gameplay",
+    "source": "https://en.wikipedia.org/wiki/Hunt_the_Wumpus"
+  }
+};
+window.ALL_DATA['1973-05'] = {
+  "month": "1973-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-05-05-sunderland-fa-cup",
+      "date": "1973-05-05",
+      "topic": "sport",
+      "text": "5 May saw **Sunderland**, of the Second Division, beat **Leeds United** 1–0 in the **FA Cup** final. No club from that division had won it since **1931**. Leeds held the cup, and had a team full of internationals. Sunderland had none. **Ian Porterfield** scored after **32 minutes**. Then in the second half the goalkeeper, **Jimmy Montgomery**, stopped a header from **Trevor Cherry**, got up, and turned a shot from **Peter Lorimer** on to the bar from ten yards. People have been comparing it with the one **Gordon Banks** made against Brazil ever since. The manager, **Bob Stokoe**, had spent his playing days at **Newcastle**, and was forgiven for it on the spot.",
+      "wiki": "1973 FA Cup final",
+      "youtube": "Sunderland Leeds 1973 FA Cup Final Porterfield goal Montgomery save",
+      "source": "https://en.wikipedia.org/wiki/1973_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bob Stokoe"
+      ]
+    },
+    {
+      "id": "1973-05-05-the-ascent-of-man",
+      "date": "1973-05-05",
+      "topic": "science",
+      "text": "5 May saw the first of 13 parts of ***The Ascent of Man***, on BBC2, at nine o'clock on a Saturday night. **Jacob Bronowski**, a mathematician, went round the world to explain how people had come to understand it. **David Attenborough**, who was in charge of the programmes, had ordered it to go with **Kenneth Clark's** ***Civilisation***, which was about art. Bronowski thought that it was a mistake to treat art and science as **opposites**. He talked in long, elegant monologues, straight to the camera, on location in a great many **countries**. One programme ends at **Auschwitz**. The title was taken from **Darwin's** *The Descent of Man*, turned the other way up. The book of the series was a bestseller.",
+      "wiki": "The Ascent of Man",
+      "youtube": "The Ascent of Man Jacob Bronowski BBC 1973",
+      "source": "https://en.wikipedia.org/wiki/The_Ascent_of_Man",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-05-14-skylab",
+      "date": "1973-05-14",
+      "topic": "science",
+      "text": "14 May saw America launch **Skylab**, its first space station, and damage it on the way up. A shield against the sun and small meteorites tore off, and took one of the **solar panels** with it. Pieces jammed the other, so the station was in space with little power, and was getting very **hot**. **Pete Conrad**, **Joseph Kerwin** and **Paul Weitz** were due to follow the next day. They spent the time practising repairs instead, and went up on **25 May**. They stayed for **28 days**, longer than anyone before, and were the first people to live in a space station and come home alive. It had been made from part of a **Saturn V** rocket. Two more crews lived there, until February **1974**.",
+      "wiki": "Skylab",
+      "youtube": "Skylab launch 1973 repair Conrad NASA",
+      "source": "https://en.wikipedia.org/wiki/Skylab",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Skylab 2"
+      ]
+    },
+    {
+      "id": "1973-05-15-unacceptable-face-of-capitalism",
+      "date": "1973-05-15",
+      "topic": "business",
+      "text": "15 May saw **Edward Heath** give the House of Commons a phrase that outlasted his government. The company was **Lonrho**, which was run by **Tiny Rowland** and did most of its business in **Africa**. It had arranged to pay **Duncan Sandys**, a former Conservative minister, a large sum through the **Cayman Islands**, where there was less tax. This was at a time when everyone else was being told that their wages could not go up, to stop inflation. Heath called it **\"the unacceptable face of capitalism\"**. He meant that there was an acceptable one, but people have found it hard to remember that part. Rowland stayed in charge of Lonrho until **1993**.",
+      "wiki": "Lonrho",
+      "youtube": "Lonrho Tiny Rowland Edward Heath 1973 unacceptable face of capitalism",
+      "source": "https://en.wikipedia.org/wiki/Lonrho",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-05-19-see-my-baby-jive",
+      "date": "1973-05-19",
+      "topic": "music",
+      "text": "19 May saw ***See My Baby Jive***, by **Wizzard**, get to No. 1, for four weeks. **Roy Wood** wrote it, produced it and sang it, and also played the **sitar**, the cello, the bassoon, the tuba, the trombone and some of the saxophones. The rest of the band filled in with a harpsichord, a **bugle** and a synthesiser. The backing singers were credited as **the Suedettes**. It was the sixth best-selling single of the year. **ABBA** have said that it gave them some of the idea for ***Waterloo***.",
+      "wiki": "See My Baby Jive",
+      "youtube": "Wizzard See My Baby Jive 1973 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/See_My_Baby_Jive",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-05-22-lambton-jellicoe",
+      "date": "1973-05-22",
+      "topic": "politics",
+      "text": "22 May saw **Lord Lambton**, a defence minister, resign from the government and from Parliament. He had been photographed in bed with a prostitute, **Norma Levy**, by her **husband**, who tried to sell the pictures to the newspapers. The police searched his house and found some **cannabis**. The word **Jellicoe** was then seen in Levy's notebook. **Earl Jellicoe**, the Leader of the House of Lords, admitted that he had been seeing women from an escort agency, and resigned on **24 May**. But he said that he did not know Levy. The note was about a block of flats called **Jellicoe House**, named after a clergyman, a cousin of his. He had confessed to something that no one had actually **accused** him of.",
+      "wiki": "Antony Lambton",
+      "youtube": "Lord Lambton scandal 1973 Norma Levy",
+      "source": "https://en.wikipedia.org/wiki/Antony_Lambton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "George Jellicoe, 2nd Earl Jellicoe"
+      ]
+    },
+    {
+      "id": "1973-05-24-race-beats-funk",
+      "date": "1973-05-24",
+      "topic": "wrestling",
+      "text": "24 May saw **Harley Race** beat **Dory Funk Jr.** for the NWA world heavyweight title, in **Kansas City**. Funk had been champion for **1,563 days**, longer than anyone except **Lou Thesz**. He was supposed to have lost it to **Jack Brisco**, but had been hurt in a truck, or so it was given out. His father, **Dory Funk Sr.**, who ran wrestling in **Amarillo**, did not want him to lose to another popular man. So Race was asked instead, and the crowd was astonished. He was known to be able to fight in **earnest**, and had been told that Funk was not to leave the ring with the belt, whatever happened. In the end Funk lost it in the third fall, as **arranged**.",
+      "wiki": "Harley Race",
+      "youtube": "Harley Race Dory Funk Jr 1973 Kansas City NWA title",
+      "source": "https://en.wikipedia.org/wiki/Harley_Race",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Dory Funk Jr."
+      ]
+    },
+    {
+      "id": "1973-05-25-tubular-bells",
+      "date": "1973-05-25",
+      "topic": "music",
+      "text": "25 May saw ***Tubular Bells***, by **Mike Oldfield**, come out, as the first record ever issued by **Virgin**. He had been **19** when he began it. He played nearly all of the instruments himself, one on top of another, at **The Manor**, a house in Oxfordshire which **Richard Branson** had made into a studio. There are two pieces, one on each side, with hardly any words. **Vivian Stanshall** introduces the instruments at the end of the first, like a butler announcing the guests. **John Peel** played it on the radio four days later. It sold slowly, until ***The Exorcist*** used the opening in December. It has now sold at least **15 million**, and paid for most of what Branson did next.",
+      "wiki": "Tubular Bells",
+      "youtube": "Mike Oldfield Tubular Bells 1973",
+      "source": "https://en.wikipedia.org/wiki/Tubular_Bells",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-05-26-thats-life",
+      "date": "1973-05-26",
+      "topic": "film",
+      "text": "26 May saw the BBC start ***That's Life!***, with **Esther Rantzen**. It looked into complaints about shops and companies, mixed with vegetables of a **rude shape** and pets that could do things. There was a horse that could **count**. Between those came serious reports about the treatment of children and of the mentally ill, and people who had tuned in for the vegetables listened to those too. It had up to **20 million** viewers at its most popular, and between 10,000 and 15,000 **letters** a week. Rantzen presented it all the way to **June 1994**. By then the viewers had been sending in photographs of parsnips for **21 years**, and the supply had not run out.",
+      "wiki": "That's Life!",
+      "youtube": "That's Life 1973 Esther Rantzen BBC",
+      "source": "https://en.wikipedia.org/wiki/That's_Life!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1973-05-30-ajax-third-european-cup",
+      "date": "1973-05-30",
+      "topic": "sport",
+      "text": "30 May saw **Ajax**, of Amsterdam, win the **European Cup** for the third year running, by beating **Juventus** 1–0 in **Belgrade**. **Johnny Rep** scored after **five minutes**, and no one else did. Under the rules a club that won it three times in a row could keep the trophy, so Ajax did, and a new one had to be found for everyone else. They had beaten **Panathinaikos** in the final of 1971 and **Inter Milan** in 1972. All three finals were won without letting in a **goal**, and Juventus had the better part of an hour and a half to do something about it.",
+      "wiki": "1973 European Cup final",
+      "youtube": "Ajax Juventus 1973 European Cup Final Johnny Rep",
+      "source": "https://en.wikipedia.org/wiki/1973_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "AFC Ajax"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19730520/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "See My Baby Jive",
+          "by": "Wizzard"
+        },
+        {
+          "pos": 2,
+          "title": "Hell Raiser",
+          "by": "The Sweet"
+        },
+        {
+          "pos": 3,
+          "title": "And I Love You So",
+          "by": "Perry Como"
+        },
+        {
+          "pos": 4,
+          "title": "Tie a Yellow Ribbon Round the Old Oak Tree",
+          "by": "Dawn featuring Tony Orlando"
+        },
+        {
+          "pos": 5,
+          "title": "Can the Can",
+          "by": "Suzi Quatro"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Empire",
+    "developer": "John Daleske",
+    "publisher": "PLATO",
+    "platforms": [
+      "PLATO"
+    ],
+    "genre": "Strategy",
+    "headline": "A galaxy, with a budget attached",
+    "gameplay": "***Empire*** gives each of up to **eight** players a planet's government to run. There are ships to build, for trade and for war, and industries to keep supplied with raw materials. All of it has to be paid for out of a **budget**, and those who neglect that soon have no fleet to be brave with. The players sit at separate terminals, joined to one big computer by the **PLATO** network, and take turns. **John Daleske**, a student at **Iowa State University**, wrote it in the spring as coursework for a class in education. **Silas Warner** lent him space on the system. In the autumn Daleske replaced it with a second version, in which the budgets had gone and everyone had a **spaceship** with guns.",
+    "reception": "It may be the first game that more than two people played together over a **network**. The second version was a good deal more popular than the **accounts**.",
+    "impact": "Later ones held **30** players in one battle, some of whom typed 20 keys a second. Warner went on to write ***Castle Wolfenstein***.",
+    "wiki": "Empire (1973 video game)",
+    "youtube": "Empire PLATO 1973 game",
+    "source": "https://en.wikipedia.org/wiki/Empire_(1973_video_game)",
+    "also": [
+      "1973 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1973-06'] = {
+  "month": "1973-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-06-03-concordski-crash",
+      "date": "1973-06-03",
+      "topic": "science",
+      "text": "3 June saw a **Tupolev Tu-144**, the Soviet supersonic airliner, break up in the air at the **Paris Air Show**, before **250,000** people. All **six** of the crew were killed, and **eight** people in the village of **Goussainville**, where it came down. It was in competition with **Concorde**, which had flown first that day, and had been thought a little dull. The Soviet pilot, **Mikhail Kozlov**, had promised something better. \"Just wait until you see us fly,\" he had said. The aircraft climbed steeply, stalled, and came apart as he tried to save it. The French and the Russians held an inquiry, and could not say for certain what had gone wrong. It has been **argued** about ever since.",
+      "wiki": "1973 Paris Air Show Tupolev Tu-144 crash",
+      "youtube": "Tupolev Tu-144 crash 1973 Paris Air Show",
+      "source": "https://en.wikipedia.org/wiki/1973_Paris_Air_Show_Tupolev_Tu-144_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Tupolev Tu-144"
+      ]
+    },
+    {
+      "id": "1973-06-03-dory-funk-sr-dies",
+      "date": "1973-06-03",
+      "topic": "wrestling",
+      "text": "3 June saw the death of **Dory Funk Sr.**, the wrestler and promoter, at **54**. He had a heart attack at his ranch, the **Flying Mare**, in Umbarger, Texas, while showing a visitor a **hold**. It was ten days after his elder son, **Dory Jr.**, had lost the world title. He came from **Indiana**, where he had been a champion at school for three years, and he took up wrestling for money after serving in the navy in the war. He ran the matches in **Amarillo**, and both of his boys went into the trade. He used to sit at the ringside when Dory Jr. defended the title. The younger, **Terry**, became world champion in **1975**. They are still the only two brothers to have held it.",
+      "wiki": "Dory Funk",
+      "youtube": "Dory Funk Sr wrestler Amarillo Terry Funk Dory Funk Jr",
+      "source": "https://en.wikipedia.org/wiki/Dory_Funk",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dory Funk Jr."
+      ]
+    },
+    {
+      "id": "1973-06-08-tt-boycott",
+      "date": "1973-06-08",
+      "topic": "sport",
+      "text": "8 June saw the end of the **Isle of Man TT**, which most of the world's best riders had not come to. **Giacomo Agostini**, the 500cc champion, had refused to race there again because it was not safe, and nearly everyone else in the world championship had joined him. The course is **37 miles** of public road, with walls. **Jack Findlay** was one of the few who did turn up. A good deal of the road had been laid again, which made it smoother, and more riders than before went round at an average of over **100 miles an hour**. It still counted as the **fifth** round of the championship, so the points went to those who had been brave enough, or had not been asked.",
+      "wiki": "1973 Isle of Man TT",
+      "youtube": "Isle of Man TT 1973 motorcycle",
+      "source": "https://en.wikipedia.org/wiki/1973_Isle_of_Man_TT",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1973-06-09-secretariat-belmont",
+      "date": "1973-06-09",
+      "topic": "sport",
+      "text": "9 June saw **Secretariat** win the **Belmont Stakes** in New York by **31 lengths**. The old record was 25. **Chic Anderson**, the television commentator, had time to describe it at leisure. His time was **2 minutes 24 seconds**, more than two seconds faster than any before it, and it is still the American record for a mile and a half on dirt. He had already won the **Kentucky Derby** and the **Preakness**, and his times in both are records too. No horse had won all three for **25** years. He had been sold in shares for **6.08 million** dollars before the season began, on condition that he stopped at the end of it.",
+      "wiki": "Secretariat (horse)",
+      "youtube": "Secretariat 1973 Belmont Stakes",
+      "source": "https://en.wikipedia.org/wiki/Secretariat_(horse)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-06-16-can-the-can",
+      "date": "1973-06-16",
+      "topic": "music",
+      "text": "16 June saw ***Can the Can***, by **Suzi Quatro**, at No. 1, for **one** week. She was from **Detroit**, wore a leather suit, and played the **bass guitar** at the front of the group. She is thought to have been the first woman to become a big rock star with one. **Nicky Chinn** and **Mike Chapman** wrote the song, as they had for **the Sweet**. It was her second single. The first, *Rolling Stone*, had been a success only in **Portugal**, where it got to No. 1. It did very well all over Europe and in Australia. In the United States, where she came from, it got no higher than **No. 56**, and that was in **1976**, by which time she had been famous everywhere else for three years.",
+      "wiki": "Can the Can",
+      "youtube": "Suzi Quatro Can the Can 1973 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Can_the_Can",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-06-23-rubber-bullets",
+      "date": "1973-06-23",
+      "topic": "music",
+      "text": "23 June saw ***Rubber Bullets***, by **10cc**, at No. 1, for a single week. **Lol Creme**, **Kevin Godley** and **Graham Gouldman** wrote it, and **Eric Stewart** played the guitar solo, which was recorded slowly and speeded up. The army was using rubber bullets in **Northern Ireland** at the time, and the BBC, thinking that the song was about that, did not play it very often. The band said that it was about a **prison riot**, of the sort found in old **James Cagney** films. It was not banned until 1990 and 1991, during the **Gulf War**, by which time it was the best part of eighteen years **old**.",
+      "wiki": "Rubber Bullets",
+      "youtube": "10cc Rubber Bullets 1973 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Rubber_Bullets",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-06-23-hull-arson",
+      "date": "1973-06-23",
+      "topic": "politics",
+      "text": "23 June saw a fire at a house in **Hull**, in which a boy of **six** was killed. It was taken for an accident. So were the ones that came after it. In December **1979** three brothers called **Hastie** died in another, in Selby Street, and the police began to ask about a labourer of 19, **Peter Dinsdale**. The neighbours had been oddly unmoved by it, which made them curious. He had changed his name to **Bruce Lee**, partly after the actor. He confessed to eleven fires in seven years, and in **1981** admitted **26** killings. Eleven of the dead were old men in a **home**. Two appeals have since removed **14** of the 26, and he is still in a secure hospital.",
+      "wiki": "Bruce George Peter Lee",
+      "youtube": "Peter Dinsdale Hull arson Bruce Lee",
+      "source": "https://en.wikipedia.org/wiki/Bruce_George_Peter_Lee",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19730617/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rubber Bullets",
+          "by": "10cc"
+        },
+        {
+          "pos": 2,
+          "title": "Albatross",
+          "by": "Fleetwood Mac"
+        },
+        {
+          "pos": 3,
+          "title": "Can the Can",
+          "by": "Suzi Quatro"
+        },
+        {
+          "pos": 4,
+          "title": "The Groover",
+          "by": "T. Rex"
+        },
+        {
+          "pos": 5,
+          "title": "Welcome Home",
+          "by": "Peters and Lee"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Trek73",
+    "developer": "William Char, Perry Lee and Dan Gee",
+    "publisher": "Wilson High School",
+    "platforms": [
+      "HP 2000 minicomputer"
+    ],
+    "genre": "Strategy",
+    "headline": "A space battle, on a roll of paper",
+    "gameplay": "***Trek73*** is a fight between spaceships out of ***Star Trek***, and there is nothing to see but **words**. The player is a captain, and types an order on a **teletype**, which is an electric typewriter joined to a computer somewhere else. The machine works out what each of the ships has done, and prints the news. There was already a popular *Star Trek* game going round, by **Mike Mayfield**, in which the captain had a whole galaxy to look after. This one leaves out the map and the bases, and keeps to the shooting, with several **ships** at once. The authors were at **Wilson High School**, in San Francisco, and had begun with a smaller game called ***$SPACE***, which was ready in May. They started on this one in **June**.",
+    "reception": "It was finished on **8 October**. It was so big that the computer had to be given it in **pieces**.",
+    "impact": "**Steve Dompier**, of the Homebrew Computer Club, bought a teletype for his house so that he could play it for hours without being **interrupted**.",
+    "wiki": "Trek73",
+    "youtube": "Star Trek 1970s text game teletype BASIC gameplay",
+    "source": "https://en.wikipedia.org/wiki/Trek73"
+  }
+};
+window.ALL_DATA['1973-07'] = {
+  "month": "1973-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-07-01-british-library",
+      "date": "1973-07-01",
+      "topic": "science",
+      "text": "1 July saw the **British Library** come into being. It was made out of the library of the **British Museum**, in London, and one for scientists at **Boston Spa**, in Yorkshire, which stood on the site of an old munitions factory and existed to **lend** things. By law it has to be given a copy of every book published in the country, whether or not anyone is likely to ask for it. The collection is now thought to include more than **200 million** items. It took a good deal longer to give it a **building**. The new one, at **St Pancras**, was opened in **1998**, so its readers had to wait for **twenty-five years**, which is long even for a library.",
+      "wiki": "British Library",
+      "youtube": "British Library history 1973 British Museum reading room",
+      "source": "https://en.wikipedia.org/wiki/British_Library",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-07-03-ziggy-retires",
+      "date": "1973-07-03",
+      "topic": "music",
+      "text": "3 July saw **David Bowie** announce, at the **Hammersmith Odeon**, that it was \"the last show that we'll ever do\". He had been on tour for a year and a half as **Ziggy Stardust**, with a group called **the Spiders from Mars**, in Britain, America and Japan. The audience thought that he was giving up music, and some of the newspapers did too. He meant that he was giving up **Ziggy**. **Mick Ronson**, the guitarist, had been told beforehand. **Trevor Bolder**, on bass, and **Woody Woodmansey**, on drums, had not, and found out that they were unemployed at the same moment as everyone else in the building. **D. A. Pennebaker** was filming it, so it is all there.",
+      "wiki": "Ziggy Stardust Tour",
+      "youtube": "David Bowie Ziggy Stardust farewell Hammersmith Odeon 1973",
+      "source": "https://en.wikipedia.org/wiki/Ziggy_Stardust_Tour",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ziggy Stardust and the Spiders from Mars (film)"
+      ]
+    },
+    {
+      "id": "1973-07-06-live-and-let-die",
+      "date": "1973-07-06",
+      "topic": "film",
+      "text": "6 July saw **Roger Moore** appear in British cinemas as **James Bond** for the first time, in ***Live and Let Die***. He was 45, and had been ***The Saint*** on television through most of the 1960s. **Sean Connery** had been asked to come back, and would not. **Guy Hamilton** directed it. The villain means to give away two tons of **heroin**, to put the other dealers out of business. There is a good deal of voodoo. In Jamaica the film-makers had found a crocodile farm with a notice that said **\"trespassers will be eaten\"**. They put it in the script, and named the villain after the owner, **Ross Kananga**. It was he who thought of having Bond escape across the crocodiles' **backs**.",
+      "wiki": "Live and Let Die (film)",
+      "youtube": "Live and Let Die 1973 trailer Roger Moore",
+      "source": "https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1973 in the United Kingdom",
+        "Roger Moore"
+      ]
+    },
+    {
+      "id": "1973-07-07-wimbledon-boycott",
+      "date": "1973-07-07",
+      "topic": "sport",
+      "text": "7 July saw **Jan Kodeš**, of Czechoslovakia, become the men's champion at **Wimbledon**, where **81** of the best players had not turned up. They were in the new players' union, and were protesting about **Nikola Pilić**, who had been suspended for refusing to play for **Yugoslavia**. The champion, **Stan Smith**, stayed away, and so did 12 of the 16 seeds. **Ilie Năstase** and Britain's **Roger Taylor** played, and were fined for it. Năstase said that he was in the Romanian army and had been ordered to. **Billie Jean King** had no such trouble. She won the singles, the doubles and the mixed doubles, and because it had rained she had to play **six** matches in the last weekend.",
+      "wiki": "1973 Wimbledon Championships",
+      "youtube": "Wimbledon 1973 Jan Kodes Billie Jean King boycott",
+      "source": "https://en.wikipedia.org/wiki/1973_Wimbledon_Championships",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 Wimbledon Championships – Men's singles"
+      ]
+    },
+    {
+      "id": "1973-07-14-weiskopf-open",
+      "date": "1973-07-14",
+      "topic": "sport",
+      "text": "14 July saw **Tom Weiskopf**, an American, win the **Open** at **Troon**, by three strokes from **Neil Coles** and **Johnny Miller**. He had been in front from the first day to the last. His total of **276** equalled the record, which **Arnold Palmer** had set on the same course in 1962. It was the only one of the four big championships that he ever won. But the best shot had been played on the first day, by **Gene Sarazen**, who was **71**. At the eighth hole, 126 yards long and known as the **Postage Stamp** because the green is so small, he hit the ball once and it went in. Weiskopf took **276** to win, and there was nothing in them to match it.",
+      "wiki": "1973 Open Championship",
+      "youtube": "1973 Open Championship Troon Tom Weiskopf Gene Sarazen hole in one",
+      "source": "https://en.wikipedia.org/wiki/1973_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1973-07-20-bruce-lee",
+      "date": "1973-07-20",
+      "topic": "deaths",
+      "text": "20 July saw the death of **Bruce Lee**, in Hong Kong, at **32**. He had been working on the script for his next film at the flat of an actress, **Betty Ting**, had a headache, took one of her painkillers and lay down. No one could wake him. He had collapsed in the same way in **May**. He was born in **San Francisco**, brought up in Hong Kong, and had invented a fighting style of his own, **Jeet Kune Do**. ***Enter the Dragon***, the film that made him famous all over the world, was shown for the first time **six days** later. It had cost 850,000 dollars. It is thought to be the most successful martial arts film ever made, and he never saw it with an **audience**.",
+      "wiki": "Bruce Lee",
+      "youtube": "Bruce Lee 1973 Enter the Dragon trailer",
+      "source": "https://en.wikipedia.org/wiki/Bruce_Lee",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Enter the Dragon"
+      ]
+    },
+    {
+      "id": "1973-07-20-brisco-beats-race",
+      "date": "1973-07-20",
+      "topic": "wrestling",
+      "text": "20 July saw **Jack Brisco** beat **Harley Race** for the NWA world title, in **Houston**. Race had held it for eight weeks. Brisco had been due to win it in the spring, from **Dory Funk Jr.**, until Funk reported that he had been hurt in a **truck**. Brisco always had his doubts about that. He had been the American college champion, for **Oklahoma State**, and thought that Funk's father did not want his son to be beaten by a real wrestler. He kept the title until December **1974**, lost it to **Giant Baba** in Japan, got it back in four days, and lost it again a year later to **Terry Funk**. So the family had it back in the end.",
+      "wiki": "Jack Brisco",
+      "youtube": "Jack Brisco Harley Race 1973 NWA title Houston",
+      "source": "https://en.wikipedia.org/wiki/Jack_Brisco",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dory Funk Jr."
+      ]
+    },
+    {
+      "id": "1973-07-21-welcome-home",
+      "date": "1973-07-21",
+      "topic": "music",
+      "text": "21 July saw ***Welcome Home***, by **Peters and Lee**, at No. 1, for one week. **Lennie Peters** was a pianist from the pubs of London, who had been blind since he was sixteen. **Dianne Lee** had been a dancer. They had gone in for the television talent show ***Opportunity Knocks*** in February, and won it **seven** times. The tune was French, and **Bryan Blackburn** had put English words to it. It sold more than **800,000**, in a summer when the rest of the chart was wearing silver trousers and shouting. It was at No. 1 for a week between two records that did exactly **that**, by Slade and Gary Glitter.",
+      "wiki": "Welcome Home (Peters and Lee song)",
+      "youtube": "Peters and Lee Welcome Home 1973",
+      "source": "https://en.wikipedia.org/wiki/Welcome_Home_(Peters_and_Lee_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Peters and Lee",
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-07-26-liberals-win-two",
+      "date": "1973-07-26",
+      "topic": "politics",
+      "text": "26 July saw the **Liberals** win two by-elections on the same day, both from the Conservatives. In **Ripon** the winner was **David Austick**. In the **Isle of Ely** it was **Clement Freud**, who was a grandson of Sigmund, had been a chef, wrote about food, and was a panellist on radio's ***Just a Minute***. The party had not won two seats in different places on one day since June **1896**. It had not even won two in one day since **1899**. Freud held on to the seat until **1987**. In 2016, seven years after he died, three women said publicly that he had sexually **abused** them, and the police looked into it.",
+      "wiki": "1973 Isle of Ely by-election",
+      "youtube": "Clement Freud 1973 Isle of Ely by-election Liberal",
+      "source": "https://en.wikipedia.org/wiki/1973_Isle_of_Ely_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Clement Freud",
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-07-30-markham-colliery",
+      "date": "1973-07-30",
+      "topic": "business",
+      "text": "30 July saw **18** miners killed at **Markham Colliery**, near Chesterfield, on their way down to start work. The cage did not slow down as it came to the bottom of the shaft. **Eleven** more were badly hurt. The brakes depended on a single steel **rod**, and it had broken. A crack had been growing in it for a long time, a little at each journey, and had not been seen. It was an old and well-known fault in metal, called **fatigue**. It was the second disaster of the year in the pits, after **Lofthouse** in March. The cage was travelling as it had every other day, and what failed was the part that existed to make it **stop**.",
+      "wiki": "Markham Colliery disaster",
+      "youtube": "Markham Colliery disaster 1973 news",
+      "source": "https://en.wikipedia.org/wiki/Markham_Colliery_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19730715/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Welcome Home",
+          "by": "Peters and Lee"
+        },
+        {
+          "pos": 2,
+          "title": "I'm the Leader of the Gang (I Am!)",
+          "by": "Gary Glitter"
+        },
+        {
+          "pos": 3,
+          "title": "Life on Mars?",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 4,
+          "title": "Skweeze Me Pleeze Me",
+          "by": "Slade"
+        },
+        {
+          "pos": 5,
+          "title": "Alright, Alright, Alright",
+          "by": "Mungo Jerry"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Space Race",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "The second game Atari made, and the first race",
+    "gameplay": "***Space Race*** gives each of two players a rocket at the bottom of the screen, and asks them to get it to the top. There is one control, for going **up or down**. In between are the asteroids, which are small dashes of light, crossing from left to right. A ship that is hit disappears for a few seconds and has to start from the bottom again. The first to the top gets a point, and then both go back and do it once more, until the **line** in the middle of the screen has shrunk to nothing. That is the clock. It was the first racing game in the arcades, and the first of any kind in which the whole idea was to cross the screen without being **hit**.",
+    "reception": "It came out on **16 July** and did not do well. **Nolan Bushnell** said it was much less popular than ***Pong***.",
+    "impact": "**Midway** had been sold the same game as ***Asteroid***, and complained. Atari gave up its royalties to settle it.",
+    "wiki": "Space Race (video game)",
+    "youtube": "Space Race 1973 Atari arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Space_Race_(video_game)"
+  }
+};
+window.ALL_DATA['1973-08'] = {
+  "month": "1973-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-08-02-summerland",
+      "date": "1973-08-02",
+      "topic": "business",
+      "text": "2 August saw a fire at **Summerland**, a leisure centre in Douglas, on the **Isle of Man**, kill **50** people. It had been open for two years, and had room for 10,000, under a wall and roof of clear plastic. Three boys were **smoking** by an old kiosk on the miniature golf course. The kiosk burned, fell against the building, and set fire to the wall and then to the **plastic**, which melted and dripped. About **3,000** people were inside. No one told them to leave until they could see the flames, and some of the fire doors were **locked**. The fire brigade was not called for over 20 minutes, and then by a passing **taxi driver**. A ship's captain two miles out thought that the whole island was burning.",
+      "wiki": "Summerland disaster",
+      "youtube": "Summerland fire 1973 Isle of Man news",
+      "source": "https://en.wikipedia.org/wiki/Summerland_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-08-06-james-beck",
+      "date": "1973-08-06",
+      "topic": "deaths",
+      "text": "6 August saw the death of **James Beck**, at **44**. He was **Private Walker** in ***Dad's Army***, the one who could always get hold of something, at a price. He had been in it since it began, in **1968**. On 13 July he recorded two episodes for the radio. The next afternoon he was taken ill, and he died three weeks later of heart and kidney failure and **pancreatitis**. **Jimmy Perry**, who wrote it, said later that a lot of people in show business drank, and that he had not taken enough notice. Part of the new series had already been filmed, so Walker can be seen in it **out of doors** for some weeks after he had gone.",
+      "wiki": "James Beck",
+      "youtube": "James Beck Dad's Army Private Walker",
+      "source": "https://en.wikipedia.org/wiki/James_Beck",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dad's Army"
+      ]
+    },
+    {
+      "id": "1973-08-11-hip-hop-party",
+      "date": "1973-08-11",
+      "topic": "music",
+      "text": "11 August saw a party in the recreation room of a block of flats, **1520 Sedgwick Avenue**, in the **Bronx**. **Cindy Campbell** organised it, and her brother **Clive**, who was 18, played the records. He called himself **Kool Herc**. He had noticed that the dancers liked one part best, the few seconds when everything stopped except the **drums**. So he used two copies of a record, on two turntables, and went from one to the other, to make those few seconds last for five minutes. **Hip hop** is generally agreed to have come from that. The building is officially recognised as its birthplace, though the people who lived upstairs could hardly have been expected to **see** it that way.",
+      "wiki": "DJ Kool Herc",
+      "youtube": "DJ Kool Herc 1520 Sedgwick Avenue 1973 birth of hip hop",
+      "source": "https://en.wikipedia.org/wiki/DJ_Kool_Herc",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1520 Sedgwick Avenue"
+      ]
+    },
+    {
+      "id": "1973-08-11-american-graffiti",
+      "date": "1973-08-11",
+      "topic": "film",
+      "text": "11 August saw ***American Graffiti*** open in the United States. **George Lucas** directed it, and **Francis Ford Coppola** was one of the producers, and had told him to try something about growing up. It follows some teenagers in **Modesto**, California, through one night in the summer of **1962**, mostly in cars, with the radio on. The leading parts went to **Richard Dreyfuss** and **Ron Howard**, and **Harrison Ford** had a small one. It cost less than a million dollars, and made well over a hundred. That gave Lucas enough of a name to go to a studio with a script about a farm boy, two **robots** and a man in a black mask, and to be listened to, though not by all of them.",
+      "wiki": "American Graffiti",
+      "youtube": "American Graffiti 1973 trailer",
+      "source": "https://en.wikipedia.org/wiki/American_Graffiti",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1973-08-15-man-about-the-house",
+      "date": "1973-08-15",
+      "topic": "film",
+      "text": "15 August saw ITV start ***Man About the House***, in which **Richard O'Sullivan** shares a flat in London with **two women**, and nothing goes on. That was thought quite daring at the time. **Paula Wilcox** and **Sally Thomsett** were the flatmates. **Brian Murphy** and **Yootha Joyce** were the **Ropers**, who lived downstairs and owned it, and had been married for so long that nothing went on there either. **Johnnie Mortimer** and **Brian Cooke** wrote it. There were six series, until **1976**. It then turned into two more: ***George and Mildred***, about the Ropers, and ***Robin's Nest***, about him. The Americans made one of their own, ***Three's Company***.",
+      "wiki": "Man About the House",
+      "youtube": "Man About the House 1973 Thames TV opening",
+      "source": "https://en.wikipedia.org/wiki/Man_About_the_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in British television"
+      ]
+    },
+    {
+      "id": "1973-08-21-bloody-sunday-inquest",
+      "date": "1973-08-21",
+      "topic": "politics",
+      "text": "21 August saw the **coroner** in Londonderry say what he thought about **Bloody Sunday**. On 30 January 1972 soldiers of the **Parachute Regiment** had shot dead **13** people there, on a march about civil rights. The jury returned an open verdict. The coroner, **Major Hubert O'Neill**, who had been in the army himself, said that the soldiers had run amok, and that it was **\"sheer, unadulterated murder\"**. An official inquiry in 1972, under **Lord Widgery**, had largely cleared them. It took another one, which began in 1998 and lasted for twelve years, to find that none of the dead had been a threat to anyone. The prime minister, **David Cameron**, then apologised, in **2010**.",
+      "wiki": "Bloody Sunday (1972)",
+      "youtube": "Bloody Sunday inquest 1973 Hubert O'Neill coroner",
+      "source": "https://en.wikipedia.org/wiki/Bloody_Sunday_(1972)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-08-23-stockholm-syndrome",
+      "date": "1973-08-23",
+      "topic": "politics",
+      "text": "23 August saw **Jan-Erik Olsson**, who was on leave from prison, walk into a bank in **Stockholm** with a gun and take **four** hostages. He wanted three million kronor, a **Ford Mustang**, and a friend of his, **Clark Olofsson**, let out of jail. He got the friend. It went on for **six days**, on live television. One of the hostages, **Kristin Enmark**, rang the prime minister, **Olof Palme**, to say that she was more afraid of the police than of the robbers. A psychiatrist, **Nils Bejerot**, decided that this was an illness, and invented **Stockholm syndrome**. He never spoke to her. Doctors have argued about it since, and she may simply have been **right**.",
+      "wiki": "Norrmalmstorg robbery",
+      "youtube": "Norrmalmstorg robbery 1973 Stockholm syndrome",
+      "source": "https://en.wikipedia.org/wiki/Norrmalmstorg_robbery",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Stockholm syndrome"
+      ]
+    },
+    {
+      "id": "1973-08-25-young-love",
+      "date": "1973-08-25",
+      "topic": "music",
+      "text": "25 August saw **Donny Osmond**, who was 15, at No. 1 with ***Young Love***. The song had been there before: **Tab Hunter** took it to the top in **1957**, when Osmond had not been born. It was his third British No. 1 in a little over a year, after ***Puppy Love*** and ***The Twelfth of Never***. Both of those were old songs as well. He had a large number of brothers, and most of them were in the chart that year too, together or separately, and in November so was his sister **Marie**. The mothers of Britain, who had bought *Young Love* the first time, could now hear it through the bedroom **wall**.",
+      "wiki": "Young Love (1956 song)",
+      "youtube": "Donny Osmond Young Love 1973",
+      "source": "https://en.wikipedia.org/wiki/Young_Love_(1956_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1973 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19730819/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Young Love",
+          "by": "Donny Osmond"
+        },
+        {
+          "pos": 2,
+          "title": "Yesterday Once More",
+          "by": "The Carpenters"
+        },
+        {
+          "pos": 3,
+          "title": "I'm the Leader of the Gang (I Am!)",
+          "by": "Gary Glitter"
+        },
+        {
+          "pos": 4,
+          "title": "Dancing on a Saturday Night",
+          "by": "Barry Blue"
+        },
+        {
+          "pos": 5,
+          "title": "You Can Do Magic",
+          "by": "Limmie and Family Cookin'"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "101 BASIC Computer Games",
+    "developer": "David H. Ahl",
+    "publisher": "Digital Equipment Corporation",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Compilation",
+    "headline": "A book to be typed in",
+    "gameplay": "***101 BASIC Computer Games*** is a book, and has to be **typed** into a computer before anything will happen. Each game is printed as a list of instructions in **BASIC**, a language meant for beginners. **David Ahl**, who worked for **Digital Equipment Corporation**, had already converted two that were going round on its machines. In ***Hamurabi*** the player rules a city, and decides how much grain to plant and how much to let people eat. In ***Lunar Lander*** there is a spacecraft and too little fuel. He printed those in the company's newsletter, asked for more, and got plenty, many from **schoolchildren**. A mistake in the typing usually meant that the game did not work, and finding out why was the best lesson in the book.",
+    "reception": "It was published in **July**, and quickly sold out. Ahl worked out that there were more copies than **computers**.",
+    "impact": "He left in **1974** and took it with him. As ***BASIC Computer Games*** it became the first computer book to sell a **million**.",
+    "wiki": "BASIC Computer Games",
+    "youtube": "David Ahl BASIC Computer Games book Hamurabi",
+    "source": "https://en.wikipedia.org/wiki/BASIC_Computer_Games",
+    "also": [
+      "1973 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1973-09'] = {
+  "month": "1973-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-09-02-jrr-tolkien",
+      "date": "1973-09-02",
+      "topic": "deaths",
+      "text": "2 September saw the death of **J. R. R. Tolkien**, at **81**. He was a professor of **Anglo-Saxon** at Oxford, and later of English, and wrote ***The Hobbit*** in 1937 and ***The Lord of the Rings*** in the 1950s. It became so popular in America in the 1960s that he had to have his telephone number taken out of the book. He and his wife, **Edith**, moved to **Bournemouth**, which she liked and he did not, and he went back to Oxford when she died, in **1971**. They are buried together. Her stone has the name **Lúthien** on it, and his has **Beren**, after two lovers in his stories. He left £190,577, and a great many papers, which his son **Christopher** spent the next forty-five years putting in **order**.",
+      "wiki": "J. R. R. Tolkien",
+      "youtube": "J R R Tolkien interview BBC",
+      "source": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-09-06-puerto-rico-capitol",
+      "date": "1973-09-06",
+      "topic": "wrestling",
+      "text": "6 September saw a wrestling company start in **Puerto Rico**, called **Capitol Sports Promotions**. **Carlos Colón** and **Victor Jovica** wrestled for it as well as owning it. The third partner was **Gorilla Monsoon**, a very large man who also worked for the WWWF in New York. He stayed until **1988**. Their television programme, ***Super Estrellas de la Lucha Libre***, was soon in most of the homes on the island. The company changed its name to the **World Wrestling Council** in the 1990s, and had its fiftieth birthday in **2023**. Only eight in the world have lasted as long. The company went bankrupt in between, and Colón and Jovica started it up **again**.",
+      "wiki": "World Wrestling Council",
+      "youtube": "Carlos Colon Puerto Rico wrestling 1970s Capitol Sports",
+      "source": "https://en.wikipedia.org/wiki/World_Wrestling_Council",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1973-09-11-chile-coup",
+      "date": "1973-09-11",
+      "topic": "politics",
+      "text": "11 September saw the armed forces of **Chile** overthrow the government. **Salvador Allende**, a Marxist, had been elected in **1970**. The economy was in trouble, and the parliament was against him. Aircraft bombed the presidential palace, **La Moneda**, with him inside. He was offered a flight out of the country, refused it, spoke to the people on the **radio**, and died there. It is generally accepted that he shot himself. **General Augusto Pinochet**, whom Allende had made head of the army less than three weeks before, took over. Thousands were arrested, tortured or killed. The **United States** had known that it was coming, and was pleased. Pinochet stayed until **1990**.",
+      "wiki": "1973 Chilean coup d'état",
+      "youtube": "Chile coup 1973 Allende La Moneda Pinochet news",
+      "source": "https://en.wikipedia.org/wiki/1973_Chilean_coup_d'état",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Salvador Allende"
+      ]
+    },
+    {
+      "id": "1973-09-11-big-biba",
+      "date": "1973-09-11",
+      "topic": "business",
+      "text": "11 September saw **Biba** open its new shop in Kensington High Street, in **seven storeys** that had been Derry & Toms. **Barbara Hulanicki** and her husband, **Stephen Fitz-Simon**, had begun by post. In 1964 they offered a pink gingham dress in the ***Daily Mirror***, and sold **17,000** of them. The new place had a floor for children, one for men, a food hall, and a giant **Snoopy**. It looked like Hollywood in the 1930s. Up to a **million** people came every week, and it was said to be one of the most visited sights in London. That turned out to be the trouble, as they had come to **look**. The company that owned most of it closed it down in **1975**.",
+      "wiki": "Biba",
+      "youtube": "Big Biba 1973 Kensington High Street Derry and Toms",
+      "source": "https://en.wikipedia.org/wiki/Biba",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-09-20-battle-of-the-sexes",
+      "date": "1973-09-20",
+      "topic": "sport",
+      "text": "20 September saw **Billie Jean King** play tennis against **Bobby Riggs**, in the **Astrodome** in Houston, and beat him 6–4, 6–3, 6–3. He was **55**, and had been one of the best players in the world in the **1940s**. She was 29. He had been saying for months that women's tennis was so poor that even he could beat them, and in May he had, against **Margaret Court**. King came in on a litter carried by four men with no shirts on. Riggs came in a **rickshaw**, pulled by models. She gave him a **piglet**. About **90 million** people watched it round the world. King said afterwards that she had had to win, and she did it by staying at the back and making him **run**.",
+      "wiki": "Battle of the Sexes (tennis)",
+      "youtube": "Billie Jean King Bobby Riggs 1973 Battle of the Sexes",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Sexes_(tennis)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-09-22-angel-fingers",
+      "date": "1973-09-22",
+      "topic": "music",
+      "text": "22 September saw ***Angel Fingers***, by **Wizzard**, at No. 1, for one week. **Roy Wood** wrote and produced it, as he had ***See My Baby Jive***, and once more there was everything on it. A choir called the **Bleach Boys** sang behind him. It was his band's second No. 1 in four months, and its **last**. Behind it in the chart was ***Monster Mash***, by **Bobby Pickett**, which the BBC had refused to play in **1962** because it was too morbid. It had taken eleven years to be let in, and got to No. 3. The BBC had not said what had changed, but it had been broadcasting **Roy Wood's** hair since the spring.",
+      "wiki": "Angel Fingers (A Teen Ballad)",
+      "youtube": "Wizzard Angel Fingers 1973",
+      "source": "https://en.wikipedia.org/wiki/Angel_Fingers_(A_Teen_Ballad)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Monster Mash",
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-09-29-wh-auden",
+      "date": "1973-09-29",
+      "topic": "deaths",
+      "text": "29 September saw the death of the poet **W. H. Auden**, at **66**, in **Vienna**. He was born in **York**, became famous in the 1930s, and moved to America in **1939**, which some people in England took personally. ***Night Mail***, about the train crossing the border, was written for a film made by the **Post Office**. ***Funeral Blues*** sold in enormous numbers after it was read out in ***Four Weddings and a Funeral***, in **1994**, twenty years too late to be of any use to him. He had been Professor of Poetry at **Oxford**, for which he had to give three lectures a year. That left plenty of time to live in **New York** for the winter.",
+      "wiki": "W. H. Auden",
+      "youtube": "W H Auden Night Mail poem reading",
+      "source": "https://en.wikipedia.org/wiki/W._H._Auden",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19730916/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Angel Fingers",
+          "by": "Wizzard"
+        },
+        {
+          "pos": 2,
+          "title": "The Ballroom Blitz",
+          "by": "The Sweet"
+        },
+        {
+          "pos": 3,
+          "title": "Rock On",
+          "by": "David Essex"
+        },
+        {
+          "pos": 4,
+          "title": "Monster Mash",
+          "by": "Bobby (Boris) Pickett and the Crypt-Kickers"
+        },
+        {
+          "pos": 5,
+          "title": "Angie",
+          "by": "The Rolling Stones"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Pong Doubles",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Sports",
+    "headline": "More room at the bar",
+    "gameplay": "***Pong Doubles*** has the ball, the net and the bats of ***Pong***, and twice as many people. **Four** can play, two on each side, and each has a bat to look after. In *Pong* it was always clear who had let the ball through. Here there is a partner to be blamed. The rest is as it was: a knob to turn, a number at the top, and a ball that comes off the edge of the bat at a sharper angle than off the middle. **Atari** could not build enough of the first game, and had been watching other companies copy it since the spring. One of those, **Allied Leisure**, had got out a version for four players, ***Tennis Tourney***, in the summer.",
+    "reception": "Atari followed it with ***Quadrapong***, in which the four were all **against** each other.",
+    "impact": "Playing in pairs has stayed popular, though ***Pong*** itself is what people **remember**.",
+    "wiki": "Pong",
+    "youtube": "Pong Doubles 1973 Atari arcade",
+    "source": "https://en.wikipedia.org/wiki/Pong",
+    "also": [
+      "1973 in video games",
+      "Centuri"
+    ]
+  }
+};
+window.ALL_DATA['1973-10'] = {
+  "month": "1973-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-10-03-fishman-first-title",
+      "date": "1973-10-03",
+      "topic": "wrestling",
+      "text": "3 October saw **Fishman** win the Mexican welterweight title, in Mexico City, by beating **El Marqués**. He was **22**, and his real name was **José Nájera**. He had learned to wrestle in **Ciudad Juárez**, on the American border, where the style was rougher. The crowds in the capital took him for a villain almost at once, and that suited everyone. In April he had won the mask of **El Faraón**, who went on without it. He stayed champion for more than a year, and won the title back after losing it. He went on collecting other men's masks for the rest of the century, until his own was taken off him in the year **2000**. Three of his sons then put on masks of their **own**.",
+      "wiki": "Fishman (wrestler)",
+      "youtube": "Fishman luchador lucha libre 1970s mask",
+      "source": "https://en.wikipedia.org/wiki/Fishman_(wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1973-10-05-goodbye-yellow-brick-road",
+      "date": "1973-10-05",
+      "topic": "music",
+      "text": "5 October saw **Elton John** release ***Goodbye Yellow Brick Road***, his seventh album, on two records, as there was too much of it for one. It was made at a country house in France, the **Château d'Hérouville**. The songs included ***Candle in the Wind***, about **Marilyn Monroe**, ***Bennie and the Jets***, ***Saturday Night's Alright for Fighting*** and the one that it is named after. It was No. 1 in Britain, America, Australia and Canada, and it was the best-selling album in the United States in **1974**. *Candle in the Wind* did not get to No. 1 at home. It had to wait until **1997**, when he sang it, with different words, at the funeral of **Diana**, Princess of Wales.",
+      "wiki": "Goodbye Yellow Brick Road",
+      "youtube": "Elton John Goodbye Yellow Brick Road 1973",
+      "source": "https://en.wikipedia.org/wiki/Goodbye_Yellow_Brick_Road",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-10-06-yom-kippur-war",
+      "date": "1973-10-06",
+      "topic": "politics",
+      "text": "6 October saw **Egypt** and **Syria** attack **Israel** on two sides at once, on **Yom Kippur**, the holiest day of the Jewish year. They wanted back the land that Israel had taken from them in **1967**. The Egyptians crossed the **Suez Canal**, and the Syrians went into the **Golan Heights**. After three days they had been stopped, and then the Israelis advanced towards Damascus and crossed the canal themselves. The Americans sent weapons to one side and the Russians to the other, and each took care to be **annoyed** with the other. It ended on **25 October**, at the second attempt. Israel had the better of the fighting by then, but the Arab countries, who had been humiliated in 1967, felt that they had their **pride** back.",
+      "wiki": "Yom Kippur War",
+      "youtube": "Yom Kippur War 1973 news Suez Canal",
+      "source": "https://en.wikipedia.org/wiki/Yom_Kippur_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-10-06-francois-cevert",
+      "date": "1973-10-06",
+      "topic": "sport",
+      "text": "6 October saw the French racing driver **François Cevert** killed at **Watkins Glen**, in New York, while practising for the last Grand Prix of the year. He drove for **Tyrrell**, with **Jackie Stewart**, who had taught him a good deal, and he was expected to become the leader of the team when Stewart gave up. Stewart had already made up his mind to do so after that race, as he was exhausted, and had lost too many friends. He was already world champion, for the **third** time, with **27** wins, more than anyone had ever had. It would have been his hundredth Grand Prix. The team went home instead. He did not race again, and he spent the years that followed on trying to make motor racing **safer**.",
+      "wiki": "François Cevert",
+      "youtube": "François Cevert Jackie Stewart 1973 Watkins Glen Tyrrell",
+      "source": "https://en.wikipedia.org/wiki/François_Cevert",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "id": "1973-10-08-lbc-capital-radio",
+      "date": "1973-10-08",
+      "topic": "business",
+      "text": "8 October saw **LBC** begin broadcasting in London, as the first legal **commercial radio** station in Britain. LBC was for news and talk. **Capital Radio**, for music, followed on **16 October**. **Richard Attenborough**, the film director, was its chairman. The board also had **George Martin** on it, who had produced the Beatles, and a millionaire **dentist** who had been in favour of commercial radio for years. It also ran the news service for the local stations that were to follow all over the country. LBC can now be heard all over the country, and since 2014 the letters have stood for **Leading Britain's Conversation**.",
+      "wiki": "LBC",
+      "youtube": "LBC Capital Radio launch October 1973",
+      "source": "https://en.wikipedia.org/wiki/LBC",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Capital London",
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-10-10-agnew-resigns",
+      "date": "1973-10-10",
+      "topic": "politics",
+      "text": "10 October saw **Spiro Agnew** resign as Vice President of the United States. He went to a court in **Baltimore** the same day and did not contest a charge of **tax evasion**, was fined 10,000 dollars, and was put on probation. The rest of the case against him, which was about **bribes**, was published but not taken any further. He had been governor of **Maryland**, and builders had paid him for contracts. He was only the second vice president to have resigned. The first, in **1832**, was **John C. Calhoun**. Agnew lived quietly afterwards, and blamed Nixon. **Gerald Ford** was appointed in his place, and ten months later was president, without having been **elected** as either.",
+      "wiki": "Spiro Agnew",
+      "youtube": "Spiro Agnew resigns 1973 news",
+      "source": "https://en.wikipedia.org/wiki/Spiro_Agnew",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1973-10-16-dont-look-now-wicker-man",
+      "date": "1973-10-16",
+      "topic": "film",
+      "text": "16 October saw two British horror films arrive together, as a double bill. In ***Don't Look Now***, by **Nicolas Roeg**, **Julie Christie** and **Donald Sutherland** have lost their daughter, and go to **Venice**, where there is a small figure in a red coat. A love scene between them was the talk of the papers. In ***The Wicker Man***, by **Robin Hardy**, a very religious policeman, **Edward Woodward**, flies to a Scottish island to look for a missing girl. The people there are pagans, and **Christopher Lee** is their lord. The director had to take out about **20 minutes** of it. It has since been called \"The Citizen Kane of horror movies\". Neither film does much for the **tourist** trade.",
+      "wiki": "Don't Look Now",
+      "youtube": "Don't Look Now 1973 trailer Wicker Man 1973 trailer",
+      "source": "https://en.wikipedia.org/wiki/Don't_Look_Now",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Wicker Man",
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-10-17-england-poland",
+      "date": "1973-10-17",
+      "topic": "sport",
+      "text": "17 October saw **England** draw 1–1 with **Poland** at Wembley, and fail to qualify for the **World Cup** for the first time. They had to win. The Polish goalkeeper was **Jan Tomaszewski**, whom **Brian Clough** had called a **clown**, or, to be exact, a circus clown in gloves. He stopped nearly everything, and was the best player on the field. **Jan Domarski** scored first, for Poland. **Allan Clarke** got one back from a **penalty**, and that was all. Poland went to West Germany and came **third**, and Tomaszewski saved two penalties there. **Sir Alf Ramsey**, who had won the World Cup in 1966, lost his job in **1974**. Clough and Tomaszewski became quite friendly in later years.",
+      "wiki": "Jan Tomaszewski",
+      "youtube": "England v Poland 1973 Wembley Tomaszewski",
+      "source": "https://en.wikipedia.org/wiki/Jan_Tomaszewski",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Brian Clough"
+      ]
+    },
+    {
+      "id": "1973-10-20-sydney-opera-house",
+      "date": "1973-10-20",
+      "topic": "business",
+      "text": "20 October saw the **Queen** open the **Sydney Opera House**, with fireworks and Beethoven's Ninth. The architect, **Jørn Utzon**, a Dane, was not there. He had won a competition in **1957**. It had taken **sixteen years** from then to the opening. He had fallen out with the government of New South Wales and resigned in **1966**, before the inside was done, and an Australian team under **Peter Hall** finished it. He was asked to the opening, and politely declined. The Queen's speech did not mention him, or any other architect. In **1999** they made it up, and he was taken on as a consultant. He died in 2008, and had never gone back to see the finished **building**.",
+      "wiki": "Sydney Opera House",
+      "youtube": "Sydney Opera House opening 1973 Queen",
+      "source": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-10-20-saturday-night-massacre",
+      "date": "1973-10-20",
+      "topic": "politics",
+      "text": "20 October saw **President Nixon** try to dismiss the man who was investigating him. **Archibald Cox** had asked for the **tapes** that Nixon had made of his own conversations at the White House, and would not take no for an answer. Nixon told the Attorney General, **Elliot Richardson**, to sack him. Richardson refused, and resigned. His deputy, **William Ruckelshaus**, was told to do it, refused, and went as well. The third in line was **Robert Bork**, and he did. It was all over in an evening, and became known as the **Saturday Night Massacre**. Ten days later Congress began the business of **impeaching** him. He had to have another investigator, **Leon Jaworski**, who turned out to want the same **tapes**.",
+      "wiki": "Saturday Night Massacre",
+      "youtube": "Saturday Night Massacre 1973 Watergate Cox Nixon news",
+      "source": "https://en.wikipedia.org/wiki/Saturday_Night_Massacre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Watergate scandal"
+      ]
+    },
+    {
+      "id": "1973-10-20-eye-level",
+      "date": "1973-10-20",
+      "topic": "music",
+      "text": "20 October saw ***Eye Level***, by the **Simon Park Orchestra**, in its last week of four at No. 1. It was the tune from ***Van der Valk***, a television series about a detective in **Amsterdam**. The music had not been written for it. It came out of a library of recordings for anyone who needed some, and was based on a Dutch nursery rhyme, which had itself borrowed from **Mozart**. It had been out in 1972, stayed in the chart for **two weeks** and gone away. In September **1973** it was put out again, and sold more than a million. It pushed out **Wizzard**, and was pushed out by **David Cassidy**, and it was the only one of the three with no **hair** to speak of.",
+      "wiki": "Eye Level",
+      "youtube": "Simon Park Orchestra Eye Level Van der Valk theme 1973",
+      "source": "https://en.wikipedia.org/wiki/Eye_Level",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-10-26-quadrophenia",
+      "date": "1973-10-26",
+      "topic": "music",
+      "text": "26 October saw **the Who** release ***Quadrophenia***, on two records. **Pete Townshend** wrote all of it, the only time that he did so for one of their albums. It is about **Jimmy**, a mod in London in **1965**, who goes to **Brighton**, and does not know who he is. It was their second full-length story, after ***Tommy***. On stage they had to play along with recorded **tapes**, which did not always work, and early in 1974 they gave it up. It got to **No. 2** in Britain and in America. A film followed in **1979**, with **Phil Daniels**, just as a new set of teenagers had decided to be **mods**.",
+      "wiki": "Quadrophenia",
+      "youtube": "The Who Quadrophenia 1973 5:15",
+      "source": "https://en.wikipedia.org/wiki/Quadrophenia",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1973-10-31-world-at-war",
+      "date": "1973-10-31",
+      "topic": "film",
+      "text": "31 October saw ITV begin ***The World at War***, a history of the Second World War in **26** parts. **Jeremy Isaacs** produced it for **Thames**, with the **Imperial War Museum**. It took four years, and cost about **£880,000**, more than anyone had spent on a factual series before. **Laurence Olivier** read the words. Most of the people who had taken the decisions were dead, so Isaacs filmed the ones who had been in the room, such as secretaries and assistants, and also ordinary soldiers, sailors, civilians and prisoners from the **camps**. **Carl Davis** wrote the music. So much was left over that eight more programmes were made out of it. It ended in May **1974**, with a single word, **\"Remember\"**.",
+      "wiki": "The World at War",
+      "youtube": "The World at War 1973 opening titles Laurence Olivier",
+      "source": "https://en.wikipedia.org/wiki/The_World_at_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1973 in British television"
+      ]
+    },
+    {
+      "id": "1973-10-31-dont-tell-him-pike",
+      "date": "1973-10-31",
+      "topic": "film",
+      "text": "31 October saw the first in a new series of ***Dad's Army***, on BBC1, called *The Deadly Attachment*. The platoon has to look after the crew of a German **submarine** until the army comes for them. Their captain, played by **Philip Madoc**, is keeping a list of people to be dealt with after the war, and wants to know the name of **Private Pike**. **\"Don't tell him, Pike!\"** says **Captain Mainwaring**. It has been voted one of the three funniest moments in British television. Later a grenade goes down a pair of trousers. They were to have been Mainwaring's, but **Arthur Lowe** would not have it, so it was **Clive Dunn's**. **David Croft**, who wrote it with Jimmy Perry, thought that Lowe was afterwards a little **jealous**.",
+      "wiki": "The Deadly Attachment",
+      "youtube": "Dad's Army Don't tell him Pike The Deadly Attachment",
+      "source": "https://en.wikipedia.org/wiki/The_Deadly_Attachment",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19731021/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Daydreamer / The Puppy Song",
+          "by": "David Cassidy"
+        },
+        {
+          "pos": 2,
+          "title": "Eye Level",
+          "by": "Simon Park Orchestra"
+        },
+        {
+          "pos": 3,
+          "title": "My Friend Stan",
+          "by": "Slade"
+        },
+        {
+          "pos": 4,
+          "title": "Sorrow",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 5,
+          "title": "Caroline",
+          "by": "Status Quo"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gotcha",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Maze",
+    "headline": "A chase, and an unfortunate cabinet",
+    "gameplay": "***Gotcha*** puts two players in a maze, and tells one of them to catch the other. The **Pursuer** is a small square. The **Pursued** is a plus sign. As the first gets nearer, the machine begins to beep, and it beeps faster and faster until there is a point and the two are put apart again. The maze never stays the same for long, as pieces of the walls are always being rubbed out and drawn again, so a way through may close with one's opponent on the right side of it. Each game lasts for a set **time**. Only the Pursuer has a **score**. The one who has been running away has to remember for themselves how well it went.",
+    "reception": "It did not sell well. One source says that **3,000** were made, and others remember mainly the row about the cabinet.",
+    "impact": "**George Faraco** had put the joysticks under pink domes that looked like **breasts**. A version in several colours is thought to be the first colour arcade game.",
+    "wiki": "Gotcha (video game)",
+    "youtube": "Gotcha 1973 Atari arcade maze",
+    "source": "https://en.wikipedia.org/wiki/Gotcha_(video_game)"
+  }
+};
+window.ALL_DATA['1973-11'] = {
+  "month": "1973-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-11-08-cod-war-ends",
+      "date": "1973-11-08",
+      "topic": "politics",
+      "text": "8 November saw the end of the second **Cod War**. **Iceland** had announced in September 1972 that no one else might fish within **50 miles** of its coast. British trawlers took no notice, and the Icelandic coastguard went about cutting their **nets**. In January it did 18 of them in a day. Tugs were sent, and in **May** the **Royal Navy** followed, with jets overhead to say where the patrol boats were. Both countries were in **NATO**, which made it awkward. The agreement was only a temporary one. In **1975** Iceland said **200** miles, and it all began **again**.",
+      "wiki": "Cod Wars",
+      "youtube": "Second Cod War 1973 Iceland trawlers frigate news",
+      "source": "https://en.wikipedia.org/wiki/Cod_Wars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-11-12-miners-overtime-ban",
+      "date": "1973-11-12",
+      "topic": "business",
+      "text": "12 November saw the **coal miners** stop working overtime. The government had put a limit on pay rises, of **seven per cent**, and they wanted more. The ban was meant to cut the amount of coal by **half**. They could hardly have chosen the time better. The Arab countries had stopped selling oil to those who had helped Israel, and its price was on the way to **four** times what it had been. On **26 November** the minister for trade, **Peter Walker**, said that petrol might have to be rationed. From **5 December** no one was allowed to drive faster than **50 miles an hour**, on any road. Most of the electricity came from coal, and by the end of the year there was only enough for **three days** a week.",
+      "wiki": "Three-Day Week",
+      "youtube": "Miners overtime ban 1973 petrol coupons Edward Heath",
+      "source": "https://en.wikipedia.org/wiki/Three-Day_Week",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 oil crisis",
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-11-14-princess-anne-wedding",
+      "date": "1973-11-14",
+      "topic": "politics",
+      "text": "14 November saw **Princess Anne** marry **Captain Mark Phillips**, at **Westminster Abbey**. They had met at a party for people who liked **horses**, in 1968. She had been European champion, and he had an Olympic gold medal. He was really a lieutenant, and only acting as a captain, but it sounded better. The day was made a **public holiday**. About **27.6 million** people in Britain watched it on television, and 500 million altogether. It was also the 25th birthday of her brother, **Prince Charles**, which cannot have been much of a day for him. The ring was a **sapphire**. The miners had begun their overtime ban two days before, but the abbey was well lit. They were divorced in **1992**.",
+      "wiki": "Wedding of Princess Anne and Mark Phillips",
+      "youtube": "Princess Anne wedding Mark Phillips 1973 Westminster Abbey",
+      "source": "https://en.wikipedia.org/wiki/Wedding_of_Princess_Anne_and_Mark_Phillips",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Anne, Princess Royal"
+      ]
+    },
+    {
+      "id": "1973-11-16-snuka-beats-ramos",
+      "date": "1973-11-16",
+      "topic": "wrestling",
+      "text": "16 November saw **Jimmy Snuka** win the Pacific Northwest title for the first time, by pinning **Bull Ramos**. He was a bodybuilder from Fiji, and had been **Mr Hawaii** and Mr Waikiki before he found that there was not much of a living in it. He had taken up wrestling in 1970, at a gym in Hawaii, under the name of **Jimmy Kealoha**, and moved to the mainland to work for **Don Owen**. Ramos was from Texas, billed as an **Apache**, and was hated in Oregon for having broken another man's arm. Snuka held that title **six** times. It was there that he changed his name, and in the 1980s, in New York, he became **\"Superfly\"**, and well known for jumping off the top of a **cage**.",
+      "wiki": "Jimmy Snuka",
+      "youtube": "Jimmy Snuka 1970s Portland wrestling Bull Ramos",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Snuka",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Apache Bull Ramos"
+      ]
+    },
+    {
+      "id": "1973-11-16-skylab-4",
+      "date": "1973-11-16",
+      "topic": "science",
+      "text": "16 November saw the third and last crew go up to **Skylab**, the American space station. **Gerald Carr**, **Edward Gibson** and **William Pogue** had none of them been in space before. They stayed for **84 days**, longer than anyone had until then, and did more than 6,000 hours of work, on the Sun, the Earth, themselves and **Comet Kohoutek**. At the end of December they were out of touch with the ground for a while. In 1976 a magazine said that they had gone on **strike**, and other writers copied it, among them the Harvard Business School. NASA and the astronauts say that it never happened. They had been given a **day off**, two days before, and the story seems to have been about that.",
+      "wiki": "Skylab 4",
+      "youtube": "Skylab 4 1973 crew Carr Gibson Pogue",
+      "source": "https://en.wikipedia.org/wiki/Skylab_4",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1973-11-17-i-love-you-love",
+      "date": "1973-11-17",
+      "topic": "music",
+      "text": "17 November saw **Gary Glitter** at No. 1, for the first of four weeks, with ***I Love You Love Me Love***. It went straight in at the top. He had been at No. 1 in the summer too, and **David Cassidy**, whom he replaced, had been there for three weeks with ***Daydreamer***. It is recorded here because it was one of the ten best-selling singles of the year. It is not played on the radio now. In **1999** he was convicted of having pictures of children being abused, in **2006** of abusing children himself, and in **2015** of attempted rape and other crimes against children. The BBC does not repeat the editions of ***Top of the Pops*** that he is **in**.",
+      "wiki": "Gary Glitter",
+      "youtube": "1973 UK number ones November David Cassidy Daydreamer",
+      "source": "https://en.wikipedia.org/wiki/Gary_Glitter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "I Love You Love Me Love",
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-11-17-athens-polytechnic",
+      "date": "1973-11-17",
+      "topic": "politics",
+      "text": "17 November saw a **tank** break down the gates of the **Polytechnic** in Athens, in the early hours of the morning. Greece had been ruled by army officers since **1967**. Students had been shut in there since the 14th, and by the end a great many other people had come to support them. A study in 2004 found that at least **26** were killed that day, by the army or the police. The government did not last much longer. It fell in the summer of **1974**, after one crisis on top of another. A picture of a girl called **Ilenia**, said to have died there, moved the whole country a year later. She turned out to be a model from New Zealand, in an advertisement for **shampoo**.",
+      "wiki": "Athens Polytechnic uprising",
+      "youtube": "Athens Polytechnic uprising 1973 tank",
+      "source": "https://en.wikipedia.org/wiki/Athens_Polytechnic_uprising",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19731118/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Love You Love Me Love",
+          "by": "Gary Glitter"
+        },
+        {
+          "pos": 2,
+          "title": "Let Me In",
+          "by": "The Osmonds"
+        },
+        {
+          "pos": 3,
+          "title": "Paper Roses",
+          "by": "Marie Osmond"
+        },
+        {
+          "pos": 4,
+          "title": "Dyna-Mite",
+          "by": "Mud"
+        },
+        {
+          "pos": 5,
+          "title": "Sorrow",
+          "by": "David Bowie"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Elimination!",
+    "developer": "Steve Bristow",
+    "publisher": "Kee Games",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Sports",
+    "headline": "Four bats, four goals, and a company that did not exist",
+    "gameplay": "***Elimination!*** is ***Pong*** for four people who are not on the same side. Each has one edge of a square to defend, with a bat to do it with. The ball goes round between them. Whoever lets it in too often is **out**, and the others carry on until there is one **left**. **Steve Bristow** had begun it at **Atari**, as ***Quadrapong***, and it came out under both names. This one was sold by **Kee Games**, which told everyone that it was Atari's rival, and that it had been set up by people who had walked out. In fact Atari owned it, supplied the parts, and had sent the **people** over.",
+    "reception": "It was invented because distributors wanted a game that the shop **down the road** could not get. This way there were two of everything.",
+    "impact": "**Joe Keenan**, who ran it, lived next door to **Nolan Bushnell**. In **1974** the secret came out, and he was put in charge of Atari as well.",
+    "wiki": "Kee Games",
+    "youtube": "Elimination Kee Games 1973 Quadrapong arcade",
+    "source": "https://en.wikipedia.org/wiki/Kee_Games",
+    "also": [
+      "Pong",
+      "1973 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1973-12'] = {
+  "month": "1973-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1973-12-01-stasiak-beats-morales",
+      "date": "1973-12-01",
+      "topic": "wrestling",
+      "text": "1 December saw **Stan Stasiak** beat **Pedro Morales** for the WWWF title, in **Philadelphia**. Morales, from Puerto Rico, had been champion for almost **three years**. Stasiak had him from behind, they both fell backwards, and all four shoulders were on the floor, but Stasiak lifted one just in time. The announcer did not tell the crowd that they had a new champion. He asked them to clap for **Morales**, probably so that they would not start a **riot**. Stasiak himself had only been told that night in the dressing room. He was there because the owners wanted the title to go to **Bruno Sammartino**, without two popular men having to fight. His turn as champion lasted for **nine days**.",
+      "wiki": "Stan Stasiak",
+      "youtube": "Stan Stasiak Pedro Morales 1973 WWWF title",
+      "source": "https://en.wikipedia.org/wiki/Stan_Stasiak",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in professional wrestling",
+        "Pedro Morales"
+      ]
+    },
+    {
+      "id": "1973-12-03-pioneer-10-jupiter",
+      "date": "1973-12-03",
+      "topic": "science",
+      "text": "3 December saw **Pioneer 10** go past **Jupiter**, the first spacecraft to get there. It had left in **March 1972**, and had been the first to cross the **asteroid belt**, which took it seven months. The radiation round Jupiter was stronger than anyone had expected. It confused the machine, which began obeying orders that no one had given, and some of the pictures were lost, among them those of the moon **Io**. Others came back safely, with **Ganymede** and Europa in them. It then went on, the first thing made on Earth to be going fast enough to leave the **Solar System** for good. **Carl Sagan** had persuaded NASA to put a plaque on it, for anyone who finds it to **read**.",
+      "wiki": "Pioneer 10",
+      "youtube": "Pioneer 10 Jupiter 1973 images NASA",
+      "source": "https://en.wikipedia.org/wiki/Pioneer_10",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1973-12-09-sunningdale",
+      "date": "1973-12-09",
+      "topic": "politics",
+      "text": "9 December saw an agreement signed at **Sunningdale**, in Berkshire, about the future of **Northern Ireland**. **Edward Heath** was there, with **Liam Cosgrave**, the Irish prime minister, and three parties from the North: the Ulster Unionists of **Brian Faulkner**, the **SDLP** and the Alliance. Protestants and Catholics were to share the government. There was also to be a **Council of Ireland**, for matters that concerned both parts of the island, and many Unionists would not have that at any price. Faulkner's own party turned against him in the new year. It all came down in **May 1974**, after a general strike. When something very like it was agreed in **1998**, it was called \"Sunningdale for slow **learners**\".",
+      "wiki": "Sunningdale Agreement",
+      "youtube": "Sunningdale Agreement 1973 Heath Cosgrave Faulkner Hume",
+      "source": "https://en.wikipedia.org/wiki/Sunningdale_Agreement",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-12-10-british-nobel-prizes",
+      "date": "1973-12-10",
+      "topic": "science",
+      "text": "10 December saw two British scientists collect **Nobel Prizes** in Stockholm. **Brian Josephson**, of Cambridge, shared the one for physics. He had been a student of **22** when he worked out that an electric current could get through a thin barrier between two very cold metals, with nothing pushing it. This is the **Josephson effect**. **Geoffrey Wilkinson**, the son of a house painter from **Todmorden**, shared the chemistry prize with **Ernst Otto Fischer**, for **\"sandwich compounds\"**, in which a metal atom is held between two flat rings of carbon. Josephson had by then taken up **meditation**. He has since argued that **telepathy** may be real, which very few physicists do.",
+      "wiki": "Brian Josephson",
+      "youtube": "Brian Josephson Nobel Prize 1973 Josephson effect",
+      "source": "https://en.wikipedia.org/wiki/Brian_Josephson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Geoffrey Wilkinson"
+      ]
+    },
+    {
+      "id": "1973-12-10-sammartino-regains-title",
+      "date": "1973-12-10",
+      "topic": "wrestling",
+      "text": "10 December saw **Bruno Sammartino** win back the WWWF title from **Stan Stasiak**, at **Madison Square Garden**, in New York. No one had been champion of it twice before. He had first won it in **1963**, in 48 seconds. **Vincent J. McMahon** asked him to come back, and he said no. He was then offered a share of the takings at every show, and to work only in the **big halls**, and he said yes. Stasiak had won it on the first of the month, and had carried it from one to the other. Sammartino kept it until **1977**. He was born in **Italy**, had lived through the German occupation as a boy, and came to America in **1950**.",
+      "wiki": "Bruno Sammartino",
+      "youtube": "Bruno Sammartino Madison Square Garden 1973 title",
+      "source": "https://en.wikipedia.org/wiki/Bruno_Sammartino",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1973 in professional wrestling",
+        "Stan Stasiak"
+      ]
+    },
+    {
+      "id": "1973-12-15-merry-xmas-everybody",
+      "date": "1973-12-15",
+      "topic": "music",
+      "text": "15 December saw **Slade** go straight to No. 1 with ***Merry Xmas Everybody***, which had come out on the 7th. **Noddy Holder** and **Jim Lea** wrote it. More than **250,000** people had ordered it before it was in the shops. It was their third single to go in at the top, their sixth No. 1, and their **last**. **Wizzard** had thought of the same thing in the same week, with ***I Wish It Could Be Christmas Everyday***, and the first year of **Stockland Green School** to sing on it. That got to **No. 4**, and stayed there for four weeks. Both records have come back every **December** since, whether or not anyone asked for them.",
+      "wiki": "Merry Xmas Everybody",
+      "youtube": "Slade Merry Xmas Everybody 1973 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Merry_Xmas_Everybody",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "I Wish It Could Be Christmas Everyday",
+        "1973 in British music"
+      ]
+    },
+    {
+      "id": "1973-12-19-ealing-crash",
+      "date": "1973-12-19",
+      "topic": "business",
+      "text": "19 December saw an express from **Paddington** to **Oxford** come off the rails near **Ealing**, at about 70 miles an hour. There were 650 people aboard, in the evening rush. **Ten** were killed, and **94** were hurt. The engine was ***Western Talisman***. A **door** on its side, over the batteries, had not been fastened. It fell open, hit a number of things beside the line, and then struck the machinery that moved some **points**. It was the worst train crash of the 1970s, except for the one at **Moorgate**, on the Underground. The engine had travelled about **950,000 miles** since 1962, and what let it down was a **door**.",
+      "wiki": "Ealing rail crash",
+      "youtube": "Ealing rail crash 1973 Western Talisman",
+      "source": "https://en.wikipedia.org/wiki/Ealing_rail_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1973 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1973-12-21-magnum-force",
+      "date": "1973-12-21",
+      "topic": "film",
+      "text": "21 December saw ***Magnum Force*** in its second week at the top of the cinema chart in London. **Clint Eastwood** is **Harry Callahan** again, the policeman from ***Dirty Harry***, with the same large gun. Criminals who have been let off by the courts are being shot, by some of the younger **policemen**, so Harry finds himself on the side of the law, for once. **Ted Post** directed it. **John Milius** and **Michael Cimino** wrote it. New at No. 2 was ***The Golden Voyage of Sinbad***, with monsters by **Ray Harryhausen**, moved by hand a little at a time, and a wicked magician played by **Tom Baker**. The BBC made him ***Doctor Who*** in **1974**.",
+      "wiki": "Magnum Force",
+      "youtube": "Magnum Force 1973 trailer Clint Eastwood",
+      "source": "https://en.wikipedia.org/wiki/Magnum_Force",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Golden Voyage of Sinbad"
+      ]
+    },
+    {
+      "id": "1973-12-28-comet-kohoutek",
+      "date": "1973-12-28",
+      "topic": "science",
+      "text": "28 December saw **Comet Kohoutek** pass closest to the Sun, and fail to live up to its publicity. **Luboš Kohoutek** had found it in **March**, from Hamburg, while looking for a different one. It was such a long way off that it was expected to be enormous. The papers called it the **comet of the century**. When it came, it could just be seen, by people who knew where to look, and by the end of January it could **not**. The crew of **Skylab** had the best view of it, from space, and saw that it had an orange tail. Everyone else learned to be careful of the word **\"century\"**, for a while at least.",
+      "wiki": "C/1973 E1 (Kohoutek)",
+      "youtube": "Comet Kohoutek 1973 Skylab",
+      "source": "https://en.wikipedia.org/wiki/C/1973_E1_(Kohoutek)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19731216/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Merry Xmas Everybody",
+          "by": "Slade"
+        },
+        {
+          "pos": 2,
+          "title": "I Love You Love Me Love",
+          "by": "Gary Glitter"
+        },
+        {
+          "pos": 3,
+          "title": "You Won't Find Another Fool Like Me",
+          "by": "The New Seekers featuring Lyn Paul"
+        },
+        {
+          "pos": 4,
+          "title": "I Wish It Could Be Christmas Everyday",
+          "by": "Wizzard"
+        },
+        {
+          "pos": 5,
+          "title": "My Coo Ca Choo",
+          "by": "Alvin Stardust"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (21–23 December 1973)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 21–23 December 1973 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19731221&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Magnum Force",
+          "by": "£6,583, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Golden Voyage of Sinbad",
+          "by": "£4,500, week NEW"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Maze",
+    "developer": "Steve Colley, Greg Thompson and Howard Palmer",
+    "publisher": "NASA Ames Research Center",
+    "platforms": [
+      "Imlac PDS-1"
+    ],
+    "genre": "First-person shooter",
+    "headline": "Three schoolboys find something to do at NASA",
+    "gameplay": "***Maze*** was the first game to show a place as it would look to a person **standing** in it. There are corridors, drawn in lines, with walls that get smaller as they go away. The player goes forward or back a step at a time, turns, or looks round a corner. At first the only aim was to find the way out. Then **Howard Palmer** and **Greg Thompson** joined two computers with a **cable**, so that two people could be in there together, and before long they were able to shoot each other. **Steve Colley** had worked out how to draw a solid cube, by leaving out the lines behind it. All three were at school, and had been sent to **NASA**, in California, on a work scheme.",
+    "reception": "Thompson took it to **MIT** in February 1974. It grew to **eight** players, and the managers played it too, while trying to ration it.",
+    "impact": "It is one of the first **shooting** games seen from inside, along with ***Spasim***. Few people outside the universities saw it, so others had to invent the thing **again**.",
+    "wiki": "Maze (1973 video game)",
+    "youtube": "Maze War 1973 Imlac first person shooter",
+    "source": "https://en.wikipedia.org/wiki/Maze_(1973_video_game)"
+  }
+};
 window.ALL_DATA['1974-01'] = {
   "month": "1974-01",
   "region": "UK",
