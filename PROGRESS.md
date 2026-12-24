@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1974:** all 12 months complete, added 24/12/2026
   - **1975:** all 12 months complete, added 24/12/2026
   - **1976:** all 12 months complete, added 24/12/2026
   - **1977:** all 12 months complete, added 24/12/2026
@@ -38,8 +39,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 432 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 432 months.
+- **Total Archive Size:** 444 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 444 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -58,9 +59,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (432 total)
+## Completed Months (444 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1974-01 | Done | 7 | 2 | *Dungeons & Dragons* | three day week, it aint half hot mum, tiswas, valiants first title, the sting, tiger feet |
+| 1974-02 | Done | 9 | 2 | *Rebound* | ronnie biggs found, m62 coach bomb, patty hearst, bagpuss, solzhenitsyn expelled, february election |
+| 1974-03 | Done | 9 | 2 | *Spasim* | turkish airlines 981, hiroo onoda, the exorcist, princess anne kidnap, terracotta army, british airways |
+| 1974-04 | Done | 10 | 2 | *TV Basketball* | new counties, carrie novel, abba eurovision, hank aaron 715, carnation revolution, denis law backheel |
+| 1974-05 | Done | 12 | 2 | *Gran Trak 10* | ramsey sacked, willy brandt resigns, dublin monaghan bombs, smiling buddha, duke ellington dies, ulster workers strike |
+| 1974-06 | Done | 9 | 2 | *Star Trader* | flixborough, pertwee leaves, world cup opens, red lion square, parliament bomb, first barcode |
+| 1974-07 | Done | 10 | 2 | *Airfight* | world cup final, shankly retires, tower bomb, cyprus invasion, lawler king, mama cass |
+| 1974-08 | Done | 9 | 2 | *Wander* | philippe petit, nixon resigns, court line, three degrees, kojak, lindbergh |
+| 1974-09 | Done | 9 | 2 | *Touch Me* | rising damp, porridge, evel knievel canyon, clough sacked, kung fu fighting, ceefax |
+| 1974-10 | Done | 7 | 2 | *Qwak!* | guildford bombs, october election, billy robinson film, roobarb, everything i own, rumble in the jungle |
+| 1974-11 | Done | 9 | 2 | *Tank* | lord lucan, mcdonalds woolwich, arecibo message, birmingham bombs, lucy, nick drake |
+| 1974-12 | Done | 8 | 2 | *Speed Race* | baba brisco, last monty python, golden gun, lonely this christmas, john stonehouse, cyclone tracy |
 | 1975-01 | Done | 10 | 2 | *Anti-Aircraft* | altair 8800, the sweeney, clough forest, lesley whittle, channel tunnel cancelled, blood on the tracks |
 | 1975-02 | Done | 9 | 2 | *Pedit5* | pilot january, thatcher leader, pg wodehouse, towering inferno, make me smile, moorgate |
 | 1975-03 | Done | 9 | 2 | *Indy 800* | chaplin knighted, genesis daleks, onassis, bye bye baby, king faisal, tommy |
@@ -784,3 +797,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for every month but January (only one for November), so those charts are shorter.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 15 wrestling stories: Bobby Heenan, Universal Wrestling Association, Gary Hart (wrestler), Pedro Morales, G1 Climax, Valiant Brothers, Wahoo McDaniel, Johnny Valentine, Lonnie Mayne, Jim Londos, Ric Flair, Johnny Valentine, Nick Bockwinkel, Terry Funk, Villano III.
+
+
+## v3.38: all of 1974 added (24/12/2026)
+- **1974:** 108 stories, 12 spotlights and 24 charts. The other 432 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1974, so there are none.
+- **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for May to November (only one for November), so those charts are shorter.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 13 wrestling stories: Valiant Brothers, Abdullah the Butcher, G1 Climax, Valiant Brothers, Ric Flair, Don Muraco, Jerry Lawler, World of Sport (British TV programme), Dr. Wagner, Billy Robinson, Dino Bravo, Giant Baba, Fishman (wrestler).
