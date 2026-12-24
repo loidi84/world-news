@@ -1,5 +1,2563 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1977-01'] = {
+  "month": "1977-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-01-03-jenkins-to-brussels",
+      "date": "1977-01-03",
+      "topic": "politics",
+      "text": "3 January saw **Roy Jenkins**, who had been Home Secretary twice and Chancellor of the Exchequer once, announce that he was leaving the House of Commons to become President of the **European Commission** in Brussels. He had been Labour's leading supporter of joining the Common Market in the first place. He had stood for the leadership of the Labour Party the spring before, and come **third**. The same month Britain began its first turn in the chair of the European Council. For a country that was not sure whether it wanted to be there, it was suddenly much in **evidence**.",
+      "wiki": "1977 in the United Kingdom",
+      "youtube": "Roy Jenkins European Commission President 1977",
+      "source": "https://en.wikipedia.org/wiki/1977_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Roy Jenkins"
+      ]
+    },
+    {
+      "id": "1977-01-03-charlies-angels",
+      "date": "1977-01-03",
+      "topic": "film",
+      "text": "3 January saw ITV begin showing ***Charlie's Angels***, an American series about three women who work for a private detective agency in Los Angeles. **Kate Jackson**, **Farrah Fawcett** and **Jaclyn Smith** played them. Their employer, **Charlie**, is never seen, and gives them their orders through a loudspeaker on the desk. The work regularly requires them to go undercover, often in places where it is too warm for a coat. Fawcett left at the end of the first season and was replaced by **Cheryl Ladd**. The programme lasted for five seasons and 115 episodes, in which nobody at all thought of asking Charlie why he could not come to the **office**.",
+      "wiki": "Charlie's Angels",
+      "youtube": "Charlie's Angels 1976 opening titles Farrah Fawcett",
+      "source": "https://en.wikipedia.org/wiki/Charlie's_Angels",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-01-06-emi-drops-the-pistols",
+      "date": "1977-01-06",
+      "topic": "music",
+      "text": "6 January saw **EMI** end its contract with the **Sex Pistols**, after exactly one single. The group had sworn on ITV's early evening programme *Today* the month before, with children watching, and two days earlier there had been trouble at **Heathrow Airport** on the way to Holland. In March they signed a new contract with **A&M**, in front of **Buckingham Palace**, and then went to visit the company's offices, where they broke things and swore at the staff. That one was cancelled within a **week**. **Virgin** signed them in May. The group had now been through more record companies than **singles**.",
+      "wiki": "Sex Pistols",
+      "youtube": "Sex Pistols EMI 1977 Anarchy in the UK",
+      "source": "https://en.wikipedia.org/wiki/Sex_Pistols",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in the United Kingdom",
+        "1977 in British music"
+      ]
+    },
+    {
+      "id": "1977-01-10-sinclair-pocket-tv",
+      "date": "1977-01-10",
+      "topic": "tech",
+      "text": "10 January saw **Clive Sinclair** introduce a television set with a screen **two inches** across, which could be carried in a large pocket. It cost **£175**, when a full-sized colour set was not much more. His company, Sinclair Radionics, had built a first **Microvision** in 1966, and decided that it was too complicated to sell. The government's National Enterprise Board had since stepped in to save the company from going bankrupt. Sinclair already had cheap pocket calculators to his name, and a digital watch, the **Black Watch**, that is best passed over. The screen was not much larger than a postage stamp. He went on wanting to make things smaller until he got to the **car**.",
+      "wiki": "1977 in the United Kingdom",
+      "youtube": "Sinclair Microvision MTV1 pocket television 1977",
+      "source": "https://en.wikipedia.org/wiki/1977_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sinclair Radionics"
+      ]
+    },
+    {
+      "id": "1977-01-11-robins-nest",
+      "date": "1977-01-11",
+      "topic": "film",
+      "text": "11 January saw ITV begin ***Robin's Nest***, in which **Richard O'Sullivan** went on playing **Robin Tripp**, the cookery student from *Man About the House*. He now lives with his girlfriend **Vicky**, played by **Tessa Wyatt**, over an abandoned Chinese takeaway, and turns it into a bistro. Her father, who owns the building, does not approve. He keeps proposing, and she keeps refusing, having had a good look at her parents. The washing-up is done by **Albert Riddle**, who has one arm. O'Sullivan and Wyatt were a couple in real life as well. It ran for six **series**.",
+      "wiki": "Robin's Nest (TV series)",
+      "youtube": "Robin's Nest 1977 Richard O'Sullivan theme",
+      "source": "https://en.wikipedia.org/wiki/Robin's_Nest_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-01-14-anthony-eden",
+      "date": "1977-01-14",
+      "topic": "deaths",
+      "text": "14 January saw the death of **Anthony Eden**, Earl of Avon, at his home in Wiltshire, at 79. He had been Foreign Secretary at 38, and resigned in 1938 rather than go along with **Neville Chamberlain** over Mussolini. He had the job three times in all. When he finally became Prime Minister, in 1955, it took less than two years to undo it all. In **1956** he sent troops to seize back the **Suez** Canal, and the United States refused to support him. He had fallen ill in America that winter, and the government of the day had an RAF aeroplane sent to bring him **home**.",
+      "wiki": "Anthony Eden",
+      "youtube": "Anthony Eden Suez crisis broadcast 1956",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Eden",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-01-14-peter-finch",
+      "date": "1977-01-14",
+      "topic": "deaths",
+      "text": "14 January saw the death of the actor **Peter Finch**, at 60. He was born in London, brought up in Australia, and worked there in vaudeville and radio until **Laurence Olivier** came on tour in 1948, and saw him. He won five **BAFTA** awards for best actor. His last part in the cinema was in ***Network***, where he plays a television newsreader who loses his mind on the air, and is given his own show because it is good for the ratings. Two months later he won the **Oscar** for it, the first actor to do so after his **death**.",
+      "wiki": "Peter Finch",
+      "youtube": "Peter Finch Network mad as hell speech",
+      "source": "https://en.wikipedia.org/wiki/Peter_Finch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-01-17-gary-gilmore",
+      "date": "1977-01-17",
+      "topic": "politics",
+      "text": "17 January saw **Gary Gilmore** shot by a firing squad in **Utah**. He had murdered two men, and was the first person to be executed in the United States for almost **ten years**. The Supreme Court had only recently allowed the death penalty again. Gilmore demanded that the state get on with it. Asked for his last words, he said ***Let's do it***. **Norman Mailer** wrote a very long book about him, *The Executioner's Song*, and the punk band **the Adverts** had a hit with *Gary Gilmore's Eyes*, which he had left for **transplant**.",
+      "wiki": "Gary Gilmore",
+      "youtube": "Gary Gilmore execution 1977 news",
+      "source": "https://en.wikipedia.org/wiki/Gary_Gilmore",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-01-20-jimmy-carter-walks",
+      "date": "1977-01-20",
+      "topic": "politics",
+      "text": "20 January saw **Jimmy Carter** sworn in as the 39th president of the United States, on the steps of the Capitol in Washington. **Walter Mondale** became vice president. Afterwards Carter took part in the parade on foot, and **walked** all the way from the Capitol to the White House, which no president had done before. He was a plain-living man, and wanted people to notice. He also cancelled the traditional lunch, which is given by members of Congress. The people liked the walk. The members of Congress had been looking forward to the other thing. He lasted for one term. It is not possible to say how much of it was the **lunch**.",
+      "wiki": "Inauguration of Jimmy Carter",
+      "youtube": "Jimmy Carter inauguration 1977 walk Pennsylvania Avenue",
+      "source": "https://en.wikipedia.org/wiki/Inauguration_of_Jimmy_Carter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-01-21-rocky",
+      "date": "1977-01-21",
+      "topic": "film",
+      "text": "21 January saw ***Rocky*** at the top of the British box office, with **£653,226** in a weekend. **Sylvester Stallone** wrote it in three and a half days, after watching an unknown named **Chuck Wepner** last nearly 15 rounds with Muhammad Ali. A small-time boxer in Philadelphia, who collects debts for a loan shark, is picked to fight the champion of the world. He trains by hitting sides of beef, and running up the steps of the Philadelphia Museum of Art. It was made for about a **million** dollars, and there was not enough to pay for extras. It won the Oscar for best **picture**. There have been a good many more. Wepner **sued**, and settled.",
+      "wiki": "Rocky",
+      "youtube": "Rocky 1976 trailer Sylvester Stallone",
+      "source": "https://en.wikipedia.org/wiki/Rocky",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-01-22-dont-give-up-on-us",
+      "date": "1977-01-22",
+      "topic": "music",
+      "text": "22 January saw **David Soul** at number one with ***Don't Give Up on Us***. He was known to all as Detective **Hutch**, the blond half of *Starsky & Hutch*, and was assumed to be doing it for a joke. He had in fact started as a singer. In the 1960s he had appeared on American television with a **mask** on, as the Covered Man, because he wanted to be known for his music. It took him ten years and a police badge. He had another number one in the autumn, ***Silver Lady***. The mask had been put **away**.",
+      "wiki": "David Soul",
+      "youtube": "David Soul Don't Give Up on Us 1977",
+      "source": "https://en.wikipedia.org/wiki/David_Soul",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19770116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't Give Up on Us",
+          "by": "David Soul"
+        },
+        {
+          "pos": 2,
+          "title": "Don't Cry for Me Argentina",
+          "by": "Julie Covington"
+        },
+        {
+          "pos": 3,
+          "title": "Sideshow",
+          "by": "Barry Biggs"
+        },
+        {
+          "pos": 4,
+          "title": "Dr. Love",
+          "by": "Tina Charles"
+        },
+        {
+          "pos": 5,
+          "title": "I Wish",
+          "by": "Stevie Wonder"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (21–23 January 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 21–23 January 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19770121&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rocky",
+          "by": "£653,226, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Carrie",
+          "by": "£452,954, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Enforcer",
+          "by": "£194,982, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "King Kong",
+          "by": "£119,821, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Marathon Man",
+          "by": "£21,753, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Night Driver",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "Follow the white posts",
+    "gameplay": "The screen is almost entirely **black**. Two rows of small white posts come out of the darkness towards you, getting larger, and the road is whatever lies between them. You have a steering wheel, a gear lever and a pedal, and have to stay off the posts. That is all there is, and it is remarkably convincing. The bonnet of your car is not on the screen at all, but painted on a piece of **plastic** laid over the glass. You could sit down to play it, or stand up. Drawing daylight was beyond the machine, so the designers simply waited until it got **dark**.",
+    "reception": "It was among the earliest driving games to be seen through the driver's **eyes**.",
+    "impact": "A colour version followed for the **Atari** home console, and nearly every racing game since has used the same point of **view**.",
+    "wiki": "Night Driver (video game)",
+    "youtube": "Night Driver 1976 Atari arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Night_Driver_(video_game)"
+  }
+};
+window.ALL_DATA['1977-02'] = {
+  "month": "1977-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-02-04-rumours",
+      "date": "1977-02-04",
+      "topic": "music",
+      "text": "4 February saw **Fleetwood Mac** release ***Rumours***. The group had started as an English blues band, and now consisted of three Britons and a pair of Americans. **John** and **Christine McVie** had just been divorced, and spoke to each other only about music. **Lindsey Buckingham** and **Stevie Nicks** were splitting up as well, and wrote songs about it, which they then had to perform together. ***Go Your Own Way*** is one side of the matter, and ***Dreams*** is the other. Large quantities of cocaine were consumed. The result was polished, tuneful and beautifully sung, and has sold more than **40 million** copies. Few people have ever got as much out of a **divorce**.",
+      "wiki": "Rumours (album)",
+      "youtube": "Fleetwood Mac Rumours 1977 Go Your Own Way Dreams",
+      "source": "https://en.wikipedia.org/wiki/Rumours_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-02-06-harley-race-champion",
+      "date": "1977-02-06",
+      "topic": "wrestling",
+      "text": "6 February saw **Harley Race** win the world championship of the **National Wrestling Alliance** in Toronto, by making **Terry Funk** submit to a hold known as the Indian **deathlock**. Race had held the title before, in 1973, having beaten Funk's brother **Dory**, and had said ever since that he would need only one more chance. He did not waste it. Apart from a few very short interruptions, he kept it for more than four years. He came from **Quitman**, in Missouri, and had been watching wrestling on television since he was a boy. The hold is hardly ever used. It involves tying the other man's legs in a knot, and then sitting down and waiting for him to see **reason**.",
+      "wiki": "Harley Race",
+      "youtube": "Harley Race Terry Funk 1977 Toronto NWA title",
+      "source": "https://en.wikipedia.org/wiki/Harley_Race",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in professional wrestling",
+        "Terry Funk"
+      ]
+    },
+    {
+      "id": "1977-02-14-the-flumps",
+      "date": "1977-02-14",
+      "topic": "film",
+      "text": "14 February saw BBC1 introduce ***The Flumps***, a family of round, furry creatures with a small problem to solve in every episode. There was a grandfather who played the **Flumpet**, a mother, a father, and three children, **Perkin**, **Posie** and **Pootle**. **Julie Holder** wrote it, **Gay Soper** did all the voices, and the tune was played on the trombone by the jazz musician **George Chisholm**. Only **thirteen** episodes were made. The BBC showed them again and again until **1988**, by which time the first viewers were old enough to have **jobs**.",
+      "wiki": "The Flumps",
+      "youtube": "The Flumps 1977 BBC opening theme",
+      "source": "https://en.wikipedia.org/wiki/The_Flumps",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-02-15-morph",
+      "date": "1977-02-15",
+      "topic": "film",
+      "text": "15 February saw BBC1 begin ***Take Hart***, an art programme for children presented by **Tony Hart**, who could draw anything. He shared his desk with **Morph**, a small brown man made of **Plasticine**, who spoke a language of his own, lived in a small wooden box, and interfered. He was made by a new company called **Aardman Animations**, founded by **Peter Lord** and **David Sproxton**. When Morph needed to go somewhere he turned into a **ball**. He later got a series of his own, and a troublesome friend, **Chas**. The company went on to make *Wallace & Gromit*, out of the same **material**.",
+      "wiki": "Morph (TV series)",
+      "youtube": "Morph Tony Hart Take Hart 1977",
+      "source": "https://en.wikipedia.org/wiki/Morph_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in British television",
+        "Take Hart"
+      ]
+    },
+    {
+      "id": "1977-02-19-anthony-crosland",
+      "date": "1977-02-19",
+      "topic": "deaths",
+      "text": "19 February saw the death of **Anthony Crosland**, the Foreign Secretary, at 58, six days after a **stroke**. He had been one of the cleverest men in the Labour Party, and the author of ***The Future of Socialism***, which argued in 1956 that equality mattered more than nationalising things. As Education Secretary he had led the campaign to replace **grammar schools** with comprehensives. The Prime Minister, **James Callaghan**, gave his place to the junior minister, **David Owen**, who had been a hospital doctor and was only **38**. He was the youngest Foreign Secretary since **Anthony Eden**, who had himself died the month before. In 1981 Owen left to help to start another **party**.",
+      "wiki": "Anthony Crosland",
+      "youtube": "Anthony Crosland Labour politician interview",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Crosland",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in the United Kingdom",
+        "David Owen"
+      ]
+    },
+    {
+      "id": "1977-02-19-when-i-need-you",
+      "date": "1977-02-19",
+      "topic": "music",
+      "text": "19 February saw **Leo Sayer** at number one with ***When I Need You***, a ballad about being a long way from home. Three of his earlier records had stopped at number **two**. It was written by **Albert Hammond** and **Carole Bayer Sager**, and stayed at the top for three weeks. A few attentive listeners noticed that a part of the tune was the same as a line in ***Famous Blue Raincoat***, by **Leonard Cohen**. It went to number one in America as well, his second there. No one appears to have rung to **apologise**, or to have been asked to.",
+      "wiki": "When I Need You",
+      "youtube": "Leo Sayer When I Need You 1977",
+      "source": "https://en.wikipedia.org/wiki/When_I_Need_You",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Leo Sayer",
+        "1977 in British music"
+      ]
+    },
+    {
+      "id": "1977-02-19-julie-covington",
+      "date": "1977-02-19",
+      "topic": "music",
+      "text": "19 February saw ***Don't Cry for Me Argentina*** at number two, the week after it had been number one. **Julie Covington** was an actress, and the song came from ***Evita***, a musical by **Tim Rice** and **Andrew Lloyd Webber**, which did not yet exist on any stage. They had made the record first. It is sung by **Eva Perón** to a crowd under a balcony. When the show finally opened, in 1978, Covington had lost patience with the whole thing and refused the part. It went to **Elaine Paige**. It is one of very few arias to have been in the charts before the opera had a **building**.",
+      "wiki": "Don't Cry for Me Argentina",
+      "youtube": "Julie Covington Don't Cry for Me Argentina 1977",
+      "source": "https://en.wikipedia.org/wiki/Don't_Cry_for_Me_Argentina",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1977 in British music"
+      ]
+    },
+    {
+      "id": "1977-02-26-2000-ad",
+      "date": "1977-02-26",
+      "topic": "film",
+      "text": "26 February saw the first issue of ***2000 AD***, a science fiction comic for boys, published by **IPC**. **Pat Mills** put it together, with a new version of **Dan Dare**, a story about an invasion of Britain, and one about cowboys who travel back in time to farm **dinosaurs** for their meat. Its most famous character arrived in the second issue. **Judge Dredd**, by **John Wagner** and **Carlos Ezquerra**, is a policeman of the future who is also the judge and, if need be, the executioner. His helmet hides nearly all of his face. No one at IPC had thought very hard about what they would do with the title when the year **came**.",
+      "wiki": "2000 AD (comics)",
+      "youtube": "2000 AD comic history Pat Mills Judge Dredd",
+      "source": "https://en.wikipedia.org/wiki/2000_AD_(comics)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Judge Dredd",
+        "1977 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19770220/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "When I Need You",
+          "by": "Leo Sayer"
+        },
+        {
+          "pos": 2,
+          "title": "Don't Cry for Me Argentina",
+          "by": "Julie Covington"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Give Up on Us",
+          "by": "David Soul"
+        },
+        {
+          "pos": 4,
+          "title": "Boogie Nights",
+          "by": "Heatwave"
+        },
+        {
+          "pos": 5,
+          "title": "Don't Leave Me This Way",
+          "by": "Harold Melvin and the Bluenotes"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 February 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 February 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19770218&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rocky",
+          "by": "£46,452, week 7"
+        },
+        {
+          "pos": 2,
+          "title": "Carrie",
+          "by": "£43,554, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "The Enforcer",
+          "by": "£14,999, week 8"
+        },
+        {
+          "pos": 4,
+          "title": "King Kong",
+          "by": "£11,344, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Sprint 2",
+    "developer": "Dennis Koble, Wendi Allen and others",
+    "publisher": "Kee Games",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "The other cars have ideas",
+    "gameplay": "You look straight down on a **track**, with your car on it, and three others. There is a proper steering wheel, and one or two people can play. The clever part is the opposition. In earlier games the other cars went round on rails, in the same way every time. Here they have a small amount of **intelligence**, and find their own way. It is not a great deal, but it compares well with what can be met on a ring road.",
+    "reception": "It was one of the two most successful arcade games of **1977** in the United States.",
+    "impact": "It was one of Atari's first mass-produced games to run on a **microprocessor**. ***Sprint 4*** and ***Sprint 8*** followed.",
+    "wiki": "Sprint 2",
+    "youtube": "Sprint 2 arcade 1976 Kee Games gameplay",
+    "source": "https://en.wikipedia.org/wiki/Sprint_2",
+    "also": [
+      "1977 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1977-03'] = {
+  "month": "1977-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-03-05-tom-pryce",
+      "date": "1977-03-05",
+      "topic": "sport",
+      "text": "5 March saw the Welsh racing driver **Tom Pryce** killed at the **South African Grand Prix**, at 27. Another car had stopped at the side of the track, and two marshals ran across to it with fire extinguishers. Pryce came over the brow of a hill at about **270 kilometres** an hour, and could not have seen them. He hit **Frederik Jansen van Vuuren**, who was 19 and carrying an extinguisher. Both died at once. The son of a policeman from **Ruthin**, Pryce had won the Race of Champions in 1975, and is still the only Welshman to have won a Formula One race. **Niki Lauda** won in South Africa. There is a **memorial** to Pryce in his home town.",
+      "wiki": "Tom Pryce",
+      "youtube": "Tom Pryce Welsh Formula One driver tribute",
+      "source": "https://en.wikipedia.org/wiki/Tom_Pryce",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 South African Grand Prix"
+      ]
+    },
+    {
+      "id": "1977-03-12-chanson-damour",
+      "date": "1977-03-12",
+      "topic": "music",
+      "text": "12 March saw **the Manhattan Transfer** begin three weeks at number one with ***Chanson d'Amour***, a song first heard in America in **1958**. They were an American vocal group, and were not French. Neither was the song, apart from the title. **Wayne Shanklin** had given it to a married couple named **Art and Dotty Todd**, who sang in the lounge of a hotel in Los Angeles. The new version sold all over Europe, and America took very little notice, perhaps because it thought that the thing was foreign. In the week that they came to the top, punk had been the coming thing for about four **months**.",
+      "wiki": "Chanson D'Amour",
+      "youtube": "Manhattan Transfer Chanson d'Amour 1977",
+      "source": "https://en.wikipedia.org/wiki/Chanson_D'Amour",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in British music"
+      ]
+    },
+    {
+      "id": "1977-03-17-centenary-test",
+      "date": "1977-03-17",
+      "topic": "sport",
+      "text": "17 March saw **Australia** beat England by **45 runs** in Melbourne, in a match arranged to mark a hundred years of Test cricket. The very first one, on the same ground in **1877**, had also been won by Australia, by 45 runs. England had been set **463** to win, more than any side had ever made to win a Test, and were getting quite close to it, thanks to **Derek Randall**, of Nottinghamshire, who made **174**. He never stopped fidgeting, and hooked and drove **Dennis Lillee**, of Western Australia, as if he had been practising in the garden. No scriptwriter would have dared to suggest the result, so it was left to the **cricketers**.",
+      "wiki": "Centenary Test",
+      "youtube": "Centenary Test 1977 Melbourne Derek Randall Lillee",
+      "source": "https://en.wikipedia.org/wiki/Centenary_Test",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Derek Randall"
+      ]
+    },
+    {
+      "id": "1977-03-18-network",
+      "date": "1977-03-18",
+      "topic": "film",
+      "text": "18 March saw ***Network*** at the top of the British box office, with £75,434. A veteran newsreader, **Howard Beale**, played by **Peter Finch**, loses his mind in front of the cameras. The audience goes up. The company therefore gives him a programme on which to do it every night. Finch had died in January, just as the film was coming out in Britain, and in the last week of March he was given the **Oscar** for best actor. It was meant as a satire on where television might end up. It was afterwards found to have been a fairly accurate **timetable**.",
+      "wiki": "Peter Finch",
+      "youtube": "Network 1976 trailer Peter Finch Faye Dunaway",
+      "source": "https://en.wikipedia.org/wiki/Peter_Finch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-03-23-lib-lab-pact",
+      "date": "1977-03-23",
+      "topic": "politics",
+      "text": "23 March saw **James Callaghan's** government survive a vote of no confidence, which it had been expected to lose. Labour no longer had a majority in the House of Commons. The Prime Minister had gone to see **David Steel**, the leader of the **Liberals**, and the two of them came to an arrangement. The Liberals would vote for the government, and in return they would be **consulted**. It was called the **Lib–Lab pact**, and was nowhere near being a coalition. No Liberal was given a ministry, or a car. It lasted until the summer of 1978. Callaghan was then expected to call an election, and decided against it, which turned out to have been a **mistake**.",
+      "wiki": "Lib–Lab pact",
+      "youtube": "Lib-Lab pact 1977 Callaghan Steel",
+      "source": "https://en.wikipedia.org/wiki/Lib–Lab_pact",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-03-26-knowing-me-knowing-you",
+      "date": "1977-03-26",
+      "topic": "music",
+      "text": "26 March saw **ABBA** on their way to number one with ***Knowing Me, Knowing You***, their fifth in Britain. It got there a week later, and stayed for five. It is about the end of a relationship, and it was written while both couples in the group were still together. Neither of them **lasted**. In the 1990s **Steve Coogan** borrowed the title for his chat-show host **Alan Partridge**, who shouted *A-ha* at his guests, and one of the saddest records of the decade has been unable to get a straight face from the British ever **since**.",
+      "wiki": "Knowing Me, Knowing You",
+      "youtube": "ABBA Knowing Me Knowing You 1977 video",
+      "source": "https://en.wikipedia.org/wiki/Knowing_Me,_Knowing_You",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1977 in British music"
+      ]
+    },
+    {
+      "id": "1977-03-27-tenerife",
+      "date": "1977-03-27",
+      "topic": "politics",
+      "text": "27 March saw two **Boeing 747s** collide on the runway at Los Rodeos, on the island of **Tenerife**. It is still the worst accident in the history of aviation, and killed **583** people. Neither of them should have been there. A bomb at the airport on Gran Canaria had caused both to be sent to Tenerife, where there were too many aircraft and thick **fog**. The Dutch KLM captain began his take-off, believing that he had been given permission. The Pan Am jumbo was still on the runway ahead of him. There were 61 survivors, all from the American one. Pilots and controllers everywhere have since had to use exactly the same **words**.",
+      "wiki": "Tenerife airport disaster",
+      "youtube": "Tenerife airport disaster 1977 documentary",
+      "source": "https://en.wikipedia.org/wiki/Tenerife_airport_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-03-28-breakfast-in-yorkshire",
+      "date": "1977-03-28",
+      "topic": "film",
+      "text": "28 March saw **Yorkshire Television** and **Tyne Tees** put on the first breakfast television in Britain, as an experiment, for nine weeks. Yorkshire had ***Good Morning Calendar***, and the North East had ***Good Morning North***. The two went out at the same time, each in its own region. The rest of the country read about it in the newspaper, over breakfast. When the nine weeks were up, on 27 May, both programmes stopped, and the viewers went back to the **radio**. The rest of the country had to wait until **January 1983**. By that time a **sofa** had been found.",
+      "wiki": "1977 in British television",
+      "youtube": "Good Morning Calendar Yorkshire Television 1977 breakfast",
+      "source": "https://en.wikipedia.org/wiki/1977_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19770320/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Chanson d'Amour",
+          "by": "The Manhattan Transfer"
+        },
+        {
+          "pos": 2,
+          "title": "Knowing Me, Knowing You",
+          "by": "ABBA"
+        },
+        {
+          "pos": 3,
+          "title": "Sound and Vision",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 4,
+          "title": "When",
+          "by": "Showaddywaddy"
+        },
+        {
+          "pos": 5,
+          "title": "Going In with My Eyes Open",
+          "by": "David Soul"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 March 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 March 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19770318&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Network",
+          "by": "£75,434, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Rocky",
+          "by": "£3,303, week 11"
+        },
+        {
+          "pos": 3,
+          "title": "The Enforcer",
+          "by": "£1,420, week 12"
+        },
+        {
+          "pos": 4,
+          "title": "Carrie",
+          "by": "£1,394, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Boot Hill",
+    "developer": "Midway",
+    "publisher": "Midway",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "High noon, twice a minute",
+    "gameplay": "Two cowboys face each other across a desert, and each tries to **shoot** the other first. One stick moves your man about, and a second, shaped like the handle of a pistol, aims the gun and has a trigger. You have **six bullets**. Cactuses give you something to hide behind, until they are shot to pieces, and wagons roll up the middle at the worst possible moment. You can play against another person, or against the machine, which does not blink. The loser gets up again, and wants his **revenge**.",
+    "reception": "It came **11th** in a list of the most profitable American arcade games of its year.",
+    "impact": "It was the sequel to ***Gun Fight***, from **1975**, which had come to America from **Taito** in Japan as *Western Gun*.",
+    "wiki": "Boot Hill (video game)",
+    "youtube": "Boot Hill 1977 Midway arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Boot_Hill_(video_game)"
+  }
+};
+window.ALL_DATA['1977-04'] = {
+  "month": "1977-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-04-02-red-rum-third",
+      "date": "1977-04-02",
+      "topic": "sport",
+      "text": "2 April saw **Red Rum** win the **Grand National** for the third time, which no horse had done before, and none has done since. He had won in 1973 and 1974, and then come second twice, which his admirers felt was only politeness. He was now 12 years old. The leader, **Andy Pandy**, fell while well clear, and Red Rum, ridden by **Tommy Stack**, was left alone in front, and finished **25 lengths** ahead. **Charlotte Brew**, aged 21, became the first woman to ride in the race, and got as far as the 27th fence. Later that year Red Rum opened a rollercoaster, and switched on the Blackpool **Illuminations**.",
+      "wiki": "1977 Grand National",
+      "youtube": "Red Rum 1977 Grand National finish",
+      "source": "https://en.wikipedia.org/wiki/1977_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Red Rum"
+      ]
+    },
+    {
+      "id": "1977-04-03-jesus-of-nazareth",
+      "date": "1977-04-03",
+      "topic": "film",
+      "text": "3 April saw ITV begin ***Jesus of Nazareth***, directed by **Franco Zeffirelli**, with **Robert Powell** in the leading role. The rest of the cast included **Laurence Olivier**, **Peter Ustinov**, **Anne Bancroft** and **Rod Steiger**, so that it was sometimes hard to see the Holy Land for the Academy Awards. The producers had considered **Dustin Hoffman** and **Al Pacino** for the part. Powell hardly ever blinks, which was done on purpose. It was a great success. In America, **General Motors** had put up $3 million of the money, and then took fright when 18,000 letters of complaint arrived. It was shown all the **same**.",
+      "wiki": "Jesus of Nazareth (TV series)",
+      "youtube": "Jesus of Nazareth 1977 Robert Powell trailer",
+      "source": "https://en.wikipedia.org/wiki/Jesus_of_Nazareth_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-04-08-the-clash-album",
+      "date": "1977-04-08",
+      "topic": "music",
+      "text": "8 April saw the release of ***The Clash***, the first album by the group of that name. It took three weeks to record, and cost **£4,000**. **Joe Strummer** and **Mick Jones** wrote nearly all of it, including *White Riot*, *London's Burning* and *Janie Jones*. The drummer, **Terry Chimes**, had already decided to leave, and is named on the sleeve as **Tory Crimes**. It reached number 12 in Britain. The American branch of their record company would not release it until 1979, by which time there was a second album out already. One of the songs is called *I'm So Bored with the **USA***, which cannot have helped.",
+      "wiki": "The Clash (album)",
+      "youtube": "The Clash White Riot 1977",
+      "source": "https://en.wikipedia.org/wiki/The_Clash_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-04-12-citizen-smith",
+      "date": "1977-04-12",
+      "topic": "film",
+      "text": "12 April saw BBC1 try out ***Citizen Smith***, a comedy by a new writer, **John Sullivan**. **Robert Lindsay** plays **Wolfie Smith**, who wears a beret and an Afghan coat, and leads the **Tooting Popular Front**, whose membership is a small bunch of his friends. It wants power for the people, and freedom for Tooting. In the meantime he rides a scooter and lives in a room at the house of his girlfriend's parents, where her father takes the view of most governments towards revolutionaries. Sullivan went on to write *Only Fools and **Horses***.",
+      "wiki": "Citizen Smith",
+      "youtube": "Citizen Smith Robert Lindsay Power to the People",
+      "source": "https://en.wikipedia.org/wiki/Citizen_Smith",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-04-13-league-cup-final-third-match",
+      "date": "1977-04-13",
+      "topic": "sport",
+      "text": "13 April saw the **League Cup** final completed, a month after it had been started. **Aston Villa** and **Everton** had drawn 0–0 at Wembley, and 1–1 in Sheffield, where Everton scored both of the goals. This third match was at **Old Trafford**. The Villa centre-half, **Chris Nicholl**, who was not known for it, scored from **40 yards**. **Brian Little** made it 3–2 almost at the end, when people were beginning to look at their diaries. Villa became the first team to win the competition three times. No other final of the League Cup has ever needed three matches, and it was generally felt that two had been **enough**.",
+      "wiki": "1977 Football League Cup final",
+      "youtube": "Aston Villa Everton 1977 League Cup final Chris Nicholl goal",
+      "source": "https://en.wikipedia.org/wiki/1977_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1977-04-18-snooker-at-the-crucible",
+      "date": "1977-04-18",
+      "topic": "sport",
+      "text": "18 April saw the **World Snooker Championship** begin at the **Crucible Theatre** in Sheffield, where it has been held every year since. **Mike Watterson**, a promoter, had put the two together. There were 980 seats, and more than **20,000** tickets were sold in 13 days, to people who then had to sit in the dark and not cough. The champion, **Ray Reardon**, lost to **John Spencer**, who went on to beat **Cliff Thorburn**, of Canada, by 25 frames to 21. Spencer was the first champion to use a cue that came apart in the **middle**. It did not do so until he had finished.",
+      "wiki": "1977 World Snooker Championship",
+      "youtube": "1977 World Snooker Championship Crucible John Spencer Thorburn",
+      "source": "https://en.wikipedia.org/wiki/1977_World_Snooker_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-04-20-annie-hall",
+      "date": "1977-04-20",
+      "topic": "film",
+      "text": "20 April saw ***Annie Hall*** open in America. **Woody Allen** plays **Alvy Singer**, a comedian in New York, who is trying to work out why he and **Annie**, played by **Diane Keaton**, did not stay together. The part was written for her. Allen's earlier films had been a succession of jokes. This one was as well, but the jokes were unhappy. It won four **Academy Awards**, including best picture. Keaton's clothes in the film, which were a man's tie, a waistcoat and very wide trousers, were soon being worn by women who had not realised that they would need the **hat**.",
+      "wiki": "Annie Hall",
+      "youtube": "Annie Hall 1977 trailer Woody Allen Diane Keaton",
+      "source": "https://en.wikipedia.org/wiki/Annie_Hall",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-04-22-top-gear-begins",
+      "date": "1977-04-22",
+      "topic": "film",
+      "text": "22 April saw the first edition of ***Top Gear***, a motoring programme from the BBC's Pebble Mill studios in **Birmingham**. It came out once a month, lasted half an hour, and could be seen only in the Midlands, where the cars were made. The presenters were **Angela Rippon**, who read the news, and **Tom Coyne**. There were reviews of cars, advice for the buyer, and a certain amount on **road safety**. In 1978 it was offered to BBC2, and it ran until 2001. It was then started again on different lines, and road safety was found to have been left **behind**.",
+      "wiki": "Top Gear (1977 TV series)",
+      "youtube": "Top Gear 1977 Angela Rippon Tom Coyne",
+      "source": "https://en.wikipedia.org/wiki/Top_Gear_(1977_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-04-26-studio-54-opens",
+      "date": "1977-04-26",
+      "topic": "music",
+      "text": "26 April saw **Studio 54** open its doors in New York, or at least open them a little. **Steve Rubell** and **Ian Schrager** had taken over an old opera house, latterly a television studio, on West 54th Street, and left the lights and the scenery machinery where they were. About **2,000** people a night were let in during the first month, and the remainder stood on the pavement being told that they were not. A picture of **Bianca Jagger** on a white horse, inside, went round the world. It is a theatre again now. You may get in simply by buying a **ticket**.",
+      "wiki": "Studio 54",
+      "youtube": "Studio 54 nightclub 1977 documentary",
+      "source": "https://en.wikipedia.org/wiki/Studio_54",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-04-29-british-aerospace",
+      "date": "1977-04-29",
+      "topic": "business",
+      "text": "29 April saw four companies turned into one, belonging to the government, and called **British Aerospace**. They were the **British Aircraft Corporation**, **Scottish Aviation**, and the two halves of **Hawker Siddeley**. An Act of Parliament had required it, and shipbuilding was to be nationalised in the same way. It was among the last large industries to be taken over. By February 1981 there was another government, which began to sell it off again, and there were more than three times as many people wanting shares as there were **shares**. The aeroplanes had taken no part in the **discussion**.",
+      "wiki": "British Aerospace",
+      "youtube": "British Aerospace 1977 nationalisation history",
+      "source": "https://en.wikipedia.org/wiki/British_Aerospace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1977-04-30-superstar-graham-champion",
+      "date": "1977-04-30",
+      "topic": "wrestling",
+      "text": "30 April saw **Bruno Sammartino** lose the championship of the World Wide Wrestling Federation in **Baltimore**, to **Superstar Billy Graham**. Graham pinned him while resting both of his feet on the **ropes**, which is not allowed, and which everyone in the building could see apart from the referee. Sammartino had asked to be relieved of it. He was tired, and had injuries. He had been champion for more than three years this time, and for seven and a half the time before. His family had come from Italy after the war. No one has held the title for as long as he did, or is ever likely to be **allowed** to.",
+      "wiki": "1977 in professional wrestling",
+      "youtube": "Superstar Billy Graham beats Bruno Sammartino 1977 Baltimore",
+      "source": "https://en.wikipedia.org/wiki/1977_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bruno Sammartino"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19770417/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Knowing Me, Knowing You",
+          "by": "ABBA"
+        },
+        {
+          "pos": 2,
+          "title": "Red Light Spells Danger",
+          "by": "Billy Ocean"
+        },
+        {
+          "pos": 3,
+          "title": "I Don't Want to Put a Hold on You",
+          "by": "Berni Flint"
+        },
+        {
+          "pos": 4,
+          "title": "Free",
+          "by": "Deniece Williams"
+        },
+        {
+          "pos": 5,
+          "title": "Going In with My Eyes Open",
+          "by": "David Soul"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (22–24 April 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 22–24 April 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19770422&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Airport '77",
+          "by": "£39,097, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "The Eagle Has Landed",
+          "by": "£26,912, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Network",
+          "by": "£4,464, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Triple Hunt",
+    "developer": "Owen Rubin",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Light gun",
+    "headline": "Witches, bears, raccoons",
+    "gameplay": "This one is in **two** pieces. The screen stands in one cabinet, and you stand some way off at the other, which has a large **gun** fixed to it. You shoot at witches, bears or raccoons until the clock runs out. There is no limit on ammunition, so the approach may be as careless as you like. The three games are all inside the same machine, but only one can be played at a time. If the owner of the arcade wishes to change it, he must replace the painted panels and throw a **switch**. The animals are said not to have noticed any difference.",
+    "reception": "It was shown for the first time at a **banquet** for Atari's distributors, on 22 March.",
+    "impact": "It is remembered chiefly by those who had to find room for it. The programmer, **Owen Rubin**, wrote more games for Atari.",
+    "wiki": "Triple Hunt",
+    "youtube": "Triple Hunt Atari 1977 arcade gun game",
+    "source": "https://en.wikipedia.org/wiki/Triple_Hunt"
+  }
+};
+window.ALL_DATA['1977-05'] = {
+  "month": "1977-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-05-03-hms-invincible-launched",
+      "date": "1977-05-03",
+      "topic": "politics",
+      "text": "3 May saw the Queen launch **HMS Invincible** at **Barrow-in-Furness**. She was the seventh ship of the name, which would suggest that it is not to be relied upon. The Navy had been told that it was to have no more large aircraft carriers, and so this one was described as being for use against **submarines**. She was used as an aircraft carrier all the same, in the Falklands War in 1982. The government had just agreed to sell her to **Australia**, and thought again. The Argentine newspapers reported several times that she had been sunk. She went for scrap in **2011**, quite intact.",
+      "wiki": "HMS Invincible (R05)",
+      "youtube": "HMS Invincible launch 1977 Barrow Queen",
+      "source": "https://en.wikipedia.org/wiki/HMS_Invincible_(R05)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-05-07-eurovision-wembley",
+      "date": "1977-05-07",
+      "topic": "music",
+      "text": "7 May saw the **Eurovision Song Contest** held at Wembley, five weeks late, because the BBC's cameramen and technicians had been on **strike**. **Angela Rippon** was the presenter. Britain sent **Lynsey de Paul** and **Mike Moran**, with a song named *Rock Bottom*, about how one ought not to be gloomy when things are at their worst. They had written it for another group, and had not known that it had been entered. It came second. France won for the fifth time, with **Marie Myriam** and *L'oiseau et l'enfant*, which is about a bird and a child. France has been waiting for a sixth **ever since**.",
+      "wiki": "Eurovision Song Contest 1977",
+      "youtube": "Lynsey de Paul Mike Moran Rock Bottom Eurovision 1977",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1977",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Rock Bottom (Lynsey de Paul and Mike Moran song)",
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-05-07-downing-street-summit",
+      "date": "1977-05-07",
+      "topic": "politics",
+      "text": "7 May saw the leaders of the seven richest democracies meet at **10 Downing Street** for two days, with **James Callaghan** in the chair. It was the first time that they had met with **Jimmy Carter**, who had been President of the United States since January. **Valéry Giscard d'Estaing** and **Helmut Schmidt** had begun these gatherings two years earlier, because they were tired of large formal conferences, and wished for a small informal one. The President of the **European Commission**, Roy Jenkins, was invited to a part of it. It has been held every year since. It is now a large formal **conference**.",
+      "wiki": "3rd G7 summit",
+      "youtube": "London economic summit 1977 Carter Callaghan Downing Street",
+      "source": "https://en.wikipedia.org/wiki/3rd_G7_summit",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Roy Jenkins"
+      ]
+    },
+    {
+      "id": "1977-05-10-joan-crawford",
+      "date": "1977-05-10",
+      "topic": "deaths",
+      "text": "10 May saw the death of **Joan Crawford** in New York. She had been born **Lucille LeSueur**, in San Antonio, and began as a dancer. She went to MGM in 1925, won an Academy Award in 1946 for ***Mildred Pierce***, and by her fourth marriage acquired a large interest in **Pepsi-Cola**. She sat on its board, and travelled 100,000 miles a year on its behalf. Her will left nothing to two of her four children, \\\"for reasons which are well known to them\\\". One of the two, **Christina**, then published a book called ***Mommie Dearest***, and made the reasons known to everyone **else**.",
+      "wiki": "Joan Crawford",
+      "youtube": "Joan Crawford tribute film career",
+      "source": "https://en.wikipedia.org/wiki/Joan_Crawford",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-05-11-sakaguchi-world-league",
+      "date": "1977-05-11",
+      "topic": "wrestling",
+      "text": "11 May saw **Seiji Sakaguchi** win the **World League**, the main tournament of New Japan Pro-Wrestling, in **Tokyo**. He beat **The Masked Superstar** in the final. Sakaguchi had been the judo champion of all Japan in 1965, and went into professional wrestling two years later. The man beneath the mask was an American, **Bill Eadie**. He was to do still better in the following decade, under black leather and face paint, as **Ax**, one half of **Demolition**, and so went through nearly the whole of a distinguished career without the general public finding out what he looked **like**.",
+      "wiki": "Seiji Sakaguchi",
+      "youtube": "Seiji Sakaguchi Masked Superstar 1977 World League",
+      "source": "https://en.wikipedia.org/wiki/Seiji_Sakaguchi",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1977 in professional wrestling",
+        "Ax (wrestler)"
+      ]
+    },
+    {
+      "id": "1977-05-21-fa-cup-greenhoff",
+      "date": "1977-05-21",
+      "topic": "sport",
+      "text": "21 May saw **Manchester United** beat **Liverpool** 2–1 in the **FA Cup** final. All three goals came within five minutes, early in the second half. **Stuart Pearson** scored for United, and **Jimmy Case** for Liverpool. Then **Lou Macari** had a shot which was going somewhere else, and it struck **Jimmy Greenhoff** on the chest, and went in. It was a very expensive chest. Liverpool had already won the league, and were to play for the European Cup four days later, so they could have had all three. No English club managed it until **1999**. That was Manchester **United** too.",
+      "wiki": "1977 FA Cup final",
+      "youtube": "1977 FA Cup final Manchester United Liverpool goals",
+      "source": "https://en.wikipedia.org/wiki/1977_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-05-21-glasgow-subway-closes",
+      "date": "1977-05-21",
+      "topic": "business",
+      "text": "21 May saw the **Glasgow Subway** closed for rebuilding, eight days earlier than intended, because more cracks had been noticed in the roof at **Govan Cross**. It had opened in **1896**, and is the third oldest underground railway in the world, after London's and Budapest's. Most of the trains dated from 1896 as well. They had two carriages, with red leather in the front one, and brown leather in the back, where you could smoke. It reopened in 1980 with orange trains, and the newspapers called it the **Clockwork Orange**. People in Glasgow went on calling it the **Subway**.",
+      "wiki": "Glasgow Subway",
+      "youtube": "Glasgow Subway 1977 old trains closure",
+      "source": "https://en.wikipedia.org/wiki/Glasgow_Subway",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1977-05-25-liverpool-european-cup",
+      "date": "1977-05-25",
+      "topic": "sport",
+      "text": "25 May saw **Liverpool** win the **European Cup** for the first time, by beating **Borussia Mönchengladbach** 3–1 in Rome. **Terry McDermott** scored first, and **Allan Simonsen** equalised. The second came from the head of **Tommy Smith**, a defender of a sort usually kept at the other end, and **Phil Neal** got the third with a penalty. They had lost the FA Cup final four days earlier. **Bob Paisley** became the first manager to win the UEFA Cup and the European Cup in successive years. **Kevin Keegan** then left for **Hamburg**, and Liverpool spent some of the money on Kenny **Dalglish**.",
+      "wiki": "1977 European Cup final",
+      "youtube": "Liverpool Borussia Monchengladbach 1977 European Cup final Rome",
+      "source": "https://en.wikipedia.org/wiki/1977_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Kevin Keegan",
+        "Kenny Dalglish"
+      ]
+    },
+    {
+      "id": "1977-05-25-star-wars-opens",
+      "date": "1977-05-25",
+      "topic": "film",
+      "text": "25 May saw ***Star Wars*** open in a small number of American cinemas. **George Lucas** had written and directed it, with **Mark Hamill**, **Harrison Ford**, **Carrie Fisher** and **Alec Guinness**. Much of it had been made at **Elstree**, in Hertfordshire. It had gone $3 million over its budget, and few people thought that it would do well. Lucas spoke so little to the actors that they mainly recalled two instructions, which were \\\"faster\\\" and \\\"more intense\\\". The audiences came back, and brought others. Britain was told that it would have to wait until **December**, and took it rather **well**.",
+      "wiki": "Star Wars (film)",
+      "youtube": "Star Wars 1977 original trailer",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-05-27-god-save-the-queen",
+      "date": "1977-05-27",
+      "topic": "music",
+      "text": "27 May saw the **Sex Pistols** release ***God Save the Queen***, in the month before the Jubilee. It was not the usual one. The BBC would not play it, and nor would the independent stations. On 7 June the group hired a boat called the ***Queen Elizabeth***, and performed on the Thames near the Houses of Parliament. The police were waiting when it docked, and arrested **11** people, including the manager, **Malcolm McLaren**. The record was number one in the *New Musical Express*, but only number two in the chart used by the BBC. There are still people who would like to see that **count**.",
+      "wiki": "God Save the Queen (Sex Pistols song)",
+      "youtube": "Sex Pistols God Save the Queen Thames boat 1977",
+      "source": "https://en.wikipedia.org/wiki/God_Save_the_Queen_(Sex_Pistols_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19770515/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Don't Want to Talk About It/First Cut Is the Deepest",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 2,
+          "title": "Free",
+          "by": "Deniece Williams"
+        },
+        {
+          "pos": 3,
+          "title": "Ain't Gonna Bump No More",
+          "by": "Joe Tex"
+        },
+        {
+          "pos": 4,
+          "title": "The Shuffle",
+          "by": "Van McCoy"
+        },
+        {
+          "pos": 5,
+          "title": "Lucille",
+          "by": "Kenny Rogers"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (20–22 May 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 20–22 May 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19770520&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Airport '77",
+          "by": "£30,075, week 8"
+        },
+        {
+          "pos": 2,
+          "title": "The Eagle Has Landed",
+          "by": "£10,765, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Canyon Bomber",
+    "developer": "Wendi Allen",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Bombing",
+    "headline": "One button, and gravity",
+    "gameplay": "You are in an airship, or a biplane, crossing a **canyon** full of round rocks with numbers on them. There is no steering. The machine flies itself, and your entire responsibility is one **button**, which drops a bomb. The bomb destroys rocks, and you score whatever was written on them. In the beginning it is almost impossible to miss. Then the canyon empties, the gaps grow, and it becomes almost impossible not to. After three bombs that hit nothing at all, you are finished. An opponent is doing the same thing, usually from the other direction, and generally to the rock that you had **wanted**.",
+    "reception": "The programmer made it from a modified ***Sprint 2*** circuit board, and squeezed it into **2K** of memory.",
+    "impact": "**David Crane**, who later wrote *Pitfall!*, turned it into a cartridge for the **Atari** console in 1979.",
+    "wiki": "Canyon Bomber",
+    "youtube": "Canyon Bomber Atari arcade 1977 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Canyon_Bomber"
+  }
+};
+window.ALL_DATA['1977-06'] = {
+  "month": "1977-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-06-04-scotland-at-wembley",
+      "date": "1977-06-04",
+      "topic": "sport",
+      "text": "4 June saw **Scotland** beat **England** 2–1 at **Wembley**, and win the British Home Championship for the second year running. When it finished, a very large number of Scottish supporters came over the barriers to express their satisfaction in person. Extensive **damage** was done to the stadium, and there was trouble all over London until late at night. The England manager was **Don Revie**, whose team had just lost to **Wales** at home as well, and has not done so since. He was seen to be thinking about his **future**. The tournament had less of one, and was stopped in 1984.",
+      "wiki": "1976–77 British Home Championship",
+      "youtube": "England Scotland 1977 Wembley pitch invasion goalposts",
+      "source": "https://en.wikipedia.org/wiki/1976–77_British_Home_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Don Revie"
+      ]
+    },
+    {
+      "id": "1977-06-07-silver-jubilee",
+      "date": "1977-06-07",
+      "topic": "politics",
+      "text": "7 June saw the main celebrations of the Queen's **Silver Jubilee**, for 25 years on the throne. The evening before, she had lit a bonfire at **Windsor**, and others were lit in turn across the whole country. On the day itself, crowds lined the route to **St Paul's Cathedral**, where **Jimmy Carter** was among the guests. There were parties in a great many **streets**, with trestle tables down the middle. During that summer she and Prince Philip visited **36 counties** in three months, and in Lancashire a million people came to look. Australia had already issued a 50 cent **coin**, with 25 crowns on it.",
+      "wiki": "Silver Jubilee of Elizabeth II",
+      "youtube": "Silver Jubilee 1977 street parties Queen procession",
+      "source": "https://en.wikipedia.org/wiki/Silver_Jubilee_of_Elizabeth_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-06-10-apple-ii-on-sale",
+      "date": "1977-06-10",
+      "topic": "tech",
+      "text": "10 June saw the **Apple II** go on sale. **Steve Wozniak** had designed it. The company's first computer had been a bare circuit board, and the customer was left to find a box. This one came in a plastic case with a keyboard already attached, and could show things in **colour**. It was one of three such machines that year, with the **Commodore PET** and the Tandy **TRS-80**, and they were the first that could be bought by ordinary people and simply switched on. It remained in production, in one form or another, until **1993**. In 1977 it was not yet clear what it was **for**.",
+      "wiki": "Apple II",
+      "youtube": "Apple II 1977 introduction Wozniak Jobs",
+      "source": "https://en.wikipedia.org/wiki/Apple_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Commodore PET",
+        "TRS-80"
+      ]
+    },
+    {
+      "id": "1977-06-11-david-von-erich",
+      "date": "1977-06-11",
+      "topic": "wrestling",
+      "text": "11 June saw the first match of **David Von Erich**, aged 18, in Texas. His father was **Fritz Von Erich**, whose real name was Jack **Adkisson**, and who had put on the name for the ring. He now owned the wrestling in Dallas, and had several sons of a suitable size. They wrestled as **Von Erichs** too, which made it a good deal simpler to print the posters. David had a hot temper, and gave interviews that people remembered, and was thought to be the one to watch. He died in 1984, aged **25**, on a tour of **Japan**.",
+      "wiki": "1977 in professional wrestling",
+      "youtube": "David Von Erich wrestling Texas",
+      "source": "https://en.wikipedia.org/wiki/1977_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "David Von Erich",
+        "Von Erich family"
+      ]
+    },
+    {
+      "id": "1977-06-12-supremes-farewell",
+      "date": "1977-06-12",
+      "topic": "music",
+      "text": "12 June saw **The Supremes** give their last concert, at the Theatre Royal, **Drury Lane**, in London. They had started in **Detroit** 18 years before. **Diana Ross** had left long ago, and **Mary Wilson** was the only one of the first members still there. She was now leaving to sing by herself. The other two, **Scherrie Payne** and **Susaye Greene**, found a replacement and proposed to carry on. **Motown** considered this, and decided that a group of Supremes with none of the Supremes in it was one too **few**. The question has not troubled many other groups **since**.",
+      "wiki": "The Supremes",
+      "youtube": "The Supremes 1977 Drury Lane farewell concert",
+      "source": "https://en.wikipedia.org/wiki/The_Supremes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-06-17-wimbledon-fc-elected",
+      "date": "1977-06-17",
+      "topic": "sport",
+      "text": "17 June saw **Wimbledon** elected to the **Football League**, in place of **Workington**, who had finished at the bottom of the Fourth Division and were voted out. In those days nothing was automatic, and the other clubs decided the matter among themselves. Wimbledon had won the **Southern League** three times running. They were in the First Division by **1986**, which was faster than the First Division would have liked. In 1988 they won the FA Cup, by beating **Liverpool**. In 2003 the club moved to **Milton Keynes**, and its supporters stayed where they were, and started **again**.",
+      "wiki": "Wimbledon F.C.",
+      "youtube": "Wimbledon FC history Football League 1977",
+      "source": "https://en.wikipedia.org/wiki/Wimbledon_F.C.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-06-20-alternative-3",
+      "date": "1977-06-20",
+      "topic": "film",
+      "text": "20 June saw ITV show ***Alternative 3***, in which it was revealed that scientists had been disappearing because they were being sent to **Mars**. The Earth, it explained, was about to become uninhabitable, and a few suitable people were being moved out by way of the **Moon**. The presenter was **Tim Brinton**, who had been a newsreader. All the others were actors, and their names appeared at the end. It had been intended for **April Fools' Day**, but was put back nearly three months, by when people had relaxed. Some viewers believe it yet. They point out that the actors **would** say that.",
+      "wiki": "Alternative 3",
+      "youtube": "Alternative 3 1977 Anglia Television",
+      "source": "https://en.wikipedia.org/wiki/Alternative_3",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-06-20-grunwick-pickets",
+      "date": "1977-06-20",
+      "topic": "politics",
+      "text": "20 June saw one more week begin outside **Grunwick**, a company in north-west London that developed holiday photographs by post. A number of the staff, most of them **Asian women** from East Africa, had been on strike since the previous summer for the right to join a union. **Jayaben Desai** led them. Thousands of trade unionists now came to stand with them, including miners from Yorkshire with **Arthur Scargill**, and there were fights with the police every day. In all, **550** people were arrested. An inquiry under **Lord Scarman** recommended that the strikers should be taken back. The company declined, and they never **were**.",
+      "wiki": "Grunwick dispute",
+      "youtube": "Grunwick dispute 1977 Jayaben Desai pickets",
+      "source": "https://en.wikipedia.org/wiki/Grunwick_dispute",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19770619/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Show You the Way to Go",
+          "by": "The Jacksons"
+        },
+        {
+          "pos": 2,
+          "title": "Lucille",
+          "by": "Kenny Rogers"
+        },
+        {
+          "pos": 3,
+          "title": "So You Win Again",
+          "by": "Hot Chocolate"
+        },
+        {
+          "pos": 4,
+          "title": "A Star Is Born (Evergreen)",
+          "by": "Barbra Streisand"
+        },
+        {
+          "pos": 5,
+          "title": "I Don't Want to Talk About It/First Cut Is the Deepest",
+          "by": "Rod Stewart"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (17–19 June 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 June 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19770617&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Freaky Friday",
+          "by": "£283,577, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Super Bug",
+    "developer": "Wendi Allen",
+    "publisher": "Kee Games",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "A Beetle, in yellow",
+    "gameplay": "You drive a **Volkswagen Beetle**, seen from straight above, round a road that is much larger than the screen. That was new. In most driving games you could see the whole track at once, like a dinner plate. Here the car stays in the middle and the road slides past beneath it, in **any** direction, so you do not know what is round the corner until you are on it. There are things to avoid. When the fuel runs out, so do you. The picture is black and white, but the car is **yellow**, because there is a piece of yellow plastic stuck to the glass exactly where it sits.",
+    "reception": "It was still among the five most profitable American arcade games in **1978**.",
+    "impact": "***Fire Truck***, for two people in one vehicle, was made from it the next year. It was **Wendi Allen's** first game, and took nine months.",
+    "wiki": "Super Bug (video game)",
+    "youtube": "Super Bug 1977 Kee Games arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Super_Bug_(video_game)",
+    "also": [
+      "Fire Truck (video game)"
+    ]
+  }
+};
+window.ALL_DATA['1977-07'] = {
+  "month": "1977-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-07-01-virginia-wade-wimbledon",
+      "date": "1977-07-01",
+      "topic": "sport",
+      "text": "1 July saw **Virginia Wade** win the women's singles at **Wimbledon**, at the 16th time of asking, and nine days before her 32nd birthday. She had never been in the final before. She beat **Chris Evert**, the champion, in the semi-final, and then **Betty Stöve**, of the Netherlands, in three sets. It was the hundredth year of the championships, and the Queen came to watch, which she had not done since **1962**. No British woman has won it since. Those who like to feel that things might have been arranged pointed to the **Jubilee**, but she had dropped a set on the way, and that is not how one arranges **things**.",
+      "wiki": "Virginia Wade",
+      "youtube": "Virginia Wade wins Wimbledon 1977 Queen",
+      "source": "https://en.wikipedia.org/wiki/Virginia_Wade",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-07-04-docherty-sacked",
+      "date": "1977-07-04",
+      "topic": "sport",
+      "text": "4 July saw **Manchester United** dismiss their manager, **Tommy Docherty**, six weeks after he had won them the FA Cup. It had come out that he was having an affair with **Mary Brown**, the wife of the club's physiotherapist, and the directors did not regard this as part of his duties. **Dave Sexton** took over, exactly as he had once followed Docherty at Chelsea. Docherty went to **Derby County** in September, and managed 13 clubs in his career altogether. He married Mary in **1988**, and they were together until he died, in 2020. It was the longest engagement that he ever **had**.",
+      "wiki": "Tommy Docherty",
+      "youtube": "Tommy Docherty sacked Manchester United 1977 Mary Brown",
+      "source": "https://en.wikipedia.org/wiki/Tommy_Docherty",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-07-06-pink-floyd-montreal",
+      "date": "1977-07-06",
+      "topic": "music",
+      "text": "6 July saw **Pink Floyd** finish a long tour at the Olympic Stadium in **Montreal**. They were not used to playing in stadiums, and did not like them. **Roger Waters** had taken to arriving by himself and leaving by himself. Some people in the front row were so noisy, and so keen, that in the end he **spat** at one of them. He thought about this afterwards, and about what it was that lay between him and the audience, and it gave him the idea for ***The Wall***, which came out in 1979, and sold in enormous numbers. The man in the front row has not been offered a **percentage**.",
+      "wiki": "Pink Floyd",
+      "youtube": "Pink Floyd Montreal 1977 Olympic Stadium Animals tour",
+      "source": "https://en.wikipedia.org/wiki/Pink_Floyd",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-07-07-spy-who-loved-me",
+      "date": "1977-07-07",
+      "topic": "film",
+      "text": "7 July saw **Princess Anne** at the Odeon, Leicester Square, for the first showing of ***The Spy Who Loved Me***, the tenth **James Bond** film. **Roger Moore** joins forces with a Russian agent, played by **Barbara Bach**, against **Curt Jurgens**, who lives beneath the sea, and wishes everyone else to. There is a car which turns into a submarine, and a large man with steel teeth, named **Jaws**. No studio was big enough to hold the inside of a supertanker, so they built one at **Pinewood**. Bond escapes from every situation, except one with a very bad pun, which he makes **himself**.",
+      "wiki": "The Spy Who Loved Me (film)",
+      "youtube": "The Spy Who Loved Me 1977 trailer Roger Moore",
+      "source": "https://en.wikipedia.org/wiki/The_Spy_Who_Loved_Me_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-07-09-duel-in-the-sun",
+      "date": "1977-07-09",
+      "topic": "sport",
+      "text": "9 July saw **Tom Watson** beat **Jack Nicklaus** by one stroke, to win golf's **Open Championship** at **Turnberry**, in Scotland, under a clear sky. The two of them had played together for the last two rounds, and left all the others so far behind that they were in effect in a different tournament. Nicklaus was two strokes ahead with six holes to play. Watson drew level at the 15th, with a putt from off the green, and went ahead at the 17th. It is known as the **Duel in the Sun**, and the 18th hole has been named after it. In Scotland the second word is the **remarkable** one.",
+      "wiki": "1977 Open Championship",
+      "youtube": "1977 Open Turnberry Watson Nicklaus Duel in the Sun",
+      "source": "https://en.wikipedia.org/wiki/1977_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-07-11-gay-news-blasphemy",
+      "date": "1977-07-11",
+      "topic": "politics",
+      "text": "11 July saw a jury at the **Old Bailey** find the newspaper ***Gay News*** guilty of **blasphemous libel**. It had printed a poem by **James Kirkup**, in which a Roman centurion describes his love for the dead Christ in some detail. **Mary Whitehouse** had brought the case herself. **John Mortimer** was one of those defending. The paper was fined £1,000, and its editor, **Denis Lemon**, £500, with a suspended sentence of nine months. It was the last successful prosecution for blasphemy in the country. Kirkup did not think much of the **poem**. Without the trial, very few people would have had an opinion on **it**.",
+      "wiki": "Whitehouse v Lemon",
+      "youtube": "Gay News trial 1977 Mary Whitehouse Denis Lemon",
+      "source": "https://en.wikipedia.org/wiki/Whitehouse_v_Lemon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-07-12-revie-quits-england",
+      "date": "1977-07-12",
+      "topic": "sport",
+      "text": "12 July saw the readers of the *Daily Mail* learn that **Don Revie** was giving up as manager of **England**, in order to manage the **United Arab Emirates**. The Football Association learned it in the same way. He was to have **£340,000** over four years. England were in the middle of trying to qualify for the World Cup, and it was not going well. The FA banned him from English football for **ten years**. He took them to court, and won, although the judge was so rude about him that it was hard to **tell**. **Ron Greenwood** was brought in, and won both of the remaining matches, and it was too late.",
+      "wiki": "Don Revie",
+      "youtube": "Don Revie quits England 1977 United Arab Emirates",
+      "source": "https://en.wikipedia.org/wiki/Don_Revie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-07-13-new-york-blackout",
+      "date": "1977-07-13",
+      "topic": "science",
+      "text": "13 July saw **lightning** strike the power lines north of **New York**, several times, in the middle of a heat wave. The switches did not behave as they should, and by a little after half past nine the entire city was dark. At Shea Stadium the baseball stopped, and the organist played *White Christmas*. Elsewhere it was less good-humoured. Shops were looted in **31** districts, some were set on fire, and about **4,500** people were arrested. The damage was put at $300 million. There had been a blackout in **1965** too, and there was to be one in 2003, but nothing of this sort happened in either. The baseball was finished in **September**.",
+      "wiki": "New York City blackout of 1977",
+      "youtube": "New York blackout 1977 news report",
+      "source": "https://en.wikipedia.org/wiki/New_York_City_blackout_of_1977",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-07-17-i-feel-love",
+      "date": "1977-07-17",
+      "topic": "music",
+      "text": "17 July saw **Donna Summer** go to number one with ***I Feel Love***. **Giorgio Moroder** and **Pete Bellotte** were making a record with her on which each song was to belong to a different period of the century, and this was the **future**. All of it apart from the voice was done by a **synthesiser**. The company put it on the back of a single at first, where it was thought that it could do no harm. It stayed at the top for four weeks. A good deal of the dance music made since then is descended from it, and one can generally hear the **resemblance**.",
+      "wiki": "I Feel Love",
+      "youtube": "Donna Summer I Feel Love 1977",
+      "source": "https://en.wikipedia.org/wiki/I_Feel_Love",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1977 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19770717/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Feel Love",
+          "by": "Donna Summer"
+        },
+        {
+          "pos": 2,
+          "title": "So You Win Again",
+          "by": "Hot Chocolate"
+        },
+        {
+          "pos": 3,
+          "title": "Ma Baker",
+          "by": "Boney M."
+        },
+        {
+          "pos": 4,
+          "title": "Fanfare for the Common Man",
+          "by": "Emerson, Lake & Palmer"
+        },
+        {
+          "pos": 5,
+          "title": "Angelo",
+          "by": "Brotherhood of Man"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (22–24 July 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 22–24 July 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19770722&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Spy Who Loved Me",
+          "by": "£932,034, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Smokey and the Bandit",
+          "by": "£858,816, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Sinbad and the Eye of the Tiger",
+          "by": "£300,035, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "A Bridge Too Far",
+          "by": "£51,968, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Islands in the Stream",
+          "by": "£20,520, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Circus",
+    "developer": "Exidy",
+    "publisher": "Exidy",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Action",
+    "headline": "Clowns, fired at balloons",
+    "gameplay": "Along the top of the screen go three rows of coloured **balloons**. At the bottom is a **seesaw**, which you push from side to side, with a clown on one end. A second clown jumps from a platform. If you can get the seesaw under him, he lands on the empty end, and the first clown is thrown up into the balloons, and bursts some. Then he has to be caught in turn. The more squarely one lands, the **higher** the other goes. If you miss, he does not bounce. It is the only game of its year in which a mistake has to be scraped **up**.",
+    "reception": "It took the idea of ***Breakout***, and put clowns where the ball had been.",
+    "impact": "Other companies in America and Japan copied it under a great many **names**. **Taito** sold the real one in Japan.",
+    "wiki": "Circus (video game)",
+    "youtube": "Circus 1977 Exidy arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Circus_(video_game)"
+  }
+};
+window.ALL_DATA['1977-08'] = {
+  "month": "1977-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-08-10-dalglish-to-liverpool",
+      "date": "1977-08-10",
+      "topic": "sport",
+      "text": "10 August saw **Liverpool** pay Celtic **£440,000** for **Kenny Dalglish**, which was the most that one British club had ever given another. He was 26, and was to take the place of **Kevin Keegan**, who had gone to Hamburg. It might have been an awkward thing to be asked to do. In the event he won six league championships and three European Cups with Liverpool as a player, and later managed them as **well**. It is still thought to have been one of the best purchases that a football club has made. Celtic have never been heard to **discuss** it.",
+      "wiki": "Kenny Dalglish",
+      "youtube": "Kenny Dalglish signs for Liverpool 1977",
+      "source": "https://en.wikipedia.org/wiki/Kenny_Dalglish",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in the United Kingdom",
+        "Kevin Keegan"
+      ]
+    },
+    {
+      "id": "1977-08-10-hogan-first-match",
+      "date": "1977-08-10",
+      "topic": "wrestling",
+      "text": "10 August saw a young bass player, **Terry Bollea**, have his first professional wrestling match, against **Brian Blair**, in Fort Myers, **Florida**. He had been in a band named **Ruckus**, and some wrestlers who came to hear it had noticed the size of him. He was sent to be trained by **Hiro Matsuda**, who broke his leg on the first day. After ten weeks he came back, and when Matsuda tried to do it again, he blocked it. He was soon put in a mask and called the **Super Destroyer**. The name of **Hulk Hogan** came later, and the mask was not **missed**.",
+      "wiki": "Hulk Hogan",
+      "youtube": "Hulk Hogan early career Florida 1977 Hiro Matsuda",
+      "source": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-08-11-boycott-hundredth",
+      "date": "1977-08-11",
+      "topic": "sport",
+      "text": "11 August saw **Geoffrey Boycott** score his **hundredth** century, against **Australia**, at Headingley, in Leeds, which was his home ground and quite full. No cricketer had ever reached that number in a Test match before. He got there with a drive for four off **Greg Chappell**. He was batting when the match began, and still about when it finished. He had stayed away from the England team for some years by his own choice, and had only just **returned**. He finished the series with an average of 147. No one, of course, had **counted**.",
+      "wiki": "Geoffrey Boycott",
+      "youtube": "Geoffrey Boycott 100th century Headingley 1977",
+      "source": "https://en.wikipedia.org/wiki/Geoffrey_Boycott",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-08-12-windsor-castle-last-voyage",
+      "date": "1977-08-12",
+      "topic": "business",
+      "text": "12 August saw the **Windsor Castle** leave **Southampton** for Cape Town for the last time. The ships of the **Union-Castle Line**, which carried the post to South Africa, always left on the same day of the week, at the same hour. It was four o'clock on a **Thursday**, until 1965, when it was altered to one o'clock on a Friday. The jumbo jet took the passengers, containers took the cargo, and the price of oil did the rest. She was back on **19 September**, and was sold to a Greek shipowner. She was broken up in India in 2005. The post goes by **air**.",
+      "wiki": "RMS Windsor Castle (1959)",
+      "youtube": "Windsor Castle Union-Castle Line last voyage Southampton 1977",
+      "source": "https://en.wikipedia.org/wiki/RMS_Windsor_Castle_(1959)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-08-13-battle-of-lewisham",
+      "date": "1977-08-13",
+      "topic": "politics",
+      "text": "13 August saw about 500 members of the **National Front** set out to march through **Lewisham**, in south-east London, where a good many people did not wish to have them. Some **4,000** came to say so, and there were 5,000 police in between. Bottles and bricks were thrown. The marchers had to give up, and were put on trains. The fighting continued without them, between the police and those who had come to oppose the march. There were **214** arrests, and 56 policemen were hurt. **Riot shields** were used on the British mainland for the first time. A march of 500 people had needed ten policemen **each**.",
+      "wiki": "Battle of Lewisham",
+      "youtube": "Battle of Lewisham 1977 National Front march",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Lewisham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-08-15-wow-signal",
+      "date": "1977-08-15",
+      "topic": "science",
+      "text": "15 August saw a radio telescope in **Ohio**, known as the **Big Ear**, pick up something from the direction of Sagittarius. It was thirty times stronger than the ordinary noise of space, and it lasted for the entire **72 seconds** that the telescope could point at it. The telescope was at that time listening for signs of life. A few days later **Jerry Ehman** was going through the printout, saw the letters and figures **6EQUJ5**, drew a circle round them, and wrote *Wow!* in the margin. It has been looked for many times, and has not come **back**. If it was a call, whoever it was did not leave a **message**.",
+      "wiki": "Wow! signal",
+      "youtube": "Wow signal 1977 Big Ear explained",
+      "source": "https://en.wikipedia.org/wiki/Wow!_signal",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-08-16-elvis-presley",
+      "date": "1977-08-16",
+      "topic": "deaths",
+      "text": "16 August saw the death of **Elvis Presley**, at his house in **Memphis**. He was 42. He had been born in Mississippi, made his first records in 1954 for **Sam Phillips**, and was in time known simply as the **King**. The later years had been unhappy ones. He was very overweight, took a great many prescribed drugs, and at some of his last concerts could hardly remember the words. About **80,000** people lined the road for the funeral. His last single, ***Way Down***, had been standing at number 42 in Britain. It went to number **one**, and was there for five weeks. He would probably not have been **surprised**.",
+      "wiki": "Elvis Presley",
+      "youtube": "Elvis Presley death 1977 news report Graceland",
+      "source": "https://en.wikipedia.org/wiki/Elvis_Presley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Way Down"
+      ]
+    },
+    {
+      "id": "1977-08-19-groucho-marx",
+      "date": "1977-08-19",
+      "topic": "deaths",
+      "text": "19 August saw the death of **Groucho Marx**, at the age of 86, in Los Angeles. He had made 13 films with his brothers, including ***Duck Soup*** and ***A Night at the Opera***, with a cigar, spectacles and a moustache that for many years was **painted** on. He walked as if looking for something under a table. When films were finished with him he had a television quiz, ***You Bet Your Life***, and grew a real moustache. Elvis Presley had died three days earlier, and the newspapers had hardly any room left. He would have had something to **say** about that, and it would have been hard to print.",
+      "wiki": "Groucho Marx",
+      "youtube": "Groucho Marx best moments tribute",
+      "source": "https://en.wikipedia.org/wiki/Groucho_Marx",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-08-20-voyager-2-launched",
+      "date": "1977-08-20",
+      "topic": "science",
+      "text": "20 August saw **Voyager 2** launched from Florida. **Voyager 1** followed it 16 days later, on a shorter and quicker route, and overtook it. Voyager 2 went on to Saturn, Uranus and Neptune, and is the only thing from Earth to have visited the last **two**. Each carries a gold-plated record, chosen by **Carl Sagan** and his friends, with greetings in 55 languages, whale song, **Bach**, and **Chuck Berry**. It is intended for anyone who finds it. Both have since left the Sun's neighbourhood altogether. Nothing has asked for the other **side**.",
+      "wiki": "Voyager 2",
+      "youtube": "Voyager 2 launch 1977 Golden Record",
+      "source": "https://en.wikipedia.org/wiki/Voyager_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Voyager 1",
+        "Voyager Golden Record"
+      ]
+    },
+    {
+      "id": "1977-08-23-gossamer-condor",
+      "date": "1977-08-23",
+      "topic": "tech",
+      "text": "23 August saw **Bryan Allen**, a cyclist, fly an aeroplane by **pedalling** it. The machine was the **Gossamer Condor**, designed by **Paul MacCready**, and made of thin plastic sheeting and aluminium tubes. He had to go round a figure of eight, a mile in all, and clear a pole ten feet high at each end. A British manufacturer, **Henry Kremer**, had offered a prize for it in 1959, and many people had tried, among them some students at **Southampton**. It was now worth £50,000. MacCready thought of making it very large, very light, and very slow. Two years later Allen pedalled another across the **Channel**.",
+      "wiki": "MacCready Gossamer Condor",
+      "youtube": "Gossamer Condor 1977 human powered flight Bryan Allen",
+      "source": "https://en.wikipedia.org/wiki/MacCready_Gossamer_Condor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Gossamer Condor"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19770821/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Float On",
+          "by": "The Floaters"
+        },
+        {
+          "pos": 2,
+          "title": "Angelo",
+          "by": "Brotherhood of Man"
+        },
+        {
+          "pos": 3,
+          "title": "You Got What It Takes",
+          "by": "Showaddywaddy"
+        },
+        {
+          "pos": 4,
+          "title": "Way Down",
+          "by": "Elvis Presley"
+        },
+        {
+          "pos": 5,
+          "title": "I Feel Love",
+          "by": "Donna Summer"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (19–21 August 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 August 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19770819&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Spy Who Loved Me",
+          "by": "£133,968, week 7"
+        },
+        {
+          "pos": 2,
+          "title": "Smokey and the Bandit",
+          "by": "£114,389, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "Orca",
+          "by": "£101,893, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Sinbad and the Eye of the Tiger",
+          "by": "£23,080, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "A Bridge Too Far",
+          "by": "£3,198, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Empire",
+    "developer": "Walter Bright",
+    "publisher": "Walter Bright",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Strategy",
+    "headline": "Conquering the world, slowly",
+    "gameplay": "You begin with one **city**, on a map that is entirely black. Your city can build an army, or an aeroplane, or a ship. Armies are the quickest. You send them off into the dark, a square or two at a time, and the map appears around them as they go. When they find another city, they take it, and that begins to build things **too**. In time you may be able to afford battleships. The object is to own every city there is, including those of the **computer**, which has been doing the same thing all along, somewhere that you have not looked yet. One turn never takes **long**. There are a great many of them.",
+    "reception": "Students at **Caltech** failed their courses through playing it, and one of them blamed the author.",
+    "impact": "**Walter Bright** sold it properly in 1983, and got rid of **two** copies. Free copies travelled a good deal **further**.",
+    "wiki": "Empire (1977 video game)",
+    "youtube": "Empire 1977 Walter Bright strategy game history",
+    "source": "https://en.wikipedia.org/wiki/Empire_(1977_video_game)"
+  }
+};
+window.ALL_DATA['1977-09'] = {
+  "month": "1977-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-09-07-krypton-factor",
+      "date": "1977-09-07",
+      "topic": "film",
+      "text": "7 September saw the first edition of ***The Krypton Factor***, on ITV, with **Gordon Burns**. It was meant to find the cleverest and fittest person in the country, or at any rate the most so of those who had written in. There were tests of intelligence and knowledge, and also an army **assault course**, near Bury, with 20 obstacles. The title is from the planet where **Superman** was born. The score at the finish was called your Krypton Factor. It ran until **1995**. Few other quizzes have required the contestants to wash **afterwards**.",
+      "wiki": "The Krypton Factor",
+      "youtube": "The Krypton Factor 1977 Gordon Burns",
+      "source": "https://en.wikipedia.org/wiki/The_Krypton_Factor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-09-12-steve-biko",
+      "date": "1977-09-12",
+      "topic": "politics",
+      "text": "12 September saw the death of **Steve Biko**, in a prison hospital in **Pretoria**. He was 30, and had founded the **Black Consciousness** movement in South Africa. The police had arrested him at a roadblock on 18 August, because he was forbidden to leave his own town. They kept him naked and in chains, and beat him, in a room in **Port Elizabeth**, and then drove him more than 700 miles in the back of a van. The government first said that he had been on hunger strike. More than **20,000** people went to the funeral. His friend **Donald Woods**, a newspaper editor, had to leave the country in order to say what had **happened**.",
+      "wiki": "Steve Biko",
+      "youtube": "Steve Biko documentary 1977",
+      "source": "https://en.wikipedia.org/wiki/Steve_Biko",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-09-16-marc-bolan",
+      "date": "1977-09-16",
+      "topic": "deaths",
+      "text": "16 September saw the death of **Marc Bolan**, in **Barnes**, in south-west London, two weeks before he would have been 30. He was a passenger in a purple Mini, driven by **Gloria Jones**, which hit a tree. He had never learned to drive. In 1971, with **T. Rex**, he had appeared on *Top of the Pops* with glitter on his face, and glam rock is held to have begun there and then. The fashion had since moved on. He had just made a television series, ***Marc***, for children coming home from school, and things were looking up. Flowers are still left at the **tree**.",
+      "wiki": "Marc Bolan",
+      "youtube": "Marc Bolan T. Rex tribute 1977 crash Barnes",
+      "source": "https://en.wikipedia.org/wiki/Marc_Bolan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-09-16-maria-callas",
+      "date": "1977-09-16",
+      "topic": "deaths",
+      "text": "16 September also saw the death of **Maria Callas**, in Paris, of a heart attack. She was **53**. She had been born in New York to Greek parents, learned to sing in Athens, and become famous in Italy, where they called her ***La Divina***. Her voice was not to everyone's taste, but no one slept through it. She had not appeared in an opera since **1965**, and had had a long and unhappy affair with **Aristotle Onassis**. Her ashes were stolen, recovered, and then scattered on the **Aegean**. She would have done it with more of an **entrance**.",
+      "wiki": "Maria Callas",
+      "youtube": "Maria Callas Casta Diva tribute",
+      "source": "https://en.wikipedia.org/wiki/Maria_Callas",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-09-18-alright-on-the-night",
+      "date": "1977-09-18",
+      "topic": "film",
+      "text": "18 September saw ITV broadcast ***It'll Be Alright on the Night***, which consisted entirely of things that had gone wrong. It was one of the first programmes ever made in this way. Actors forgot what they had to say, or could not say it for laughing, and the pieces of film that would normally have been left out were put in. **Denis Norden** introduced them, on an otherwise empty stage. It turned out that the public rather preferred them to the programmes. There have been a great many more since, and the BBC started its own version. Norden did it until **2006**, very smoothly, which must have been a **strain**.",
+      "wiki": "It'll Be Alright on the Night",
+      "youtube": "It'll Be Alright on the Night 1977 Denis Norden",
+      "source": "https://en.wikipedia.org/wiki/It'll_Be_Alright_on_the_Night",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-09-19-man-utd-expelled",
+      "date": "1977-09-19",
+      "topic": "sport",
+      "text": "19 September saw **Manchester United** put out of the **European Cup Winners' Cup** without having lost a match. They had drawn 1–1 in France five days before, against **Saint-Étienne**, and their supporters had rioted. The United players had done nothing worse than concede a goal. The club appealed, and a week later they were let back in, on the condition that the second match was played at least **120 miles** from their own ground, where the supporters would find it hard to reach. English football had begun to have a **reputation** abroad. It would get a good deal worse, and in 1985 the clubs were all sent home **together**.",
+      "wiki": "1977 in the United Kingdom",
+      "youtube": "Manchester United Saint-Etienne 1977 Cup Winners' Cup expelled",
+      "source": "https://en.wikipedia.org/wiki/1977_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1977-09-23-fishman-anniversary",
+      "date": "1977-09-23",
+      "topic": "wrestling",
+      "text": "23 September saw the 44th anniversary of Mexico's oldest wrestling company, **EMLL**, celebrated in Mexico City by three men in masks. They were **Fishman**, **El Cobarde** and **Sangre Chicana**, all of them villains, who had quarrelled over the summer. The loser was to be **unmasked**, which in Mexico is about the worst thing that can happen to a person. El Cobarde, whose name means the coward, pinned Fishman and got away. Fishman then pinned Sangre Chicana, who had to show his face. A week later Fishman took El Cobarde's mask **too**. He kept his own until **2000**.",
+      "wiki": "Fishman (wrestler)",
+      "youtube": "Fishman lucha libre Sangre Chicana mask match",
+      "source": "https://en.wikipedia.org/wiki/Fishman_(wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1977 in professional wrestling",
+        "Sangre Chicana"
+      ]
+    },
+    {
+      "id": "1977-09-26-skytrain",
+      "date": "1977-09-26",
+      "topic": "business",
+      "text": "26 September saw **Freddie Laker** open the **Skytrain**, from Gatwick to New York, for **£59**. The usual price was **£186**. You could not book. You bought a ticket on the day, and if you wanted a meal, you paid for that too. He had been asking to be allowed to do it since the beginning of the decade, and the authorities in both countries had found a succession of reasons why he should not. It made a profit of more than **£2 million** in its first year. Laker was knighted the next year. His company failed in **1982**. The idea did **not**.",
+      "wiki": "Laker Airways",
+      "youtube": "Freddie Laker Skytrain 1977 first flight New York",
+      "source": "https://en.wikipedia.org/wiki/Laker_Airways",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Freddie Laker",
+        "1977 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19770918/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Way Down",
+          "by": "Elvis Presley"
+        },
+        {
+          "pos": 2,
+          "title": "Magic Fly",
+          "by": "Space"
+        },
+        {
+          "pos": 3,
+          "title": "Silver Lady",
+          "by": "David Soul"
+        },
+        {
+          "pos": 4,
+          "title": "Oxygène Part IV",
+          "by": "Jean-Michel Jarre"
+        },
+        {
+          "pos": 5,
+          "title": "Down Deep Inside",
+          "by": "Donna Summer"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 September 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 September 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19770916&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Other Side of Midnight",
+          "by": "£554,671, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "New York, New York",
+          "by": "£323,477, new"
+        },
+        {
+          "pos": 3,
+          "title": "Smokey and the Bandit",
+          "by": "£13,537, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "The Spy Who Loved Me",
+          "by": "£10,305, week 11"
+        },
+        {
+          "pos": 5,
+          "title": "Orca",
+          "by": "£7,838, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Combat",
+    "developer": "Joe Decuir and Larry Wagner",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Shooter",
+    "headline": "The one in the box",
+    "gameplay": "It came free with the new **Atari Video Computer System**, which went on sale in America in **September**, and so it was the first game that a great many people ever owned. It needs **two** of you. Each has a tank, seen from above, and chases the other round some walls for two minutes and 16 seconds. There are a number of versions. In one of them the shells bounce off things. In another the tanks cannot be seen until they fire. There are also biplanes and jets, which may hide in the clouds. The computer does not play, and has no opinions. The loser is someone sitting **next** to you.",
+    "reception": "It was adapted from the arcade game ***Tank***, of 1974.",
+    "impact": "Atari went on giving it away with the machine for years, until ***Pac-Man*** took its place. There was to be a sequel, and it was never **finished**.",
+    "wiki": "Combat (video game)",
+    "youtube": "Combat Atari 2600 1977 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Combat_(video_game)",
+    "also": [
+      "Atari 2600"
+    ]
+  }
+};
+window.ALL_DATA['1977-10'] = {
+  "month": "1977-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-10-03-undertakers-strike",
+      "date": "1977-10-03",
+      "topic": "politics",
+      "text": "3 October saw the **undertakers** of London go on strike. More than **800** people who had died were left waiting to be buried, and were the only people concerned who did not make a **statement**. Undertaking had not until then been thought of as a trade that could stop. It was a year for finding out who could. The BBC's **cameramen** had put off the Eurovision Song Contest in the spring, and the **firefighters** were to go out in November. The government was asking for one more year of voluntary **restraint** over pay, and was not getting a great deal of it. The undertakers could at least be confident that the work would still be there when they came **back**.",
+      "wiki": "1977 in the United Kingdom",
+      "youtube": "1977 undertakers strike London news",
+      "source": "https://en.wikipedia.org/wiki/1977_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1977-10-07-we-are-the-champions",
+      "date": "1977-10-07",
+      "topic": "music",
+      "text": "7 October saw **Queen** release ***We Are the Champions***, by **Freddie Mercury**, on the same record as ***We Will Rock You***. Both were meant for the audience to join in with, and Mercury said that the *we* was everyone who was singing. It got to number **two** in Britain, and number four in America. The punk groups were telling people that this kind of music was finished. It was voted the world's favourite song in 2005. By then it had been sung, at a guess, by the supporters of nearly every team that had ever won anything, and nearly always at a **pitch** that Mercury would not have chosen.",
+      "wiki": "We Are the Champions",
+      "youtube": "Queen We Are the Champions 1977 video",
+      "source": "https://en.wikipedia.org/wiki/We_Are_the_Champions",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-10-14-bing-crosby",
+      "date": "1977-10-14",
+      "topic": "deaths",
+      "text": "14 October saw the death of **Bing Crosby**, aged 74, on a golf course near **Madrid**. He and his partner had just won, by one stroke. He told the others that it had been a great game, and proposed a **Coca-Cola**. Then he had a heart attack. He made more than 70 films and over 1,600 recordings, and sang quietly, as microphones had made it possible to, which **Frank Sinatra** and Elvis Presley both noticed. ***White Christmas*** is the best-selling single there has ever been. He had been in England only a month before, to record a Christmas programme, on which he sang with **David Bowie**. It was shown just the **same**.",
+      "wiki": "Bing Crosby",
+      "youtube": "Bing Crosby tribute White Christmas",
+      "source": "https://en.wikipedia.org/wiki/Bing_Crosby",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Peace on Earth/Little Drummer Boy"
+      ]
+    },
+    {
+      "id": "1977-10-18-mogadishu-rescue",
+      "date": "1977-10-18",
+      "topic": "politics",
+      "text": "18 October saw West German commandos, from a unit called **GSG 9**, storm an airliner at **Mogadishu**, in Somalia, in the dark. It had been hijacked five days earlier on its way from Majorca to **Frankfurt**, by four Palestinians, who wanted the leaders of the **Red Army Faction** let out of prison. They had flown it round the Middle East, and shot the captain, **Jürgen Schumann**, at Aden. All **87** passengers, and the four crew who remained, were rescued. Two men from the British **SAS** had come to assist. The co-pilot, Jürgen Vietor, was at work again six weeks later, and was given the same **aeroplane**.",
+      "wiki": "Lufthansa Flight 181",
+      "youtube": "Mogadishu 1977 Landshut GSG 9 rescue",
+      "source": "https://en.wikipedia.org/wiki/Lufthansa_Flight_181",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-10-19-gharbar",
+      "date": "1977-10-19",
+      "topic": "film",
+      "text": "19 October saw the BBC begin ***Gharbar***, a magazine programme for **Asian women**, on Wednesday mornings at twenty past ten. **Lalita Ahmed** was one of the presenters. There was generally an item of advice, some music, and a story for the children, and it was described as helping Asian families to help themselves. It was supposed to last for **26 weeks**. In the following April the BBC decided that it might as well be permanent, and it was still there in **1987**, after about 500 editions. To make room for it, the weekly announcements for television **engineers** had to be moved to half past eleven.",
+      "wiki": "Gharbar",
+      "youtube": "Gharbar BBC Asian magazine programme 1977",
+      "source": "https://en.wikipedia.org/wiki/Gharbar",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-10-20-lynyrd-skynyrd-crash",
+      "date": "1977-10-20",
+      "topic": "music",
+      "text": "20 October saw an aeroplane carrying the American group **Lynyrd Skynyrd** run out of fuel, and come down in a forest in **Mississippi**. The singer, **Ronnie Van Zant**, was killed, and so were **Steve Gaines**, who played the guitar, his sister **Cassie Gaines**, who sang, the assistant road manager, and both pilots. The rest were badly hurt. Their fifth album, ***Street Survivors***, had come out three days earlier. It went to number five in America. The survivors gave it up for ten years, and then started again with Ronnie's brother **Johnny**. The group still tours, though none of the founders is **left**.",
+      "wiki": "Lynyrd Skynyrd",
+      "youtube": "Lynyrd Skynyrd 1977 plane crash Free Bird",
+      "source": "https://en.wikipedia.org/wiki/Lynyrd_Skynyrd",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-10-23-bad-news-allen-debut",
+      "date": "1977-10-23",
+      "topic": "wrestling",
+      "text": "23 October saw the first professional match of **Allen Coage**, for **New Japan Pro-Wrestling**. He was an American judo champion, who had won a bronze medal in the heavyweight class at the **Olympic Games** in Montreal the year before. He had then gone to Japan, and been taught the other business by **Antonio Inoki**. After a short time under his own name he became **Buffalo Allen**, and later **Bad News Allen**, and finally, in the World Wrestling Federation, **Bad News Brown**. Before any of this he had been the foreman of a **bakery**.",
+      "wiki": "1977 in professional wrestling",
+      "youtube": "Bad News Brown Allen Coage New Japan",
+      "source": "https://en.wikipedia.org/wiki/1977_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Allen Coage"
+      ]
+    },
+    {
+      "id": "1977-10-25-michael-edwardes-bl",
+      "date": "1977-10-25",
+      "topic": "business",
+      "text": "25 October saw **Michael Edwardes** arrive at **British Leyland**, to see whether anything could be done. He came from South Africa, and had been running **Chloride**, which made batteries. Leyland belonged to the government, which had taken it over in 1975 when it ran out of money. It made Jaguars, Minis, lorries, and a great many **strikes**. Within two weeks he was chairman as well, and had reduced the board from 13 members to seven. He was there for five years. When he left they gave him a **Jaguar**, and he took it to South Africa, and used to drive it to the meetings of **General Motors**.",
+      "wiki": "Michael Edwardes",
+      "youtube": "Michael Edwardes British Leyland 1977",
+      "source": "https://en.wikipedia.org/wiki/Michael_Edwardes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in the United Kingdom",
+        "British Leyland"
+      ]
+    },
+    {
+      "id": "1977-10-26-last-smallpox-case",
+      "date": "1977-10-26",
+      "topic": "science",
+      "text": "26 October saw a rash appear on **Ali Maow Maalin**, a hospital cook in **Merca**, in Somalia. He was 23. He turned out to be the last person ever to catch **smallpox** in the ordinary way. He had shown a car with two sick children in it the way to the isolation camp, and was in it for 15 minutes at the most. He had never been vaccinated, although the hospital required it, because he had been afraid that it would **hurt**. He got better, and no one caught it from him. In later life he worked in Somalia for the campaign against **polio**, and told people not to do as he had **done**.",
+      "wiki": "Ali Maow Maalin",
+      "youtube": "Ali Maow Maalin last smallpox case Somalia",
+      "source": "https://en.wikipedia.org/wiki/Ali_Maow_Maalin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-10-28-never-mind-the-bollocks",
+      "date": "1977-10-28",
+      "topic": "music",
+      "text": "28 October saw the release of ***Never Mind the Bollocks, Here's the Sex Pistols***, the only proper album that the group ever made. Several large chains of shops refused to sell it. It went to number one all the same. In **Nottingham**, the manager of a Virgin record shop was arrested for having it in the window, and charged under an Act of **1899**. **Richard Branson** paid for him to be defended by **John Mortimer**, who asked why the newspapers had not been charged for printing the title. A professor of English explained that the word had once meant a **priest**. The magistrates found the shop not guilty, with great **reluctance**.",
+      "wiki": "Never Mind the Bollocks, Here's the Sex Pistols",
+      "youtube": "Never Mind the Bollocks 1977 court case Nottingham",
+      "source": "https://en.wikipedia.org/wiki/Never_Mind_the_Bollocks,_Here's_the_Sex_Pistols",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19771016/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Silver Lady",
+          "by": "David Soul"
+        },
+        {
+          "pos": 2,
+          "title": "Black Is Black",
+          "by": "La Belle Epoque"
+        },
+        {
+          "pos": 3,
+          "title": "Yes Sir, I Can Boogie",
+          "by": "Baccara"
+        },
+        {
+          "pos": 4,
+          "title": "You're in My Heart",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 5,
+          "title": "I Remember Elvis Presley",
+          "by": "Danny Mirror"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (21–23 October 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 21–23 October 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19771021&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Rescuers",
+          "by": "£569,727, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Annie Hall",
+          "by": "£122,519, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "The Deep",
+          "by": "£46,294, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "New York, New York",
+          "by": "£19,141, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "The Other Side of Midnight",
+          "by": "£17,067, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Air-Sea Battle",
+    "developer": "Larry Kaplan",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Shooter",
+    "headline": "Twenty-seven fairgrounds in one",
+    "gameplay": "You have a **gun**, and things go past. In the first few versions the gun is on the ground, and what goes past is aeroplanes. You may tilt it to one of three angles, and that is all the aiming there is. Later you are a **submarine**, shooting up at ships, or a bomber, shooting down at them, or you are at a fairground, with rabbits. There are 27 variations. Each lasts for two minutes and 16 seconds, or until one player has 99 points. A switch on the console makes your missile a quarter of the size, which is the way to play against small **children**, and to get beaten by them.",
+    "reception": "***Video*** magazine called it the best target game, although not until **1980**.",
+    "impact": "**Sears** put it in the box with its own version of the console, and named it ***Target Fun***. It was the first game that **Larry Kaplan** made for Atari.",
+    "wiki": "Air-Sea Battle",
+    "youtube": "Air-Sea Battle Atari 2600 1977 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Air-Sea_Battle"
+  }
+};
+window.ALL_DATA['1977-11'] = {
+  "month": "1977-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-11-01-abigails-party",
+      "date": "1977-11-01",
+      "topic": "film",
+      "text": "1 November saw BBC1 show ***Abigail's Party***, by **Mike Leigh**, as a *Play for Today*. **Alison Steadman** plays **Beverly**, who has asked the new neighbours in for drinks, and will not let them stop. Abigail is the 15-year-old daughter of one of the guests, and is having a party of her own next door. We never meet her. The actors had made up the characters themselves over several weeks, and it had already been a success at the **Hampstead Theatre**. For television, José Feliciano had to be replaced on the record player by **Demis Roussos**, for reasons of copyright. Few legal difficulties have worked out so **well**.",
+      "wiki": "Abigail's Party",
+      "youtube": "Abigail's Party 1977 Alison Steadman Play for Today",
+      "source": "https://en.wikipedia.org/wiki/Abigail's_Party",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-11-05-name-of-the-game",
+      "date": "1977-11-05",
+      "topic": "music",
+      "text": "5 November saw **ABBA** at number one with ***The Name of the Game***, where they stayed for a month. **Benny Andersson**, **Björn Ulvaeus** and their manager, **Stig Anderson**, had written it, and it was the last single that Anderson had a hand in. It was one of the most complicated things that they had done, and they had been worried that it was too long to put out at all. **Agnetha Fältskog** and **Anni-Frid Lyngstad** each have a verse alone, and sing the rest together. The song had begun under the working title of *A Bit of **Myself***. In America it stopped at number 12, where the public has never known what is good for **it**.",
+      "wiki": "The Name of the Game (ABBA song)",
+      "youtube": "ABBA The Name of the Game 1977 video",
+      "source": "https://en.wikipedia.org/wiki/The_Name_of_the_Game_(ABBA_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in British music"
+      ]
+    },
+    {
+      "id": "1977-11-13-dads-army-ends",
+      "date": "1977-11-13",
+      "topic": "film",
+      "text": "13 November saw the last episode of ***Dad's Army***, after 80 of them, and nine years. **Jimmy Perry** and **David Croft** had written them all. It concerned the **Home Guard** at Walmington-on-Sea, under **Captain Mainwaring**, played by **Arthur Lowe**, and it was regularly watched by 18 million people. Several of the older actors had been in the army themselves. **Clive Dunn**, who played Corporal Jones, the oldest of the platoon, was actually one of the younger ones. It has been repeated ever since, and the invasion has still not **come**.",
+      "wiki": "Dad's Army",
+      "youtube": "Dad's Army final episode 1977 Never Too Old",
+      "source": "https://en.wikipedia.org/wiki/Dad's_Army",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-11-14-firefighters-strike",
+      "date": "1977-11-14",
+      "topic": "politics",
+      "text": "14 November saw the **firefighters** go on strike, across the whole country, for the first time ever. They were asking for **30%** more money, and the government wished people to manage without. The army was sent out in the **Green Goddesses**, which were fire engines built in the 1950s for civil defence, on the frame of a Bedford lorry. The soldiers had been trained in rather a hurry. By 21 December, **119** people had died in fires since the strike began. On that day four children were lost in one house, at **Wednesbury**. It went on over Christmas. The Green Goddesses were put away afterwards, and it was as well that they were not thrown out, because there was another strike in **2002**.",
+      "wiki": "1977 in the United Kingdom",
+      "youtube": "1977 firemen strike Green Goddess",
+      "source": "https://en.wikipedia.org/wiki/1977_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Green Goddess"
+      ]
+    },
+    {
+      "id": "1977-11-15-peter-phillips-born",
+      "date": "1977-11-15",
+      "topic": "politics",
+      "text": "15 November saw **Princess Anne** have a son, who was called **Peter**. He was the Queen's first grandchild. He arrived at 10.46 in the morning, at **St Mary's Hospital**, in Paddington, and 41 guns were fired from the Tower of London. He was fifth in line to the **throne**. The Queen is said to have offered to arrange a title for him. Anne and **Mark Phillips** declined it, and so he was the first legitimate grandchild of a monarch in more than 500 years to have none, and was plain **Master** Phillips. As of 2026 he is twentieth in line, and in **business**.",
+      "wiki": "Peter Phillips",
+      "youtube": "Princess Anne first baby 1977 Queen grandmother",
+      "source": "https://en.wikipedia.org/wiki/Peter_Phillips",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-11-16-close-encounters",
+      "date": "1977-11-16",
+      "topic": "film",
+      "text": "16 November saw ***Close Encounters of the Third Kind*** open in a few American cities. **Steven Spielberg** had written it as well as directed it. **Richard Dreyfuss** plays a man in Indiana, who sees a flying saucer, and afterwards cannot stop making models of a mountain, and drives his family away. It turns out that others have been doing the same. **François Truffaut**, who was better known for directing films himself, plays the scientist. The visitors, when they arrive, communicate by means of **music**, and seem to be friendly. Only *Star Wars* and *Smokey and the Bandit* made more money that year. Spielberg was not satisfied with the ending, and altered it, and then altered it **back**.",
+      "wiki": "Close Encounters of the Third Kind",
+      "youtube": "Close Encounters of the Third Kind 1977 trailer",
+      "source": "https://en.wikipedia.org/wiki/Close_Encounters_of_the_Third_Kind",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1977-11-19-sadat-in-israel",
+      "date": "1977-11-19",
+      "topic": "politics",
+      "text": "19 November saw **Anwar Sadat**, the President of Egypt, land in **Israel**. No Arab leader had been there officially before. The last war between the two countries had ended only four years earlier. He spoke to the **Knesset**, in Jerusalem, and told them what he thought would be needed for peace. **Menachem Begin** was there to receive him. They signed a treaty in Washington in **1979**, and shared the Nobel Peace Prize. A great many people in the Arab world never forgave him, and in 1981 he was **assassinated**. The treaty has lasted.",
+      "wiki": "Anwar Sadat",
+      "youtube": "Anwar Sadat Jerusalem 1977 Knesset speech",
+      "source": "https://en.wikipedia.org/wiki/Anwar_Sadat",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-11-22-concorde-to-new-york",
+      "date": "1977-11-22",
+      "topic": "tech",
+      "text": "22 November saw **Concorde** begin its regular service from London to **New York**, which was what it had been built for. It had been carrying passengers since January 1976, but only to places such as Bahrain and Washington. People in New York had been worried about the **noise**. The journey took less than half the usual time. Only **20** were ever made, and just two airlines had them, and both of those belonged to the governments that had paid for the aeroplane. The flight arrived in New York, by the clock, before it had left **London**. The bill followed at the usual **speed**.",
+      "wiki": "Concorde",
+      "youtube": "Concorde first New York scheduled flight 1977",
+      "source": "https://en.wikipedia.org/wiki/Concorde",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1977-11-26-ashtar-broadcast",
+      "date": "1977-11-26",
+      "topic": "tech",
+      "text": "26 November saw the early evening news interrupted, in parts of southern England, by a voice from the **Ashtar Galactic Command**. It took over the sound on **Southern Television** for more than five minutes, while the pictures went on as usual. It instructed the people of Earth to give up their weapons and live in peace, and said that there was not much time. It stopped during a **cartoon**. Hundreds of people telephoned. Someone had set up a small transmitter near the big one at **Hannington**, in Hampshire, and it was never found out who. No further message has been received. It may be that we were not thought to have made enough **progress**.",
+      "wiki": "Southern Television broadcast interruption",
+      "youtube": "Southern Television 1977 Ashtar Galactic Command broadcast",
+      "source": "https://en.wikipedia.org/wiki/Southern_Television_broadcast_interruption",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1977 in British television"
+      ]
+    },
+    {
+      "id": "1977-11-30-terence-rattigan",
+      "date": "1977-11-30",
+      "topic": "deaths",
+      "text": "30 November saw the death of **Sir Terence Rattigan**, aged 66, in **Bermuda**. He had written ***The Winslow Boy***, *The Browning Version*, ***The Deep Blue Sea*** and *Separate Tables*, and was one of the most popular playwrights in England. His characters are well dressed, and cannot bring themselves to say what is the matter. Then the fashion changed. He did not help himself by saying that he wrote for an imaginary lady with conventional tastes, called **Aunt Edna**, whom the critics never let him forget. He moved abroad, and made a good deal of money out of the **cinema**. The plays have come back since, and so has Aunt **Edna**.",
+      "wiki": "Terence Rattigan",
+      "youtube": "Terence Rattigan Browning Version Deep Blue Sea",
+      "source": "https://en.wikipedia.org/wiki/Terence_Rattigan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19771120/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Name of the Game",
+          "by": "ABBA"
+        },
+        {
+          "pos": 2,
+          "title": "We Are the Champions",
+          "by": "Queen"
+        },
+        {
+          "pos": 3,
+          "title": "Rockin' All Over the World",
+          "by": "Status Quo"
+        },
+        {
+          "pos": 4,
+          "title": "Dancin' Party",
+          "by": "Showaddywaddy"
+        },
+        {
+          "pos": 5,
+          "title": "Mull of Kintyre/Girls' School",
+          "by": "Wings"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 November 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 November 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19771118&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Rescuers",
+          "by": "£103,728, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "The Deep",
+          "by": "£10,536, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Surround",
+    "developer": "Alan Miller",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Action",
+    "headline": "Do not touch the wall",
+    "gameplay": "Each of you is a small **square**, which will not stop. Wherever it goes it leaves a wall behind it. You must not run into the edge, or the other player's wall, or your own, and as time passes there is less and less that is not **wall**. The skill lies in shutting the other one in before he does it to you. Each crash is a point to the opponent, and ten points win. Some versions speed up, and in some you may move diagonally. The computer will play if there is no one else. There is also one version in which nothing happens to you, and you can just **draw**.",
+    "reception": "Some reviewers considered it rather **complicated**.",
+    "impact": "It came from an arcade game, ***Blockade***. A long time afterwards the same idea, with only one player, was put into telephones, and called ***Snake***.",
+    "wiki": "Surround (video game)",
+    "youtube": "Surround Atari 2600 1977 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Surround_(video_game)"
+  }
+};
+window.ALL_DATA['1977-12'] = {
+  "month": "1977-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1977-12-08-inoki-great-antonio",
+      "date": "1977-12-08",
+      "topic": "wrestling",
+      "text": "8 December saw **Antonio Inoki** meet **The Great Antonio** in Japan, and the match went wrong. The Great Antonio was a very large man from **Montreal**, aged 52, who had once pulled a train, and four buses full of passengers. It is usual in wrestling to co-operate a little. When Inoki hit him, he behaved as if he had not noticed, and then he began to hit back in earnest. Inoki stopped **pretending**. He struck him with the palms of his hands, knocked him down, and kicked and stamped on him until it was over. In later life The Great Antonio sold postcards of himself in the streets of Montreal. He was also in ***Quest for Fire***, a film about **cavemen**.",
+      "wiki": "Great Antonio",
+      "youtube": "Antonio Inoki vs Great Antonio 1977",
+      "source": "https://en.wikipedia.org/wiki/Great_Antonio",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Antonio Inoki",
+        "1977 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1977-12-10-nobel-mott-meade",
+      "date": "1977-12-10",
+      "topic": "science",
+      "text": "10 December saw two Englishmen collect **Nobel Prizes** in Stockholm. **Sir Nevill Mott**, of Cambridge, shared the one for physics, for his work on what electrons do inside materials that are not neatly arranged, such as **glass**. He was 72. The other two winners were **Philip Anderson** and **John Van Vleck**. **James Meade**, who was born in Swanage, shared the one for economics with **Bertil Ohlin**, of Sweden, for their theories on international trade. He had been helping governments with advice since the 1930s. The British economy had had a bad few years. It is one thing to have the **theory**.",
+      "wiki": "1977 in the United Kingdom",
+      "youtube": "Nevill Mott Nobel Prize physics 1977",
+      "source": "https://en.wikipedia.org/wiki/1977_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Nevill Mott",
+        "James Meade"
+      ]
+    },
+    {
+      "id": "1977-12-12-greenwood-england",
+      "date": "1977-12-12",
+      "topic": "sport",
+      "text": "12 December saw **Ron Greenwood** made manager of **England** for good, having been in charge temporarily since August. With **West Ham**, in the 1960s, he had won the FA Cup and the European Cup Winners' Cup. When **Don Revie** left there were two matches to go, and Greenwood won both. It was too late. Italy had qualified for the **World Cup** nine days earlier, on goal difference, with the same number of points. It was the second one running that England had missed. Greenwood got them to the next, in **1982**. It had taken 12 **years**, and by then they had almost forgotten what to pack.",
+      "wiki": "1977 in the United Kingdom",
+      "youtube": "Ron Greenwood England manager 1977",
+      "source": "https://en.wikipedia.org/wiki/1977_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Ron Greenwood"
+      ]
+    },
+    {
+      "id": "1977-12-14-saturday-night-fever",
+      "date": "1977-12-14",
+      "topic": "film",
+      "text": "14 December saw ***Saturday Night Fever*** released in America. **John Travolta** plays **Tony Manero**, who works in a hardware shop in Brooklyn, and is happy only when he is dancing at the disco. It came from an article in a New York magazine by **Nik Cohn**, a British writer, which was supposed to be true, and was mostly **fiction**. The **Bee Gees** wrote the songs. They did not care for the title, which was *Saturday Night*, and had one called ***Night Fever***, and so the two were put together. The record is among the best-selling soundtracks there have ever been. It is still played at **weddings**, where people point at the ceiling.",
+      "wiki": "Saturday Night Fever",
+      "youtube": "Saturday Night Fever 1977 trailer Travolta",
+      "source": "https://en.wikipedia.org/wiki/Saturday_Night_Fever",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-12-16-heathrow-tube",
+      "date": "1977-12-16",
+      "topic": "business",
+      "text": "16 December saw the Queen open **Heathrow Central** station, at the end of a new piece of the **Piccadilly line** which had cost **£71 million**. The line had been creeping towards the airport since 1975, when it got as far as **Hatton Cross**, and stopped. The scheme had been approved ten years before. It stops at nearly everything on the way. It has been extended twice since, as the airport grew, to **Terminal 4** in 1986, and **Terminal 5** in 2008. People with large suitcases have been getting in the way of people without them ever **since**.",
+      "wiki": "1977 in the United Kingdom",
+      "youtube": "Heathrow Central tube station opening 1977 Queen",
+      "source": "https://en.wikipedia.org/wiki/1977_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Piccadilly line"
+      ]
+    },
+    {
+      "id": "1977-12-18-mull-of-kintyre",
+      "date": "1977-12-18",
+      "topic": "music",
+      "text": "18 December saw **Wings** at number one with ***Mull of Kintyre***, where they stayed for nine weeks, over Christmas and well into the new year. **Paul McCartney** had owned a farm there since 1966, and wrote it with **Denny Laine**. The **Campbeltown Pipe Band** came to his studio nearby to play on it. It was not at all what was in fashion, and the critics were divided. It became the first single to sell **two million** in Britain. At number two was a brass band, from **Brighouse and Rastrick**, with *The Floral Dance*. It was the year of punk **rock**, and historians have had to explain this.",
+      "wiki": "Mull of Kintyre (song)",
+      "youtube": "Wings Mull of Kintyre 1977 video",
+      "source": "https://en.wikipedia.org/wiki/Mull_of_Kintyre_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "The Floral Dance",
+        "1977 in British music"
+      ]
+    },
+    {
+      "id": "1977-12-25-morecambe-and-wise-28m",
+      "date": "1977-12-25",
+      "topic": "film",
+      "text": "25 December saw more than **28 million** people watch BBC1, which was half of the country. First came **Mike Yarwood**, who did impressions of politicians, and then **Morecambe & Wise**. In one number, some familiar BBC faces sang *There Is Nothing Like a **Dame***, and appeared, with the help of the editor, to be acrobats. **Elton John** spent the whole programme trying to find the studio, and got there when all had gone home. It is always put forward as the record. Another count gives the first place to Yarwood, with 21 million, and does not get mentioned at **parties**. In January **Eric Morecambe** and **Ernie Wise** left for ITV.",
+      "wiki": "1977 in British television",
+      "youtube": "Morecambe and Wise Christmas Show 1977 There Is Nothing Like a Dame",
+      "source": "https://en.wikipedia.org/wiki/1977_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Eric Morecambe",
+        "Mike Yarwood"
+      ]
+    },
+    {
+      "id": "1977-12-25-charlie-chaplin",
+      "date": "1977-12-25",
+      "topic": "deaths",
+      "text": "25 December also saw the death of **Sir Charlie Chaplin**, in his sleep, at his house in Switzerland. He was **88**. He had been in a London workhouse twice before he was nine years old. By 1918 he was among the best-known people in the world, for a small tramp with a bowler hat, a cane, and shoes that were too large. He wrote, directed and starred in ***The Gold Rush***, *City Lights* and ***Modern Times***, and composed the **music**. In March 1978 two men dug up his coffin and asked for a **ransom**. It was found in a field in May. It would have made two **reels**.",
+      "wiki": "Charlie Chaplin",
+      "youtube": "Charlie Chaplin best scenes Tramp",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1977-12-27-star-wars-in-britain",
+      "date": "1977-12-27",
+      "topic": "film",
+      "text": "27 December saw ***Star Wars*** open in **London**, seven months after America, where it had been the success of the year. British audiences had therefore had plenty of time to read about it. Much of the film had been made at **Elstree**, and several of the cast were British. **Alec Guinness** had not liked the dialogue, but had accepted **2.25%** of the takings on top of his fee, and found that he was able to bear it. The toys were not ready. In America, children were being given an empty box for Christmas, with a voucher in **it**.",
+      "wiki": "1977 in the United Kingdom",
+      "youtube": "Star Wars London premiere 1977 Leicester Square queue",
+      "source": "https://en.wikipedia.org/wiki/1977_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Star Wars (film)"
+      ]
+    },
+    {
+      "id": "1977-12-30-the-professionals",
+      "date": "1977-12-30",
+      "topic": "film",
+      "text": "30 December saw the start of ***The Professionals***, on ITV. **Gordon Jackson** plays **George Cowley**, the head of a department called **CI5**. It has permission to do whatever it likes to criminals. **Martin Shaw** and **Lewis Collins** do it for him, as Doyle and Bodie. Terrorists, hired killers and foreign agents all find themselves being chased, and very little is ever written **down**. **Brian Clemens** devised it, having earlier done the same for *The Avengers*. The first idea was to call it *The **A-Squad***. It ran for 57 episodes, and no one in it was ever seen to look for a parking **space**.",
+      "wiki": "The Professionals (TV series)",
+      "youtube": "The Professionals 1977 opening titles Martin Shaw Lewis Collins",
+      "source": "https://en.wikipedia.org/wiki/The_Professionals_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19771218/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mull of Kintyre/Girls' School",
+          "by": "Wings"
+        },
+        {
+          "pos": 2,
+          "title": "Floral Dance",
+          "by": "Brighouse and Rastrick Brass Band"
+        },
+        {
+          "pos": 3,
+          "title": "How Deep Is Your Love",
+          "by": "Bee Gees"
+        },
+        {
+          "pos": 4,
+          "title": "I Will",
+          "by": "Ruby Winters"
+        },
+        {
+          "pos": 5,
+          "title": "White Christmas",
+          "by": "Bing Crosby"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (16–18 December 1977)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 December 1977 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19771216&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Rescuers",
+          "by": "£15,344, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Mattel Auto Race",
+    "developer": "George J. Klose and Mark Lesser",
+    "publisher": "Mattel Electronics",
+    "platforms": [
+      "Handheld"
+    ],
+    "genre": "Racing",
+    "headline": "A car made of one light",
+    "gameplay": "It fits in the hand, and runs on a single nine-volt battery. The car is a small red **light**. Other small red lights come down towards it, in three lanes, and there is a switch at the bottom for moving from lane to lane. If one of them hits you, you are pushed back. You must get to the top of the screen **four** times before 99 seconds are up. There are also four gears. The faster you go, the less time there is to see anything, which is quite like a real road. It beeps. Nothing inside it **moves**. It could be played in the back of a real car, by someone who was asked repeatedly to **stop**.",
+    "reception": "It was the first hand-held electronic game to do without **machinery**.",
+    "impact": "The entire program took up **512 bytes**. ***Football*** and *Baseball*, by the same programmer, followed it.",
+    "wiki": "Mattel Auto Race",
+    "youtube": "Mattel Electronics Auto Race handheld LED game",
+    "source": "https://en.wikipedia.org/wiki/Mattel_Auto_Race"
+  }
+};
 window.ALL_DATA['1978-01'] = {
   "month": "1978-01",
   "region": "UK",
