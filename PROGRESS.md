@@ -17,8 +17,9 @@
   - **1999:** January to December (all 12 months complete, added 22/12/2026)
   - **2000:** January to December (all 12 months complete, added 22/12/2026)
   - **2001:** January to December (all 12 months complete, added 24/12/2026)
-- **Total Archive Size:** 175 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 175 months.
+  - **2002:** January to December (all 12 months complete, added 24/12/2026)
+- **Total Archive Size:** 187 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 187 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -34,10 +35,10 @@
   - Cleaned Settings: Removed obsolete "Edition" dropdown and dummy "Export EPUB" placeholder.
   - Editorial Topic Badges: Replaced generic "RESEARCHED" tag with actual newspaper section slugs (`POLITICS`, `FILM & TV`, `MUSIC`, `GAMES`, `WRESTLING`, etc.).
   - Topic Controls: Simple On / Off toggles in Settings for each topic with `localStorage` persistence.
-  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
+  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (175 total)
+## Completed Months (187 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
 | 1987-06 | Done | 7 | 3 | *Barbarian: The Ultimate Warrior* | thatcher third election, reagan tear down this wall, honky tonk man title, predator release, barbarian c64 top |
@@ -215,6 +216,18 @@
 | 2001-10 | Done | 12 | 3 | *Grand Theft Auto III* | beckham v greece, afghanistan, railtrack, no mercy, ipod, windows xp |
 | 2001-11 | Done | 12 | 3 | *Silent Hill 2* | psni, concorde returns, fall of kabul, xbox, harry potter, survivor series, george harrison |
 | 2001-12 | Done | 11 | 3 | *Devil May Cry* | enron, segway, vengeance, tower of pisa, fellowship of the ring, only fools and horses |
+| 2002-01 | Done | 12 | 3 | *Advance Wars* | euro cash, imac g4, guantanamo bay, aaliyah george harrison, jeff astle, axis of evil |
+| 2002-02 | Done | 12 | 3 | *Rez* | princess margaret, pop idol will young, steven bradbury, john thaw, curling gold, spike milligan |
+| 2002-03 | Done | 12 | 3 | *Halo: Combat Evolved* | xbox europe, wrestlemania x8, milly dowler, oscars 2002, dudley moore, queen mother |
+| 2002-04 | Done | 12 | 3 | *Dungeon Siege* | queen mother funeral, beckham metatarsal, bend it like beckham, london marathon radcliffe, le pen run off, lisa lopes |
+| 2002-05 | Done | 12 | 3 | *The Elder Scrolls III: Morrowind* | hangus the monkey, barbara castle, gamecube europe, potters bar crash, zidane volley, roy keane saipan |
+| 2002-06 | Done | 12 | 3 | *Medal of Honor: Frontline* | party at the palace, england beat argentina, lewis tyson, spider man 2002, ronaldinho seaman, world cup final 2002 |
+| 2002-07 | Done | 12 | 3 | *Warcraft III: Reign of Chaos* | uberlingen collision, steve fossett, thatcher statue, wimbledon 2002, rio ferdinand, commonwealth games manchester |
+| 2002-08 | Done | 12 | 3 | *Mafia* | barrow legionnaires, soham, european floods, im a celebrity, summerslam 2002, earth summit 2002 |
+| 2002-09 | Done | 8 | 3 | *Battlefield 1942* | atomic kitten tide, signs, countryside march, september dossier, currie major, ryder cup 2002 |
+| 2002-10 | Done | 13 | 3 | *Super Mario Sunshine* | bali bombings, radcliffe chicago, stormont suspended, rooney arsenal, moscow theatre siege, washington snipers |
+| 2002-11 | Done | 13 | 3 | *Grand Theft Auto: Vice City* | burrell trial, lonnie donegan, firefighters strike, myra hindley, chamber of secrets, prestige oil spill |
+| 2002-12 | Done | 10 | 3 | *The Getaway* | cowgate fire, miss world 2002, cheriegate, two towers, girls aloud, joe strummer |
 
 ## 1992 sourcing note
 From 1992 onward, games and cinema chart sections list only sourced No. 1s (games by format from the Wikipedia *1992 in video games* table, which cites CVG, Mean Machines and Amiga Power; cinema by week from *List of 1992 box office number-one films in the United Kingdom*). Music keeps the Official Charts top 5.
@@ -304,3 +317,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Every sentence of the 139 stories and 12 spotlights was then checked against those pages. Details found on no page, about 60 in 48 pieces, were cut or reworded, so no linking detail rests on general knowledge. Further source pages are linked under the story. Wry comments were left alone.
 - **Where sources differ:** the Ealing bomb is dated 3 August, as its own article has it (the BBC bomb article says 2 August). Audience figures for the Christmas *Only Fools and Horses* differ slightly, so the text says more than 21 million.
 - **For human review:** no low-confidence items. 12 wrestling stories, at least one a month: Royal Rumble, No Way Out, the sale of WCW, WrestleMania X-Seven, Insurrextion, King of the Ring, Invasion, SummerSlam, Unforgiven, No Mercy, Survivor Series and Vengeance.
+
+## v3.13: 2002 added (24/12/2026)
+- **2002:** 140 stories, 12 spotlights and 36 charts. The older 175 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** ELSPA / Chart-Track "Leisure Software All Formats" top 5 from dated *Digitiser* Teletext pages at superpage58.com: page 487, sub-page 1 in January and February and sub-page 2 from March to November; page 179, sub-page 2 in December. The page filed under 14 June carries the header date 16 June.
+- **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s match Wikipedia's weekly list. UK opening dates for *Men in Black II* and *Signs* are worked out from the weekend they first appear in the charts.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and sentences were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **Where sources differ:** Britain's curling gold is dated 21 February. The London Miss World is dated 7 December, as its own article has it (the UK year page says 23 November). Michael Jackson's Berlin balcony is dated 20 November, from his own article.
+- **For human review:** no low-confidence items. 12 wrestling stories, at least one a month: Royal Rumble (2002), No Way Out (2002), WrestleMania X8, WWF Backlash (2002), WWE, King of the Ring (2002), Vengeance (2002), SummerSlam (2002), Unforgiven (2002), No Mercy (2002), Survivor Series (2002), Armageddon (2002).
