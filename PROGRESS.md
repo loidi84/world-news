@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1970:** all 12 months complete, added 24/12/2026
   - **1971:** all 12 months complete, added 24/12/2026
   - **1972:** all 12 months complete, added 24/12/2026
   - **1973:** all 12 months complete, added 24/12/2026
@@ -42,8 +43,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 480 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 480 months.
+- **Total Archive Size:** 492 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 492 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -62,9 +63,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (480 total)
+## Completed Months (492 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1970-01 | Done | 8 | 1 | *Buckaroo!* | age of majority, pertwee doctor who, question of sport, biafra surrenders, jumbo jet, bridge over troubled water |
+| 1970-02 | Done | 9 | 1 | *Matchwitz* | bertrand russell, doomwatch, black sabbath, live at leeds, frazier ellis, womens liberation conference |
+| 1970-03 | Done | 7 | 1 | *Masterpiece* | rhodesia republic, wandrin star, martin peters, cambodia coup, dana eurovision, up pompeii |
+| 1970-04 | Done | 8 | 1 | *PanzerBlitz* | paul quits the beatles, elton john album, apollo 13, paisley bannside, morris minor to end, chelsea leeds replay |
+| 1970-05 | Done | 10 | 1 | *Ploy* | kent state, let it be album, rindt monaco, back home, south africa tour cancelled, bobby moore bracelet |
+| 1970-06 | Done | 9 | 1 | *Game of the Generals* | cleddau bridge collapse, em forster, in the summertime, england west germany, heath wins election, brazil italy final |
+| 1970-07 | Done | 9 | 1 | *Which Witch?* | dan air comet, falls curfew, nicklaus sanders, dock strike emergency, edinburgh games, black tot day |
+| 1970-08 | Done | 8 | 1 | *Jet Rocket* | the wonder of you, edward ii kiss, mangrove march, coronation street 1000, sdlp founded, isle of wight festival |
+| 1970-09 | Done | 11 | 1 | *Renaissance of Infantry* | computer chess championship, jochen rindt, dawsons field, nijinsky triple crown, jimi hendrix, first glastonbury |
+| 1970-10 | Done | 11 | 1 | *Conway's Game of Life* | janis joplin, october crisis, bp forties oil, bobo brazil atlanta, play for today, ali quarry |
+| 1970-11 | Done | 13 | 1 | *Kriegspiel* | the goodies, de gaulle, bhola cyclone, lunokhod 1, miss world protest, ten shilling note |
+| 1970-12 | Done | 11 | 1 | *SHRDLU* | willy brandt kneels, polish protests, venera 7, the railway children, elvis meets nixon, i hear you knocking |
 | 1971-01 | Done | 10 | 1 | *Uno* | funk brisco st louis, ibrox disaster, open university broadcasts, jackson kidnapped, koloff beats sammartino, amin coup |
 | 1971-02 | Done | 8 | 1 | *Landslide* | rolls royce bankrupt, apollo 14, swiss women vote, morales champion, decimal day, mr benn |
 | 1971-03 | Done | 9 | 1 | *Chainmail* | stones goodbye tour, stairway ulster hall, ali frazier, harold lloyd, get carter, east pakistan |
@@ -872,3 +885,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** none. The source used for later years, 25thframe, has nothing before December 1973, and Wikipedia's old list of 1970s UK number-one films was withdrawn there as unreliable.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 13 wrestling stories: Dory Funk Jr., Ivan Koloff, Pedro Morales, Antonio Inoki, NWA Americas Heavyweight Championship, Red Bastien, World Tag Team Championship (WWE, 1971–2010), Hercules Cortez, Freddie Blassie, EMLL 38th Anniversary Show, WWA World Heavyweight Championship (Indianapolis), WWF International Tag Team Championship, Karl Gotch.
+
+
+## v3.42: all of 1970 added (24/12/2026)
+- **1970:** 114 stories, 12 spotlights and 12 charts. The other 480 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1970, so there are none.
+- **Cinema:** none. The source used for later years, 25thframe, has nothing before December 1973, and Wikipedia's old list of 1970s UK number-one films was withdrawn there as unreliable.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 12 wrestling stories: Strong Kobayashi, Jack Brisco, Ray Mendoza, Tony Parisi (wrestler), Geeto Mongol, Johnny Barend, Pedro Morales, EMLL 37th Anniversary Show, Rusher Kimura, Bobo Brazil, Pedro Morales, Juicio Final (1970).

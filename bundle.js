@@ -1,5 +1,2410 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1970-01'] = {
+  "month": "1970-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-01-01-kobayashi-andre",
+      "date": "1970-01-01",
+      "topic": "wrestling",
+      "text": "1 January saw **Strong Kobayashi** pin a young Frenchman called **Monster Roussimoff** in the Japanese city of **Oita**. Roussimoff was wrestling in Japan for the **IWE**, and was very large, and still growing. Within a few years he would be the best known wrestler on earth, as **André the Giant**, and people would travel a long way to see him lose, which he hardly ever did. Kobayashi managed it more than **once**. They had met before. In May **1969**, in **Paris**, Kobayashi and **Toyonobori** had beaten Roussimoff and a partner to become the company's first world **tag team champions**. He was calling himself **Jean Ferré** then. The Giant moved to North America in **1971**, and Kobayashi became the company's **world champion** in the same year.",
+      "wiki": "Strong Kobayashi",
+      "youtube": "Strong Kobayashi Monster Roussimoff IWE Japan 1970",
+      "source": "https://en.wikipedia.org/wiki/Strong_Kobayashi",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "André the Giant"
+      ]
+    },
+    {
+      "id": "1970-01-01-age-of-majority",
+      "date": "1970-01-01",
+      "topic": "politics",
+      "text": "1 January saw everyone in England who was 18, 19 or 20 become an **adult** overnight. The **age of majority** came down from **21** to **18**, under the **Family Law Reform Act** of 1969. It was the age for most legal **purposes**. They could soon **vote** as well, and first did so on **12 March**, in a by-election at **Bridgwater** in Somerset. **Tom King** held the seat for the Conservatives, so the young had not yet brought the system down. On the same day in January the **half crown** went out of use. It was worth **two shillings and sixpence**, and had been around, on and off, since the reign of **Henry VIII**. Eighteen-year-olds had just **missed** it.",
+      "wiki": "1970 in the United Kingdom",
+      "youtube": "1970 voting age 18 Britain age of majority",
+      "source": "https://en.wikipedia.org/wiki/1970_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 Bridgwater by-election",
+        "Half crown (British coin)"
+      ]
+    },
+    {
+      "id": "1970-01-03-pertwee-doctor-who",
+      "date": "1970-01-03",
+      "topic": "film",
+      "text": "3 January saw **Jon Pertwee** fall out of a police box in ***Doctor Who***, as the **third** Doctor, and in **colour**. The Time Lords had exiled him to Earth, which suited the **budget**. In ***Spearhead from Space*** he meets **Liz Shaw**, played by **Caroline John**, and goes to work with **Brigadier Lethbridge-Stewart**. The enemies are the **Autons**, which are shop-window dummies that come to life and shoot people. A strike at **Television Centre** meant that nothing could be done in the studio, so the whole story was made on location, on **film**. It was the only one in the original series to be shot that way, and it looks the better for it. Pertwee had been known for **comedy**, on the radio. He played the Doctor as a man of action, with a taste for fast cars and **gadgets**.",
+      "wiki": "Spearhead from Space",
+      "youtube": "Doctor Who Spearhead from Space Jon Pertwee Autons",
+      "source": "https://en.wikipedia.org/wiki/Spearhead_from_Space",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Jon Pertwee",
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-01-05-question-of-sport",
+      "date": "1970-01-05",
+      "topic": "sport",
+      "text": "5 January saw the first ***A Question of Sport***, on BBC1. **David Vine** asked the questions. The captains were **Henry Cooper**, the boxer, and **Cliff Morgan**, who had played rugby for Wales. Beside them sat **George Best**, the cricketer **Ray Illingworth**, the footballer **Tom Finney** and the runner **Lillian Board**. There had been a trial a year earlier, but only the **north of England** was allowed to see it. The idea was that famous sportsmen would show how much they knew about sport, and it was always more fun when they did **not**. The programme lasted, with a couple of years off, until **2023**, and called itself the longest-running sports quiz in the world. In its last series some **800,000** people were watching. It had been around **four million** two years before.",
+      "wiki": "A Question of Sport",
+      "youtube": "A Question of Sport first episode 1970 David Vine",
+      "source": "https://en.wikipedia.org/wiki/A_Question_of_Sport",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-01-15-biafra-surrenders",
+      "date": "1970-01-15",
+      "topic": "politics",
+      "text": "15 January saw the end of the war in **Nigeria**. **Biafra**, in the south-east, had broken away in **1967**, under **Colonel Ojukwu**, and most of its people were **Igbo**. The government of **General Gowon** surrounded it, and stopped food from getting in. About **100,000** soldiers were killed on the two sides. Between half a million and **two million** civilians starved. It was one of the first wars to be seen on **television** all over the world, and photographs of the children changed the way that charities raised their money. **Britain** and the **Soviet Union**, for once, were on the same side, and supported the government in Lagos. **Médecins Sans Frontières** was founded afterwards, by French doctors who had been there. Biafra had lasted for two and a half **years**.",
+      "wiki": "Nigerian Civil War",
+      "youtube": "Biafra war end January 1970 news report",
+      "source": "https://en.wikipedia.org/wiki/Nigerian_Civil_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1970-01-22-jumbo-jet",
+      "date": "1970-01-22",
+      "topic": "business",
+      "text": "22 January saw the first **jumbo jet** carrying passengers land at **Heathrow**. The **Boeing 747**, of **Pan American**, had come from New York, and it was late. It should have left the evening before, but the engines of the aircraft that was to be used got **too hot**, and it took more than **six hours** to find another. Nothing like it had been seen. It was the first **wide-bodied** airliner, and had a hump on top, with a lounge in it. Boeing had needed to put up the largest building in the world, at **Everett** in Washington State, to make it in. People had worried that airports would not **cope**. They mostly did. The name **jumbo jet** arrived at the same time, and has outlived **Pan American**.",
+      "wiki": "Boeing 747",
+      "youtube": "First Boeing 747 Pan Am lands Heathrow January 1970",
+      "source": "https://en.wikipedia.org/wiki/Boeing_747",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-01-26-bridge-over-troubled-water",
+      "date": "1970-01-26",
+      "topic": "music",
+      "text": "26 January saw **Simon and Garfunkel** release ***Bridge over Troubled Water***, their fifth album and their **last**. The title song was written by **Paul Simon**, who told **Art Garfunkel** that he should sing it **alone**. Garfunkel thought that Simon would do it **better**, and said so. Simon won. The album also has ***The Boxer***, ***Cecilia*** and ***El Condor Pasa***. It was at No. 1 in Britain for **33 weeks**, on and off, and was the best-selling album here in **1970** and again in **1971**. More than **25 million** copies have been sold in the world. It won **six Grammys**. By then the two had **parted company**.",
+      "wiki": "Bridge over Troubled Water",
+      "youtube": "Simon and Garfunkel Bridge over Troubled Water live 1970",
+      "source": "https://en.wikipedia.org/wiki/Bridge_over_Troubled_Water",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bridge over Troubled Water (song)",
+        "1970 in British music"
+      ]
+    },
+    {
+      "id": "1970-01-31-love-grows",
+      "date": "1970-01-31",
+      "topic": "music",
+      "text": "31 January saw **Edison Lighthouse** at No. 1 with ***Love Grows (Where My Rosemary Goes)***, and they stayed for **five weeks**. It was the first new chart-topper of the **1970s**, and it got there in its **second week**. The song was by **Tony Macaulay** and **Barry Mason**, and was recorded by session musicians and a singer called **Tony Burrows**. The rest of the group had until lately been playing round the home counties as **Greenfield Hammer**. Burrows was having a busy winter. He was also the voice of **White Plains** and of **Brotherhood of Man**, and he sang on ***Gimme Dat Ding***, by the **Pipkins**. All four were hits in Britain in the same year. The record that he made under his **own name** got into the lower reaches of the American chart, and **no further**.",
+      "wiki": "Love Grows (Where My Rosemary Goes)",
+      "youtube": "Edison Lighthouse Love Grows Where My Rosemary Goes 1970",
+      "source": "https://en.wikipedia.org/wiki/Love_Grows_(Where_My_Rosemary_Goes)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Tony Burrows",
+        "Edison Lighthouse"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19700118/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Two Little Boys",
+          "by": "Rolf Harris"
+        },
+        {
+          "pos": 2,
+          "title": "Ruby, Don't Take Your Love to Town",
+          "by": "Kenny Rogers and the First Edition"
+        },
+        {
+          "pos": 3,
+          "title": "Reflections of My Life",
+          "by": "Marmalade"
+        },
+        {
+          "pos": 4,
+          "title": "All I Have to Do Is Dream",
+          "by": "Bobbie Gentry and Glen Campbell"
+        },
+        {
+          "pos": 5,
+          "title": "Tracy",
+          "by": "The Cuff Links"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Buckaroo!",
+    "developer": "Ideal Toy Company",
+    "publisher": "Ideal Toy Company",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Dexterity",
+    "headline": "Load the mule, and hope",
+    "gameplay": "***Buckaroo!*** is a plastic **mule** with a bad temper and a spring inside. It stands on all four feet with a blanket on its back. There are **twelve** pieces of luggage to load on to it, and the players take turns to hang one on. The mule puts up with this for a while. Then a hand shakes, or one piece knocks against another, and it kicks up its back legs and throws the whole load across the **table**. Whoever set it off is out. The rest pick everything up and start again, until only one player is **left**. If the last piece goes on and the mule still has not moved, the one who put it there **wins**. It does not happen very often.",
+    "reception": "It is meant for children of **four** and over. No review from 1970 turned up in the sources used here, and the month it came out is not recorded.",
+    "impact": "The mule was **white** to begin with, and is now **brown**. The game was recalled in **2006**, after the luggage was found to travel rather too **well**.",
+    "wiki": "Buckaroo!",
+    "youtube": "Buckaroo game Ideal vintage commercial 1970s",
+    "source": "https://en.wikipedia.org/wiki/Buckaroo!"
+  }
+};
+window.ALL_DATA['1970-02'] = {
+  "month": "1970-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-02-02-bertrand-russell",
+      "date": "1970-02-02",
+      "topic": "deaths",
+      "text": "2 February saw the death of **Bertrand Russell**, at **97**. His grandfather had been **Prime Minister** under Queen Victoria, and he himself was the third Earl. With **A. N. Whitehead** he wrote ***Principia Mathematica***, which tried to show that all of mathematics rests on **logic**. In the First World War he spoke against the fighting, was fined **£100**, and later spent six months in **Brixton** prison. He won the **Nobel Prize** for literature in **1950**. He was a leader of the campaign against **nuclear weapons**, and went to prison again for that in 1961, when he was **89**. He married four times. In his last years he spoke out against the war in **Vietnam**. He changed his mind in public more often than most, and usually gave his **reasons**.",
+      "wiki": "Bertrand Russell",
+      "youtube": "Bertrand Russell interview Face to Face 1959",
+      "source": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1970-02-09-doomwatch",
+      "date": "1970-02-09",
+      "topic": "film",
+      "text": "9 February saw the first episode of ***Doomwatch***, on BBC1. It was about a department of the government that was set up to keep an eye on **scientists**. **John Paul** played its head, **Dr Spencer Quist**, who had helped to build the **atomic bomb** and regretted it. **Simon Oates** and **Robert Powell** worked for him. **Kit Pedler**, a scientist, and **Gerry Davis** thought of it. They had already given ***Doctor Who*** the **Cybermen**. Here they dealt with poisonous waste, pollution, noise and new drugs, all of which had been **in the news** or shortly would be. The department in the series had been intended by the government to do very **little**. That was thought to be the realistic part.",
+      "wiki": "Doomwatch",
+      "youtube": "Doomwatch BBC 1970 The Plastic Eaters",
+      "source": "https://en.wikipedia.org/wiki/Doomwatch",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-02-10-brisco-saito",
+      "date": "1970-02-10",
+      "topic": "wrestling",
+      "text": "10 February saw **Jack Brisco** beat **Masa Saito** for the **Florida** heavyweight title of the NWA. Brisco came from **Oklahoma**, and belonged to the **Chickasaw** nation. He had been the American **college champion** at his weight, and knew the business of holding a man **down** before he was ever paid for it. **Lou Thesz**, who was not free with his praise, called him one of the toughest and most skilful men of the past **fifty years**. Saito had wrestled for Japan at the **1964 Olympics**, so this was a better contest than a good many which were billed as such. Brisco went on to win the **world championship** twice. Later in the decade he and his brother **Gerald** discovered a large young man called **Terry Bollea**, and sent him to be trained. He was to be **Hulk Hogan**.",
+      "wiki": "Jack Brisco",
+      "youtube": "Jack Brisco early 1970s Florida wrestling match",
+      "source": "https://en.wikipedia.org/wiki/Jack_Brisco",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Masa Saito"
+      ]
+    },
+    {
+      "id": "1970-02-13-black-sabbath",
+      "date": "1970-02-13",
+      "topic": "music",
+      "text": "13 February, a **Friday**, saw the release of ***Black Sabbath***, the first album by the group of that name, from **Birmingham**. It opens with rain, a **bell** and a slow riff built on the **tritone**, the ugliest interval in music. **Tony Iommi**, the guitarist, had lost the ends of two **fingers** in an accident at a sheet metal works, and had had to find his own way of playing. The rest were **Ozzy Osbourne**, **Geezer Butler** and **Bill Ward**. They recorded nearly all of it in **twelve hours**, by playing what they played every night, and left the next day for a job in **Switzerland**, at £20. Most of the critics did not care for it. It got to **No. 8**. It is now generally held to be the first **heavy metal** album, and the critics have **come round**.",
+      "wiki": "Black Sabbath (album)",
+      "youtube": "Black Sabbath first album 1970 live Paris",
+      "source": "https://en.wikipedia.org/wiki/Black_Sabbath_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-02-13-garden-house-riot",
+      "date": "1970-02-13",
+      "topic": "politics",
+      "text": "13 February saw a riot at the **Garden House Hotel** in **Cambridge**. The Greek tourist board was holding a dinner there for **120** people. Greece was ruled by a group of **colonels**, and several hundred demonstrators, mostly students, had come to spoil the evening. They banged on the windows and climbed on the roof, and from a room in **Peterhouse** they played the music of **Mikis Theodorakis**, who was no friend of the **colonels**. The hotel turned a **fire hose** on them. After that they got in. The damage came to **£2,276**, and a policeman was badly hurt. Eight students were convicted. **Mr Justice Melford Stevenson** sent six to prison, for up to **eighteen months**, and remarked that he would have given them longer but for the **\"evil influence\"** of certain dons. He did not say **which**.",
+      "wiki": "Garden House riot",
+      "youtube": "Garden House riot Cambridge 1970",
+      "source": "https://en.wikipedia.org/wiki/Garden_House_riot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-02-14-live-at-leeds",
+      "date": "1970-02-14",
+      "topic": "music",
+      "text": "14 February saw the **Who** play in the **dining hall** of Leeds University, with a tape recorder running. They wanted a live album to follow ***Tommy***. **Pete Townshend** had plenty of recordings from their tours, and did not like the sound of any of them, so they hired the hall for the purpose, and another in **Hull** for the night after. ***Live at Leeds*** came out in **May**, with only **six songs** on it, in a plain cover that was made to look like a **bootleg**. It is extremely loud. It is often said to be the best live album ever made, and it was the only one by the original four, **Roger Daltrey**, **John Entwistle** and **Keith Moon** being the others. The university has put up a **blue plaque**.",
+      "wiki": "Live at Leeds",
+      "youtube": "The Who Live at Leeds 1970 Young Man Blues",
+      "source": "https://en.wikipedia.org/wiki/Live_at_Leeds",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in British music"
+      ]
+    },
+    {
+      "id": "1970-02-16-frazier-ellis",
+      "date": "1970-02-16",
+      "topic": "sport",
+      "text": "16 February saw **Joe Frazier** become the undisputed **heavyweight champion** of the world. He knocked **Jimmy Ellis** down twice in the fourth round, at **Madison Square Garden** in New York. Ellis had never been put down before. His trainer, **Angelo Dundee**, would not let him come out for the **fifth**. The two men each had half of the title, because it had been taken away from **Muhammad Ali** in 1967, when he refused to join the army. Ellis had once been Ali's **sparring partner**, and Dundee was Ali's trainer too. Ali had announced that he was **retiring**, which cleared the way for the others. Frazier was champion, and there was one man he had still to **beat**. Ali's retirement lasted until **October**.",
+      "wiki": "Joe Frazier",
+      "youtube": "Joe Frazier vs Jimmy Ellis 1970 highlights",
+      "source": "https://en.wikipedia.org/wiki/Joe_Frazier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jimmy Ellis (boxer)"
+      ]
+    },
+    {
+      "id": "1970-02-24-hillman-avenger",
+      "date": "1970-02-24",
+      "topic": "business",
+      "text": "February saw the launch of the **Hillman Avenger**, a family saloon to compete with the **Ford Escort** and the **Vauxhall Viva**. It was built at **Ryton**, near Coventry, by **Rootes**, which now belonged to **Chrysler** of America. The factory had been done up at a cost of **£8 million**. The bodies came by train from **Linwood**, near Glasgow. It was one of the first cars to be designed partly by **computer**, and had a front that was meant to crumple in a crash, a strong windscreen and a padded dashboard. The rear lights were shaped like **hockey sticks**. The rest was thoroughly ordinary, and was intended to be. It was sold in America as the **Plymouth Cricket**. The British version lasted until **1981**, by which time it was a **Talbot**.",
+      "wiki": "Hillman Avenger",
+      "youtube": "Hillman Avenger 1970 launch advert",
+      "source": "https://en.wikipedia.org/wiki/Hillman_Avenger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-02-27-womens-liberation-conference",
+      "date": "1970-02-27",
+      "topic": "politics",
+      "text": "27 February saw the first national **Women's Liberation** conference begin, at **Ruskin College** in Oxford. About **600** women came. It had been planned by a group that included **Sheila Rowbotham** and **Sally Alexander**, as a small academic meeting about the history of women. They decided that the **present** needed attention too. The conference drew up **four demands**. These were **equal pay**, equal chances in education and work, free **contraception** and abortion for all who wanted it, and free nurseries, open **24 hours** a day. There was a **crèche**, and it was filmed, like the rest of the meeting. The **Equal Pay Act** was passed later in the year. *The Guardian* has called the weekend one of the biggest **landmarks** in the history of women in Britain.",
+      "wiki": "National Women's Liberation Conference",
+      "youtube": "Women's Liberation Conference Ruskin College Oxford 1970",
+      "source": "https://en.wikipedia.org/wiki/National_Women's_Liberation_Conference",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Ruskin College",
+        "Equal Pay Act 1970",
+        "1970 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19700215/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Love Grows (Where My Rosemary Goes)",
+          "by": "Edison Lighthouse"
+        },
+        {
+          "pos": 2,
+          "title": "Let's Work Together",
+          "by": "Canned Heat"
+        },
+        {
+          "pos": 3,
+          "title": "Leavin' on a Jet Plane",
+          "by": "Peter, Paul and Mary"
+        },
+        {
+          "pos": 4,
+          "title": "I Want You Back",
+          "by": "The Jackson 5"
+        },
+        {
+          "pos": 5,
+          "title": "Wand'rin' Star",
+          "by": "Lee Marvin"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Matchwitz",
+    "developer": "Milton Bradley",
+    "publisher": "Milton Bradley",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Puzzle",
+    "headline": "Do not take the last one",
+    "gameplay": "***Matchwitz*** comes in a green tray with **fifteen pins** sticking out of it, in rows of **seven**, **five** and **three**. Two players take turns. On your turn you may push down as many pins as you like, as long as they are all in the **same row**. The player who has to push down the **last** one loses. That is all there is to it, and it takes about a minute to learn. It is a version of **nim**, an old game which people used to play with matches or coins. Nim has been completely **solved**. There is a way to win every time, if you go first and can do a small sum in **binary** in your head. If your opponent can do it too, the game is over before it has **started**.",
+    "reception": "The box said that it was for players from **eight** to adult. No review from 1970 turned up in the sources used here, nor the month when it came out.",
+    "impact": "The mathematics of nim was worked out in **1901**. The tray, the pins and the **spelling** were Milton Bradley's own contribution.",
+    "wiki": "Matchwitz",
+    "youtube": "Matchwitz Milton Bradley game 1970 nim",
+    "source": "https://en.wikipedia.org/wiki/Matchwitz",
+    "also": [
+      "Nim"
+    ]
+  }
+};
+window.ALL_DATA['1970-03'] = {
+  "month": "1970-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-03-02-rhodesia-republic",
+      "date": "1970-03-02",
+      "topic": "politics",
+      "text": "2 March saw **Ian Smith** declare that **Rhodesia** was a **republic**. He had already declared it independent, in November **1965**, without asking **Britain**, and had gone on calling **Queen Elizabeth** the Queen of Rhodesia. Now there was to be a **president** instead. The voters had approved it the June before. They voted on two separate rolls, one **black** and one **white**, and most of the people of Rhodesia were black, and most of the power was not. The number of black members of parliament could go up as black people paid more **income tax**. A **guerrilla war** was going on already, and ended in **1979**. The country is now called **Zimbabwe**. In the Second World War Smith had been a **fighter pilot** in the RAF.",
+      "wiki": "Ian Smith",
+      "youtube": "Rhodesia becomes a republic March 1970 Ian Smith",
+      "source": "https://en.wikipedia.org/wiki/Ian_Smith",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Rhodesia",
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-03-07-wandrin-star",
+      "date": "1970-03-07",
+      "topic": "music",
+      "text": "7 March saw **Lee Marvin**, an American actor who could not sing, at No. 1 with ***Wand'rin' Star***. It came from the film ***Paint Your Wagon***, a musical about the gold rush, in which he played a prospector. The song, by **Lerner and Loewe**, was nearly **twenty years old**. He could have mimed to a proper singer, and **refused**. His voice starts at about the level of the **floor** and goes down. **Nelson Riddle** wrote the arrangement. The film lost money, but the record was at the top for **three weeks**. For part of that time it kept ***Let It Be***, by the **Beatles**, at No. 2. Marvin never made another single. He had nothing left to **prove**.",
+      "wiki": "Wand'rin' Star",
+      "youtube": "Lee Marvin Wand'rin Star 1970",
+      "source": "https://en.wikipedia.org/wiki/Wand'rin'_Star",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in British music"
+      ]
+    },
+    {
+      "id": "1970-03-17-martin-peters",
+      "date": "1970-03-17",
+      "topic": "sport",
+      "text": "17 March saw **Martin Peters** leave **West Ham** for **Tottenham Hotspur**, and become the first British footballer to cost **£200,000**. Four years earlier he had scored the second of England's goals in the **World Cup final**. He was a midfield player who arrived in the penalty area without being noticed. **Sir Alf Ramsey**, the England manager, once said that he was **ten years ahead** of his time. He had played in **every position** for West Ham, including goalkeeper, in his **third game**. With Spurs he won the **UEFA Cup** in **1972**. He made more than **1,100** appearances in all.",
+      "wiki": "Martin Peters",
+      "youtube": "Martin Peters Tottenham debut 1970",
+      "source": "https://en.wikipedia.org/wiki/Martin_Peters",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-03-18-cambodia-coup",
+      "date": "1970-03-18",
+      "topic": "politics",
+      "text": "18 March saw **Prince Norodom Sihanouk** lose Cambodia while he was **abroad**. The National Assembly voted to remove him as head of state, and the prime minister, General **Lon Nol**, took over. Sihanouk had run the country since it became independent of France in **1953**, first as king and then as prince. He had kept it out of the war in **Vietnam**, more or less, by a mixture of charm, patronage, intimidation and careful **balancing**. Lon Nol told the **North Vietnamese** troops on Cambodian soil to leave. They had no intention of doing so. They invaded instead, at the request of the **Khmer Rouge**, and Cambodia was in the war after all. The monarchy was abolished later in the year, and the country became the **Khmer Republic**. It lasted for **five years**.",
+      "wiki": "1970 Cambodian coup d'état",
+      "youtube": "Cambodia 1970 Sihanouk overthrown Lon Nol news",
+      "source": "https://en.wikipedia.org/wiki/1970_Cambodian_coup_d'état",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1970-03-20-mendoza-colosetti",
+      "date": "1970-03-20",
+      "topic": "wrestling",
+      "text": "20 March saw **Ray Mendoza** take back the **NWA** world light heavyweight title from **Coloso Colosetti**. At the time it was the most important championship in **Mexico**. Mendoza, whose real name was **José Díaz**, came from **Tepito**, one of the poorest quarters of Mexico City, and had left school early to earn a living. He was the first Mexican to win the title, and held it more often than any **other man**. He appeared in films as well. In **1975** he helped to found a rival company, the **UWA**. He had **five sons**, and all of them became wrestlers, as **Villano** I, II, III, IV and V. Two **grandsons** have followed, and the numbering has become **complicated**.",
+      "wiki": "Ray Mendoza",
+      "youtube": "Ray Mendoza luchador NWA light heavyweight champion",
+      "source": "https://en.wikipedia.org/wiki/Ray_Mendoza",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Coloso Colosetti",
+        "1970 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1970-03-21-dana-eurovision",
+      "date": "1970-03-21",
+      "topic": "music",
+      "text": "21 March saw **Dana** win the **Eurovision Song Contest** for **Ireland**, for the first time, in **Amsterdam**. She was an 18-year-old schoolgirl from **Derry**, born Rosemary Brown. Her song, ***All Kinds of Everything***, was a list of things that made her think of someone. It was written by **Derry Lindsay** and **Jackie Smith**, who set type for a Dublin newspaper. **Mary Hopkin** came second for Britain. Spain sent **Julio Iglesias**. Only **twelve** countries took part. The 1969 contest had ended with **four winners**, and several countries stayed away, saying that it was no longer good entertainment. Ireland has now won **seven** times. Dana's record was No. 1 in Britain as well. In **1999** she was elected to the European Parliament, by the **voters**, this time, and not by a jury.",
+      "wiki": "Eurovision Song Contest 1970",
+      "youtube": "Dana All Kinds of Everything Eurovision 1970",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1970",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Dana Rosemary Scallon",
+        "All Kinds of Everything"
+      ]
+    },
+    {
+      "id": "1970-03-30-up-pompeii",
+      "date": "1970-03-30",
+      "topic": "film",
+      "text": "30 March saw the first episode of the series ***Up Pompeii!***, on BBC1. **Frankie Howerd** played **Lurcio**, a slave in a Roman household. His master is **Ludicrus Sextus**, whose wife is **Ammonia**, and their children are **Erotica** and **Nausius**. The rest of the humour is on the same level. Lurcio never manages to tell the audience the **prologue**, because someone always comes in. **Michael Mills**, who was head of comedy, had seen Howerd on the stage in *A Funny Thing Happened on the Way to the Forum*. On a visit to the ruins of **Pompeii** he remarked that he half expected him to come round the **corner**. **Talbot Rothwell**, who wrote the *Carry On* films, wrote the first series. There were only **two**, and then a film, in **1971**. **Vesuvius** was held over for the **film**.",
+      "wiki": "Up Pompeii!",
+      "youtube": "Up Pompeii Frankie Howerd Lurcio prologue",
+      "source": "https://en.wikipedia.org/wiki/Up_Pompeii!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19700315/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Wand'rin' Star",
+          "by": "Lee Marvin"
+        },
+        {
+          "pos": 2,
+          "title": "Bridge over Troubled Water",
+          "by": "Simon & Garfunkel"
+        },
+        {
+          "pos": 3,
+          "title": "Let It Be",
+          "by": "The Beatles"
+        },
+        {
+          "pos": 4,
+          "title": "I Want You Back",
+          "by": "The Jackson 5"
+        },
+        {
+          "pos": 5,
+          "title": "That Same Old Feeling",
+          "by": "Pickettywitch"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Masterpiece",
+    "developer": "Jeffrey Breslow, Marvin Glass and Associates",
+    "publisher": "Parker Brothers",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Auction",
+    "headline": "Going, going, forged",
+    "gameplay": "***Masterpiece*** is a game about buying **paintings**, by people who do not know what they are worth. Going round the board, you land on squares that put a work of art up for **auction**. Each is a real one, printed on a card. When you buy it, it is given a second card, which only you may see, with its **value**. This may be as much as **$1 million**. It may also say that the thing is a **forgery**, and worth nothing at all. The trick then is to look like the owner of a million dollar **Rembrandt** until another player has bought it from you. The one with the most money at the end is the **winner**.",
+    "reception": "No review from 1970 turned up in the sources used here. The British edition had money in **pounds**. It came out some time in the year, and the month is not recorded.",
+    "impact": "**Christian Thee** had offered Parker Brothers a similar game in **1969**. They turned it down. He sued, and was awarded **$400,000**, which was **genuine**.",
+    "wiki": "Masterpiece (game)",
+    "youtube": "Masterpiece board game Parker Brothers 1970 commercial",
+    "source": "https://en.wikipedia.org/wiki/Masterpiece_(game)"
+  }
+};
+window.ALL_DATA['1970-04'] = {
+  "month": "1970-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-04-10-paul-quits-the-beatles",
+      "date": "1970-04-10",
+      "topic": "music",
+      "text": "10 April saw the ***Daily Mirror*** print the headline \"**Paul Quits The Beatles**\". The story was by **Don Short**. Paul McCartney had sent out advance copies of his first solo album, ***McCartney***, with a list of questions and answers, and one of the answers mentioned his **break with the Beatles**. He had no plans to work with them again. He could not see himself writing songs with **John Lennon**. Lennon had in fact left in **September**, but it had been kept quiet for business reasons, and he was not pleased to be beaten to it. \"He didn't quit, I **sacked** him!\" he said, and added that he was joking. **Ringo Starr** said that it was all news to him. Crowds gathered outside the office in **Savile Row**. In ***Melody Maker***, Richard Williams called it \"possibly the **non-event** of the year\".",
+      "wiki": "Break-up of the Beatles",
+      "youtube": "Paul McCartney quits the Beatles April 1970 news",
+      "source": "https://en.wikipedia.org/wiki/Break-up_of_the_Beatles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "McCartney (album)",
+        "1970 in British music"
+      ]
+    },
+    {
+      "id": "1970-04-10-elton-john-album",
+      "date": "1970-04-10",
+      "topic": "music",
+      "text": "10 April saw the release of ***Elton John***, by **Elton John**. It was his second album, after ***Empty Sky*** in **1969**. The words were by **Bernie Taupin** and the producer was **Gus Dudgeon**, who said later that it was not really meant to make John a star. It was a set of polished **demonstration recordings**, in the hope that other singers would want the songs. One of them was ***Your Song***. As a single it got to **No. 7** in Britain and **No. 8** in America, and the other singers had to **wait**. In August John went to Los Angeles and played at the **Troubadour**, his first concert in the United States, and it went down very well. The album was nominated for a **Grammy**. The critic in ***Rolling Stone*** thought that there was too much **orchestra**.",
+      "wiki": "Elton John (album)",
+      "youtube": "Elton John Your Song 1970 live",
+      "source": "https://en.wikipedia.org/wiki/Elton_John_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Elton John"
+      ]
+    },
+    {
+      "id": "1970-04-13-apollo-13",
+      "date": "1970-04-13",
+      "topic": "science",
+      "text": "13 April saw an **oxygen tank** blow up on **Apollo 13**, two days into its journey to the **Moon**. \"Okay, Houston, we've had a problem here,\" said **Jack Swigert**, who had joined the crew late because **Ken Mattingly** had been exposed to **German measles**. The landing was off. Swigert, **Jim Lovell** and **Fred Haise** moved into the lunar module, which had been built to keep **two** men alive for two days, and was now needed to keep **three** men alive for four. It was cold and wet, and there was little to drink. The air was going bad, so engineers in Houston worked out how to make a filter fit, with **duct tape** and the covers of the **instruction books**. They went round the Moon and came down in the Pacific on **17 April**, with tens of millions watching. Interest in the Moon had been falling, and it went up again for a **while**.",
+      "wiki": "Apollo 13",
+      "youtube": "Apollo 13 Houston we've had a problem 1970",
+      "source": "https://en.wikipedia.org/wiki/Apollo_13",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1970-04-16-paisley-bannside",
+      "date": "1970-04-16",
+      "topic": "politics",
+      "text": "16 April saw the Reverend **Ian Paisley** elected to the **Parliament of Northern Ireland**, at a by-election in **Bannside**. The seat had been held by **Terence O'Neill**, the former prime minister, whose attempts at **reform** Paisley had spent several years opposing. He stood for the **Protestant Unionist Party**, and a colleague, **William Beattie**, won **South Antrim** on the same day. In June he won a seat at **Westminster** as well. Paisley had founded his own **church**. In **1971** he founded his own party, the **Democratic Unionists**, and led it for nearly **forty years**. The moderate **Alliance Party** was started five days after Bannside, for people who did not want to be called unionist or nationalist. It described itself as \"**Other**\".",
+      "wiki": "Ian Paisley",
+      "youtube": "Ian Paisley 1970 Bannside by-election",
+      "source": "https://en.wikipedia.org/wiki/Ian_Paisley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-04-18-morris-minor-to-end",
+      "date": "1970-04-18",
+      "topic": "business",
+      "text": "18 April saw **British Leyland** announce the end of the **Morris Minor**, which had been on sale since **1948**. It was designed under **Alec Issigonis**, who went on to do the **Mini**, and it was the first British car to sell a **million**. That was in December **1960**, and the company marked it by painting **350** of them **lilac**, one for each Morris dealer in the country. They had white leather seats, and \"**1000000**\" on the bonnet. More than **1.6 million** were made in the end, and the last came in **1971**. There was an estate, the **Traveller**. The replacement was the **Morris Marina**, which was larger and more modern. It was built at **Cowley**, on the same production lines. The Minor had been made for **23 years**.",
+      "wiki": "Morris Minor",
+      "youtube": "Morris Minor 1000 1970 last of the line",
+      "source": "https://en.wikipedia.org/wiki/Morris_Minor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom",
+        "Morris Marina"
+      ]
+    },
+    {
+      "id": "1970-04-22-first-earth-day",
+      "date": "1970-04-22",
+      "topic": "science",
+      "text": "22 April saw the first **Earth Day** in the United States. A senator from Wisconsin, **Gaylord Nelson**, had proposed a **teach-in** about the environment, like the ones that students had been holding about **Vietnam**, and he hired a young activist called **Denis Hayes** to organise it. It grew until it covered the whole country. The name came from an advertising man, **Julian Koenig**. It was paid for in large part by the **United Auto Workers**, the trade union of the people who made the **cars**. Hayes said that without them it would have flopped. It was an American affair until **1990**, when he took it to **141 countries**, and a billion people are now said to take part. Another campaigner, **John McConnell**, had wanted it held on the first day of **spring**.",
+      "wiki": "Earth Day",
+      "youtube": "First Earth Day 22 April 1970 news",
+      "source": "https://en.wikipedia.org/wiki/Earth_Day",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1970-04-24-china-satellite",
+      "date": "1970-04-24",
+      "topic": "science",
+      "text": "24 April saw **China** put up its first **satellite**. It was called **Dong Fang Hong 1**, and it went into orbit on a **Long March 1** rocket from **Jiuquan**. It was heavier than the first satellites of any other country. It also played a **tune**. The song was ***The East Is Red***, which was the national anthem in all but name, and it was broadcast from space for **twenty days**. The engineers had needed to find an aerial that would go on working between **100 degrees** below zero and 100 above. The programme was led by **Qian Xuesen**. **Five** satellites were made, all the same. The first one **worked**.",
+      "wiki": "Dong Fang Hong 1",
+      "youtube": "China first satellite 1970 The East Is Red",
+      "source": "https://en.wikipedia.org/wiki/Dong_Fang_Hong_1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1970-04-29-chelsea-leeds-replay",
+      "date": "1970-04-29",
+      "topic": "sport",
+      "text": "29 April saw **Chelsea** beat **Leeds United** 2-1 in the replay of the **FA Cup final**, at **Old Trafford**. The first match, at Wembley on **11 April**, had finished 2-2 on a pitch that was mostly **mud**. Some **28 million** people watched the replay on television, and saw a good deal of kicking. **Ron Harris** put **Eddie Gray** out of the game early on. **Mick Jones** scored for Leeds, **Peter Osgood** equalised with a diving header, and **David Webb** won it in extra time, from a long throw by **Ian Hutchinson**. The referee, **Eric Jennings**, booked **one** man. A modern referee, David Elleray, watched it again in **1997** and counted **six** red cards and twenty yellows. On the same night **Manchester City** won the **European Cup Winners' Cup** in Vienna. It was not shown **live**, because of this.",
+      "wiki": "1970 FA Cup final",
+      "youtube": "Chelsea v Leeds 1970 FA Cup final replay Old Trafford",
+      "source": "https://en.wikipedia.org/wiki/1970_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1970 European Cup Winners' Cup final"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19700419/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "All Kinds of Everything",
+          "by": "Dana"
+        },
+        {
+          "pos": 2,
+          "title": "Spirit in the Sky",
+          "by": "Norman Greenbaum"
+        },
+        {
+          "pos": 3,
+          "title": "Bridge over Troubled Water",
+          "by": "Simon & Garfunkel"
+        },
+        {
+          "pos": 4,
+          "title": "Can't Help Falling in Love",
+          "by": "Andy Williams"
+        },
+        {
+          "pos": 5,
+          "title": "Knock, Knock Who's There?",
+          "by": "Mary Hopkin"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "PanzerBlitz",
+    "developer": "James F. Dunnigan",
+    "publisher": "Avalon Hill",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "War game",
+    "headline": "Shoot or move, but not both",
+    "gameplay": "***PanzerBlitz*** puts the **Eastern Front** of the Second World War on a table. One player has the **Germans** and the other has the **Russians**. A counter is a platoon of German tanks or guns, or a company of Russian ones, and it can **shoot** or it can **move**, but not both in the same turn. The board comes in pieces, which fit together any way round, so the ground changes from game to game. There are **twelve** battles to choose from. The rules go into the weight, speed and guns of the tanks in some detail. Players soon found that an empty **lorry** could be parked across a road to hold up an armoured column, which is not in most histories of the **war**.",
+    "reception": "**Don Turnbull**, in ***Games & Puzzles*** in September **1972**, picked it out as his \"personal favourite\" among war games.",
+    "impact": "It was the best-selling board war game in America in the **1970s**. ***Panzer Leader*** moved the same rules to the west.",
+    "wiki": "PanzerBlitz",
+    "youtube": "PanzerBlitz Avalon Hill 1970 board game",
+    "source": "https://en.wikipedia.org/wiki/PanzerBlitz",
+    "also": [
+      "Jim Dunnigan"
+    ]
+  }
+};
+window.ALL_DATA['1970-05'] = {
+  "month": "1970-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-05-04-kent-state",
+      "date": "1970-05-04",
+      "topic": "politics",
+      "text": "4 May saw soldiers of the **Ohio National Guard** open fire on students at **Kent State University**. Twenty-eight of them fired about **67** shots in **thirteen seconds**. Four students were killed. **Allison Krause** and **Jeffrey Miller** had been at the protest, against **President Nixon**'s decision to send troops into **Cambodia**. **Sandra Scheuer** and **William Schroeder** had been watching, between classes. Nine more were wounded, and one was **paralysed**. None of them had been armed. Universities and schools all over America went on strike, and more than **four million** students took part. Eight of the guardsmen were charged, and none was **convicted**. **Neil Young** wrote ***Ohio*** about it, which was in the shops the following **month**.",
+      "wiki": "Kent State shootings",
+      "youtube": "Kent State shootings 4 May 1970",
+      "source": "https://en.wikipedia.org/wiki/Kent_State_shootings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ohio (Crosby, Stills, Nash & Young song)"
+      ]
+    },
+    {
+      "id": "1970-05-06-celtic-feyenoord",
+      "date": "1970-05-06",
+      "topic": "sport",
+      "text": "6 May saw **Celtic** lose the **European Cup final** 2-1 to **Feyenoord** of Rotterdam, at the **San Siro** in Milan. They had won it in **1967**. This time it went to **extra time**, and the winning goal came from a Swede, **Ove Kindvall**, with three minutes left before a replay. It was the first time that a Dutch club had won the cup. It was also the **last** for Feyenoord, so far, and Celtic have not been in a European Cup final since. The match very nearly did not take place, because Italy was full of **strikes**. On the way there Feyenoord had beaten **KR**, of Reykjavik, by **16** goals to **2**. The following year another Dutch club won it, and went on winning it, and that was **Ajax**.",
+      "wiki": "1970 European Cup final",
+      "youtube": "Feyenoord v Celtic 1970 European Cup final",
+      "source": "https://en.wikipedia.org/wiki/1970_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1971 European Cup final"
+      ]
+    },
+    {
+      "id": "1970-05-08-let-it-be-album",
+      "date": "1970-05-08",
+      "topic": "music",
+      "text": "8 May saw the release of ***Let It Be***, the last album by the **Beatles**, a month after they had broken up. Most of it had been recorded in January **1969**, before ***Abbey Road***. The idea had been **McCartney**'s. They would go back to being a plain rock and roll group, with a camera to film them doing it. The camera recorded a good deal of bad temper, and **George Harrison** walked out. They did play on the **roof** in Savile Row, and three of the songs come from that. The tapes then lay about for a **year**. Lennon and Harrison gave them to **Phil Spector**, who added a choir and an orchestra to ***The Long and Winding Road***, and McCartney was not happy. In **2003** he had them taken off, and put the album out again as ***Let It Be... Naked***.",
+      "wiki": "Let It Be (album)",
+      "youtube": "The Beatles Let It Be rooftop concert Get Back",
+      "source": "https://en.wikipedia.org/wiki/Let_It_Be_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Break-up of the Beatles"
+      ]
+    },
+    {
+      "id": "1970-05-10-rindt-monaco",
+      "date": "1970-05-10",
+      "topic": "sport",
+      "text": "10 May saw **Jochen Rindt** win the **Monaco Grand Prix** at the very last corner. He had started **eighth**, in the old **Lotus 49**, which the team had brought instead of the new car. The leaders broke down one after another. **Jackie Stewart** went, and **Chris Amon** went, and that left **Jack Brabham** nine seconds in front, with Rindt catching him. On the last lap Brabham took the inside line at the final corner to keep Rindt out. The road was dusty there, his wheels locked, and he slid across the track into the **barriers**. Rindt went past and won. Brabham **reversed** out and came second. He was 44, and had been world champion **three times**. It was the last race for **Bruce McLaren**, who was killed three weeks later, while testing a car at **Goodwood**.",
+      "wiki": "1970 Monaco Grand Prix",
+      "youtube": "1970 Monaco Grand Prix last corner Brabham Rindt",
+      "source": "https://en.wikipedia.org/wiki/1970_Monaco_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bruce McLaren",
+        "Jack Brabham"
+      ]
+    },
+    {
+      "id": "1970-05-15-parisi-lewin",
+      "date": "1970-05-15",
+      "topic": "wrestling",
+      "text": "15 May saw **Tony Parisi** and **Mark Lewin** win the **IWA World Tag Team Championship** from **Rip Hawk** and **Swede Hanson**, in **Australia**. It was called a world title, though the world in question was mostly **Sydney** and **Melbourne**. Parisi was an **Italian-Canadian**. He was wrestling under his real name, **Antonio Pugliese**, and had held the belts before with other partners. The new pair lasted just over a **month**. They lost to **Kurt** and **Karl Von Steiger**. Parisi went to Buffalo, in New York State, and then to the World Wide Wrestling Federation. He held another tag title there, in **1975**, with **Louis Cerdan**, who was also an Italian-Canadian and was also really called something **else**.",
+      "wiki": "Tony Parisi (wrestler)",
+      "youtube": "Mark Lewin wrestler Australia World Championship Wrestling",
+      "source": "https://en.wikipedia.org/wiki/Tony_Parisi_(wrestler)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "IWA World Tag Team Championship (Australia)"
+      ]
+    },
+    {
+      "id": "1970-05-16-back-home",
+      "date": "1970-05-16",
+      "topic": "music",
+      "text": "16 May saw the **England World Cup Squad** at No. 1 with ***Back Home***, and they stayed for **three weeks**. It was by **Bill Martin** and **Phil Coulter**, who had written ***Puppet on a String*** for **Sandie Shaw**. The squad sang it together, in the manner of men who had been asked to. It began the custom of the England team making a **record** for a big tournament. For the next two World Cups they had no need of one, as they did not **qualify**. They did not get to No. 1 again until **1990**, when **New Order** did most of the work. The other side was called ***Cinnamon Stick***. The tune of ***Back Home*** came back in the 1990s, as the theme of ***Fantasy Football League***. By the middle of **June** the champions of the world were out, and back **home**.",
+      "wiki": "Back Home (song)",
+      "youtube": "England World Cup Squad Back Home 1970 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Back_Home_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in British music"
+      ]
+    },
+    {
+      "id": "1970-05-22-south-africa-tour-cancelled",
+      "date": "1970-05-22",
+      "topic": "sport",
+      "text": "22 May saw the **South African** cricket tour of England called off. South Africa picked only **white** players. In 1968 its government had refused to accept an England team with **Basil D'Oliveira** in it, who was born in Cape Town and was not white. The campaign to stop the tour was led by **Peter Hain**, who was **twenty**. It had already spent the winter disrupting the South African **rugby** team. Several African and Asian countries said that they would stay away from the **Commonwealth Games**, in Edinburgh, if the cricketers came. D'Oliveira wrote later that he was **glad** it had been stopped, for fear of trouble at the grounds. Hain, who had grown up in **South Africa**, later became a Labour **cabinet minister**.",
+      "wiki": "1970 in the United Kingdom",
+      "youtube": "South Africa cricket tour 1970 cancelled Peter Hain",
+      "source": "https://en.wikipedia.org/wiki/1970_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Basil D'Oliveira",
+        "Peter Hain",
+        "D'Oliveira affair"
+      ]
+    },
+    {
+      "id": "1970-05-23-britannia-bridge-fire",
+      "date": "1970-05-23",
+      "topic": "business",
+      "text": "23 May saw the **Britannia Bridge**, which carried the railway to **Anglesey**, burn from one end to the other. **Robert Stephenson** had built it, and had put in the last rivet himself in March **1850**. The trains ran through long iron **tubes**, and the tubes had a roof of wood covered in **tar**. Some boys were playing inside, and dropped a burning **torch**. The bridge was high and there was not enough **water**, and the fire brigades of two counties could not stop it. It was still standing in the morning, but the iron had cracked and tilted, and the **Royal Engineers** came to hold it up. Trains began to cross again in **1972**, on a new steel arch. In **1980** a road was put on **top**. The stone towers are the **original** ones.",
+      "wiki": "Britannia Bridge",
+      "youtube": "Britannia Bridge fire 1970 Menai Strait",
+      "source": "https://en.wikipedia.org/wiki/Britannia_Bridge",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-05-27-annapurna-south-face",
+      "date": "1970-05-27",
+      "topic": "sport",
+      "text": "27 May saw **Don Whillans** and **Dougal Haston** get to the top of **Annapurna**, in the Himalayas, by its **south face**. It had never been done. The expedition was led by **Chris Bonington**, and the two men climbed without using bottled **oxygen**. On the way down a block of ice fell on **Ian Clough**, and he was **killed**. Annapurna is still among the most dangerous of the highest mountains. Whillans was a plumber from **Salford**, short and broad, and fond of beer. He designed the **Whillans harness**, which was once described as a way of getting beer bellies to a great **height**. Haston went on to climb **Everest** by its south-west face, with **Doug Scott**, in **1975**. A **British Army** team had gone up Annapurna by the ordinary route a few days before them.",
+      "wiki": "Annapurna",
+      "youtube": "Annapurna south face 1970 Bonington Whillans Haston",
+      "source": "https://en.wikipedia.org/wiki/Annapurna",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Don Whillans",
+        "Dougal Haston",
+        "Chris Bonington"
+      ]
+    },
+    {
+      "id": "1970-05-28-bobby-moore-bracelet",
+      "date": "1970-05-28",
+      "topic": "sport",
+      "text": "28 May saw **Bobby Moore**, the captain of England, let out on bail in **Bogotá**. The team had stopped in Colombia for a match on the way to the World Cup. Moore and **Bobby Charlton** had looked round the **Fuego Verde**, a jeweller's in their hotel, for a present for Charlton's **wife**, and an assistant called **Clara Padilla** accused them of taking a **bracelet**. They offered to be searched. It seemed to be over, and England won **4-0**. When the team came back through Bogotá a few days later, Moore was **arrested**, and held for four days. **Harold Wilson** took a hand in it from Downing Street. **Alf Ramsey** went on to Mexico without his captain. Moore arrived in time and played in every match. The case was not formally closed until **1972**. The Colombian authorities said that he had done nothing **wrong**.",
+      "wiki": "Bogotá Bracelet",
+      "youtube": "Bobby Moore Bogota bracelet 1970 arrest",
+      "source": "https://en.wikipedia.org/wiki/Bogotá_Bracelet",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Bobby Moore"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19700517/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Back Home",
+          "by": "England World Cup Squad"
+        },
+        {
+          "pos": 2,
+          "title": "Spirit in the Sky",
+          "by": "Norman Greenbaum"
+        },
+        {
+          "pos": 3,
+          "title": "Yellow River",
+          "by": "Christie"
+        },
+        {
+          "pos": 4,
+          "title": "Question",
+          "by": "The Moody Blues"
+        },
+        {
+          "pos": 5,
+          "title": "Daughter of Darkness",
+          "by": "Tom Jones"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Ploy",
+    "developer": "Frank Thibault",
+    "publisher": "3M",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Strategy",
+    "headline": "Chess, with the instructions on the pieces",
+    "gameplay": "***Ploy*** was sold as a **space-age** strategy game, and is played on a board of **nine** points by nine. The pieces have lines cut into the top, and a piece can move only in the directions in which its lines are **pointing**. **Shields** have one line and move one space. **Probes** have two, and **Lances** have three. If a piece is facing the wrong way you must spend a turn **rotating** it, and do without a move. The **Commander** moves one space at a time. Capture it, or everything else, and you have won. Two can play with **fifteen** pieces each, or four with **nine**. In chess you have to remember how the pieces go. Here it is written on the **top**.",
+    "reception": "No review from 1970 turned up in the sources used here, nor the month when it came out.",
+    "impact": "It was one of **3M**'s bookshelf games, made to stand on a shelf among the **books**. The firm was better known for **sticky tape**.",
+    "wiki": "Ploy (board game)",
+    "youtube": "Ploy 3M bookshelf game 1970",
+    "source": "https://en.wikipedia.org/wiki/Ploy_(board_game)"
+  }
+};
+window.ALL_DATA['1970-06'] = {
+  "month": "1970-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-06-02-cleddau-bridge-collapse",
+      "date": "1970-06-02",
+      "topic": "business",
+      "text": "2 June saw part of the **Cleddau Bridge**, in **Pembrokeshire**, fall down while it was being built. **Four** men were killed and five were injured. The bridge was to cross the estuary between **Pembroke Dock** and **Neyland**, which are less than a mile apart over the water and a long way round by road. It was made of steel **boxes**, and they were putting a section of **150 tonnes** into place when the support beneath it gave way. An inquiry under **Alec Merrison** found that a plate inside had been designed at **half** the thickness that it should have been. In October a bridge of the same kind fell down in **Melbourne**, by the same designers, **Freeman Fox**, and killed **35**. New rules were written. The Cleddau Bridge opened in **1975**, four years **late**.",
+      "wiki": "Cleddau Bridge",
+      "youtube": "Cleddau Bridge collapse 1970 Pembroke Dock",
+      "source": "https://en.wikipedia.org/wiki/Cleddau_Bridge",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "West Gate Bridge",
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-06-07-em-forster",
+      "date": "1970-06-07",
+      "topic": "deaths",
+      "text": "7 June saw the death of the novelist **E. M. Forster**, at **91**. He wrote ***A Room with a View***, ***Howards End*** and ***A Passage to India***, and the last of them came out in **1924**. He then lived for another **46 years** and did not publish a novel. There was in fact one more. ***Maurice*** was finished in **1914**, and was about two men in **love**, and he gave it a happy ending. It was published in **1971**, when the author could no longer be asked about it. He had been put up for the **Nobel Prize** in 22 separate years, and never got it. He turned down a **knighthood**. He also wrote ***The Machine Stops***, a story from **1909** in which people live alone in small rooms underground, and do everything through a **machine**. It has been said to foresee the **internet**.",
+      "wiki": "E. M. Forster",
+      "youtube": "E. M. Forster interview BBC 1958",
+      "source": "https://en.wikipedia.org/wiki/E._M._Forster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Maurice (novel)",
+        "The Machine Stops"
+      ]
+    },
+    {
+      "id": "1970-06-13-in-the-summertime",
+      "date": "1970-06-13",
+      "topic": "music",
+      "text": "13 June saw **Mungo Jerry** at No. 1 with ***In the Summertime***, and they stayed for **seven weeks**. It was the best-selling single of the year. **Ray Dorset** wrote it in ten minutes, on a second-hand guitar, on a day off from his job in a laboratory at **Timex**. It was too short, so the producer, **Barry Murray**, played it **twice**, and put the sound of a motorcycle in the middle. They could not find a recording of a **motorcycle**. It is a **Triumph** sports car, which the engineer drove past the studio. Three weeks earlier hardly anyone had heard of them. They then played at a festival near **Newcastle-under-Lyme**, on a bill with the **Grateful Dead** and **Black Sabbath**, and were asked to play again the next **day**.",
+      "wiki": "In the Summertime",
+      "youtube": "Mungo Jerry In the Summertime 1970",
+      "source": "https://en.wikipedia.org/wiki/In_the_Summertime",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Mungo Jerry",
+        "1970 in British music"
+      ]
+    },
+    {
+      "id": "1970-06-14-england-west-germany",
+      "date": "1970-06-14",
+      "topic": "sport",
+      "text": "14 June saw **England** lose 3-2 to **West Germany** in the World Cup, in the heat of **León**. They were two goals up. **Gordon Banks** was not playing, because of something that he had **eaten**. A week earlier he had made a save from **Pelé** that is still shown. **Peter Bonetti** of Chelsea was in goal, and he let in a low shot from **Franz Beckenbauer**. Then **Uwe Seeler** headed another, eight minutes from the end, and **Gerd Müller** won it in extra time. **Alf Ramsey** had taken off **Bobby Charlton**, to save him for the **semi-final**. It was Charlton's 106th match for England, and his **last**. A good many people blamed **Bonetti**. There was to be an **election** in four days, and that did not go to plan **either**.",
+      "wiki": "1970 FIFA World Cup",
+      "youtube": "England v West Germany 1970 World Cup quarter final",
+      "source": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Gordon Banks",
+        "Peter Bonetti",
+        "Bobby Charlton",
+        "Alf Ramsey"
+      ]
+    },
+    {
+      "id": "1970-06-15-the-mongols",
+      "date": "1970-06-15",
+      "topic": "wrestling",
+      "text": "15 June saw **the Mongols** win the **International Tag Team Championship** at **Madison Square Garden** in New York. They beat **Tony Marino** and **Víctor Rivera** by two falls to one, and Rivera's side had not lost before that. **Geeto Mongol** was **Newton Tattrie**, from **Nova Scotia**, who had run away from home at twelve. **Bepo Mongol** was **Josip Peruzović**, from Croatia, who was 22. Neither had any connection with **Mongolia**. They kept the title for just over a year, and lost it to **Bruno Sammartino** and **Dominic DeNucci**. Peruzović changed countries again later on, and became a **Russian**. As **Nikolai Volkoff** he used to sing the **Soviet anthem** before his matches, in front of American crowds, who did not join **in**.",
+      "wiki": "Geeto Mongol",
+      "youtube": "The Mongols Bepo and Geeto Mongol WWWF tag team",
+      "source": "https://en.wikipedia.org/wiki/Geeto_Mongol",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Nikolai Volkoff",
+        "Víctor Rivera (wrestler)"
+      ]
+    },
+    {
+      "id": "1970-06-17-range-rover",
+      "date": "1970-06-17",
+      "topic": "business",
+      "text": "17 June saw the first **Range Rover**. The **Land Rover** had been designed in **1948** to be cheap and to go anywhere, and it was not **comfortable**. This was meant for people who wanted to cross a ploughed field and then drive home at nearly **100 miles an hour**. It had a **V8** engine, which had begun life at **Buick** in America, and it could tow **three and a half tons**. It was sold as \"A Car For **All Reasons**\". The shape was largely the work of the **engineers**, and the styling department did not have to do much to it. There were only **two doors** until **1981**. Later it went upmarket. The **Pope** had a bulletproof one, for his visit to Britain in **1982**. The model stayed in production for **26 years**.",
+      "wiki": "Range Rover Classic",
+      "youtube": "Original Range Rover 1970 launch film",
+      "source": "https://en.wikipedia.org/wiki/Range_Rover_Classic",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-06-18-heath-wins-election",
+      "date": "1970-06-18",
+      "topic": "politics",
+      "text": "18 June saw **Edward Heath** win the general election, to general **surprise**. The polls had put Labour as much as **12 points** ahead. The Conservatives finished with a majority of **30**, and **Harold Wilson** was out after almost six years. It was the first general election at which people could vote at **18**, and the first to have the names of the **parties** on the ballot paper. The Liberals, under **Jeremy Thorpe**, lost **half** their seats. There were bad trade figures three days before the vote. There was also the **football**, four days before, though a study made fifty years later found no evidence that it had made any **difference**. Among the new members were **Neil Kinnock**, **John Smith** and **Kenneth Clarke**. The pollsters went away to have a **think**.",
+      "wiki": "1970 United Kingdom general election",
+      "youtube": "1970 general election Heath Wilson BBC results",
+      "source": "https://en.wikipedia.org/wiki/1970_United_Kingdom_general_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-06-21-jacklin-us-open",
+      "date": "1970-06-21",
+      "topic": "sport",
+      "text": "21 June saw **Tony Jacklin** win the **US Open** at **Hazeltine** in Minnesota, by **seven strokes**. He was the first man born in England to do so since **Cyril Walker** in **1924**. He led from the first day to the last. On the first day there was a wind of **41 miles an hour**. **Gary Player** went round in 80 and **Jack Nicklaus** in 81, and Jacklin did it in **71**. He said that it blew harder in **England**. He was the only player to finish **under par**. He had won the **Open** at Royal Lytham the summer before, so for three weeks he held both titles. Jacklin was the son of a lorry driver, from **Scunthorpe**. He never won another of the big ones, but in the 1980s he captained Europe in the **Ryder Cup**, and the Americans got out of the habit of **winning** it.",
+      "wiki": "1970 U.S. Open (golf)",
+      "youtube": "Tony Jacklin 1970 US Open Hazeltine highlights",
+      "source": "https://en.wikipedia.org/wiki/1970_U.S._Open_(golf)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Tony Jacklin"
+      ]
+    },
+    {
+      "id": "1970-06-21-brazil-italy-final",
+      "date": "1970-06-21",
+      "topic": "sport",
+      "text": "21 June saw **Brazil** beat **Italy** 4-1 in the World Cup final, at the **Azteca** in **Mexico City**. **Pelé** headed the first. **Roberto Boninsegna** equalised after a muddle in the Brazilian defence, and it was level at half-time. Then **Gérson** scored from a distance, and **Jairzinho** got the third. The fourth is the one that people **remember**. The ball went through most of the team, from one side of the pitch to the other, until Pelé rolled it into an empty space and **Carlos Alberto** arrived and hit it into the **corner**. It was Brazil's third World Cup, so they were allowed to keep the **Jules Rimet Trophy**. It was stolen from them in **1983**. At home, ITV had for the first time put a **panel** of experts in the studio, and has not been able to get rid of them **since**.",
+      "wiki": "1970 FIFA World Cup final",
+      "youtube": "Brazil v Italy 1970 World Cup final Carlos Alberto goal",
+      "source": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "FIFA World Cup Trophy",
+        "1970 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19700621/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "In the Summertime",
+          "by": "Mungo Jerry"
+        },
+        {
+          "pos": 2,
+          "title": "Groovin' with Mr. Bloe",
+          "by": "Mr. Bloe"
+        },
+        {
+          "pos": 3,
+          "title": "All Right Now",
+          "by": "Free"
+        },
+        {
+          "pos": 4,
+          "title": "Yellow River",
+          "by": "Christie"
+        },
+        {
+          "pos": 5,
+          "title": "Sally",
+          "by": "Gerry Monroe"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Game of the Generals",
+    "developer": "Sofronio H. Pasola Jr.",
+    "publisher": "Sofronio H. Pasola Jr.",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Strategy",
+    "headline": "Two armies and a referee",
+    "gameplay": "***Game of the Generals*** comes from the **Philippines**, where it is also called ***Salpakan***. Each player has an army, set up so that the other cannot see which piece is **which**. The pieces run from a general of five stars down to a private, and there are also **spies**. When two pieces meet, a third person looks at them both, takes away the **lower** one, and says nothing about what it was. This person is the **arbiter**, and has all the best information and none of the **fun**. You win by taking the enemy's **flag**, or by walking your own flag to the far side of the board. **Sofronio Pasola** thought of it in **1970**, and tried it out with his son **Ronnie** on a **chessboard**.",
+    "reception": "It went on sale in February **1973**, and annoyed some Filipino **chess** players, who thought that chess was being **insulted**.",
+    "impact": "A game takes 20 to 30 minutes. It is a good deal like ***L'Attaque*** and ***Stratego***, which have no **referee**.",
+    "wiki": "Game of the Generals",
+    "youtube": "Game of the Generals Salpakan how to play",
+    "source": "https://en.wikipedia.org/wiki/Game_of_the_Generals"
+  }
+};
+window.ALL_DATA['1970-07'] = {
+  "month": "1970-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-07-01-barend-robinson-hawaii",
+      "date": "1970-07-01",
+      "topic": "wrestling",
+      "text": "1 July saw **Johnny Barend** and **Billy Robinson** win the **Hawaii Tag Team Championship**, from **Pedro Morales** and **Bing Ki Lee**. Barend, from Rochester in New York State, was known as **Handsome Johnny**. He had started wrestling at **eight**, had served in the **US Navy**, and had been a champion with **Buddy Rogers**. Robinson was from **Manchester**. He had learned the business at **Billy Riley**'s gym in Wigan, which people called the **Snake Pit**, and this was the year in which he gave up his British and European titles and went to **America**. The two had little in common but the belts. Morales and Barend were not finished with each other. They had another title to settle in **August**.",
+      "wiki": "Johnny Barend",
+      "youtube": "Handsome Johnny Barend Hawaii wrestling promo",
+      "source": "https://en.wikipedia.org/wiki/Johnny_Barend",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Billy Robinson",
+        "Pedro Morales"
+      ]
+    },
+    {
+      "id": "1970-07-03-dan-air-comet",
+      "date": "1970-07-03",
+      "topic": "business",
+      "text": "3 July saw a **Dan-Air** Comet fly into a mountain near **Barcelona**, and all **112** people on board were killed. They were mostly holidaymakers from **Manchester**, on a package from **Clarksons**. Coming in to land, the crew reported that they had passed a radio beacon at **Sabadell**. They had not reached it. By the inquiry's account, the controller saw another aircraft on his **radar** at that spot, took it for the Comet, and told it to come lower. The wreck was in a beech wood in the **Montseny** hills. It was the worst air crash anywhere in **1970**, and the worst that there has ever been to a **Comet**. Two days before, another tour company, Global, had given Dan-Air a contract worth **£2.5 million**. Dan-Air had been flying for **seventeen years** and had not lost a paying passenger.",
+      "wiki": "Dan-Air Flight 1903",
+      "youtube": "Dan-Air Comet crash 1970 Montseny Spain",
+      "source": "https://en.wikipedia.org/wiki/Dan-Air_Flight_1903",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-07-05-falls-curfew",
+      "date": "1970-07-05",
+      "topic": "politics",
+      "text": "5 July saw the end of the **Falls Curfew**, in Belfast. It had begun two days before, when soldiers went into **Balkan Street** to look for weapons, and found **fifteen pistols**, a rifle and a sub-machine gun. As they were leaving, a crowd threw stones. The army used **CS gas**, and then the shooting started. The commander closed off **3,000** homes and kept everyone indoors for **34 hours** while they were searched. **Four** civilians were killed by the army, and 337 people were arrested. It ended when thousands of **women and children** walked in from **Andersonstown** with food, straight past the **soldiers**. The army had found a good many guns. It had also lost most of the goodwill that it still had among **Catholics**, and the IRA had no trouble in finding **recruits**.",
+      "wiki": "Falls Curfew",
+      "youtube": "Falls Curfew Belfast July 1970",
+      "source": "https://en.wikipedia.org/wiki/Falls_Curfew",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-07-12-nicklaus-sanders",
+      "date": "1970-07-12",
+      "topic": "sport",
+      "text": "12 July saw **Jack Nicklaus** beat **Doug Sanders** by one stroke in a play-off for the **Open**, at **St Andrews**. It should not have been necessary. The day before, Sanders had come to the last hole one stroke in front. It is a **short** one. His second shot was from **74 yards**, and he needed to get down in three. He had a putt of about **three feet** to win, downhill, and he **missed** it. He never won one of the four big championships, and came second in them **four times**. The play-off was over **eighteen holes**, on the Sunday, and was the first to be that length. Nicklaus went round in **72**. It was the second of his three Opens. Sanders won **twenty** tournaments in America, and is remembered for this **one**.",
+      "wiki": "1970 Open Championship",
+      "youtube": "Doug Sanders missed putt 1970 Open St Andrews Nicklaus",
+      "source": "https://en.wikipedia.org/wiki/1970_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Doug Sanders"
+      ]
+    },
+    {
+      "id": "1970-07-16-dock-strike-emergency",
+      "date": "1970-07-16",
+      "topic": "politics",
+      "text": "16 July saw a **state of emergency** declared in Britain, because of a strike in the **docks**. **Edward Heath** had been prime minister for **four weeks**. The dockers had voted to stop work the day before. The government had to think about food, as a good deal of it came in by **ship**. It appointed an inquiry under **Lord Pearson**, who worked quickly, and put forward a settlement on the **17th**. The strike ended on **30 July**. It was the first state of emergency of the Heath government, and there would be **four more** before it fell, in **1974**, over the miners. There had been twelve altogether since the law was passed in **1920**, so Heath accounts for a large part of the **total**.",
+      "wiki": "1970 in the United Kingdom",
+      "youtube": "1970 dock strike state of emergency Heath",
+      "source": "https://en.wikipedia.org/wiki/1970_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Emergency Powers Act 1920",
+        "Edward Heath"
+      ]
+    },
+    {
+      "id": "1970-07-16-edinburgh-games",
+      "date": "1970-07-16",
+      "topic": "sport",
+      "text": "16 July saw the **Commonwealth Games** open in **Edinburgh**, the first time that they had been held in **Scotland**. They were also the first to be measured in **metres**. **Lachie Stewart** won the 10,000 metres for Scotland, in front of **Ron Clarke** of Australia. Stewart made his living as a **dental technician**, and went on doing so for more than forty years. Another Stewart, **Ian**, won the **5,000 metres**, also for Scotland. Edinburgh had been chosen over **Christchurch**, in New Zealand, by 18 votes to 11. The African countries came, because the **South African** cricket tour had been stopped. There was a new badge, with a **thistle**, and the BBC showed about three hours of it live every **day**.",
+      "wiki": "1970 British Commonwealth Games",
+      "youtube": "1970 Commonwealth Games Edinburgh Lachie Stewart 10000 metres",
+      "source": "https://en.wikipedia.org/wiki/1970_British_Commonwealth_Games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Lachie Stewart",
+        "Ian Stewart (runner)",
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-07-18-kenny-everett-sacked",
+      "date": "1970-07-18",
+      "topic": "film",
+      "text": "18 July saw **Kenny Everett** make a joke on **Radio 1** that lost him his job. There had been a news item about **Mary Peyton**, the wife of the **Minister of Transport**. She had passed her advanced **driving test**. Everett suggested that she had bribed the **examiner**. The BBC called it **indefensible**, and sacked him two days later. He had been one of the first disc jockeys on the station, in **1967**, and he did the voices, the jingles and most of the jokes by himself, in the **studio**. He had also been giving interviews in which he said what he thought of the **BBC**, after being told not to. He was let back in later. In **1973** he went to **Capital Radio**, and he turned up on ITV in 1978 with ***The Kenny Everett Video Show***.",
+      "wiki": "Kenny Everett",
+      "youtube": "Kenny Everett Radio 1 sacked 1970",
+      "source": "https://en.wikipedia.org/wiki/Kenny_Everett",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-07-20-iain-macleod",
+      "date": "1970-07-20",
+      "topic": "deaths",
+      "text": "20 July saw the death of **Iain Macleod**, at **56**, a month after he became **Chancellor of the Exchequer**. He had a heart attack at **11 Downing Street**. He had made only one big speech in the job, about **inflation** and unemployment, and was taken to hospital later the same day with something else. In his twenties he was a professional **bridge** player. As **Colonial Secretary** under **Macmillan** he hurried a number of African countries to independence. He is credited with inventing the phrase \"the **nanny state**\". He was one of the best **debaters** in Parliament, and **Heath** had not many of those. The job went to **Anthony Barber**, and so did the **inflation**.",
+      "wiki": "Iain Macleod",
+      "youtube": "Iain Macleod Conservative politician speech",
+      "source": "https://en.wikipedia.org/wiki/Iain_Macleod",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Anthony Barber"
+      ]
+    },
+    {
+      "id": "1970-07-31-black-tot-day",
+      "date": "1970-07-31",
+      "topic": "politics",
+      "text": "31 July saw the last issue of **rum** in the **Royal Navy**. Every sailor over **twenty** had been entitled to an eighth of a pint a day, at **54 per cent**, at about midday. Petty officers had it **neat**. The rest had it with two parts of water, as **grog**. Anyone who did not want it could have **threepence**, but most did want it. The Admiralty had come to think that it did not go well with complicated **machinery**. Parliament had argued it over in January, in the **Great Rum Debate**, which lasted an hour and a quarter. On the day, some of the men wore **black armbands**, and tots were buried at **sea**. They were given an extra can of **beer** instead. It became known as **Black Tot Day**. The Navy still gives out rum when the **monarch** says so.",
+      "wiki": "Rum ration",
+      "youtube": "Black Tot Day 1970 Royal Navy rum",
+      "source": "https://en.wikipedia.org/wiki/Rum_ration",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19700719/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "In the Summertime",
+          "by": "Mungo Jerry"
+        },
+        {
+          "pos": 2,
+          "title": "All Right Now",
+          "by": "Free"
+        },
+        {
+          "pos": 3,
+          "title": "The Wonder of You",
+          "by": "Elvis Presley"
+        },
+        {
+          "pos": 4,
+          "title": "Lola",
+          "by": "The Kinks"
+        },
+        {
+          "pos": 5,
+          "title": "Up Around the Bend",
+          "by": "Creedence Clearwater Revival"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Which Witch?",
+    "developer": "Joseph M. Burck, for Marvin Glass",
+    "publisher": "Milton Bradley",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "Race game",
+    "headline": "Mind the ball coming down the chimney",
+    "gameplay": "***Which Witch?*** is a **haunted house** made of cardboard, with four rooms and a chimney. The rooms are the Broom Room, the **Witchin' Kitchen**, the Spell Cell and the Bat's Ballroom. You go from one to the next, and the first to reach the **Charmed Circle** is the winner. There are cards to help you or stop you. **Glenda the Good** is on your side, and **Wanda the Wicked** is not. If you turn up **Ghoulish Gertie** you must drop a steel ball down the **chimney**. It is called the **whammy ball**, and there is no knowing which room it will come out in. If it hits you, back you go. The game is mostly **luck**, and the rest of it is the noise that the ball makes.",
+    "reception": "No review from 1970 turned up in the sources used here, nor the month when it came out.",
+    "impact": "It was sold again later as ***Haunted House*** and as ***Ghost Castle***. The **house** and the **ball** stayed.",
+    "wiki": "Which Witch? (board game)",
+    "youtube": "Which Witch board game Milton Bradley 1970",
+    "source": "https://en.wikipedia.org/wiki/Which_Witch?_(board_game)"
+  }
+};
+window.ALL_DATA['1970-08'] = {
+  "month": "1970-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-08-01-the-wonder-of-you",
+      "date": "1970-08-01",
+      "topic": "music",
+      "text": "1 August saw **Elvis Presley** at No. 1 in Britain with ***The Wonder of You***, and he stayed for **six weeks**. It was recorded in front of an audience in **Las Vegas**, in February. The song was **eleven years** old. **Ray Peterson** had a hit with it in **1959**, and **Baker Knight**, who wrote it, said that it had started out as a **gospel** song. Presley had spent most of the 1960s making **films**. He had gone back to singing for people who were in the same room, and it had done him a lot of good. In America it got to **No. 9**. It was one of his biggest records in **Britain**, a country that he never came to sing in. The football supporters of **Port Vale** have been singing it for **years**.",
+      "wiki": "The Wonder of You",
+      "youtube": "Elvis Presley The Wonder of You live 1970",
+      "source": "https://en.wikipedia.org/wiki/The_Wonder_of_You",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Elvis Presley",
+        "1970 in British music",
+        "Port Vale F.C."
+      ]
+    },
+    {
+      "id": "1970-08-05-morales-barend-hawaii",
+      "date": "1970-08-05",
+      "topic": "wrestling",
+      "text": "5 August saw **Pedro Morales** win back the **North American Heavyweight Championship**, in Hawaii, from **Johnny Barend**, who had taken a tag title off him five weeks before. Morales was **27**, and came from **Culebra**, a small island off **Puerto Rico**. He had 85 cousins on his mother's side alone. He had been wrestling full time in Hawaii since 1967, and this was near the end of it. Before the year was out he had moved to New York and the **World Wide Wrestling Federation**. Six months later, in **February 1971**, he beat **Ivan Koloff** and became its **world champion**, the first from Latin America to hold a world heavyweight title. He kept it for nearly **three years**.",
+      "wiki": "Pedro Morales",
+      "youtube": "Pedro Morales wrestler early 1970s",
+      "source": "https://en.wikipedia.org/wiki/Pedro_Morales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Johnny Barend"
+      ]
+    },
+    {
+      "id": "1970-08-06-edward-ii-kiss",
+      "date": "1970-08-06",
+      "topic": "film",
+      "text": "6 August saw the first kiss between two **men** on British television. It was in ***Edward II***, on **BBC2**. The play is by **Christopher Marlowe**, and was nearly **400 years** old. **Ian McKellen** played the king, and **James Laurenson** played his favourite, **Piers Gaveston**. It was a production by the **Prospect Theatre Company**, which had taken it round the country the year before. In **Edinburgh** there had been a storm about it, mostly over how the king is **killed**. The television showing caused a **sensation**, and the BBC survived it. McKellen did not say publicly that he was gay until **1988**, and by then he had been playing kings for **twenty years**.",
+      "wiki": "Edward II (play)",
+      "youtube": "Ian McKellen Edward II 1970 BBC",
+      "source": "https://en.wikipedia.org/wiki/Edward_II_(play)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Ian McKellen",
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-08-09-mangrove-march",
+      "date": "1970-08-09",
+      "topic": "politics",
+      "text": "9 August saw about **150** people march to the police station in **Notting Hill**, to ask why the police could not leave a **restaurant** alone. It was the **Mangrove**, opened by **Frank Crichlow**, from Trinidad, in **1968**. It had been raided again and again for **drugs**, without much in the way of **evidence**. There was fighting on the march, and nine people were charged with **incitement to riot**. A magistrate threw it out, and the charge was **brought back**. The trial lasted **55 days**. Two of the nine, **Darcus Howe** and **Altheia Jones-LeCointe**, defended themselves. All nine were cleared of the most serious charge. It was the first time that a court had said there was **racial hatred** in the **Metropolitan Police**.",
+      "wiki": "Mangrove Nine",
+      "youtube": "Mangrove Nine 1970 Notting Hill march documentary",
+      "source": "https://en.wikipedia.org/wiki/Mangrove_Nine",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-08-19-coronation-street-1000",
+      "date": "1970-08-19",
+      "topic": "film",
+      "text": "19 August saw ITV show the thousandth episode of ***Coronation Street***. There was a souvenir issue of ***TVTimes***. It was in fact the **999th**, as the counting had gone **wrong**. The programme had started in December **1960**, and was created by **Tony Warren**, who based it on **Salford**. Ken Irwin of the ***Daily Mirror*** had given it **three weeks**. **Arthur Leslie**, who played **Jack Walker**, the landlord of the **Rovers Return**, had died suddenly that summer, and so on **8 July** Jack had died as well, off the screen. It was the first time that a main character had been written out for that reason. **Annie Walker** kept the pub on by **herself**. Episode **10,000** came in February **2020**.",
+      "wiki": "Coronation Street",
+      "youtube": "Coronation Street 1970 Rovers Return episode",
+      "source": "https://en.wikipedia.org/wiki/Coronation_Street",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-08-21-sdlp-founded",
+      "date": "1970-08-21",
+      "topic": "politics",
+      "text": "21 August saw a new party in Northern Ireland, the **Social Democratic and Labour Party**. It was put together by **six** members of the parliament at Stormont and a **senator**, who had come from four different directions. **Gerry Fitt** was the leader, and **John Hume** his deputy. The others were **Austin Currie**, **Paddy Devlin**, **Ivan Cooper**, **Paddy O'Hanlon** and **Paddy Wilson**. It was a moderate party, and it wanted a **united Ireland**. After the Stormont parliament was abolished in **1972**, it became the largest of the **nationalist** parties. **Hume** shared the **Nobel Peace Prize** in **1998**, with the Unionist leader **David Trimble**. **Wilson** was murdered in **1973**.",
+      "wiki": "Social Democratic and Labour Party",
+      "youtube": "SDLP founded 1970 Gerry Fitt John Hume",
+      "source": "https://en.wikipedia.org/wiki/Social_Democratic_and_Labour_Party",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "John Hume",
+        "Paddy Wilson",
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-08-26-isle-of-wight-festival",
+      "date": "1970-08-26",
+      "topic": "music",
+      "text": "26 August saw the start of the **Isle of Wight Festival**, on **East Afton Farm**. **Jimi Hendrix**, **The Who**, **The Doors**, **Joni Mitchell**, **Miles Davis** and **Joan Baez** all played. The number of people is usually given as **600,000**, which was more than at **Woodstock**. There was a large hill beside the site, from which you could see everything for **nothing**, and a good many did. Others pulled down the **walls**. **Kris Kristofferson** was booed, and called it a total **disaster**. The wind blew the sound sideways, and they had to borrow some loudspeakers from **Pink Floyd**. The **Foulk** brothers, who ran it, gave up and declared it **free**. Parliament passed an act to stop it happening again, and there was not another until **2002**.",
+      "wiki": "Isle of Wight Festival 1970",
+      "youtube": "Isle of Wight Festival 1970 Jimi Hendrix The Who",
+      "source": "https://en.wikipedia.org/wiki/Isle_of_Wight_Festival_1970",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Isle of Wight Festival",
+        "Isle of Wight"
+      ]
+    },
+    {
+      "id": "1970-08-27-brooks-dream",
+      "date": "1970-08-27",
+      "topic": "film",
+      "text": "27 August saw **Peter Brook**'s production of ***A Midsummer Night's Dream*** open at **Stratford**. There was no wood and there were no wings. **Sally Jacobs**, the designer, put it in a plain **white box**, and the fairies came down on **trapezes**. **John Kane** was Puck. **Frances de la Tour** was Helena, **Ben Kingsley** was Demetrius, and **Patrick Stewart** was Snout, who plays the wall. It went on to New York, and Brook won a **Tony** for it in **1971**. The same actor played **Theseus** and **Oberon**, and a good many productions have copied that since. Within a few years Brook had moved to **Paris**, where he had a theatre called the **Bouffes du Nord**, and he went on doing Shakespeare there, in **French**.",
+      "wiki": "Peter Brook",
+      "youtube": "Peter Brook A Midsummer Night's Dream 1970 RSC",
+      "source": "https://en.wikipedia.org/wiki/Peter_Brook",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "A Midsummer Night's Dream",
+        "1970 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19700816/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Wonder of You",
+          "by": "Elvis Presley"
+        },
+        {
+          "pos": 2,
+          "title": "Neanderthal Man",
+          "by": "Hotlegs"
+        },
+        {
+          "pos": 3,
+          "title": "Rainbow",
+          "by": "Marmalade"
+        },
+        {
+          "pos": 4,
+          "title": "Lola",
+          "by": "The Kinks"
+        },
+        {
+          "pos": 5,
+          "title": "The Tears of a Clown",
+          "by": "Smokey Robinson & the Miracles"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Jet Rocket",
+    "developer": "Sega",
+    "publisher": "Sega",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Flight combat",
+    "headline": "A model landscape and a mirror",
+    "gameplay": "***Jet Rocket*** has no computer in it, and no screen. You sit at the controls of a **jet**, at night, and look out over a landscape with **targets** on it. It is really a model made of **foam**, fixed to a belt that goes round and round inside the cabinet, and you are seeing it in a **mirror**. You steer with a **yoke** and fire with a trigger. If you hit something there is a flash and the noise of an **explosion**. It was the closest that anyone had come to flying for the price of a **coin**. **Sega** showed it in America early in the year and put it on sale in **August**. Three firms in Chicago had already copied it, and got their machines into the arcades **first**.",
+    "reception": "The newspaper ***Nihon Keizai*** thought it the best of about **300** games at a trade show in **Tokyo**.",
+    "impact": "The copies drove it out of **America**. Sega made another flying game, ***Heli-Shooter***, in **1977**.",
+    "wiki": "Jet Rocket",
+    "youtube": "Sega Jet Rocket 1970 electromechanical arcade",
+    "source": "https://en.wikipedia.org/wiki/Jet_Rocket"
+  }
+};
+window.ALL_DATA['1970-09'] = {
+  "month": "1970-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-09-01-computer-chess-championship",
+      "date": "1970-09-01",
+      "topic": "games",
+      "text": "1 September saw the first **computer chess championship**, in **New York**. It lasted three days, and there were **six** programs. The computers were not there, as each of them filled a room. They stayed in their universities, and the moves were sent by **telephone**. The winner was **Chess 3.0**, by **David Slate**, **Larry Atkin** and **Keith Gorlen**, who were students at **Northwestern University** near Chicago. It ran on a **CDC 6400**. The others had names like **J. Biit** and **COKO III**. Chess won the event **eight** times out of ten in the 1970s. The championship went on every year until **1994**. In 1995 it was called off, because **IBM** was getting **Deep Blue** ready to play **Garry Kasparov**, and people had begun to see how it would **end**.",
+      "wiki": "North American Computer Chess Championship",
+      "youtube": "Chess 3.0 Northwestern computer chess 1970s",
+      "source": "https://en.wikipedia.org/wiki/North_American_Computer_Chess_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Chess (Northwestern University)",
+        "1970 in video games"
+      ]
+    },
+    {
+      "id": "1970-09-05-jochen-rindt",
+      "date": "1970-09-05",
+      "topic": "sport",
+      "text": "5 September saw **Jochen Rindt** killed in practice for the **Italian Grand Prix**, at **Monza**. He was 28. His **Lotus 72** went into the barrier when a part of the **brakes** broke. The barrier had been badly put up. He had also left off part of his **seat belt**, because he wanted to be able to get out fast if there was a fire. He had won **five** of the first nine races of the year. There were four left, and no one could catch him. **Jacky Ickx** came nearest. So Rindt became world champion **after** he died, and he is the only one who has. He was born in Germany, grew up in **Graz**, and raced for **Austria**. The race went ahead the next day, and **Clay Regazzoni** won it for **Ferrari**.",
+      "wiki": "Jochen Rindt",
+      "youtube": "Jochen Rindt Lotus 72 1970 tribute",
+      "source": "https://en.wikipedia.org/wiki/Jochen_Rindt",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1970 Italian Grand Prix"
+      ]
+    },
+    {
+      "id": "1970-09-06-dawsons-field",
+      "date": "1970-09-06",
+      "topic": "politics",
+      "text": "6 September saw members of the **Popular Front for the Liberation of Palestine** try to hijack **four** airliners on one day. Two were made to land at **Dawson's Field**, an old **RAF** airstrip in the Jordanian desert. A third was a **jumbo jet**, too big for the airstrip, and it was flown to **Cairo** and blown up. The fourth hijack failed. **Patrick Argüello** was shot dead, and **Leila Khaled** was arrested at **Heathrow** and kept at **Ealing** police station. Three days later a British **VC10** was taken as well, to get her back. The three aircraft in the desert were blown up on the **12th**, for the cameras, with no one on board. **Edward Heath** let Khaled go at the end of the month, and the last **hostages** came home. She wrote afterwards to the **policewomen** who had guarded her.",
+      "wiki": "Dawson's Field hijackings",
+      "youtube": "Dawson's Field hijackings 1970 Leila Khaled",
+      "source": "https://en.wikipedia.org/wiki/Dawson's_Field_hijackings",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Leila Khaled",
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-09-12-nijinsky-triple-crown",
+      "date": "1970-09-12",
+      "topic": "sport",
+      "text": "12 September saw **Nijinsky** win the **St Leger** at Doncaster, ridden by **Lester Piggott**. He had already won the **2,000 Guineas** and the **Derby**, and so he had the **Triple Crown**. No horse had done it for **35 years**, and none has done it since. He was trained in Ireland by **Vincent O'Brien**, and belonged to **Charles Engelhard**, an American who dealt in minerals. It was Mrs Engelhard who had named him, after the **dancer**. In August he had caught **ringworm** and lost most of his hair, and he was fed on raw eggs and **stout**. Three weeks later he was beaten by a head in the **Prix de l'Arc de Triomphe**, in Paris. O'Brien thought that Piggott had left it too **late**. It was the first race that Nijinsky had ever **lost**.",
+      "wiki": "Nijinsky (horse)",
+      "youtube": "Nijinsky 1970 St Leger Lester Piggott Triple Crown",
+      "source": "https://en.wikipedia.org/wiki/Nijinsky_(horse)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-09-14-nine-oclock-news",
+      "date": "1970-09-14",
+      "topic": "film",
+      "text": "14 September saw the first ***Nine O'Clock News***, on BBC1. It was the BBC's answer to ITN, whose ***News at Ten*** had been going since **1967** and was half an hour long. **Robert Dougall** read it for the first week, then **Richard Baker**, and then **Kenneth Kendall**. The same three had read the news when the BBC first let its newsreaders be **seen**, in **1955**. The hour did not change for **thirty years**. In October **2000** ITV was about to bring back ***News at Ten***, which it had dropped, so the BBC moved its own programme to **ten o'clock** in a hurry and got there **first**. For a time after that both of them were on at **once**, so that people could miss two **bulletins** instead of one.",
+      "wiki": "BBC Nine O'Clock News",
+      "youtube": "BBC Nine O'Clock News 1970 Robert Dougall",
+      "source": "https://en.wikipedia.org/wiki/BBC_Nine_O'Clock_News",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-09-16-ufo",
+      "date": "1970-09-16",
+      "topic": "film",
+      "text": "16 September saw the first episode of ***UFO***, on ITV. It was by **Gerry** and **Sylvia Anderson**, who had made ***Thunderbirds***, and this time the actors were **alive**. It is set in **1980**. Aliens from a dying planet are coming to Earth for spare **organs**, and a secret force called **SHADO** has to stop them. Its headquarters are under a film studio in England, and **Commander Straker**, played by **Ed Bishop**, pretends to run the studio. There is a base on the **Moon**, where the women wear **purple wigs**, and a submarine that fires an **aeroplane**. There were 26 episodes. The ITV companies showed them in different orders, and none of them picked the **right** one. A second series was planned, and turned into ***Space: 1999***.",
+      "wiki": "UFO (British TV series)",
+      "youtube": "UFO Gerry Anderson opening titles 1970",
+      "source": "https://en.wikipedia.org/wiki/UFO_(British_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-09-18-jimi-hendrix",
+      "date": "1970-09-18",
+      "topic": "deaths",
+      "text": "18 September saw the death of **Jimi Hendrix**, in London, at **27**. He had been staying with **Monika Dannemann**, at the **Samarkand Hotel** in Notting Hill. She said that he had taken **nine** of her sleeping tablets, which was **eighteen times** the proper dose. He choked in his sleep. The coroner recorded an **open verdict**. Two nights before, he had got up and played with **Eric Burdon** and War at **Ronnie Scott's** club, and that was the last time that anyone heard him in public. He came from **Seattle**. He was not much noticed at home, moved to England late in **1966**, and was famous within **months**. The Rock and Roll Hall of Fame called him arguably the greatest **instrumentalist** in rock. **Miles Davis** went to the **funeral**.",
+      "wiki": "Death of Jimi Hendrix",
+      "youtube": "Jimi Hendrix 1970 Isle of Wight performance",
+      "source": "https://en.wikipedia.org/wiki/Death_of_Jimi_Hendrix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Jimi Hendrix"
+      ]
+    },
+    {
+      "id": "1970-09-19-first-glastonbury",
+      "date": "1970-09-19",
+      "topic": "music",
+      "text": "19 September saw the first festival at **Worthy Farm**, near **Glastonbury**. **Michael Eavis**, a dairy farmer, had been to see **Led Zeppelin** play in the open air at the Bath and West Showground that summer, and thought that he could do it as **well**. He called it the **Pop, Blues and Folk Festival**. A ticket was **£1**. He had booked **the Kinks**, who did not come. **Tyrannosaurus Rex** came instead, and so did **Al Stewart**, Quintessence and Stackridge. There were about **1,500** people. The next year there was a stage in the shape of a **pyramid**, one tenth the size of the real one. There were long gaps after that. By now more than **200,000** people go, and the ticket costs rather more, and the **mud** is no **extra**.",
+      "wiki": "Glastonbury Festival",
+      "youtube": "First Glastonbury Festival 1970 Michael Eavis Worthy Farm",
+      "source": "https://en.wikipedia.org/wiki/Glastonbury_Festival",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Tyrannosaurus Rex (band)"
+      ]
+    },
+    {
+      "id": "1970-09-20-luna-16",
+      "date": "1970-09-20",
+      "topic": "science",
+      "text": "20 September saw the Soviet probe **Luna 16** land on the **Moon**, in the dark. There was no one in it. It put out an arm with a **drill** on the end, bored down **35 centimetres**, and put what came up in a small round capsule. The top half then took off, leaving the rest behind, and on **24 September** it came down by parachute in **Kazakhstan**. It had brought back **101 grams**. The Americans had fetched a good deal more, but had needed **astronauts** to do it. It was the first time that a machine had gone there and back by **itself**. The soil was much like some that **Apollo 12** had found. In **1993** three grains of it, weighing a fifth of a gram, were sold at **Sotheby's** for **442,500 dollars**, and in 2018 they went for nearly **twice** that.",
+      "wiki": "Luna 16",
+      "youtube": "Luna 16 Soviet Moon sample return 1970",
+      "source": "https://en.wikipedia.org/wiki/Luna_16",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1970-09-25-mata-shibata-hair",
+      "date": "1970-09-25",
+      "topic": "wrestling",
+      "text": "September saw **Raúl Mata** cut off a man's **hair**, or at least earn the right to, at **Arena México** in Mexico City. His opponent was **Shibata**, from Japan, who was the villain. In a match of this kind both men bet their hair, and the loser has his head **shaved** in the ring. Shibata lost. It was the main event of the 37th **Anniversary Show** of **EMLL**, which had put on its first show in September **1933**, and which is the oldest wrestling company in the world, under a slightly different name. Its anniversary show is held every year. **Masio Koma** kept the middleweight title that night against **Aníbal**, by **cheating**. He lost it to him in **December**. The exact date of the show has not been **recorded**.",
+      "wiki": "EMLL 37th Anniversary Show",
+      "youtube": "Arena Mexico lucha libre 1970s hair match",
+      "source": "https://en.wikipedia.org/wiki/EMLL_37th_Anniversary_Show",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Raúl Mata"
+      ]
+    },
+    {
+      "id": "1970-09-28-nasser",
+      "date": "1970-09-28",
+      "topic": "deaths",
+      "text": "28 September saw the death of **Gamal Abdel Nasser**, the president of **Egypt**, of a heart attack, at **52**. A summit of the **Arab League** had only just finished in **Cairo**, called to stop the fighting in Jordan between **King Hussein** and the **Palestinians**. He had helped to overthrow a king in **1952**. In **1956** he took over the **Suez Canal**, and when Britain, France and Israel invaded, they were made to go **home**. It made him a hero all over the Arab world. In **1967** Israel beat him in **six days**, and he resigned, and the crowds in the streets made him come **back**. Five or six **million** people came to the funeral. His deputy, **Anwar Sadat**, took over.",
+      "wiki": "Gamal Abdel Nasser",
+      "youtube": "Nasser funeral Cairo 1970",
+      "source": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19700920/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Band of Gold",
+          "by": "Freda Payne"
+        },
+        {
+          "pos": 2,
+          "title": "The Tears of a Clown",
+          "by": "Smokey Robinson & the Miracles"
+        },
+        {
+          "pos": 3,
+          "title": "Give Me Just a Little More Time",
+          "by": "Chairmen of the Board"
+        },
+        {
+          "pos": 4,
+          "title": "You Can Get It If You Really Want",
+          "by": "Desmond Dekker"
+        },
+        {
+          "pos": 5,
+          "title": "The Wonder of You",
+          "by": "Elvis Presley"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Renaissance of Infantry",
+    "developer": "Albert Nofi",
+    "publisher": "Simulations Publications",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "War game",
+    "headline": "Three hundred years of men with long spears",
+    "gameplay": "***Renaissance of Infantry*** came inside a **magazine**. It was in issue 22 of ***Strategy & Tactics***, in September, and you cut it out and put it together. It covers the wars of Europe from **1250** to **1550**, when men on foot found out how to beat men on horses. There are **twenty** battles, including **Bannockburn**, **Crécy** and **Agincourt**. The same **500** counters do for all of them, as knights, archers, crossbows and men with pikes. Each space on the board is **100 metres** across. **Albert Nofi** designed it, and **Redmond Simonsen** did the pictures. If you play the French at Agincourt you know what is coming, and must decide what to do about it. Most people charge **anyway**.",
+    "reception": "The same issue also had a trial version of ***PanzerBlitz*** in it. No review from 1970 turned up in the sources used here.",
+    "impact": "It was sold again in a box in **1975**, under the name of ***Yeoman***, and by that time it did not need **scissors**.",
+    "wiki": "Renaissance of Infantry",
+    "youtube": "Strategy and Tactics magazine SPI war games history",
+    "source": "https://en.wikipedia.org/wiki/Renaissance_of_Infantry"
+  }
+};
+window.ALL_DATA['1970-10'] = {
+  "month": "1970-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-10-04-janis-joplin",
+      "date": "1970-10-04",
+      "topic": "deaths",
+      "text": "4 October saw the death of **Janis Joplin**, in the middle of making a record, of an overdose of **heroin**. She was **27**, and so was **Jimi Hendrix**, who had died sixteen days before. She came from **Port Arthur** in Texas, and said later that she had not had many friends in her first spell in San Francisco, and had not liked the ones that she **had**. She went back there in **1966** to sing with **Big Brother and the Holding Company**, and the festival at **Monterey** the next year made her famous. The album was to be ***Pearl***. The last thing that she recorded was ***Mercedes Benz***, which has no **instruments** on it. ***Pearl*** came out in January and got to No. 1 in America, and so did her version of ***Me and Bobby McGee***, by **Kris Kristofferson**.",
+      "wiki": "Janis Joplin",
+      "youtube": "Janis Joplin Dick Cavett 1970",
+      "source": "https://en.wikipedia.org/wiki/Janis_Joplin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Mercedes Benz (song)"
+      ]
+    },
+    {
+      "id": "1970-10-05-october-crisis",
+      "date": "1970-10-05",
+      "topic": "politics",
+      "text": "5 October saw **James Cross**, a British trade commissioner, kidnapped from his house in **Montreal**. It was done by the **FLQ**, who wanted **Quebec** to leave Canada. Then they took a minister in the Quebec government as well, **Pierre Laporte**, and on the 17th, a week later, he was found **dead**. A reporter had asked the prime minister, **Pierre Trudeau**, how far he would go. \"Just **watch me**,\" he said. He sent soldiers into the streets and brought in the **War Measures Act**, which had never been used in peacetime, and **497** people were locked up. Most Canadians were in favour. Cross was let go on **3 December**, after sixty days, and ten kilos **lighter**. The kidnappers were given safe passage to **Cuba**, came home at the end of the decade, and went to **prison**.",
+      "wiki": "October Crisis",
+      "youtube": "October Crisis 1970 Trudeau Just watch me",
+      "source": "https://en.wikipedia.org/wiki/October_Crisis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "James Cross",
+        "Pierre Laporte"
+      ]
+    },
+    {
+      "id": "1970-10-07-bp-forties-oil",
+      "date": "1970-10-07",
+      "topic": "business",
+      "text": "7 October saw **BP** announce a big **oil** field under the **North Sea**, 110 miles east of Aberdeen. The drilling rig ***Sea Quest*** had found it. Oil had turned up in the North Sea before, in the Norwegian part, but this was the first large field on the **British** side. It is called the **Forties** field. It took four more wells to find out how big it was. The first oil came ashore in **1975**, and five platforms were built to bring it up. BP sold the field in **2003**, to a company called **Apache**. It was still giving **10,000 barrels** a day in 2025, which is not much for a field that was once a giant, but it has not been switched **off**.",
+      "wiki": "Forties oil field",
+      "youtube": "BP Forties oil field discovery 1970 Sea Quest",
+      "source": "https://en.wikipedia.org/wiki/Forties_oil_field",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-10-08-rusher-kimura-cage",
+      "date": "1970-10-08",
+      "topic": "wrestling",
+      "text": "8 October saw the first **cage match** in Japan. **Rusher Kimura** beat **Dr. Death**, who was a Canadian called **Moose Morowski** with a mask on. It was shown on television by **TBS**, and it made Kimura's name. He was known from then on as the **Demon of the Steel Cage**, and was put in one with foreign visitors for years afterwards, among them **Ox Baker** and a very young **Ric Flair**. Kimura had been a **sumo** wrestler until **1964**. TBS later **banned** cage matches from the screen, but he was well known by then. He won the world title of his company, the **IWE**, five times.",
+      "wiki": "Rusher Kimura",
+      "youtube": "Rusher Kimura cage match IWE",
+      "source": "https://en.wikipedia.org/wiki/Rusher_Kimura",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "International Wrestling Enterprise"
+      ]
+    },
+    {
+      "id": "1970-10-09-bobo-brazil-atlanta",
+      "date": "1970-10-09",
+      "topic": "wrestling",
+      "text": "9 October saw the first match in **Atlanta** between wrestlers of different **colours**. **Bobo Brazil** and **El Mongol** beat **Mr. Ito** and the **Great Ota**. Brazil was **46**, and black, and had been one of the biggest names in American wrestling for years. In the South, black wrestlers had normally been allowed to wrestle only each **other**. He sold so many tickets that promoters forgot their **principles**. His real name was **Houston Harris**, and he had come up through baseball in the **Negro leagues** and a **steel mill**. The \"Bobo\" was a **misprint**. It was in an advertisement early in his career, and he **kept** it. El Mongol was really **Raúl Molina**, from Mexico. He was not a **Mongol**, and no one seems to have minded.",
+      "wiki": "Bobo Brazil",
+      "youtube": "Bobo Brazil wrestler career",
+      "source": "https://en.wikipedia.org/wiki/Bobo_Brazil",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "El Mongol"
+      ]
+    },
+    {
+      "id": "1970-10-10-fiji-independence",
+      "date": "1970-10-10",
+      "topic": "politics",
+      "text": "10 October saw **Fiji** become independent, on the same date that it had joined the Empire in **1874**. It was handed over then by a chief called **Cakobau**, after about three years as a **kingdom**, and Britain ran it for **96 years**. **Ratu Sir Kamisese Mara** had been chief minister since **1967**, and led the new country. He had worked out the terms with **Sidiq Koya**, who led the party of the Fijian **Indians**. The Queen stayed on as head of state until **1987**, when there were two **military coups** and a republic. No one had asked the people about that. There was another coup in **2006**, and it was led by a **commodore**.",
+      "wiki": "Fiji",
+      "youtube": "Fiji independence day 1970 Prince Charles",
+      "source": "https://en.wikipedia.org/wiki/Fiji",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dominion of Fiji",
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-10-15-last-narrowboats",
+      "date": "1970-10-15",
+      "topic": "business",
+      "text": "15 October saw the last regular load of freight travel a long way by **canal** in Britain. Narrowboats brought **coal** from **Atherstone**, in Warwickshire, to a **jam factory** in west London. Boats of this kind are built about **seven feet** wide, because the locks are. The canals were the motorways of the Industrial Revolution, and then the **railways** arrived. What was left had been shrinking since **1945**. On the same day the ***Cambria***, a Thames barge and the last ship in British waters to trade under **sail** alone, took on her last cargo at **Tilbury**. People then began to live in narrowboats, or go on holiday in them. More than **8,500** of them are now a **permanent home**, and hardly any of them carry **coal**.",
+      "wiki": "Narrowboat",
+      "youtube": "Last working narrowboats jam run Atherstone 1970",
+      "source": "https://en.wikipedia.org/wiki/Narrowboat",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-10-15-play-for-today",
+      "date": "1970-10-15",
+      "topic": "film",
+      "text": "15 October saw the first ***Play for Today***, on BBC1. It was ***The Wednesday Play*** under a new name, as it had been moved to **Thursday** to make room for sport. Some of the plays were new and some came from the stage or from books, and it went on until **1984**. There were more than **three hundred**. ***Edna, the Inebriate Woman*** was one, and so were ***Nuts in May***, ***Bar Mitzvah Boy*** and ***Blue Remembered Hills***. ***Abigail's Party***, in **1977**, is probably the best **known**. ***Rumpole of the Bailey*** started as one and became a series. Two were made and then not shown, as the BBC lost its nerve. One was by **Dennis Potter**, and the other was ***Scum***, which had to wait until **1991**. Channel 5 brought the title **back** in 2025.",
+      "wiki": "Play for Today",
+      "youtube": "Play for Today BBC opening titles 1970s",
+      "source": "https://en.wikipedia.org/wiki/Play_for_Today",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-10-23-cortina-mark-iii",
+      "date": "1970-10-23",
+      "topic": "business",
+      "text": "23 October saw the **Mark III Ford Cortina** go on sale. The Cortina had been a plain sort of box. This one had curves along its sides, a style which had come from **Detroit** and was known as **Coke bottle**. It looked much larger than the old model, and was exactly the same **length**. It was designed to be nearly the same car as the German **Taunus**, now that Ford's British and German companies were working together. Ford wanted to change the name, and was talked out of it. In the spring of **1971** there was a strike for ten weeks, which cost **100,000** cars. It went on to be the best-selling car in Britain in the **1970s**. The Cortina name lasted until **1982**, so the people who did the talking were **right**.",
+      "wiki": "Ford Cortina",
+      "youtube": "Ford Cortina Mark III 1970 advert",
+      "source": "https://en.wikipedia.org/wiki/Ford_Cortina",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-10-26-ali-quarry",
+      "date": "1970-10-26",
+      "topic": "sport",
+      "text": "26 October saw **Muhammad Ali** fight again, after more than **three years**. He had refused to go into the army in **1967**, and had lost his titles and his licence. No state would let him box until **Atlanta**, in Georgia, gave him a licence of its own. The fight was in the City Auditorium there, against **Jerry Quarry**, a **Californian**. Ali won in **three rounds**. Quarry had a cut over his left eye and wanted to go on, and his own trainer **stopped** it. It had been arranged by black politicians in Georgia, chief among them a state senator, **Leroy Johnson**. In December Ali beat **Oscar Bonavena**, in New York. Next would be **Joe Frazier**, who had the title, and did not think that he was only looking **after** it.",
+      "wiki": "Jerry Quarry",
+      "youtube": "Muhammad Ali vs Jerry Quarry 1970 Atlanta",
+      "source": "https://en.wikipedia.org/wiki/Jerry_Quarry",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Muhammad Ali",
+        "Leroy R. Johnson"
+      ]
+    },
+    {
+      "id": "1970-10-28-solzhenitsyn-nobel",
+      "date": "1970-10-28",
+      "topic": "politics",
+      "text": "October saw the **Nobel Prize in Literature** go to **Aleksandr Solzhenitsyn**, for the \"ethical force\" of his writing. He had been a prisoner in the **Soviet** labour camps, and in **1962** he was allowed to publish ***One Day in the Life of Ivan Denisovich***, which is about one ordinary day in one. After that the rules changed again, and in **1969** he was thrown out of the writers' union. He did not go to **Stockholm** to collect the prize, as he thought that he would not be let back in. It was suggested that he might have it at the Swedish embassy in **Moscow**. The Swedish government was afraid of giving **offence**, and refused. He got it in **1974**. By then ***The Gulag Archipelago*** had come out in the West, and he had been thrown out of the **country**, so there was no difficulty about the **journey**.",
+      "wiki": "Aleksandr Solzhenitsyn",
+      "youtube": "Solzhenitsyn Nobel Prize 1970",
+      "source": "https://en.wikipedia.org/wiki/Aleksandr_Solzhenitsyn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19701018/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Band of Gold",
+          "by": "Freda Payne"
+        },
+        {
+          "pos": 2,
+          "title": "Black Night",
+          "by": "Deep Purple"
+        },
+        {
+          "pos": 3,
+          "title": "Patches",
+          "by": "Clarence Carter"
+        },
+        {
+          "pos": 4,
+          "title": "Me and My Life",
+          "by": "The Tremeloes"
+        },
+        {
+          "pos": 5,
+          "title": "Paranoid",
+          "by": "Black Sabbath"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Conway's Game of Life",
+    "developer": "John Horton Conway",
+    "publisher": "Scientific American",
+    "platforms": [
+      "Pencil and paper",
+      "Mainframe"
+    ],
+    "genre": "Simulation",
+    "headline": "A game for no players",
+    "gameplay": "***Conway's Game of Life*** has **no** players. There is a grid of squares, like graph paper, and you decide at the start which of them are **alive**. After that you only **watch**. A live square with two or three live neighbours stays alive. With fewer it dies, as if of **loneliness**, and with more it dies of **crowding**. An empty square with exactly **three** live neighbours comes to life. That is the whole of the rules. Out of them come shapes that sit still, shapes that blink, and shapes that crawl away across the page, called **gliders**. **John Conway**, a mathematician, worked it out by hand. People with access to a **computer** soon found a better use for it than the one that their employers had in **mind**.",
+    "reception": "**Martin Gardner** gave it his column in ***Scientific American*** in **October**, and that was the first that the public had **seen** of it.",
+    "impact": "It can be made to work as a **computer** in its own right. **Programs** that run it are still being written.",
+    "wiki": "Conway's Game of Life",
+    "youtube": "Conway Game of Life explained John Conway interview",
+    "source": "https://en.wikipedia.org/wiki/Conway's_Game_of_Life"
+  }
+};
+window.ALL_DATA['1970-11'] = {
+  "month": "1970-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-11-08-the-goodies",
+      "date": "1970-11-08",
+      "topic": "film",
+      "text": "8 November saw the first episode of ***The Goodies***, on BBC2. **Tim Brooke-Taylor**, **Graeme Garden** and **Bill Oddie** were three men who would do **anything, anytime, anywhere**, for money, of which they never had enough. It was mostly done with film speeded up, and a good many people falling off things. They wrote it themselves, and Oddie did the **songs**. The BBC had nearly called it ***Super Chaps Three***. The programme went on for ten years, and in **1972** it won a **Silver Rose** at Montreux for the one about a giant **kitten**. The original tape of that was wiped by the BBC, which needed the **tape**. They moved to ITV in **1981**, for seven episodes. It is the only episode that is **missing**, as they had made a longer one for the **prize**.",
+      "wiki": "The Goodies (TV series)",
+      "youtube": "The Goodies BBC first series 1970",
+      "source": "https://en.wikipedia.org/wiki/The_Goodies_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-11-09-de-gaulle",
+      "date": "1970-11-09",
+      "topic": "deaths",
+      "text": "9 November saw the death of **Charles de Gaulle**, at **79**. He was at home, in the village of **Colombey-les-Deux-Églises**, watching the **news**. In the war he had led the **Free French**. He was president from **1959** to **1969**, and in that time he let **Algeria** go, and twice kept **Britain** out of the Common Market. His successor, **Georges Pompidou**, announced it. \"General de Gaulle is dead. France is a **widow**,\" he said. De Gaulle had left orders that there were to be no presidents and no ministers at his funeral. So they had one for themselves at **Notre-Dame**, on the same day, for all the important foreigners who wanted to **come**, while he was buried in the **village**.",
+      "wiki": "Charles de Gaulle",
+      "youtube": "De Gaulle funeral 1970 Colombey",
+      "source": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1970-11-12-bhola-cyclone",
+      "date": "1970-11-12",
+      "topic": "politics",
+      "text": "12 November saw a **cyclone** come ashore in **East Pakistan**, which is now Bangladesh. It was the worst storm ever recorded for the number of people that it **killed**. There were at least **300,000**, and there may have been half a million. Most of them **drowned**, as the sea came in over the low islands at the mouth of the **Ganges**. In one district nearly **half** of the people died. The government, under **General Yahya Khan**, was in **West Pakistan**, a long way off. It was slow, and Khan himself admitted to **slips** and **mistakes**. There was an election a month afterwards. The **Awami League**, which wanted the East to run itself, won by a **landslide** there. The war of independence began the following **March**, and it ended with a new **country**.",
+      "wiki": "1970 Bhola cyclone",
+      "youtube": "1970 Bhola cyclone East Pakistan news report",
+      "source": "https://en.wikipedia.org/wiki/1970_Bhola_cyclone",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1970-11-13-colour-strike",
+      "date": "1970-11-13",
+      "topic": "film",
+      "text": "13 November saw the beginning of the **Colour Strike** at ITV. The programmes had been in **colour** for only a year. The technicians wanted more money for working the new equipment, and until they got it they would not turn the colour **on**. They went to work, and did everything else as usual. So ***Coronation Street*** went back to **black and white**, and people who had just bought a colour set could look at it in several shades of **grey**. It lasted until **8 February** 1971. The first episodes of ***Upstairs, Downstairs*** were made like that, and the very first was done again in colour **afterwards**. The BBC was not affected. When programmes were sold abroad the grey ones were often left **out**.",
+      "wiki": "Colour Strike",
+      "youtube": "ITV Colour Strike 1970 Coronation Street black and white",
+      "source": "https://en.wikipedia.org/wiki/Colour_Strike",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in British television"
+      ]
+    },
+    {
+      "id": "1970-11-17-lunokhod-1",
+      "date": "1970-11-17",
+      "topic": "science",
+      "text": "17 November saw a machine with **eight wheels** roll down a ramp on to the **Moon**. ***Lunokhod 1*** was sent by the **Soviet Union**, and driven from there. It looked like a bath with a **lid**. The lid was opened in the daytime, to let the sun charge the **batteries**, and shut at night to keep it warm. It had four television cameras, and a stick for poking the **ground**. It was meant to last three months, and it went on for **eleven**, and covered **ten and a half kilometres**. No one had driven anything on another world before. The Russians lost it after that, or at least could not say exactly where it was. In **2010** some Americans found it in a photograph, and bounced a **laser** off its mirror. It sent back more light than the others that are up there, which **surprised** them.",
+      "wiki": "Lunokhod 1",
+      "youtube": "Lunokhod 1 Soviet Moon rover 1970",
+      "source": "https://en.wikipedia.org/wiki/Lunokhod_1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1970-11-17-page-three",
+      "date": "1970-11-17",
+      "topic": "business",
+      "text": "17 November saw ***The Sun*** print a picture of **Stephanie Khan** with nothing on. It was exactly a year since **Rupert Murdoch** had relaunched the paper, and the picture was to mark the **birthday**. There had been young women on **page three** since the start, but they had been dressed. **Larry Lamb** was the editor. It was not every day, to begin with, and Lamb used to show the pictures to the women on his **staff**, to see what they thought. The council in **Sowerby Bridge**, in Yorkshire, took the paper out of its library, and later put it **back**. Sales doubled in the year, to more than **2.5 million**, and by **1978** no paper sold more. **Clare Short** campaigned against it in Parliament from the 1980s. It was stopped in **January 2015**.",
+      "wiki": "Page 3",
+      "youtube": "The Sun newspaper history Page 3 Murdoch",
+      "source": "https://en.wikipedia.org/wiki/Page_3",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-11-18-iceland-opens",
+      "date": "1970-11-18",
+      "topic": "business",
+      "text": "18 November saw **Malcolm Walker** and **Peter Hinchcliffe** open a shop called **Iceland** in **Leg Street**, Oswestry. They sold frozen food, **loose**, and not in packets. They had put in **£60**, which was a month's **rent**. Both of them worked for **Woolworths** at the time, and had not mentioned it, and when Woolworths found out they were **sacked**. This gave them more time for the shop. They began to sell it in packets of their own in **1977**. In 1989 the company swallowed its largest rival, **Bejam**. Walker was pushed out in **2001**, and came back a few years later, and put a page on the company's website saying what he thought of the man who had been there in **between**.",
+      "wiki": "Iceland (supermarket)",
+      "youtube": "Iceland frozen food history Malcolm Walker Oswestry",
+      "source": "https://en.wikipedia.org/wiki/Iceland_(supermarket)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-11-20-miss-world-protest",
+      "date": "1970-11-20",
+      "topic": "politics",
+      "text": "20 November saw about **sixty** women throw **flour** at the **Miss World** contest, in the Royal Albert Hall. **Bob Hope** was on the stage, telling jokes. There were football **rattles** as well. He went off, and came back a few minutes later. Outside, a small bomb had gone off under a **BBC** van. It was the work of the **Angry Brigade**, and no one was hurt. South Africa had sent **two** contestants, one white and one black, and people were angry about that too. Then **Jennifer Hosten** of **Grenada** won. She was the first black Miss World that anyone had noticed, and the black South African, **Pearl Jansen**, came second. The **premier** of Grenada had been one of the **judges**, and there was a row about it. A film was made, ***Misbehaviour***, in **2020**.",
+      "wiki": "Miss World 1970",
+      "youtube": "Miss World 1970 protest Bob Hope flour bombs",
+      "source": "https://en.wikipedia.org/wiki/Miss_World_1970",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Jennifer Hosten",
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-11-20-ten-shilling-note",
+      "date": "1970-11-20",
+      "topic": "business",
+      "text": "20 November saw the last day of the **ten-shilling note**. It was a reddish brown, was known as the **ten-bob note**, and was the smallest that the **Bank of England** ever printed. The first had come out in **1928**. Before that there were some from the **Treasury**, made in the First World War so that people would hand over their **gold**. It had been replaced already by the **fifty-pence piece**, with its seven sides, in October **1969**. A good many people did not like it, and said that it was too easy to mistake for a **half-crown**. Decimal money was to come in the following **February**. Some people had formed a group called the **Anti-Heptagonists**, and said that the new coin was an insult to the **Queen**.",
+      "wiki": "Bank of England 10 shilling note",
+      "youtube": "Ten shilling note end 1970 Britain",
+      "source": "https://en.wikipedia.org/wiki/Bank_of_England_10_shilling_note",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Fifty pence (British coin)",
+        "1970 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1970-11-21-voodoo-chile",
+      "date": "1970-11-21",
+      "topic": "music",
+      "text": "21 November saw **Jimi Hendrix** at No. 1 in Britain with ***Voodoo Chile***. It was the only No. 1 that he ever had here, and he had been dead for **two months**. The record was two years old. It was the last song on ***Electric Ladyland***, and was made in **1968**, the day after a long jam session with **Steve Winwood** on the organ. A film crew had come to the studio, and Hendrix, **Noel Redding** and **Mitch Mitchell** needed something to play for the cameras. It is properly called ***Voodoo Child (Slight Return)***. There is another song called ***Voodoo Chile*** on the same album, which is **fifteen minutes** long. The record company put the wrong name on the **label**. It was there for one week, and then **Dave Edmunds** arrived.",
+      "wiki": "Voodoo Child (Slight Return)",
+      "youtube": "Jimi Hendrix Voodoo Child Slight Return live",
+      "source": "https://en.wikipedia.org/wiki/Voodoo_Child_(Slight_Return)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in British music",
+        "Electric Ladyland"
+      ]
+    },
+    {
+      "id": "1970-11-21-morales-strongbow-wwwf",
+      "date": "1970-11-21",
+      "topic": "wrestling",
+      "text": "21 November saw **Pedro Morales** wrestle for the **World Wide Wrestling Federation** for the first time. He had **Chief Jay Strongbow** for a partner, and they had a draw with the **Mongols**, who were the tag team champions. Morales had arrived from **Hawaii**, where he had been the North American champion. He did not have to wait long. On **7 January** he won the United States title, and on **8 February**, at **Madison Square Garden**, he beat **Ivan Koloff** for the big one. New York had a great many **Puerto Ricans** in it, and they had not had a champion of their own. Strongbow was billed as an American Indian. He was **Joe Scarpa**, an Italian-American. Of the four men in the ring, only Morales was **who** he said.",
+      "wiki": "Pedro Morales",
+      "youtube": "Pedro Morales Chief Jay Strongbow WWWF tag team",
+      "source": "https://en.wikipedia.org/wiki/Pedro_Morales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Chief Jay Strongbow",
+        "Geeto Mongol",
+        "Nikolai Volkoff"
+      ]
+    },
+    {
+      "id": "1970-11-25-yukio-mishima",
+      "date": "1970-11-25",
+      "topic": "deaths",
+      "text": "25 November saw the death of the writer **Yukio Mishima**, at **45**, in an army base in the middle of **Tokyo**. He had gone there with four young men from his private **militia**, the Shield Society, and tied the general in command to a chair. Then he went out on the **balcony**, and called on about a thousand soldiers to rise up, tear up the constitution and give the emperor his **powers** back. They shouted at him to come down. There were helicopters overhead, and most of it could not be **heard**. After ten minutes he went back inside and killed himself with a sword, as the **samurai** had done. He had been put up for the **Nobel Prize** five times. In a poll in 2000 the Japanese put it **second** among the events of the century.",
+      "wiki": "Mishima incident",
+      "youtube": "Yukio Mishima 1970 speech balcony Tokyo",
+      "source": "https://en.wikipedia.org/wiki/Mishima_incident",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Yukio Mishima"
+      ]
+    },
+    {
+      "id": "1970-11-30-british-caledonian",
+      "date": "1970-11-30",
+      "topic": "business",
+      "text": "30 November saw **Caledonian Airways** buy **British United Airways**, for **£6.9 million**. It was St Andrew's Day. The new company was called **British Caledonian**, and its chairman was **Adam Thomson**, who had been one of the founders of Caledonian. That airline did **charters**, and British United had the regular **routes**. An official report had said that there ought to be a **second force** in British flying, so that the state airlines had something to worry about. It flew from **Gatwick**, with 31 jets, and dressed its stewardesses in **tartan**. Its slogan was \"**Let's go British Caledonian**\". It had a good fifteen years, and then the money ran short. In **1988** it was taken over by **British Airways**, which had stopped **worrying**.",
+      "wiki": "British Caledonian",
+      "youtube": "British Caledonian airline advert 1970s",
+      "source": "https://en.wikipedia.org/wiki/British_Caledonian",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19701115/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Voodoo Chile",
+          "by": "The Jimi Hendrix Experience"
+        },
+        {
+          "pos": 2,
+          "title": "Woodstock",
+          "by": "Matthews' Southern Comfort"
+        },
+        {
+          "pos": 3,
+          "title": "Indian Reservation",
+          "by": "Don Fardon"
+        },
+        {
+          "pos": 4,
+          "title": "Patches",
+          "by": "Clarence Carter"
+        },
+        {
+          "pos": 5,
+          "title": "War",
+          "by": "Edwin Starr"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Kriegspiel",
+    "developer": "Tom Shaw",
+    "publisher": "Avalon Hill",
+    "platforms": [
+      "Board game"
+    ],
+    "genre": "War game",
+    "headline": "A war game with no dice",
+    "gameplay": "***Kriegspiel*** is a war between two countries that do not **exist**. It was meant for people who had never played a war game before, so there are only **45** counters, where a serious one might have hundreds, and a book of rules **sixteen** pages long. There are no **dice**. When two sides fight, the attacker picks one of **three** plans and the defender picks one of four, and a chart tells you what happens. There are rules for **weather**, prisoners, supplies and diplomacy. The game was put together in a hurry at **Avalon Hill**, when the design that it had been expecting did not turn **up**. The name is German for \"war game\", and belonged to one that the **Prussian** army used for training its **soldiers**.",
+    "reception": "It sold well to beginners. Experienced players gave it bad reviews. **Nicholas Palmer** later called it \"far too **simple**\".",
+    "impact": "It was dropped in **1979**. Avalon Hill's other game of the year, ***PanzerBlitz***, had been the one to **keep**.",
+    "wiki": "Kriegspiel (board wargame)",
+    "youtube": "Avalon Hill Kriegspiel 1970 board wargame",
+    "source": "https://en.wikipedia.org/wiki/Kriegspiel_(board_wargame)",
+    "also": [
+      "PanzerBlitz"
+    ]
+  }
+};
+window.ALL_DATA['1970-12'] = {
+  "month": "1970-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1970-12-07-willy-brandt-kneels",
+      "date": "1970-12-07",
+      "topic": "politics",
+      "text": "7 December saw **Willy Brandt**, the chancellor of **West Germany**, go down on his knees in **Warsaw**. He had come to sign a treaty with **Poland**, and was laying a wreath at the memorial to the **Jews** who had fought the Germans in the ghetto in **1943**. No one had been told that he would do it. He stayed there for about **half a minute**, and said nothing. Brandt had nothing of his own to be sorry for. He had run away from the **Nazis**, and spent the war in Norway and Sweden. In West Germany a poll found that **48 per cent** thought he had overdone it, and **41 per cent** that it was right. The treaty accepted Poland's new **borders**, and a good many voters whose families came from the lost **parts** left him over it. He won the **Nobel Peace Prize** the next year.",
+      "wiki": "Kniefall von Warschau",
+      "youtube": "Willy Brandt kneels Warsaw 1970",
+      "source": "https://en.wikipedia.org/wiki/Kniefall_von_Warschau",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Willy Brandt"
+      ]
+    },
+    {
+      "id": "1970-12-10-robin-redbreast",
+      "date": "1970-12-10",
+      "topic": "film",
+      "text": "10 December saw ***Robin Redbreast***, a play on BBC1 about the dangers of moving to the **country**. It was by **John Bowen**, and was part of the new ***Play for Today***. **Norah**, played by **Anna Cropper**, is a script editor at the BBC, and goes to live in a **village** after her boyfriend leaves her. The people in the village are kind, and rather odd. They see to it that she meets a young man who does **karate** in the woods. She finds that she is expecting a baby. Then the telephone stops working, and the car, and the bus will not **stop** for her, and it is getting near **Easter**. It was made in colour, but the only copy left is in **black and white**. ***The Wicker Man***, in which another village has customs of its own, came three years **later**.",
+      "wiki": "Robin Redbreast (Play for Today)",
+      "youtube": "Robin Redbreast 1970 Play for Today BFI",
+      "source": "https://en.wikipedia.org/wiki/Robin_Redbreast_(Play_for_Today)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Play for Today",
+        "The Wicker Man"
+      ]
+    },
+    {
+      "id": "1970-12-11-juicio-final",
+      "date": "1970-12-11",
+      "topic": "wrestling",
+      "text": "11 December saw **Coloso Colosetti** and **René Guajardo** win a tournament for tag teams at **Arena México**. They beat **Ángel Blanco** and **El Solitario** in the final. The show was called ***Juicio Final***, which means **Judgement Day**, and it was held every December because the building was then let to a **circus** for the winter. **El Santo**, the most famous wrestler in Mexico, was also in the tournament, with **Aníbal**, and so were **Mr. Koma** and Shibata. Colosetti was only **22**, and came from **Argentina**. Blanco and Solitario were known as the **White Wave**, and wore masks. They later fell out, and in **1972** Solitario won a match in which Blanco had to take his **off**.",
+      "wiki": "Juicio Final (1970)",
+      "youtube": "Arena Mexico lucha libre El Solitario Angel Blanco",
+      "source": "https://en.wikipedia.org/wiki/Juicio_Final_(1970)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Coloso Colosetti",
+        "Ángel Blanco"
+      ]
+    },
+    {
+      "id": "1970-12-14-polish-protests",
+      "date": "1970-12-14",
+      "topic": "politics",
+      "text": "14 December saw workers at the shipyard in **Gdańsk** walk out, because the government had put up the price of **food**. The harvest had been **bad**. The protests spread along the coast to **Gdynia** and **Szczecin**, and the army was sent in. In Gdynia soldiers fired on men who were on their way to work, and who had been asked on television the night before to **go** there. At least **44** people were killed, and more than a thousand were hurt. Before the week was out **Władysław Gomułka**, who had led the party for fourteen years, was replaced by **Edward Gierek**. In the end the prices came down again. One of the strikers in Gdańsk was **Lech Wałęsa**, who was an electrician and would one day be the **president**.",
+      "wiki": "December 1970 protests in Poland",
+      "youtube": "Poland December 1970 Gdansk shipyard protests",
+      "source": "https://en.wikipedia.org/wiki/December_1970_protests_in_Poland",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Lech Wałęsa",
+        "Władysław Gomułka"
+      ]
+    },
+    {
+      "id": "1970-12-15-venera-7",
+      "date": "1970-12-15",
+      "topic": "science",
+      "text": "15 December saw the Soviet probe **Venera 7** land on **Venus**. It was the first time that anything made on Earth had come down on another **planet** and sent a message back. It was not a gentle landing. The **parachute** failed on the way, and it fell the last part, and then went quiet. The controllers thought that was that. Some weeks later an astronomer called **Oleg Rzhiga** went through the tapes again, and found **23 minutes** of a very faint signal. It had probably fallen over on its **side**, and was pointing the wrong way. It said that the temperature was **475 degrees**. The air was nearly all **carbon dioxide**. The probe had been made much **stronger** than anyone thought it would need to be, as no one was quite **sure**.",
+      "wiki": "Venera 7",
+      "youtube": "Venera 7 landing on Venus 1970",
+      "source": "https://en.wikipedia.org/wiki/Venera_7",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1970-12-21-the-railway-children",
+      "date": "1970-12-21",
+      "topic": "film",
+      "text": "21 December saw ***The Railway Children*** open in the cinemas. It was the first film directed by **Lionel Jeffries**, an actor who had bought the rights himself, and wrote the script. The book was by **E. Nesbit**, from **1906**. A father is taken away one night, and his family move to a house in **Yorkshire**, near a railway line, and wave at the trains. **Jenny Agutter** is Bobbie, the eldest. **Bernard Cribbins** is Perks, the porter. The chairman of the **Keighley and Worth Valley Railway** has a small part, as the **guard**. Near the end the smoke clears on the platform, and Bobbie sees who is standing there. \"**Daddy! My Daddy!**\" she says. The critics liked it, and have gone on liking it. Agutter played **Bobbie** again in a sequel in **2022**.",
+      "wiki": "The Railway Children (1970 film)",
+      "youtube": "The Railway Children 1970 trailer Jenny Agutter",
+      "source": "https://en.wikipedia.org/wiki/The_Railway_Children_(1970_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Jenny Agutter",
+        "Lionel Jeffries"
+      ]
+    },
+    {
+      "id": "1970-12-21-elvis-meets-nixon",
+      "date": "1970-12-21",
+      "topic": "politics",
+      "text": "21 December saw **Elvis Presley** call on **President Nixon**, at the **White House**. He had arranged it himself. Presley told the president that he was worried about **drugs**, and that he could reach the hippies. What he wanted was a **badge** from the Bureau of Narcotics, as a sign that he was official. Nixon seemed to find it all a little awkward, and said that Presley must keep his **credibility**. Presley hardly **drank**, as several of his family had been alcoholics. A young actress, **Cassandra Peterson**, told him in Las Vegas at about this time that she smoked **marijuana**, and he was **appalled**. His own trouble was with **prescriptions**, and he died in **1977**. Nixon had lost his job by **then**.",
+      "wiki": "Elvis Presley",
+      "youtube": "Elvis meets Nixon 1970 White House photographs",
+      "source": "https://en.wikipedia.org/wiki/Elvis_Presley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Richard Nixon"
+      ]
+    },
+    {
+      "id": "1970-12-24-tomorrows-world-race",
+      "date": "1970-12-24",
+      "topic": "games",
+      "text": "24 December saw a **computer game** on the BBC. It was on a Christmas Eve edition of ***Tomorrow's World***. **Raymond Baxter**, who presented the programme and had been a **Spitfire** pilot, had a motor race against **Graham Hill**, who had been world champion **twice**. There was no steering wheel. The game was written in **BASIC**, and ran on an **IBM System/360**, which was a very large machine. **Anne Norie** and **Margaret Watson** sat at the terminals and typed. ***Pong*** was still two years **off**. The programme had about **ten million** viewers in those days. It was usually **live**, and now and then something on it did not **work**.",
+      "wiki": "Tomorrow's World",
+      "youtube": "Tomorrow's World Raymond Baxter 1970s BBC",
+      "source": "https://en.wikipedia.org/wiki/Tomorrow's_World",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Graham Hill",
+        "1970 in video games",
+        "Raymond Baxter"
+      ]
+    },
+    {
+      "id": "1970-12-25-i-hear-you-knocking",
+      "date": "1970-12-25",
+      "topic": "music",
+      "text": "25 December saw **Dave Edmunds** at No. 1 for **Christmas** with ***I Hear You Knocking***. It had been there since the end of November, and stayed for **six weeks**. Edmunds was from **Cardiff**. He made it at **Rockfield**, a studio on a farm near **Monmouth**. He had meant to do a different song, ***Let's Work Together***, and then found that **Canned Heat** had got there first. This one was from **1955**. It was by **Dave Bartholomew**, and **Smiley Lewis** had a hit with it. In the middle Edmunds calls out his name, and some **others**. It sold more than **three million**. **John Lennon** said that it was one of the great records of all **time**.",
+      "wiki": "I Hear You Knocking",
+      "youtube": "Dave Edmunds I Hear You Knocking 1970",
+      "source": "https://en.wikipedia.org/wiki/I_Hear_You_Knocking",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dave Edmunds",
+        "1970 in British music"
+      ]
+    },
+    {
+      "id": "1970-12-30-sonny-liston",
+      "date": "1970-12-30",
+      "topic": "deaths",
+      "text": "30 December saw the death of **Sonny Liston**, or that is what it says on the **certificate**. His wife **Geraldine** came home to **Las Vegas** on **5 January** and found him. The police worked out the date by counting the **newspapers** and the bottles of milk outside the door. They said that it was **heroin**. The coroner did not find enough of it to kill him, and put down heart failure and his **lungs**. People have been arguing about it since. He won the heavyweight title in **1962**, by knocking out **Floyd Patterson** in one round, and then did it again. He lost it to **Cassius Clay**, and in **1965** went down in the first round of the second fight, which a good many people have thought was **fixed**. No one knows when he was **born** either. The best guess is **1930**.",
+      "wiki": "Sonny Liston",
+      "youtube": "Sonny Liston documentary heavyweight champion",
+      "source": "https://en.wikipedia.org/wiki/Sonny_Liston",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Muhammad Ali vs. Sonny Liston"
+      ]
+    },
+    {
+      "id": "1970-12-31-mccartney-sues-beatles",
+      "date": "1970-12-31",
+      "topic": "music",
+      "text": "31 December saw the news that **Paul McCartney** was suing the other three **Beatles**. He wanted a judge to end their **partnership**, which they had signed in **1967**. He did not really want to sue his friends, and said that he had worried about it all **summer**. The one he wanted to be rid of was **Allen Klein**, the manager, whom the others had chosen and he had not. The case opened in the **High Court** in January. His barrister said that the group had long ago stopped working together, and that its money was in a grave **state**. It was not all settled until **1974**. The four of them never made a **record** together again.",
+      "wiki": "Break-up of the Beatles",
+      "youtube": "Beatles break up court case 1971 McCartney",
+      "source": "https://en.wikipedia.org/wiki/Break-up_of_the_Beatles",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1970 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19701220/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Hear You Knocking",
+          "by": "Dave Edmunds"
+        },
+        {
+          "pos": 2,
+          "title": "When I'm Dead and Gone",
+          "by": "McGuinness Flint"
+        },
+        {
+          "pos": 3,
+          "title": "Cracklin' Rosie",
+          "by": "Neil Diamond"
+        },
+        {
+          "pos": 4,
+          "title": "It's Only Make Believe",
+          "by": "Glen Campbell"
+        },
+        {
+          "pos": 5,
+          "title": "I'll Be There",
+          "by": "The Jackson 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "SHRDLU",
+    "developer": "Terry Winograd",
+    "publisher": "MIT",
+    "platforms": [
+      "Mainframe"
+    ],
+    "genre": "Artificial intelligence",
+    "headline": "A computer that does what you say, with bricks",
+    "gameplay": "***SHRDLU*** is not exactly a game, but it is hard not to **play** with it. On the screen there is a table with coloured **blocks**, pyramids and a box. You type in plain English, and the computer moves them. If you ask it to pick up \"the pyramid\", and there are three, it answers, \"**I don't understand which pyramid you mean**.\" You can ask it what is in the box, or tell it that two blocks and a pyramid on top are called a **steeple**, and it will remember, and build you one. It knows about **fifty** words, and nothing at all about anything except **blocks**. **Terry Winograd** wrote it at **MIT**, between 1968 and 1970. The name comes from the order of the keys on a **Linotype** printing machine.",
+    "reception": "It was thought a great **success**, and made people in the field a good deal too **hopeful** about what would come next.",
+    "impact": "It ran on a **PDP-6**. The **real** world turned out to have more in it than **blocks**.",
+    "wiki": "SHRDLU",
+    "youtube": "SHRDLU Terry Winograd blocks world demo",
+    "source": "https://en.wikipedia.org/wiki/SHRDLU"
+  }
+};
 window.ALL_DATA['1971-01'] = {
   "month": "1971-01",
   "region": "UK",
