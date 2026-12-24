@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1978:** all 12 months complete, added 24/12/2026
   - **1979:** all 12 months complete, added 24/12/2026
   - **1980:** all 12 months complete, added 24/12/2026
   - **1981:** all 12 months complete, added 24/12/2026
@@ -34,8 +35,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 384 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 384 months.
+- **Total Archive Size:** 396 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 396 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -54,9 +55,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (384 total)
+## Completed Months (396 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1978-01 | Done | 12 | 2 | *Basketball* | blakes 7, all creatures great and small, piers in the storm, sex pistols split, mull of kintyre, cosmos 954 |
+| 1978-02 | Done | 11 | 2 | *Space Wars* | uptown top ranking, grange hill, first embassy darts, spinks beats ali, la mon, take a chance on me |
+| 1978-03 | Done | 12 | 2 | *Sargon* | chaplin stolen, pennies from heaven, hitchhikers guide, wuthering heights, aldo moro, close encounters |
+| 1978-04 | Done | 13 | 2 | *Fire Truck* | rumpole of the bailey, matchstalk men, forest champions, eurovision nul points, reardon wins sixth, rock against racism |
+| 1978-05 | Done | 9 | 2 | *Simon* | first spam, altab ali, ipswich win cup, everest without oxygen, liverpool keep european cup, rivers of babylon |
+| 1978-06 | Done | 10 | 2 | *Beneath Apple Manor* | naomi james, archie gemmill, ceausescu at the palace, youre the one that i want, evita, argentina win world cup |
+| 1978-07 | Done | 12 | 2 | *Space Invaders* | kenny everett video show, taunton sleeper fire, navratilova wins wimbledon, borg three in a row, picnic at blackbushe, louise brown |
+| 1978-08 | Done | 11 | 2 | *Adventureland* | edmonton games, pope paul vi, chrysler sells up, double eagle ii, midnight express, three times a lady |
+| 1978-09 | Done | 14 | 2 | *Super Breakout* | no election, georgi markov, keith moon, grease, ali regains title, camp david |
+| 1978-10 | Done | 9 | 2 | *Football* | nancy spungen, john paul ii, connections, morecambe and wise move, watership down, summer nights |
+| 1978-11 | Done | 14 | 2 | *Slot Racers* | edward and mrs simpson, butterflies, jonestown, rat trap, harvey milk, viv anderson |
+| 1978-12 | Done | 10 | 2 | *Star Fire* | golda meir, lufthansa heist, superman, bbc goes dark, marys boy child, the sweeney ends |
 | 1979-01 | Done | 10 | 2 | *Pirate Adventure* | ymca, phnom penh, crisis what crisis, the shah goes, life on earth, superman at number one |
 | 1979-02 | Done | 8 | 2 | *The Count* | khomeini comes back, sid vicious, heart of glass, the first million pound footballer, halloween, worzel gummidge |
 | 1979-03 | Done | 12 | 2 | *Space Invaders Part II* | voyager at jupiter, i will survive, richard beckinsale, egypt and israel, one vote, three mile island |
@@ -696,3 +709,12 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Why:** the 1982 texts were vague and chatty compared with the other years. All of its stories and spotlights now name people, dates and results, in the house style.
 - **Unchanged:** the choice of stories, their dates, sources and videos, all charts, and the other 372 months.
 - **Checks:** new details were looked up on the linked pages; those not found there were cut or reworded.
+
+
+## v3.34: all of 1978 added (24/12/2026)
+- **1978:** 137 stories, 12 spotlights and 24 charts. The other 384 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** no UK games chart was found for any month of 1978, so there are none.
+- **Cinema:** 25thframe (approximate figures; not compared with a second source). The site lists fewer than five films for January, February, March, June, July, August and October, so those charts are shorter.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 9 wrestling stories: Harley Race, Bob Backlund, 1978 in professional wrestling, 1978 in professional wrestling, Lonnie Mayne, Sangre Chicana, 1978 in professional wrestling, 1978 in professional wrestling, 1978 in professional wrestling.

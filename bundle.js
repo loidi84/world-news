@@ -1,5 +1,2951 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1978-01'] = {
+  "month": "1978-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-01-02-blakes-7",
+      "date": "1978-01-02",
+      "topic": "film",
+      "text": "2 January saw BBC1 begin ***Blake's 7***, a science fiction series by **Terry Nation**, the creator of the Daleks. He had sold it to the BBC as *The Dirty Dozen* in space. **Gareth Thomas** played Roj Blake, a rebel who is convicted on false charges by a brutal Federation, escapes on the way to a prison planet, and seizes an advanced spaceship. His crew are mostly **criminals**, and do not trust each other. The effects budget was small, and it often shows. An average of **nine million** viewers watched anyway, because the arguments on board were better than the explosions.",
+      "wiki": "Blake's 7",
+      "youtube": "Blake's 7 1978 opening titles first series",
+      "source": "https://en.wikipedia.org/wiki/Blake's_7",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-01-08-all-creatures-great-and-small",
+      "date": "1978-01-08",
+      "topic": "film",
+      "text": "8 January saw BBC1 begin ***All Creatures Great and Small***, based on the books of the Yorkshire vet **Alf Wight**, who wrote as **James Herriot**. **Christopher Timothy** played Herriot, **Robert Hardy** his explosive employer Siegfried Farnon, and **Peter Davison** the idle younger brother, Tristan. It is set in the Dales in the 1930s. The actors were taught how to examine a cow by a real vet, with the help of a bucket of warm water and a bar of soap, and no doubles were provided. It ran for **seven** series. The cows had not been **consulted**.",
+      "wiki": "All Creatures Great and Small (1978 TV series)",
+      "youtube": "All Creatures Great and Small 1978 first episode",
+      "source": "https://en.wikipedia.org/wiki/All_Creatures_Great_and_Small_(1978_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-01-11-piers-in-the-storm",
+      "date": "1978-01-11",
+      "topic": "science",
+      "text": "11 January saw a storm surge in the **North Sea** flood long stretches of the east coast of England, from the Humber to Kent. In places the water rose higher than in the disastrous flood of **1953**, and in London only the new, higher defences kept it out, with half a metre to spare. The piers were less fortunate. Those at **Margate**, **Herne Bay**, **Hunstanton** and **Skegness** were all wrecked, and Margate's lifeboat station was left standing on its own in the sea. An RAF **helicopter** had to put some of the crew back on to it, to see if they still had a lifeboat.",
+      "wiki": "North Sea flood of 1978",
+      "youtube": "Margate pier storm January 1978",
+      "source": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1978",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-01-14-sex-pistols-split",
+      "date": "1978-01-14",
+      "topic": "music",
+      "text": "14 January saw the **Sex Pistols** play their last concert, at the **Winterland Ballroom** in San Francisco, at the end of a chaotic American tour. They closed with a cover of ***No Fun***, by the Stooges, and **Johnny Rotten** chanted that it was no fun at all. He then asked the audience whether they ever got the feeling that they had been cheated, threw down the microphone and walked off. Four days later he announced that the band had **broken up**. He had so little money left that **Richard Branson** of Virgin Records had to pay for his flight **home**.",
+      "wiki": "Sex Pistols",
+      "youtube": "Sex Pistols Winterland 1978 No Fun",
+      "source": "https://en.wikipedia.org/wiki/Sex_Pistols",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1978-01-14-south-bank-show",
+      "date": "1978-01-14",
+      "topic": "film",
+      "text": "14 January saw ITV begin ***The South Bank Show***, a new arts programme written and presented by **Melvyn Bragg**, who had previously worked for the BBC. It replaced *Aquarius*. The idea was to treat popular culture as seriously as high culture, and the early subjects included **Paul McCartney**, Germaine Greer and the cartoonist Gerald Scarfe. The theme music was taken from **Andrew Lloyd Webber's** *Variations*, which he had written for his brother Julian, a cellist. It ran on ITV until **2010**, and became the longest-running arts programme on British television. Bragg presented **all** of it.",
+      "wiki": "The South Bank Show",
+      "youtube": "The South Bank Show 1978 Melvyn Bragg titles",
+      "source": "https://en.wikipedia.org/wiki/The_South_Bank_Show",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-01-14-harold-abrahams",
+      "date": "1978-01-14",
+      "topic": "deaths",
+      "text": "14 January saw the death of **Harold Abrahams**, at 78. He won the **100 metres** at the Paris Olympics in **1924**, in 10.6 seconds, beating the American favourites. While training for it he had employed a professional coach, **Sam Mussabini**, which was not considered quite proper for an amateur. The final was held at seven in the evening on 7 July. For the rest of his life Abrahams had dinner at **7 pm on 7 July** with **Arthur Porritt**, who had come third. He later became a journalist and BBC commentator. *Chariots of Fire* told his story three years after his **death**.",
+      "wiki": "Harold Abrahams",
+      "youtube": "Harold Abrahams 1924 Olympics 100 metres",
+      "source": "https://en.wikipedia.org/wiki/Harold_Abrahams",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-01-16-firemen-go-back",
+      "date": "1978-01-16",
+      "topic": "politics",
+      "text": "16 January saw Britain's **firefighters** go back to work, after a strike that had lasted for almost **three months**. They accepted a pay rise of **10 per cent** and a cut in their working hours. While they were out, hastily trained troops drove old military fire engines painted green, known as **Green Goddesses**, and in December four children had died in a house fire in **Wednesbury** which the soldiers had been sent to fight. The firefighters returned to their stations and to red engines, and most of the country was relieved to see **both**.",
+      "wiki": "1978 in the United Kingdom",
+      "youtube": "Firemen strike ends January 1978 Green Goddess",
+      "source": "https://en.wikipedia.org/wiki/1978_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-01-18-inhuman-and-degrading",
+      "date": "1978-01-18",
+      "topic": "politics",
+      "text": "18 January saw the **European Court of Human Rights** give its judgement on the way in which prisoners had been interrogated in **Northern Ireland** in 1971. The Irish government had brought the case. The **five techniques** were hooding, standing against a wall for hours, continuous noise, and the denial of sleep and of food and drink. The court ruled that they were inhuman and degrading, but did **not** amount to **torture**. Britain had already banned them in **1972**. In 2021 the Supreme Court of the United Kingdom looked at the same evidence, and decided that torture was the right **word**.",
+      "wiki": "Five techniques",
+      "youtube": "Five techniques European Court of Human Rights Northern Ireland 1978",
+      "source": "https://en.wikipedia.org/wiki/Five_techniques",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-01-21-mull-of-kintyre",
+      "date": "1978-01-21",
+      "topic": "music",
+      "text": "21 January saw **Wings** complete their eighth week at number one with ***Mull of Kintyre***, with another still to come. **Paul McCartney** had owned a farm in Kintyre since 1966, and wrote the song with **Denny Laine**, over a bottle of whisky, because he felt that no great Scottish song had been written for quite a while. The bagpipes are played by the **Campbeltown Pipe Band**. It was the first single to sell more than **two million** copies in Britain, and overtook the Beatles' own ***She Loves You***. In America it was hardly **noticed**.",
+      "wiki": "Mull of Kintyre (song)",
+      "youtube": "Wings Mull of Kintyre 1977 video",
+      "source": "https://en.wikipedia.org/wiki/Mull_of_Kintyre_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in British music"
+      ]
+    },
+    {
+      "id": "1978-01-24-cosmos-954",
+      "date": "1978-01-24",
+      "topic": "science",
+      "text": "24 January saw a Soviet spy satellite, **Kosmos 954**, fall out of orbit and break up over northern **Canada**. It carried a **nuclear reactor** with about 50 kilograms of enriched uranium. The Soviet Union said that it had been completely destroyed on the way down. Canadian and American teams then searched a strip of snow **600 kilometres** long, on foot and by air, until October, and found twelve large pieces. Ten of them were **radioactive**, and one could have killed a person within a few hours. Canada sent Moscow a bill for more than **$6 million**, and was eventually paid half of **it**.",
+      "wiki": "Kosmos 954",
+      "youtube": "Kosmos 954 nuclear satellite crash Canada 1978",
+      "source": "https://en.wikipedia.org/wiki/Kosmos_954",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-01-25-superbowl-of-wrestling",
+      "date": "1978-01-25",
+      "topic": "wrestling",
+      "text": "25 January saw two world champions meet in **Miami**, at a show called the **Superbowl of Wrestling**. **Harley Race** held the title of the National Wrestling Alliance, and was as tough as he looked. **Superstar Billy Graham** held that of the World Wide Wrestling Federation, and was all muscles, tie-dye and talk. At the end of a full **hour** neither man had won, so it was declared a **draw**. Both went home with the belt that they had arrived with. It is a result that promoters find very easy to **arrange**.",
+      "wiki": "Harley Race",
+      "youtube": "Harley Race vs Superstar Billy Graham 1978 Superbowl of Wrestling",
+      "source": "https://en.wikipedia.org/wiki/Harley_Race",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1978-01-27-rather-swamped",
+      "date": "1978-01-27",
+      "topic": "politics",
+      "text": "27 January saw **Margaret Thatcher**, the Leader of the Opposition, give an interview to Granada's ***World in Action***, in which she said that people were afraid that the country might be rather **swamped** by people with a different culture. Critics took it as a veiled attack on people who were not **white**. In the middle of February an opinion poll for the *Daily Mail* put the Conservatives **11 points** ahead of Labour, a good deal more than before. The rest of the interview has hardly been quoted **since**.",
+      "wiki": "1978 in British television",
+      "youtube": "Margaret Thatcher World in Action 1978 swamped interview",
+      "source": "https://en.wikipedia.org/wiki/1978_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19780115/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mull of Kintyre/Girls' School",
+          "by": "Wings"
+        },
+        {
+          "pos": 2,
+          "title": "Uptown Top Ranking",
+          "by": "Althia and Donna"
+        },
+        {
+          "pos": 3,
+          "title": "Love's Unkind",
+          "by": "Donna Summer"
+        },
+        {
+          "pos": 4,
+          "title": "It's a Heartache",
+          "by": "Bonnie Tyler"
+        },
+        {
+          "pos": 5,
+          "title": "Floral Dance",
+          "by": "Brighouse and Rastrick Brass Band"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (20–22 January 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 20–22 January 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19780120&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars",
+          "by": "£626,819, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "The Gauntlet",
+          "by": "£26,726, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Basketball",
+    "developer": "Alan Miller",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Sports",
+    "headline": "One against one",
+    "gameplay": "Each side has a single player, and the court is seen from the point of view of a spectator in the stands. A jump ball starts the game. Whoever has the ball dribbles it without having to be asked, and can move in **eight directions** with the joystick. The defender can steal it in the middle of a dribble or a shot. After a basket the ball changes hands, and the higher score after **four minutes** wins. There are no fouls, no team-mates to blame and no crowd noise.",
+    "reception": "***Video*** magazine called it the rare game that plays well alone or against a human opponent, and liked the **fan's eye** view.",
+    "impact": "It was one of the few early games for the console with an opponent controlled by the **computer**. A version for Atari's home computers followed in **1979**.",
+    "wiki": "Basketball (1978 video game)",
+    "youtube": "Basketball Atari 2600 1978 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Basketball_(1978_video_game)"
+  }
+};
+window.ALL_DATA['1978-02'] = {
+  "month": "1978-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-02-04-uptown-top-ranking",
+      "date": "1978-02-04",
+      "topic": "music",
+      "text": "4 February saw **Althea and Donna** at number one with ***Uptown Top Ranking***, which had finally removed *Mull of Kintyre*. **Althea Forrest** and **Donna Reid** were Jamaican schoolfriends of 17 and 18, and had recorded it as a joke, making up words of their own over a rhythm track that was ten years old. The producer was **Joe Gibbs**. The BBC disc jockey **John Peel** is said to have played it by accident, and was then asked to play it again and again. They were the youngest female duo to reach the top. They never had another **hit**.",
+      "wiki": "Uptown Top Ranking",
+      "youtube": "Althea and Donna Uptown Top Ranking Top of the Pops 1978",
+      "source": "https://en.wikipedia.org/wiki/Uptown_Top_Ranking",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Althea & Donna"
+      ]
+    },
+    {
+      "id": "1978-02-08-grange-hill",
+      "date": "1978-02-08",
+      "topic": "film",
+      "text": "8 February saw BBC1 begin ***Grange Hill***, a children's series set in a London comprehensive school. **Phil Redmond** created it, who went on to invent *Brookside* and *Hollyoaks*. This was not the school of midnight feasts and prefects. It had bullies, bad behaviour, difficult home lives and teachers at the end of their patience. Redmond was eventually invited to lunch by his superiors at the BBC, and told that there would be no more of it unless he toned it down. It ran for **31 series**, until **2008**. Most of the audience had just come home from the same **place**.",
+      "wiki": "Grange Hill",
+      "youtube": "Grange Hill 1978 first episode Tucker Jenkins",
+      "source": "https://en.wikipedia.org/wiki/Grange_Hill",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-02-09-gordon-mcqueen",
+      "date": "1978-02-09",
+      "topic": "sport",
+      "text": "9 February saw **Gordon McQueen** move from Leeds United to **Manchester United** for **£500,000**, the first British footballer to cost that much. The Scotland centre-half had joined Leeds from St Mirren in 1972 for £30,000, and won the League title with them in 1974. The two clubs were bitter rivals. McQueen did not help matters by saying that **99 per cent** of players wanted to play for Manchester United, and that the rest were **liars**. Only weeks earlier he had told a magazine that he wanted to stay at **Leeds**.",
+      "wiki": "Gordon McQueen",
+      "youtube": "Gordon McQueen Manchester United 1978 signing",
+      "source": "https://en.wikipedia.org/wiki/Gordon_McQueen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-02-10-first-embassy-darts",
+      "date": "1978-02-10",
+      "topic": "sport",
+      "text": "10 February saw **Leighton Rees**, from Ynysybwl in South Wales, win the first **World Darts Championship**, at the Heart of the Midlands Club in **Nottingham**. He beat **John Lowe** 11–7 in the final, and won £3,000. The promoter **Mike Watterson** had thought of the tournament while waiting at the barber's. The BBC showed highlights every evening, with **Sid Waddell** in the commentary box, and earlier in the week viewers had seen Rees finish a leg in only **ten darts**. One of his teachers had written that he would be good only for reading the sports pages. He was now **on** them.",
+      "wiki": "1978 BDO World Darts Championship",
+      "youtube": "Leighton Rees John Lowe 1978 world darts final",
+      "source": "https://en.wikipedia.org/wiki/1978_BDO_World_Darts_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Leighton Rees",
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-02-13-anna-ford",
+      "date": "1978-02-13",
+      "topic": "film",
+      "text": "13 February saw **Anna Ford** become the first woman to read ITN's ***News at Ten***. She had taught social studies in Belfast before joining **Granada** as a researcher in 1974. She was 30 at the time, and was told that she was too old to be a newsreader. Four years later she was reading the main bulletin to the whole country, and it does not appear that the viewers asked to see her birth certificate. She later helped to launch **TV-am**, and went on presenting the news until **2006**.",
+      "wiki": "Anna Ford",
+      "youtube": "Anna Ford ITN News at Ten 1978",
+      "source": "https://en.wikipedia.org/wiki/Anna_Ford",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-02-15-spinks-beats-ali",
+      "date": "1978-02-15",
+      "topic": "sport",
+      "text": "15 February saw **Muhammad Ali** lose the heavyweight championship of the world to **Leon Spinks**, in Las Vegas, in one of the biggest surprises in boxing. Spinks was 24, a former Marine with a gap where his front teeth had been, and had won an Olympic gold medal in 1976. It was only his **eighth** professional fight, and the bookmakers had offered 10–1 against him. Ali was 36, and had held the title twice. Two of the three judges gave it to Spinks. He remains the only man to have taken the title from Ali in the **ring**.",
+      "wiki": "Muhammad Ali vs. Leon Spinks",
+      "youtube": "Muhammad Ali vs Leon Spinks 1978 highlights",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Leon_Spinks",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Leon Spinks"
+      ]
+    },
+    {
+      "id": "1978-02-17-la-mon",
+      "date": "1978-02-17",
+      "topic": "politics",
+      "text": "17 February saw an **IRA** bomb kill 12 people at the **La Mon House** hotel near Belfast. It was hung on hooks outside a restaurant window, with cans of petrol attached, and produced a fireball that swept through the room. About **450** diners, guests and staff were in the building, many of them at the annual dinners of the **Irish Collie Club** and a motorcycle club. Another 30 were injured, most of them badly burned. The bombers said that they had tried to telephone a warning, but could not find a box that worked. The call came **nine minutes** before the **explosion**.",
+      "wiki": "La Mon restaurant bombing",
+      "youtube": "La Mon House hotel bombing 1978 news",
+      "source": "https://en.wikipedia.org/wiki/La_Mon_restaurant_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-02-17-abba-the-movie",
+      "date": "1978-02-17",
+      "topic": "film",
+      "text": "17 February saw the first weekend of ***ABBA: The Movie***, which took nearly half a million pounds. It follows the group on their Australian tour of **1977**, with crowds that would have alarmed a head of state. There is a story of sorts, in which a disc jockey from Sydney has to get an interview, and keeps being stopped by the bodyguard. The director was **Lasse Hallström**, who had made most of their videos, and went on to make rather more serious films. Only ***Star Wars*** took more money. It had better **spaceships**, but fewer sequins.",
+      "wiki": "ABBA: The Movie",
+      "youtube": "ABBA The Movie 1977 trailer",
+      "source": "https://en.wikipedia.org/wiki/ABBA:_The_Movie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Take a Chance on Me"
+      ]
+    },
+    {
+      "id": "1978-02-18-take-a-chance-on-me",
+      "date": "1978-02-18",
+      "topic": "music",
+      "text": "18 February saw **ABBA** at number one with ***Take a Chance on Me***, their seventh British chart-topper. **Björn Ulvaeus** was a keen runner, and used to repeat a rhythm to himself to keep in step. It went something like *tck-a-ch*, and in time turned into *take-a-chance*, which the men sing underneath the tune all the way through. **Agnetha Fältskog** and **Anni-Frid Lyngstad** sing the rest, and plainly have more to say. It stayed at the top for three weeks. Few other number ones have been composed in **training shoes**.",
+      "wiki": "Take a Chance on Me",
+      "youtube": "ABBA Take a Chance on Me 1978 video",
+      "source": "https://en.wikipedia.org/wiki/Take_a_Chance_on_Me",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in British music"
+      ]
+    },
+    {
+      "id": "1978-02-20-backlund-pins-graham",
+      "date": "1978-02-20",
+      "topic": "wrestling",
+      "text": "20 February saw **Bob Backlund** beat **Superstar Billy Graham** at Madison Square Garden in New York, and become champion of the **World Wide Wrestling Federation**. He had challenged Graham more than once the year before, and the first time lost by being counted out of the ring. This time he **pinned** him. Graham was tanned, bleached and boastful. Backlund came from Minnesota, had wrestled for **North Dakota State University**, and looked as if he had just been excused from a lecture. *Pro Wrestling Illustrated* made it the match of the **year**. He held the title for nearly **six years**, and was never once accused of being **flashy**.",
+      "wiki": "Bob Backlund",
+      "youtube": "Bob Backlund vs Superstar Billy Graham Madison Square Garden February 1978",
+      "source": "https://en.wikipedia.org/wiki/Bob_Backlund",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1978-02-24-mrs-mills",
+      "date": "1978-02-24",
+      "topic": "deaths",
+      "text": "24 February saw the death of **Mrs Mills**, the pianist, at 59. **Gladys Mills** ran the typing pool at the office of the Paymaster General, and played the piano with a dance band in the evening. She was past 40 when she was spotted at a **golf club** in Woodford, and made her first record in 1961. It went into the Top Twenty, and albums of music-hall tunes for parties followed at regular intervals, played on an old upright piano with a tinny sound. She recorded at **Abbey Road**, in the same building as **the Beatles**. They stopped in 1970. She did **not**.",
+      "wiki": "Mrs Mills",
+      "youtube": "Mrs Mills piano party television",
+      "source": "https://en.wikipedia.org/wiki/Mrs_Mills",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19780219/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Take a Chance on Me",
+          "by": "Abba"
+        },
+        {
+          "pos": 2,
+          "title": "Figaro",
+          "by": "Brotherhood of Man"
+        },
+        {
+          "pos": 3,
+          "title": "Come Back My Love",
+          "by": "Darts"
+        },
+        {
+          "pos": 4,
+          "title": "Wishing on a Star",
+          "by": "Rose Royce"
+        },
+        {
+          "pos": 5,
+          "title": "If I Had Words",
+          "by": "Scott Fitzgerald and Yvonne Keeley"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (17–19 February 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 February 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19780217&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars",
+          "by": "£866,076, week 8"
+        },
+        {
+          "pos": 2,
+          "title": "ABBA: The Movie",
+          "by": "£478,063, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Space Wars",
+    "developer": "Cinematronics",
+    "publisher": "Cinematronics",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Bring a friend",
+    "gameplay": "Two spaceships face each other on a black screen, drawn in thin white lines. Buttons turn the ship left and right, start the engine and fire. A fifth sends it into **hyperspace**, from which it returns somewhere else, not necessarily somewhere better. A star in the middle can be made to pull or push. A ship that is only grazed loses a few pieces, and limps along from then on. It cannot be played **alone**, and the length of the game depends entirely on how much **money** has been put in.",
+    "reception": "It did so well that **Cinematronics** used the same hardware for most of the arcade games that followed.",
+    "impact": "The original was ***Spacewar!***, written in **1962** for a computer the size of several wardrobes. A roll of coins worth **ten dollars** bought an hour.",
+    "wiki": "Space Wars",
+    "youtube": "Space Wars 1977 Cinematronics arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Space_Wars"
+  }
+};
+window.ALL_DATA['1978-03'] = {
+  "month": "1978-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-03-01-chaplin-stolen",
+      "date": "1978-03-01",
+      "topic": "deaths",
+      "text": "1 March saw the coffin of **Charlie Chaplin** dug up and stolen from a cemetery in Switzerland, two months after he died. The thieves, **Roman Wardas** and **Gantcho Ganev**, wanted a ransom from his widow, **Oona**. A large police operation caught them in May. The coffin was found in a field, about a mile from the family's house. Chaplin was buried again in the same cemetery, this time under a thick layer of reinforced **concrete**. A tramp chased by the police and buried by mistake in a farmer's field was more or less one of his own **plots**.",
+      "wiki": "Charlie Chaplin",
+      "youtube": "Charlie Chaplin coffin stolen 1978",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-03-02-first-european-in-space",
+      "date": "1978-03-02",
+      "topic": "science",
+      "text": "2 March saw **Vladimír Remek**, a pilot in the Czechoslovak air force, take off in **Soyuz 28**. He was the first person in space who was neither Soviet nor American, and spent eight days there. The mission was arranged by the Soviet Union to demonstrate its friendship with its allies, one of which it had invaded ten years earlier. He later joked that whenever he reached for a control his Russian commander **slapped** his hand. He went on to be a member of the **European Parliament**, where he was able to press as many buttons as he **liked**.",
+      "wiki": "Vladimír Remek",
+      "youtube": "Vladimir Remek Soyuz 28 1978",
+      "source": "https://en.wikipedia.org/wiki/Vladimír_Remek",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-03-07-pennies-from-heaven",
+      "date": "1978-03-07",
+      "topic": "film",
+      "text": "7 March saw BBC1 begin ***Pennies from Heaven***, a six-part drama by **Dennis Potter**. **Bob Hoskins** played Arthur, a travelling salesman in sheet music, who wants life to be like the songs that he sells. **Cheryl Campbell** was the schoolteacher who has the misfortune to believe him. Every so often the characters burst into an old popular song, whatever dreadful thing has just happened. It won a **BAFTA** for the most original programme, and made Hoskins a leading man. Part of it was filmed in the **Forest of Dean**, where Potter grew up, with local children as **extras**.",
+      "wiki": "Pennies from Heaven (TV series)",
+      "youtube": "Pennies from Heaven 1978 Bob Hoskins Dennis Potter",
+      "source": "https://en.wikipedia.org/wiki/Pennies_from_Heaven_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-03-08-hitchhikers-guide",
+      "date": "1978-03-08",
+      "topic": "film",
+      "text": "8 March saw **Radio 4** broadcast the first part of ***The Hitchhiker's Guide to the Galaxy***, by **Douglas Adams**, at 10.30 in the evening. **Arthur Dent**, played by **Simon Jones**, discovers that his house is about to be knocked down to make way for a bypass, and that the same is about to happen to the **Earth**. Adams was told that the late hour would help it to become a cult, and had his doubts. Word spread, listeners who had missed it wrote in, and it was repeated only two weeks after it finished. Books, records, a television series and a **towel** followed.",
+      "wiki": "The Hitchhiker's Guide to the Galaxy (radio series)",
+      "youtube": "Hitchhiker's Guide to the Galaxy radio 1978 first episode",
+      "source": "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy_(radio_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-03-11-wuthering-heights",
+      "date": "1978-03-11",
+      "topic": "music",
+      "text": "11 March saw **Kate Bush** begin four weeks at number one with ***Wuthering Heights***, the first chart-topper written and sung by a woman on her own. She was 19. She had written it one night the year before, after remembering the end of a television version of the novel, and then found that she shared a birthday with **Emily Brontë**. In the song **Cathy's ghost** is at the window, wanting to be let in. **EMI** had wanted a different song as her first single, and she insisted on this **one**. There was nothing else in the charts that sounded remotely like **it**.",
+      "wiki": "Wuthering Heights (song)",
+      "youtube": "Kate Bush Wuthering Heights 1978 video",
+      "source": "https://en.wikipedia.org/wiki/Wuthering_Heights_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in British music"
+      ]
+    },
+    {
+      "id": "1978-03-16-aldo-moro",
+      "date": "1978-03-16",
+      "topic": "politics",
+      "text": "16 March saw the **Red Brigades** kidnap **Aldo Moro**, a former prime minister of Italy, in a street in **Rome**. They shot dead his five **bodyguards**. Moro was the leader of the Christian Democrats, and was on his way to parliament for a vote on a new government, supported by the Communists, that he had done more than anyone else to arrange. The kidnappers held a trial of their own, and demanded the release of prisoners. The government refused to negotiate. On **9 May** his body was found in the back of a red **Renault 4**, parked close to the headquarters of both **parties**.",
+      "wiki": "Kidnapping and murder of Aldo Moro",
+      "youtube": "Aldo Moro kidnapping 1978 news",
+      "source": "https://en.wikipedia.org/wiki/Kidnapping_and_murder_of_Aldo_Moro",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1978-03-16-amoco-cadiz",
+      "date": "1978-03-16",
+      "topic": "science",
+      "text": "16 March saw the supertanker ***Amoco Cadiz*** run aground on the coast of **Brittany**, with about 220,000 tonnes of crude oil on board. A wave had broken her steering gear that morning. A German tug, the ***Pacific***, answered the call for help, but its lines broke in the gale, and she drifted on to the **Portsall Rocks**, split in three and lost her entire cargo. It was the largest spill of its kind that there had been. Millions of sea urchins, shellfish and other creatures were washed up dead, and so were nearly **20,000** birds. The ship had been insured. The **oysters** had not.",
+      "wiki": "Amoco Cadiz oil spill",
+      "youtube": "Amoco Cadiz oil spill Brittany 1978",
+      "source": "https://en.wikipedia.org/wiki/Amoco_Cadiz_oil_spill",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-03-17-close-encounters",
+      "date": "1978-03-17",
+      "topic": "film",
+      "text": "17 March saw ***Close Encounters of the Third Kind*** open at the top of the British box office, ahead of *Star Wars*. **Steven Spielberg** wrote and directed it. **Richard Dreyfuss** plays a man from the electricity company in Indiana who sees a flying saucer, becomes obsessed with the shape of a mountain, and builds a large model of it in the living room, out of earth and bricks. His wife leaves. The French director **François Truffaut** plays the scientist who wants to talk to the visitors. They do it with **five notes** by **John Williams**. For once the aliens had only come for a **sing-song**.",
+      "wiki": "Close Encounters of the Third Kind",
+      "youtube": "Close Encounters of the Third Kind 1977 trailer",
+      "source": "https://en.wikipedia.org/wiki/Close_Encounters_of_the_Third_Kind",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1978-03-22-forest-league-cup",
+      "date": "1978-03-22",
+      "topic": "sport",
+      "text": "22 March saw **Nottingham Forest** beat **Liverpool** 1–0 at Old Trafford to win the **League Cup**, after a goalless draw at Wembley. **John Robertson** scored from a penalty. **Phil Thompson** had brought down John O'Hare, and television replays showed that it had happened just outside the area. Forest had been promoted only the summer before, and were also leading the **First Division**. Late in his long career, Liverpool's **Ian Callaghan** was booked for the first and only time. The referee evidently saw some things very **clearly**.",
+      "wiki": "1978 Football League Cup final",
+      "youtube": "Nottingham Forest Liverpool League Cup final replay 1978",
+      "source": "https://en.wikipedia.org/wiki/1978_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1977–78 Nottingham Forest F.C. season"
+      ]
+    },
+    {
+      "id": "1978-03-22-karl-wallenda",
+      "date": "1978-03-22",
+      "topic": "deaths",
+      "text": "22 March saw the death of **Karl Wallenda**, the high-wire artist, at 73. He was walking between the two towers of a hotel in **San Juan**, Puerto Rico, on a wire 37 metres above the street, in a high wind, and he **fell**. He was born in Germany to a circus family, and began performing at six. The **Great Wallendas** became famous for forming human pyramids on a wire, and generally worked without a net. At 65 he crossed the **Tallulah Gorge** in Georgia, watched by 30,000 people, and stopped twice on the way to stand on his **head**. Retirement does not seem to have come **up**.",
+      "wiki": "Karl Wallenda",
+      "youtube": "Karl Wallenda 1978 San Juan high wire",
+      "source": "https://en.wikipedia.org/wiki/Karl_Wallenda",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-03-25-cambridge-sink",
+      "date": "1978-03-25",
+      "topic": "sport",
+      "text": "25 March saw **Cambridge** sink in the **Boat Race**. The weather was rough and the river choppy. **Oxford** had gone down themselves in training, and fitted splashboards to keep the water out, while Cambridge decided to do without. Near **Barnes Bridge** they made an effort to catch up, the waves came over the side, and the boat went under in a matter of seconds, in front of the BBC's cameras. Oxford finished alone. It was the **fifth** time that a boat had sunk during the race, which has always been a surprisingly dangerous way to get to **Mortlake**.",
+      "wiki": "The Boat Race 1978",
+      "youtube": "Boat Race 1978 Cambridge sinking",
+      "source": "https://en.wikipedia.org/wiki/The_Boat_Race_1978",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-03-30-saatchi-and-saatchi",
+      "date": "1978-03-30",
+      "topic": "business",
+      "text": "30 March saw the Conservative Party hire **Saatchi & Saatchi** to improve its image. Its best-known work for them appeared that summer. Under the words ***Labour Isn't Working***, a poster showed a long queue winding out of an unemployment office. The plan was to photograph 100 people. Only about **20** Young Conservatives from **Hendon** turned up, so they were photographed several times and joined together. **Denis Healey** complained that they were not even unemployed, which was free publicity. There were **1.6 million** people out of work at the time, which was thought to be a scandal. It was not the **peak**.",
+      "wiki": "Labour Isn't Working",
+      "youtube": "Labour Isn't Working poster Saatchi 1978",
+      "source": "https://en.wikipedia.org/wiki/Labour_Isn't_Working",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom",
+        "Saatchi & Saatchi"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19780319/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Wuthering Heights",
+          "by": "Kate Bush"
+        },
+        {
+          "pos": 2,
+          "title": "Denis",
+          "by": "Blondie"
+        },
+        {
+          "pos": 3,
+          "title": "Matchstalk Men and Matchstalk Cats and Dogs",
+          "by": "Brian and Michael"
+        },
+        {
+          "pos": 4,
+          "title": "Baker Street",
+          "by": "Gerry Rafferty"
+        },
+        {
+          "pos": 5,
+          "title": "I Can't Stand the Rain",
+          "by": "Eruption"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (17–19 March 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 March 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19780317&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Close Encounters of the Third Kind",
+          "by": "£937,138, new"
+        },
+        {
+          "pos": 2,
+          "title": "Star Wars",
+          "by": "£708,921, week 12"
+        },
+        {
+          "pos": 3,
+          "title": "ABBA: The Movie",
+          "by": "£45,541, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Tomorrow Never Comes",
+          "by": "£29,847, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Sargon",
+    "developer": "Dan and Kathleen Spracklen",
+    "publisher": "Dan and Kathleen Spracklen",
+    "platforms": [
+      "Wavemate Jupiter II",
+      "TRS-80",
+      "Apple II"
+    ],
+    "genre": "Board",
+    "headline": "It never gets tired",
+    "gameplay": "It is a game of **chess** against a home computer, at a time when most people had never seen either in the same room. You type in your move, and the machine thinks about it, and types in its own. The higher the **level** of difficulty, the longer it thinks. It does not look bored, and does not knock over the pieces when it loses. It played well enough to beat most casual players, which many of them found out in **private**. It has not been recorded how many machines were then switched **off**.",
+    "reception": "At the **West Coast Computer Faire** in March 1978 it won the first chess tournament just for microcomputers, with **five** wins out of five.",
+    "impact": "The authors sold it as a **photocopied** listing for $15, which had to be typed in. It appeared in many versions, up to ***Sargon V***.",
+    "wiki": "Sargon (chess)",
+    "youtube": "Sargon chess TRS-80 Apple II 1978",
+    "source": "https://en.wikipedia.org/wiki/Sargon_(chess)"
+  }
+};
+window.ALL_DATA['1978-04'] = {
+  "month": "1978-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-04-01-lucius-wins-national",
+      "date": "1978-04-01",
+      "topic": "sport",
+      "text": "1 April saw **Lucius**, ridden by **Bob Davies**, win the **Grand National** in one of its closest finishes, with five horses still in it at the end and half a length between the first two. The crowd had come to see **Red Rum**, who had won it three times, and been second twice. He was withdrawn the day before because of an **injury**, and never raced again. He was allowed to lead the parade, and got the loudest cheer of the afternoon. He went on to a second career opening supermarkets, for which he was plainly well **suited**.",
+      "wiki": "1978 Grand National",
+      "youtube": "1978 Grand National Lucius",
+      "source": "https://en.wikipedia.org/wiki/1978_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-04-03-commons-on-the-radio",
+      "date": "1978-04-03",
+      "topic": "politics",
+      "text": "3 April saw the start of regular **radio** broadcasts from the **House of Commons**. The arguments against had always been much the same. Members might play to the audience, and the audience might discover what they were like. Listeners could now hear **James Callaghan** and **Margaret Thatcher** at the dispatch boxes, and all the noises that everybody else made while they were speaking. Television cameras were kept out until **1989**. In the meantime the public had to imagine the **faces**.",
+      "wiki": "1978 in the United Kingdom",
+      "youtube": "House of Commons radio broadcast 1978 Prime Ministers Questions",
+      "source": "https://en.wikipedia.org/wiki/1978_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-04-03-rumpole-of-the-bailey",
+      "date": "1978-04-03",
+      "topic": "film",
+      "text": "3 April saw ITV begin ***Rumpole of the Bailey***, written by the barrister **John Mortimer**. **Leo McKern** played **Horace Rumpole**, an ageing and untidy defender of small-time crooks at the Old Bailey, who never pleads guilty, quotes poetry, and has no wish to be promoted. His wife, Hilda, is **She Who Must Be Obeyed**, a title borrowed from Rider Haggard. The character had first appeared in a BBC play in **1975**. He keeps a family of south London thieves, the **Timsons**, out of prison, and they keep him in cheap wine. The series lasted until **1992**. Mortimer went on taking **cases**.",
+      "wiki": "Rumpole of the Bailey",
+      "youtube": "Rumpole of the Bailey 1978 Leo McKern",
+      "source": "https://en.wikipedia.org/wiki/Rumpole_of_the_Bailey",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-04-06-law-and-order",
+      "date": "1978-04-06",
+      "topic": "film",
+      "text": "6 April saw BBC2 begin ***Law & Order***, four connected plays by **G. F. Newman** about the same crime. Each took a different point of view, and they were called *A Detective's Tale*, *A Villain's Tale*, *A Brief's Tale* and *A Prisoner's Tale*. **Derek Martin** played a detective who plants evidence as a matter of routine, and nobody in the system came out of it well. It caused a great deal of controversy, and people who had grown up with *Dixon of Dock Green* had to sit down. It has no connection with the American series of the same name, in which the detectives are usually **honest**.",
+      "wiki": "Law & Order (British TV series)",
+      "youtube": "Law and Order 1978 BBC G F Newman",
+      "source": "https://en.wikipedia.org/wiki/Law_&_Order_(British_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-04-08-matchstalk-men",
+      "date": "1978-04-08",
+      "topic": "music",
+      "text": "8 April saw **Brian and Michael** begin three weeks at number one with ***Matchstalk Men and Matchstalk Cats and Dogs***, a tribute to the Salford painter **L. S. Lowry**. He had died in 1976, after a lifetime of painting mill towns full of thin figures. **Michael Coleman** wrote it, drawing on his own memories of Salford and Ancoats. A matchstalk is what Salford called a matchstick. It stayed in the charts for **19 weeks**, and the duo are still listed among the **one-hit** wonders. Lowry had at last had a number **one**.",
+      "wiki": "Matchstalk Men and Matchstalk Cats and Dogs",
+      "youtube": "Brian and Michael Matchstalk Men Top of the Pops 1978",
+      "source": "https://en.wikipedia.org/wiki/Matchstalk_Men_and_Matchstalk_Cats_and_Dogs",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British music"
+      ]
+    },
+    {
+      "id": "1978-04-09-clough-williams-ellis",
+      "date": "1978-04-09",
+      "topic": "deaths",
+      "text": "9 April saw the death of Sir **Clough Williams-Ellis**, the architect, at 94. He was born in Northamptonshire, and grew up in North Wales. He is remembered for **Portmeirion**, an Italian-looking village on the coast there, which he began in **1925** and went on adding to for 50 years, using bits of old buildings that were about to be pulled down elsewhere. The television series ***The Prisoner*** was filmed in it. He also campaigned for the protection of the countryside, and was knighted for it very late in life, as the oldest person at that time ever to have been given one. He had never seen any reason to **hurry**.",
+      "wiki": "Clough Williams-Ellis",
+      "youtube": "Clough Williams-Ellis Portmeirion architect",
+      "source": "https://en.wikipedia.org/wiki/Clough_Williams-Ellis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1978-04-14-the-stud",
+      "date": "1978-04-14",
+      "topic": "film",
+      "text": "14 April saw the first weekend of ***The Stud***, starring **Joan Collins** and based on a novel by her younger sister **Jackie**. She plays Fontaine Khaled, the wife of a rich businessman, who owns a London nightclub and expects the manager to provide more than bar service. **Oliver Tobias** plays the manager. There is a private lift with a **camera** in it, which causes most of the trouble. The film took £273,709 the following weekend, and was beaten only by *Star Wars*. A sequel, ***The Bitch***, followed, and the two of them helped to get Collins the part of Alexis in ***Dynasty***.",
+      "wiki": "The Stud (film)",
+      "youtube": "The Stud 1978 trailer Joan Collins",
+      "source": "https://en.wikipedia.org/wiki/The_Stud_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Saturday Night Fever"
+      ]
+    },
+    {
+      "id": "1978-04-21-sandy-denny",
+      "date": "1978-04-21",
+      "topic": "deaths",
+      "text": "21 April saw the death of **Sandy Denny**, at 31, from a head injury, some weeks after she had fallen down a flight of **stairs** in Cornwall. Critics have called her the finest female singer-songwriter that Britain has produced. She joined **Fairport Convention** in 1968, left the following year, and later sang on her own. She was also the only guest singer on a **Led Zeppelin** record, in a duet with Robert Plant called ***The Battle of Evermore***. Her best-known song, ***Who Knows Where the Time Goes?***, has been recorded by **Judy Collins**, Nina Simone and many others.",
+      "wiki": "Sandy Denny",
+      "youtube": "Sandy Denny Fairport Convention Who Knows Where the Time Goes",
+      "source": "https://en.wikipedia.org/wiki/Sandy_Denny",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-04-21-hair-against-hair",
+      "date": "1978-04-21",
+      "topic": "wrestling",
+      "text": "21 April saw **Arena México** celebrate its 22nd anniversary with a **hair** match, in which the losers have their heads shaved in the ring. The heroes **El Faraón** and **Ringo Mendoza** beat **Alfonso Dantés** and **Sangre Chicana**, and a barber was called. In Mexican wrestling the most important matches are not fought for a belt. Wrestlers in masks bet their **masks**, and those without them bet their **hair**. Hair does at least grow back. Sangre Chicana had to wait until the company's anniversary show in **September**, when he won another man's, and presumably felt a little **warmer**.",
+      "wiki": "1978 in professional wrestling",
+      "youtube": "Lucha libre hair vs hair 1978 Arena Mexico",
+      "source": "https://en.wikipedia.org/wiki/1978_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1978-04-22-forest-champions",
+      "date": "1978-04-22",
+      "topic": "sport",
+      "text": "22 April saw **Nottingham Forest** draw at Coventry and become champions of England for the first time. They had only just been promoted from the **Second Division**, in third place, and were expected to do well to stay up. **Brian Clough** and his assistant **Peter Taylor** had done much the same thing at Derby County six years before. They signed the goalkeeper **Peter Shilton**, and turned **Kenny Burns**, a forward with a bad reputation, into the Footballer of the Year at centre-half. Only **four** managers have won the English title with two different clubs. Clough did not appear to be **surprised**.",
+      "wiki": "1977–78 Nottingham Forest F.C. season",
+      "youtube": "Nottingham Forest champions 1978 Brian Clough",
+      "source": "https://en.wikipedia.org/wiki/1977–78_Nottingham_Forest_F.C._season",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Brian Clough",
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-04-22-eurovision-nul-points",
+      "date": "1978-04-22",
+      "topic": "music",
+      "text": "22 April saw **Israel** win the **Eurovision Song Contest** in Paris, with ***A-Ba-Ni-Bi***, by **Izhar Cohen and the Alphabeta**. Several Arab broadcasters stopped showing it when they saw how the voting was going, and Jordanian television ended with a picture of some **daffodils**. At the other end of the table, Norway's **Jahn Teigen** became the first singer to score nothing at all under the present system. He became more popular at home than he had ever been, and later made an album called ***This Year's Loser***. Britain's entry, *The Bad Old Days*, by **Co-Co**, came eleventh. It is not **remembered** at all.",
+      "wiki": "Eurovision Song Contest 1978",
+      "youtube": "Jahn Teigen Mil etter mil Eurovision 1978",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1978",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jahn Teigen"
+      ]
+    },
+    {
+      "id": "1978-04-29-reardon-wins-sixth",
+      "date": "1978-04-29",
+      "topic": "sport",
+      "text": "29 April saw **Ray Reardon** win the **World Snooker Championship** for the sixth and last time, beating **Perrie Mans** of South Africa 25–18 at the Crucible in **Sheffield**. At 45 he was the oldest world champion that there had been, a record that stood until 2022. The son of a Welsh miner, he had been a miner and a policeman himself, and his widow's peak had earned him the name **Dracula**. The first prize was **£7,500**. The BBC showed it every day for the first time, instead of just the end, and discovered that millions of people would happily watch two men not **talking**.",
+      "wiki": "1978 World Snooker Championship",
+      "youtube": "Ray Reardon Perrie Mans 1978 World Snooker final",
+      "source": "https://en.wikipedia.org/wiki/1978_World_Snooker_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Ray Reardon",
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-04-30-rock-against-racism",
+      "date": "1978-04-30",
+      "topic": "music",
+      "text": "30 April saw around **100,000** people march from Trafalgar Square to **Victoria Park** in Hackney, for a free concert against racism. **The Clash**, **Steel Pulse**, X-Ray Spex and the **Tom Robinson Band** played. The campaign, **Rock Against Racism**, had begun two years earlier, partly in answer to some remarks made on stage by **Eric Clapton**. A second carnival was held in Brixton in the autumn, and there were others all over the country. The route went six miles through the part of London where the **National Front** thought that it was strongest. For one afternoon it was plainly **outnumbered**.",
+      "wiki": "Rock Against Racism",
+      "youtube": "Rock Against Racism Victoria Park 1978 The Clash",
+      "source": "https://en.wikipedia.org/wiki/Rock_Against_Racism",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19780416/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Matchstalk Men and Matchstalk Cats and Dogs",
+          "by": "Brian and Michael"
+        },
+        {
+          "pos": 2,
+          "title": "Night Fever",
+          "by": "Bee Gees"
+        },
+        {
+          "pos": 3,
+          "title": "I Wonder Why",
+          "by": "Showaddywaddy"
+        },
+        {
+          "pos": 4,
+          "title": "If You Can't Give Me Love",
+          "by": "Suzi Quatro"
+        },
+        {
+          "pos": 5,
+          "title": "With a Little Luck",
+          "by": "Wings"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (21–23 April 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 21–23 April 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19780421&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Wars",
+          "by": "£505,690, week 17"
+        },
+        {
+          "pos": 2,
+          "title": "The Stud",
+          "by": "£273,709, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Pete's Dragon",
+          "by": "£205,218, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Close Encounters of the Third Kind",
+          "by": "£159,592, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Saturday Night Fever",
+          "by": "£85,640, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Fire Truck",
+    "developer": "Wendi Allen",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Racing",
+    "headline": "Two drivers, one lorry",
+    "gameplay": "One player sits at the front of a long **fire engine**, and has the steering wheel, the accelerator and the brake. The other stands behind and steers the **back wheels**. The view is from above, through city streets full of parked cars and patches of oil. If the two fail to agree about a corner, the trailer swings out and hits something. Arrows give warning of the turns, and the game lasts until the **fuel** runs out. There are bells and horns to play with, which have no effect at all on the traffic.",
+    "reception": "At the end the machine rates the drivers as **Sorry**, **So-So**, **Good** or **Ace**. Friendships depended on it.",
+    "impact": "It was one of the first games to make two players work **together**. A version for one was sold as ***Smokey Joe***.",
+    "wiki": "Fire Truck (video game)",
+    "youtube": "Fire Truck 1978 Atari arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Fire_Truck_(video_game)"
+  }
+};
+window.ALL_DATA['1978-05'] = {
+  "month": "1978-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-05-01-may-day-off",
+      "date": "1978-05-01",
+      "topic": "politics",
+      "text": "1 May saw Britain have a day off for the first **Early May bank holiday**. The Labour government had introduced it to mark **May Day**, the international workers' festival, which is a public holiday across much of Europe. It is a good deal older than that, and has to do with the beginning of summer, garlands and dancing round a **pole**. It was moved to the first **Monday** in May every year, so that it would not interrupt the working week. There have been proposals to replace it with something later in the year. It has survived all of them, and so has the **weather**.",
+      "wiki": "May Day",
+      "youtube": "First May Day bank holiday 1978 news",
+      "source": "https://en.wikipedia.org/wiki/May_Day",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-05-03-first-spam",
+      "date": "1978-05-03",
+      "topic": "tech",
+      "text": "3 May saw the first piece of **junk email**. **Gary Thuerk**, a salesman for the Digital Equipment Corporation, sent an invitation to see its new computers to about **400** people on **ARPANET**, the forerunner of the internet. The reaction was almost entirely hostile. A representative of the network made him promise not to do it again. He also claimed that it had brought in some **$13 million** in sales. The word **spam** was not used for it until the 1990s. The two halves of the story explain everything that has happened **since**.",
+      "wiki": "History of email spam",
+      "youtube": "First spam email 1978 Gary Thuerk DEC",
+      "source": "https://en.wikipedia.org/wiki/History_of_email_spam",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-05-04-altab-ali",
+      "date": "1978-05-04",
+      "topic": "politics",
+      "text": "4 May saw the murder of **Altab Ali**, a Bangladeshi textile worker of 24, who was stabbed by three teenagers in Adler Street, near **Brick Lane** in east London, on the day of the local elections. One of them was 16 and the other two were 17. He had come to Britain ten years earlier. The killing brought the Bangladeshis of the East End out in protest. They marched across London behind his coffin to **Downing Street**, and the campaign that followed helped to reduce racism against them. A memorial arch was put up in 1989, and the park beside it is now called **Altab Ali Park**.",
+      "wiki": "Altab Ali",
+      "youtube": "Altab Ali 1978 Brick Lane march",
+      "source": "https://en.wikipedia.org/wiki/Altab_Ali",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-05-06-ipswich-win-cup",
+      "date": "1978-05-06",
+      "topic": "sport",
+      "text": "6 May saw **Ipswich Town** win the **FA Cup**, for the first and only time, by beating **Arsenal** 1–0. Arsenal were the clear favourites. **Bobby Robson's** team hit the woodwork three times, twice through **John Wark**, before **Roger Osborne** scored late on with his left foot. He was so overcome that he felt **faint**, had to be substituted, and saw the finish from the bench. About **100,000** people were in the stadium. Arsenal went back the following year and won. Scoring the winner in a Cup final is supposed to make a player feel ten feet tall. Osborne needed to **sit down**.",
+      "wiki": "1978 FA Cup final",
+      "youtube": "Ipswich Town Arsenal 1978 FA Cup final Roger Osborne",
+      "source": "https://en.wikipedia.org/wiki/1978_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-05-08-everest-without-oxygen",
+      "date": "1978-05-08",
+      "topic": "sport",
+      "text": "8 May saw **Reinhold Messner**, from the South Tyrol, and the Austrian **Peter Habeler** become the first people to reach the summit of **Everest** without bottled oxygen. A number of **doctors** and mountaineers had said that it was impossible. At that height each breath contains about a third of the oxygen that it would at sea level. Messner went back in 1980 and did it again, on his own. He was the first person to climb all 14 of the world's mountains above **8,000 metres**. He did all of those without oxygen, as **well**.",
+      "wiki": "Reinhold Messner",
+      "youtube": "Reinhold Messner Peter Habeler Everest 1978 without oxygen",
+      "source": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-05-10-liverpool-keep-european-cup",
+      "date": "1978-05-10",
+      "topic": "sport",
+      "text": "10 May saw **Liverpool** win the **European Cup** for the second year in succession, beating **Club Brugge** of Belgium 1–0 at Wembley. They were the first English club to keep it. **Graeme Souness** made the goal with a neat pass, and **Kenny Dalglish** scored it, in the second half. The match was not a good one. Brugge had a man-marking plan and an **offside trap**, and showed very little interest in the other half of the pitch. A crowd of 92,500 had watched it, most of them from Merseyside, and they were heard to complain rather **less**.",
+      "wiki": "1978 European Cup final",
+      "youtube": "Liverpool Club Brugge 1978 European Cup final Dalglish",
+      "source": "https://en.wikipedia.org/wiki/1978_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-05-13-rivers-of-babylon",
+      "date": "1978-05-13",
+      "topic": "music",
+      "text": "13 May saw **Boney M.** begin five weeks at number one with ***Rivers of Babylon***. The words are nearly all from the **Psalms**, in which the Jews in exile sit down by the river and weep. **The Melodians** had a hit with it in Jamaica, where the government at first banned it, because it was full of **Rastafarian** ideas. The German producer **Frank Farian** took most of those out and put in a disco beat. The other side, *Brown Girl in the Ring*, became a hit as well. It is among the ten best-selling singles ever in Britain, and had some help from both **ends**.",
+      "wiki": "Rivers of Babylon",
+      "youtube": "Boney M Rivers of Babylon 1978",
+      "source": "https://en.wikipedia.org/wiki/Rivers_of_Babylon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British music",
+        "Boney M."
+      ]
+    },
+    {
+      "id": "1978-05-24-skateboarding-duck",
+      "date": "1978-05-24",
+      "topic": "film",
+      "text": "24 May saw ***Nationwide***, the BBC's early evening news magazine, broadcast an item about a skateboarding **duck**. **Herbie** was an Aylesbury duck who lived with the Randall family in Croydon. He was shown walking down the street, having breakfast, and annoying the dog. For about **four seconds** he was also seen on a **skateboard**. Viewers wrote in asking to see it again, and again. *Nationwide* also covered politics, the economy and the news from every region, five nights a week. When it was taken off in **1983**, the very last item was a song in praise of the **duck**.",
+      "wiki": "Skateboarding duck",
+      "youtube": "Nationwide skateboarding duck Herbie 1978",
+      "source": "https://en.wikipedia.org/wiki/Skateboarding_duck",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-05-30-inoki-beats-andre",
+      "date": "1978-05-30",
+      "topic": "wrestling",
+      "text": "30 May saw **Antonio Inoki** win the first **MSG League**, a tournament organised by New Japan Pro-Wrestling, by beating **André the Giant** in the final in **Tokyo**. He did it on a **count-out**, meaning that André was outside the ring when the referee had finished counting. The Giant was almost never beaten in any other way, and the promoters made a good living from it. It would be **1986** before Inoki made him submit. This way the home crowd got its winner, and André kept his **reputation**, along with most of the **furniture**.",
+      "wiki": "1978 in professional wrestling",
+      "youtube": "Antonio Inoki vs Andre the Giant 1978 MSG League",
+      "source": "https://en.wikipedia.org/wiki/1978_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Antonio Inoki",
+        "André the Giant"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19780521/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rivers of Babylon/Brown Girl in the Ring",
+          "by": "Boney M."
+        },
+        {
+          "pos": 2,
+          "title": "Night Fever",
+          "by": "Bee Gees"
+        },
+        {
+          "pos": 3,
+          "title": "The Boy from New York City",
+          "by": "Darts"
+        },
+        {
+          "pos": 4,
+          "title": "If I Can't Have You",
+          "by": "Yvonne Elliman"
+        },
+        {
+          "pos": 5,
+          "title": "Because the Night",
+          "by": "Patti Smith Group"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (19–21 May 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 May 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19780519&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Pete's Dragon",
+          "by": "£31,314, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "Close Encounters of the Third Kind",
+          "by": "£18,887, week 10"
+        },
+        {
+          "pos": 3,
+          "title": "The Stud",
+          "by": "£8,250, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Star Wars",
+          "by": "£3,902, week 21"
+        },
+        {
+          "pos": 5,
+          "title": "Saturday Night Fever",
+          "by": "£3,656, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Simon",
+    "developer": "Ralph Baer and Howard Morrison",
+    "publisher": "Milton Bradley",
+    "platforms": [
+      "Electronic game"
+    ],
+    "genre": "Puzzle",
+    "headline": "Do as he says",
+    "gameplay": "It is a round plastic box, about the size of a dinner plate, with four large buttons in red, blue, green and yellow. One lights up and plays a **note**. You press it. The machine plays the same note again and adds another, and you have to repeat both of them. The sequence gets one longer each time. Sooner or later you make a **mistake**, and that is the end of it. There are no spaceships and no screen. The only thing that you have to fight is your own **memory**.",
+    "reception": "It was launched at the **Studio 54** nightclub in New York, at a price of **$24.95**, and was one of the best-selling toys that Christmas.",
+    "impact": "**Baer** had also invented the first home video game console. He based the notes on those of a **bugle**, so that no order could sound wrong.",
+    "wiki": "Simon (game)",
+    "youtube": "Simon electronic game 1978 commercial Milton Bradley",
+    "source": "https://en.wikipedia.org/wiki/Simon_(game)"
+  }
+};
+window.ALL_DATA['1978-06'] = {
+  "month": "1978-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-06-08-naomi-james",
+      "date": "1978-06-08",
+      "topic": "sport",
+      "text": "8 June saw **Naomi James** sail into Dartmouth, 272 days after leaving it, having gone round the world alone by way of **Cape Horn**. She was the first woman to do so, and beat **Francis Chichester's** time by two days. She had grown up on a sheep farm in New Zealand, had not learned to **swim** until she was 23, and had about six weeks' experience of sailing when she decided on it. She told her husband on their **honeymoon**. On the way she nearly lost her mast, capsized, and had no radio for weeks. She was made a **Dame** in 1979.",
+      "wiki": "Naomi James",
+      "youtube": "Naomi James sails around the world 1978",
+      "source": "https://en.wikipedia.org/wiki/Naomi_James",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-06-11-archie-gemmill",
+      "date": "1978-06-11",
+      "topic": "sport",
+      "text": "11 June saw **Scotland** beat the Netherlands 3–2 in the World Cup, and go **home**. **Ally MacLeod**, the manager, had promised to return from Argentina with at least a medal, and thousands had turned out to see the team off. They lost to **Peru**, and drew with **Iran**. **Willie Johnston** was sent home after failing a drugs test. They then needed to beat one of the best teams in the world by three goals, and **Archie Gemmill**, with a run past three defenders, scored one of the finest goals that the tournament has seen. They needed one more. The Dutch scored it **instead**.",
+      "wiki": "Ally MacLeod",
+      "youtube": "Archie Gemmill goal Scotland Holland 1978",
+      "source": "https://en.wikipedia.org/wiki/Ally_MacLeod",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Archie Gemmill",
+        "Willie Johnston"
+      ]
+    },
+    {
+      "id": "1978-06-13-ceausescu-at-the-palace",
+      "date": "1978-06-13",
+      "topic": "politics",
+      "text": "13 June saw the Romanian dictator **Nicolae Ceaușescu** begin a state visit to Britain, the first by the head of a Communist country. He stayed at **Buckingham Palace**, and was given an honorary **knighthood**. His wife, **Elena**, came too. The purpose was **aircraft**, as British Aerospace had an agreement for Romania to build more than eighty **One-Elevens**. The Queen thought privately that the couple had blood on their hands, and had to be polite to them for four days. The knighthood was cancelled in December 1989, the day before he was **shot**.",
+      "wiki": "Nicolae Ceaușescu",
+      "youtube": "Nicolae Ceausescu state visit Britain 1978 Queen",
+      "source": "https://en.wikipedia.org/wiki/Nicolae_Ceaușescu",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-06-17-youre-the-one-that-i-want",
+      "date": "1978-06-17",
+      "topic": "music",
+      "text": "17 June saw **John Travolta** and **Olivia Newton-John** begin nine weeks at number one with ***You're the One That I Want***. It comes at the end of ***Grease***, when Sandy arrives in black leather and Danny falls over. The song was not in the original stage show. **John Farrar**, who produced Newton-John's records, wrote it for the film, and the director is said to have hated it. British audiences could not see for themselves until **September**, when the film finally opened here, by which time everybody knew all the words. It is among the best-selling singles of all **time**.",
+      "wiki": "You're the One That I Want",
+      "youtube": "Grease You're the One That I Want 1978 John Travolta Olivia Newton-John",
+      "source": "https://en.wikipedia.org/wiki/You're_the_One_That_I_Want",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in British music",
+        "Grease (film)"
+      ]
+    },
+    {
+      "id": "1978-06-19-botham-at-lords",
+      "date": "1978-06-19",
+      "topic": "sport",
+      "text": "19 June saw **Ian Botham** become the first man to score a century and take eight wickets in an innings in the same **Test match**, against **Pakistan** at Lord's. He was 22. He had already made 108 when England batted. In Pakistan's first innings he took no wickets at all, and in the second he took eight for **34**, on the last morning, bowling so well that few of the batsmen seemed to know which way the ball was going. England won by an innings and 120 runs. It was only his seventh **Test**. Other captains now had to plan for two **men** at once.",
+      "wiki": "Ian Botham",
+      "youtube": "Ian Botham 1978 Lords Pakistan 8 for 34",
+      "source": "https://en.wikipedia.org/wiki/Ian_Botham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-06-19-garfield",
+      "date": "1978-06-19",
+      "topic": "film",
+      "text": "19 June saw ***Garfield***, a comic strip about a fat orange cat, appear in newspapers across America for the first time. **Jim Davis** had been drawing a version of it for a local paper in Indiana since 1976, when it was called ***Jon***, after the cat's owner. The cat was funnier. He is lazy, greedy and sarcastic, dislikes **Mondays** and treats a dog called **Odie** with contempt. Davis set out to create something with as wide an appeal as possible. The strip came to be printed in about 2,500 newspapers, a **world record**. The cat has not made the slightest **effort**.",
+      "wiki": "Garfield",
+      "youtube": "Garfield comic strip 1978 first Jim Davis",
+      "source": "https://en.wikipedia.org/wiki/Garfield",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-06-21-evita",
+      "date": "1978-06-21",
+      "topic": "music",
+      "text": "21 June saw ***Evita***, by **Tim Rice** and **Andrew Lloyd Webber**, open at the Prince Edward Theatre in London. It is the story of **Eva Perón**, a poor girl who became an actress, married the president of Argentina, and was worshipped by half the country. The record had come out in 1976, and **Julie Covington**, who sang on it, turned down the part. **Elaine Paige** was picked from among a great many hopefuls. **David Essex** played Che, and **Joss Ackland** was Perón. It ran for **3,176** performances. *Don't Cry for Me Argentina* had been stuck in the nation's head since **1977**.",
+      "wiki": "Evita (musical)",
+      "youtube": "Evita 1978 Elaine Paige Prince Edward Theatre",
+      "source": "https://en.wikipedia.org/wiki/Evita_(musical)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-06-22-pluto-has-a-moon",
+      "date": "1978-06-22",
+      "topic": "science",
+      "text": "22 June saw the American astronomer **James Christy** notice that something was wrong with **Pluto**. He was at the Naval Observatory, examining enlarged photographs, and on some of them the planet had a slight **bulge**, which seemed to move round it every six days or so. It was a **moon**, about half as wide as Pluto itself. He wanted to call it after his wife **Charlene**, known as Char, and found to his delight that **Charon** was the ferryman who carried the dead across the river to Pluto's kingdom. It is probably the only moon named after a dead boatman to please his **wife**.",
+      "wiki": "Charon (moon)",
+      "youtube": "Charon moon Pluto discovery James Christy 1978",
+      "source": "https://en.wikipedia.org/wiki/Charon_(moon)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-06-25-argentina-win-world-cup",
+      "date": "1978-06-25",
+      "topic": "sport",
+      "text": "25 June saw **Argentina** win the World Cup in Buenos Aires, beating the Netherlands **3–1** after extra time, in a storm of torn-up paper. **Mario Kempes** scored twice, and was the tournament's top scorer with six. **Rob Rensenbrink** had hit the woodwork for the Dutch right at the end of normal time. They had also lost the final of 1974, to West Germany, and on both occasions had to play the **hosts**. The military government had spent a fortune on the tournament, in the hope that visitors would not ask what had become of its opponents. Prisoners in the navy's detention centre could reportedly hear the **crowd**.",
+      "wiki": "1978 FIFA World Cup final",
+      "youtube": "1978 World Cup final Argentina Holland Kempes",
+      "source": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 FIFA World Cup"
+      ]
+    },
+    {
+      "id": "1978-06-26-john-noakes-leaves",
+      "date": "1978-06-26",
+      "topic": "film",
+      "text": "26 June saw **John Noakes** present ***Blue Peter*** for the last time, after twelve and a half years, longer than anybody else before or since. He was the one who did the dangerous things. He had climbed the 51 metres of **Nelson's Column** in 1977, and had once held the record for the longest free fall by a British civilian. He later learned that for many of these stunts he had not been **insured**. His partner was a badly behaved Border collie called **Shep**. *Get down, Shep* was, strictly speaking, an instruction, but it was never known to have been **obeyed**.",
+      "wiki": "John Noakes",
+      "youtube": "John Noakes Blue Peter Nelsons Column",
+      "source": "https://en.wikipedia.org/wiki/John_Noakes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19780618/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "You're the One That I Want",
+          "by": "John Travolta and Olivia Newton-John"
+        },
+        {
+          "pos": 2,
+          "title": "The Smurf Song",
+          "by": "Father Abraham and the Smurfs"
+        },
+        {
+          "pos": 3,
+          "title": "Rivers of Babylon/Brown Girl in the Ring",
+          "by": "Boney M."
+        },
+        {
+          "pos": 4,
+          "title": "Miss You",
+          "by": "The Rolling Stones"
+        },
+        {
+          "pos": 5,
+          "title": "Annie's Song",
+          "by": "James Galway"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (16–18 June 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 June 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19780616&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Comeback",
+          "by": "£32,114, new"
+        },
+        {
+          "pos": 2,
+          "title": "Pete's Dragon",
+          "by": "£4,778, week 10"
+        },
+        {
+          "pos": 3,
+          "title": "Close Encounters of the Third Kind",
+          "by": "£1,788, week 14"
+        },
+        {
+          "pos": 4,
+          "title": "The Stud",
+          "by": "£249, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Beneath Apple Manor",
+    "developer": "Don Worth",
+    "publisher": "The Software Factory",
+    "platforms": [
+      "Apple II"
+    ],
+    "genre": "Role-playing",
+    "headline": "A different cellar every time",
+    "gameplay": "Somewhere under an old house is a **Golden Apple**, and you have to go down and get it. There are ten rooms on every level, seen from above and drawn in large coloured blocks, with monsters in some of them and treasure in others. The apple is on the bottom floor, which is a long way down. The clever part is that the computer builds the dungeon itself, so it is never the same **twice**. There is no point in drawing a **map**.",
+    "reception": "***Computer Gaming World*** later called it terribly slow, but **fun** nonetheless.",
+    "impact": "It appeared **two years** before ***Rogue***, which had the same idea, and gave its name to a whole family of games. Neither author had **heard** of the other game.",
+    "wiki": "Beneath Apple Manor",
+    "youtube": "Beneath Apple Manor Apple II gameplay",
+    "source": "https://en.wikipedia.org/wiki/Beneath_Apple_Manor"
+  }
+};
+window.ALL_DATA['1978-07'] = {
+  "month": "1978-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-07-03-kenny-everett-video-show",
+      "date": "1978-07-03",
+      "topic": "film",
+      "text": "3 July saw ITV begin ***The Kenny Everett Video Show***, starring a disc jockey who had until then been famous mainly on the **radio**. **Philip Jones**, the head of light entertainment at Thames Television, had asked his son whom he would like to see on the screen, and got the answer Kenny Everett. There were bands, sketches, the cartoon adventures of **Captain Kremmen**, and the dancers **Hot Gossip**, who did not wear very much. There was no studio audience. The laughter that viewers could hear came from the camera **crew**, who were supposed to be **working**.",
+      "wiki": "The Kenny Everett Video Show",
+      "youtube": "Kenny Everett Video Show 1978 Hot Gossip Captain Kremmen",
+      "source": "https://en.wikipedia.org/wiki/The_Kenny_Everett_Video_Show",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-07-06-taunton-sleeper-fire",
+      "date": "1978-07-06",
+      "topic": "politics",
+      "text": "6 July saw a fire on the night sleeper from **Penzance** to London, near Taunton in Somerset, in which **12** people died. Sacks of dirty bed linen had been stacked against an electric **heater** at the end of a carriage. They smouldered for some time before anyone noticed, and the ventilation system drew the fumes into the compartments, where the passengers were asleep. Most of the deaths were caused by smoke. A local member of parliament said that the doors between the carriages had been **locked**. British Rail built new safety measures into its next sleeping cars, which were already being **designed**.",
+      "wiki": "Taunton sleeping car fire",
+      "youtube": "Taunton train fire 1978 sleeper",
+      "source": "https://en.wikipedia.org/wiki/Taunton_sleeping_car_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-07-07-navratilova-wins-wimbledon",
+      "date": "1978-07-07",
+      "topic": "sport",
+      "text": "7 July saw **Martina Navratilova** win her first singles title at **Wimbledon**, beating **Chris Evert** in three sets. She was 21, and lost the first set 6–2. In 1975, at 18, she had gone into an immigration office in New York and asked to stay, rather than go home to **Czechoslovakia**. Her mother had been a gymnast and tennis player, and her stepfather was her first coach. She went on to win the title **nine** times, which is still the record. Evert came to know the view from the other side of the net very **well**.",
+      "wiki": "Martina Navratilova",
+      "youtube": "Martina Navratilova Chris Evert Wimbledon 1978 final",
+      "source": "https://en.wikipedia.org/wiki/Martina_Navratilova",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 Wimbledon Championships"
+      ]
+    },
+    {
+      "id": "1978-07-08-borg-three-in-a-row",
+      "date": "1978-07-08",
+      "topic": "sport",
+      "text": "8 July saw **Björn Borg** of Sweden win the men's singles at **Wimbledon** for the third year running, beating **Jimmy Connors** 6–2, 6–2, 6–3. The two had also met in the final of the year before. Borg was 22, hit the ball with a great deal of topspin, and gave no sign of what he was thinking, either when he was winning or on the rare occasions when he was not. He won the next **two** as well. They called him the **Ice Man**, and he did not appear to have any feelings about that **either**.",
+      "wiki": "Björn Borg",
+      "youtube": "Bjorn Borg Jimmy Connors Wimbledon 1978 final",
+      "source": "https://en.wikipedia.org/wiki/Björn_Borg",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 Wimbledon Championships"
+      ]
+    },
+    {
+      "id": "1978-07-13-top-gear-goes-national",
+      "date": "1978-07-13",
+      "topic": "film",
+      "text": "13 July saw ***Top Gear*** shown all over the country for the first time, on **BBC2**. It had begun in **1977** as a local programme for viewers in the Midlands, made in Birmingham and presented by the newsreader **Angela Rippon** and **Tom Coyne**. The subjects were car reviews, road safety, and advice to the consumer. London noticed it, and ordered ten episodes. **Noel Edmonds** and later **Jeremy Clarkson** would present it. At this stage the cars were returned to their owners in the condition in which they had **arrived**.",
+      "wiki": "Top Gear (1977 TV series)",
+      "youtube": "Top Gear 1978 Angela Rippon BBC2",
+      "source": "https://en.wikipedia.org/wiki/Top_Gear_(1977_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-07-15-picnic-at-blackbushe",
+      "date": "1978-07-15",
+      "topic": "music",
+      "text": "15 July saw around **200,000** people gather on an airfield in Hampshire for the **Picnic at Blackbushe**, a concert that lasted all day and was headlined by **Bob Dylan**. **Eric Clapton**, **Joan Armatrading** and Graham Parker and the Rumour also played. Dylan was on a world tour, with a large band, and had already filled **Earls Court** six times the month before. When the tour reached America, the press there complained that he had turned into a **Las Vegas** act. In Europe it was a great success. The British will put up with a good deal if they are allowed to bring **sandwiches**.",
+      "wiki": "Blackbushe Airport",
+      "youtube": "Bob Dylan Blackbushe 1978 Picnic",
+      "source": "https://en.wikipedia.org/wiki/Blackbushe_Airport",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in the United Kingdom",
+        "Bob Dylan World Tour 1978"
+      ]
+    },
+    {
+      "id": "1978-07-18-karpov-korchnoi",
+      "date": "1978-07-18",
+      "topic": "sport",
+      "text": "18 July saw **Anatoly Karpov** and **Viktor Korchnoi** begin a match for the world chess championship at **Baguio** in the Philippines. Karpov was the holder, and had the whole Soviet chess establishment behind him. Korchnoi had left the country. They disliked each other intensely. The chairs were **X-rayed**. When Karpov was brought a **yoghurt**, Korchnoi's team complained that it might be a coded message. He also objected to a psychologist in the audience, who he said was trying to **hypnotise** him, and brought in two members of a sect to help. It went on for three months. Korchnoi came back from 5–2 down to 5–5, and then lost the **next** game.",
+      "wiki": "World Chess Championship 1978",
+      "youtube": "Karpov Korchnoi 1978 Baguio yoghurt",
+      "source": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-07-21-revenge-of-the-pink-panther",
+      "date": "1978-07-21",
+      "topic": "film",
+      "text": "21 July saw the second weekend at the top of the box office for ***Revenge of the Pink Panther***, the sixth film in the series, with **£417,509**. **Peter Sellers** played Inspector **Clouseau** once more. A French drug dealer sets out to have him killed, and believes that he has managed it. His old chief, **Dreyfus**, instantly recovers his sanity. Clouseau goes to Hong Kong in disguise, with his servant **Cato**, who is under orders to attack him without warning. It was the last that Sellers made. The next one was put together after his death, from **leftovers**.",
+      "wiki": "Revenge of the Pink Panther",
+      "youtube": "Revenge of the Pink Panther 1978 trailer",
+      "source": "https://en.wikipedia.org/wiki/Revenge_of_the_Pink_Panther",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-07-21-the-wild-geese",
+      "date": "1978-07-21",
+      "topic": "film",
+      "text": "21 July saw ***The Wild Geese*** second at the box office. **Richard Burton**, **Roger Moore**, **Richard Harris** and **Hardy Krüger** play mercenaries hired by a London banker to rescue an African president. They train fifty men in Swaziland, and the rescue goes according to plan. Then the banker makes a better deal, and the aeroplane that is supposed to collect them flies away again without **landing**. **Mike Hoare**, a real soldier of fortune, was the technical adviser, and some of his old command appeared in it. The rugby scene was filmed in a park in **Twickenham**, with local schoolboys as the **extras**.",
+      "wiki": "The Wild Geese",
+      "youtube": "The Wild Geese 1978 trailer Richard Burton Roger Moore",
+      "source": "https://en.wikipedia.org/wiki/The_Wild_Geese",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-07-22-the-smurf-song",
+      "date": "1978-07-22",
+      "topic": "music",
+      "text": "22 July saw ***The Smurf Song***, by **Father Abraham and the Smurfs**, still in the top five, after six weeks in a row at number two. Father Abraham was a Dutch singer called **Pierre Kartner**. The **Smurfs** were small blue creatures in white, invented by the Belgian cartoonist **Peyo** in 1958. In the song he asks them questions, and they reply in very high voices. It went to number one in **16** countries. The only thing that kept it from the top in Britain was *You're the One That I Want*. For once there was reason to be grateful for John **Travolta**.",
+      "wiki": "The Smurf Song",
+      "youtube": "Father Abraham Smurf Song Top of the Pops 1978",
+      "source": "https://en.wikipedia.org/wiki/The_Smurf_Song",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in British music",
+        "The Smurfs"
+      ]
+    },
+    {
+      "id": "1978-07-25-louise-brown",
+      "date": "1978-07-25",
+      "topic": "science",
+      "text": "25 July saw the birth of **Louise Brown**, at Oldham General Hospital. She weighed 5 pounds 12 ounces, or 2.6 kilograms, and was the first person in the world to be conceived outside the **body**. Her parents, **Lesley** and **John**, from Bristol, had been trying for nine years. The gynaecologist **Patrick Steptoe**, the scientist **Robert Edwards** and the embryologist **Jean Purdy** had made it possible. The newspapers called her a **test-tube baby**, although it was actually a dish. Edwards received the Nobel Prize in 2010. By then there were several million others, and it had stopped being **news**.",
+      "wiki": "Louise Brown",
+      "youtube": "Louise Brown first test tube baby 1978 Oldham",
+      "source": "https://en.wikipedia.org/wiki/Louise_Brown",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in the United Kingdom",
+        "Robert Edwards (physiologist)"
+      ]
+    },
+    {
+      "id": "1978-07-29-three-two-one",
+      "date": "1978-07-29",
+      "topic": "film",
+      "text": "29 July saw ITV begin ***3-2-1***, a mixture of quiz, variety show and riddle, presented by the comedian **Ted Rogers**. It was adapted from a Spanish programme. In the last part, the remaining couple were given a series of rhyming clues, and had to work out which one stood for a car, a holiday, or **Dusty Bin**, who was half dustbin and half clown. Those who ended up with him went home with a brand-new **dustbin**. The clues were not easy to follow, and neither were the explanations. It was only meant to fill a gap in the summer. It drew **16.5 million**, and lasted ten **years**.",
+      "wiki": "3-2-1",
+      "youtube": "3-2-1 Ted Rogers Dusty Bin 1978",
+      "source": "https://en.wikipedia.org/wiki/3-2-1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19780716/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "You're the One That I Want",
+          "by": "John Travolta and Olivia Newton-John"
+        },
+        {
+          "pos": 2,
+          "title": "The Smurf Song",
+          "by": "Father Abraham and the Smurfs"
+        },
+        {
+          "pos": 3,
+          "title": "Dancing in the City",
+          "by": "Marshall Hain"
+        },
+        {
+          "pos": 4,
+          "title": "Substitute",
+          "by": "Clout"
+        },
+        {
+          "pos": 5,
+          "title": "A Little Bit of Soap",
+          "by": "Showaddywaddy"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (21–23 July 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 21–23 July 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19780721&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Revenge of the Pink Panther",
+          "by": "£417,509, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Wild Geese",
+          "by": "£186,164, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Game of Death",
+          "by": "£80,974, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Space Invaders",
+    "developer": "Tomohiro Nishikado",
+    "publisher": "Taito",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Here they come",
+    "gameplay": "Rows of aliens march across the screen, drop down a step, and march back, getting lower all the time. You have a **laser cannon** that moves from side to side along the bottom, and some bunkers to hide behind, which wear away under fire from both directions. Four simple notes play over and over, like a **heartbeat**. As the aliens are shot down the rest get faster, and so does the heart. The last one is a blur. Clear the screen and another lot arrives, a little lower than before. It is not possible to win, only to lose **later**.",
+    "reception": "It was such a success that by 1982 it had taken around **$3.8 billion** in coins, more than any film had.",
+    "impact": "The speeding up was an accident. With fewer aliens to draw, the machine ran **faster**, and **Nishikado** decided to leave it in.",
+    "wiki": "Space Invaders",
+    "youtube": "Space Invaders 1978 Taito arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Space_Invaders"
+  }
+};
+window.ALL_DATA['1978-08'] = {
+  "month": "1978-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-08-03-edmonton-games",
+      "date": "1978-08-03",
+      "topic": "sport",
+      "text": "3 August saw the Queen open the **Commonwealth Games** in Edmonton, in Canada. It was the first time that they had been called that, as the word **British** had finally been dropped from the title. **Nigeria** stayed away, in protest at New Zealand's sporting links with South Africa, and so did **Uganda**, which was annoyed with the hosts. Canada came top of the medal table. **Daley Thompson**, who had just turned 20, won the decathlon for England, the first of three in a row. He went on to win two **Olympic** titles, and never looked as though he was taking any of them quite as seriously as his **opponents** were.",
+      "wiki": "1978 Commonwealth Games",
+      "youtube": "1978 Commonwealth Games Edmonton Daley Thompson",
+      "source": "https://en.wikipedia.org/wiki/1978_Commonwealth_Games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Daley Thompson"
+      ]
+    },
+    {
+      "id": "1978-08-06-pope-paul-vi",
+      "date": "1978-08-06",
+      "topic": "deaths",
+      "text": "6 August saw the death of **Pope Paul VI**, at 80, at his summer residence at **Castel Gandolfo**, from a heart attack. **Giovanni Battista Montini** was elected in 1963, in the middle of the Second Vatican Council, saw it through to the end, and spent the rest of his reign dealing with the results. Mass was now said in ordinary languages instead of **Latin**. He was the first pope to travel by **aeroplane**, and visited six continents. He is remembered above all for a letter of **1968**, ***Humanae Vitae***, which confirmed the ban on contraception, and which a very large number of Catholics read with care and then **ignored**.",
+      "wiki": "Pope Paul VI",
+      "youtube": "Pope Paul VI death 1978 funeral",
+      "source": "https://en.wikipedia.org/wiki/Pope_Paul_VI",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-08-10-chrysler-sells-up",
+      "date": "1978-08-10",
+      "topic": "business",
+      "text": "10 August saw **Chrysler** agree to sell its entire European business to **Peugeot**, for the nominal sum of **one dollar**. It included the British factories which had once belonged to the **Rootes** Group, the maker of Hillmans and Humbers, as well as Simca in France, and a very large amount of debt. Peugeot dug an old name out of the cupboard, **Talbot**, and put it on all the cars. The **Linwood** factory in Scotland, which had been opened in 1963 to make the Hillman **Imp**, was closed in **1981**. The name lasted a few years longer on the cars, and then went the same **way**.",
+      "wiki": "Chrysler Europe",
+      "youtube": "Chrysler Europe Peugeot 1978 Linwood Talbot Sunbeam",
+      "source": "https://en.wikipedia.org/wiki/Chrysler_Europe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-08-14-lonnie-mayne",
+      "date": "1978-08-14",
+      "topic": "wrestling",
+      "text": "14 August saw the death of the American wrestler **Lonnie Mayne**, in a car accident in California. He was 33. His father, **Kenny Mayne**, had been a wrestler too. The name that Lonnie went by, **Moondog**, came from **Vince McMahon Sr.**, who thought that he looked like a famous blind street musician in New York, usually to be seen in a cloak and a Viking helmet. He won a version of the United States championship in San Francisco in 1973, by beating **Pat Patterson**, and drew big crowds there as a villain. He also worked in Oregon, Texas and New York. There are not many careers in which it helps to be mistaken for **someone** else.",
+      "wiki": "Lonnie Mayne",
+      "youtube": "Moondog Lonnie Mayne wrestler 1970s",
+      "source": "https://en.wikipedia.org/wiki/Lonnie_Mayne",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1978 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1978-08-17-double-eagle-ii",
+      "date": "1978-08-17",
+      "topic": "science",
+      "text": "17 August saw a **balloon** cross the Atlantic for the first time. **Double Eagle II** had left **Presque Isle**, in the American state of Maine, 137 hours and 6 minutes before. **Ben Abruzzo**, **Maxie Anderson** and **Larry Newman**, had hoped to reach Paris, but were running out of ballast, and came down in a field of barley at **Miserey**, about 100 kilometres short. They had already thrown a **hang-glider** overboard. Cars stopped on the main road, crowds ran across the crop, and souvenir hunters made off with most of the charts and logbooks. A dozen or so earlier attempts had failed. A balloon goes wherever the wind does, and is not able to **discuss** it.",
+      "wiki": "Double Eagle II",
+      "youtube": "Double Eagle II balloon Atlantic crossing 1978",
+      "source": "https://en.wikipedia.org/wiki/Double_Eagle_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1978-08-18-midnight-express",
+      "date": "1978-08-18",
+      "topic": "film",
+      "text": "18 August saw ***Midnight Express*** at the top of the box office, in its second weekend. **Brad Davis** plays **Billy Hayes**, a real American student who tried to leave Turkey with two kilograms of **hashish** strapped to his chest, and went to prison there. **Alan Parker** directed. The Turks were portrayed as uniformly horrible, and Hayes himself objected to it. The screenplay won an Oscar for **Oliver Stone**, who apologised to Turkey in **2004**. So did the score, by **Giorgio Moroder**. Applications for package holidays in **Istanbul** are not thought to have increased.",
+      "wiki": "Midnight Express (film)",
+      "youtube": "Midnight Express 1978 trailer Alan Parker",
+      "source": "https://en.wikipedia.org/wiki/Midnight_Express_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-08-19-three-times-a-lady",
+      "date": "1978-08-19",
+      "topic": "music",
+      "text": "19 August saw the **Commodores** begin five weeks at number one with ***Three Times a Lady***. **Lionel Richie**, their singer, was at a party for his parents' **37th** wedding anniversary, when his father proposed a toast to his mother, and called her a great lady, a great mother and a great friend. It struck Richie that he had never thought of thanking his own wife, and he wrote a **waltz** about it. It was one of very few records on the **Motown** label to reach the top in Britain. Husbands who had been planning to give flowers were now expected to **sing**.",
+      "wiki": "Three Times a Lady",
+      "youtube": "Commodores Three Times a Lady 1978",
+      "source": "https://en.wikipedia.org/wiki/Three_Times_a_Lady",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British music"
+      ]
+    },
+    {
+      "id": "1978-08-20-el-al-bus",
+      "date": "1978-08-20",
+      "topic": "politics",
+      "text": "20 August saw gunmen attack a bus carrying the crew of an **El Al** airliner, outside the Europa Hotel in **Mayfair**, in the middle of London. They used sub-machine guns and grenades. A stewardess, **Irit Gidron**, was killed, and so was one of the attackers. Nine people were hurt, some of them guests at a **wedding** party. The Popular Front for the Liberation of Palestine said that it had done it. **Fahad Mihyi** was arrested, and sentenced to life imprisonment. In 2000 another of the stewardesses, **Yulie Cohen Gerstel**, who had been wounded, began to campaign for his **release**.",
+      "wiki": "1978 London bus attack",
+      "youtube": "El Al bus attack London 1978 Mayfair",
+      "source": "https://en.wikipedia.org/wiki/1978_London_bus_attack",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-08-25-walking-on-water",
+      "date": "1978-08-25",
+      "topic": "science",
+      "text": "25 August saw Sergeant **Walter Robinson**, of the United States Army, become the first man to walk across the **English Channel**. He did it on a pair of homemade **water shoes**, and it took him 11 hours and 30 minutes. The usual ways of getting across at the time were the ferry, the hovercraft, the aeroplane, and, for those who liked to do it the hard way, swimming. None of them needed anyone to wear a small boat on each foot. There does not appear to have been any great demand for the shoes afterwards. They were slower than the ferry, and did not have a duty-free **shop**.",
+      "wiki": "1978 in the United Kingdom",
+      "youtube": "Walter Robinson water shoes English Channel 1978",
+      "source": "https://en.wikipedia.org/wiki/1978_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-08-26-john-paul-i",
+      "date": "1978-08-26",
+      "topic": "politics",
+      "text": "26 August saw **Albino Luciani**, the Patriarch of **Venice**, elected as **Pope John Paul I**, on the fourth ballot. He was the first pope to take two names, in honour of the two who had come before him. The son of a bricklayer, he had told those close to him that he would refuse the job if it were offered. He would not have a **coronation**. He reigned for **33 days**. On 29 September he was found dead in bed, probably of a heart attack, with the reading light still on. The cardinals had to be sent for **again**.",
+      "wiki": "Pope John Paul I",
+      "youtube": "Pope John Paul I election 1978",
+      "source": "https://en.wikipedia.org/wiki/Pope_John_Paul_I",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-08-28-robert-shaw",
+      "date": "1978-08-28",
+      "topic": "deaths",
+      "text": "28 August saw the death of **Robert Shaw**, at 51, from a heart attack, near his home at **Tourmakeady** in the west of Ireland. He was born in Lancashire. Audiences knew him as **Quint**, the shark hunter in ***Jaws***, as the gangster in *The Sting*, and as the assassin in *From Russia with Love*. He had been nominated for an Oscar as **Henry VIII**. He was not at ease in films, and said so, but he had **ten** children. He preferred to write. He won the Hawthornden Prize for one novel, and turned another, ***The Man in the Glass Booth***, into a play that ran on Broadway. The shark is better **remembered**.",
+      "wiki": "Robert Shaw (actor)",
+      "youtube": "Robert Shaw Jaws Quint Indianapolis speech",
+      "source": "https://en.wikipedia.org/wiki/Robert_Shaw_(actor)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19780820/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Three Times a Lady",
+          "by": "Commodores"
+        },
+        {
+          "pos": 2,
+          "title": "You're the One That I Want",
+          "by": "John Travolta and Olivia Newton-John"
+        },
+        {
+          "pos": 3,
+          "title": "It's Raining",
+          "by": "Darts"
+        },
+        {
+          "pos": 4,
+          "title": "Rivers of Babylon/Brown Girl in the Ring",
+          "by": "Boney M."
+        },
+        {
+          "pos": 5,
+          "title": "Forever Autumn",
+          "by": "Justin Hayward"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 August 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 August 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19780818&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Midnight Express",
+          "by": "£197,718, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "Revenge of the Pink Panther",
+          "by": "£32,037, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "The Wild Geese",
+          "by": "£17,734, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "Game of Death",
+          "by": "£7,762, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Adventureland",
+    "developer": "Scott Adams",
+    "publisher": "Adventure International",
+    "platforms": [
+      "TRS-80"
+    ],
+    "genre": "Text adventure",
+    "headline": "Two words at a time",
+    "gameplay": "There are no pictures. The computer tells you in writing that you are in a forest, and waits for you to say what to do. It understands about **120 words**, and will take them only two at a time, such as *climb tree*. There are **13** treasures to find. It looks at only the first **three letters** of each word, which means that it sometimes does something quite different from what was asked. They include a golden fish, a magic carpet and a dragon's egg. There is no story to speak of, and no explanation of who lost it **all**.",
+    "reception": "It sold well enough for **Scott Adams** to start his own company, **Adventure International**.",
+    "impact": "It was one of the first adventure games for a **home computer**, and led to more than a dozen others by the same author.",
+    "wiki": "Adventureland (video game)",
+    "youtube": "Adventureland Scott Adams 1978 text adventure",
+    "source": "https://en.wikipedia.org/wiki/Adventureland_(video_game)"
+  }
+};
+window.ALL_DATA['1978-09'] = {
+  "month": "1978-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-09-05-dallas-arrives",
+      "date": "1978-09-05",
+      "topic": "film",
+      "text": "5 September saw BBC1 begin showing ***Dallas***, an American serial about the **Ewings**, a family in Texas with a great deal of oil and no manners. It had started that spring as a set of only **five** episodes, and the makers did not expect there to be more. **Bobby**, the youngest son, marries **Pamela**, the daughter of his father's worst enemy, and everything follows from that. **J.R.**, the eldest brother, played by **Larry Hagman**, is unscrupulous, unhappily married, and by some distance the most interesting person in the building. The British took to them, and audiences passed **20 million**. It ran for 14 seasons, one of which turned out to have been a **dream**.",
+      "wiki": "Dallas (1978 TV series)",
+      "youtube": "Dallas 1978 opening titles original",
+      "source": "https://en.wikipedia.org/wiki/Dallas_(1978_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-09-07-no-election",
+      "date": "1978-09-07",
+      "topic": "politics",
+      "text": "7 September saw **James Callaghan** go on television to announce that there would **not** be a general election. Almost everyone had assumed that there would. Earlier that week he had teased the **Trades Union Congress** by singing them an old music-hall song, ***Waiting at the Church***, about a bride who has been let down. He meant that he had never promised anyone an election. Then came the winter, and the strikes, and by the spring he had lost one. It has been regarded as a serious **mistake** ever since. He had at least given them a **tune**.",
+      "wiki": "James Callaghan",
+      "youtube": "James Callaghan 1978 no election broadcast Waiting at the Church",
+      "source": "https://en.wikipedia.org/wiki/James_Callaghan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-09-07-georgi-markov",
+      "date": "1978-09-07",
+      "topic": "politics",
+      "text": "7 September saw **Georgi Markov**, a Bulgarian writer who had defected in 1969 and worked for the **BBC World Service**, waiting for a bus near **Waterloo Bridge**. He felt a sharp pain in the back of his leg, and turned to see a man who had dropped an **umbrella**, and who apologised. That evening he had a fever, and four days later he died, at 49. The post-mortem found a metal pellet less than two millimetres wide, with two tiny holes drilled through it. Scientists believed that it had held **ricin**. No one has ever been charged, and most of the Bulgarian files have **disappeared**.",
+      "wiki": "Georgi Markov",
+      "youtube": "Georgi Markov umbrella assassination 1978",
+      "source": "https://en.wikipedia.org/wiki/Georgi_Markov",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-09-07-keith-moon",
+      "date": "1978-09-07",
+      "topic": "deaths",
+      "text": "7 September saw the death of **Keith Moon**, the drummer of **the Who**, at 32. He had been to a film about Buddy Holly the night before, as a guest of **Paul McCartney**. He then took 32 of the tablets that he had been given to help him to stop **drinking**. The flat in Mayfair belonged to **Harry Nilsson**, and **Cass Elliot** had died there four years earlier, at the same age. Moon was one of the greatest drummers in rock, and a danger to **hotels**. On the cover of the group's new album, *Who Are You*, he sits on a chair marked *Not to be taken away*.",
+      "wiki": "Keith Moon",
+      "youtube": "Keith Moon The Who 1978 Who Are You last performance",
+      "source": "https://en.wikipedia.org/wiki/Keith_Moon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1978-09-09-hugh-macdiarmid",
+      "date": "1978-09-09",
+      "topic": "deaths",
+      "text": "9 September saw the death of the poet **Hugh MacDiarmid**, at 86. His real name was **Christopher Grieve**, and he came from Langholm, close to the English border. In the 1920s he set out to write serious modern poetry in **Scots**, and his best-known work is ***A Drunk Man Looks at the Thistle***, which does what it says, at some length. He joined the National Party of Scotland, and left it for being a Communist. He then joined the Communist Party, and was thrown out for being a **nationalist**. In *Who's Who* he gave his hobby as **Anglophobia**.",
+      "wiki": "Hugh MacDiarmid",
+      "youtube": "Hugh MacDiarmid Scottish poet reading",
+      "source": "https://en.wikipedia.org/wiki/Hugh_MacDiarmid",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-09-15-grease",
+      "date": "1978-09-15",
+      "topic": "film",
+      "text": "15 September saw ***Grease*** open at the top of the British box office, with **£732,080** in a weekend. **John Travolta** is Danny, the leader of a school gang in the 1950s, and **Olivia Newton-John** is Sandy, a well-behaved girl from Australia whom he met on holiday. **Stockard Channing**, who played the schoolgirl Rizzo, was 33. It became the most successful musical that there had been. Its biggest song had already been number one in Britain for nine weeks, before anyone here had seen the film. For a story about teenagers it had a remarkably experienced **cast**.",
+      "wiki": "Grease (film)",
+      "youtube": "Grease 1978 trailer John Travolta Olivia Newton-John",
+      "source": "https://en.wikipedia.org/wiki/Grease_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "You're the One That I Want"
+      ]
+    },
+    {
+      "id": "1978-09-15-ali-regains-title",
+      "date": "1978-09-15",
+      "topic": "sport",
+      "text": "15 September saw **Muhammad Ali** win back the heavyweight championship from **Leon Spinks**, on a unanimous decision over 15 rounds, and become the first man to hold it **three** times. There were 63,352 people in the **Superdome** in New Orleans, at that time the largest crowd that had ever watched boxing indoors. In America nearly half of all television sets were tuned to it. Ali was 36. He jabbed, moved away, and held on whenever the younger man got near him, and the referee warned him about the **holding**. It was not exciting, but it was very clever. Spinks had been champion for exactly **seven months**. It would have been a good time for Ali to **stop**.",
+      "wiki": "Muhammad Ali vs. Leon Spinks II",
+      "youtube": "Muhammad Ali vs Leon Spinks II 1978 New Orleans",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Leon_Spinks_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Leon Spinks"
+      ]
+    },
+    {
+      "id": "1978-09-17-camp-david",
+      "date": "1978-09-17",
+      "topic": "politics",
+      "text": "17 September saw President **Anwar Sadat** of Egypt and **Menachem Begin**, the Prime Minister of Israel, sign two agreements at the **White House**. They had spent 13 days at **Camp David**, the American president's country retreat, with **Jimmy Carter** going from one cabin to the other, because the other two could hardly bear to be in the same room. Israel would give back **Sinai**, and Egypt would make peace. The treaty followed in March 1979, and has held ever since. The second agreement, on the future of the **Palestinians**, had been made without asking any. Sadat and Begin shared that year's **Nobel** Peace Prize. Carter had to wait until **2002**.",
+      "wiki": "Camp David Accords",
+      "youtube": "Camp David Accords 1978 Begin Sadat Carter",
+      "source": "https://en.wikipedia.org/wiki/Camp_David_Accords",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1978-09-19-carl-bridgewater",
+      "date": "1978-09-19",
+      "topic": "politics",
+      "text": "19 September saw the murder of **Carl Bridgewater**, a newspaper boy of 13, at **Yew Tree Farm** near Stourbridge. The elderly cousins who lived there were out, and the police believed that he had disturbed **burglars**. He was shot at close range. Four men were convicted the following year. One of them, **Patrick Molloy**, had confessed, and died in prison two years later. The other three, **James Robinson** and **Michael** and **Vincent Hickey**, were released in **1997**, after the Court of Appeal ruled that the police had fabricated evidence in order to persuade Molloy to confess. No one else has ever been convicted of the **murder**.",
+      "wiki": "Bridgewater Four",
+      "youtube": "Carl Bridgewater murder 1978 Bridgewater Four released 1997",
+      "source": "https://en.wikipedia.org/wiki/Bridgewater_Four",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-09-22-sangre-chicana",
+      "date": "1978-09-22",
+      "topic": "wrestling",
+      "text": "22 September saw **Arena México** in Mexico City stage the 45th anniversary show of **EMLL**, the oldest wrestling company in the world. The main event was a tag match with **hair** at stake, and **Sangre Chicana** and **Rubí Rubalcava** beat **El Cobarde** and **Dragón Rojo**, who were shaved. Sangre Chicana had been on the wrong end of the clippers himself in April, and was now in a position to pass it on. His name means **Chicano blood**, and he had lost his mask at the same show the year before. He spent most of the next two decades betting his hair, and winning other people's. The barber never went short of **work**.",
+      "wiki": "Sangre Chicana",
+      "youtube": "Sangre Chicana lucha libre Arena Mexico hair vs hair",
+      "source": "https://en.wikipedia.org/wiki/Sangre_Chicana",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1978 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1978-09-23-larry-grayson",
+      "date": "1978-09-23",
+      "topic": "film",
+      "text": "23 September saw **Larry Grayson** take over ***The Generation Game*** on BBC1. **Bruce Forsyth** had been tempted away to ITV for a new show on the same evening, and it was widely expected that the programme would not survive without him. Grayson was a camp stand-up comedian, whose act was mostly about the imaginary friends who had let him down. There was new scenery, a new tune built around his catchphrase, *Shut that door*, and a new hostess, **Isla St Clair**. Forsyth's ***Big Night*** could not beat it, and was soon taken off. Grayson once had an audience of **25 million**, thanks to a strike at **ITV**.",
+      "wiki": "The Generation Game",
+      "youtube": "Larry Grayson Generation Game 1978 Isla St Clair",
+      "source": "https://en.wikipedia.org/wiki/The_Generation_Game",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television",
+        "Larry Grayson"
+      ]
+    },
+    {
+      "id": "1978-09-23-dreadlock-holiday",
+      "date": "1978-09-23",
+      "topic": "music",
+      "text": "23 September saw **10cc** at number one with ***Dreadlock Holiday***, a reggae song about an Englishman who goes for a walk in **Jamaica** and wishes that he had not. **Graham Gouldman** and **Eric Stewart** wrote it, from things that had happened to Gouldman there, and to Stewart in **Barbados**, in the company of **Justin Hayward** of the Moody Blues. He meets four men in the street who want his silver chain. Later he is asked whether he likes **cricket**, and gives the famous reply. It was the group's third and last number one. The sunny beach in the video is in fact on the south coast of **England**, near Charmouth, where it is wise to take a **jumper**.",
+      "wiki": "Dreadlock Holiday",
+      "youtube": "10cc Dreadlock Holiday 1978 video",
+      "source": "https://en.wikipedia.org/wiki/Dreadlock_Holiday",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British music"
+      ]
+    },
+    {
+      "id": "1978-09-26-ford-strike",
+      "date": "1978-09-26",
+      "topic": "business",
+      "text": "26 September saw all 23 of **Ford's** factories in Britain closed by a strike. The government had set a limit of **5 per cent** on pay rises for the coming year, and the company had kept to it. The workers wanted a good deal more. On 22 November they settled for **17 per cent**. Ford had weighed the penalties that the government was threatening against the cost of the strike, and decided to accept the penalties. Every other union in the country had been watching. It was the beginning of what was afterwards called the **Winter of Discontent**, and the leaves were still on the **trees**.",
+      "wiki": "1978 in the United Kingdom",
+      "youtube": "Ford strike 1978 Dagenham Halewood",
+      "source": "https://en.wikipedia.org/wiki/1978_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Winter of Discontent"
+      ]
+    },
+    {
+      "id": "1978-09-30-jilted-john",
+      "date": "1978-09-30",
+      "topic": "music",
+      "text": "30 September saw ***Jilted John*** in the charts, where it had climbed to number **four**. A teenager has been thrown over by Julie for a boy named **Gordon**, who is better looking and more fashionable, and can think of only one thing to say about it. Gordon is a **moron**, he explains, a number of times. John was in fact **Graham Fellows**, a drama student of 19 at Manchester Polytechnic, and it was first put out by a tiny local label, as the **B-side**. *Top of the Pops* introduced it as one of the most bizarre singles of the decade. Fellows later created another character, the singer-songwriter **John Shuttleworth**, who is middle-aged and rather **calmer**.",
+      "wiki": "Jilted John",
+      "youtube": "Jilted John Top of the Pops 1978 Gordon is a moron",
+      "source": "https://en.wikipedia.org/wiki/Jilted_John",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19780917/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Dreadlock Holiday",
+          "by": "10cc"
+        },
+        {
+          "pos": 2,
+          "title": "Three Times a Lady",
+          "by": "Commodores"
+        },
+        {
+          "pos": 3,
+          "title": "Oh What a Circus",
+          "by": "David Essex"
+        },
+        {
+          "pos": 4,
+          "title": "Jilted John",
+          "by": "Jilted John"
+        },
+        {
+          "pos": 5,
+          "title": "Rivers of Babylon/Brown Girl in the Ring",
+          "by": "Boney M."
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 September 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 September 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19780915&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Grease",
+          "by": "£732,080, new"
+        },
+        {
+          "pos": 2,
+          "title": "Foul Play",
+          "by": "£331,296, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Silent Partner",
+          "by": "£149,717, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Herbie Goes to Monte Carlo",
+          "by": "£99,145, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Convoy",
+          "by": "£41,274, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Super Breakout",
+    "developer": "Ed Rotberg and Ed Logg",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Action",
+    "headline": "Same wall, new trouble",
+    "gameplay": "A ball bounces about the screen and knocks bricks out of a wall, and you have a **bat** at the bottom to send it back up. That much was the same in the original. Here there are three ways to play it. **Double** has two bats, one above the other, and two balls. **Cavity** has two more balls trapped inside the wall, which are let out when you get to them. In **Progressive** the whole wall comes slowly down towards you. Watching one ball is difficult. Watching three is mainly a question of deciding which to **lose**.",
+    "reception": "It was designed by **Ed Rotberg**, who later made *Battlezone*, with help from **Ed Logg**.",
+    "impact": "The first ***Breakout***, in **1976**, had also given Tomohiro Nishikado some ideas for *Space Invaders*.",
+    "wiki": "Super Breakout",
+    "youtube": "Super Breakout 1978 Atari arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Super_Breakout",
+    "also": [
+      "Space Invaders"
+    ]
+  }
+};
+window.ALL_DATA['1978-10'] = {
+  "month": "1978-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-10-12-nancy-spungen",
+      "date": "1978-10-12",
+      "topic": "music",
+      "text": "12 October saw **Nancy Spungen**, who was 20, found dead from a **stab** wound in a bathroom at the **Hotel Chelsea** in New York. She had been living there with **Sid Vicious**, the former bass player of the **Sex Pistols**. The two of them had moved to the city after the group broke up, and spent most of their time and money on heroin. He was charged with her murder, and gave several different accounts of the night. He was released on bail of $50,000, and died of an overdose in **February**, before there could be a trial. The question of who did it was never **answered**.",
+      "wiki": "Nancy Spungen",
+      "youtube": "Sid and Nancy Chelsea Hotel 1978 news",
+      "source": "https://en.wikipedia.org/wiki/Nancy_Spungen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sex Pistols"
+      ]
+    },
+    {
+      "id": "1978-10-16-john-paul-ii",
+      "date": "1978-10-16",
+      "topic": "politics",
+      "text": "16 October saw **Karol Wojtyła**, the Archbishop of Kraków, elected pope, on the **eighth** ballot. He took the name **John Paul II**. He was the first pope from outside Italy since **Adrian VI** in the 16th century, and the first ever from **Poland**, where the government was Communist and not at all pleased. The cardinals had been divided, and **Franz König** of Vienna suggested him as a compromise. He was 58, and had been an actor and a goalkeeper. It was the third pope in as many **months**. This one stayed for more than 26 **years**.",
+      "wiki": "Pope John Paul II",
+      "youtube": "Pope John Paul II election 1978 Habemus Papam",
+      "source": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1978-10-17-connections",
+      "date": "1978-10-17",
+      "topic": "science",
+      "text": "17 October saw BBC1 begin ***Connections***, a series on the history of science by **James Burke**, who had covered the Moon landings for the corporation. His argument was that no part of the modern world can be explained on its own. Each inventor is thinking only of the problem in front of him, and has no idea what will come of it, so one thing leads to another in a way that no one ever **planned**. It took ten episodes to explain. The audience could not always have said afterwards how he had got from one end to the **other**.",
+      "wiki": "Connections (British TV series)",
+      "youtube": "James Burke Connections 1978 episode 1",
+      "source": "https://en.wikipedia.org/wiki/Connections_(British_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-10-18-morecambe-and-wise-move",
+      "date": "1978-10-18",
+      "topic": "film",
+      "text": "18 October saw **Morecambe and Wise** appear for the first time on ITV for ten years, in a special made by **Thames Television**. **Eric Morecambe** and **Ernie Wise** had been the most popular act on the BBC since 1968, and more than 20 million people had watched their last Christmas show there. The one thing that Thames could not get at first was their writer, **Eddie Braben**, who was still tied to the BBC. The dancing, the insults and the plays written by Ernie went with them, but the lines did not come out quite the same. They were still the best-loved men in the country, wherever they had parked the **sofa**.",
+      "wiki": "Morecambe and Wise",
+      "youtube": "Morecambe and Wise Thames Television 1978 Christmas",
+      "source": "https://en.wikipedia.org/wiki/Morecambe_and_Wise",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-10-19-watership-down",
+      "date": "1978-10-19",
+      "topic": "film",
+      "text": "19 October saw ***Watership Down*** open in five London cinemas. It is a cartoon about **rabbits**, from the novel by **Richard Adams**, with the voices of **John Hurt** and **Richard Briers**. A small band of them leave their warren before it is destroyed, and look for a new home. The censor gave it a **U** certificate, as suitable for all, on the grounds that animation removed the realistic horror. Families took their children on the strength of it, and saw what happens to rabbits. The censor's office received complaints nearly every year from then on. In **2022** the certificate was raised, by one **step**, to a PG.",
+      "wiki": "Watership Down (film)",
+      "youtube": "Watership Down 1978 trailer",
+      "source": "https://en.wikipedia.org/wiki/Watership_Down_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-10-21-summer-nights",
+      "date": "1978-10-21",
+      "topic": "music",
+      "text": "21 October saw **John Travolta** and **Olivia Newton-John** in the fourth of their seven weeks at number one with ***Summer Nights***. It is the song near the beginning of ***Grease*** in which Danny tells the boys about his holiday romance, and Sandy tells the girls, and the two accounts do not entirely agree. With *You're the One That I Want*, it gave them **16 weeks** at the top in one year. This one came from the original stage show, by **Jim Jacobs** and **Warren Casey**. No school dance in Britain has been able to get through the evening without it **since**.",
+      "wiki": "Summer Nights (Grease song)",
+      "youtube": "Grease Summer Nights 1978 Travolta Newton-John",
+      "source": "https://en.wikipedia.org/wiki/Summer_Nights_(Grease_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in British music"
+      ]
+    },
+    {
+      "id": "1978-10-23-one-exam-for-all",
+      "date": "1978-10-23",
+      "topic": "politics",
+      "text": "23 October saw the government announce that it intended to replace **O Levels** and **CSEs** with a single examination. At 16, pupils in England and Wales were divided into those who were thought to be capable of the first, and those who were entered for the second, which had been invented for them. Most employers understood only one of the two. The idea was that everyone should sit the same exam, and get a grade that meant something. It was the kind of simple reform that takes a little time to arrange. The first pupils began their courses for the **GCSE** in 1986, and sat it in **1988**.",
+      "wiki": "1978 in the United Kingdom",
+      "youtube": "O Levels CSE 1978 school exams Shirley Williams",
+      "source": "https://en.wikipedia.org/wiki/1978_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "General Certificate of Secondary Education"
+      ]
+    },
+    {
+      "id": "1978-10-25-liverpool-cathedral",
+      "date": "1978-10-25",
+      "topic": "politics",
+      "text": "25 October saw the Queen attend a service of thanksgiving for the completion of **Liverpool Cathedral**. **Edward VII** had laid the foundation stone in **1904**. The architect was **Giles Gilbert Scott**, who won the competition for it at 22, and spent the rest of his life on the job. He also found time to design Battersea Power Station and the red **telephone box**. He died in 1960. It is the largest cathedral in Britain, and the **longest** in the world. The Catholic one is half a mile up the road, and the two are joined by **Hope** Street.",
+      "wiki": "Liverpool Cathedral",
+      "youtube": "Liverpool Cathedral completion 1978 Queen",
+      "source": "https://en.wikipedia.org/wiki/Liverpool_Cathedral",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom",
+        "Giles Gilbert Scott"
+      ]
+    },
+    {
+      "id": "1978-10-29-backlund-against-race",
+      "date": "1978-10-29",
+      "topic": "wrestling",
+      "text": "29 October saw **Bob Backlund** and **Harley Race** wrestle in Orlando, in Florida, for each other's world titles, and finish level. Backlund held that of the World Wide Wrestling Federation, and Race that of the National Wrestling Alliance. They had already done the same thing in **Jacksonville** in February, for an hour, and Race had also drawn with Backlund's predecessor in **January**. The show was billed as the unification of the two. The promoters, who had one each, were in less of a hurry. It is a rule of the sport that the match everyone has waited for ends in a **draw**.",
+      "wiki": "1978 in professional wrestling",
+      "youtube": "Bob Backlund vs Harley Race 1978",
+      "source": "https://en.wikipedia.org/wiki/1978_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Bob Backlund",
+        "Harley Race"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19781015/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Summer Nights",
+          "by": "John Travolta and Olivia Newton-John"
+        },
+        {
+          "pos": 2,
+          "title": "Rasputin",
+          "by": "Boney M."
+        },
+        {
+          "pos": 3,
+          "title": "Lucky Stars",
+          "by": "Dean Friedman"
+        },
+        {
+          "pos": 4,
+          "title": "Sandy",
+          "by": "John Travolta"
+        },
+        {
+          "pos": 5,
+          "title": "Love Don't Live Here Anymore",
+          "by": "Rose Royce"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (20–22 October 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 20–22 October 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19781020&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Grease",
+          "by": "£121,990, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "The Driver",
+          "by": "£83,709, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Foul Play",
+          "by": "£10,353, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Herbie Goes to Monte Carlo",
+          "by": "£3,051, week 9"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Football",
+    "developer": "Steve Bristow and others",
+    "publisher": "Atari",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Sports",
+    "headline": "Crosses against noughts",
+    "gameplay": "It is **American** football, and the players are noughts and crosses. You stand at a table with the pitch set into the top, choose a plan of attack from a list, and then control your man with a **trackball**, a heavy ball set in the surface, which you roll with the palm of your hand. The harder you roll it, the faster he runs. The pitch slides up and down as the play moves. There are no faces, no shirts and no cheerleaders. It is the only game of its time that could leave a person with **blisters**.",
+    "reception": "In America it was the second most profitable arcade machine of **1979**, behind only *Space Invaders*.",
+    "impact": "It made the **trackball** popular, and was the first game without cars in it to scroll **vertically**.",
+    "wiki": "Atari Football",
+    "youtube": "Atari Football 1978 arcade trackball gameplay",
+    "source": "https://en.wikipedia.org/wiki/Atari_Football"
+  }
+};
+window.ALL_DATA['1978-11'] = {
+  "month": "1978-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-11-02-daily-star",
+      "date": "1978-11-02",
+      "topic": "business",
+      "text": "2 November saw the first issue of the ***Daily Star***, which was printed in **Manchester** and at first sold only in the North and the Midlands. The owners of the *Daily Express*, **Trafalgar House**, had printing presses in Manchester that were not being used enough, and wanted some of the readers of ***The Sun*** and the *Daily Mirror*. They set out to get them with sport, television, large headlines, and a topless model called the **Star Bird**, who appeared for more than forty years. **1.4 million** copies of the first number were printed. It was not expected to change the way in which people thought, and has kept its **promise**.",
+      "wiki": "Daily Star (United Kingdom)",
+      "youtube": "Daily Star newspaper launch 1978 Manchester",
+      "source": "https://en.wikipedia.org/wiki/Daily_Star_(United_Kingdom)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-11-04-bread-queues",
+      "date": "1978-11-04",
+      "topic": "business",
+      "text": "4 November saw bakeries across Britain begin to ration **bread**, after the bakers went on strike and the shops were stripped by customers who were afraid that there would not be any. It is the way with panics that they are perfectly sensible for each person who joins in. The first to hear bought two loaves, and those who came later had none, and told everyone. In a great many kitchens a bag of flour was brought out, and a grandmother was consulted. By **10 November** most of the bakers had gone back to work, and the panic was over. A certain amount of rather solid home-made bread was quietly given to the **ducks**.",
+      "wiki": "1978 in the United Kingdom",
+      "youtube": "Bread strike 1978 queues bakers UK",
+      "source": "https://en.wikipedia.org/wiki/1978_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-11-05-tehran-embassy",
+      "date": "1978-11-05",
+      "topic": "politics",
+      "text": "5 November saw rioters break into the British embassy in **Tehran**, the capital of Iran, and set fire to it. Much of the city was attacked that day, and the army did little to stop it. The protests against the **Shah** had been growing all year. He was a firm ally of Britain and America. The next day he appointed a **military** government, and appeared on television to say that he had heard the voice of the revolution. He left the country in January, and **Ayatollah Khomeini** arrived in February. The voice had not been **persuaded**.",
+      "wiki": "1978 in the United Kingdom",
+      "youtube": "British Embassy Tehran burned 1978 Iran riots",
+      "source": "https://en.wikipedia.org/wiki/1978_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Iranian Revolution"
+      ]
+    },
+    {
+      "id": "1978-11-06-edward-and-mrs-simpson",
+      "date": "1978-11-06",
+      "topic": "film",
+      "text": "6 November saw ITV begin ***Edward & Mrs. Simpson***, a drama in seven parts about the king who gave up the throne in **1936** in order to marry an American who had been divorced twice. **Edward Fox** played Edward VIII, and **Cynthia Harris** was **Wallis Simpson**. The script, by **Simon Raven**, was based on a biography by **Frances Donaldson**. The real Mrs Simpson, now Duchess of Windsor, was still alive, though ill, and thought it a gross invasion of her privacy. She asked to see the scripts, and got no answer. It won **BAFTA** awards for best series, actor, design and costumes, and an Emmy in America. The family did not send a **telegram**.",
+      "wiki": "Edward & Mrs. Simpson",
+      "youtube": "Edward and Mrs Simpson 1978 Edward Fox",
+      "source": "https://en.wikipedia.org/wiki/Edward_&_Mrs._Simpson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-11-08-norman-rockwell",
+      "date": "1978-11-08",
+      "topic": "deaths",
+      "text": "8 November saw the death of **Norman Rockwell**, the American painter and illustrator, at 84. For 47 years he painted covers for ***The Saturday Evening Post***, 322 of them. They showed small-town life, with doctors, dogs, boys who had been swimming where they should not, and families at the table. Critics thought them sentimental. In 1964 he painted ***The Problem We All Live With***, in which a small black girl, **Ruby Bridges**, walks to school between four marshals, past a wall that has been written on. It silenced some of them. He is still better known for the **turkey**.",
+      "wiki": "Norman Rockwell",
+      "youtube": "Norman Rockwell Saturday Evening Post covers",
+      "source": "https://en.wikipedia.org/wiki/Norman_Rockwell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-11-10-butterflies",
+      "date": "1978-11-10",
+      "topic": "film",
+      "text": "10 November saw BBC2 begin ***Butterflies***, a comedy by **Carla Lane**. **Wendy Craig** played **Ria**, who has a comfortable house, a dentist for a husband and two grown-up sons, and wonders whether this is all. She meets a successful man called **Leonard**, and nearly has an affair with him, for four series. She cannot cook. **Geoffrey Palmer** was the husband, who collects butterflies, and looks at each meal in the same way as he looks at the news. **Nicholas Lyndhurst** played the younger son. It was sadder than comedies were supposed to be. The food was always **funny**.",
+      "wiki": "Butterflies (TV series)",
+      "youtube": "Butterflies 1978 Wendy Craig Geoffrey Palmer",
+      "source": "https://en.wikipedia.org/wiki/Butterflies_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    },
+    {
+      "id": "1978-11-17-force-10-from-navarone",
+      "date": "1978-11-17",
+      "topic": "film",
+      "text": "17 November saw ***Force 10 from Navarone*** open at the top of the British box office, with **£120,500**. It was the sequel to *The Guns of Navarone*, which had come out 17 years earlier. **Robert Shaw** and **Edward Fox** took over from Gregory Peck and David Niven. **Harrison Ford**, known from *Star Wars*, played an American, and **Barbara Bach** and **Richard Kiel** were in it as well. They have to blow up a bridge in Yugoslavia. Very little of **Alistair MacLean's** novel was left by the end. He turned some of the leftovers into another **book**. Shaw had died in August, before it was **shown**.",
+      "wiki": "Force 10 from Navarone (film)",
+      "youtube": "Force 10 from Navarone 1978 trailer",
+      "source": "https://en.wikipedia.org/wiki/Force_10_from_Navarone_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Robert Shaw (actor)"
+      ]
+    },
+    {
+      "id": "1978-11-18-jonestown",
+      "date": "1978-11-18",
+      "topic": "politics",
+      "text": "18 November saw **918** people die at the hands of a religious sect in **Guyana**, in South America. **Jim Jones**, an American preacher, had moved his followers, the **Peoples Temple**, to a settlement in the jungle which he had named after himself. A congressman, **Leo Ryan**, went to find out if people were being kept there against their will. He was shot dead at the airstrip as he left, with four others. Jones then told everyone to take **cyanide**. Seventy or more were injected with it, and armed guards had orders to shoot those who ran. A third of the dead were children. Jones called it revolutionary **suicide**. Much of it was plainly **murder**.",
+      "wiki": "Jonestown",
+      "youtube": "Jonestown 1978 documentary Jim Jones",
+      "source": "https://en.wikipedia.org/wiki/Jonestown",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1978-11-18-kangaroos-keep-ashes",
+      "date": "1978-11-18",
+      "topic": "sport",
+      "text": "18 November saw **Australia** beat Great Britain at **Headingley**, in Leeds, in the third and deciding test, and keep the **Ashes** of rugby league. They had won the first at Wigan, and lost the second 18–14 at Bradford, where **Stuart Wright** scored two of the British tries. The third drew more than **30,000** people. The Australian captain was **Bob Fulton**, who had been born just outside Warrington, and had moved to the other side of the world at the age of four. Warrington had already beaten his team earlier in the tour, which must have been awkward for his relations. It was another **ten years** before Britain won a test against Australia.",
+      "wiki": "1978 Kangaroo tour of Great Britain and France",
+      "youtube": "1978 Kangaroo tour Great Britain Australia rugby league",
+      "source": "https://en.wikipedia.org/wiki/1978_Kangaroo_tour_of_Great_Britain_and_France",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in the United Kingdom",
+        "Bob Fulton"
+      ]
+    },
+    {
+      "id": "1978-11-18-rat-trap",
+      "date": "1978-11-18",
+      "topic": "music",
+      "text": "18 November saw the **Boomtown Rats** at number one with ***Rat Trap***, the first record by a punk or new wave group to get there. They had ended the seven-week reign of *Summer Nights*. On *Top of the Pops* the singer, **Bob Geldof**, began by tearing up pictures of **John Travolta** and **Olivia Newton-John**. He then mimed the saxophone solo on a **candelabra**, because the Musicians' Union would not let him pretend to play a saxophone. The song is about a boy named Billy, in a town with nowhere to go. Geldof had once worked as a **slaughterman**, which he gave up for writing about music.",
+      "wiki": "Rat Trap",
+      "youtube": "Boomtown Rats Rat Trap Top of the Pops 1978",
+      "source": "https://en.wikipedia.org/wiki/Rat_Trap",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in British music",
+        "Bob Geldof"
+      ]
+    },
+    {
+      "id": "1978-11-21-garea-and-zbyszko",
+      "date": "1978-11-21",
+      "topic": "wrestling",
+      "text": "21 November saw **Tony Garea** and **Larry Zbyszko** beat the **Yukon Lumberjacks** and become tag team champions of the World Wide Wrestling Federation. The Lumberjacks, **Pierre** and **Eric**, wore checked shirts, and had taken the title at Madison Square Garden in **June**. Garea came from New Zealand. Zbyszko had started in Pittsburgh, had been taught by **Bruno Sammartino**, and was regarded as a very nice young man. He remained one until 1980, when he hit his teacher over the head with a wooden **chair**, and became famous. The Lumberjacks went back to wherever it is that lumberjacks **go**.",
+      "wiki": "1978 in professional wrestling",
+      "youtube": "Tony Garea Larry Zbyszko WWWF tag team champions 1978",
+      "source": "https://en.wikipedia.org/wiki/1978_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Larry Zbyszko",
+        "Tony Garea"
+      ]
+    },
+    {
+      "id": "1978-11-27-harvey-milk",
+      "date": "1978-11-27",
+      "topic": "politics",
+      "text": "27 November saw **Harvey Milk** and the mayor, **George Moscone**, shot dead at the City Hall in **San Francisco**. Milk had been elected to the city's board the year before, and was the first openly gay man to hold public office in California. The killer was **Dan White**, a former member of the board, who had cast the only vote against Milk's law on equal treatment for gay people. In May a jury found him guilty only of **manslaughter**, after hearing that he had been depressed, and living on junk food. It became known as the **Twinkie** defence, after a small yellow cake. Milk had made a tape to be played if he was **assassinated**.",
+      "wiki": "Harvey Milk",
+      "youtube": "Harvey Milk George Moscone 1978 news Dianne Feinstein",
+      "source": "https://en.wikipedia.org/wiki/Harvey_Milk",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-11-29-viv-anderson",
+      "date": "1978-11-29",
+      "topic": "sport",
+      "text": "29 November saw **Viv Anderson** become the first black footballer to play for the senior **England** team, against Czechoslovakia at Wembley. He was 22, and the right-back of **Nottingham Forest**, the champions. Black players at the time were abused by whole sections of the crowd as a matter of course, and Anderson had often been pelted with **bananas**. He had become a regular in the team under **Brian Clough**, when it was still in the Second Division. He went on to win two European Cups. The people with the bananas did not win **anything**.",
+      "wiki": "Viv Anderson",
+      "youtube": "Viv Anderson England debut 1978 Czechoslovakia",
+      "source": "https://en.wikipedia.org/wiki/Viv_Anderson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1978 in the United Kingdom",
+        "1978–79 in English football"
+      ]
+    },
+    {
+      "id": "1978-11-30-the-times-stops",
+      "date": "1978-11-30",
+      "topic": "business",
+      "text": "30 November saw ***The Times*** published for the last time for almost a year. The management, the **Thomson** Corporation, was in dispute with the print **unions**, and shut the paper down rather than go on as it was. The ***Sunday Times*** went with it. The presses did not start again until **November 1979**, and the owners sold the paper to **Rupert Murdoch** a little over a year after that. Readers had to manage without the crossword, the letters and the announcements of births and deaths. It must have been some time before all of them found out who had **died**.",
+      "wiki": "The Times",
+      "youtube": "The Times newspaper shutdown 1978 1979",
+      "source": "https://en.wikipedia.org/wiki/The_Times",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19781119/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rat Trap",
+          "by": "The Boomtown Rats"
+        },
+        {
+          "pos": 2,
+          "title": "Hopelessly Devoted to You",
+          "by": "Olivia Newton-John"
+        },
+        {
+          "pos": 3,
+          "title": "My Best Friend's Girl",
+          "by": "The Cars"
+        },
+        {
+          "pos": 4,
+          "title": "Da Ya Think I'm Sexy?",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 5,
+          "title": "Pretty Little Angel Eyes",
+          "by": "Showaddywaddy"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (17–19 November 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 November 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19781117&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Force 10 from Navarone",
+          "by": "£120,500, new"
+        },
+        {
+          "pos": 2,
+          "title": "Heaven Can Wait",
+          "by": "£112,545, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Death on the Nile",
+          "by": "£55,975, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "The Cat from Outer Space",
+          "by": "£46,708, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Power Play",
+          "by": "£16,788, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Slot Racers",
+    "developer": "Warren Robinett",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Action",
+    "headline": "Shooting round corners",
+    "gameplay": "Two cars drive about in a **maze**, and each tries to hit the other with a missile. The walls are square and the streets are narrow, and there are several different towns to choose from. It is a tank battle, except that the tanks go round the corners smoothly. A hit is worth a point, and the first to **25** wins. There were going to be police cars, with blinking lights, but they did not fit. It has to be played by two people, and there is no way of beating it by practising quietly on your own.",
+    "reception": "The designer himself thought that it was only **all right**.",
+    "impact": "It was **Robinett's** first game for Atari, where it was known as ***Traffic***. His next was ***Adventure***, in which he hid his own name.",
+    "wiki": "Slot Racers",
+    "youtube": "Slot Racers Atari 2600 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Slot_Racers",
+    "also": [
+      "Adventure (1980 video game)"
+    ]
+  }
+};
+window.ALL_DATA['1978-12'] = {
+  "month": "1978-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1978-12-08-golda-meir",
+      "date": "1978-12-08",
+      "topic": "deaths",
+      "text": "8 December saw the death of **Golda Meir**, at 80, in Jerusalem. She had been the prime minister of **Israel** from 1969 to 1974, and the only woman to have done the job. She was born in **Kiev**, and grew up in Milwaukee, where she trained as a teacher. In 1921 she and her husband moved to Palestine to live on a **kibbutz**. She was one of the two women who signed the declaration of independence. She resigned after the **Yom Kippur War** of 1973, for which the country had not been ready. She had been Israel's minister of labour and its foreign minister, and had been trying to retire for some **time**.",
+      "wiki": "Golda Meir",
+      "youtube": "Golda Meir prime minister Israel interview",
+      "source": "https://en.wikipedia.org/wiki/Golda_Meir",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-12-08-kung-fu-against-el-idolo",
+      "date": "1978-12-08",
+      "topic": "wrestling",
+      "text": "8 December saw **EMLL** in Mexico City hold its last big show of the year, called ***Juicio Final***, or **Final Judgement**. At the top of the bill two men wrestled for their **masks**. **Kung Fu** beat **El Ídolo**, who had to take his off, and show his face to the crowd. In Mexico a wrestler may keep his mask on for his entire career, in the ring, in the street and at the dentist's. When he loses it he is never quite so interesting **again**. *El Ídolo* means **the idol**. He had been one until that evening.",
+      "wiki": "1978 in professional wrestling",
+      "youtube": "Kung Fu luchador El Idolo mask match 1978",
+      "source": "https://en.wikipedia.org/wiki/1978_in_professional_wrestling",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1978-12-10-peter-mitchell",
+      "date": "1978-12-10",
+      "topic": "science",
+      "text": "10 December saw **Peter Mitchell** receive the **Nobel Prize** for Chemistry, for working out how living cells get their energy. His theory was that it depends on **protons** being pumped across a membrane, rather like water into a reservoir. In 1963 he resigned from Edinburgh University, in ill health and with little support from above. He supervised the restoration of a mansion near **Bodmin** in Cornwall, turned a good part of it into a private laboratory, and carried on there with his colleague **Jennifer Moyle**. The Swedes caught up with him in the **end**.",
+      "wiki": "Peter D. Mitchell",
+      "youtube": "Peter Mitchell Nobel Prize 1978 chemiosmosis",
+      "source": "https://en.wikipedia.org/wiki/Peter_D._Mitchell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-12-11-lufthansa-heist",
+      "date": "1978-12-11",
+      "topic": "politics",
+      "text": "11 December saw a gang of robbers steal about **$5.9 million** in cash and jewels from the **Lufthansa** cargo building at Kennedy Airport in New York, the largest cash robbery that there had been in America. A **bookmaker** had told them where to look, and an airport worker had helped with the plan. The man thought to have been behind it was **James Burke**, an associate of the Mafia, who was never charged with it. Instead, a number of the people who had taken part were murdered. The film ***Goodfellas*** tells the story. One man was convicted, the one from the airport. The money has never been **found**.",
+      "wiki": "Lufthansa heist",
+      "youtube": "Lufthansa heist 1978 Goodfellas documentary",
+      "source": "https://en.wikipedia.org/wiki/Lufthansa_heist",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1978-12-15-superman",
+      "date": "1978-12-15",
+      "topic": "film",
+      "text": "15 December saw ***Superman*** open in Britain, and take **£1,001,289** in its first weekend. **Christopher Reeve**, played both the hero and **Clark Kent**, the reporter whom no one suspects, and made them seem like two different men. **Margot Kidder** was Lois Lane, and **Gene Hackman** the villain. **Marlon Brando** was paid a reported three million to be Superman's father. **Richard Donner** directed. At **$55 million** it was the most expensive film that had been made, and a good part of it was shot at **Pinewood**. The producers had already spent **two million** in Rome, finding out how not to make a man **fly**.",
+      "wiki": "Superman (1978 film)",
+      "youtube": "Superman 1978 trailer Christopher Reeve",
+      "source": "https://en.wikipedia.org/wiki/Superman_(1978_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1978-12-21-bbc-goes-dark",
+      "date": "1978-12-21",
+      "topic": "film",
+      "text": "21 December saw both **BBC** television channels go off the air, four days before Christmas, because of a strike over pay. The radio staff joined in the next day, and the four national networks had to be combined into **one**, so that listeners to Radio 1 and Radio 3 found out what the others had been listening to. The two sides went to **ACAS**, the government's conciliation service, and reached an agreement. BBC1 was back by three o'clock on the **Saturday** afternoon, in time for Christmas. ITV viewers in **Yorkshire** were not so lucky. Another strike had taken their station off on 17 December, and it did not return until **January**.",
+      "wiki": "1978 in British television",
+      "youtube": "BBC strike December 1978 blank screen",
+      "source": "https://en.wikipedia.org/wiki/1978_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1978-12-23-marys-boy-child",
+      "date": "1978-12-23",
+      "topic": "music",
+      "text": "23 December saw **Boney M.** at number one for Christmas with ***Mary's Boy Child – Oh My Lord***. The first half was a carol from the 1950s by **Jester Hairston**, and had been a hit for **Harry Belafonte**. The second half was new. It was on top for four weeks, and has sold nearly **1.9 million** copies in Britain. It was the group's second enormous seller of the year, after *Rivers of Babylon*, and both were on religious subjects. When Hairston was told how well it had done, he said that it was tremendous for an old **fogey** like him. He was 78.",
+      "wiki": "Mary's Boy Child – Oh My Lord",
+      "youtube": "Boney M Mary's Boy Child Oh My Lord 1978",
+      "source": "https://en.wikipedia.org/wiki/Mary's_Boy_Child_–_Oh_My_Lord",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Mary's Boy Child",
+        "1978 in British music"
+      ]
+    },
+    {
+      "id": "1978-12-23-malcolm-caldwell",
+      "date": "1978-12-23",
+      "topic": "deaths",
+      "text": "23 December saw the murder of **Malcolm Caldwell**, a Scottish university lecturer, in **Phnom Penh**. He was one of the staunchest Western defenders of the **Khmer Rouge**, whose rule in Cambodia was a **genocide**, and made light of the reports of mass executions. He was allowed in with two journalists, **Elizabeth Becker** and **Richard Dudman**, and on 22 December had a private talk with the leader, **Pol Pot**. He came back euphoric. That night he was shot dead in the guest house. It has never been established who gave the order. Two days later **Vietnam** invaded, and put an end to the **regime**.",
+      "wiki": "Malcolm Caldwell",
+      "youtube": "Malcolm Caldwell Cambodia 1978 Pol Pot",
+      "source": "https://en.wikipedia.org/wiki/Malcolm_Caldwell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Cambodian–Vietnamese War"
+      ]
+    },
+    {
+      "id": "1978-12-25-sound-of-music-on-tv",
+      "date": "1978-12-25",
+      "topic": "film",
+      "text": "25 December saw BBC1 show ***The Sound of Music*** for the first time on British television, thirteen years after it had opened in the cinemas. **Julie Andrews** is a nun who is not very good at it, and goes to work for a widower with seven children and a **whistle**. A strike had put the BBC off the air until two days before, and it had been touch and go. ITV replied with **Sean Connery** in *Diamonds Are Forever*, which was also new to television. In a house with one set, an entire family had to agree on it. The nuns have been back on a good many **Christmases** since.",
+      "wiki": "1978 in British television",
+      "youtube": "The Sound of Music BBC1 Christmas 1978",
+      "source": "https://en.wikipedia.org/wiki/1978_in_British_television",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1978-12-28-the-sweeney-ends",
+      "date": "1978-12-28",
+      "topic": "film",
+      "text": "28 December saw the last episode of ***The Sweeney***, ITV's series about the **Flying Squad**, the branch of the Metropolitan Police that deals with armed robbers. The name is rhyming slang, from *Sweeney Todd*. **John Thaw** played Detective Inspector **Jack Regan**, who drank, shouted and broke most of the rules, and **Dennis Waterman** was his sergeant, **George Carter**. It had begun in **1975**, at a time when real officers of the squad were in trouble for taking **bribes**, and did not pretend that policemen were saints. There were also two films. Thaw later went back to the police as **Inspector Morse**, and listened to **opera**.",
+      "wiki": "The Sweeney",
+      "youtube": "The Sweeney 1978 last episode Jack Regan",
+      "source": "https://en.wikipedia.org/wiki/The_Sweeney",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1978 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19781217/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mary's Boy Child – Oh My Lord",
+          "by": "Boney M."
+        },
+        {
+          "pos": 2,
+          "title": "Y.M.C.A.",
+          "by": "Village People"
+        },
+        {
+          "pos": 3,
+          "title": "A Taste of Aggro",
+          "by": "The Barron Knights"
+        },
+        {
+          "pos": 4,
+          "title": "Too Much Heaven",
+          "by": "Bee Gees"
+        },
+        {
+          "pos": 5,
+          "title": "You Don't Bring Me Flowers",
+          "by": "Barbra Streisand and Neil Diamond"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 December 1978)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 December 1978 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19781215&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Superman",
+          "by": "£1,001,289, new"
+        },
+        {
+          "pos": 2,
+          "title": "Watership Down",
+          "by": "£354,645, new"
+        },
+        {
+          "pos": 3,
+          "title": "Piranha",
+          "by": "£47,096, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Heaven Can Wait",
+          "by": "£20,546, week 8"
+        },
+        {
+          "pos": 5,
+          "title": "Force 10 from Navarone",
+          "by": "£6,602, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Star Fire",
+    "developer": "Technical Magic",
+    "publisher": "Exidy",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "A seat of your own",
+    "gameplay": "You are at the controls of a spaceship, looking out through the front window. Enemy ships come at you out of the dark, and you have to keep them in the middle of the sights for long enough to shoot. The lasers get too hot if they are fired without a break. The version to look for was a **cockpit**, with a seat in it, which shut out the rest of the arcade. The enemy fighters look remarkably like the ones in ***Star Wars***. No one at the time seems to have asked permission for **that**.",
+    "reception": "It was the first arcade game with a **cockpit** that the player could sit in, closed off from the outside.",
+    "impact": "It was also the first to let the best players sign their **initials** next to the score. Hardly any have done without it since.",
+    "wiki": "Star Fire",
+    "youtube": "Star Fire 1978 Exidy arcade gameplay",
+    "source": "https://en.wikipedia.org/wiki/Star_Fire"
+  }
+};
 window.ALL_DATA['1979-01'] = {
   "month": "1979-01",
   "region": "UK",
