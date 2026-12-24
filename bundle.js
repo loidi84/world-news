@@ -1,5 +1,3377 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1986-01'] = {
+  "month": "1986-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-01-04-phil-lynott",
+      "date": "1986-01-04",
+      "topic": "deaths",
+      "text": "4 January saw **Phil Lynott** die, in hospital in **Salisbury**, at the age of 36. He was the singer and the bass player in **Thin Lizzy**, and he wrote most of the songs as well. He was born in the West Midlands, and grew up in Dublin with his grandparents. The band was called after a character in *The **Dandy***, by the name of Tin Lizzie. They had broken up a few years before. He had been taking heroin, and it was blood poisoning and then pneumonia that killed him. That year the others got together again for one night, with **Bob Geldof** doing the singing.",
+      "wiki": "Phil Lynott",
+      "youtube": "Phil Lynott Thin Lizzy The Boys Are Back in Town live",
+      "source": "https://en.wikipedia.org/wiki/Phil_Lynott",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1986-01-04-christopher-isherwood",
+      "date": "1986-01-04",
+      "topic": "deaths",
+      "text": "4 January saw **Christopher Isherwood** die, at his house in Santa Monica, at the age of 81. He was an Englishman, the son of an army officer, and he had gone to live in **Berlin** at the beginning of the 1930s, in time to see what was coming. *Goodbye to **Berlin*** has Sally Bowles in it. First it was made into a play, and then the play was made into a musical, and then *Cabaret* was made into a film, and each time there was a little less of him in it. He left for America with **W. H. Auden** in 1939, and he had been there ever since. He also wrote *A Single **Man***.",
+      "wiki": "Christopher Isherwood",
+      "youtube": "Christopher Isherwood interview Berlin Cabaret",
+      "source": "https://en.wikipedia.org/wiki/Christopher_Isherwood",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-01-09-heseltine-walks-out",
+      "date": "1986-01-09",
+      "topic": "politics",
+      "text": "9 January saw **Michael Heseltine** pick up his papers and walk out of the Cabinet. He was the Defence Secretary, and it was over **helicopters**. Westland was the last firm in Britain that made them, and it was in trouble. Mrs Thatcher was content for the Americans to rescue it, and he wanted it to be done by Europeans. She said that from now on anything he said about it must be **approved** first. So he went. Somebody then turned out to have leaked a letter in order to do him down, and **Leon Brittan** had to go too, on the 24th. Heseltine did not go away. He came back for her in **1990**.",
+      "wiki": "Westland affair",
+      "youtube": "Michael Heseltine resigns Westland 1986 news",
+      "source": "https://en.wikipedia.org/wiki/Westland_affair",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Michael Heseltine",
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-01-09-blackadder-ii",
+      "date": "1986-01-09",
+      "topic": "film",
+      "text": "9 January saw ***Blackadder*** come back to BBC1 for a second time, and somebody had thought it over. **Ben Elton** now wrote it with Richard Curtis. The first one had been filmed mostly out of doors, and this one was done in a studio, with only one day of filming **outside**. Rowan Atkinson's Edmund had been an idiot, with a clever servant. Now he was the clever one, and it was Tony Robinson's **Baldrick** who was the idiot. Miranda Richardson was the Queen, and was apt to have people's heads off. On the same evening, on the other side of the BBC, **Jim Hacker** had just become Prime Minister.",
+      "wiki": "Blackadder II",
+      "youtube": "Blackadder II Bells Rowan Atkinson",
+      "source": "https://en.wikipedia.org/wiki/Blackadder_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Yes Minister",
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-01-10-lovejoy",
+      "date": "1986-01-10",
+      "topic": "film",
+      "text": "10 January saw the first of ***Lovejoy***, on BBC1. **Ian McShane** was the antiques dealer, in East Anglia, and he was not to be trusted, except about antiques. He was what the trade calls a **divvy**, who could walk into a room full of old rubbish and know which was the real thing. He would also turn round and tell you about it, straight into the camera. The books were by a man who called himself Jonathan **Gash**. It did quite well, and the BBC then did nothing at all about it for five **years**. It came back in January 1991, and that time it went on until the end of 1994. There were 71 of them.",
+      "wiki": "Lovejoy (TV series)",
+      "youtube": "Lovejoy Ian McShane 1986 series 1",
+      "source": "https://en.wikipedia.org/wiki/Lovejoy_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-01-12-catchphrase",
+      "date": "1986-01-12",
+      "topic": "film",
+      "text": "12 January saw ***Catchphrase*** begin, on ITV, with **Roy Walker**. It was an American idea that had not lasted long in America. The players looked at a cartoon, and had to say what the phrase was. It was all done with a **computer**, which was quite something at the time, and there was a small golden robot, called Mr **Chips**. He came from Belfast, Mr Walker did, and he was very kind to people who got it wrong. In 1994 there was a puzzle about a snake charmer that came out looking like something else, and the whole studio had to stop. It ended in the early 2000s, and came back in **2013**.",
+      "wiki": "Catchphrase (British game show)",
+      "youtube": "Catchphrase Roy Walker 1986 Mr Chips",
+      "source": "https://en.wikipedia.org/wiki/Catchphrase_(British_game_show)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-01-20-channel-tunnel-announced",
+      "date": "1986-01-20",
+      "topic": "politics",
+      "text": "20 January saw Britain and France say that they were going to build a **tunnel**. People had been talking about it since the days of Napoleon, and had once or twice begun. This time Mrs **Thatcher** would not pay for it, and it was to be done with private money. Most people would have liked to drive through. But somebody would have had to get rid of the fumes, and there was a worry that drivers would go into a sort of **trance**, and so it was to be trains. They said that it would be open by the early 1990s, and it was 1994. A **treaty** was signed the next month, at Canterbury.",
+      "wiki": "Channel Tunnel",
+      "youtube": "Channel Tunnel announcement 1986 Thatcher Mitterrand Lille",
+      "source": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-01-24-voyager-uranus",
+      "date": "1986-01-24",
+      "topic": "science",
+      "text": "24 January saw ***Voyager 2*** go past **Uranus**. Nothing had ever been there before, and nothing has been back. It had been sent off in 1977, because the outer planets were going to be lined up in a way that they seldom are, so that each of them could be used to swing it along to the next. It had done Jupiter and Saturn. It went by at 81,500 **kilometres** above the clouds. The planet is tipped right over on its side. *Voyager* found eleven **moons** that nobody had known about, and then it went on to **Neptune**, and was there in 1989. After that it left the Solar System **altogether**.",
+      "wiki": "Voyager 2",
+      "youtube": "Voyager 2 Uranus flyby 1986",
+      "source": "https://en.wikipedia.org/wiki/Voyager_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Uranus"
+      ]
+    },
+    {
+      "id": "1986-01-25-wapping",
+      "date": "1986-01-25",
+      "topic": "business",
+      "text": "25 January saw Rupert **Murdoch** get his Sunday newspapers out without the printers. They had gone on strike the day before, and he had **sacked** them all. While they had been talking to him he had been quietly fitting out a new works at **Wapping**, with computers, where a journalist could type a story straight in. There was wire all round it. For a year there were thousands of people outside in the evenings, trying to stop the lorries, and hundreds of policemen were hurt. Not one day's **papers** were lost. The unions gave up in February 1987. Before long the other newspapers had left **Fleet Street** as well.",
+      "wiki": "Wapping dispute",
+      "youtube": "Wapping dispute 1986 Murdoch print unions news",
+      "source": "https://en.wikipedia.org/wiki/Wapping_dispute",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-01-26-super-bowl-bears",
+      "date": "1986-01-26",
+      "topic": "sport",
+      "text": "26 January saw the **Chicago Bears** win the Super Bowl, in New Orleans, and beat the New England Patriots 46–10. Channel 4 showed it live, late at night, and there were people here who had got to know the rules. They had certainly got to know William **Perry**. He was so big that he was called the **Refrigerator**. His job was to stop the other side, but when the Bears were close to the line they would sometimes give him the ball instead, and nobody could do very much about it. He scored in this one too. The team had already made a rap **record** about how good they were. They have not won it since.",
+      "wiki": "Super Bowl XX",
+      "youtube": "Super Bowl XX Chicago Bears 1986 highlights Refrigerator Perry",
+      "source": "https://en.wikipedia.org/wiki/Super_Bowl_XX",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-01-28-challenger",
+      "date": "1986-01-28",
+      "topic": "science",
+      "text": "28 January saw the Space Shuttle ***Challenger*** break up, 73 seconds after it had taken off, and all seven of the crew were killed. One of them was **Christa McAuliffe**, who was a schoolteacher, and was going to give lessons from space. So a great many more people than usual were taking an **interest**. It was very cold that morning at Cape Canaveral. There was a rubber **seal** in one of the rockets, and it failed. The engineers at the firm that made the rocket had been worried about what the cold would do to it, and had said **so**. The BBC broke the news here on *Newsround*. There were no more flights for over two **years**.",
+      "wiki": "Space Shuttle Challenger disaster",
+      "youtube": "Challenger disaster 1986 news report",
+      "source": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-01-31-pet-shop-boys-west-end-girls",
+      "date": "1986-01-31",
+      "topic": "music",
+      "text": "31 January saw ***West End Girls*** still about the charts, after two weeks at No. 1. It was by the **Pet Shop Boys**, and hardly anybody knew who they were. **Neil Tennant** had lately been working on *Smash Hits*, writing about other people's records. He talked it more than sang it. **Chris Lowe** stood at the back, in a hat, and did not look as if he was enjoying himself. They had put it out before, in 1984, and it had not done anything here. Tennant said that he had taken something from T. S. **Eliot**, and *The Waste Land*, with all the different voices. It went to No. 1 in America too, in **May**.",
+      "wiki": "West End Girls",
+      "youtube": "Pet Shop Boys West End Girls 1986 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/West_End_Girls",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Pet Shop Boys",
+        "1986 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19860112/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "West End Girls",
+          "by": "Pet Shop Boys"
+        },
+        {
+          "pos": 2,
+          "title": "The Sun Always Shines on TV",
+          "by": "a-ha"
+        },
+        {
+          "pos": 3,
+          "title": "Hit That Perfect Beat",
+          "by": "Bronski Beat"
+        },
+        {
+          "pos": 4,
+          "title": "Walk of Life",
+          "by": "Dire Straits"
+        },
+        {
+          "pos": 5,
+          "title": "You Little Thief",
+          "by": "Feargal Sharkey"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 5 January, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-01-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Commando",
+          "by": "Elite Systems / Capcom"
+        },
+        {
+          "pos": 2,
+          "title": "Yie Ar Kung-Fu",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 3,
+          "title": "They Sold a Million",
+          "by": "Ocean / The Hit Squad"
+        },
+        {
+          "pos": 4,
+          "title": "Rambo",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Elite",
+          "by": "Firebird"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (10–12 January 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 10–12 January 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19860110&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Back to the Future",
+          "by": "£891,719, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "A Chorus Line",
+          "by": "£481,159, new"
+        },
+        {
+          "pos": 3,
+          "title": "National Lampoon's European Vacation",
+          "by": "£237,139, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Legend",
+          "by": "£67,876, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Silverado",
+          "by": "£47,471, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Uridium",
+    "developer": "Andrew Braybrook",
+    "publisher": "Hewson Consultants",
+    "platforms": [
+      "Commodore 64",
+      "ZX Spectrum",
+      "Amstrad CPC",
+      "BBC Micro"
+    ],
+    "genre": "Shoot ’em up",
+    "headline": "Upside Down over the Dreadnought",
+    "gameplay": "There is a **dreadnought**, a spaceship so big that it is a landscape, and you are in a very small one going across the top of it. It goes by at a tremendous rate, and it does so smoothly, which nobody had seen a Commodore do. You can turn round in an instant, in a roll. There are **walls** to be missed, some of which you get through only by flying on your side. When you have done enough damage there is a signal to **land**. There are fifteen of these ships, and each of them is called after a metal.",
+    "reception": "*Zzap!64* gave it 94 per cent, and it was No. 1 in the **chart** for all computers, early in the year.",
+    "impact": "It was voted the best arcade-style game of 1986 at the Golden **Joysticks**. The fifteenth metal, Uridium, does not exist, although the man who made it up had thought that it did.",
+    "wiki": "Uridium",
+    "youtube": "Uridium Commodore 64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Uridium"
+  }
+};
+window.ALL_DATA['1986-02'] = {
+  "month": "1986-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-02-07-baby-doc-flees",
+      "date": "1986-02-07",
+      "topic": "politics",
+      "text": "7 February saw **Jean-Claude Duvalier** leave Haiti, before it was light, in an American aeroplane. He was known as Baby **Doc**. His father had been Papa Doc, and when he died, in 1971, the boy had been made President for life, at 19. Thousands of people had been tortured and killed under the two of them, and a great many more had got away. He had cost the country an enormous **wedding**. The Americans had said a week earlier that he was already gone, but he had only got as far as the road to the airport. He went to live in **France**. In 2011 he suddenly came back, and said that he wished to **help**.",
+      "wiki": "Jean-Claude Duvalier",
+      "youtube": "Jean-Claude Duvalier flees Haiti 1986 news",
+      "source": "https://en.wikipedia.org/wiki/Jean-Claude_Duvalier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Haiti"
+      ]
+    },
+    {
+      "id": "1986-02-08-savage-intercontinental-title",
+      "date": "1986-02-08",
+      "topic": "wrestling",
+      "text": "8 February saw **Randy Savage** win the Intercontinental title, at the Boston Garden, from **Tito Santana**. He had not been with the WWF for very long. He had something hidden in his **tights**, and when nobody was looking he got it out, and hit Santana with it. The referee was Danny **Davis**, who did not see a thing, or so he said. Savage kept the title for over a **year**, until *WrestleMania III*. Santana had wrestled in the very first match at the very first *WrestleMania*, and he was in the first **nine** of them.",
+      "wiki": "Tito Santana",
+      "youtube": "Randy Savage vs Tito Santana Boston Garden February 1986",
+      "source": "https://en.wikipedia.org/wiki/Tito_Santana",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Randy Savage"
+      ]
+    },
+    {
+      "id": "1986-02-08-every-second-counts",
+      "date": "1986-02-08",
+      "topic": "film",
+      "text": "8 February saw ***Every Second Counts*** begin, on BBC1, on Saturday evenings. The **BBC** did not hand out much in the way of money, and so the players won seconds instead. **Paul Daniels** asked the questions. There were three married couples. One of each pair got into what was called the driver's seat, and each right answer was worth two of these seconds, and later on **four**. Whoever had the most took them on to the end, where they sat and watched them all run away again. It was an American idea. Here it went on until 1993. He was doing a magic **show** for them as well, for most of that time.",
+      "wiki": "Every Second Counts (British game show)",
+      "youtube": "Every Second Counts Paul Daniels BBC1 1986",
+      "source": "https://en.wikipedia.org/wiki/Every_Second_Counts_(British_game_show)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Paul Daniels"
+      ]
+    },
+    {
+      "id": "1986-02-09-halleys-comet",
+      "date": "1986-02-09",
+      "topic": "science",
+      "text": "9 February saw **Halley's Comet** go round the back of the Sun, and that was the trouble with it. It comes once in about 76 years, and everybody had been told about it since they were small. In **1910** it had been magnificent. This time the Earth was on one side of the Sun and the comet was on the other. It was the worst **view** that there had been for two thousand years. People stood about in cold gardens, and were shown a smudge. It did better in the southern half of the world. It will be round again in the summer of **2061**, and that is supposed to be a good one.",
+      "wiki": "Halley's Comet",
+      "youtube": "Halley's Comet 1986 BBC Patrick Moore",
+      "source": "https://en.wikipedia.org/wiki/Halley's_Comet",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1986-02-11-sharansky-freed",
+      "date": "1986-02-11",
+      "topic": "politics",
+      "text": "11 February saw **Anatoly Sharansky** walk across the **Glienicke Bridge**, out of East Germany and into West Berlin. He came from Ukraine. He was one of the people who had asked to go and live in Israel, and had been refused, and the Russians had put him in **prison**, for nine years, as an American spy. His wife, Avital, had been going round the world asking people for help ever since. He was let out as part of a swap. In Israel he took the name of **Natan**. In prison he had kept himself going by playing chess in his mind. Ten years later he beat Garry **Kasparov**, who had been playing several people at once.",
+      "wiki": "Natan Sharansky",
+      "youtube": "Anatoly Sharansky Glienicke Bridge 1986 news",
+      "source": "https://en.wikipedia.org/wiki/Natan_Sharansky",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-02-11-frank-herbert",
+      "date": "1986-02-11",
+      "topic": "deaths",
+      "text": "11 February saw **Frank Herbert** die, in Madison, Wisconsin, at the age of 65. He wrote ***Dune***. He had been a newspaperman, and had gone out to write something about sand dunes in Oregon, and never got to the end of it. He worked on the book for years. It is very long, and it has got maps, and twenty **publishers** sent it back. The one that took it was known chiefly for car repair **manuals**. It has sold in millions. He wrote five more, and was going to write a seventh. There were people who thought that he was starting a religion, and he had to ask them not **to**.",
+      "wiki": "Frank Herbert",
+      "youtube": "Frank Herbert Dune interview",
+      "source": "https://en.wikipedia.org/wiki/Frank_Herbert",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dune (novel)"
+      ]
+    },
+    {
+      "id": "1986-02-16-billy-ocean-tough",
+      "date": "1986-02-16",
+      "topic": "music",
+      "text": "16 February saw **Billy Ocean** at No. 1, for the second of four weeks, with *When the Going Gets **Tough**, the Tough Get Going*. It came out of a film, *The Jewel of the Nile*, and the stars of the film had put on white suits to be the backing singers. They were Michael **Douglas**, Kathleen Turner and Danny DeVito, who was pretending to play the saxophone. It was a very good video. *Top of the Pops* was not allowed to show it, as they were not in the **union**. Ocean had been a tailor. He came from Trinidad, and grew up in London, and it was his only No. 1 **here**.",
+      "wiki": "When the Going Gets Tough, the Tough Get Going (song)",
+      "youtube": "Billy Ocean When the Going Gets Tough the Tough Get Going 1986 video",
+      "source": "https://en.wikipedia.org/wiki/When_the_Going_Gets_Tough,_the_Tough_Get_Going_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Billy Ocean"
+      ]
+    },
+    {
+      "id": "1986-02-20-mir-launched",
+      "date": "1986-02-20",
+      "topic": "science",
+      "text": "20 February saw the Russians put up the first piece of ***Mir***. It means peace, and it also means the world. It was the first space station to be built in orbit, bit by bit, and there were to be **seven** bits by the time they had finished, ten years later. It was only supposed to be up there for five years, and it was fifteen. There was a **fire** on it, in 1997, and the same year a supply ship ran into it. One man, Valeri **Polyakov**, stayed for 437 days without a break, and that is still the longest anybody has done. By then it belonged to **Russia**. It was brought down into the Pacific in 2001.",
+      "wiki": "Mir",
+      "youtube": "Mir space station launch 1986",
+      "source": "https://en.wikipedia.org/wiki/Mir",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Valeri Polyakov"
+      ]
+    },
+    {
+      "id": "1986-02-25-marcos-flees",
+      "date": "1986-02-25",
+      "topic": "politics",
+      "text": "25 February saw Ferdinand **Marcos** lose the Philippines, after twenty years, and hardly a shot had been fired. He had called an election, and said that he had won it. **Corazon Aquino** said that she had. Her husband had been murdered in 1983, getting off an aeroplane. Part of the army changed sides, and shut itself up in a barracks, and when Marcos sent the tanks there were a million or two **people** in the road, with nuns at the front. The tanks stopped. That morning there were two **presidents** sworn in, a little way apart. By the evening he was off to Hawaii. His wife had left a great many **shoes**.",
+      "wiki": "People Power Revolution",
+      "youtube": "People Power Revolution 1986 Marcos Aquino news",
+      "source": "https://en.wikipedia.org/wiki/People_Power_Revolution",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Imelda Marcos"
+      ]
+    },
+    {
+      "id": "1986-02-28-olof-palme-shot",
+      "date": "1986-02-28",
+      "topic": "politics",
+      "text": "28 February saw **Olof Palme**, the Prime Minister of Sweden, shot dead in the street in **Stockholm**. He was walking home from the cinema with his wife. He often went out without a bodyguard, as he did not see why he should not. Nobody had killed a Swedish leader since a king, in **1792**. There was one man who was sent to prison for it, and then let out again on appeal, and there have been more theories than anybody can count. It was gone into for 34 **years**. In 2020 the prosecutors said that they thought they knew who it was, but he had died twenty years **before**.",
+      "wiki": "Olof Palme",
+      "youtube": "Olof Palme assassination 1986 news report",
+      "source": "https://en.wikipedia.org/wiki/Olof_Palme",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Assassination of Olof Palme"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19860216/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "When the Going Gets Tough, the Tough Get Going",
+          "by": "Billy Ocean"
+        },
+        {
+          "pos": 2,
+          "title": "Starting Together",
+          "by": "Su Pollard"
+        },
+        {
+          "pos": 3,
+          "title": "Eloise",
+          "by": "The Damned"
+        },
+        {
+          "pos": 4,
+          "title": "Chain Reaction",
+          "by": "Diana Ross"
+        },
+        {
+          "pos": 5,
+          "title": "How Will I Know",
+          "by": "Whitney Houston"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 15 February, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-04_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Yie Ar Kung-Fu",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 2,
+          "title": "Kung Fu Master",
+          "by": "US Gold / Data East"
+        },
+        {
+          "pos": 3,
+          "title": "Formula 1 Simulator",
+          "by": "Mastertronic"
+        },
+        {
+          "pos": 4,
+          "title": "Rock 'n Wrestle",
+          "by": "Melbourne House"
+        },
+        {
+          "pos": 5,
+          "title": "Winter Games",
+          "by": "US Gold / Epyx"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 February 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 February 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19860207&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Rocky IV",
+          "by": "£656,210, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Down and Out in Beverly Hills",
+          "by": "£297,358, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Teen Wolf",
+          "by": "£137,684, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "The Journey of Natty Gann",
+          "by": "£107,871, new"
+        },
+        {
+          "pos": 5,
+          "title": "Lady Jane",
+          "by": "£69,412, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Turbo Esprit",
+    "developer": "Mike Richardson",
+    "publisher": "Durell Software",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64",
+      "Amstrad CPC"
+    ],
+    "genre": "Driving",
+    "headline": "Mirror, Signal, Machine Gun",
+    "gameplay": "You are in a **Lotus**, and there is a gang of drug smugglers somewhere in the town. You can go anywhere you like, which was new. There are four towns, with street maps, and they are full of ordinary people driving about at a sensible speed. They stop at the traffic **lights**. They stop at zebra crossings, to let people over, and go round the roadworks. Your own car has **indicators**, and they work. It is up to you whether you use them, or whether you go through the middle of it all, firing. Lotus helped with the **details**.",
+    "reception": "*Retro Gamer* said, a long while afterwards, that it had been way ahead of its **time**.",
+    "impact": "It is often said to be where *Grand Theft **Auto*** began. The people who say so have sometimes forgotten about the indicators.",
+    "wiki": "Turbo Esprit",
+    "youtube": "Turbo Esprit ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Turbo_Esprit"
+  }
+};
+window.ALL_DATA['1986-03'] = {
+  "month": "1986-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-03-01-bundy-attacks-hogan",
+      "date": "1986-03-01",
+      "topic": "wrestling",
+      "text": "1 March saw **Hulk Hogan** come to grief, on American television, in *Saturday Night's Main Event*. He was the champion of the WWF, and he was just about to finish off the Magnificent **Muraco**. Then King Kong **Bundy** got into the ring. Bundy had no hair at all, and was a very large man indeed, and his way of winning was to fall on people. He did it to Hogan several times over, while Muraco helped. Hogan's **ribs** were said to be broken. A doctor told him to stay at home, and naturally he did not. The two of them were put down for *WrestleMania 2*, a month later, inside a steel **cage**.",
+      "wiki": "King Kong Bundy",
+      "youtube": "Hulk Hogan Muraco King Kong Bundy Saturday Night Main Event 1986",
+      "source": "https://en.wikipedia.org/wiki/King_Kong_Bundy",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "WrestleMania 2",
+        "Saturday Night's Main Event"
+      ]
+    },
+    {
+      "id": "1986-03-01-tommy-farr",
+      "date": "1986-03-01",
+      "topic": "deaths",
+      "text": "1 March saw **Tommy Farr** die, at the age of 73, and it was St David's Day. They called him the **Tonypandy Terror**. He came from Clydach Vale, in the Rhondda. In March 1937 he became the British heavyweight champion, and next he beat Max **Baer**, who had been champion of the world. Then in August he went to New York, to fight **Joe Louis**. Louis had knocked out eight of the last nine men that he had met, and he went on to knock out the next seven. Farr was still there after all fifteen **rounds**. The 50,000 people at Yankee Stadium **booed** when they gave it to Louis.",
+      "wiki": "Tommy Farr",
+      "youtube": "Tommy Farr vs Joe Louis 1937",
+      "source": "https://en.wikipedia.org/wiki/Tommy_Farr",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1986-03-04-today-newspaper",
+      "date": "1986-03-04",
+      "topic": "business",
+      "text": "4 March saw a new newspaper, called ***Today***, and it was in **colour**. It was started by Eddy **Shah**, who had until then been in local papers. Everybody else was still working with hot metal, and black and white photographs. His was done on computers. The colour was a bit peculiar at first, as there was no way of seeing what it would look like until it had been **printed**. Within four months he had had to sell it. Later on **Rupert Murdoch** had it. It lasted until November 1995, and by that time they were all in colour.",
+      "wiki": "Today (UK newspaper)",
+      "youtube": "Today newspaper launch 1986 Eddy Shah colour",
+      "source": "https://en.wikipedia.org/wiki/Today_(UK_newspaper)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in the United Kingdom",
+        "Eddy Shah"
+      ]
+    },
+    {
+      "id": "1986-03-10-ray-milland",
+      "date": "1986-03-10",
+      "topic": "deaths",
+      "text": "10 March saw **Ray Milland** die, in California, at the age of 79. His name was really Alfred Jones, and he came from **Neath**. He had been in the Household Cavalry, and was a very good shot. For years he was in light comedies, with a dinner jacket on. Then in 1945 he was asked to play a man who cannot stop drinking, in *The Lost **Weekend***, and he was afraid that he would make a mess of it. He won an **Oscar**, which nobody born in Wales had ever done, and he said that it was the only part that he was really proud of. In Alfred Hitchcock's *Dial M for Murder* he was trying to get rid of Grace **Kelly**.",
+      "wiki": "Ray Milland",
+      "youtube": "Ray Milland The Lost Weekend 1945 trailer",
+      "source": "https://en.wikipedia.org/wiki/Ray_Milland",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Dial M for Murder"
+      ]
+    },
+    {
+      "id": "1986-03-13-freddie-starr-hamster",
+      "date": "1986-03-13",
+      "topic": "film",
+      "text": "13 March saw the front page of *The **Sun***, and it said FREDDIE STARR ATE MY **HAMSTER**. The story was that he had been staying with friends, and had come in late, and asked for a sandwich, and when nobody would make him one he had used what there was. The hamster was called **Supersonic**. It was not true. He said in his book that he had never so much as nibbled one. The man who had been behind it was the publicist Max **Clifford**, and he was not sorry, as **Starr** had been doing much better ever since. It is one of the most famous headlines there has ever been. Nobody asked what became of Supersonic.",
+      "wiki": "Freddie Starr",
+      "youtube": "Freddie Starr ate my hamster The Sun 1986",
+      "source": "https://en.wikipedia.org/wiki/Freddie_Starr",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-03-14-giotto",
+      "date": "1986-03-14",
+      "topic": "science",
+      "text": "14 March saw a small European spacecraft go right up to **Halley's Comet**. It was called ***Giotto***, after the painter, who had seen the comet in 1301 and is thought to have put it in a picture as the Star of Bethlehem. Nobody had ever seen the solid part of one. It passed within 596 **kilometres**, in the middle of the night, and it was moving so fast that the **dust** alone might have finished it off. Some people had said that it had no chance at all. It was hit, a number of times, and to general surprise it came through. The comet is black, blacker than **coal**, and has a shape like a peanut.",
+      "wiki": "Giotto (spacecraft)",
+      "youtube": "Giotto Halley's Comet 1986 European Space Agency",
+      "source": "https://en.wikipedia.org/wiki/Giotto_(spacecraft)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Halley's Comet"
+      ]
+    },
+    {
+      "id": "1986-03-23-full-members-cup-final",
+      "date": "1986-03-23",
+      "topic": "sport",
+      "text": "23 March saw **Chelsea** beat **Manchester City** 5–4 at Wembley, in a competition that nobody had asked for. English clubs had been banned from Europe, after **Heysel**, and there were gaps to be filled in. So there was the Full Members' Cup. Not many of the big ones would enter it. Both of these teams had played a League match the day before. David **Speedie** got three goals for Chelsea, and Colin Lee got two, and with five minutes left it was 5–1, and people were putting their coats on. Then City scored **three**. One of them was put in by a Chelsea defender, Doug Rougvie, and that spoiled a hat-trick for Mark **Lillis**.",
+      "wiki": "1986 Full Members' Cup final",
+      "youtube": "Chelsea 5-4 Manchester City Full Members Cup final 1986",
+      "source": "https://en.wikipedia.org/wiki/1986_Full_Members'_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-03-24-out-of-africa-oscars",
+      "date": "1986-03-24",
+      "topic": "film",
+      "text": "24 March saw *Out of **Africa*** win seven Oscars, in Los Angeles, and one of them was for best picture. It had Meryl **Streep** and Robert Redford in it, and a lot of Kenya. *The Color **Purple*** had been put up for eleven as well, just the same as *Out of Africa*, and it did not win one. Only one other film had ever done as badly as that. Geraldine **Page** was the best actress, for *The Trip to Bountiful*, after a great many years of being nominated and going home without. The best actor was **William Hurt**, for *Kiss of the Spider Woman*. There were 23 prizes altogether.",
+      "wiki": "58th Academy Awards",
+      "youtube": "58th Academy Awards 1986 Out of Africa Best Picture",
+      "source": "https://en.wikipedia.org/wiki/58th_Academy_Awards",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Geraldine Page",
+        "The Color Purple (1985 film)"
+      ]
+    },
+    {
+      "id": "1986-03-29-cliff-richard-young-ones",
+      "date": "1986-03-29",
+      "topic": "music",
+      "text": "29 March saw **Cliff Richard** go to No. 1 with *Living **Doll***, which was where it had been in 1959. This time he had The **Young Ones** with him, and they shouted all the way through it, and hit things. It was for the first **Comic Relief**. Nobody had expected him to say yes, as he was a very respectable person. It had been written by Lionel **Bart**, and Richard said that he had refused to record it at all, the first time, as it had started out as rock and roll. So they had slowed it down. It was at the top for three weeks, and he got to do a thing that he had last done 27 years **before**.",
+      "wiki": "Living Doll (song)",
+      "youtube": "Cliff Richard and The Young Ones Living Doll 1986",
+      "source": "https://en.wikipedia.org/wiki/Living_Doll_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Comic Relief",
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1986-03-30-james-cagney",
+      "date": "1986-03-30",
+      "topic": "deaths",
+      "text": "30 March saw **James Cagney** die, on his farm in New York State, at the age of 86. It was Easter Sunday. He was not very big, and he was the most frightening man in the pictures. In *The Public **Enemy*** he pushed half a grapefruit into a girl's face. But he had started out as a dancer, and the film that he was proudest of was a musical, *Yankee Doodle **Dandy***, for which he won an Oscar. He never did say 'You dirty **rat**'. The nearest that he ever got was 'you dirty, yellow-bellied rat', in *Taxi!*, in 1932. When he had had enough he went off to look after his cows, for twenty **years**.",
+      "wiki": "James Cagney",
+      "youtube": "James Cagney Yankee Doodle Dandy White Heat",
+      "source": "https://en.wikipedia.org/wiki/James_Cagney",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1986-03-31-glc-abolished",
+      "date": "1986-03-31",
+      "topic": "politics",
+      "text": "31 March saw the last day of the **Greater London Council**. It had been running things in London since 1965, and **Ken Livingstone** had been the leader for five years. County Hall was straight across the river from Parliament, and he had put up a big **sign** on it, facing her, with the number of people in London who were out of work. Mrs **Thatcher** had had enough of that. Six other councils, for the big cities, went on the same day. London then had nobody in charge of it at all until 2000. In that year they decided to have a mayor, and it was **him**.",
+      "wiki": "Greater London Council",
+      "youtube": "GLC abolition 31 March 1986 County Hall fireworks",
+      "source": "https://en.wikipedia.org/wiki/Greater_London_Council",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom",
+        "Ken Livingstone"
+      ]
+    },
+    {
+      "id": "1986-03-31-hampton-court-fire",
+      "date": "1986-03-31",
+      "topic": "politics",
+      "text": "31 March saw a fire at **Hampton Court**, early in the morning of Easter Monday. It got into the **King's Apartments**. There were people living in the palace, up above, who had been given their rooms as a favour, because their husbands had served the **country**. One of them was Lady Gale, who was the widow of a general, and she was killed. She liked to go to bed with a **candle**, and they think that was what did it. It took them until **1990** to put it all right again. The place had been begun in 1514, for Cardinal **Wolsey**, who gave it to Henry VIII to keep himself out of trouble. It did not work for very long.",
+      "wiki": "Hampton Court Palace",
+      "youtube": "Hampton Court Palace fire 1986 news report",
+      "source": "https://en.wikipedia.org/wiki/Hampton_Court_Palace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19860316/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Chain Reaction",
+          "by": "Diana Ross"
+        },
+        {
+          "pos": 2,
+          "title": "Absolute Beginners",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 3,
+          "title": "Manic Monday",
+          "by": "The Bangles"
+        },
+        {
+          "pos": 4,
+          "title": "Living Doll",
+          "by": "Cliff Richard and The Young Ones"
+        },
+        {
+          "pos": 5,
+          "title": "Hi Ho Silver",
+          "by": "Jim Diamond"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 15 March, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-05_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Uridium",
+          "by": "Hewson"
+        },
+        {
+          "pos": 2,
+          "title": "Yie Ar Kung-Fu",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 3,
+          "title": "HardBall!",
+          "by": "US Gold / Accolade"
+        },
+        {
+          "pos": 4,
+          "title": "Commando",
+          "by": "Elite Systems / Capcom"
+        },
+        {
+          "pos": 5,
+          "title": "Formula 1 Simulator",
+          "by": "Mastertronic"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 March 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 March 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19860307&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Out of Africa",
+          "by": "£971,992, new"
+        },
+        {
+          "pos": 2,
+          "title": "Commando",
+          "by": "£171,691, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Rocky IV",
+          "by": "£104,101, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "Spies Like Us",
+          "by": "£103,185, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "9½ Weeks",
+          "by": "£98,952, week 3"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Spindizzy",
+    "developer": "Paul Shirley",
+    "publisher": "Electric Dreams",
+    "platforms": [
+      "Amstrad CPC",
+      "Commodore 64",
+      "ZX Spectrum",
+      "Atari 8-bit"
+    ],
+    "genre": "Isometric puzzle",
+    "headline": "A Spinning Top Called Gerald",
+    "gameplay": "You are in charge of something called **GERALD**, which is short for Gyroscopic Environmental Reconnaissance And Land-Mapping Device, and what it looks like is a spinning **top**. The land is hung up in the middle of nothing, all ramps and corners. You have to go over it and find out where everything is, and collect **jewels**, because each jewel is a bit more time. When you fall off the edge that costs you time as well. GERALD picks up a good deal of speed going down a hill, and does not like to **stop**.",
+    "reception": "It was No. 1 in the **Amstrad** charts that March.",
+    "impact": "People said that it was like *Marble **Madness***. Paul Shirley had got the idea from quite a different set of games, by Ultimate.",
+    "wiki": "Spindizzy",
+    "youtube": "Spindizzy 1986 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Spindizzy"
+  }
+};
+window.ALL_DATA['1986-04'] = {
+  "month": "1986-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-04-04-comic-relief-live",
+      "date": "1986-04-04",
+      "topic": "film",
+      "text": "4 April saw the first of three nights of **Comic Relief**, at the Shaftesbury Theatre in London. There was **famine** in Ethiopia. The singers had done something about it already, and now it was the turn of the people who told jokes. Richard **Curtis**, who wrote them, had thought of it, together with Lenny **Henry**. They had Rowan Atkinson, Billy Connolly, Stephen Fry and **Kate Bush**, and Cliff Richard was still getting over The Young Ones. It was put out on BBC1 three weeks later. There was no red **nose** as yet. All that came afterwards, and the idea has been the same from the start, which is that you laugh and then you pay.",
+      "wiki": "Comic Relief",
+      "youtube": "Comic Relief Utterly Utterly Live 1986 Kate Bush Rowan Atkinson",
+      "source": "https://en.wikipedia.org/wiki/Comic_Relief",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-04-05-west-tip-grand-national",
+      "date": "1986-04-05",
+      "topic": "sport",
+      "text": "5 April saw **West Tip** win the Grand National, at 15 to 2, with Richard **Dunwoody** on his back. They had been leading the year before, or very nearly, when they came to **Becher's Brook**, and fell. A great many people had decided that it was bad luck, and had put their money on him again. Dunwoody told Desmond **Lynam** afterwards that the horse had almost been killed in an accident on the road when he was young. The favourite was Mr **Snugfit**, who had not been well. Another of the well-known ones, Corbiere, got no further than the fourth fence. It took nine and a half minutes, and it was worth 57,254 **pounds**.",
+      "wiki": "1986 Grand National",
+      "youtube": "1986 Grand National West Tip Richard Dunwoody",
+      "source": "https://en.wikipedia.org/wiki/1986_Grand_National",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1986-04-07-amstrad-buys-sinclair",
+      "date": "1986-04-07",
+      "topic": "business",
+      "text": "7 April saw **Clive Sinclair** sell his computers to **Alan Sugar**. It was the whole lot, with the name, for five million pounds. Sinclair had made the first slim pocket calculator, and then the *ZX **Spectrum***, which was in half the bedrooms in the country. But he had also made a television that you could put in your pocket, and nobody did, and a **C5**. That was a small electric tricycle, which you drove lying down, among the lorries, and it had finished him. Sugar had no wish to be an inventor. He soon brought out a Spectrum with a proper **keyboard**, and with the tape recorder built in, so that there was one less thing to go wrong.",
+      "wiki": "ZX Spectrum",
+      "youtube": "Alan Sugar Clive Sinclair Amstrad 1986 news",
+      "source": "https://en.wikipedia.org/wiki/ZX_Spectrum",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Clive Sinclair",
+        "Sinclair C5"
+      ]
+    },
+    {
+      "id": "1986-04-07-wrestlemania-2",
+      "date": "1986-04-07",
+      "topic": "wrestling",
+      "text": "7 April saw ***WrestleMania 2***, and it was in three places at once. It began outside New York, and went on from there to **Chicago**, and ended in Los Angeles, and people who had paid to be at one of them watched the others on a screen. In Chicago there was a battle for twenty men, and some of them were American **footballers**. In Los Angeles **Hulk Hogan** climbed out of a cage, with his ribs in bandages, and left King Kong **Bundy** inside it. Mr. T was there too, in a boxing match with Roddy Piper. One man who wrote about it said that all of the big matches had been a **disappointment**. They were right to do it in one place the next **year**.",
+      "wiki": "WrestleMania 2",
+      "youtube": "WrestleMania 2 Hulk Hogan King Kong Bundy steel cage",
+      "source": "https://en.wikipedia.org/wiki/WrestleMania_2",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1986-04-15-us-bombs-libya",
+      "date": "1986-04-15",
+      "topic": "politics",
+      "text": "15 April saw American bombers attack **Libya**, in the middle of the night, and a good many of them had come from here. A bomb had gone off ten days before in a discotheque in West Berlin, where American soldiers went, and President **Reagan** said that Colonel Gaddafi was behind it. The aeroplanes took off from **Lakenheath** and Upper Heyford. France and Spain would not have them flying over, and so they had to go all the way round. Mrs **Thatcher** had said that they could use the bases, and she was not thanked for it. There were 40 people reported dead in Libya. One of the American **aircraft** did not come back.",
+      "wiki": "1986 United States bombing of Libya",
+      "youtube": "US bombing of Libya 1986 news report Thatcher",
+      "source": "https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-04-15-sunday-shops-bill",
+      "date": "1986-04-15",
+      "topic": "politics",
+      "text": "15 April saw the Government lose its bill about **Sunday** shopping, just after midnight. The law said that most things could not be sold on a Sunday, and it went back to 1950, and Mrs **Thatcher** wanted to be rid of it. She had expected the Labour Party to be against it, as the trade unions were. She had not thought about the people who went to **church**. A lot of them were in her own party. There were 72 Conservatives who voted against her, and it fell by 14 votes. No **bill** has been lost at that stage since. It was 1994 before the shops got their way, and that was the 27th time that somebody had **tried**.",
+      "wiki": "Shops Bill 1986",
+      "youtube": "Sunday trading Shops Bill 1986 news",
+      "source": "https://en.wikipedia.org/wiki/Shops_Bill_1986",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-04-17-scilly-peace-treaty",
+      "date": "1986-04-17",
+      "topic": "politics",
+      "text": "17 April saw the **Netherlands** make peace with the **Isles of Scilly**. It was thought that they had been at war since 1651. That was the time of the Civil War, when the King's ships were hiding down there, and the Dutch were cross about what they had been doing. A Dutch admiral is supposed to have declared war on Scilly, and gone home, and forgotten to call it **off**. Nobody had been hurt. Then a local **historian**, Roy Duncan, wrote to the embassy to ask whether it was true. The ambassador came over with a treaty. He said that it must have been awful for them, knowing that the Dutch might **attack** at any moment.",
+      "wiki": "Three Hundred and Thirty Five Years' War",
+      "youtube": "Isles of Scilly Netherlands 335 years war peace treaty 1986",
+      "source": "https://en.wikipedia.org/wiki/Three_Hundred_and_Thirty_Five_Years'_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-04-17-john-mccarthy-kidnapped",
+      "date": "1986-04-17",
+      "topic": "politics",
+      "text": "17 April saw a young journalist called **John McCarthy** kidnapped in **Beirut**. He had not been there for very long. It was two days after the Americans had bombed Libya, and his firm had told him to come home, and he was on his way to the **airport**. He was a prisoner for more than five years. For much of the time he shared a cell with Brian **Keenan**, an Irishman, and they had never met before. Jill **Morrell**, his girlfriend, would not let anybody forget about him, and he found out, while he was still inside, that she was doing it. He was let go on 8 August **1991**. They wrote a book about it together.",
+      "wiki": "John McCarthy (journalist)",
+      "youtube": "John McCarthy hostage Beirut 1986 news report",
+      "source": "https://en.wikipedia.org/wiki/John_McCarthy_(journalist)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Lebanon hostage crisis"
+      ]
+    },
+    {
+      "id": "1986-04-20-oxford-united-league-cup",
+      "date": "1986-04-20",
+      "topic": "sport",
+      "text": "20 April saw **Oxford United** win the League Cup. They had only been in the League since 1962, and this was their first year in the First Division. The other side was **Queen's Park Rangers**, who had beaten Liverpool to get there. Oxford beat them 3–0. Trevor **Hebberd** got the first one, and Ray Houghton the second, and Jeremy Charles knocked in the third when the goalkeeper had stopped a shot from John **Aldridge**. It ought to have put them into Europe, but no English club was allowed to go. It is the only big thing that they have ever won. The chairman was Robert **Maxwell**.",
+      "wiki": "1986 Football League Cup final",
+      "youtube": "Oxford United QPR 1986 Milk Cup final",
+      "source": "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom",
+        "Oxford United F.C."
+      ]
+    },
+    {
+      "id": "1986-04-23-jim-laker",
+      "date": "1986-04-23",
+      "topic": "deaths",
+      "text": "23 April saw **Jim Laker** die, in London, at the age of 64. He bowled off-spin for Surrey. At **Old Trafford**, in 1956, he took nine Australian wickets in the first innings and all **ten** in the second, and nobody has ever taken nineteen in a match before or since, at any level that counts. *Wisden* said that it would always be known as Laker's **Match**. At the end of that year he was the BBC's Sports Personality of the Year, which no cricketer had been before. Later on he did the commentary for the **BBC**, and he was still working for them when he died.",
+      "wiki": "Jim Laker",
+      "youtube": "Jim Laker 19 wickets Old Trafford 1956",
+      "source": "https://en.wikipedia.org/wiki/Jim_Laker",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-04-24-duchess-of-windsor",
+      "date": "1986-04-24",
+      "topic": "deaths",
+      "text": "24 April saw the **Duchess of Windsor** die, in Paris, at the age of 89. She was Wallis **Simpson**, from Baltimore, and she had already had two husbands when the King of England decided to be the third. It could not be done, and in December 1936 he gave up the **throne** for her. They lived mostly in France after that, and went to a great many parties. His family never called her Her Royal Highness. He had died in **1972**, and for her last years she was ill, and saw nobody. She was buried next to him, at **Frogmore**, near Windsor Castle, on 29 April. There had been an **agreement** about it with the Queen, made twenty years before.",
+      "wiki": "Wallis Simpson",
+      "youtube": "Duchess of Windsor funeral 1986 news",
+      "source": "https://en.wikipedia.org/wiki/Wallis_Simpson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-04-26-chernobyl",
+      "date": "1986-04-26",
+      "topic": "science",
+      "text": "26 April saw the worst accident there has ever been at a **nuclear** power station. It was at **Chernobyl**, in Ukraine, and they were carrying out a safety test at the time. In the middle of the night the fourth **reactor** blew up. Nobody said anything about it. Two days later a power station in **Sweden** found that there was radioactivity about, and that it was not theirs, and then the Russians had to own up. The town of **Pripyat**, near by, was abandoned, and another had to be built instead. More than half a million people worked on clearing up. Some of the rain fell on **Wales**, and the sheep there were being tested for years.",
+      "wiki": "Chernobyl disaster",
+      "youtube": "Chernobyl disaster 1986 news report",
+      "source": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Effects of the Chernobyl disaster"
+      ]
+    },
+    {
+      "id": "1986-04-28-metrocentre",
+      "date": "1986-04-28",
+      "topic": "business",
+      "text": "28 April saw the first part of the **MetroCentre** open, in Gateshead. It was a shopping centre, and it was going to be the biggest in **Europe**. It was built where there had been a power station, and it was the idea of a builder called John **Hall**. The money came from the Church of **England**. Marks & Spencer had a shop there, and they had never been willing to open one outside a town before. You came in the car, and stayed all day, and a couple of years later there was a **funfair** indoors as well. The official opening was on 14 October. After that everybody else wanted one, and the high streets have been complaining since.",
+      "wiki": "Metrocentre",
+      "youtube": "MetroCentre Gateshead 1986 opening",
+      "source": "https://en.wikipedia.org/wiki/Metrocentre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19860413/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "A Different Corner",
+          "by": "George Michael"
+        },
+        {
+          "pos": 2,
+          "title": "Living Doll",
+          "by": "Cliff Richard and The Young Ones"
+        },
+        {
+          "pos": 3,
+          "title": "Rock Me Amadeus",
+          "by": "Falco"
+        },
+        {
+          "pos": 4,
+          "title": "A Kind of Magic",
+          "by": "Queen"
+        },
+        {
+          "pos": 5,
+          "title": "Touch Me (I Want Your Body)",
+          "by": "Samantha Fox"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 19 April, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-06_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Way of the Tiger",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 2,
+          "title": "Bomb Jack",
+          "by": "Elite Systems / Tecmo"
+        },
+        {
+          "pos": 3,
+          "title": "Green Beret",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 4,
+          "title": "Super Bowl",
+          "by": "Ocean"
+        },
+        {
+          "pos": 5,
+          "title": "Commando",
+          "by": "Elite Systems / Capcom"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (18–20 April 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 April 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19860418&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Out of Africa",
+          "by": "£555,250, week 7"
+        },
+        {
+          "pos": 2,
+          "title": "A Room with a View",
+          "by": "£451,739, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Fright Night",
+          "by": "£236,964, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Jagged Edge",
+          "by": "£148,997, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "Clockwise",
+          "by": "£118,304, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Bomb Jack",
+    "developer": "Tehkan",
+    "publisher": "Elite Systems",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64",
+      "Amstrad CPC"
+    ],
+    "genre": "Platform",
+    "headline": "Twenty-Four Bombs and a Cape",
+    "gameplay": "**Jack** wears a cape, and can jump the whole height of the screen, and then float about on the way down. There are 24 red **bombs** in front of a picture of the Pyramids, or somewhere like that, and he has to collect them all. As soon as you have picked one up another begins to burn, and you get far more for taking the burning ones, in the right **order**. In the meantime there are birds and mummies after you. Now and again there is a P that you can grab, and then for a few seconds they are the ones who have to **run**.",
+    "reception": "The arcade machine was from Japan, in 1984. On the home computers it was No. 1 here in **April**.",
+    "impact": "It was followed by *Mighty Bomb Jack*, and by *Bomb Jack II*, which only ever came out on home **computers**.",
+    "wiki": "Bomb Jack",
+    "youtube": "Bomb Jack ZX Spectrum gameplay",
+    "source": "https://en.wikipedia.org/wiki/Bomb_Jack"
+  }
+};
+window.ALL_DATA['1986-05'] = {
+  "month": "1986-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-05-01-hylda-baker",
+      "date": "1986-05-01",
+      "topic": "deaths",
+      "text": "1 May saw **Hylda Baker** die, at the age of 81. She came from Farnworth, in **Lancashire**, and she was not somebody to argue with. For years she went round the halls with a silent friend called Cynthia, who was a great deal taller, and was generally played by a **man**. She said 'She knows, y'know!' and she could not get through a sentence without at least one of the words going wrong. From 1968 she was in *Nearest and **Dearest***, on ITV, in which she and Jimmy **Jewel** had been left a pickle factory. They were brother and sister, and could not bear one another. It was said that they did not have to **act** that part.",
+      "wiki": "Hylda Baker",
+      "youtube": "Hylda Baker Nearest and Dearest She knows you know",
+      "source": "https://en.wikipedia.org/wiki/Hylda_Baker",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Nearest and Dearest"
+      ]
+    },
+    {
+      "id": "1986-05-01-bread",
+      "date": "1986-05-01",
+      "topic": "film",
+      "text": "1 May saw the first of ***Bread***, on BBC1. It was by Carla **Lane**, and it was about the Boswells, who lived in **Liverpool**, in the Dingle. Everybody in the family had some way or other of getting **money**, and it did not do to ask what. At the end of the day they put it all into a **pot**, on the kitchen table, and Ma Boswell looked to see how much there was. The eldest son wore **leather** trousers and drove a Jaguar, and nobody at the tax office had been told about it. By 1988 there were 21 million people **watching**, and not all of them were in Liverpool.",
+      "wiki": "Bread (TV series)",
+      "youtube": "Bread BBC sitcom Boswells opening titles 1986",
+      "source": "https://en.wikipedia.org/wiki/Bread_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-05-03-sandra-kim-eurovision",
+      "date": "1986-05-03",
+      "topic": "music",
+      "text": "3 May saw **Sandra Kim** win the Eurovision Song Contest, in **Bergen**, for Belgium. The song was *J'aime la **vie***, which means that she liked life, and so she might, as she was 13. She had let them think that she was 15. When it came out, Switzerland, who had been second, asked for her to be thrown out, and were told no. Now you have to be 16, and so nobody can ever be **younger**. Seven countries had been in the very first one, in 1956, and **Belgium** was the last of them to win it. She got 176 **points**, which was the most there had ever been. Norway were putting it on because they had won the year **before**.",
+      "wiki": "Eurovision Song Contest 1986",
+      "youtube": "Sandra Kim J'aime la vie Eurovision 1986",
+      "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1986",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-05-03-hogan-funks-main-event",
+      "date": "1986-05-03",
+      "topic": "wrestling",
+      "text": "3 May saw **Hulk Hogan** and the Junkyard **Dog** against the **Funks**, on *Saturday Night's Main Event*, on American television. It had been done two days before, in Providence, Rhode Island. Terry Funk was a cowboy from **Texas**, and went about with a branding iron. His brother was called Hoss for the occasion, though his real name was Dory. Both of them had been the champion of the world, in the old days, for another **firm**. The Junkyard Dog wore a collar and chain, and used to dance with children in the ring afterwards. Terry Funk went on retiring, and changing his mind, for the next thirty **years**.",
+      "wiki": "Saturday Night's Main Event",
+      "youtube": "Hulk Hogan Junkyard Dog vs Funks Saturday Night Main Event 1986",
+      "source": "https://en.wikipedia.org/wiki/Saturday_Night's_Main_Event",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Terry Funk",
+        "Dory Funk Jr.",
+        "Junkyard Dog"
+      ]
+    },
+    {
+      "id": "1986-05-05-joe-johnson-snooker",
+      "date": "1986-05-05",
+      "topic": "sport",
+      "text": "5 May saw **Joe Johnson** win the World Snooker Championship, at Sheffield, and he had been 150 to **1**. He came from Bradford, and was ranked sixteenth. In seven years he had not won a tournament, and he had never won so much as a match at the **Crucible**. Then he won five of them. In the final he had Steve **Davis**, who was by a long way the best player in the world, and beat him 18–12. It was worth 70,000 **pounds**. The next year the same two were in the final again, and that time Davis put it **right**. Johnson also sang, in a band called **Made in Japan**.",
+      "wiki": "1986 World Snooker Championship",
+      "youtube": "Joe Johnson 1986 World Snooker final Steve Davis",
+      "source": "https://en.wikipedia.org/wiki/1986_World_Snooker_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Joe Johnson (snooker player)"
+      ]
+    },
+    {
+      "id": "1986-05-07-steaua-european-cup",
+      "date": "1986-05-07",
+      "topic": "sport",
+      "text": "7 May saw **Steaua Bucharest** win the European Cup, in Seville, against **Barcelona**, who had Terry **Venables** for a manager. It was the first time that anybody from behind the Iron Curtain had done it. Nobody scored in two hours, which had never happened in one of these finals. So there were **penalties**. The Romanian goalkeeper was Helmut **Duckadam**, with a large moustache. Barcelona took four of them, and he saved all four. Nobody had done that before. Soon after that he had something wrong with an **arm**, and he hardly ever played again. There were no English teams in it, on account of **Heysel**.",
+      "wiki": "1986 European Cup final",
+      "youtube": "Steaua Bucharest Barcelona 1986 European Cup final Duckadam penalties",
+      "source": "https://en.wikipedia.org/wiki/1986_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Helmut Duckadam",
+        "Terry Venables"
+      ]
+    },
+    {
+      "id": "1986-05-08-manny-shinwell",
+      "date": "1986-05-08",
+      "topic": "deaths",
+      "text": "8 May saw **Manny Shinwell** die, at the age of **101**. He was the oldest that any member of the House of Lords had ever been, and he had gone on making speeches there until not long before. He was born in the East End, and grew up in Glasgow, and left school at eleven. He went to prison after a riot in **1919**. He was the minister in charge of coal in the terrible winter of 1947, when it ran **out**. In the House of Commons once, a Conservative told him to go back to Poland, and he walked across and **hit** him, and burst his eardrum, and then they both said that they were sorry. He was very fond of **whisky**.",
+      "wiki": "Manny Shinwell",
+      "youtube": "Manny Shinwell Labour MP interview",
+      "source": "https://en.wikipedia.org/wiki/Manny_Shinwell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-05-10-liverpool-double",
+      "date": "1986-05-10",
+      "topic": "sport",
+      "text": "10 May saw **Liverpool** beat **Everton** 3–1, at Wembley, in the FA Cup final. A week earlier Liverpool had won the League, and it was Everton who were second. So that was the **Double**, which had been done only twice before in that century. **Kenny Dalglish** was the manager. It was his first year at it, and he was still playing as well, and he had scored the goal that won the League. Gary **Lineker** scored first here, for Everton. Then Ian Rush got two, and Craig Johnston got one, and for **Everton** that was two finals lost in a row.",
+      "wiki": "1986 FA Cup final",
+      "youtube": "1986 FA Cup final Liverpool Everton Ian Rush",
+      "source": "https://en.wikipedia.org/wiki/1986_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1985–86 Liverpool F.C. season",
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-05-17-the-chicken-song",
+      "date": "1986-05-17",
+      "topic": "music",
+      "text": "17 May saw ***The Chicken Song*** at No. 1, for the first of three weeks. It was by the puppets from *Spitting **Image***. Every summer people came back from Spain with some terrible record that had actions to it, and there had been one called *Agadoo* that nobody could get out of their heads. This was meant to be a **joke** about them. So the words were complete **nonsense**. Naturally people took to it at once, and sang it at weddings, for the rest of the **summer**. It was written by Rob Grant and Doug **Naylor**, who later did *Red Dwarf*. On the back was one about never having met a nice South **African**.",
+      "wiki": "The Chicken Song",
+      "youtube": "Spitting Image The Chicken Song 1986",
+      "source": "https://en.wikipedia.org/wiki/The_Chicken_Song",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Spitting Image",
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1986-05-25-hands-across-america",
+      "date": "1986-05-25",
+      "topic": "politics",
+      "text": "25 May saw five million Americans hold **hands**. It was supposed to go right across the country, from New York to California, in one **line**, for a quarter of an hour, and it was in aid of the hungry and the homeless. The trouble was the **desert**. In the towns there were people six deep, but there were not so many who wanted to stand in the middle of Arizona, and in places they had to fill it up with ribbons and rope. President **Reagan** joined in, at the White House. It cost a lot to put on, and it made about 15 million **dollars** when that had been paid, which was not nearly as much as they had hoped for.",
+      "wiki": "Hands Across America",
+      "youtube": "Hands Across America 1986 news",
+      "source": "https://en.wikipedia.org/wiki/Hands_Across_America",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-05-26-moonlighting",
+      "date": "1986-05-26",
+      "topic": "film",
+      "text": "26 May saw ***Moonlighting*** begin here, on BBC1. **Cybill Shepherd** was a model who had lost all her money, and found that she still owned a detective agency. The detective was **Bruce Willis**, and nobody had heard of him. They were not very interested in the crimes. They **argued**, both at once, and faster than anybody else on television. Now and then they stopped, and complained to the audience about the script. It took so long to make that there were often not enough of them to go **round**, and the Americans got used to seeing old ones. The two of them did not get on. Mr Willis had been a **barman**, and two years later he was in *Die Hard*.",
+      "wiki": "Moonlighting (TV series)",
+      "youtube": "Moonlighting Bruce Willis Cybill Shepherd 1986",
+      "source": "https://en.wikipedia.org/wiki/Moonlighting_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in British television",
+        "Bruce Willis"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19860511/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Chicken Song",
+          "by": "Spitting Image"
+        },
+        {
+          "pos": 2,
+          "title": "On My Own",
+          "by": "Patti LaBelle and Michael McDonald"
+        },
+        {
+          "pos": 3,
+          "title": "Lessons in Love",
+          "by": "Level 42"
+        },
+        {
+          "pos": 4,
+          "title": "Rock Me Amadeus",
+          "by": "Falco"
+        },
+        {
+          "pos": 5,
+          "title": "Live to Tell",
+          "by": "Madonna"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 17 May, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-06-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Thrust",
+          "by": "Firebird"
+        },
+        {
+          "pos": 2,
+          "title": "Batman",
+          "by": "Ocean"
+        },
+        {
+          "pos": 3,
+          "title": "Commando",
+          "by": "Elite Systems / Capcom"
+        },
+        {
+          "pos": 4,
+          "title": "Formula 1 Simulator",
+          "by": "Mastertronic"
+        },
+        {
+          "pos": 5,
+          "title": "Spindizzy",
+          "by": "Activision / Electric Dreams"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (9–11 May 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 9–11 May 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19860509&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Out of Africa",
+          "by": "£395,437, week 10"
+        },
+        {
+          "pos": 2,
+          "title": "The Money Pit",
+          "by": "£366,658, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Jewel of the Nile",
+          "by": "£342,849, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Jagged Edge",
+          "by": "£301,527, week 9"
+        },
+        {
+          "pos": 5,
+          "title": "A Room with a View",
+          "by": "£279,962, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Batman",
+    "developer": "Jon Ritman and Bernie Drummond",
+    "publisher": "Ocean Software",
+    "platforms": [
+      "ZX Spectrum",
+      "Amstrad CPC",
+      "MSX",
+      "Amstrad PCW"
+    ],
+    "genre": "Isometric adventure",
+    "headline": "Batman Has Lost His Boots",
+    "gameplay": "**Robin** has been kidnapped. Batman's hovercraft is in bits, and there are seven of them, spread about the **Batcave**, and you have to find them all. He begins with nothing at all, and cannot even jump until he has found his **boots**. You see it from above and to one side, as if somebody had taken the lid off, and you can push things about and stand on them. He looks rather short and stout. If you touch a certain sort of stone it will remember where you had got to, so that you need not go back to the **start** each time. Hardly any games did that.",
+    "reception": "*Crash* gave it 93 per cent, and *Sinclair User* gave it five stars and called it a **classic**.",
+    "impact": "It was the first Batman game that there was. The same two people did *Head over **Heels*** the year after.",
+    "wiki": "Batman (1986 video game)",
+    "youtube": "Batman 1986 ZX Spectrum Ocean gameplay",
+    "source": "https://en.wikipedia.org/wiki/Batman_(1986_video_game)"
+  }
+};
+window.ALL_DATA['1986-06'] = {
+  "month": "1986-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-06-03-anna-neagle",
+      "date": "1986-06-03",
+      "topic": "deaths",
+      "text": "3 June saw **Anna Neagle** die, at the age of 81. Her name was Marjorie Robertson, and she had been a chorus girl. The producer Herbert **Wilcox** saw her, and put her in nearly every film that he made from then on, and in the end he married her. She was Nell Gwyn, and **Queen Victoria** twice, and Nurse Cavell. In 1949 she was voted the most popular star in Britain. Then the films stopped doing well, and he went **bankrupt**. She went back on the stage, at sixty, in a musical called *Charlie Girl*, and the critics did not think much of it, and it ran for six **years**.",
+      "wiki": "Anna Neagle",
+      "youtube": "Anna Neagle Victoria the Great Odette film",
+      "source": "https://en.wikipedia.org/wiki/Anna_Neagle",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-06-11-brighton-bomber-convicted",
+      "date": "1986-06-11",
+      "topic": "politics",
+      "text": "11 June saw the end of the trial of **Patrick Magee**. In 1984 he had put a bomb in the Grand Hotel, in **Brighton**, when the Conservatives were having their conference, and it was meant for Mrs **Thatcher**. Five people were killed, and she was not hurt. He had stayed at the hotel more than three weeks before, under another name, and hidden it with a long timer. But he had to fill in a card at the desk. There was part of the palm of his hand on it, and the police had taken his **prints** once before, when he was much younger. He was given eight life sentences. He was let out in **1999**, under the Good Friday Agreement.",
+      "wiki": "Brighton hotel bombing",
+      "youtube": "Patrick Magee Brighton bomb trial 1986 news report",
+      "source": "https://en.wikipedia.org/wiki/Brighton_hotel_bombing",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Patrick Magee (Irish republican)"
+      ]
+    },
+    {
+      "id": "1986-06-12-derek-hatton-expelled",
+      "date": "1986-06-12",
+      "topic": "politics",
+      "text": "12 June saw the Labour Party throw out **Derek Hatton**. He was the deputy leader of the council in **Liverpool**, and everybody had heard of him, and hardly anybody could have told you who the leader was. He belonged to Militant, which was a party inside the party. **Neil Kinnock** had made up his mind to be rid of them. The council had refused to set a rate, because it wanted more money from the Government, and 47 of the councillors were made to pay for what that had cost, and told that they could not be councillors any **more**. In the 1990s he was in the advertisements for Sekonda watches. By 2008 he had a property business in Cyprus, and said that he was a **capitalist**.",
+      "wiki": "Derek Hatton",
+      "youtube": "Derek Hatton expelled Labour Party 1986 news",
+      "source": "https://en.wikipedia.org/wiki/Derek_Hatton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in the United Kingdom",
+        "Neil Kinnock"
+      ]
+    },
+    {
+      "id": "1986-06-13-benny-goodman",
+      "date": "1986-06-13",
+      "topic": "deaths",
+      "text": "13 June saw **Benny Goodman** die, in New York, at the age of 77. He had been having a **nap**. They called him the King of Swing. He came from a very poor family in Chicago, and he had learned the **clarinet** as a boy. In 1938 he took his band to play at **Carnegie Hall**, where nobody had ever heard anything of the kind, and there is a record of it. He was white, and he had black musicians in the band with him, on the same stage, like Teddy **Wilson** and Lionel Hampton, when it was hardly ever done. If you played a wrong note he looked at you, and it was known as the **Ray**.",
+      "wiki": "Benny Goodman",
+      "youtube": "Benny Goodman Sing Sing Sing Carnegie Hall 1938",
+      "source": "https://en.wikipedia.org/wiki/Benny_Goodman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1986-06-14-jorge-luis-borges",
+      "date": "1986-06-14",
+      "topic": "deaths",
+      "text": "14 June saw **Jorge Luis Borges** die, in Geneva, at the age of 86. He was from **Argentina**, and he had an English grandmother. He wrote **stories**, and they were very short, about labyrinths, and mirrors, and a library that has got every possible book in it. He was going blind for most of his life, and it was complete by the time he was 55, and he wrote a poem about being put in charge of the National **Library** just when he could not read. Under **Perón** they had offered him a job as an inspector of chickens. He was often expected to win the **Nobel** Prize. He never did, and he minded.",
+      "wiki": "Jorge Luis Borges",
+      "youtube": "Jorge Luis Borges interview",
+      "source": "https://en.wikipedia.org/wiki/Jorge_Luis_Borges",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "The Library of Babel"
+      ]
+    },
+    {
+      "id": "1986-06-14-alan-jay-lerner",
+      "date": "1986-06-14",
+      "topic": "deaths",
+      "text": "14 June saw **Alan Jay Lerner** die, in New York, at the age of 67. He wrote the words, and Frederick **Loewe** wrote the tunes. They did *Brigadoon*, and *Camelot*, and *Gigi*, and *My Fair **Lady***. He won three Oscars, and three Tonys. He wrote a good deal about love, and he had been married **eight** times. The last of them was the actress Liz **Robertson**, who was 36 years younger. He was never any good with money, and he owed the taxman a great deal of it. Andrew Lloyd **Webber** had asked him to do the words for *The Phantom of the Opera*. He wrote one song, 'Masquerade', and then he was too ill.",
+      "wiki": "Alan Jay Lerner",
+      "youtube": "Alan Jay Lerner My Fair Lady interview",
+      "source": "https://en.wikipedia.org/wiki/Alan_Jay_Lerner",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "The Phantom of the Opera (1986 musical)"
+      ]
+    },
+    {
+      "id": "1986-06-22-hand-of-god",
+      "date": "1986-06-22",
+      "topic": "sport",
+      "text": "22 June saw **England** go out of the World Cup, in Mexico City, 2–1, to Argentina. It was four years after the war over the **Falklands**. In the 51st minute the ball went up in the air, and Diego **Maradona** got to it before Peter Shilton, and he did it with his fist. The referee did not see. Maradona told the others to come and hug him, or it would not be **allowed**. Four minutes later he got the ball in his own half, and went past half the England team, and scored again. It is called the Goal of the **Century**. **Lineker** got one back. Asked about the first one, Maradona said that it was partly his head and partly the hand of **God**.",
+      "wiki": "Argentina v England (1986 FIFA World Cup)",
+      "youtube": "Maradona Hand of God goal England Argentina 1986",
+      "source": "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1986-06-28-wham-the-final",
+      "date": "1986-06-28",
+      "topic": "music",
+      "text": "28 June saw the last of **Wham!**, at Wembley Stadium, in front of 72,000 people, in the sun. **George Michael** and Andrew **Ridgeley** had met at school in Bushey, and they had been at it for only four years. They had been the first Western pop group to play in China. Michael had told Michael Aspel in March that it was over. He wanted to make records for **grown-ups**, and Ridgeley, for a time, went in for motor racing. Elton **John** came on as a guest. *The Edge of **Heaven*** was at No. 1 that week. So they stopped, at the top, and never did it again, and hardly any other group has ever managed **that**.",
+      "wiki": "Wham!",
+      "youtube": "Wham! The Final Wembley Stadium 1986",
+      "source": "https://en.wikipedia.org/wiki/Wham!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Andrew Ridgeley",
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1986-06-29-stan-hansen-stripped",
+      "date": "1986-06-29",
+      "topic": "wrestling",
+      "text": "29 June saw **Nick Bockwinkel** become the champion of the AWA without having to wrestle anybody. The man who had the title was Stan **Hansen**. He was from Texas, very large, and so short-sighted that he hit people harder than he meant to. He was told that he was going to lose, and he said that he would not. He took the **belt** and went off with it to Japan, and went on being the champion over there. So Bockwinkel had to be given one of the belts for the tag teams, to be going on with. In the end Hansen posted the proper one back. He had run over it first, in his **truck**.",
+      "wiki": "Stan Hansen",
+      "youtube": "Stan Hansen AWA champion 1986",
+      "source": "https://en.wikipedia.org/wiki/Stan_Hansen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Nick Bockwinkel"
+      ]
+    },
+    {
+      "id": "1986-06-29-world-cup-1986-final",
+      "date": "1986-06-29",
+      "topic": "sport",
+      "text": "29 June saw **Argentina** win the World Cup, in Mexico City, and beat **West Germany** 3–2. They were two up, and then in the last quarter of an hour the Germans got both of them back. With six minutes to go **Maradona** was surrounded, and he pushed the ball through to Jorge **Burruchaga**, who ran on and scored. Maradona had not got a goal himself, but nobody was in any doubt about whose World Cup it was. The most goals were scored by Gary **Lineker**, for England, who had got **six**. No Englishman had ever done that. Two days later **Barcelona** bought him from Everton, for nearly three million pounds.",
+      "wiki": "1986 FIFA World Cup final",
+      "youtube": "1986 World Cup final Argentina West Germany highlights",
+      "source": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Gary Lineker",
+        "1986 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19860615/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Spirit in the Sky",
+          "by": "Doctor and the Medics"
+        },
+        {
+          "pos": 2,
+          "title": "The Edge of Heaven",
+          "by": "Wham!"
+        },
+        {
+          "pos": 3,
+          "title": "I Can't Wait",
+          "by": "Nu Shooz"
+        },
+        {
+          "pos": 4,
+          "title": "Holding Back the Years",
+          "by": "Simply Red"
+        },
+        {
+          "pos": 5,
+          "title": "Hunting High and Low",
+          "by": "a-ha"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 21 June, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-07-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Green Beret",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 2,
+          "title": "World Cup Carnival",
+          "by": "US Gold"
+        },
+        {
+          "pos": 3,
+          "title": "Ghosts 'n Goblins",
+          "by": "Elite Systems / Capcom"
+        },
+        {
+          "pos": 4,
+          "title": "Kikstart",
+          "by": "Mastertronic"
+        },
+        {
+          "pos": 5,
+          "title": "Formula 1 Simulator",
+          "by": "Mastertronic"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (6–8 June 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 6–8 June 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19860606&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Jewel of the Nile",
+          "by": "£249,524, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "Biggles",
+          "by": "£119,013, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Jagged Edge",
+          "by": "£93,913, week 13"
+        },
+        {
+          "pos": 4,
+          "title": "The Money Pit",
+          "by": "£61,111, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Murphy's Law",
+          "by": "£28,341, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Thrust",
+    "developer": "Jeremy Smith",
+    "publisher": "Firebird",
+    "platforms": [
+      "BBC Micro",
+      "Commodore 64",
+      "ZX Spectrum",
+      "Amstrad CPC"
+    ],
+    "genre": "Shoot ’em up",
+    "headline": "Gravity Is Not on Your Side",
+    "gameplay": "You have a very small **ship**, and that is about all you have. You can turn it round, and you can fire the engine, and everything else is done by **gravity**. Somewhere down in the caves there is a heavy ball, called a pod, and you have to pick it up on a rod and bring it out. As soon as you have got hold of it, it begins to **swing**, and then it is swinging you. There are guns on the walls as well. If you get through all the levels you have them again, upside down, and after that you cannot see the **walls**.",
+    "reception": "On the Commodore it cost £1.99, and went to No. 1 in the **chart** for everything.",
+    "impact": "Jeremy **Smith** went on to do *Exile* with a friend. He was killed in an accident a few years afterwards.",
+    "wiki": "Thrust (video game)",
+    "youtube": "Thrust Commodore 64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Thrust_(video_game)"
+  }
+};
+window.ALL_DATA['1986-07'] = {
+  "month": "1986-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-07-02-lineker-rush-transfers",
+      "date": "1986-07-02",
+      "topic": "sport",
+      "text": "2 July saw **Ian Rush** sold by Liverpool to **Juventus**, for 3.2 million pounds. Only the day before, Gary **Lineker** had gone to Barcelona from Everton, and he had been the dearest British footballer that there had ever been. It had lasted for 24 hours. So the two men who scored the goals in **Liverpool**, one on each side of the park, were both off. Rush was lent back for a season first. He is supposed to have said that Italy was like living in a foreign country. He says that he never did, and that Kenny **Dalglish** made it up. Lineker learned to speak **Spanish**, and stayed for three years.",
+      "wiki": "Ian Rush",
+      "youtube": "Ian Rush Juventus transfer 1986 Gary Lineker Barcelona",
+      "source": "https://en.wikipedia.org/wiki/Ian_Rush",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Gary Lineker",
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-07-06-becker-wimbledon-1986",
+      "date": "1986-07-06",
+      "topic": "sport",
+      "text": "6 July saw **Boris Becker** win Wimbledon again. He was 18. The year before he had been the youngest man who ever did it, and this year everybody was ready for him, and it made no difference. He beat Ivan **Lendl** in three sets, and Lendl was No. 1 in the world. **Martina Navratilova** won the women's, against Hana Mandlikova, and that was five in a row. It was the 100th Wimbledon, and so they had asked the two oldest champions who were still alive to give out the cups. They were Jean **Borotra** and Kitty Godfree. The balls were **yellow**, and they had never been anything but white before.",
+      "wiki": "1986 Wimbledon Championships",
+      "youtube": "Boris Becker Ivan Lendl 1986 Wimbledon final",
+      "source": "https://en.wikipedia.org/wiki/1986_Wimbledon_Championships",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Boris Becker",
+        "Martina Navratilova"
+      ]
+    },
+    {
+      "id": "1986-07-12-queen-wembley",
+      "date": "1986-07-12",
+      "topic": "music",
+      "text": "12 July saw **Queen** play the second of two nights at Wembley Stadium. They were on what was called the Magic Tour, and the summer before they had walked off with **Live Aid**, and there was now nothing they could not do with a crowd. They wanted a third night there, and could not have it, and so they went to **Knebworth** instead, on 9 August. Nobody knew that it was the last time. **Freddie Mercury** never sang with them on a stage again after that. About 120,000 people were in the park, and it had sold out in two hours. The Saturday at Wembley came out as a record in 1992, six months after he **died**.",
+      "wiki": "Live at Wembley '86",
+      "youtube": "Queen Live at Wembley 1986",
+      "source": "https://en.wikipedia.org/wiki/Live_at_Wembley_'86",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Queen (band)",
+        "The Magic Tour"
+      ]
+    },
+    {
+      "id": "1986-07-20-greg-norman-open",
+      "date": "1986-07-20",
+      "topic": "sport",
+      "text": "20 July saw **Greg Norman** win the Open, at **Turnberry**, by five shots. He was an Australian, with very fair hair, and they called him the Great White **Shark**. He had been leading in all four of the big tournaments that year with a day to go, and this was the only one that he won. On the Friday he had gone round in **63**. The second man was Gordon J. **Brand**, and Nick Faldo was not far behind them. It was the first big one that Norman had ever won, and it was worth 70,000 pounds. He finished level par for the week. When they had last played there, Tom Watson had done it in twelve **fewer**.",
+      "wiki": "1986 Open Championship",
+      "youtube": "Greg Norman 1986 Open Turnberry",
+      "source": "https://en.wikipedia.org/wiki/1986_Open_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Greg Norman"
+      ]
+    },
+    {
+      "id": "1986-07-23-andrew-and-sarah-wedding",
+      "date": "1986-07-23",
+      "topic": "politics",
+      "text": "23 July saw **Prince Andrew** marry **Sarah Ferguson** at Westminster Abbey, in front of 2,000 guests. There were said to be 500 million more at home. The Queen had made him the Duke of York that morning. The dress was ivory silk, and had a train that was five **metres** long, and she had lost 26 pounds to get into it. She promised to **obey** him, which Lady Diana had not. When they drove off there was an enormous teddy bear in the carriage. The Princess of Wales had put it there. The cake was full of rum, and was five and a half feet **tall**. They were **separated** in 1992, and divorced in 1996.",
+      "wiki": "Wedding of Prince Andrew and Sarah Ferguson",
+      "youtube": "Prince Andrew Sarah Ferguson wedding 1986 Westminster Abbey",
+      "source": "https://en.wikipedia.org/wiki/Wedding_of_Prince_Andrew_and_Sarah_Ferguson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1986 in British television",
+        "Sarah Ferguson"
+      ]
+    },
+    {
+      "id": "1986-07-24-commonwealth-games-boycott",
+      "date": "1986-07-24",
+      "topic": "sport",
+      "text": "24 July saw the Commonwealth Games open in **Edinburgh**, and most of the Commonwealth was not there. There were 59 countries that could have come, and 32 of them had stayed at home. It was over **South Africa**. Mrs **Thatcher** would not stop people from playing games with it, and they had had enough. That left 27 teams, and a very large hole in the money. Then **Robert Maxwell** turned up. He promised two million pounds, and was made the chairman. What he actually put in was **250,000**. Then he asked the people who were owed money if they would mind having half of it. It was 1989 before the bills were paid. Edinburgh had done the Games in 1970, and everybody had enjoyed **that**.",
+      "wiki": "1986 Commonwealth Games",
+      "youtube": "1986 Commonwealth Games Edinburgh boycott Robert Maxwell",
+      "source": "https://en.wikipedia.org/wiki/1986_Commonwealth_Games",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-07-26-dusty-rhodes-bash",
+      "date": "1986-07-26",
+      "topic": "wrestling",
+      "text": "26 July saw **Dusty Rhodes** win the world title of the NWA, from **Ric Flair**, in a cage, in Greensboro. All that July the Crockett firm had been taking a show round the South and the East, thirteen of them, and it was called the Great American **Bash**. Flair had to defend his title at every one. He wore robes, and talked about his **limousine**. Rhodes was a plumber's son, from Texas, and was the shape of one. It was Flair and his friends who had broken his **ankle** the year before, or so everybody had been told. He had the **belt** for a fortnight, and then Flair got it back.",
+      "wiki": "The Great American Bash (1986)",
+      "youtube": "Dusty Rhodes vs Ric Flair Great American Bash 1986 cage",
+      "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1986)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dusty Rhodes",
+        "Ric Flair"
+      ]
+    },
+    {
+      "id": "1986-07-27-lemond-tour-de-france",
+      "date": "1986-07-27",
+      "topic": "sport",
+      "text": "27 July saw **Greg LeMond** win the Tour de France, and he was an American, and nobody from outside Europe had done that before. He had the whole of the race to get round, and he also had **Bernard Hinault**. They were in the same team. Hinault had won it five times, and LeMond had helped him with the last one, and he had said in front of everybody that this year he would return the **favour**. Then he kept going off up the road by himself. He said afterwards that he had been doing it to toughen LeMond **up**. They came in together at **Alpe d'Huez**, holding hands, but it was not what it looked like. The next spring LeMond was **shot**, by accident, out hunting.",
+      "wiki": "1986 Tour de France",
+      "youtube": "Greg LeMond Bernard Hinault 1986 Tour de France",
+      "source": "https://en.wikipedia.org/wiki/1986_Tour_de_France",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Greg LeMond"
+      ]
+    },
+    {
+      "id": "1986-07-27-osbert-lancaster",
+      "date": "1986-07-27",
+      "topic": "deaths",
+      "text": "27 July saw **Osbert Lancaster** die, at the age of 77. He drew a small cartoon on the front of the *Daily **Express***, one column wide, nearly every day from 1939 until 1981. There were about 10,000 of them. They were known as pocket cartoons, after the pocket **battleships**. The one that people remember in them is **Maudie**, the Countess of Littlehampton, who had an opinion about everything. He also wrote books about buildings, which were funny, and which people still go to when they want to know about the **subject**. He had names of his own for the styles, such as Stockbrokers' Tudor. He himself had a large moustache, and dressed like an **Edwardian**.",
+      "wiki": "Osbert Lancaster",
+      "youtube": "Osbert Lancaster cartoonist Maudie Littlehampton",
+      "source": "https://en.wikipedia.org/wiki/Osbert_Lancaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19860713/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Papa Don't Preach",
+          "by": "Madonna"
+        },
+        {
+          "pos": 2,
+          "title": "Every Beat of My Heart",
+          "by": "Rod Stewart"
+        },
+        {
+          "pos": 3,
+          "title": "Let's Go All the Way",
+          "by": "Sly Fox"
+        },
+        {
+          "pos": 4,
+          "title": "My Favourite Waste of Time",
+          "by": "Owen Paul"
+        },
+        {
+          "pos": 5,
+          "title": "The Edge of Heaven",
+          "by": "Wham!"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 19 July, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-08-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ghosts 'n Goblins",
+          "by": "Elite Systems / Capcom"
+        },
+        {
+          "pos": 2,
+          "title": "Leader Board",
+          "by": "US Gold / Access"
+        },
+        {
+          "pos": 3,
+          "title": "Green Beret",
+          "by": "Ocean / Imagine / Konami"
+        },
+        {
+          "pos": 4,
+          "title": "Jack the Nipper",
+          "by": "Gremlin"
+        },
+        {
+          "pos": 5,
+          "title": "Kung Fu Master",
+          "by": "US Gold / Data East"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (11–13 July 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 11–13 July 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19860711&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Police Academy 3: Back in Training",
+          "by": "£1,069,677, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Color Purple",
+          "by": "£943,820, new"
+        },
+        {
+          "pos": 3,
+          "title": "Biggles",
+          "by": "£18,905, week 7"
+        },
+        {
+          "pos": 4,
+          "title": "Pretty in Pink",
+          "by": "£9,871, week 12"
+        },
+        {
+          "pos": 5,
+          "title": "The Jewel of the Nile",
+          "by": "£9,320, week 11"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Ghosts ’n Goblins",
+    "developer": "Capcom",
+    "publisher": "Elite Systems",
+    "platforms": [
+      "Commodore 64",
+      "ZX Spectrum",
+      "Amstrad CPC"
+    ],
+    "genre": "Platform",
+    "headline": "Sir Arthur in His Underpants",
+    "gameplay": "**Sir Arthur** is a knight, and he had a princess, and the Devil has come and taken her away. So off he goes after her. He throws lances at **zombies**, which come up out of the ground without any warning. If something hits him once all his armour falls off, and he has to go on in his **underpants**. If it hits him again he is dead. There are giants after that, and dragons, and he cannot save his place at any **point**. If you do get to the end you are told to go back and do it all over again.",
+    "reception": "It is often called one of the most **difficult** games that there have ever been.",
+    "impact": "It came from the arcades, in 1985. On the home computers it was No. 1 here in **July**.",
+    "wiki": "Ghosts 'n Goblins (video game)",
+    "youtube": "Ghosts n Goblins Commodore 64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins_(video_game)"
+  }
+};
+window.ALL_DATA['1986-08'] = {
+  "month": "1986-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-08-01-the-golden-girls",
+      "date": "1986-08-01",
+      "topic": "film",
+      "text": "1 August saw ***The Golden Girls*** begin, on Channel 4. It was about four women in a house in **Miami**, and none of them was young. Three were widows, and the other one was **divorced**. **Bea Arthur** was Dorothy, and Betty White was Rose, who told stories that had nothing to do with anything. It was Blanche's house, and she was **Rue McClanahan**. The mother was played by Estelle **Getty**. She was younger than the woman who played her daughter, and had to be made up for it. When there was trouble they sat in the kitchen and had **cheesecake**. It went on for seven years, and there were 180 of them.",
+      "wiki": "The Golden Girls",
+      "youtube": "The Golden Girls 1986 opening titles",
+      "source": "https://en.wikipedia.org/wiki/The_Golden_Girls",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1986 in British television",
+        "Estelle Getty"
+      ]
+    },
+    {
+      "id": "1986-08-03-beryl-markham",
+      "date": "1986-08-03",
+      "topic": "deaths",
+      "text": "3 August saw **Beryl Markham** die, in Nairobi, at the age of 83. She had been taken to Kenya as a small child, and she learned to train **racehorses**, and then she learned to fly. In September 1936 she went across the **Atlantic** from east to west, by herself, against the wind, which no woman had done, and she had to come down in **Nova Scotia**, sooner than she had meant. She wrote a book about it all, *West with the **Night***, and it was forgotten. Then somebody found a letter from Ernest **Hemingway**. He was generally rude about other writers, and he had been very nice indeed about **her**. It came out again in 1983, when she was 80.",
+      "wiki": "Beryl Markham",
+      "youtube": "Beryl Markham West with the Night Atlantic flight 1936",
+      "source": "https://en.wikipedia.org/wiki/Beryl_Markham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1986-08-05-colin-eastenders",
+      "date": "1986-08-05",
+      "topic": "film",
+      "text": "5 August saw **Michael Cashman** arrive in *EastEnders*, as Colin **Russell**. He was gay, and there had never been anybody like that in the Square. Later on he met **Barry**, who was a good deal younger. In 1987 he gave Barry a kiss, on the **forehead**, and there was a record number of complaints. In 1989, with somebody else, there was one on the lips, and *The **Sun*** put it on the front page. There were questions in Parliament. After it was over Mr Cashman went into politics, and he was in the European Parliament for fifteen years, and then in the House of **Lords**.",
+      "wiki": "Colin Russell (EastEnders)",
+      "youtube": "EastEnders Colin Russell Michael Cashman 1986",
+      "source": "https://en.wikipedia.org/wiki/Colin_Russell_(EastEnders)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in British television",
+        "Michael Cashman"
+      ]
+    },
+    {
+      "id": "1986-08-10-hungarian-grand-prix",
+      "date": "1986-08-10",
+      "topic": "sport",
+      "text": "10 August saw the first Grand Prix ever to be held behind the Iron **Curtain**, just outside **Budapest**. About 200,000 people came to see it, from all over Eastern Europe, and no Grand Prix had a bigger crowd for nearly ten **years**. Nelson **Piquet** and Ayrton **Senna** were both from Brazil, and were a long way in front of everybody else. Piquet tried to get by at the first corner, and could not do it. So the next time round he went by on the **outside**, with the car sliding, and the steering wheel turned the wrong way. It worked. He won, and Senna was second. Some of the British papers were rather rude about his driving.",
+      "wiki": "1986 Hungarian Grand Prix",
+      "youtube": "1986 Hungarian Grand Prix Piquet Senna overtake",
+      "source": "https://en.wikipedia.org/wiki/1986_Hungarian_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1986-08-16-lady-in-red",
+      "date": "1986-08-16",
+      "topic": "music",
+      "text": "16 August saw ***The Lady in Red***, by **Chris de Burgh**, at No. 1. It was the first time that he had ever been in the top **forty** here. It was about his **wife**, Diane, and the first time that he had seen her. She used to come and watch him sing in the hotel that his parents had. He said that men so often could not remember what their wives had been **wearing** when they met. A lot of people have danced to it at weddings, and there are a lot of others who leave the room. It is said to have made the Princess of Wales **cry**. In 2000 people voted for the most annoying songs of all time, and it was **tenth**.",
+      "wiki": "The Lady in Red (Chris de Burgh song)",
+      "youtube": "Chris de Burgh The Lady in Red 1986",
+      "source": "https://en.wikipedia.org/wiki/The_Lady_in_Red_(Chris_de_Burgh_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "List of UK singles chart number ones of the 1980s"
+      ]
+    },
+    {
+      "id": "1986-08-19-hermione-baddeley",
+      "date": "1986-08-19",
+      "topic": "deaths",
+      "text": "19 August saw **Hermione Baddeley** die, in Los Angeles, at the age of 79. She was in revue for years, very often with Hermione **Gingold**, and by the end of one of the plays they were not speaking. Then she went into films, and was generally somebody loud. She was the maid in *Mary **Poppins***. In *Room at the **Top***, in 1959, she was so good that she was nominated for an Oscar. She was on the screen for two minutes and nineteen **seconds**, and nobody has ever been nominated for less than that. Later on she was in American television, as the housekeeper in *Maude*. Hermione Gingold lasted for nine months more, and presumably had the last **word**.",
+      "wiki": "Hermione Baddeley",
+      "youtube": "Hermione Baddeley Mary Poppins Room at the Top",
+      "source": "https://en.wikipedia.org/wiki/Hermione_Baddeley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Hermione Gingold"
+      ]
+    },
+    {
+      "id": "1986-08-21-lake-nyos",
+      "date": "1986-08-21",
+      "topic": "science",
+      "text": "21 August saw a **lake** in Cameroon kill 1,746 people. It was called Lake **Nyos**, and it was in the hollow at the top of an old volcano. For years **carbon dioxide** had been seeping into the bottom of it, and staying there, under the weight of the water. That evening something set it off, and it all came up at once. The gas is heavier than air. It ran down the valleys, close to the ground, for about 25 kilometres, and there were villages there, and a great many of the people were **asleep**. About 3,500 cattle and other animals died too. The water in the lake, which was generally blue, turned **red**. There is a **pipe** in it now, to let it out slowly.",
+      "wiki": "Lake Nyos disaster",
+      "youtube": "Lake Nyos disaster 1986 documentary",
+      "source": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1986-08-21-botham-returns",
+      "date": "1986-08-21",
+      "topic": "sport",
+      "text": "21 August saw **Ian Botham** come back to play for England, against New Zealand, at the **Oval**. He had been banned for 63 days. He had said in an interview that he had smoked **cannabis**. He came on to bowl, and with his very first ball he had Bruce **Edgar** caught in the slips. It made him level with Dennis **Lillee**, who had taken more wickets in Test matches than anybody else. In his second over he got another, and then the record was his. He held it until November **1988**, when Richard Hadlee went past. Hadlee was on the other side in this one, so he had had a good look at how it was **done**.",
+      "wiki": "Ian Botham",
+      "youtube": "Ian Botham 1986 Oval New Zealand wicket Edgar",
+      "source": "https://en.wikipedia.org/wiki/Ian_Botham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1986-08-25-birmingham-superprix",
+      "date": "1986-08-25",
+      "topic": "sport",
+      "text": "25 August saw racing cars going round the middle of **Birmingham**. There had to be an Act of **Parliament** before they were allowed to do it. People had been talking about it since 1966, and Stirling Moss had once had a go at arranging it. There had not been a street race anywhere on the mainland of Britain before. It was Bank Holiday Monday. The tail end of a **hurricane** arrived at the same time, and the rain came down in sheets. The roads were bumpy, and the cars were all over the place, and they had to stop just before half-way. They all came **back** the following year, and it was sunny. It lasted until **1990**.",
+      "wiki": "Birmingham Superprix",
+      "youtube": "Birmingham Superprix 1986",
+      "source": "https://en.wikipedia.org/wiki/Birmingham_Superprix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-08-28-the-big-event-toronto",
+      "date": "1986-08-28",
+      "topic": "wrestling",
+      "text": "28 August saw about 76,000 people at a wrestling show in **Toronto**, out of doors, at the exhibition ground. It was called the Big **Event**. They had come for **Hulk Hogan** and Paul **Orndorff**, who was known as Mr Wonderful, and liked himself very much. The two of them had been friends that spring. Then Orndorff rang him up, and was told that he was too busy training to come to the **telephone**, and the next time that they were in a ring together he dropped him on his head. He even came out to the same **music**. Hogan won, but only because Orndorff was disqualified. They went on with it for months, in one town after another, and nobody could be got to lose **properly**.",
+      "wiki": "Paul Orndorff",
+      "youtube": "Hulk Hogan Paul Orndorff The Big Event Toronto 1986",
+      "source": "https://en.wikipedia.org/wiki/Paul_Orndorff",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1986-08-31-henry-moore",
+      "date": "1986-08-31",
+      "topic": "deaths",
+      "text": "31 August saw **Henry Moore** die, at his home in Hertfordshire, at the age of 88. He was the son of a **miner**, from Castleford. He made very large people lying down, in stone and in bronze, and very often there was a **hole** where you expected the middle to be. During the war he went down into the **Underground**, and drew the people who were sleeping on the platforms, and those were what a lot of people liked best. He kept **skulls** and pebbles and driftwood, for ideas. By the end he was paying nearly a million pounds a year in tax, so he put most of the money into a **foundation**, and it still helps other artists.",
+      "wiki": "Henry Moore",
+      "youtube": "Henry Moore sculptor interview",
+      "source": "https://en.wikipedia.org/wiki/Henry_Moore",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19860817/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "I Want to Wake Up with You",
+          "by": "Boris Gardiner"
+        },
+        {
+          "pos": 2,
+          "title": "The Lady in Red",
+          "by": "Chris de Burgh"
+        },
+        {
+          "pos": 3,
+          "title": "So Macho/Cruising",
+          "by": "Sinitta"
+        },
+        {
+          "pos": 4,
+          "title": "Anyone Can Fall in Love",
+          "by": "Anita Dobson and the Simon May Orchestra"
+        },
+        {
+          "pos": 5,
+          "title": "Ain't Nothin' Goin' On but the Rent",
+          "by": "Gwen Guthrie"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 16 August, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-09-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Speed King",
+          "by": "Mastertronic"
+        },
+        {
+          "pos": 2,
+          "title": "Thrust",
+          "by": "Firebird"
+        },
+        {
+          "pos": 3,
+          "title": "Ghosts 'n Goblins",
+          "by": "Elite Systems / Capcom"
+        },
+        {
+          "pos": 4,
+          "title": "Dragon's Lair",
+          "by": "Software Projects / Magicom"
+        },
+        {
+          "pos": 5,
+          "title": "Ninja Master",
+          "by": "Firebird"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 August 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 August 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19860815&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Karate Kid Part II",
+          "by": "£390,324, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Hannah and Her Sisters",
+          "by": "£297,055, week 5"
+        },
+        {
+          "pos": 3,
+          "title": "Iron Eagle",
+          "by": "£268,443, new"
+        },
+        {
+          "pos": 4,
+          "title": "Cobra",
+          "by": "£257,231, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Raw Deal",
+          "by": "£237,697, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Metroid",
+    "developer": "Nintendo R&D1",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Famicom Disk System",
+      "NES"
+    ],
+    "genre": "Action-adventure",
+    "headline": "Go Left First",
+    "gameplay": "**Samus** has a spacesuit, and a gun on one arm, and is put down by herself on a planet full of caves. There are little creatures called Metroids down there, and space pirates have got hold of them, and she has to go and get rid of them. She can go **left** or right, and up or down, and nobody tells her which. There are places that she cannot get into, until she has found the thing that lets her roll up into a **ball**. There are doors that need **missiles**. So you have to remember them all, and come back later, and it is very easy to get lost.",
+    "reception": "It came out in Japan on 6 August, on a disk. Europe did not have it until January **1988**.",
+    "impact": "If you were quick enough the helmet came off at the end, and Samus was a **woman**. The instructions had said 'he'.",
+    "wiki": "Metroid (video game)",
+    "youtube": "Metroid NES gameplay 1986",
+    "source": "https://en.wikipedia.org/wiki/Metroid_(video_game)"
+  }
+};
+window.ALL_DATA['1986-09'] = {
+  "month": "1986-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-09-01-gcse-begins",
+      "date": "1986-09-01",
+      "topic": "politics",
+      "text": "1 September saw the start of the term, and of the **GCSE**. Until then there had been two exams at sixteen. There were **O levels**, for people who were thought to be clever, and CSEs, for people who were not, and somebody had to decide which you were at fourteen. If they put you in for the wrong one you could come out with **nothing**. Now there was to be one exam for the lot, with all of the **grades** in it. The first people to sit it did so in 1988. They had nobody to **ask** about it, as their brothers and sisters had all done the other ones.",
+      "wiki": "GCSE",
+      "youtube": "GCSE introduced 1986 news",
+      "source": "https://en.wikipedia.org/wiki/GCSE",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-09-06-casualty",
+      "date": "1986-09-06",
+      "topic": "film",
+      "text": "6 September saw the first ***Casualty***, on BBC1. It was about the emergency department of a hospital in **Holby**, which does not exist, though it looked very like Bristol. Derek Thompson was **Charlie**, the nurse, and there was a real one whom they had copied. The two men who had thought of it were cross about what was being done to the Health **Service**. They had sent the BBC a sort of manifesto, which said that a dream had been born in 1948, and that it was now in tatters. It showed, and people complained about it in the House of **Commons**. It is still on, and it has been going for longer than any other medical **drama** at that time of the evening anywhere in the world.",
+      "wiki": "Casualty (TV series)",
+      "youtube": "Casualty 1986 first episode BBC1",
+      "source": "https://en.wikipedia.org/wiki/Casualty_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-09-08-nissan-sunderland",
+      "date": "1986-09-08",
+      "topic": "business",
+      "text": "8 September saw Mrs **Thatcher** open the new **Nissan** factory, near **Sunderland**. No Japanese firm had ever built a car factory in Europe before. It had been working for two months already, and what it made was the *Bluebird*. There was one trade **union** in it, and only one, and nobody in Britain had ever heard of such a thing. Some people said that it was no better than having none. Most of the shipyards on the Wear and the Tyne had closed, and so had a lot of the **pits**, and there were a great many people about who knew how to make things and had nothing to make. The very first car is in a **museum** in Sunderland. It made a profit in 1991.",
+      "wiki": "Nissan Motor Manufacturing UK",
+      "youtube": "Nissan Sunderland factory 1986 Thatcher opening",
+      "source": "https://en.wikipedia.org/wiki/Nissan_Motor_Manufacturing_UK",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-09-11-noel-streatfeild",
+      "date": "1986-09-11",
+      "topic": "deaths",
+      "text": "11 September saw **Noel Streatfeild** die, at the age of 90. She had been an actress for ten years, and not a very successful one. Then she wrote ***Ballet Shoes***. It was in 1936, and it is about three sisters who are not really sisters, and who go on the stage because there is not enough **money**. Her own sister did the pictures. She said that it had poured off her pen, and that she did not trust anything that came so **easily**. The Americans liked it so much that they gave all of her other books the same sort of name, and so *White Boots* turned into *Skating **Shoes***, and *Party Frock* was *Party Shoes*.",
+      "wiki": "Noel Streatfeild",
+      "youtube": "Noel Streatfeild Ballet Shoes BBC 1975",
+      "source": "https://en.wikipedia.org/wiki/Noel_Streatfeild",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1986-09-13-hogan-orndorff-richfield",
+      "date": "1986-09-13",
+      "topic": "wrestling",
+      "text": "13 September saw **Hulk Hogan** and Paul **Orndorff** at it again, this time in Richfield, Ohio, for *Saturday Night's Main Event*. It was filmed that evening, and it was kept in a tin until 4 October, when it went out on **television**. Hogan won it, and once again it was by a disqualification. That was three times in about a fortnight, if you count Toronto and St. Louis, and nobody had yet lost in the ordinary way. It was a very good method of getting people to come to the next **one**. The programme used to go out late in the evening, when *Saturday Night **Live*** was having a week off.",
+      "wiki": "Saturday Night's Main Event",
+      "youtube": "Hulk Hogan vs Paul Orndorff Saturday Night Main Event October 1986",
+      "source": "https://en.wikipedia.org/wiki/Saturday_Night's_Main_Event",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Paul Orndorff",
+        "1986 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1986-09-17-pat-phoenix",
+      "date": "1986-09-17",
+      "topic": "deaths",
+      "text": "17 September saw **Pat Phoenix** die, in a hospital at Cheadle, at the age of 62. She was **Elsie Tanner**, at number 11, *Coronation Street*, and she had been in the very first one, in 1960. She had red hair, and there were always men. James **Callaghan**, when he was Prime Minister, said that she was the sexiest thing on television. She left in 1984. She smoked sixty **cigarettes** a day. Eight days before she died she married the actor Tony **Booth**, in the hospital, and the whole country seemed to be there. That made her, in a manner of speaking, the stepmother-in-law of a young MP, whom she had gone canvassing for. His name was Tony **Blair**.",
+      "wiki": "Pat Phoenix",
+      "youtube": "Pat Phoenix Elsie Tanner Coronation Street",
+      "source": "https://en.wikipedia.org/wiki/Pat_Phoenix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-09-20-communards-number-one",
+      "date": "1986-09-20",
+      "topic": "music",
+      "text": "20 September saw the **Communards** at No. 1, for the second of four weeks, with *Don't Leave Me This **Way***. Jimmy **Somerville** had been in Bronski Beat, and could sing higher than most women. The other half of the group was **Richard Coles**, who played the piano. It was an old song, and Harold Melvin and Thelma Houston had both had it before. A man on *Smash **Hits*** said that they had crucified it. Sarah Jane Morris sang the low bits. It was the best-selling single in Britain in the whole of the year. It is a remarkable thing that one of the two people on it afterwards became a **vicar**, and was on the wireless on Saturday mornings, and wrote detective stories, but there it **is**.",
+      "wiki": "Don't Leave Me This Way",
+      "youtube": "The Communards Don't Leave Me This Way 1986 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Don't_Leave_Me_This_Way",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Communards",
+        "Richard Coles"
+      ]
+    },
+    {
+      "id": "1986-09-24-tsb-shares",
+      "date": "1986-09-24",
+      "topic": "business",
+      "text": "24 September saw the end of the rush for shares in the **TSB**. There were more than four million people who had asked for some. It had begun in 1810, in the village of **Ruthwell**, in Dumfriesshire, when the minister, Henry Duncan, started a savings bank for his poorest parishioners. Other places copied it, and in the 1970s and 1980s they were all joined **together**. The odd thing was that nobody could say for certain who **owned** it. So when it was sold the money did not go to the Government, or to anybody else. It went to the bank. Somebody said that it was like selling people a gold box, and when they opened it they found their own **money** inside.",
+      "wiki": "Trustee Savings Bank",
+      "youtube": "TSB flotation 1986 share advert",
+      "source": "https://en.wikipedia.org/wiki/Trustee_Savings_Bank",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-09-27-honeyghan-beats-curry",
+      "date": "1986-09-27",
+      "topic": "sport",
+      "text": "27 September saw **Lloyd Honeyghan** beat **Donald Curry**, in Atlantic City, and become the welterweight champion of the world. He was born in Jamaica, and came to Bermondsey when he was nine. Nobody had ever beaten Curry, and some of the bookmakers would not take **bets** on it. Honeyghan had put money on himself. Curry had had trouble getting his weight down, and he gave up after six rounds, with a broken nose, and wanted 20 **stitches**. There were three belts. One of them came from a body that would let people box in **South Africa**, and expected him to defend it against a South African, and so he dropped it into a dustbin, in **London**.",
+      "wiki": "Lloyd Honeyghan",
+      "youtube": "Lloyd Honeyghan Donald Curry 1986 Atlantic City",
+      "source": "https://en.wikipedia.org/wiki/Lloyd_Honeyghan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Donald Curry"
+      ]
+    },
+    {
+      "id": "1986-09-27-cliff-burton",
+      "date": "1986-09-27",
+      "topic": "music",
+      "text": "27 September saw **Cliff Burton** killed, on a road in the south of **Sweden**, at the age of 24. He played the bass guitar in **Metallica**. They had just made *Master of **Puppets***, which was the one that changed everything for them. They were travelling at night, between one concert and the next, and the bus went over. The driver said that there had been **ice** on the road, and the others did not believe him. Burton was thrown out of the window by his bunk. He and Kirk **Hammett** had drawn cards that evening to see who should have the pick of the bunks, and Burton had won it with the ace of **spades**. The others found somebody else, and went on, as they thought that he would have wanted them **to**.",
+      "wiki": "Cliff Burton",
+      "youtube": "Cliff Burton Metallica 1986 live bass solo",
+      "source": "https://en.wikipedia.org/wiki/Cliff_Burton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Metallica"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19860914/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't Leave Me This Way",
+          "by": "The Communards"
+        },
+        {
+          "pos": 2,
+          "title": "We Don't Have to Take Our Clothes Off",
+          "by": "Jermaine Stewart"
+        },
+        {
+          "pos": 3,
+          "title": "Glory of Love",
+          "by": "Peter Cetera"
+        },
+        {
+          "pos": 4,
+          "title": "(I Just) Died in Your Arms",
+          "by": "Cutting Crew"
+        },
+        {
+          "pos": 5,
+          "title": "I Want to Wake Up with You",
+          "by": "Boris Gardiner"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 27 September, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-10-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Speed King",
+          "by": "Mastertronic"
+        },
+        {
+          "pos": 2,
+          "title": "Thrust",
+          "by": "Firebird"
+        },
+        {
+          "pos": 3,
+          "title": "Dragon's Lair",
+          "by": "Software Projects / Magicom"
+        },
+        {
+          "pos": 4,
+          "title": "Super Cycle",
+          "by": "US Gold / Epyx"
+        },
+        {
+          "pos": 5,
+          "title": "Dan Dare: Pilot of the Future",
+          "by": "Virgin Games"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (12–14 September 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 12–14 September 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19860912&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Aliens",
+          "by": "£1,079,642, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Highlander",
+          "by": "£1,000,115, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Sid and Nancy",
+          "by": "£706,631, new"
+        },
+        {
+          "pos": 4,
+          "title": "About Last Night...",
+          "by": "£562,500, new"
+        },
+        {
+          "pos": 5,
+          "title": "Day of the Dead",
+          "by": "£200,368, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Castlevania",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "platforms": [
+      "Famicom Disk System",
+      "NES"
+    ],
+    "genre": "Platform",
+    "headline": "Whipping the Candles",
+    "gameplay": "**Simon Belmont** goes to call on Count Dracula, with a whip. It is a very old castle, and there are bats, and skeletons, and a thing with a snake for hair. You hit the candles, and out of the **candles** come hearts, though they do not make you any better. They are what you pay with, to throw axes, and holy water, and a **watch** that stops everything for a few seconds. Simon thinks about it for a moment before he cracks the whip, so that you have to begin a little too early. There are eighteen parts, and the **Mummy** is in one of them, and at the end of the last there is Dracula.",
+    "reception": "It came out in Japan that month, on a disk. *Famitsu* did not give any other game a better mark all **year**.",
+    "impact": "It was made by people who loved old horror films. The whip came from *Raiders of the Lost **Ark***.",
+    "wiki": "Castlevania (1986 video game)",
+    "youtube": "Castlevania NES gameplay 1986",
+    "source": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)"
+  }
+};
+window.ALL_DATA['1986-10'] = {
+  "month": "1986-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-10-07-the-independent",
+      "date": "1986-10-07",
+      "topic": "business",
+      "text": "7 October saw a new newspaper, and it was called ***The Independent***. Three men had thought of it, Andreas Whittam **Smith**, Stephen Glover and Matthew Symonds, and they had all been at *The Daily **Telegraph***. The idea was that it should not belong to anybody rich who had opinions, and there were advertisements that said that the other ones did. Its own said, 'It is. Are **you**?' Quite a lot of the people who wrote for it had walked out on Rupert **Murdoch**, when he moved to Wapping. By 1989 it was selling 400,000 a day. The last one that was printed on **paper** was in March 2016.",
+      "wiki": "The Independent",
+      "youtube": "The Independent newspaper launch 1986 It Is Are You",
+      "source": "https://en.wikipedia.org/wiki/The_Independent",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-10-08-kasparov-karpov-1986",
+      "date": "1986-10-08",
+      "topic": "sport",
+      "text": "8 October saw **Garry Kasparov** keep the chess championship of the world, in **Leningrad**. It had begun in London, in July, and they had done half of it there, and then everybody had got on an aeroplane. He was playing **Anatoly Karpov**, and it was the third time in two years. Kasparov was three games in front, and it looked to be all over, and then he lost three in a row. He won the **22nd**, and that was enough. He ended with twelve and a half points, and Karpov had eleven and a half. They had not finished with each other even then, and they were at it again the next year, in **Seville**, and once more in 1990.",
+      "wiki": "World Chess Championship 1986",
+      "youtube": "Kasparov Karpov 1986 London Leningrad chess",
+      "source": "https://en.wikipedia.org/wiki/World_Chess_Championship_1986",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Garry Kasparov"
+      ]
+    },
+    {
+      "id": "1986-10-09-phantom-of-the-opera",
+      "date": "1986-10-09",
+      "topic": "music",
+      "text": "9 October saw ***The Phantom of the Opera*** open, at Her Majesty's Theatre, in London. Andrew **Lloyd Webber** had written the music, and it was for his wife, Sarah **Brightman**, who sang the girl. The Phantom lives under the opera house, in Paris, beside a lake, and wears a mask, and teaches her to sing. He was played by **Michael Crawford**, whom most people still thought of as Frank Spencer, falling off things in *Some Mothers Do 'Ave 'Em*. He turned out to have a voice. A very large **chandelier** comes down at the end of the first half. It went to New York in 1988, and nothing has ever been on for longer there. In London it is still in the same **theatre**.",
+      "wiki": "The Phantom of the Opera (1986 musical)",
+      "youtube": "Phantom of the Opera 1986 Michael Crawford Sarah Brightman",
+      "source": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Michael Crawford",
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-10-12-reykjavik-summit",
+      "date": "1986-10-12",
+      "topic": "politics",
+      "text": "12 October saw **Ronald Reagan** and **Mikhail Gorbachev** come out of a white house by the sea, in **Reykjavik**, and neither of them was smiling. They had been in there for two days. It was only supposed to be a chat. Then they had begun to offer things to each other, and each time it was more, until they were talking about getting rid of all the nuclear **weapons** that there were. Nobody had expected that, and some of their own side were horrified. It fell down over **Star Wars**. That was the American plan for shooting down missiles from space, and Mr Gorbachev wanted it kept in the laboratory, and Mr Reagan would not have it. The next year they did get rid of **some**.",
+      "wiki": "Reykjavík Summit",
+      "youtube": "Reykjavik summit 1986 Reagan Gorbachev news report",
+      "source": "https://en.wikipedia.org/wiki/Reykjavík_Summit",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Strategic Defense Initiative"
+      ]
+    },
+    {
+      "id": "1986-10-12-queen-in-china",
+      "date": "1986-10-12",
+      "topic": "politics",
+      "text": "12 October saw **the Queen** arrive in China, and no British king or queen had ever been there before. It had been agreed by then that **Hong Kong** was to go back, in 1997, and so everybody was being polite. She made a joke about a letter that the first Queen Elizabeth had sent, and said that the **post** had got better since 1602. She went to see the Great Wall, and the clay soldiers at **Xi'an**. What the newspapers at home wrote about was the Duke of **Edinburgh**, who had said something to some British students about their eyes. The papers called it racist. The Chinese are said not to have been very **worried**.",
+      "wiki": "Elizabeth II",
+      "youtube": "Queen Elizabeth II China visit 1986 Great Wall",
+      "source": "https://en.wikipedia.org/wiki/Elizabeth_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Prince Philip, Duke of Edinburgh",
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-10-14-magnum-ta-crash",
+      "date": "1986-10-14",
+      "topic": "wrestling",
+      "text": "14 October saw the end of **Magnum T. A.** as a wrestler. He was driving in the rain, in Charlotte, in his **Porsche**, a couple of miles from home, and it slid off the road and hit a telephone pole. He was 27, and they were getting him ready to be the **champion**. It was two hours before anybody found him. The whole of his right side could not move for months, and he never wrestled again. They needed somebody to take his place, in a hurry. He had spent the summer fighting **Nikita Koloff**, who was supposed to be a Russian, and was from Minneapolis. So now Koloff was sorry, and became Dusty Rhodes's **friend**, and people cheered him.",
+      "wiki": "Magnum T. A.",
+      "youtube": "Magnum T.A. career 1986 NWA documentary",
+      "source": "https://en.wikipedia.org/wiki/Magnum_T._A.",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Nikita Koloff"
+      ]
+    },
+    {
+      "id": "1986-10-18-every-loser-wins",
+      "date": "1986-10-18",
+      "topic": "music",
+      "text": "18 October saw **Nick Berry** at No. 1 for the first time, with *Every Loser **Wins***. He was Wicksy, in *EastEnders*, and served behind the bar. They had put the song into the programme, and he sat and played it on the **piano** in the Queen Vic, by himself, and then he played it to his friends, and they made a tape of it. It was at the top for three weeks, and only the Communards sold more that year. It won an Ivor **Novello** award. Anita Dobson, who was in it too, had been in the charts in August with some words to the theme **tune**. Mr Berry went off to be a policeman in Yorkshire later on, in *Heartbeat*, and he had a hit out of that as **well**.",
+      "wiki": "Every Loser Wins",
+      "youtube": "Nick Berry Every Loser Wins 1986 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Every_Loser_Wins",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Nick Berry",
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-10-26-mansell-adelaide-tyre",
+      "date": "1986-10-26",
+      "topic": "sport",
+      "text": "26 October saw **Nigel Mansell** lose the championship, in **Adelaide**, in the last race of the year. He only had to come third, and he was third. He was going as fast as the car would go, down the long straight, and the back **tyre** blew up. There were 19 laps to go. He held on to the car, and got it stopped. Nelson **Piquet** was in the other Williams, and he could have won it instead, but they had to bring him in, in case the same thing happened to him. So it was **Alain Prost** who was the champion. Mansell was chosen as the Sports Personality of the **Year**, and it was not much of a swap.",
+      "wiki": "1986 Australian Grand Prix",
+      "youtube": "Nigel Mansell tyre Adelaide 1986 Murray Walker",
+      "source": "https://en.wikipedia.org/wiki/1986_Australian_Grand_Prix",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "id": "1986-10-26-archer-resigns",
+      "date": "1986-10-26",
+      "topic": "politics",
+      "text": "26 October saw **Jeffrey Archer** resign, as the deputy chairman of the Conservative Party. He wrote novels, and sold a great many of them. The *News of the **World*** had a story that he had got a friend to give an envelope with 2,000 pounds in it to a woman named Monica **Coghlan**, at Victoria Station. The *Daily **Star*** then said that he had done more than that, and he took them to court in 1987, and won, and was given a great deal of money. Years afterwards it came out that what he had said in court was not true. In 2001 he was sent to prison for **perjury**, for four years, and he was out again in 2003.",
+      "wiki": "Jeffrey Archer",
+      "youtube": "Jeffrey Archer resigns 1986 news report",
+      "source": "https://en.wikipedia.org/wiki/Jeffrey_Archer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Monica Coghlan"
+      ]
+    },
+    {
+      "id": "1986-10-27-big-bang",
+      "date": "1986-10-27",
+      "topic": "business",
+      "text": "27 October saw the **Big Bang** in the City of London. There had always been two sorts of people in the Stock Exchange, brokers and jobbers, and you could not be both, and everybody charged the same. That was all **abolished** in one morning. Foreign banks could come in now, and they did, and bought up the old firms. It had been done by men **shouting** at one another, and now it was to be done on a screen. The Government had been taking the Stock Exchange to court about its rules, and they had come to an arrangement in 1983, and this was it. A long time afterwards, when the banks fell over in 2008, there were people who said that it had all begun **here**.",
+      "wiki": "Big Bang (financial markets)",
+      "youtube": "Big Bang 1986 London Stock Exchange news",
+      "source": "https://en.wikipedia.org/wiki/Big_Bang_(financial_markets)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-10-27-neighbours-begins",
+      "date": "1986-10-27",
+      "topic": "film",
+      "text": "27 October saw ***Neighbours*** begin, on BBC1, in the middle of the day. It was from Australia, and it was about one short **street**, with no way out at the end. The television company that had thought of it had got tired of it after a few months, and one of the others had picked it **up**. The BBC had just started to have programmes on all day long, and had to put something in the gaps. They showed it at lunchtime, and again the next morning, and so nobody who was at **school** could see it. The man in charge of BBC1 had a daughter, and she told him so. It was moved to the end of the afternoon. After that there were more people watching it in Britain than there were in the whole of **Australia**.",
+      "wiki": "Neighbours",
+      "youtube": "Neighbours 1986 BBC1 first episode Ramsay Street",
+      "source": "https://en.wikipedia.org/wiki/Neighbours",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-10-29-m25-opens",
+      "date": "1986-10-29",
+      "topic": "politics",
+      "text": "29 October saw Mrs **Thatcher** open the last bit of the **M25**. It went all the way round London, and it was 117 miles long, and there was no longer orbital **motorway** in the world. Somebody had drawn a plan for one in 1944. She said that she could not stand those who carped and **criticised**. It had been meant for no more than 88,000 cars a day, and by 1993 it had 200,000. Chris Rea wrote *The Road to **Hell*** about it. They have been making it wider for most of the time that it has been **open**. Near Heathrow it now has twelve lanes.",
+      "wiki": "M25 motorway",
+      "youtube": "M25 opening 1986 Thatcher news",
+      "source": "https://en.wikipedia.org/wiki/M25_motorway",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-10-30-childline",
+      "date": "1986-10-30",
+      "topic": "politics",
+      "text": "30 October saw **Childline** begin. **Esther Rantzen**, who did *That's Life!*, had read about a very small child who had been shut in a bedroom and left to **starve**. She went to the BBC, and they did a programme called *Childwatch*, which was about how to find out in time. With it there was a telephone **number**. It cost nothing, and it was open all day and all **night**. There was no such thing anywhere else in the world. It is part of the **NSPCC** now. The number was 0800 **1111**, and it still is. Before that the telephone engineers had used it for testing the line.",
+      "wiki": "Childline",
+      "youtube": "Childline launch 1986 Esther Rantzen",
+      "source": "https://en.wikipedia.org/wiki/Childline",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Esther Rantzen"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19861012/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Every Loser Wins",
+          "by": "Nick Berry"
+        },
+        {
+          "pos": 2,
+          "title": "True Blue",
+          "by": "Madonna"
+        },
+        {
+          "pos": 3,
+          "title": "Rain or Shine",
+          "by": "Five Star"
+        },
+        {
+          "pos": 4,
+          "title": "You Can Call Me Al",
+          "by": "Paul Simon"
+        },
+        {
+          "pos": 5,
+          "title": "In the Army Now",
+          "by": "Status Quo"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 18 October, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1986-11-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Paperboy",
+          "by": "Elite Systems / Atari"
+        },
+        {
+          "pos": 2,
+          "title": "Trivial Pursuit",
+          "by": "Domark"
+        },
+        {
+          "pos": 3,
+          "title": "Thrust",
+          "by": "Firebird"
+        },
+        {
+          "pos": 4,
+          "title": "Druid",
+          "by": "Firebird"
+        },
+        {
+          "pos": 5,
+          "title": "Ninja Master",
+          "by": "Firebird"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (3–5 October 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 3–5 October 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19861003&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Mona Lisa",
+          "by": "£394,272, week 3"
+        },
+        {
+          "pos": 2,
+          "title": "Top Gun",
+          "by": "£373,000, new"
+        },
+        {
+          "pos": 3,
+          "title": "Poltergeist II: The Other Side",
+          "by": "£125,598, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "About Last Night...",
+          "by": "£97,386, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Sid and Nancy",
+          "by": "£90,594, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "The Sentinel",
+    "developer": "Geoff Crammond",
+    "publisher": "Firebird",
+    "platforms": [
+      "BBC Micro",
+      "Commodore 64",
+      "ZX Spectrum",
+      "Amstrad CPC"
+    ],
+    "genre": "Puzzle",
+    "headline": "Something Is Turning Round to Look at You",
+    "gameplay": "You are a robot, at the bottom of a hill made of squares, and you **cannot** walk. On the top of the hill there is the **Sentinel**, turning round very slowly, and if it can see the square that you are on it begins to drain you. So you take in a tree, for the strength in it, and use that to make a **boulder**, and put another robot on it, and then you go and live in that one, and take in the old one. You do that all the way up. At the end you absorb the Sentinel. And then there is another **hill**.",
+    "reception": "***Zzap!64*** gave it a Gold Medal, and would not give it a **mark**, as they said that it was in a class of its own.",
+    "impact": "It was one of the first home computer games with **solid** 3D shapes. It came out on the BBC Micro first.",
+    "wiki": "The Sentinel (video game)",
+    "youtube": "The Sentinel Commodore 64 gameplay Geoff Crammond",
+    "source": "https://en.wikipedia.org/wiki/The_Sentinel_(video_game)"
+  }
+};
+window.ALL_DATA['1986-11'] = {
+  "month": "1986-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-11-06-ferguson-manchester-united",
+      "date": "1986-11-06",
+      "topic": "sport",
+      "text": "6 November saw **Alex Ferguson** go to Manchester United. They had just got rid of Ron **Atkinson**. He came from **Aberdeen**, where he had won the Scottish championship three times, and a cup in Europe, and he had looked after Scotland at the World Cup. United were second from the **bottom**. He found that a number of the players drank too much, and was depressed by how unfit they were. In his first game they lost by two goals, at **Oxford**. They finished eleventh. They had not won the league since 1967. It took him until 1993 to do it. He won 38 **trophies** in the end, and stayed until 2013.",
+      "wiki": "Alex Ferguson",
+      "youtube": "Alex Ferguson appointed Manchester United 1986",
+      "source": "https://en.wikipedia.org/wiki/Alex_Ferguson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-11-08-molotov-dies",
+      "date": "1986-11-08",
+      "topic": "deaths",
+      "text": "8 November saw **Vyacheslav Molotov** die, in Moscow, at the age of 96. He had been **Stalin's** right-hand man. He signed the treaty with Hitler, in 1939, which cut Poland into two. When the Russians were bombing Finland that winter he said on the wireless that they were dropping food. So the Finns called the bombs his **bread baskets**, and when they threw burning bottles at the tanks they called those Molotov **cocktails**, as a drink to go with the food. He put his name to 372 lists of people who were to be shot, and that was more than Stalin did. Stalin had his **wife** arrested, and he went on standing up for him just the same, until the day that he **died**.",
+      "wiki": "Vyacheslav Molotov",
+      "youtube": "Vyacheslav Molotov history documentary",
+      "source": "https://en.wikipedia.org/wiki/Vyacheslav_Molotov",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Molotov cocktail"
+      ]
+    },
+    {
+      "id": "1986-11-08-take-my-breath-away",
+      "date": "1986-11-08",
+      "topic": "music",
+      "text": "8 November saw **Berlin** at No. 1, for the first of four weeks, with *Take My Breath **Away***. They came from California, and not from Berlin. It was the slow one from ***Top Gun***, for Tom Cruise and Kelly McGillis. Giorgio **Moroder** wrote it, with a man who had once mended the brakes on his Ferrari. It was offered to a group called the Motels before them. Terri **Nunn** sang it. It won an Oscar, and they never had another big hit, and soon afterwards there was no **group**. It was back in the top three here in **1990**, when there was an advertisement for a car.",
+      "wiki": "Take My Breath Away",
+      "youtube": "Berlin Take My Breath Away Top Gun 1986",
+      "source": "https://en.wikipedia.org/wiki/Take_My_Breath_Away",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Top Gun",
+        "Berlin (band)"
+      ]
+    },
+    {
+      "id": "1986-11-16-singing-detective",
+      "date": "1986-11-16",
+      "topic": "film",
+      "text": "16 November saw the first part of ***The Singing Detective***, on BBC1. Dennis **Potter** had written it, and **Michael Gambon** was in it. He was a man who wrote detective stories, and who was in hospital with a disease of the skin and the **joints**. He could hardly use his hands. Potter had the same one. While he is lying there one of the stories goes on in his head, and so does his childhood, in the Forest of Dean, and it all gets mixed up. Every so often the doctors **sing**. They were old songs, from the 1940s. A lot of people think that it is about the best thing that has ever been on **television**.",
+      "wiki": "The Singing Detective",
+      "youtube": "The Singing Detective 1986 BBC Michael Gambon Dennis Potter",
+      "source": "https://en.wikipedia.org/wiki/The_Singing_Detective",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dennis Potter",
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-11-21-aids-campaign",
+      "date": "1986-11-21",
+      "topic": "politics",
+      "text": "21 November saw the Government begin to tell people about **AIDS**, and it was going to cost 20 million pounds. Norman **Fowler** was in charge of it. Every house in the country was to have a leaflet, whoever lived there, and it was going to be quite plain about things that did not come up as a rule in letters from the Government. Mrs **Thatcher** was afraid that it would put ideas into people's heads. Then there were the films, with a volcano, and an iceberg, and the voice of John **Hurt**. Nicolas **Roeg** made them, and they lasted for 40 seconds. A man who had worked on them said that they had been meant to be **frightening**. It was so that you would read the leaflet.",
+      "wiki": "AIDS: Don't Die of Ignorance",
+      "youtube": "AIDS Don't Die of Ignorance 1987 advert John Hurt",
+      "source": "https://en.wikipedia.org/wiki/AIDS:_Don't_Die_of_Ignorance",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Norman Fowler"
+      ]
+    },
+    {
+      "id": "1986-11-22-tyson-youngest-champion",
+      "date": "1986-11-22",
+      "topic": "sport",
+      "text": "22 November saw **Mike Tyson** become the heavyweight champion of the world, in Las Vegas, and he was 20 years old. Nobody has ever been **younger**. He was fighting Trevor **Berbick**, and it took him until the second round. Berbick was the last man who had ever fought Muhammad **Ali**, and he had beaten him. He could not stand up to this. Tyson had been brought up in **Brooklyn**, and had been arrested 38 times by the time that he was 13. An old trainer named Cus **D'Amato** had got hold of him, and had looked after him when his mother died. D'Amato had died himself the year **before**.",
+      "wiki": "Mike Tyson",
+      "youtube": "Mike Tyson Trevor Berbick 1986 knockout",
+      "source": "https://en.wikipedia.org/wiki/Mike_Tyson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Cus D'Amato"
+      ]
+    },
+    {
+      "id": "1986-11-27-starrcade-skywalkers",
+      "date": "1986-11-27",
+      "topic": "wrestling",
+      "text": "27 November saw **Starrcade**, and it was in Greensboro and Atlanta at the same time. In Atlanta they had put a **scaffold** over the ring, twenty feet up. The Road Warriors were on it, and so were the Midnight **Express**, and the thing was to knock the other two off. They did. Then their manager, Jim **Cornette**, who had a tennis racket, was chased up there, and had to drop. There was a very big man underneath who was meant to catch him, and did not. He was badly hurt in the **knee**. Ric Flair wrestled Nikita **Koloff** that night as well, and it should have been Magnum T. A., and nobody won.",
+      "wiki": "Starrcade '86: The Skywalkers",
+      "youtube": "Starrcade 1986 Road Warriors Midnight Express scaffold",
+      "source": "https://en.wikipedia.org/wiki/Starrcade_'86:_The_Skywalkers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Jim Cornette",
+        "Nikita Koloff"
+      ]
+    },
+    {
+      "id": "1986-11-29-cary-grant-dies",
+      "date": "1986-11-29",
+      "topic": "deaths",
+      "text": "29 November saw **Cary Grant** die, in Davenport, in Iowa, at the age of 82. He was really Archie **Leach**, from **Bristol**. When he was a boy he was told that his mother had gone on a long **holiday**, and then that she was dead, and she was in a home the whole time. He went off with a troupe of acrobats, and learned to walk on **stilts**, and got to Hollywood. He made four films for Alfred **Hitchcock**, and nobody else ever had a voice like that. They wanted him to be James Bond. He gave it up in 1966. He was in Davenport to go on a stage and answer people's **questions**, and he was taken ill in the afternoon.",
+      "wiki": "Cary Grant",
+      "youtube": "Cary Grant interview documentary",
+      "source": "https://en.wikipedia.org/wiki/Cary_Grant",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19861116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Take My Breath Away",
+          "by": "Berlin"
+        },
+        {
+          "pos": 2,
+          "title": "You Keep Me Hangin' On",
+          "by": "Kim Wilde"
+        },
+        {
+          "pos": 3,
+          "title": "Showing Out (Get Fresh at the Weekend)",
+          "by": "Mel and Kim"
+        },
+        {
+          "pos": 4,
+          "title": "Breakout",
+          "by": "Swing Out Sister"
+        },
+        {
+          "pos": 5,
+          "title": "The Final Countdown",
+          "by": "Europe"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (7–9 November 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 7–9 November 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19861107&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Top Gun",
+          "by": "£733,532, week 6"
+        },
+        {
+          "pos": 2,
+          "title": "Legal Eagles",
+          "by": "£151,309, week 3"
+        },
+        {
+          "pos": 3,
+          "title": "Cinderella",
+          "by": "£61,048, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+          "by": "£56,874, week 4"
+        },
+        {
+          "pos": 5,
+          "title": "Basil, the Great Mouse Detective",
+          "by": "£44,458, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Alex Kidd in Miracle World",
+    "developer": "Sega",
+    "publisher": "Sega",
+    "platforms": [
+      "Master System"
+    ],
+    "genre": "Platform",
+    "headline": "Rock, Paper, Scissors",
+    "gameplay": "**Alex** has got a very large **fist**. He can knock rocks to bits with it, and there is often some money inside. With the money you can go into a shop and buy a **motorbike**, or a helicopter, and they go very fast, until you run into something. If anything touches him he is dead. At the end you do not have to fight the man in charge. Very often you play him at paper, scissors and **stone**, and if you lose at that you are dead as well.",
+    "reception": "*Computer and Video Games* called it Sega's answer to **Mario**.",
+    "impact": "It came out in Japan on 1 November. Later on it was **built in** to a lot of Master Systems, so you had it whether you had bought it or not.",
+    "wiki": "Alex Kidd in Miracle World",
+    "youtube": "Alex Kidd in Miracle World Master System gameplay",
+    "source": "https://en.wikipedia.org/wiki/Alex_Kidd_in_Miracle_World"
+  }
+};
+window.ALL_DATA['1986-12'] = {
+  "month": "1986-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1986-12-01-guinness-inquiry",
+      "date": "1986-12-01",
+      "topic": "business",
+      "text": "1 December saw the Government begin to look into what had been going on at **Guinness**. Earlier in the year it had bought **Distillers**, which made whisky, and was a good deal bigger than Guinness was. The more its own shares were worth the easier it was, and up they had gone. It was found out later that some rich men had been buying them on purpose, and had been promised that they would not **lose** by it. An American named Ivan **Boesky** had been caught at something else, and told. Ernest **Saunders** was the head of Guinness, and he was sent to prison in 1990. He was let out after ten months, as he was thought to have **Alzheimer's**, and he got better.",
+      "wiki": "Guinness share-trading fraud",
+      "youtube": "Guinness Distillers scandal 1986 Ernest Saunders news",
+      "source": "https://en.wikipedia.org/wiki/Guinness_share-trading_fraud",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Ernest Saunders",
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-12-02-desi-arnaz-dies",
+      "date": "1986-12-02",
+      "topic": "deaths",
+      "text": "2 December saw **Desi Arnaz** die, in California, at the age of 69. He came from Cuba, and had a band, and he had married **Lucille Ball**. When they wanted to put her on television, with a husband, she said that she would have her own. They told her that nobody would believe in him, with that **accent**. It was *I Love **Lucy***. He saw to it that it was done on proper film, in front of an audience, and so it could be shown **again**, and nobody had thought of that. It has never really stopped. They were divorced in 1960. She rang him up two days before he died, and it was the day that they had got **married** on, 46 years earlier.",
+      "wiki": "Desi Arnaz",
+      "youtube": "Desi Arnaz I Love Lucy interview",
+      "source": "https://en.wikipedia.org/wiki/Desi_Arnaz",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "I Love Lucy",
+        "Lucille Ball"
+      ]
+    },
+    {
+      "id": "1986-12-08-british-gas-sid",
+      "date": "1986-12-08",
+      "topic": "business",
+      "text": "8 December saw shares in **British Gas** on the Stock Exchange for the first time. There had been advertisements everywhere, and what they said was, 'If you see **Sid**, tell him.' The shares were 135 pence, and about four million people had put in for some, and it came to nine thousand million **pounds**. That was the biggest there had ever been. The idea was that ordinary people should have some, and not only the ones who always **did**. Some of her own side said that it was still the only place that you could buy **gas** from, and all that had changed was who had the money.",
+      "wiki": "British Gas",
+      "youtube": "British Gas Tell Sid advert 1986",
+      "source": "https://en.wikipedia.org/wiki/British_Gas",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1986 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1986-12-12-crocodile-dundee",
+      "date": "1986-12-12",
+      "topic": "film",
+      "text": "12 December saw ***Crocodile Dundee*** open, at one cinema, in Leicester Square, and it took more there in a week than any film had before. It was from Australia. Paul **Hogan** used to work on the Sydney Harbour Bridge, and then he was on television, and people here knew him from the advertisements for Foster's **lager**. He is a man who has had an argument with a crocodile, and a lady from a New York newspaper comes to write about him, and then takes him home with her. He cannot make much sense of New York, but he manages. It cost less than ten million dollars, and took 328 million. He later **married** the lady, though not at once.",
+      "wiki": "Crocodile Dundee",
+      "youtube": "Crocodile Dundee trailer 1986 Paul Hogan",
+      "source": "https://en.wikipedia.org/wiki/Crocodile_Dundee",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Paul Hogan"
+      ]
+    },
+    {
+      "id": "1986-12-14-hogan-orndorff-cage",
+      "date": "1986-12-14",
+      "topic": "wrestling",
+      "text": "14 December saw **Hulk Hogan** and Paul **Orndorff** put into a cage, in Hartford, Connecticut, and that was supposed to be the end of it. The first one to climb out, and get his feet on the floor, was the **winner**. So they each went over the top at the same moment, and came down **together**, and nobody could say who it was. The two of them had to get back in and start again. Then Hogan dropped his **leg** on him, and walked out quite easily. They had been at it since the summer. Not one of the matches before that had ended **properly**. Nobody at home knew about it until 3 **January**, when it was on the television.",
+      "wiki": "Saturday Night's Main Event",
+      "youtube": "Hulk Hogan Paul Orndorff steel cage 1986 both feet",
+      "source": "https://en.wikipedia.org/wiki/Saturday_Night's_Main_Event",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Paul Orndorff"
+      ]
+    },
+    {
+      "id": "1986-12-16-housemartins-caravan",
+      "date": "1986-12-16",
+      "topic": "music",
+      "text": "16 December saw the **Housemartins** at No. 1, with *Caravan of **Love***. They were from Hull, and said that they were the fourth best group in the town. There was nothing on it but **voices**. Only one record like that had ever been No. 1 here before, and that was the **Flying Pickets**. They thought that they had got Christmas. But there had been a programme on BBC2, and in it there was a man made of **clay**, who sang *Reet **Petite***. It was Jackie Wilson, from 1957, and he had been dead for nearly three years. It was No. 1 by Christmas. One of the four was Norman **Cook**, and he had plenty more of them later on, as Fatboy Slim.",
+      "wiki": "Caravan of Love",
+      "youtube": "The Housemartins Caravan of Love 1986 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Caravan_of_Love",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Housemartins",
+        "Reet Petite"
+      ]
+    },
+    {
+      "id": "1986-12-17-papworth-triple-transplant",
+      "date": "1986-12-17",
+      "topic": "science",
+      "text": "17 December saw a woman of 35 given a new heart, and new lungs, and a new **liver**, all at the same time, at **Papworth** Hospital, near Cambridge. Her name was Davina **Thompson**. Nobody in the world had ever had all three before. John **Wallwork** and Roy **Calne** did it, with people from two hospitals. It was seven years since the first heart transplant at Papworth, which was the first in the country that had really worked. The place had been opened in 1918, for soldiers who had come back from the war with **tuberculosis**, and it was out in a village, in what had been a country house. It has moved into **Cambridge** since then, and does more hearts and lungs than anywhere else in the country.",
+      "wiki": "Royal Papworth Hospital",
+      "youtube": "Papworth Hospital heart lung liver transplant 1986 Davina Thompson",
+      "source": "https://en.wikipedia.org/wiki/Royal_Papworth_Hospital",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1986 in the United Kingdom",
+        "Roy Calne"
+      ]
+    },
+    {
+      "id": "1986-12-22-david-penhaligon",
+      "date": "1986-12-22",
+      "topic": "deaths",
+      "text": "22 December saw **David Penhaligon** killed, at the age of 42, when a van slid on an icy road in **Cornwall** and hit his car. It was a quarter to seven in the morning. He was on his way to a post office, to meet the people who **worked** there. He was the Liberal MP for Truro, and had been since 1974, and people in all of the parties liked him. He stood up for the tin mines and the fishing boats, and was against nuclear **power**. A good many people had thought that he would lead his party one day. The Liberals kept the seat, at the election for it in March, with a man named Matthew **Taylor**, who had worked for him.",
+      "wiki": "David Penhaligon",
+      "youtube": "David Penhaligon Liberal MP Truro",
+      "source": "https://en.wikipedia.org/wiki/David_Penhaligon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1987 Truro by-election"
+      ]
+    },
+    {
+      "id": "1986-12-23-voyager-round-the-world",
+      "date": "1986-12-23",
+      "topic": "science",
+      "text": "23 December saw an aeroplane come down in California, nine days after it had left, and it had been round the **world**. It had not stopped, and nobody had put any more fuel in it. It was called ***Voyager***. Burt **Rutan** had designed it, and his brother Dick flew it, with Jeana **Yeager**. The two of them had first drawn it on a paper **napkin**, over lunch. When it took off it was so full of fuel that the ends of the wings **scraped** along the runway, and broke off. Dick Rutan stayed at the controls for most of the first three days. They went 26,000 miles. When they landed there was one and a half per cent of the fuel **left**.",
+      "wiki": "Rutan Voyager",
+      "youtube": "Rutan Voyager 1986 around the world flight landing",
+      "source": "https://en.wikipedia.org/wiki/Rutan_Voyager",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1986-12-25-den-and-angie-christmas",
+      "date": "1986-12-25",
+      "topic": "film",
+      "text": "25 December saw 30 million people watch *EastEnders*, which is more than half of everybody there **was**. Angie had told **Den** that she had only six months to live, so that he would not leave her. It was not true. He had heard her saying so, to a man behind the bar on the Orient **Express**, and he had said nothing about it, for weeks. Then on Christmas Day he gave her the **divorce** papers. Leslie **Grantham** was Den, and Anita Dobson was Angie. No soap opera has ever had more people watching it in Britain, before or since, and it is not a thing to have on if you are hoping for a **quiet** evening.",
+      "wiki": "Den Watts",
+      "youtube": "EastEnders Christmas 1986 Den Angie divorce papers",
+      "source": "https://en.wikipedia.org/wiki/Den_Watts",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Angie Watts",
+        "1986 in British television"
+      ]
+    },
+    {
+      "id": "1986-12-26-elsa-lanchester",
+      "date": "1986-12-26",
+      "topic": "deaths",
+      "text": "26 December saw **Elsa Lanchester** die, in California, at the age of 84. She was the ***Bride of Frankenstein***, in 1935, with her hair standing straight up and a white streak in it. She got the **hiss** from listening to swans, and it gave her a sore throat. In London she had run a nightclub of her own, called the Cave of **Harmony**. Then she met Charles **Laughton**, in a play, and they were married in 1929, and were in twelve films together. She was nominated for an Oscar twice. People who are too young for any of that saw her in *Mary **Poppins***, where she is the nanny before her.",
+      "wiki": "Elsa Lanchester",
+      "youtube": "Elsa Lanchester Bride of Frankenstein",
+      "source": "https://en.wikipedia.org/wiki/Elsa_Lanchester",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Bride of Frankenstein"
+      ]
+    },
+    {
+      "id": "1986-12-28-england-keep-ashes",
+      "date": "1986-12-28",
+      "topic": "sport",
+      "text": "28 December saw England win the Test match in **Melbourne**, in three days, and that meant that they had kept the **Ashes**. When they got there somebody had written that there were only three things wrong with them, and those were that they could not bat, and could not bowl, and could not **field**. Then they won the first one. Ian **Botham** made a century in it. Then he hurt a rib, and could only bowl slowly, and in Melbourne he took five wickets all the **same**, and so did Gladstone **Small**, who was only playing because somebody else had been hurt. Chris **Broad** made a whole string of centuries. Mike **Gatting** was the captain. It would be another 18 years before they won them **again**.",
+      "wiki": "1986–87 Ashes series",
+      "youtube": "1986 Ashes Melbourne Boxing Day Test Botham Small Gatting",
+      "source": "https://en.wikipedia.org/wiki/1986–87_Ashes_series",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "English cricket team in Australia in 1986–87",
+        "Gladstone Small"
+      ]
+    },
+    {
+      "id": "1986-12-29-harold-macmillan-dies",
+      "date": "1986-12-29",
+      "topic": "deaths",
+      "text": "29 December saw **Harold Macmillan** die, in Sussex, at the age of 92. He was the Prime Minister from 1957 until 1963, and they called him **Supermac**. At the Battle of the Somme he was hit, and lay in a hole for more than twelve hours, and when the Germans went by he pretended to be dead, and in between he read a play in **Greek**. He told people that most of them had never had it so good. In South Africa he said that there was a **wind of change**. When he was very old he went into the House of Lords, and he is supposed to have said that Mrs **Thatcher** was selling off the family **silver**. She said that it had never come between them.",
+      "wiki": "Harold Macmillan",
+      "youtube": "Harold Macmillan prime minister documentary",
+      "source": "https://en.wikipedia.org/wiki/Harold_Macmillan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19861214/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Caravan of Love",
+          "by": "The Housemartins"
+        },
+        {
+          "pos": 2,
+          "title": "Reet Petite",
+          "by": "Jackie Wilson"
+        },
+        {
+          "pos": 3,
+          "title": "The Final Countdown",
+          "by": "Europe"
+        },
+        {
+          "pos": 4,
+          "title": "Open Your Heart",
+          "by": "Madonna"
+        },
+        {
+          "pos": 5,
+          "title": "Sometimes",
+          "by": "Erasure"
+        }
+      ]
+    },
+    {
+      "section": "UK Computer Games Top 5 (month to about 20 December, Gallup via Commodore User)",
+      "kind": "games",
+      "source": "https://computerhits.org/archive/commodore%20user_1987-01-26_all%20formats/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Gauntlet",
+          "by": "US Gold / Atari"
+        },
+        {
+          "pos": 2,
+          "title": "Paperboy",
+          "by": "Elite Systems / Atari"
+        },
+        {
+          "pos": 3,
+          "title": "10 Computer Hits 3",
+          "by": "Beau Jolly"
+        },
+        {
+          "pos": 4,
+          "title": "Trivial Pursuit",
+          "by": "Domark"
+        },
+        {
+          "pos": 5,
+          "title": "Konami's Coin-Op Hits",
+          "by": "Ocean / Imagine / Konami"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (5–7 December 1986)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 5–7 December 1986 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19861205&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Top Gun",
+          "by": "£598,346, week 10"
+        },
+        {
+          "pos": 2,
+          "title": "Short Circuit",
+          "by": "£546,126, new"
+        },
+        {
+          "pos": 3,
+          "title": "Labyrinth",
+          "by": "£207,093, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Psycho III",
+          "by": "£189,476, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "Running Scared",
+          "by": "£112,294, week 4"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Gauntlet",
+    "developer": "Atari Games",
+    "publisher": "U.S. Gold",
+    "platforms": [
+      "ZX Spectrum",
+      "Commodore 64",
+      "Amstrad CPC"
+    ],
+    "genre": "Dungeon crawler",
+    "headline": "Elf Needs Food",
+    "gameplay": "There are four of you, a warrior, a wizard, an elf and a **Valkyrie**, and you go down into a maze full of ghosts. They come out of a sort of **nest**, and they go on coming until you have shot that as well. You are losing strength the whole time, just by being there, and so you have to look for something to eat. In the arcade there was a **voice** that told you all about it. 'Elf needs food,' it said, and it told you off if you had shot the dinner by mistake.",
+    "reception": "It was No. 1 here at **Christmas**.",
+    "impact": "It was in the arcades in 1985. It had taken a good deal from an older game called ***Dandy***, and there was very nearly a court case.",
+    "wiki": "Gauntlet (1985 video game)",
+    "youtube": "Gauntlet 1986 Commodore 64 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)"
+  }
+};
 window.ALL_DATA['1987-01'] = {
   "month": "1987-01",
   "region": "UK",

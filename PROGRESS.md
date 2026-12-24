@@ -2,6 +2,7 @@
 
 ## Status
 - **Completed Eras:**
+  - **1986:** all 12 months complete, added 24/12/2026
   - **1987:** January to December (all 12 months complete; January to May added 24/12/2026)
   - **1988:** January to December (all 12 months complete)
   - **1989:** January to December (all 12 months complete)
@@ -26,8 +27,8 @@
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
   - **2010:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 288 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 288 months.
+- **Total Archive Size:** 300 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 300 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -46,9 +47,21 @@
   - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (288 total)
+## Completed Months (300 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
+| 1986-01 | Done | 12 | 3 | *Uridium* | phil lynott, heseltine walks out, blackadder ii, catchphrase, channel tunnel announced, challenger |
+| 1986-02 | Done | 10 | 3 | *Turbo Esprit* | baby doc flees, savage intercontinental title, halleys comet, sharansky freed, billy ocean tough, marcos flees |
+| 1986-03 | Done | 12 | 3 | *Spindizzy* | bundy attacks hogan, freddie starr hamster, giotto, cliff richard young ones, james cagney, glc abolished |
+| 1986-04 | Done | 13 | 3 | *Bomb Jack* | comic relief live, west tip grand national, amstrad buys sinclair, wrestlemania 2, oxford united league cup, chernobyl |
+| 1986-05 | Done | 11 | 3 | *Batman* | bread, joe johnson snooker, steaua european cup, liverpool double, the chicken song, moonlighting |
+| 1986-06 | Done | 10 | 3 | *Thrust* | anna neagle, derek hatton expelled, benny goodman, hand of god, wham the final, world cup 1986 final |
+| 1986-07 | Done | 9 | 3 | *Ghosts ’n Goblins* | lineker rush transfers, becker wimbledon 1986, queen wembley, andrew and sarah wedding, dusty rhodes bash, lemond tour de france |
+| 1986-08 | Done | 11 | 3 | *Metroid* | the golden girls, colin eastenders, lady in red, botham returns, the big event toronto, henry moore |
+| 1986-09 | Done | 10 | 3 | *Castlevania* | gcse begins, casualty, nissan sunderland, pat phoenix, communards number one, honeyghan beats curry |
+| 1986-10 | Done | 13 | 3 | *The Sentinel* | the independent, phantom of the opera, reykjavik summit, queen in china, mansell adelaide tyre, big bang |
+| 1986-11 | Done | 8 | 2 | *Alex Kidd in Miracle World* | ferguson manchester united, take my breath away, singing detective, aids campaign, tyson youngest champion, cary grant dies |
+| 1986-12 | Done | 13 | 3 | *Gauntlet* | british gas sid, crocodile dundee, hogan orndorff cage, housemartins caravan, papworth triple transplant, den and angie christmas |
 | 1987-01 | Done | 11 | 3 | *Zelda II: The Adventure of Link* | inspector morse, filthy rich and catflap, the last resort, big freeze 1987, jack your body, hart foundation win tag titles |
 | 1987-02 | Done | 13 | 3 | *Contra* | liberace, princess anne question of sport, cynthia payne acquitted, andy warhol, stand by me levis, supernova 1987a |
 | 1987-03 | Done | 10 | 3 | *Feud* | tutti frutti, danny kaye, the joshua tree, french and saunders, boat race mutiny, wrestlemania iii |
@@ -508,3 +521,11 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe top 5 (approximate figures). The weekends of 2–4 and 9–11 January and 1–3 May disagree with Wikipedia's weekly No. 1s, so 16–18 January and 8–10 May are used instead. All five No. 1s shown match.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 5 wrestling stories: Hart Foundation, Randy Savage, WrestleMania III, Crockett Cup, SuperClash II.
+
+## v3.23: all of 1986 added (24/12/2026)
+- **1986:** 132 stories, 12 spotlights and 35 charts. The other 288 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** Gallup computer top 5 from computerhits.org, as printed in Commodore User. Most are for the month to the date shown. No chart for November was found, so that month has none rather than a guess.
+- **Cinema:** 25thframe top 5 (approximate figures). The weekends of 11–13 April, 1–3 August and 5–7 September disagree with Wikipedia's weekly No. 1s, so 18–20 April, 15–17 August and 12–14 September are used instead. All 12 No. 1s shown match.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 11 wrestling stories: Tito Santana, King Kong Bundy, WrestleMania 2, Saturday Night's Main Event, Stan Hansen, The Great American Bash (1986), Paul Orndorff, Saturday Night's Main Event, Magnum T. A., Starrcade '86: The Skywalkers, Saturday Night's Main Event.
