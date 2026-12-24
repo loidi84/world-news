@@ -1,5 +1,2770 @@
 ﻿// Auto-generated data bundle for offline/file:// browsing
 window.ALL_DATA = window.ALL_DATA || {};
+window.ALL_DATA['1980-01'] = {
+  "month": "1980-01",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-01-01-hi-de-hi",
+      "date": "1980-01-01",
+      "topic": "film",
+      "text": "1 January saw ***Hi-de-Hi!*** on BBC1, only the one of it, to see if anybody liked it. It is a holiday camp called **Maplin's**, at the end of the fifties. It is by **Jimmy Perry** and **David Croft**, who did ***Dad's Army***, and Jimmy Perry really was a Redcoat at **Butlin's**. Here they have to wear yellow. **Paul Shane** is Ted, who makes everybody laugh and has got some sort of fiddle going on the side. **Ruth Madoc** is Gladys, who does the sports. **Su Pollard** is a chalet maid, and all that she wants in the world is one of those **yellow coats**. Nobody is going to give her one. You will have to wait until next year for any **more** of it.",
+      "wiki": "Hi-de-Hi!",
+      "youtube": "Hi-de-Hi! BBC first episode 1980 Ruth Madoc Paul Shane",
+      "source": "https://en.wikipedia.org/wiki/Hi-de-Hi!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-01-02-steel-strike",
+      "date": "1980-01-02",
+      "topic": "business",
+      "text": "2 January saw the **steelworkers** go out on strike, all over the country. They have not had one like it since **1926**. They want twenty per cent. That sounds like a great deal, but prices have been going up so fast that it is not as greedy as it looks. **British Steel** has got about a hundred and fifty thousand people, and it belongs to the government, and the government says that it is not going to put its hand in its **pocket**. The union has got ninety thousand members. It did not finish until the first of **April**. In the middle of it British Steel said that eleven thousand jobs in **Wales** were going to have to go, which did not make anybody feel better.",
+      "wiki": "1980 in the United Kingdom",
+      "youtube": "1980 steel strike British Steel pickets news",
+      "source": "https://en.wikipedia.org/wiki/1980_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1980-01-03-joy-adamson",
+      "date": "1980-01-03",
+      "topic": "deaths",
+      "text": "3 January saw **Joy Adamson** killed, in Kenya. She was sixty-nine. She was the lady with the lioness. Her husband was a **game warden**, and in 1956 he had to shoot a lioness that was coming at him, and then he found out why. She had got **cubs**. They took them home, and they kept the smallest one, and called her **Elsa**. When she had grown up they taught her how to be wild again, which took a lot longer. The book was ***Born Free***, and there was a film, and nearly everybody has cried at it. At first people thought that it must have been a lion that killed her. It was **not**. It was a man who used to work for her, and had been given the sack.",
+      "wiki": "Joy Adamson",
+      "youtube": "Joy Adamson Born Free Elsa lioness",
+      "source": "https://en.wikipedia.org/wiki/Joy_Adamson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1980-01-06-family-fortunes",
+      "date": "1980-01-06",
+      "topic": "film",
+      "text": "6 January saw the start of ***Family Fortunes*** on ITV. There are two families, with five in each, all standing in a row in their best clothes. They have asked a hundred people a question, and you have to guess what most of them **said**. It does not matter in the least if it is right. It only matters if a lot of people thought so. The answers come up on a big board, which **Bob Monkhouse** calls **Mr Babbage**. They have the same thing in America, and there they call it a **feud**, but he thought that sounded as though somebody might get hurt. It is the sort of thing where you find yourself shouting at the **television**, and you were only passing through.",
+      "wiki": "Family Fortunes",
+      "youtube": "Family Fortunes 1980 Bob Monkhouse ITV first series",
+      "source": "https://en.wikipedia.org/wiki/Family_Fortunes",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-01-16-paul-mccartney-in-prison",
+      "date": "1980-01-16",
+      "topic": "music",
+      "text": "16 January saw **Paul McCartney** taken off to prison in **Tokyo**. He had come with **Wings** to play some concerts. A man at the airport opened his suitcase, and there, right on the top, was about half a pound of **cannabis**. He had not hidden it. He says now that he cannot think what he was doing. They take it very seriously there, and he could have been in for years. In the end they kept him in for about **ten days**, and put him on an aeroplane, and told him to go away. All the concerts were called off. The rest of Wings had to go home **too**. You would think that somebody who has been to so many airports would have got the hang of **them**.",
+      "wiki": "Paul McCartney",
+      "youtube": "Paul McCartney arrested Tokyo airport 1980 news",
+      "source": "https://en.wikipedia.org/wiki/Paul_McCartney",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-01-18-cecil-beaton",
+      "date": "1980-01-18",
+      "topic": "deaths",
+      "text": "18 January saw the last of **Sir Cecil Beaton**, who took the pictures. He had been seventy-six for four days. He did film stars, and he did the **Queen**, and when the war came he did about seven thousand photographs of that. There is one of what the bombs had done here that people in America took a good deal of notice of. He did the clothes for ***My Fair Lady***, with the enormous hats, and got two Oscars for it, and he had one already for ***Gigi***. After he had a **stroke** he learnt to write and draw with his left hand. He kept a diary as well. He was charming to everybody, and then he went home and wrote down what he **thought** of them.",
+      "wiki": "Cecil Beaton",
+      "youtube": "Cecil Beaton photographs My Fair Lady Royal portraits",
+      "source": "https://en.wikipedia.org/wiki/Cecil_Beaton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1980-01-19-brass-in-pocket",
+      "date": "1980-01-19",
+      "topic": "music",
+      "text": "19 January saw ***Brass in Pocket*** at number one, and it is the first new one of the **eighties**. It is by **the Pretenders**. **Chrissie Hynde** is American, and the other three are not. She is singing about how sure of herself she is, and she does sound it. In the film for it she is a **waitress**, in a cafe where nobody comes, and then the boys all turn up in an enormous pink car, and go off with somebody else. She did not want it to come out at all. She told the man who made it that he could put it out over her dead **body**. She did not like the way that her voice sounded. She has had to listen to it rather a lot **since**.",
+      "wiki": "Brass in Pocket",
+      "youtube": "The Pretenders Brass in Pocket video 1980",
+      "source": "https://en.wikipedia.org/wiki/Brass_in_Pocket",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "The Pretenders",
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-01-20-live-and-let-die-on-itv",
+      "date": "1980-01-20",
+      "topic": "film",
+      "text": "20 January saw ***Live and Let Die*** on ITV, and **twenty-three and a half million** people sat down to it. No film has ever had so many here. It was on a Sunday, in January, and it was that or the **ironing**. It is the first one where **Roger Moore** is James Bond. There is a long bit with speedboats, and there is a policeman who gets very cross. There is a lot of voodoo. The best part is when he is left on a little island with **crocodiles** all round him, and he runs across on their **backs**. That was a real crocodile farm. They only found it because there was a sign outside that said that **trespassers** would be eaten.",
+      "wiki": "Live and Let Die (film)",
+      "youtube": "Live and Let Die 1973 trailer Roger Moore",
+      "source": "https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-01-22-zbyszko-turns-on-bruno",
+      "date": "1980-01-22",
+      "topic": "wrestling",
+      "text": "22 January saw **Larry Zbyszko** hit **Bruno Sammartino** over the head with a wooden **chair**. It is worse than it sounds. Bruno is the one who taught him how to do it, and people in New York think about as much of Bruno as they do of the **Pope**. Larry was fed up with being called somebody's pupil. He said that he only wanted a friendly match, to show what he could do. Bruno did not want one, and then he said all right. He was being very nice about it, and letting him up. Then he held the ropes open for him, and Larry **kicked** him. It was on the television. Afterwards there was a good deal of blood, and Larry cannot go anywhere now without people wanting to **thump** him.",
+      "wiki": "Larry Zbyszko",
+      "youtube": "Larry Zbyszko turns on Bruno Sammartino 1980 chair",
+      "source": "https://en.wikipedia.org/wiki/Larry_Zbyszko",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Bruno Sammartino"
+      ]
+    },
+    {
+      "id": "1980-01-28-newsnight",
+      "date": "1980-01-28",
+      "topic": "film",
+      "text": "28 January saw the first ***Newsnight***, on BBC2, at a quarter to eleven. It was supposed to begin in **September**. It has taken four months, because the **union** was not happy about it. The people who do the news and the people who do the talking about the news have never worked together before, and they were in different **buildings**. So there was a lot to sort out about who was going to sit where. It goes on after everybody has had their dinner, and somebody important is asked to explain himself, and does not. It is quite good if you like to know what is going on. It is not the thing to have on if you want to drop **off**.",
+      "wiki": "Newsnight",
+      "youtube": "Newsnight 1980 first edition BBC2",
+      "source": "https://en.wikipedia.org/wiki/Newsnight",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-01-29-the-zx80",
+      "date": "1980-01-29",
+      "topic": "tech",
+      "text": "29 January saw **Clive Sinclair's** firm bring out a computer for less than **a hundred pounds**. It is called the **ZX80**. It is £99.95 if you want it made up, and £79.95 if you want it in bits and think that you can **solder**. Nobody has ever done one so cheap. You plug it into the television. It is white, and it is very small and light, and the keys are not really keys, only pictures of them. It cannot think and show you a picture at the same **time**, so the screen goes blank whenever you press something. That is how you know that it is **working**. People want them faster than he can make them, and you may have to wait some **months**. A good many of them have no idea what it is **for**.",
+      "wiki": "ZX80",
+      "youtube": "Sinclair ZX80 advert 1980",
+      "source": "https://en.wikipedia.org/wiki/ZX80",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19800120/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Brass in Pocket",
+          "by": "The Pretenders"
+        },
+        {
+          "pos": 2,
+          "title": "With You I'm Born Again",
+          "by": "Billy Preston and Syreeta"
+        },
+        {
+          "pos": 3,
+          "title": "My Girl",
+          "by": "Madness"
+        },
+        {
+          "pos": 4,
+          "title": "I'm in the Mood for Dancing",
+          "by": "The Nolans"
+        },
+        {
+          "pos": 5,
+          "title": "Please Don't Go",
+          "by": "KC and the Sunshine Band"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (18–20 January 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 January 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19800118&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Star Trek: The Motion Picture",
+          "by": "£898,403, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "The Amityville Horror",
+          "by": "£688,951, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Black Hole",
+          "by": "£124,343, week 5"
+        },
+        {
+          "pos": 4,
+          "title": "Apocalypse Now",
+          "by": "£77,428, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "Meteor",
+          "by": "£5,180, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Computer Bismarck",
+    "developer": "Strategic Simulations",
+    "publisher": "Strategic Simulations",
+    "platforms": [
+      "TRS-80",
+      "Apple II"
+    ],
+    "genre": "Strategy",
+    "headline": "Sinking a ship with letters",
+    "gameplay": "You are the **Royal Navy**, and somewhere in the North Atlantic is the ***Bismarck***, and you have to find her and sink her before you run out of turns. There is a map, and the ships and the airfields on it are all letters of the alphabet. You take it in turns, a bit at a time, and tell everybody where to go, and then you find out what happened. If you have got somebody in the house who likes that sort of thing, they can be the Germans. If you have not, the computer does it. It calls itself **Otto von Computer**. There are six different ways to start.",
+    "reception": "It was a bit too much like playing a **board game** on a television, and one magazine said so. It sold well all the same.",
+    "impact": "It was the first proper war game that you could buy for a **computer**. The man who drew the box had put off going to **medical school** to do it.",
+    "wiki": "Computer Bismarck",
+    "youtube": "Computer Bismarck 1980 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Computer_Bismarck",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-02'] = {
+  "month": "1980-02",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-02-01-play-your-cards-right",
+      "date": "1980-02-01",
+      "topic": "film",
+      "text": "1 February saw **Bruce Forsyth** start doing ***Play Your Cards Right***, over on **ITV**. He used to do ***The Generation Game***, and when that finished there was a big hole in the week. This one has got some very large **playing cards** in a row. They turn one over, and you say if the next one is going to be higher or lower, and that is all there is to it. A child could do it. You will be amazed how many people **cannot**. Everybody in the audience shouts out which one they think. He says that it is nice to see you, and they all shout back, and he does that thing with his **knee**.",
+      "wiki": "Bruce Forsyth",
+      "youtube": "Play Your Cards Right 1980 Bruce Forsyth ITV",
+      "source": "https://en.wikipedia.org/wiki/Bruce_Forsyth",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-02-02-the-specials-ep",
+      "date": "1980-02-02",
+      "topic": "music",
+      "text": "2 February saw **the Specials** at number one with some songs that they did in front of people. The main one is ***Too Much Too Young***. It is about a girl who has had a baby, and is stuck at home, and could have been out **dancing**. It is quite rude, and it is very quick. They are from **Coventry**, and there are seven of them, and they have got their own record company, called **2 Tone**. They wear pork pie hats and thin black ties and suits that are too short in the leg. Everything is black and white, and that is meant to be the **point** of it. You cannot keep still to it. The older ones will tell you that they danced to all of this the first **time**.",
+      "wiki": "The Specials",
+      "youtube": "The Specials Too Much Too Young live 1980",
+      "source": "https://en.wikipedia.org/wiki/The_Specials",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-02-16-coward-of-the-county",
+      "date": "1980-02-16",
+      "topic": "music",
+      "text": "16 February saw **Kenny Rogers** at number one with ***Coward of the County***. It is not so much a song as a **film**. There is a young man called Tommy, and his father, who was in prison, told him that you do not have to fight to be a man. So he does not, and everybody calls him a **coward**. Then three brothers called the **Gatlins** come round when he is out, and they do something dreadful to his girl. And he locks the door. That is all that needs to be said about **that**. Kenny Rogers has got a very nice kind voice and a big white beard, and you can hardly believe what he is telling you. It will be there for two **weeks**.",
+      "wiki": "Coward of the County",
+      "youtube": "Kenny Rogers Coward of the County 1980",
+      "source": "https://en.wikipedia.org/wiki/Coward_of_the_County",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-02-19-bon-scott",
+      "date": "1980-02-19",
+      "topic": "deaths",
+      "text": "19 February saw the end of **Bon Scott**, who sang with **AC/DC**. He was thirty-three. He had been out drinking in **London**, and his friend could not wake him up when they got back, and left him to sleep in the car. He was dead when they went to look. The doctor put it down to the **drink**. He was born in Scotland, and he went to Australia when he was a boy. Their last LP was ***Highway to Hell***, and it was the one that had really got them going in America. They thought about packing it in. But they are going to look for somebody **else**, and carry on. It will be a hard job for whoever **gets** it.",
+      "wiki": "Bon Scott",
+      "youtube": "Bon Scott AC/DC Highway to Hell live tribute",
+      "source": "https://en.wikipedia.org/wiki/Bon_Scott",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "AC/DC"
+      ]
+    },
+    {
+      "id": "1980-02-21-robin-cousins",
+      "date": "1980-02-21",
+      "topic": "sport",
+      "text": "21 February saw **Robin Cousins** win the gold medal for skating, at the Winter Olympics in **Lake Placid**. It is the only medal of any sort that we have got. He is from **Bristol**. He first got on to the ice when he was six, on holiday. There are three parts to it, and he was only fourth in the first one, where you have to go round and round in **circles** very neatly. The man in front then was **Jan Hoffmann**, from East Germany. But in the last part he can jump and spin and all the rest of it, and he does it as though it was no trouble at **all**. When they added it up there was hardly anything in it. Eight of the nine judges gave him 5.9 out of six for how it **looked**.",
+      "wiki": "Robin Cousins",
+      "youtube": "Robin Cousins 1980 Olympic gold Lake Placid free skate",
+      "source": "https://en.wikipedia.org/wiki/Robin_Cousins",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Figure skating at the 1980 Winter Olympics",
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-02-22-miracle-on-ice",
+      "date": "1980-02-22",
+      "topic": "sport",
+      "text": "22 February saw the **Americans** beat the **Russians** at ice hockey. You might not think that was much. But the Russians have won it the last four times, and they are all in the army, and they never do anything else. The Americans were mostly **students**. They were the youngest team there. They were losing 3–2 when there was only a third of it to go. Then they got two, and there were ten minutes left, and nobody could **breathe**. They did it, 4–3. The man on the television shouted out to ask if you believed in **miracles**. They still had to beat Finland after that to get the gold **medal**, and people do forget that bit. They won that as **well**.",
+      "wiki": "Miracle on Ice",
+      "youtube": "Miracle on Ice 1980 USA USSR final minute",
+      "source": "https://en.wikipedia.org/wiki/Miracle_on_Ice",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1980-02-25-yes-minister",
+      "date": "1980-02-25",
+      "topic": "film",
+      "text": "25 February saw the start of ***Yes Minister*** on BBC2. **Paul Eddington** is Jim Hacker, who has just been put in charge of a department, and he has got all sorts of plans. **Nigel Hawthorne** is Sir Humphrey, who is supposed to help him. Sir Humphrey has been there for years, and he can talk for two minutes without a **breath**, and at the end you have agreed not to do it. **Derek Fowlds** is stuck in the middle. They made the first one last year, and then they did not dare show it, because there was going to be an **election**. The funny thing is that Mrs Thatcher is supposed to love it. You would have thought that she might have taken it **personally**.",
+      "wiki": "Yes Minister",
+      "youtube": "Yes Minister first episode 1980 Paul Eddington Nigel Hawthorne",
+      "source": "https://en.wikipedia.org/wiki/Yes_Minister",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-02-25-louis-edwards",
+      "date": "1980-02-25",
+      "topic": "business",
+      "text": "25 February saw **Louis Edwards** die in his bath. He was the chairman of **Manchester United**, and he was sixty-five. He had made his money out of **meat**. Four weeks before that there was a programme about him on ITV, ***World in Action***. It said that there had been some funny business with the shares, and that some of the boys' **parents** had been given money that they should not have had, and it went into where he sold his meat. He got some lawyers, and he was going to answer all of it. Then he had a **heart attack**. After that the football people talked about it for a bit, and then they **dropped** it. So nobody was ever told in the end how much of it was **true**.",
+      "wiki": "Louis Edwards (businessman)",
+      "youtube": "Louis Edwards Manchester United World in Action 1980",
+      "source": "https://en.wikipedia.org/wiki/Louis_Edwards_(businessman)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19800217/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Coward of the County",
+          "by": "Kenny Rogers"
+        },
+        {
+          "pos": 2,
+          "title": "And the Beat Goes On",
+          "by": "The Whispers"
+        },
+        {
+          "pos": 3,
+          "title": "Atomic",
+          "by": "Blondie"
+        },
+        {
+          "pos": 4,
+          "title": "Too Much Too Young (The Special AKA Live! EP)",
+          "by": "The Specials"
+        },
+        {
+          "pos": 5,
+          "title": "Captain Beaky/Wilfred the Weasel",
+          "by": "Captain Beaky"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (15–17 February 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 February 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19800215&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Meatballs",
+          "by": "£860,920, new"
+        },
+        {
+          "pos": 2,
+          "title": "10",
+          "by": "£653,727, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "When a Stranger Calls",
+          "by": "£297,377, new"
+        },
+        {
+          "pos": 4,
+          "title": "The Rose",
+          "by": "£202,602, week 2"
+        },
+        {
+          "pos": 5,
+          "title": "The Amityville Horror",
+          "by": "£24,620, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Rogue",
+    "developer": "Michael Toy, Glenn Wichman and Ken Arnold",
+    "publisher": "University software",
+    "platforms": [
+      "Unix"
+    ],
+    "genre": "Role-playing",
+    "headline": "You are the little @",
+    "gameplay": "You are going down into a **dungeon**, and you have to fetch a thing called the **Amulet of Yendor** from the bottom and bring it up again. It is all done with letters and dots. The monsters are capital letters, so there are twenty-six sorts, and if you see a **Z** coming it is a zombie. You cannot see the rooms until you have been in them. It makes up a new dungeon every time, so it is no use trying to remember it. You cannot go back up until you have got what you came for. And when you are dead you are **dead**, and you have to start all over again.",
+    "reception": "A writer in America called it a **time trap**. He kept thinking just one more try, far too **often**.",
+    "impact": "People have been making games like it ever since, and they are called **roguelikes**. If you read Yendor backwards it says **Rodney**.",
+    "wiki": "Rogue (video game)",
+    "youtube": "Rogue 1980 Unix gameplay",
+    "source": "https://en.wikipedia.org/wiki/Rogue_(video_game)",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-03'] = {
+  "month": "1980-03",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-03-01-dixie-dean",
+      "date": "1980-03-01",
+      "topic": "deaths",
+      "text": "1 March saw the last of **Dixie Dean**. He was seventy-three, and he was at **Goodison Park**. Everton were playing Liverpool. He had not been there for years, because he was not well, and he had lost a leg. He had a **heart attack** while he was watching, and that was the end of him, and you could say that there are worse places. In 1927 and 1928 he got **sixty goals** in one season. Nobody has done it since. Nobody has really got anywhere near it. He was from **Birkenhead**, and his proper name was Bill, and he did not much care for being called Dixie. They will be talking about him there for as long as there is a **football**.",
+      "wiki": "Dixie Dean",
+      "youtube": "Dixie Dean Everton 60 goals tribute",
+      "source": "https://en.wikipedia.org/wiki/Dixie_Dean",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1980-03-16-alan-minter-wins",
+      "date": "1980-03-16",
+      "topic": "sport",
+      "text": "16 March saw **Alan Minter** win the championship of the world, in **Las Vegas**. He is a middleweight, and he is from **Crawley**. He beat **Vito Antuofermo**, who is an Italian and comes from New York, and never stops coming forward. It went the whole fifteen rounds, and then they had to wait and see. One of the judges thought that he had **lost**. The British one had him winning nearly all of it, and you could not help thinking that they must have been to different fights. But it was enough. He does not get many chances to go to America and come back with something as good as **that**. Somebody is going to want it off him before **long**.",
+      "wiki": "Alan Minter",
+      "youtube": "Alan Minter vs Vito Antuofermo 1980 Las Vegas",
+      "source": "https://en.wikipedia.org/wiki/Alan_Minter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1980-03-20-radio-caroline-sinks",
+      "date": "1980-03-20",
+      "topic": "music",
+      "text": "20 March saw the end of the ***Mi Amigo***, which is the boat that **Radio Caroline** was on. It has been out there off the coast playing records, more or less without asking anybody, since the sixties. There was a storm, and the anchor gave way, and she drifted off, and the water started to come **in**. The last thing that they put out was to say that they were going to have to leave. A **lifeboat** came out from Sheerness, and had to go up to her **thirteen times**. There were four of them, and their canary, who was called **Wilson**, after Harold. She sank ten minutes later. They had left the generator **going**. Nobody thinks that it is really the last of **it**.",
+      "wiki": "Radio Caroline",
+      "youtube": "Radio Caroline Mi Amigo sinks 1980 last broadcast",
+      "source": "https://en.wikipedia.org/wiki/Radio_Caroline",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-03-21-kramer-vs-kramer",
+      "date": "1980-03-21",
+      "topic": "film",
+      "text": "21 March saw the first weekend here for ***Kramer vs. Kramer***. **Dustin Hoffman** works all day long, and he comes home, and his wife is **leaving**. She is **Meryl Streep**. So he has got to look after his little boy by himself, and he has never so much as made him a breakfast. He gets quite good at it. Then she comes back, and she wants him. They have to go to **court**, and people say dreadful things about each other in front of a judge. You keep thinking that one of them is right, and then you think that it is the other one. It got five **Oscars**. There are going to be a lot of people walking home without **talking**.",
+      "wiki": "Kramer vs. Kramer",
+      "youtube": "Kramer vs. Kramer trailer Dustin Hoffman Meryl Streep",
+      "source": "https://en.wikipedia.org/wiki/Kramer_vs._Kramer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-03-22-going-underground",
+      "date": "1980-03-22",
+      "topic": "music",
+      "text": "22 March saw **the Jam** go straight in at number one with ***Going Underground***. Hardly anybody ever does that. **Paul Weller** is cross about the army, and the bombs, and the people who get **rich** out of them. It was really meant to be the other side of the record. The one that they wanted people to play was ***Dreams of Children***, and somebody at the factory got in a **muddle**, and then the men on the radio picked this one. The Jam were in **America** when it happened, where nobody took much notice of them. The record company rang up and told them. They looked at one another, and got on an aeroplane, and came **home**.",
+      "wiki": "Going Underground",
+      "youtube": "The Jam Going Underground 1980 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Going_Underground",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-03-24-archbishop-romero",
+      "date": "1980-03-24",
+      "topic": "politics",
+      "text": "24 March saw the **Archbishop of San Salvador** shot dead while he was saying Mass. He was **Óscar Romero**, and he was sixty-two. A car drew up outside the chapel, and a man got out and fired from the door, and they drove **away**. It is a very poor country, with a few very rich people in it, and the soldiers have been killing anybody who complained. He used to be a quiet sort of man. Then a friend of his, who was a priest, was murdered, and he was never quiet again. He used to talk to the whole country on the **radio** every week, when somebody had not just blown it up. A quarter of a million people came to his **funeral**. Nobody has ever gone to prison for it.",
+      "wiki": "Óscar Romero",
+      "youtube": "Oscar Romero assassination 1980 El Salvador news",
+      "source": "https://en.wikipedia.org/wiki/Óscar_Romero",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-03-25-robert-runcie",
+      "date": "1980-03-25",
+      "topic": "politics",
+      "text": "25 March saw **Robert Runcie** made Archbishop of **Canterbury**. He used to be the Bishop of St Albans. In the war he drove a **tank**. He was in the Scots Guards, and he got the **Military Cross** for climbing into another tank that was being shot at and getting a man out of it, and for going out in front of everybody the next day to stop some guns. There has not been an archbishop who could say that for a very long time. He does not go on about it. He will have to be polite to **everybody**, and there are a good many people in the Church of England who are not even polite to each **other**.",
+      "wiki": "Robert Runcie",
+      "youtube": "Robert Runcie enthroned Archbishop of Canterbury 1980",
+      "source": "https://en.wikipedia.org/wiki/Robert_Runcie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-03-25-going-to-moscow",
+      "date": "1980-03-25",
+      "topic": "sport",
+      "text": "25 March saw the people who run our **Olympic** team say that they were going to **Moscow**, whatever anybody thought. Mrs Thatcher does not want them to. The Russians have marched into **Afghanistan**, and President Carter has said that the Americans are going to stay at home, and she thinks that we ought to do the same. But she cannot actually **stop** them. It is up to them. They have been getting up at five o'clock in the morning for four years to go there. The ones who are sorry for the Afghans are right, and so are the ones who are sorry for the **runners**. More than sixty countries are going to stay **away**, or partly away.",
+      "wiki": "1980 Summer Olympics boycott",
+      "youtube": "1980 Moscow Olympics boycott British athletes news",
+      "source": "https://en.wikipedia.org/wiki/1980_Summer_Olympics_boycott",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-03-27-kielland-oil-rig",
+      "date": "1980-03-27",
+      "topic": "science",
+      "text": "27 March saw an oil rig turn over in the **North Sea**, with more than two hundred men on it. It was called the **Alexander Kielland**, and it was Norwegian, and it was about two hundred miles east of **Dundee**. They were not even drilling. They used it as a sort of **hotel**, for people who worked on the other rigs. It was in the evening, and it was foggy and blowing very hard. They heard a sharp crack, and one of the legs came off. It leaned over, and stopped, and there was one cable holding it. There were **fourteen minutes** before that went, and nobody was sure who was supposed to tell them to go. **A hundred and twenty-three** men were **killed**.",
+      "wiki": "Alexander L. Kielland (platform)",
+      "youtube": "Alexander Kielland oil rig disaster 1980 news",
+      "source": "https://en.wikipedia.org/wiki/Alexander_L._Kielland_(platform)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-03-31-the-vauxhall-astra",
+      "date": "1980-03-31",
+      "topic": "tech",
+      "text": "March saw **Vauxhall** bring out the **Astra**. It is instead of the **Viva**, which has been going for a long time, and which your uncle had. It is the first Vauxhall where the engine drives the **front** wheels. Everybody is doing that now. It means that there is more room for your legs. It has got a door at the back that goes right up, and you can put a pushchair in it, or a **dog**. Really it is an **Opel**, and they make it in Germany and Belgium. They say that they are going to start making it in Cheshire as well, at **Ellesmere Port**. People there would be very glad of that. It is going to get in the way of the new **Escort**, which is not out until the autumn.",
+      "wiki": "Vauxhall Astra",
+      "youtube": "Vauxhall Astra 1980 advert mark 1",
+      "source": "https://en.wikipedia.org/wiki/Vauxhall_Astra",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19800316/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Going Underground/Dreams of Children",
+          "by": "The Jam"
+        },
+        {
+          "pos": 2,
+          "title": "Together We Are Beautiful",
+          "by": "Fern Kinney"
+        },
+        {
+          "pos": 3,
+          "title": "Take That Look Off Your Face",
+          "by": "Marti Webb"
+        },
+        {
+          "pos": 4,
+          "title": "Turning Japanese",
+          "by": "The Vapors"
+        },
+        {
+          "pos": 5,
+          "title": "Dance Yourself Dizzy",
+          "by": "Liquid Gold"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (14–16 March 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 March 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19800314&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Jerk",
+          "by": "£625,841, new"
+        },
+        {
+          "pos": 2,
+          "title": "Dawn of the Dead",
+          "by": "£108,478, new"
+        },
+        {
+          "pos": 3,
+          "title": "10",
+          "by": "£85,939, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "Meatballs",
+          "by": "£22,040, week 5"
+        },
+        {
+          "pos": 5,
+          "title": "When a Stranger Calls",
+          "by": "£18,587, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Space Invaders",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Shooter",
+    "headline": "Space Invaders on the carpet",
+    "gameplay": "It is the one from the **chip shop**, but now you can have it at home, on the television. They come down in rows, going from side to side, and you go left and right at the bottom and shoot at them. There are thirty-six of them instead of fifty-five, and three things to hide behind instead of four. But you can have it so that the hiding places move about, or the shots **zig-zag**, or you cannot see the invaders at all. Two of you can play. In one of the games one person can only go left, and the other one can only go **right**, and that has ended some friendships.",
+    "reception": "It made Atari more than a hundred million dollars. Some people bought the whole machine just so that they could have **this**.",
+    "impact": "It was the first game that you could play at home to sell a **million**. After this Atari went round asking everybody else if they could have **theirs** as well.",
+    "wiki": "Space Invaders (Atari 2600 video game)",
+    "youtube": "Space Invaders Atari 2600 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Space_Invaders_(Atari_2600_video_game)",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-04'] = {
+  "month": "1980-04",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-04-02-st-pauls-riot",
+      "date": "1980-04-02",
+      "topic": "politics",
+      "text": "2 April saw a **riot** in St Pauls, in **Bristol**. The police went into a place called the **Black and White Café** to see what was going on, and a crowd came to see what the police were doing. It turned nasty, and it went on for hours. Police cars were smashed up, and so were **fire engines**. Twenty-five people were taken to **hospital**, and nineteen of them were policemen, and a hundred and thirty were arrested. There is not much work round there, and the houses are bad, and the young black people have had about **enough**. The government was very surprised. The people who live there were not surprised in the **least**.",
+      "wiki": "1980 St Pauls riot",
+      "youtube": "St Pauls riot Bristol 1980 news",
+      "source": "https://en.wikipedia.org/wiki/1980_St_Pauls_riot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-04-02-goodbye-ena-sharples",
+      "date": "1980-04-02",
+      "topic": "film",
+      "text": "2 April saw the last of **Ena Sharples** in ***Coronation Street***. She has been there since it began, in 1960. She was the one with the **hairnet** and the big coat, who sat in the snug at the Rovers with a milk stout, and knew what everybody had been up to, and said so. She is **Violet Carson** really, and she is nothing like that. She can play the **piano** beautifully. When she was a girl she used to do it for the silent films. There is a **rose** that is called after her. She has turned on the lights at **Blackpool**, and there is a wax one of her in Madame Tussauds. It is going to be a good deal **quieter**.",
+      "wiki": "Violet Carson",
+      "youtube": "Ena Sharples Violet Carson Coronation Street",
+      "source": "https://en.wikipedia.org/wiki/Violet_Carson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Ena Sharples",
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-04-04-alton-towers",
+      "date": "1980-04-04",
+      "topic": "business",
+      "text": "4 April saw **Alton Towers** open as a proper **theme park**. It is in Staffordshire. People used to go there to look at the grounds. Now they can go and be turned **upside down**. There is a thing called the **Corkscrew**, and it goes over twice. Nobody here has had one of those before. **Thirty thousand** people came to see it opened, and most of them seem to have stood in a queue. If you do not want to go on it, you can stand at the bottom and hold the coats. There is always somebody who gets off and wants to go straight on **again**.",
+      "wiki": "Corkscrew (Alton Towers)",
+      "youtube": "Alton Towers 1980 Corkscrew opening",
+      "source": "https://en.wikipedia.org/wiki/Corkscrew_(Alton_Towers)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-04-09-death-of-a-princess",
+      "date": "1980-04-09",
+      "topic": "film",
+      "text": "9 April saw ITV put on ***Death of a Princess***, and there was a dreadful **row**. It is about a young princess in an Arab country who falls in love with the wrong man, and they are both killed for it, in public. The country in it is made up. Everybody **knew**. The **Saudi Arabians** were so angry that they told our ambassador to go home, and they would not let **Concorde** fly over them any more. They buy a very great deal from us, and people started to worry about the **orders**. It is not often that something on the television between the adverts gets an ambassador thrown out. Most of the people who watched it had never thought about Saudi Arabia in their **lives**.",
+      "wiki": "Death of a Princess",
+      "youtube": "Death of a Princess 1980 ITV drama",
+      "source": "https://en.wikipedia.org/wiki/Death_of_a_Princess",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-04-18-zimbabwe",
+      "date": "1980-04-18",
+      "topic": "politics",
+      "text": "18 April saw **Rhodesia** turn into **Zimbabwe**. It was the last bit of Africa that belonged to us, more or less. The white people there had been running it by themselves since 1965, and there had been a war about it for years. **Robert Mugabe** won the election, and that was not what most of the people in London had been **expecting**. He was locked up there for nearly **eleven years**. He has said that everybody has got to forget about it now and be friends. The Prince of Wales went out to see the flag come down. A good many of the white farmers are waiting to see what **happens**. So is everybody else. But it was a very happy **night**.",
+      "wiki": "Zimbabwe",
+      "youtube": "Zimbabwe independence 1980 ceremony Robert Mugabe",
+      "source": "https://en.wikipedia.org/wiki/Zimbabwe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Robert Mugabe",
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-04-19-johnny-logan-eurovision",
+      "date": "1980-04-19",
+      "topic": "music",
+      "text": "19 April saw **Johnny Logan** win the **Eurovision Song Contest** for Ireland, in **The Hague**. He is twenty-five. He came on seventeenth, and he sang ***What's Another Year***. It is about somebody who has been on his own for a long time and is pretending not to mind. It was written by **Shay Healy**. It went to number one here as well, in May, and stayed for two weeks. He was really born in **Australia**. Ireland has only ever won it **once** before. The people who won it last year did not want to have it at their place again, and that is why it was in Holland. They were very pleased in Dublin, and then somebody thought of what it was going to **cost**.",
+      "wiki": "What's Another Year",
+      "youtube": "Johnny Logan What's Another Year Eurovision 1980",
+      "source": "https://en.wikipedia.org/wiki/What's_Another_Year",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Johnny Logan (singer)",
+        "Eurovision Song Contest 1980"
+      ]
+    },
+    {
+      "id": "1980-04-21-ken-patera",
+      "date": "1980-04-21",
+      "topic": "wrestling",
+      "text": "21 April saw **Ken Patera** beat **Pat Patterson** for the **Intercontinental** belt, at Madison Square Garden in New York. It is quite a new belt, and Patterson was the first one to have it. Patera is only the **second**. He used to be a weightlifter, and he was so good at it that he went to the **Olympics**. He is one of the strongest people that there are. He can pick up a very heavy man as if he was moving a chair. He has got another belt as well, from **Missouri**, which people there think is just as good. If you wrestle for money there are worse things than to have two of them at **once**. It is a great deal of metal to take through an **airport**.",
+      "wiki": "Ken Patera",
+      "youtube": "Ken Patera vs Pat Patterson 1980 Intercontinental title",
+      "source": "https://en.wikipedia.org/wiki/Ken_Patera",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in professional wrestling",
+        "Pat Patterson (wrestler)"
+      ]
+    },
+    {
+      "id": "1980-04-24-eagle-claw",
+      "date": "1980-04-24",
+      "topic": "politics",
+      "text": "24 April saw the Americans try to get their people back from **Iran**. They have had fifty-two of them shut up in the embassy in Tehran since last year. The idea was to go in at night, with some helicopters, and meet some big aeroplanes in the middle of the **desert**. Eight helicopters set off. One of them had to give up, and one got lost in a **sandstorm**, and one was broken when it arrived. They needed six. President Carter said to leave it. And then, when they were going, one of the helicopters went into an aeroplane in the dust, and **eight** men were killed. The hostages are still **there**. It is not going to help him in November.",
+      "wiki": "Operation Eagle Claw",
+      "youtube": "Operation Eagle Claw 1980 Iran hostage rescue Carter",
+      "source": "https://en.wikipedia.org/wiki/Operation_Eagle_Claw",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-04-26-call-me",
+      "date": "1980-04-26",
+      "topic": "music",
+      "text": "26 April saw **Blondie** at number one with ***Call Me***. They have had one already this year, in March, with ***Atomic***. This one is out of a film called ***American Gigolo***. **Giorgio Moroder** made it up, and he is the one who does all those records with the machines going round and round. First he asked **Stevie Nicks** to sing it, and she could not, because of something that she had signed. So he asked **Debbie Harry**, and he gave her the tune, and she wrote the words in a few hours. It was only there for a **week** here. In America it was six weeks, and they do not have one that is bigger. It has got a good loud **beginning**, and you know what it is straight away.",
+      "wiki": "Call Me (Blondie song)",
+      "youtube": "Blondie Call Me 1980 American Gigolo",
+      "source": "https://en.wikipedia.org/wiki/Call_Me_(Blondie_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-04-29-alfred-hitchcock",
+      "date": "1980-04-29",
+      "topic": "deaths",
+      "text": "29 April saw the last of **Alfred Hitchcock**. He was eighty. His father had a greengrocer's shop in **Leytonstone**. He made more than fifty films, and there is hardly one of them where you do not hold on to something. There was ***Psycho***, and nobody was happy in the shower for years. There was ***The Birds***. There was ***Rear Window***, and ***North by Northwest***, with the aeroplane. You would always see him somewhere near the beginning, a fat man with some **dogs**, or trying to get a double bass on to a train. He was made **Sir Alfred** four months before. They never gave him an **Oscar** for directing. It is quite hard to think who they thought was **better**.",
+      "wiki": "Alfred Hitchcock",
+      "youtube": "Alfred Hitchcock tribute Psycho Birds cameo",
+      "source": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19800420/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Call Me",
+          "by": "Blondie"
+        },
+        {
+          "pos": 2,
+          "title": "Geno",
+          "by": "Dexys Midnight Runners"
+        },
+        {
+          "pos": 3,
+          "title": "Working My Way Back to You/Forgive Me Girl",
+          "by": "Detroit Spinners"
+        },
+        {
+          "pos": 4,
+          "title": "King/Food for Thought",
+          "by": "UB40"
+        },
+        {
+          "pos": 5,
+          "title": "Sexy Eyes",
+          "by": "Dr. Hook"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (18–20 April 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 April 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19800418&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Kramer vs. Kramer",
+          "by": "£38,598, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "Dawn of the Dead",
+          "by": "£29,216, week 6"
+        },
+        {
+          "pos": 3,
+          "title": "The Jerk",
+          "by": "£21,845, week 6"
+        },
+        {
+          "pos": 4,
+          "title": "10",
+          "by": "£9,136, week 11"
+        },
+        {
+          "pos": 5,
+          "title": "Meatballs",
+          "by": "£564, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Ball",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "platforms": [
+      "Game & Watch"
+    ],
+    "genre": "Handheld",
+    "headline": "Juggling on a train",
+    "gameplay": "It is about the size of a bank card, only thicker, and it goes in your pocket. There is a little man on it, and he is **juggling**. You have two buttons, and they move his hands, and you have to be underneath the balls when they come down. That is all of it. In Game A there are two balls, and you get a point every time. In Game B there are three, and you get **ten**. If you drop one it is finished. When you are not playing with it, it tells you the time, so you can say that it is a **clock**.",
+    "reception": "People now say that it is a bit plain, next to the ones that came after. The later ones were **cleverer**. This was the one that worked it out.",
+    "impact": "A man called **Gunpei Yokoi** thought of it. He was on a train, and there was a businessman opposite who was so bored that he was pressing the buttons on his **calculator**. Nintendo went on to sell more than forty-three million of them.",
+    "wiki": "Ball (Game & Watch)",
+    "youtube": "Game & Watch Ball 1980 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Ball_(Game_&_Watch)",
+    "also": [
+      "Game & Watch",
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-05'] = {
+  "month": "1980-05",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-05-03-geno",
+      "date": "1980-05-03",
+      "topic": "music",
+      "text": "3 May saw **Dexys Midnight Runners** at number one with ***Geno***. It is about **Geno Washington**, who used to come round and sing in all the clubs in the sixties. **Kevin Rowland** wrote the words. There is a lot of brass in it, and people shouting Geno, over and over. That shouting is really off somebody else's record. It was a **Van Morrison** one. It will be there for two weeks. The group are from **Birmingham**, and they go about in woolly hats like men off the **docks**.",
+      "wiki": "Geno (song)",
+      "youtube": "Dexys Midnight Runners Geno 1980 Top of the Pops",
+      "source": "https://en.wikipedia.org/wiki/Geno_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-05-05-iranian-embassy",
+      "date": "1980-05-05",
+      "topic": "politics",
+      "text": "5 May saw the **SAS** go in through the windows of the **Iranian Embassy** in London. Six men with guns had been in there for six days with twenty-six people. They wanted a part of Iran to be able to run **itself**. When they killed one of the hostages and threw him out of the door, that was **that**. Some men all in **black** came down ropes from the roof, and there was a very loud bang, and it was over in seventeen **minutes**. They killed five of the six. It was a bank holiday, and it was on the television, in the middle of a film. There was a policeman in there too, called **Trevor Lock**. He had a gun under his coat the whole time, and he never took his coat off, in case they **saw**.",
+      "wiki": "Iranian Embassy siege",
+      "youtube": "Iranian Embassy siege 1980 SAS live BBC",
+      "source": "https://en.wikipedia.org/wiki/Iranian_Embassy_siege",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1980 in the United Kingdom",
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-05-05-cliff-thorburn",
+      "date": "1980-05-05",
+      "topic": "sport",
+      "text": "5 May saw **Cliff Thorburn** win the snooker, at the Crucible in **Sheffield**. He is a **Canadian**. Nobody from outside this country has ever done it, not since they started doing it properly. He beat **Alex Higgins**, 18–16. Higgins goes round the table as if he had left something in the oven. Thorburn is known as **the Grinder**, because he takes such a long time over it. The final was still going on when the BBC stopped showing it, and went over to the **Iranian Embassy**. When they came back **Ted Lowe** said that now it was from one Embassy to another. It was the **cigarettes** that were paying for the snooker.",
+      "wiki": "1980 World Snooker Championship",
+      "youtube": "Cliff Thorburn Alex Higgins 1980 World Snooker final",
+      "source": "https://en.wikipedia.org/wiki/1980_World_Snooker_Championship",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Cliff Thorburn",
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-05-10-west-ham-cup",
+      "date": "1980-05-10",
+      "topic": "sport",
+      "text": "10 May saw **West Ham** win the FA Cup. They are in the **Second Division**. They beat **Arsenal** 1–0, and nobody had thought that they would. It was in the thirteenth minute. The ball bounced about in front of the goal, and **Trevor Brooking** got down and headed it in. After that Arsenal had nearly all of it, and could not do anything with it. Right at the end **Paul Allen** was through on his own. He is seventeen, and nobody so young has ever played in a final. **Willie Young** knocked him flat. He only got a **yellow card**. They have been arguing about it ever since.",
+      "wiki": "1980 FA Cup final",
+      "youtube": "1980 FA Cup Final West Ham Arsenal Trevor Brooking header",
+      "source": "https://en.wikipedia.org/wiki/1980_FA_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Trevor Brooking",
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-05-18-ian-curtis",
+      "date": "1980-05-18",
+      "topic": "deaths",
+      "text": "18 May saw the death of **Ian Curtis**, who sang with **Joy Division**. He took his own life at home in **Macclesfield**. He was twenty-three. They were going to go to America the next day, for the first time. He had **epilepsy**, and it had been getting worse, and he had been very low, and his marriage was in trouble. He had a wife and a little girl. When he sang he used to dance with his arms going, and people were never sure what they were **seeing**. The next month they put out ***Love Will Tear Us Apart***, and it was the first that a lot of people had heard of him. The other three have said that they will carry on, but not with that **name**.",
+      "wiki": "Ian Curtis",
+      "youtube": "Ian Curtis Joy Division Transmission live",
+      "source": "https://en.wikipedia.org/wiki/Ian_Curtis",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Joy Division",
+        "Love Will Tear Us Apart",
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-05-18-mount-st-helens",
+      "date": "1980-05-18",
+      "topic": "science",
+      "text": "18 May saw the side of a mountain come off, in **Washington**, on the left of America. It is called **Mount St. Helens**, and it had been grumbling since March. There was a great bulge on it, and it was getting bigger every day. Then at half past eight on a Sunday morning there was an earthquake, and the whole of the north side slid away. Nobody has ever seen such a big **landslide**. And behind it the mountain blew up **sideways**. About **fifty-seven** people were killed. There was an old man called **Harry Truman** who kept a lodge there, and he had been told to go, and he would not. There was a scientist, six miles away, who was supposed to be far enough. The trees for miles round went **down**.",
+      "wiki": "1980 eruption of Mount St. Helens",
+      "youtube": "Mount St. Helens eruption 1980 footage",
+      "source": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1980-05-23-empire-strikes-back",
+      "date": "1980-05-23",
+      "topic": "film",
+      "text": "23 May saw the first weekend of ***The Empire Strikes Back***. It is the next bit of ***Star Wars***, and there is one more to come. The good ones are hiding on a planet that is all **snow**, and they are found. **Luke Skywalker** goes to see a very old, small, green person called **Yoda**, who lives in a swamp and talks back to front. **Han Solo** and the Princess argue the whole way through, and you know what that means. A good deal of it was made here, at **Elstree**. There is something that **Darth Vader** says at the end. If somebody has not told you, put your fingers in your ears. The boys who have already been are telling everybody else in the **queue**.",
+      "wiki": "The Empire Strikes Back",
+      "youtube": "The Empire Strikes Back 1980 trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-05-26-who-shot-jr",
+      "date": "1980-05-26",
+      "topic": "film",
+      "text": "26 May saw somebody shoot **J.R.** in ***Dallas***, on BBC1. He was in his office late at night, and there was a noise, and he went to look, and that was the end of the **programme**. That is all that you are going to get until the autumn. The trouble is that it could have been anybody. He has been horrible to his wife, and to his brother, and to his wife's sister, and to all of the men he does business with. You can have a **bet** on it. You can buy a T-shirt. **Larry Hagman**, who is J.R., says that he does not know himself, and somebody from the newspapers here has offered him a hundred thousand pounds to **say**.",
+      "wiki": "Who shot J.R.?",
+      "youtube": "Who Shot J.R. Dallas cliffhanger 1980 BBC1",
+      "source": "https://en.wikipedia.org/wiki/Who_shot_J.R.?",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Dallas (1978 TV series)",
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-05-28-forest-win-again",
+      "date": "1980-05-28",
+      "topic": "sport",
+      "text": "28 May saw **Nottingham Forest** win the European Cup again. They did it last year. Now they have done it twice, and they have only won our **own** league once. It was in **Madrid**, and they beat **Hamburg** 1–0. Hamburg had got **Kevin Keegan**. In the twenty-first minute **John Robertson** came in from the left, and got it past the man in goal. He had once asked to leave, and **Brian Clough** talked him out of it. Then they all went back and stood in front of **Peter Shilton** for an hour, and they would not let anybody through. That is four years running that it has come to **England**. Liverpool had the two before. People on the Continent are beginning to be a bit fed **up**.",
+      "wiki": "1980 European Cup final",
+      "youtube": "Nottingham Forest Hamburg 1980 European Cup Final Robertson",
+      "source": "https://en.wikipedia.org/wiki/1980_European_Cup_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19800518/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "What's Another Year",
+          "by": "Johnny Logan"
+        },
+        {
+          "pos": 2,
+          "title": "No Doubt About It",
+          "by": "Hot Chocolate"
+        },
+        {
+          "pos": 3,
+          "title": "She's Out of My Life",
+          "by": "Michael Jackson"
+        },
+        {
+          "pos": 4,
+          "title": "Mirror in the Bathroom",
+          "by": "The Beat"
+        },
+        {
+          "pos": 5,
+          "title": "Geno",
+          "by": "Dexys Midnight Runners"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (16–18 May 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 16–18 May 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19800516&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "American Gigolo",
+          "by": "£214,058, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "1941",
+          "by": "£62,865, week 4"
+        },
+        {
+          "pos": 3,
+          "title": "Dawn of the Dead",
+          "by": "£5,763, week 10"
+        },
+        {
+          "pos": 4,
+          "title": "10",
+          "by": "£1,027, week 15"
+        },
+        {
+          "pos": 5,
+          "title": "The Jerk",
+          "by": "£933, week 10"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Pac-Man",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Maze",
+    "headline": "A pizza with a piece gone",
+    "gameplay": "You are a yellow thing that is all **mouth**. You go round a maze, eating dots, and there are four ghosts in it who do not want you to. They are called **Blinky**, **Pinky**, **Inky** and **Clyde**. They are not all the same. Blinky comes straight for you, and Pinky and Inky try to get in front, and Clyde changes his mind. In each corner there is a big flashing dot, and if you eat that the ghosts all go blue and run away, and then it is you who is after **them**. When all the dots are gone you do it again, only quicker. There is fruit.",
+    "reception": "It took more money than any other machine that **year**. It has gone on taking it ever **since**.",
+    "impact": "**Toru Iwatani** wanted something that girls would play as well, because everything else was about shooting. He got the shape from a **pizza** with a slice out of it. In Japan it was called **Puck Man**.",
+    "wiki": "Pac-Man",
+    "youtube": "Pac-Man arcade 1980 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Pac-Man",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-06'] = {
+  "month": "1980-06",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-06-01-cnn-starts",
+      "date": "1980-06-01",
+      "topic": "film",
+      "text": "1 June saw a man in America start a television station that has nothing but the **news** on it, all day and all night. It is called **CNN**. It is **Ted Turner's** idea, and he is from **Atlanta**. Nobody has ever done one before, and a good many people think that he has gone mad. There is not that much news. They began at six o'clock in the evening, and the two who read it out first are married to each **other**. They have got about **two hundred** people to do it. It will not be on **here**. You will have to wait for nine o'clock, like everybody **else**.",
+      "wiki": "CNN",
+      "youtube": "CNN first broadcast 1 June 1980 Ted Turner",
+      "source": "https://en.wikipedia.org/wiki/CNN",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1980-06-06-goodbye-magpie",
+      "date": "1980-06-06",
+      "topic": "film",
+      "text": "6 June saw the last ***Magpie***. It was ITV's answer to ***Blue Peter***, and you were one or the other. It started in 1968. ***Magpie*** was the one that was meant to be more with it. They made it up as they went **along**, and nobody wrote it all down for them first. The tune was an old rhyme about **magpies**, and it was really done by the **Spencer Davis Group** under another name. They did about a thousand of them. ***Blue Peter*** is still going, of course. It had **Luke Skywalker** and Princess Leia on it only the other week. That is the way of it. The one that your **teacher** likes is the one that they keep.",
+      "wiki": "Magpie (TV series)",
+      "youtube": "Magpie ITV children's programme theme tune",
+      "source": "https://en.wikipedia.org/wiki/Magpie_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1980-06-12-euro-80",
+      "date": "1980-06-12",
+      "topic": "sport",
+      "text": "12 June saw **England** play **Belgium** in Italy, in the **European Championship**, and it had to stop. It was in the first half, and some of our lot had started **fighting**. The Italian police let off **tear gas**, and the players had to stop. It was held up for five minutes. It is the first time that they have had eight countries in it instead of four, and mostly it has been rather dull. It ended with **West Germany** beating Belgium 2–1. England had gone home by then. A lot of Italians had seen quite enough of our **supporters**, and it was not the football that they would remember.",
+      "wiki": "UEFA Euro 1980",
+      "youtube": "England v Belgium Euro 1980 tear gas Turin",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1980",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1980-06-13-friday-the-13th",
+      "date": "1980-06-13",
+      "topic": "film",
+      "text": "13 June saw ***Friday the 13th***, and it really was one. Some young people have got jobs at a summer **camp**, by a lake, and it has been shut for years because of something dreadful that happened. They have been told not to, and they take no notice, and then they go off one at a time to look for each other in the dark. The people who write about films in the newspapers **hated** it. They said that it was only an excuse for a lot of blood. It is. Everybody has gone to see it all the **same**. One of them is **Kevin Bacon**, and he does not last very long. It is not the one with the **mask**, whatever people tell you.",
+      "wiki": "Friday the 13th (1980 film)",
+      "youtube": "Friday the 13th 1980 trailer",
+      "source": "https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1980-06-17-cruise-missiles",
+      "date": "1980-06-17",
+      "topic": "politics",
+      "text": "17 June saw **Francis Pym** tell everybody where the American **missiles** are going to go. He is the one who looks after the army and the navy and the air force. There are going to be some at **Greenham Common**, in Berkshire, and some at **Molesworth**, in Cambridgeshire. They are called **cruise** missiles, and they have got nuclear bombs on them. The one at Molesworth is an old airfield that has not had a proper runway since **1973**. They are American, and they will belong to the Americans. The idea is that if the Russians know that they are there then nobody will ever have to use them. Not everybody who lives next door to one will find that a **comfort**.",
+      "wiki": "1980 in the United Kingdom",
+      "youtube": "Francis Pym cruise missiles Greenham Common Molesworth 1980",
+      "source": "https://en.wikipedia.org/wiki/1980_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "RAF Greenham Common"
+      ]
+    },
+    {
+      "id": "1980-06-21-crying",
+      "date": "1980-06-21",
+      "topic": "music",
+      "text": "21 June saw **Don McLean** at number one with ***Crying***. It is an old one of **Roy Orbison's**. It is about somebody who thinks that he is over it, and then he sees her in the street. Don McLean is the one who did ***American Pie***, and that goes on for more than eight **minutes**. He really recorded this one two years ago, and it has only just got **here**. It is that sort of year. The one that it pushed off was the song out of ***M*A*S*H***, and that is ten years **old**. There is a very high bit at the end. You are better not to try it in the **kitchen**.",
+      "wiki": "Crying (Roy Orbison song)",
+      "youtube": "Don McLean Crying 1980",
+      "source": "https://en.wikipedia.org/wiki/Crying_(Roy_Orbison_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-06-28-minter-antuofermo-again",
+      "date": "1980-06-28",
+      "topic": "sport",
+      "text": "28 June saw **Alan Minter** beat **Vito Antuofermo** again, and this time there was no arguing about it. In March they had gone the whole way, and one of the judges had him losing. So they had another go, at **Wembley**, with everybody shouting for him. Antuofermo cuts very easily. He comes straight at you with his face, and it does not do it any good. They stopped it in the **eighth**. It makes Minter look like a proper champion, and there are not so many of those here. He says that he will fight anybody. That is the sort of thing that people say. There is a man in America called **Hagler** who has been waiting for somebody to say it for some **time**.",
+      "wiki": "Alan Minter",
+      "youtube": "Alan Minter Vito Antuofermo rematch 1980 Wembley",
+      "source": "https://en.wikipedia.org/wiki/Alan_Minter",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Vito Antuofermo"
+      ]
+    },
+    {
+      "id": "1980-06-30-goodbye-sixpence",
+      "date": "1980-06-30",
+      "topic": "business",
+      "text": "30 June saw the end of the **sixpence**. You cannot spend one any more. It has been worth two and a half pence since they changed all the money, and that made no sense to anybody, but people were fond of it. It was the right size. It was called a **tanner**. You put one in the Christmas pudding, and it was meant to be lucky if you got it in your slice, as long as you did not **swallow** it. If you were a **bride** you had one in your shoe. They first made them in **1551**. There must be millions of them down the backs of **settees**. They are not worth anything there, but then nor is much **else**.",
+      "wiki": "1980 in the United Kingdom",
+      "youtube": "sixpence coin withdrawn 1980 tanner",
+      "source": "https://en.wikipedia.org/wiki/1980_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Sixpence (British coin)"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19800615/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Crying",
+          "by": "Don McLean"
+        },
+        {
+          "pos": 2,
+          "title": "Theme from M*A*S*H (Suicide Is Painless)",
+          "by": "Mash"
+        },
+        {
+          "pos": 3,
+          "title": "Funkytown",
+          "by": "Lipps Inc"
+        },
+        {
+          "pos": 4,
+          "title": "Back Together Again",
+          "by": "Roberta Flack and Donny Hathaway"
+        },
+        {
+          "pos": 5,
+          "title": "No Doubt About It",
+          "by": "Hot Chocolate"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (13–15 June 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 13–15 June 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19800613&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Empire Strikes Back",
+          "by": "£1,105,000, week 4"
+        },
+        {
+          "pos": 2,
+          "title": "Friday the 13th",
+          "by": "£728,834, new"
+        },
+        {
+          "pos": 3,
+          "title": "The Final Countdown",
+          "by": "£69,366, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "American Gigolo",
+          "by": "£20,560, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "1941",
+          "by": "£5,000, week 8"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Adventure",
+    "developer": "Atari",
+    "publisher": "Atari",
+    "platforms": [
+      "Atari 2600"
+    ],
+    "genre": "Adventure",
+    "headline": "A square and three dragons",
+    "gameplay": "You are a **square**. An evil magician has taken a cup, and you have got to find it and bring it back to the golden castle. There are three castles, and thirty rooms, and some of them are mazes. There are three **dragons**, called Yorgle and Grundle and Rhindle, If you have found the **sword** you can kill them. If you have not, they eat you, and you can see yourself inside. There are keys, and a bridge, and a magnet. There is a **bat** as well, and it flies about by itself and swaps things over. You go to get the key, and it has gone.",
+    "reception": "People liked it, and more than a **million** of them bought it. There was nothing else like it that you could play with a **joystick**.",
+    "impact": "The man who made it was **Warren Robinett**, and Atari did not put people's names on things. So he hid his own in a secret **room**, and did not tell them. By the time that they found out he had **left**.",
+    "wiki": "Adventure (1980 video game)",
+    "youtube": "Adventure Atari 2600 gameplay secret room",
+    "source": "https://en.wikipedia.org/wiki/Adventure_(1980_video_game)",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-07'] = {
+  "month": "1980-07",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-07-04-goolagong-wins",
+      "date": "1980-07-04",
+      "topic": "sport",
+      "text": "4 July saw **Evonne Goolagong Cawley** win Wimbledon. She won it nine years ago too, when she was nineteen, and people had got into the way of thinking that she was finished. She beat **Chris Evert Lloyd**, 6–1, 7–6. There has never been a tie-break in the ladies' final before. She has got a little **girl** now, and no mother has won it since before the First World War. That is sixty-six years. She is an Australian, and her family is **Aboriginal**, and she comes from a very small town in the middle of nowhere. She has always played as though she had just thought of it. Chris Evert Lloyd plays as though she had thought of it last **Tuesday**.",
+      "wiki": "Evonne Goolagong Cawley",
+      "youtube": "Evonne Goolagong Cawley Chris Evert Lloyd Wimbledon 1980 final",
+      "source": "https://en.wikipedia.org/wiki/Evonne_Goolagong_Cawley",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 Wimbledon Championships – Women's singles"
+      ]
+    },
+    {
+      "id": "1980-07-05-borg-mcenroe",
+      "date": "1980-07-05",
+      "topic": "sport",
+      "text": "5 July saw **Björn Borg** beat **John McEnroe** at Wimbledon, and people are saying that it is the best match that there has ever been. When McEnroe came out they **booed** him, because he had been shouting at the people in charge in the match before, against **Jimmy Connors**. In the fourth set they had a tie-break, and it went on for **twenty minutes**. Borg only wanted one point to win it, and he had it five times, and McEnroe would not let him. It finished 18–16 to McEnroe. Anybody else would have gone home. Borg went and sat down, and got up again, and won the last set 8–6. That is **five** years running. He hardly looked as if he had **noticed**.",
+      "wiki": "1980 Wimbledon Championships – Men's singles final",
+      "youtube": "Borg McEnroe 1980 Wimbledon final tie-break",
+      "source": "https://en.wikipedia.org/wiki/1980_Wimbledon_Championships_–_Men's_singles_final",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Björn Borg"
+      ]
+    },
+    {
+      "id": "1980-07-10-alexandra-palace-fire",
+      "date": "1980-07-10",
+      "topic": "business",
+      "text": "10 July saw **Alexandra Palace** catch fire again, up on its hill in the north of **London**. It was meant to be the people's palace, somewhere for them to go. It opened in 1873, and sixteen days after that it burned down. So they built another one. The **BBC** had the first proper television in the world there, in 1936, and that is why so many people have heard of it. This time it was **gutted**. It has got an enormous organ, too, that people used to come from abroad to hear. You could see the smoke for miles. People stood in their gardens and watched, because it is that sort of place, and you can see it from **everywhere**. It has been put back **once**.",
+      "wiki": "Alexandra Palace",
+      "youtube": "Alexandra Palace fire 1980 news",
+      "source": "https://en.wikipedia.org/wiki/Alexandra_Palace",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-07-18-verne-gagne",
+      "date": "1980-07-18",
+      "topic": "wrestling",
+      "text": "18 July saw **Verne Gagne** win a very big belt back, in **Chicago**. He is fifty-four. He beat **Nick Bockwinkel**, who has had it since 1975, and who talks like a man who is reading you your **rights**. They call it the championship of the world, though there are at least three of those. You might wonder how somebody of fifty-four gets to do it. Well, it is his **company**. He set it up himself, in 1960, and he decides who wins. He was a very good amateur when he was young, and he went to the Olympics in **1948**, as the spare man. He says that this is the last time, and he is going to stop now. If it was your company you would probably want to go out as the **champion** too.",
+      "wiki": "Verne Gagne",
+      "youtube": "Verne Gagne vs Nick Bockwinkel 1980 AWA title",
+      "source": "https://en.wikipedia.org/wiki/Verne_Gagne",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Nick Bockwinkel",
+        "1980 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1980-07-24-peter-sellers",
+      "date": "1980-07-24",
+      "topic": "deaths",
+      "text": "24 July saw the last of **Peter Sellers**. He was only fifty-four, and it was his **heart**, and he had had trouble with it before. He was one of **the Goons**, on the wireless, with **Spike Milligan** and **Harry Secombe**, and he had just been out to **dinner** with them. Then he went into films. He was Inspector **Clouseau**, who could fall over anything. In ***Dr. Strangelove*** he was three different people. He used to say that there was nobody **there**, when he was not being somebody else. He was not easy, and he was married four times. He was in ***Being There***, too, this year, as a gardener who does not know anything, and everyone thinks that he is a **genius**. It was the best one.",
+      "wiki": "Peter Sellers",
+      "youtube": "Peter Sellers Clouseau Goon Show tribute",
+      "source": "https://en.wikipedia.org/wiki/Peter_Sellers",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-07-25-allan-wells",
+      "date": "1980-07-25",
+      "topic": "sport",
+      "text": "25 July saw **Allan Wells** win the hundred metres, at the Olympics in **Moscow**. He is from **Edinburgh**. The Americans were not there, because of Afghanistan, and people are going to say so. But it is not his **fault**. He ran against the ones who came. It was so close that nobody knew who had got it, not even him. He and **Silvio Leonard**, from Cuba, had exactly the same time. Wells leaned forward so far at the end that he got his head there about three inches before the other man's chest. He is twenty-eight, and nobody so **old** has ever won it. A few days after that he got a silver in the two hundred. He lost that one by two hundredths of a **second**.",
+      "wiki": "Allan Wells",
+      "youtube": "Allan Wells 100m Moscow 1980 Olympics final",
+      "source": "https://en.wikipedia.org/wiki/Allan_Wells",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 Summer Olympics"
+      ]
+    },
+    {
+      "id": "1980-07-26-ovett-and-coe",
+      "date": "1980-07-26",
+      "topic": "sport",
+      "text": "26 July saw **Steve Ovett** beat **Sebastian Coe** in the 800 metres, in Moscow. That was not supposed to happen. The 800 is Coe's. He has got the world record, and he said that he had run the worst race of his **life**. He got the silver. Then a few days later they did the **1500**. That is Ovett's, and he had not lost one of those for three **years**. So Coe won it. His father, **Peter**, is the one who trains him. They each went home with the one that belonged to the **other**. Nobody has ever really got to the bottom of which of them is **better**. It is all that anybody talks about.",
+      "wiki": "Steve Ovett",
+      "youtube": "Ovett Coe 800m 1500m Moscow 1980 final",
+      "source": "https://en.wikipedia.org/wiki/Steve_Ovett",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Sebastian Coe",
+        "1980 Summer Olympics"
+      ]
+    },
+    {
+      "id": "1980-07-26-goodhew-and-thompson",
+      "date": "1980-07-26",
+      "topic": "sport",
+      "text": "26 July saw **Daley Thompson** win the decathlon in **Moscow**, and that is ten different things over two days. He is only twenty-one, and he had already got the world record in May. He was not our first, though. **Duncan Goodhew** had won the breaststroke a few days earlier. He has not got any **hair**. People think that he shaves it off to go faster, but he fell out of a tree when he was ten, and it all came out and never grew back. We got five gold medals. It would have been harder if the Americans had been there. It would have been a lot harder if everyone had stayed at **home**.",
+      "wiki": "Duncan Goodhew",
+      "youtube": "Duncan Goodhew 100m breaststroke Moscow 1980 gold",
+      "source": "https://en.wikipedia.org/wiki/Duncan_Goodhew",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Daley Thompson",
+        "1980 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19800720/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Use It Up and Wear It Out",
+          "by": "Odyssey"
+        },
+        {
+          "pos": 2,
+          "title": "Xanadu",
+          "by": "Olivia Newton-John and Electric Light Orchestra"
+        },
+        {
+          "pos": 3,
+          "title": "More Than I Can Say",
+          "by": "Leo Sayer"
+        },
+        {
+          "pos": 4,
+          "title": "Jump to the Beat",
+          "by": "Stacy Lattisaw"
+        },
+        {
+          "pos": 5,
+          "title": "Could You Be Loved",
+          "by": "Bob Marley & The Wailers"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (18–20 July 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 18–20 July 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19800718&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Empire Strikes Back",
+          "by": "£375,265, week 9"
+        },
+        {
+          "pos": 2,
+          "title": "Being There",
+          "by": "£251,479, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Friday the 13th",
+          "by": "£38,572, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Olympic Decathlon",
+    "developer": "Timothy W. Smith",
+    "publisher": "Microsoft",
+    "platforms": [
+      "TRS-80",
+      "Apple II"
+    ],
+    "genre": "Sport",
+    "headline": "Ten events and two sore fingers",
+    "gameplay": "There are **ten** things to do, and they are the proper ten, in the proper order. You run a hundred metres, and you jump, and you throw things, and you go over the hurdles, and at the end there is the 1500 metres, when you are least in the mood. To run, you press the 1 and then the 2 and then the 1 again, as fast as you can go. The rest is harder. The pole vault has got five different **keys**. Do it with somebody standing next to you, and **shout**.",
+    "reception": "One magazine called it a great **party** game. It won a prize for the best game of the **year**.",
+    "impact": "Everybody has made one like it since. This was three years before ***Track & Field***, and people had already started to ruin their **keyboards**.",
+    "wiki": "Olympic Decathlon",
+    "youtube": "Olympic Decathlon TRS-80 Apple II 1980 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Olympic_Decathlon",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-08'] = {
+  "month": "1980-08",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-08-02-bologna-station",
+      "date": "1980-08-02",
+      "topic": "politics",
+      "text": "2 August saw somebody blow up the railway station at **Bologna**, in Italy. It was full of people going on their **holidays**. The bomb was in a suitcase, in the second-class **waiting room**, and it went off at twenty-five past ten in the morning. The roof came down, and it hit a train that was standing at the platform. **Eighty-five** people were killed, and more than two hundred were hurt. They had to use a number 37 **bus** to take people to hospital. It is the worst thing that has happened in Italy since the war. They think that it was some people who would like to have the **Fascists** back. The station clock has stopped at the time that it **happened**.",
+      "wiki": "Bologna massacre",
+      "youtube": "Bologna station bombing 2 August 1980 news",
+      "source": "https://en.wikipedia.org/wiki/Bologna_massacre",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-08-08-airplane",
+      "date": "1980-08-08",
+      "topic": "film",
+      "text": "8 August saw the first weekend here for ***Airplane!*** Everybody on an aeroplane has the **fish**, and they are all ill, and so is the pilot. The only person who can fly it is a man who is frightened of flying, and there is a blow-up doll that is supposed to be the **automatic pilot**. It is really an old film from 1957 called ***Zero Hour!***, and they bought it, and put jokes in. There is one about every ten seconds. If you do not like that one, it does not matter. The clever part is that they have got proper serious actors, and nobody has told them that it is **funny**. **Leslie Nielsen** is the doctor. He asks not to be called **Shirley**. You will hear that one again.",
+      "wiki": "Airplane!",
+      "youtube": "Airplane! 1980 trailer Leslie Nielsen",
+      "source": "https://en.wikipedia.org/wiki/Airplane!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-08-09-showdown-at-shea",
+      "date": "1980-08-09",
+      "topic": "wrestling",
+      "text": "9 August saw **Bruno Sammartino** get hold of **Larry Zbyszko** at last. It was at **Shea Stadium** in New York, where the Beatles were, and 36,295 people came. Larry used to be his pupil, and in January he hit him with a **chair** on the television. They put the two of them in a big steel **cage**, so that nobody could run away. Larry has been calling himself the new living legend, and that has not helped. Bruno is forty-four, and he does not need to do it any more. But he was very **cross**. He won. **Hulk Hogan** was on as well, against **André the Giant**, and he says that everybody had really come to see that. You would have to ask the **36,295**.",
+      "wiki": "Bruno Sammartino",
+      "youtube": "Bruno Sammartino vs Larry Zbyszko Shea Stadium 1980 cage",
+      "source": "https://en.wikipedia.org/wiki/Bruno_Sammartino",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Larry Zbyszko",
+        "1980 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1980-08-09-the-winner-takes-it-all",
+      "date": "1980-08-09",
+      "topic": "music",
+      "text": "9 August saw **Abba** at number one with ***The Winner Takes It All***. It is about two people who have split up. **Björn** wrote the words, and **Agnetha** has to sing them, and the two of them have just been **divorced**. He says that it is not about them. He had been drinking **whisky**, and it all came out in an hour, which is the quickest that he has ever done one. When he showed it to her she had a bit of a **cry**. Then she sang it better than she has ever sung anything. They used to be the happy ones with the shiny trousers. They made the film for it on an island, ten days after the **divorce**. It was there for two weeks, and nobody hummed it on the **bus**.",
+      "wiki": "The Winner Takes It All",
+      "youtube": "ABBA The Winner Takes It All 1980 video",
+      "source": "https://en.wikipedia.org/wiki/The_Winner_Takes_It_All",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-08-11-tyne-and-wear-metro",
+      "date": "1980-08-11",
+      "topic": "business",
+      "text": "11 August saw the first trains run on the **Tyne and Wear Metro**. It has taken them six years. It goes from the **Haymarket**, in Newcastle, out to Whitley Bay, so you can go and look at the sea. A lot of it is old railway, and they have dug four miles of tunnels to join it all up under the town. There is going to be more. In the end there will be a new bridge over the **Tyne**. They call it light **rail**, and nobody in this country has got one. On the same day Mrs Thatcher was in **Essex**, giving some people the keys to their council house, and the neighbours were **shouting** at her.",
+      "wiki": "Tyne and Wear Metro",
+      "youtube": "Tyne and Wear Metro opening 1980",
+      "source": "https://en.wikipedia.org/wiki/Tyne_and_Wear_Metro",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-08-14-the-gdansk-shipyard",
+      "date": "1980-08-14",
+      "topic": "politics",
+      "text": "14 August saw the men at the **Lenin Shipyard** in **Gdańsk** stop work. You are not supposed to be able to do that in **Poland**. The price of food had gone up again. There is an electrician called **Lech Wałęsa**, and they had given him the sack for causing trouble. He came and climbed over the **fence**, and before long he was in charge. Other places stopped too, all over the country, until there were so many that the government did not know what to do. So on the last day of the month they sat down and **signed** something. It says that people can have a union that does not belong to the **Party**. There has never been one, not anywhere on that side. They have called it **Solidarity**.",
+      "wiki": "Lech Wałęsa",
+      "youtube": "Gdansk shipyard strike 1980 Lech Walesa",
+      "source": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Solidarity (Polish trade union)",
+        "Gdańsk Agreement"
+      ]
+    },
+    {
+      "id": "1980-08-16-denmark-place",
+      "date": "1980-08-16",
+      "topic": "politics",
+      "text": "16 August saw a fire at **Denmark Place**, near the Charing Cross Road in **London**. There were two **bars** in there without a licence, and they were full. A man had got into a **row** about a drink, and they put him out and locked the door. He went off in a taxi with a can, and got it filled up with **petrol**, and he came back and poured it through the letter box. **Thirty-seven** people died. Most of them were from Spain and South America, and there were eight countries in it altogether. ***The Sunday Times*** said that it could be the worst **mass murder** that there has ever been in Britain. Somebody has been arrested. You would think that a thing like that would be talked about for ever, and hardly anybody can tell you **where** it was.",
+      "wiki": "Denmark Place fire",
+      "youtube": "Denmark Place fire 1980 Soho",
+      "source": "https://en.wikipedia.org/wiki/Denmark_Place_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-08-17-azaria-chamberlain",
+      "date": "1980-08-17",
+      "topic": "politics",
+      "text": "17 August saw a baby go missing at **Ayers Rock**, in the middle of Australia. She was called **Azaria Chamberlain**, and she was nine weeks old. Her mother and father had taken the family camping. Her mother said that she had seen a **dingo** by the tent, and when she went to look the baby had gone. Everybody turned out in the dark to search, and they never found her. The first time that a court looked at it, they said that it **was** a dingo. After that things went very wrong indeed. They looked at it all again, and they decided that her mother had **done** it. She was sent to prison for it in 1982. It was thirty-two years before anybody put it down on paper that she had been telling the **truth**.",
+      "wiki": "Death of Azaria Chamberlain",
+      "youtube": "Azaria Chamberlain dingo Ayers Rock 1980",
+      "source": "https://en.wikipedia.org/wiki/Death_of_Azaria_Chamberlain",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-08-23-ashes-to-ashes",
+      "date": "1980-08-23",
+      "topic": "music",
+      "text": "23 August saw **David Bowie** at number one with ***Ashes to Ashes***. You remember **Major Tom**, who went up in a rocket in 1969 and did not come down. Well, this is what became of him. He is still up there, and he is not **well**. It is a very odd tune, with a **piano** that wobbles. The film for it cost more than any that anybody has ever made for a record. He is dressed up as a **clown**, walking along a beach with some people from a club in London, and there is a **bulldozer**. They found that there, and asked if they could have it. The sky is the wrong colour. He is only number one for the second time, and the first one was ***Space Oddity***. So he has done it twice with the same **spaceman**.",
+      "wiki": "Ashes to Ashes (David Bowie song)",
+      "youtube": "David Bowie Ashes to Ashes 1980 video",
+      "source": "https://en.wikipedia.org/wiki/Ashes_to_Ashes_(David_Bowie_song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "David Bowie",
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-08-30-juliet-bravo",
+      "date": "1980-08-30",
+      "topic": "film",
+      "text": "30 August saw the start of ***Juliet Bravo*** on BBC1. It is a **police** thing, and the one in charge is a **lady**. **Stephanie Turner** is Inspector Jean Darblay, and she has been sent to look after the police station in a place called **Hartley**, in Lancashire. It is not a real town, but you have been through it. The men are not very happy about it. They call her **ma'am**, and they look at one another. There is not much shooting, and hardly anybody drives through any cardboard boxes. It is by **Ian Kennedy Martin**, who did ***The Sweeney***, and it could not be less like it. **Juliet Bravo** is what they call her on the radio.",
+      "wiki": "Juliet Bravo",
+      "youtube": "Juliet Bravo 1980 BBC1 opening Stephanie Turner",
+      "source": "https://en.wikipedia.org/wiki/Juliet_Bravo",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in British television"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19800817/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Ashes to Ashes",
+          "by": "David Bowie"
+        },
+        {
+          "pos": 2,
+          "title": "The Winner Takes It All",
+          "by": "Abba"
+        },
+        {
+          "pos": 3,
+          "title": "Start",
+          "by": "The Jam"
+        },
+        {
+          "pos": 4,
+          "title": "9 to 5",
+          "by": "Sheena Easton"
+        },
+        {
+          "pos": 5,
+          "title": "Upside Down",
+          "by": "Diana Ross"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (15–17 August 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 15–17 August 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19800815&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Airplane!",
+          "by": "£638,409, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Empire Strikes Back",
+          "by": "£63,162, week 13"
+        },
+        {
+          "pos": 3,
+          "title": "Fame",
+          "by": "£56,958, week 4"
+        },
+        {
+          "pos": 4,
+          "title": "Being There",
+          "by": "£23,956, week 6"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Moon Cresta",
+    "developer": "Jorudan",
+    "publisher": "Nichibutsu",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Putting your spaceship together",
+    "gameplay": "You have got a small **spaceship** at the bottom, and things come down at you, and you shoot them. So far it is like all the others. But if you get through four lots of them, everything stops, and another piece of ship comes down out of the sky, and you have to **land** on it. If you do, you have got three guns instead of one. Do it again and there is a third bit, and that makes five. The trouble is that you are now as big as a house, and a good deal easier to **hit**. And if you do not line it up properly you smash the piece that you were trying to join on to.",
+    "reception": "***Computer and Video Games*** said that it was **bright**, and that it was hard to leave **alone**. In Japan it was fourth for the whole **year**.",
+    "impact": "It was one of the best things that **Nichibutsu** ever did. Later on you could get it for the **Spectrum** and nearly everything else.",
+    "wiki": "Moon Cresta",
+    "youtube": "Moon Cresta arcade 1980 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Moon_Cresta",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-09'] = {
+  "month": "1980-09",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-09-01-the-new-escort",
+      "date": "1980-09-01",
+      "topic": "business",
+      "text": "1 September saw **Ford** bring out the new **Escort**. There have been two before it, and nearly everybody has had a go in one. This is not the same thing at all. The engine drives the **front** wheels, and there is a door at the back that goes right up. They have all decided to do that at the same time. You used to be able to tell a Ford from a **Volkswagen** in the dark. It has a funny little step on the back where the boot ought to be, and they say that it helps it through the **wind**. It is going to sell more than any other car in the country. If you are ever asked to describe the man who did it, he will have been driving an **Escort**.",
+      "wiki": "Ford Escort (Europe)",
+      "youtube": "Ford Escort Mk3 1980 advert",
+      "source": "https://en.wikipedia.org/wiki/Ford_Escort_(Europe)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-09-09-the-derbyshire",
+      "date": "1980-09-09",
+      "topic": "business",
+      "text": "9 September saw the ***Derbyshire*** go down in a typhoon, south of **Japan**. She belonged to a Liverpool firm, and she was only four years old, and she was enormous. No **British** ship as big as that has ever been lost at sea. She was carrying more than a hundred and fifty thousand tons of iron ore from **Canada**. There were **forty-four** people on board, and two of them were wives. There was no message, not a word. Years later they sent some people down with cameras to find out **why**. At first they said that the crew must have left a little **hatch** open. The man who had been her captain before that knew them, and he would not have **it**.",
+      "wiki": "MV Derbyshire",
+      "youtube": "MV Derbyshire sinking 1980 Typhoon Orchid",
+      "source": "https://en.wikipedia.org/wiki/MV_Derbyshire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-09-12-consett",
+      "date": "1980-09-12",
+      "topic": "business",
+      "text": "12 September saw them shut the **steelworks** at **Consett**, in County Durham. They have been making steel there since the 1840s, and before that there was hardly anything there at all. About **four and a half thousand** people have lost their jobs, in one day, and there is nothing else to do. No other town in the country has got so many out of **work** now. The steel for **Blackpool Tower** came from there. In 1841 it was a village with a hundred and forty-five people in it, and then somebody found coal and iron **underneath**. People there will tell you that the works was still making **money**, even this year. It did not make any difference. British Steel has got too many of them.",
+      "wiki": "Consett",
+      "youtube": "Consett steelworks closure 1980 news",
+      "source": "https://en.wikipedia.org/wiki/Consett",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-09-13-hercules-the-bear",
+      "date": "1980-09-13",
+      "topic": "wrestling",
+      "text": "13 September saw them find **Hercules**. He is a **bear**, and he is also a wrestler. **Andy Robin** wrestles in Scotland, and once he was on the same bill as a bear in Canada, and he thought that he would like one of his own. So he and his wife **Maggie** bought Hercules, for fifty pounds. They were doing an advert for paper **handkerchiefs**, on an island in the Hebrides, and he **ran off**, and that was the last of him for **twenty-four days**. Hundreds of people looked for him. Then a crofter saw him having a **swim**. He had lost fifteen **stone**. He had not eaten so much as a **sheep**, and there were plenty of them about. He only likes his dinner **cooked**.",
+      "wiki": "Hercules (bear)",
+      "youtube": "Hercules the bear Andy Robin wrestler Benbecula 1980",
+      "source": "https://en.wikipedia.org/wiki/Hercules_(bear)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-09-16-kate-bush-number-one",
+      "date": "1980-09-16",
+      "topic": "music",
+      "text": "16 September saw **Kate Bush** at the top of the LP chart with ***Never for Ever***. She is the first British **woman** who has ever done that on her own. You would think that somebody must have, and nobody has. She is twenty-two. It has got ***Babooshka*** on it, and that was one of the biggest ones that she has had, and ***Army Dreamers***, and one that is just called ***Breathing***. It is not what you would call dance music. It is the first time that any woman at all has gone **straight in** at the top. She did the producing herself as well, with a man called Jon Kelly. She will not be going on **tour**. She did that last year, and it seems to have been **enough**.",
+      "wiki": "Never for Ever",
+      "youtube": "Kate Bush Babooshka 1980",
+      "source": "https://en.wikipedia.org/wiki/Never_for_Ever",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Kate Bush",
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-09-22-iran-and-iraq",
+      "date": "1980-09-22",
+      "topic": "politics",
+      "text": "22 September saw **Iraq** go into **Iran**. They have been having an argument about a **river**, and which side of it belongs to whom. **Saddam Hussein** has only been the president of Iraq for a year, and Iran is in a good deal of a mess, after its **revolution**. He is not the first person to have thought that it would be easy. The Iranians have still got the American **hostages**, and hardly anybody is sorry for them. The aeroplanes went first, and they did not hit very much. Both of them have got a great deal of **oil**, and that is why people here are looking at the map. It will go on until **1988**.",
+      "wiki": "Iran–Iraq War",
+      "youtube": "Iran Iraq War begins September 1980 news",
+      "source": "https://en.wikipedia.org/wiki/Iran–Iraq_War",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-09-25-john-bonham",
+      "date": "1980-09-25",
+      "topic": "deaths",
+      "text": "25 September saw the end of **John Bonham**, who played the drums in **Led Zeppelin**. He was thirty-two. They were getting ready to go to America. On the way to practise he had stopped for his breakfast, and it was four enormous **vodkas**, and he did not stop after that. They put him to bed at **Jimmy Page's** house, and in the afternoon they could not wake him. Nobody ever hit them harder. You can always tell when it is him. He never had a lesson. He was from **Redditch**. In December the other three said that they could not go on without him, and they **stopped**. Most groups would have got somebody else in by the Tuesday. It is a good thing to be able to say about **them**.",
+      "wiki": "John Bonham",
+      "youtube": "John Bonham Led Zeppelin Moby Dick drum solo",
+      "source": "https://en.wikipedia.org/wiki/John_Bonham",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Led Zeppelin",
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-09-27-hagler-beats-minter",
+      "date": "1980-09-27",
+      "topic": "sport",
+      "text": "27 September saw **Alan Minter** lose his championship to **Marvin Hagler**, at Wembley, and it was a **disgrace**. It was not the fight. Before it Minter had been quoted as saying that no black man was going to take his title off him. He says that he did not mean it like that. It brought in some people who **did**. Hagler cut him to pieces in three rounds, and they stopped it. He had waited **seven years** for it, and had fifty fights. Then the **bottles** started to come. It was bottles and glasses, from all round, and the policemen had to get in a ring and run him out. He ought to have had a **cheer**. He is the champion of the world, and he had to go and stand in a room with the door **shut**.",
+      "wiki": "Marvin Hagler",
+      "youtube": "Marvin Hagler vs Alan Minter 1980 Wembley riot",
+      "source": "https://en.wikipedia.org/wiki/Marvin_Hagler",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Alan Minter"
+      ]
+    },
+    {
+      "id": "1980-09-27-dont-stand-so-close",
+      "date": "1980-09-27",
+      "topic": "music",
+      "text": "27 September saw **the Police** at number one with ***Don't Stand So Close to Me***. It is about a **teacher**, and one of the girls likes him, and he likes her, and it all comes out in the staff room. **Sting** used to be a teacher himself. He says that it is not about that. It is probably the only number one that has got a Russian writer in it, and he makes **Nabokov** rhyme with cough. People have been quite rude about that. He says that he has only done it a few **times**. It sold more than any other record this year. They are all very **blond**, and it comes out of a bottle. The girls in the third year do not **care**.",
+      "wiki": "Don't Stand So Close to Me",
+      "youtube": "The Police Don't Stand So Close to Me 1980 video",
+      "source": "https://en.wikipedia.org/wiki/Don't_Stand_So_Close_to_Me",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in British music"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19800921/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Don't Stand So Close to Me",
+          "by": "The Police"
+        },
+        {
+          "pos": 2,
+          "title": "One Day I'll Fly Away",
+          "by": "Randy Crawford"
+        },
+        {
+          "pos": 3,
+          "title": "Masterblaster (Jammin')",
+          "by": "Stevie Wonder"
+        },
+        {
+          "pos": 4,
+          "title": "Feels Like I'm in Love",
+          "by": "Kelly Marie"
+        },
+        {
+          "pos": 5,
+          "title": "Baggy Trousers",
+          "by": "Madness"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (19–21 September 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 September 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19800919&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "All That Jazz",
+          "by": "£630,395, new"
+        },
+        {
+          "pos": 2,
+          "title": "Urban Cowboy",
+          "by": "£413,985, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Caddyshack",
+          "by": "£384,482, week 2"
+        },
+        {
+          "pos": 4,
+          "title": "Xanadu",
+          "by": "£379,376, new"
+        },
+        {
+          "pos": 5,
+          "title": "Cruising",
+          "by": "£164,869, week 2"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "King & Balloon",
+    "developer": "Namco",
+    "publisher": "Namco",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Shooter",
+    "headline": "Somebody has got the King",
+    "gameplay": "You are two little green men with a **cannon**, on top of a castle, and there are some hot air **balloons** up above, in rows, coming to steal the **King**. He does not help. He walks up and down underneath you, not looking where he is going. If a balloon gets to the ground it waits for him to walk into it, and up he goes. You have got to shoot the balloon, and then he comes down on a parachute. If you miss, he goes off the top, and that is one of your **lives**. It does not matter if they hit the cannon. You can have as many of those as you like.",
+    "reception": "It was the first one from **Namco** that could **talk**. He says **HELP** when they get him, and **THANK YOU** when you save him, and **BYE BYE** when you do not.",
+    "impact": "It is really the same sort of thing as ***Galaxian***, and the balloons make the same noise. But nobody ever felt sorry for anyone in ***Galaxian***.",
+    "wiki": "King & Balloon",
+    "youtube": "King & Balloon arcade 1980 gameplay",
+    "source": "https://en.wikipedia.org/wiki/King_&_Balloon",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-10'] = {
+  "month": "1980-10",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-10-02-holmes-beats-ali",
+      "date": "1980-10-02",
+      "topic": "sport",
+      "text": "2 October saw **Muhammad Ali** fight again, in Las Vegas, and he should not have. He is thirty-eight. He had stopped, and then he said that he would come back and have the title a **fourth** time. **Larry Holmes** has got it now. He used to be the one that Ali **practised** on, and he did not want to do it. Ali had been taking **pills** that a doctor gave him, and he said afterwards that they had made him slow. He could not do anything at all. A man on the television kept saying that the referee ought to stop it. After ten rounds **Angelo Dundee**, who has always looked after Ali, said that it was enough. Holmes says that he knew from the start. He had won, and he did not look as though he **wanted** it.",
+      "wiki": "Larry Holmes vs. Muhammad Ali",
+      "youtube": "Larry Holmes vs Muhammad Ali 1980 The Last Hurrah",
+      "source": "https://en.wikipedia.org/wiki/Larry_Holmes_vs._Muhammad_Ali",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Muhammad Ali"
+      ]
+    },
+    {
+      "id": "1980-10-02-the-shining",
+      "date": "1980-10-02",
+      "topic": "film",
+      "text": "2 October saw ***The Shining*** come on at the pictures here. **Jack Nicholson** gets a job looking after a very big **hotel** for the winter, when there is nobody in it. He takes his wife and his little boy. The last man who did it went mad with an axe. You would think that they would have picked somewhere else. It is supposed to be in the mountains in **Colorado**, but nearly all of it was made at **Elstree**, in **Hertfordshire**. It took them about a year. **Stanley Kubrick** likes to do everything again and again until people cannot stand it, and that may have helped. **Stephen King** wrote the book. They made it about twenty-seven minutes **shorter** after people had started to see it. Do not go in room **237**.",
+      "wiki": "The Shining (film)",
+      "youtube": "The Shining 1980 Stanley Kubrick trailer",
+      "source": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1980-10-08-the-austin-metro",
+      "date": "1980-10-08",
+      "topic": "business",
+      "text": "8 October saw **British Leyland** bring out the **Metro**. It is a little car, and they need it very badly. The **Mini** is twenty-one years old and they have been meaning to do another one for most of that. Everybody has been buying foreign ones. In the advert there are some of those, and the Metro sends them back where they **came** from. It says that it is a British car to beat the **world**. It has got a door at the back, and it is a good deal bigger inside than you would think, and it does not use much petrol. They made a big new factory at **Longbridge** for it, with robots. The people went on strike before Christmas, and the robots did **not**. A girl called Lady Diana Spencer will have one.",
+      "wiki": "Austin Metro",
+      "youtube": "Austin Metro 1980 launch advert British car to beat the world",
+      "source": "https://en.wikipedia.org/wiki/Austin_Metro",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-10-10-the-ladys-not-for-turning",
+      "date": "1980-10-10",
+      "topic": "politics",
+      "text": "10 October saw **Mrs Thatcher** make a speech at the Conservative conference. There are two **million** people out of work, and some of her own side have been saying that perhaps she might like to think again. Mr Heath did that, and they called it a **U-turn**. So she said that you turn if you want to, and then she stopped, so that they could all laugh, and then she said that the **lady's** not for turning. They loved it. It comes from an old play called ***The Lady's Not for Burning***, and a man called **Ronald Millar** wrote it for her, because he writes plays himself. She did not see the joke, and she said it perfectly. She was not **joking**, either. That was what frightened them.",
+      "wiki": "The lady's not for turning",
+      "youtube": "Thatcher the lady's not for turning 1980 speech",
+      "source": "https://en.wikipedia.org/wiki/The_lady's_not_for_turning",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-10-10-el-asnam",
+      "date": "1980-10-10",
+      "topic": "politics",
+      "text": "10 October saw a terrible earthquake at **El Asnam**, in Algeria. It went on for thirty-five **seconds**. It knocked down the main **hospital**, and the big mosque, and a girls' school. There was another one three hours later. More than two and a half **thousand** people were killed, and more than eight thousand were hurt, and the nearest hospital that was still standing was a hundred miles away. They had had one before, in **1954**, in very nearly the same **place**. This time it was worse. It cost Algeria about a **fifth** of all the money it makes in a year. The town has got another **name** now. It is hard to blame them.",
+      "wiki": "1980 El Asnam earthquake",
+      "youtube": "El Asnam earthquake 1980 Algeria",
+      "source": "https://en.wikipedia.org/wiki/1980_El_Asnam_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1980-10-17-the-queen-at-the-vatican",
+      "date": "1980-10-17",
+      "topic": "politics",
+      "text": "17 October saw the **Queen** go and see the **Pope** at the Vatican. No king or queen of ours has ever been there on a proper state visit before, and there was some bother with a wedding, about four hundred and fifty years ago, that would account for it. She is the head of the **Church of England**, and he is the head of the other one. They seem to have got **on**. In the same week Mr **Callaghan** gave up being the leader of the Labour Party, after four and a half years, and old Mr **Macmillan**, who is eighty-six, said that Mrs Thatcher had got the wrong answer. The Pope did not say anything about **that**.",
+      "wiki": "1980 in the United Kingdom",
+      "youtube": "Queen Elizabeth II Pope John Paul II Vatican 1980",
+      "source": "https://en.wikipedia.org/wiki/1980_in_the_United_Kingdom",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Pope John Paul II",
+        "James Callaghan"
+      ]
+    },
+    {
+      "id": "1980-10-17-the-elephant-man",
+      "date": "1980-10-17",
+      "topic": "film",
+      "text": "17 October saw ***The Elephant Man*** in the list at the pictures for the first time. It is about a real person. He lived in **London** a hundred years ago, and there was something very wrong with the way that he had grown, and they used to show him at a **fair**. **John Hurt** is him, under all that make-up, and you can only really see his eyes. **Anthony Hopkins** is the doctor. It is in black and white. Before this **David Lynch** had only made one long film, and it was about a man with a very peculiar baby. The person who paid for it is **Mel Brooks**, who does the silly ones. He kept his name off, in case people came expecting to **laugh**. They do **not**.",
+      "wiki": "The Elephant Man (1980 film)",
+      "youtube": "The Elephant Man 1980 trailer John Hurt",
+      "source": "https://en.wikipedia.org/wiki/The_Elephant_Man_(1980_film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-10-22-the-times-for-sale",
+      "date": "1980-10-22",
+      "topic": "business",
+      "text": "22 October saw **Lord Thomson** say that he had had enough of ***The Times***. If nobody buys it by March, he is going to shut it, and ***The Sunday Times*** too. It has been going since **1785**. It did not come out at all for nearly a year, up to last November, because of an argument about new **machines**, and when it came back nothing had been settled. It has cost him a fortune. He is Canadian, and his father bought it. Several people are having a look at it. One of them is an Australian who has got the ***Sun***. You may know how it came **out**.",
+      "wiki": "The Times",
+      "youtube": "The Times newspaper sale 1980 Thomson Murdoch",
+      "source": "https://en.wikipedia.org/wiki/The_Times",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-10-24-the-last-mg",
+      "date": "1980-10-24",
+      "topic": "business",
+      "text": "24 October saw them make the last car at the **MG** works in **Abingdon**. It stands for **Morris Garages**, which was a shop in Oxford. They have been making them for fifty-six years, and they have done more than one million one hundred thousand. It is the sort of car that has got two seats and no roof, and a man in a cap who has to **wave** at the other ones. **British Leyland** has got no money, and it is not going to make another one instead. A few years later you could get a **Metro** with MG written on it. It did have a roof. The men with the caps waved at it anyway, some of them, and then they looked **sorry**.",
+      "wiki": "MG Cars",
+      "youtube": "MG Abingdon factory closure 1980 last MGB",
+      "source": "https://en.wikipedia.org/wiki/MG_Cars",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom",
+        "Austin Metro"
+      ]
+    },
+    {
+      "id": "1980-10-25-woman-in-love",
+      "date": "1980-10-25",
+      "topic": "music",
+      "text": "25 October saw **Barbra Streisand** at number one with ***Woman in Love***. She has been famous for about seventeen years, and she has never had one here **before**. **Barry** and **Robin Gibb** wrote it, out of the **Bee Gees**, and once you know that you can hear them in it. They did a whole LP for her, and Barry is on the front with his arms round her, all in white. She holds on to one note for so long that you could go and put the kettle on. It was there for three weeks, and it was the second biggest record of the **year**. Your mother has it. If she has not, it is because somebody has **borrowed** it.",
+      "wiki": "Woman in Love",
+      "youtube": "Barbra Streisand Woman in Love 1980",
+      "source": "https://en.wikipedia.org/wiki/Woman_in_Love",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in British music",
+        "Guilty (Barbra Streisand album)"
+      ]
+    },
+    {
+      "id": "1980-10-31-the-night-ferry",
+      "date": "1980-10-31",
+      "topic": "business",
+      "text": "31 October saw the last **Night Ferry**. You got on a train at **Victoria** at bedtime, on platform two, and you went to sleep, and you woke up in **Paris**. You did not have to get off. They put the whole train on a **ship**, at Dover, half down one side and half down the other so that it did not tip **over**, and they chained it down. It started in 1936, and it had to stop for the war. It was the only train that went from here to somewhere **foreign**. The carriages were more than forty years **old**, and it got very hot down there in the summer. It was not all that restful, really. You try sleeping while someone is chaining you to a **boat**. But you could say that you had done **it**.",
+      "wiki": "Night Ferry",
+      "youtube": "Night Ferry train London Paris Dover",
+      "source": "https://en.wikipedia.org/wiki/Night_Ferry",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19801019/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Woman in Love",
+          "by": "Barbra Streisand"
+        },
+        {
+          "pos": 2,
+          "title": "D.I.S.C.O.",
+          "by": "Ottawan"
+        },
+        {
+          "pos": 3,
+          "title": "Don't Stand So Close to Me",
+          "by": "The Police"
+        },
+        {
+          "pos": 4,
+          "title": "What You're Proposing",
+          "by": "Status Quo"
+        },
+        {
+          "pos": 5,
+          "title": "Baggy Trousers",
+          "by": "Madness"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (17–19 October 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 17–19 October 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19801017&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Elephant Man",
+          "by": "£777,869, new"
+        },
+        {
+          "pos": 2,
+          "title": "The Blues Brothers",
+          "by": "£311,631, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "The Shining",
+          "by": "£219,062, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Urban Cowboy",
+          "by": "£49,567, week 6"
+        },
+        {
+          "pos": 5,
+          "title": "All That Jazz",
+          "by": "£48,373, week 5"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Crazy Climber",
+    "developer": "Jorudan",
+    "publisher": "Nichibutsu",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Climbing",
+    "headline": "Up the outside with two sticks",
+    "gameplay": "There is a very tall building, and you are on the outside of it. You have got two **joysticks** and no buttons at all. The left one is your left side and the right one is your right. So you reach up with one, and then the other, and up you go, hand over hand. The people inside keep opening and shutting their **windows**, and if one of them shuts on your fingers you had better have the other hand on something. Things fall on you as well. When you get to the top there is another building. There are **four** of them. If you cannot get hold of anything, down you go, and that is the end.",
+    "reception": "In Japan it was the **third** biggest game of the whole year, and the Americans liked it too.",
+    "impact": "It was the first one ever about **climbing**. ***Donkey Kong*** was not until the year after, and by then somebody had thought of jumping.",
+    "wiki": "Crazy Climber",
+    "youtube": "Crazy Climber arcade 1980 gameplay",
+    "source": "https://en.wikipedia.org/wiki/Crazy_Climber",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-11'] = {
+  "month": "1980-11",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-11-04-reagan-wins",
+      "date": "1980-11-04",
+      "topic": "politics",
+      "text": "4 November saw **Ronald Reagan** get elected as the president of America. He used to be in **films**. He is sixty-nine, and nobody has ever been that old when they **won** it for the first time. It was not close at all. He won forty-four of the fifty **states**. **Jimmy Carter** gave up before ten o'clock, when people in **California** had not finished voting. They took the **hostages** in Iran a year ago, and he had not got them back. Mr Reagan is very friendly, and he says that the **government** is the trouble. It is a funny thing to say when you have just asked to be it. **Mrs Thatcher** is very pleased. She has got somebody to **talk** to.",
+      "wiki": "1980 United States presidential election",
+      "youtube": "Ronald Reagan wins 1980 election night",
+      "source": "https://en.wikipedia.org/wiki/1980_United_States_presidential_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Ronald Reagan"
+      ]
+    },
+    {
+      "id": "1980-11-07-steve-mcqueen",
+      "date": "1980-11-07",
+      "topic": "deaths",
+      "text": "7 November saw the end of **Steve McQueen**. He was only fifty. He had got cancer, and the doctors in America told him that they could not cut it out, so he went to **Mexico**, where somebody said that they would. He was in ***The Great Escape***, and ***Bullitt***, and ***The Magnificent Seven***, and he never seemed to say very much. He did not need to. He could make you look at him while somebody else was **talking**. They called him the king of cool. He lived on his great-uncle's farm when he was little, and he got a red **tricycle** for his birthday, and he said that that was what started it. He went in for motor races, and he used to put himself down as **Harvey Mushman**, so that nobody would know. They probably **did**.",
+      "wiki": "Steve McQueen",
+      "youtube": "Steve McQueen Great Escape motorcycle jump",
+      "source": "https://en.wikipedia.org/wiki/Steve_McQueen",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-11-08-garea-and-martel",
+      "date": "1980-11-08",
+      "topic": "wrestling",
+      "text": "8 November saw **Tony Garea** and **Rick Martel** win the tag team belts, in **Philadelphia**. Tony is from New Zealand and Rick is from **Quebec**, and they are both very clean. They beat the **Wild Samoans**, who are not. Those two are called **Afa** and **Sika**, and they have got enormous hair. When somebody asks them a question they pick their noses, and eat **raw fish**. They only grunt, and nobody can understand them except for their manager, Captain **Lou Albano**. They have had the belts **twice** this year, and it is hard to think who else would have wanted them after that. Tony has won them before, with other people. He seems to get through a good many **partners**.",
+      "wiki": "Rick Martel",
+      "youtube": "Tony Garea Rick Martel vs Wild Samoans 1980",
+      "source": "https://en.wikipedia.org/wiki/Rick_Martel",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "Tony Garea",
+        "The Wild Samoans",
+        "1980 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1980-11-10-michael-foot",
+      "date": "1980-11-10",
+      "topic": "politics",
+      "text": "10 November saw **Michael Foot** become the leader of the **Labour Party**. He is sixty-seven, and he has got a stick, and white hair that goes where it likes. Everybody thought that it would be **Denis Healey**, who has got the eyebrows, and it was only the **MPs** who could vote. But some of them wanted a quiet life. Mr Foot has read every book that there is, and written some of them. He is a very kind man, and he makes wonderful speeches, and he wants to get rid of the **bomb**. The Tories could hardly believe their luck. All the same, before Christmas one of those polls had Labour twenty-four points **ahead**. It did not feel so silly then. The election was in **1983**, and you had better not ask him about that.",
+      "wiki": "Michael Foot",
+      "youtube": "Michael Foot elected Labour leader 1980",
+      "source": "https://en.wikipedia.org/wiki/Michael_Foot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom",
+        "Denis Healey"
+      ]
+    },
+    {
+      "id": "1980-11-12-voyager-at-saturn",
+      "date": "1980-11-12",
+      "topic": "science",
+      "text": "12 November saw **Voyager 1** get to **Saturn**. It has been going since 1977, and it went past Jupiter last year. It took a lot of pictures of the **rings**. One of them is **twisted**, like a plait, and nobody can think why. It also went very close to **Titan**, which is a moon, and they had been looking forward to that more than anything, because it has got **air** on it, of a sort. They could have gone to Pluto instead. That was the last one that it is going to visit. It is going straight on, and it is not going to **stop**. It has got a record on it, by **Chuck Berry**.",
+      "wiki": "Voyager 1",
+      "youtube": "Voyager 1 Saturn encounter 1980 rings",
+      "source": "https://en.wikipedia.org/wiki/Voyager_1",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Rings of Saturn"
+      ]
+    },
+    {
+      "id": "1980-11-15-the-tide-is-high",
+      "date": "1980-11-15",
+      "topic": "music",
+      "text": "15 November saw **Blondie** at number one with ***The Tide Is High***. It is their third this **year**. It is an old one, from Jamaica, by a group called **the Paragons**, from 1967. It was one of those records that only people with a great many records had heard of. A man called **John Holt** wrote it, and he will have been pleased. There are trumpets, and **violins**. **Debbie Harry** sings it as if she was lying **down**. She is not the sort of girl who gives up just like that, she says. It is rather nice in November, when it is dark at half past four. It was there for two weeks. She did not get another one for eighteen **years**.",
+      "wiki": "The Tide Is High",
+      "youtube": "Blondie The Tide Is High 1980 video",
+      "source": "https://en.wikipedia.org/wiki/The_Tide_Is_High",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in British music",
+        "Blondie (band)"
+      ]
+    },
+    {
+      "id": "1980-11-21-mgm-grand-fire",
+      "date": "1980-11-21",
+      "topic": "politics",
+      "text": "21 November saw a fire at the **MGM Grand**, in **Las Vegas**. It started at breakfast time, in a restaurant, in a glass case that they kept the **cakes** in. It was only something wrong with the **electricity**. In six minutes the whole of the casino had gone. But most of the **eighty-five** people who died were nowhere near it. They were up at the top, near the twentieth floor, and it was the **smoke**. They sent for every **helicopter** that there was. There were no **sprinklers** in the casino. It was too old for the rules to say that it had to have them. The man in charge of the fire brigade had been **worried** about it. It would have cost less than the **carpet**.",
+      "wiki": "MGM Grand fire",
+      "youtube": "MGM Grand fire Las Vegas 1980 news",
+      "source": "https://en.wikipedia.org/wiki/MGM_Grand_fire",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1980-11-21-children-in-need",
+      "date": "1980-11-21",
+      "topic": "film",
+      "text": "21 November saw the first ***Children in Need*** on BBC1. They used to do something for it at Christmas, on the wireless, and the first one was only five **minutes**. This time they kept coming back to it all the evening, in between the proper programmes. **Terry Wogan** did it, with **Sue Lawley** and **Esther Rantzen**, and you rang up and said how much. They thought that they might get a fair bit. They got a **million** pounds. There was no **bear**. He came later. It was not one long programme, either, not until **1984**. Mr Wogan went on doing it for thirty-five years. It has been on ever **since**. You always say that you are not going to watch it.",
+      "wiki": "Children in Need",
+      "youtube": "Children in Need 1980 Terry Wogan",
+      "source": "https://en.wikipedia.org/wiki/Children_in_Need",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-11-22-who-shot-jr",
+      "date": "1980-11-22",
+      "topic": "film",
+      "text": "22 November saw everybody find out who shot **J.R.** It was **Kristin**. She is his wife's sister, and he had been carrying on with her. He got shot in the spring, and we have had to **wait**. It is only ***Dallas***, on BBC1 on a Saturday, and it is about some rich people in **Texas** who have big hats and do not like one another. But **21.5 million** people here sat down to watch it, and it has been in the papers more than the election. The bookmakers took money on it. They filmed every one of them doing it, even **Larry Hagman**, who is J.R., shooting himself, so that nobody would know. He used the time to ask for a great deal more **money**. He got it. J.R. is **all right**, by the way.",
+      "wiki": "Who shot J.R.?",
+      "youtube": "Who Shot JR Dallas 1980 reveal Kristin",
+      "source": "https://en.wikipedia.org/wiki/Who_shot_J.R.?",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Dallas (TV series)",
+        "1980 in British television"
+      ]
+    },
+    {
+      "id": "1980-11-22-mae-west",
+      "date": "1980-11-22",
+      "topic": "deaths",
+      "text": "22 November saw the last of **Mae West**. She was eighty-seven, and she would not have liked anybody to say so. She used to write all her own parts, and they were always the same one, and nobody got **tired** of it. In 1926 she put on a play in New York, and it was just called ***Sex***, and they sent her to **prison** for it. She was in there for eight days, and she had her dinner with the **governor**. The people who decide what you can see used to go through every **word**. In the fifties she was on in **Las Vegas**, with a row of very strong men in not very much. She said that the men came to see her, and she liked to give the women something to look at **too**.",
+      "wiki": "Mae West",
+      "youtube": "Mae West I'm No Angel best lines",
+      "source": "https://en.wikipedia.org/wiki/Mae_West",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1980-11-23-the-irpinia-earthquake",
+      "date": "1980-11-23",
+      "topic": "politics",
+      "text": "23 November saw an earthquake in the south of **Italy**, in the hills behind **Naples**. It was a Sunday evening, a bit after half past seven, and some people were in **church**. In one place a hundred of them were killed in there. There were really **three**, one on top of another, and the shaking went on for more than a minute. Try **counting** it. It killed at least 2,483 people, and a quarter of a million had nowhere to live. There were ninety more little ones afterwards. A great deal of money was sent to put it right, and only about a **quarter** of it was ever spent on the people who needed it. Some of it went on **bribes**, and the gangsters in Naples had a good deal of the rest.",
+      "wiki": "1980 Irpinia earthquake",
+      "youtube": "Irpinia earthquake 1980 Italy news",
+      "source": "https://en.wikipedia.org/wiki/1980_Irpinia_earthquake",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1980-11-25-no-mas",
+      "date": "1980-11-25",
+      "topic": "sport",
+      "text": "25 November saw **Roberto Durán** stop, in the middle of a fight, in **New Orleans**. Nobody could believe it. He is the hardest man that there is, and in June he had beaten **Sugar Ray Leonard**. This time Leonard would not stand still. He danced about, and pulled faces, and he wound up his right arm like a man in a **cartoon** and then hit him with the left. Near the end of the eighth round Durán turned his back and waved his glove. He is supposed to have said **no más**, and that is Spanish for no more. He says that he never said it. He says that it was his **stomach**, because he had eaten too much after they weighed him. His own manager says that he **always** eats like that. You can always lose. It is not so easy to be forgiven if you just **stop**.",
+      "wiki": "Sugar Ray Leonard vs. Roberto Durán II",
+      "youtube": "Leonard Duran No Mas 1980 fight",
+      "source": "https://en.wikipedia.org/wiki/Sugar_Ray_Leonard_vs._Roberto_Durán_II",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Sugar Ray Leonard"
+      ]
+    },
+    {
+      "id": "1980-11-29-super-trouper",
+      "date": "1980-11-29",
+      "topic": "music",
+      "text": "29 November saw **Abba** at number one with ***Super Trouper***. That is nine. It is the last one that they ever **had**, though nobody knew it. A super trouper is a sort of big **spotlight**. You can see one in the film for it. **Frida** sings this one, and she is sick and tired of everything, and she rings somebody up from **Glasgow**. Glasgow has been pleased about it ever since. It was the very last thing that they did for the LP, when they found that they were one short, and it is the one that everyone knows. It was there for three weeks, and the LP was the biggest of the whole **year**. They went on for two more **years**.",
+      "wiki": "Super Trouper (song)",
+      "youtube": "ABBA Super Trouper 1980 video",
+      "source": "https://en.wikipedia.org/wiki/Super_Trouper_(song)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in British music",
+        "ABBA"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19801116/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Tide Is High",
+          "by": "Blondie"
+        },
+        {
+          "pos": 2,
+          "title": "Super Trouper",
+          "by": "Abba"
+        },
+        {
+          "pos": 3,
+          "title": "Woman in Love",
+          "by": "Barbra Streisand"
+        },
+        {
+          "pos": 4,
+          "title": "I Could Be So Good for You",
+          "by": "Dennis Waterman"
+        },
+        {
+          "pos": 5,
+          "title": "Fashion",
+          "by": "David Bowie"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office Top 5 (14–16 November 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 14–16 November 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19801114&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "The Elephant Man",
+          "by": "£212,865, week 5"
+        },
+        {
+          "pos": 2,
+          "title": "The Fog",
+          "by": "£195,969, week 2"
+        },
+        {
+          "pos": 3,
+          "title": "Caligula",
+          "by": "£74,889, week 3"
+        },
+        {
+          "pos": 4,
+          "title": "Somewhere in Time",
+          "by": "£50,396, week 3"
+        },
+        {
+          "pos": 5,
+          "title": "The Shining",
+          "by": "£20,868, week 7"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Berzerk",
+    "developer": "Alan McNeil",
+    "publisher": "Stern Electronics",
+    "platforms": [
+      "Arcade"
+    ],
+    "genre": "Maze shooter",
+    "headline": "Do not touch the walls",
+    "gameplay": "You are a little man in a **maze**, and there are **robots** in it. They are slow, and they are not at all clever. They walk into the walls and each other, and that kills them. It would kill you too, so do not touch **anything**. You can shoot them, but you have to stand still to do it. When you have had enough you run out of a door and there is another room, just the same, with some more. If you hang about, a big round **smiling** face comes bouncing in after you. He is called **Evil Otto**. He goes through walls, and you cannot shoot him. He never stops smiling.",
+    "reception": "The robots **talk**, which hardly anything does. If you run off without shooting them all, they call you a **chicken**.",
+    "impact": "The man who made it had a boss once called **Otto**, who used to lock people in. ***Robotron*** and a good many others came out of this one.",
+    "wiki": "Berzerk (video game)",
+    "youtube": "Berzerk arcade 1980 gameplay Evil Otto",
+    "source": "https://en.wikipedia.org/wiki/Berzerk_(video_game)",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
+window.ALL_DATA['1980-12'] = {
+  "month": "1980-12",
+  "region": "UK",
+  "news": [
+    {
+      "id": "1980-12-08-john-lennon",
+      "date": "1980-12-08",
+      "topic": "deaths",
+      "text": "8 December saw **John Lennon** shot dead, outside his own house, in **New York**. He was forty. He had been to make a record, and he and **Yoko** were just going in. The man was called **Mark Chapman**. He had been standing there nearly all day. John had written his name on the LP for him, earlier **on**. The police took him to the hospital in the back of their **car**. He had not made a record for **five years**. He had been at home, looking after his little boy, and baking bread. On the Sunday **Yoko** asked everybody to be **quiet** for ten minutes. In Liverpool, thousands of people **were**.",
+      "wiki": "Murder of John Lennon",
+      "youtube": "John Lennon death 1980 news report",
+      "source": "https://en.wikipedia.org/wiki/Murder_of_John_Lennon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "John Lennon",
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-12-08-morales-beats-patera",
+      "date": "1980-12-08",
+      "topic": "wrestling",
+      "text": "8 December saw **Pedro Morales** beat **Ken Patera** at Madison Square Garden, in **New York**. It was for the Intercontinental belt. He has been the champion of the whole thing, and he has had the tag team one as well. So that makes all **three** of them, and nobody had ever done that. He is from Puerto Rico, and there are a lot of people from there in New York, and they think that he is **wonderful**. Patera was at the Olympics, lifting weights. You will not have heard much about it, though. It was the same night as **John Lennon**. It was meant to be on the television there, and it never was, because of the **news**. Nobody can have cared very much about the belt after **that**.",
+      "wiki": "Pedro Morales",
+      "youtube": "Pedro Morales vs Ken Patera Madison Square Garden 1980",
+      "source": "https://en.wikipedia.org/wiki/Pedro_Morales",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Ken Patera",
+        "1980 in professional wrestling"
+      ]
+    },
+    {
+      "id": "1980-12-10-sangers-second-prize",
+      "date": "1980-12-10",
+      "topic": "science",
+      "text": "10 December saw **Fred Sanger** get the Nobel Prize for **chemistry**. He has got one of those already. He got it in 1958, for finding out what **insulin** is made of, and in what order. This time it is for finding a way to read **DNA**, one letter after another, and that is the instructions for everybody. Two **Americans** have got a bit of it as well. Nobody else has ever had the chemistry one **twice**. You would think that he would be very grand. He works in a laboratory in **Cambridge**. He likes his **garden**. Somebody was going to make him a sir, and he said no thank you, because it would make him different. He is quite right. It was him who was already **different**.",
+      "wiki": "Frederick Sanger",
+      "youtube": "Frederick Sanger Nobel Prize DNA sequencing",
+      "source": "https://en.wikipedia.org/wiki/Frederick_Sanger",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-12-12-flash-gordon",
+      "date": "1980-12-12",
+      "topic": "film",
+      "text": "12 December saw the first weekend for ***Flash Gordon***. It used to be a comic, and a serial. He plays American **football**, and he ends up on another planet, and he has to save this one. It is very bright, and it is not at all **serious**. **Max von Sydow** is Ming the Merciless, and he is enjoying himself. **Brian Blessed** is in charge of some men who can **fly**, and you can hear him from the car park. **Queen** did the music. They fell out with the man who is **Flash**, and he went home, so a good deal of the time it is somebody else's voice. It did much better here than it did in **America**.",
+      "wiki": "Flash Gordon (film)",
+      "youtube": "Flash Gordon 1980 trailer Queen Brian Blessed",
+      "source": "https://en.wikipedia.org/wiki/Flash_Gordon_(film)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1980-12-16-colonel-sanders",
+      "date": "1980-12-16",
+      "topic": "deaths",
+      "text": "16 December saw the last of **Colonel Sanders**, off the front of the **Kentucky Fried Chicken**. He was ninety, and he was real. A lot of people had thought that he was only a **drawing**. He was not much of a colonel, but it was the Governor of Kentucky who said that he could be. He had a restaurant, and then they built a new **road** somewhere else, and nobody came. He was sixty-five, and he had a hundred and five dollars a month. So he got in his car, and went round showing other people how to do his **chicken**, for four cents each. He always wore a white suit. He sold it all in **1964**, and he told everybody that they had ruined the **gravy**. He said that it was like wallpaper paste.",
+      "wiki": "Colonel Sanders",
+      "youtube": "Colonel Sanders Kentucky Fried Chicken 1980",
+      "source": "https://en.wikipedia.org/wiki/Colonel_Sanders",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1980-12-20-starting-over",
+      "date": "1980-12-20",
+      "topic": "music",
+      "text": "20 December saw **John Lennon** at number one with ***(Just Like) Starting Over***. It came out in October, and it did not do very much. It got to number eight, and then it started to go **down**. Then he was killed, and everybody went out and bought it. It is a hard thing to listen to now. It is him being **happy**. It starts with a little bell. He is doing his **Elvis** voice, and it is about how he and **Yoko** are getting on so well that they might go away somewhere, and begin again. He had never had a number one here by himself, and he never knew that he **got** one. People bought ***Imagine*** as well, and that got there after Christmas. There did not seem to be anything else that you could **do**.",
+      "wiki": "(Just Like) Starting Over",
+      "youtube": "John Lennon Just Like Starting Over 1980",
+      "source": "https://en.wikipedia.org/wiki/(Just_Like)_Starting_Over",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in British music",
+        "John Lennon"
+      ]
+    },
+    {
+      "id": "1980-12-24-karl-donitz",
+      "date": "1980-12-24",
+      "topic": "deaths",
+      "text": "24 December saw the end of **Karl Dönitz**, in Germany. He was eighty-nine. In the war he was the one in charge of the **U-boats**, and he very nearly starved us. Out of forty thousand men who went down in them, thirty thousand did not come **back**. When **Hitler** killed himself, he left a will, and it said that Dönitz could have the country. There was not very much of it **left**. He was only in charge for a few weeks. They tried him at **Nuremberg**, and he got ten years, and he did all of them. Then he went and lived in a village near **Hamburg**. A lot of old sailors came to see him off. The ones who were still in the navy had been told not to come in their **uniforms**.",
+      "wiki": "Karl Dönitz",
+      "youtube": "Karl Donitz U-boat commander documentary",
+      "source": "https://en.wikipedia.org/wiki/Karl_Dönitz",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2
+    },
+    {
+      "id": "1980-12-26-rendlesham-forest",
+      "date": "1980-12-26",
+      "topic": "science",
+      "text": "26 December saw some **lights** come down in a wood in **Suffolk**. It was three in the morning, and it was some American airmen who saw them, at **RAF Woodbridge**. They thought that a plane had crashed. They went to look, and one of them says that he saw a **thing**, and he **touched** it. In the morning there were three dents in the ground. Two nights later a colonel went out with a tape recorder, and you can hear him getting **worried**. Then again, there is a **lighthouse** at Orford Ness, and it flashes about where they were pointing. The policeman who came said that it was the only light that he could see. The dents may have been **rabbits**. They have put a path round it, so you can go and make up your own mind.",
+      "wiki": "Rendlesham Forest incident",
+      "youtube": "Rendlesham Forest incident UFO 1980",
+      "source": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1980 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1980-12-27-no-one-quite-like-grandma",
+      "date": "1980-12-27",
+      "topic": "music",
+      "text": "27 December saw **St Winifred's School Choir** at number one with ***There's No One Quite Like Grandma***. They are from **Stockport**, and it is a proper primary school. Somebody wrote it for the **Queen Mother**, because she was eighty. The record company said no, and then the man there found that he could not stop **singing** it. It kept **John Lennon** off the top at Christmas, and some people have never got over that. **Jona Lewie** was number three with ***Stop the Cavalry***, and he had not meant that to be about Christmas at all. It has just got one line in it. If you have heard Grandma once, you will be able to **hear** it now. That is what is the matter with it.",
+      "wiki": "There's No One Quite Like Grandma",
+      "youtube": "St Winifred's School Choir There's No One Quite Like Grandma 1980",
+      "source": "https://en.wikipedia.org/wiki/There's_No_One_Quite_Like_Grandma",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Stop the Cavalry",
+        "1980 in British music"
+      ]
+    },
+    {
+      "id": "1980-12-28-tv-am",
+      "date": "1980-12-28",
+      "topic": "film",
+      "text": "28 December saw them give out the **television**. Every so often all the ITV companies have to ask if they can carry on, and this time some of them were told that they **could not**. **Southern** has lost it, and so has **Westward**. The other thing is that there is going to be some in the **morning**. Eight lots of people wanted to do it, and they have picked one called **TV-am**. It is **David Frost** and **Michael Parkinson** and some newsreaders. Nobody here has ever had television with their breakfast, except for a week this month in **Scotland**, when they pointed a camera at the **wireless**. It was meant to be on fairly soon. In the end it was not until February **1983**, and it took a rat called **Roland** to save it.",
+      "wiki": "TV-am",
+      "youtube": "TV-am 1980 franchise David Frost Angela Rippon",
+      "source": "https://en.wikipedia.org/wiki/TV-am",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1980 in British television",
+        "1980 in the United Kingdom"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "section": "Music",
+      "kind": "music",
+      "source": "https://www.officialcharts.com/charts/singles-chart/19801221/7501/",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "There's No One Quite Like Grandma",
+          "by": "St. Winifred's School Choir"
+        },
+        {
+          "pos": 2,
+          "title": "(Just Like) Starting Over",
+          "by": "John Lennon"
+        },
+        {
+          "pos": 3,
+          "title": "Stop the Cavalry",
+          "by": "Jona Lewie"
+        },
+        {
+          "pos": 4,
+          "title": "Happy Xmas (War Is Over)",
+          "by": "John and Yoko and the Plastic Ono Band with the Harlem Community Choir"
+        },
+        {
+          "pos": 5,
+          "title": "Super Trouper",
+          "by": "Abba"
+        }
+      ]
+    },
+    {
+      "section": "UK Cinema Box Office (19–21 December 1980)",
+      "kind": "film",
+      "source": "25thframe.co.uk, weekend of 19–21 December 1980 (approximate figures): https://www.25thframe.co.uk/box-office/box-office.php?chart=19801219&full=true",
+      "entries": [
+        {
+          "pos": 1,
+          "title": "Flash Gordon",
+          "by": "£1,097,984, week 2"
+        },
+        {
+          "pos": 2,
+          "title": "The Blue Lagoon",
+          "by": "£479,544, new"
+        }
+      ]
+    }
+  ],
+  "gaming": {
+    "title": "Zork I",
+    "developer": "Infocom",
+    "publisher": "Personal Software",
+    "platforms": [
+      "TRS-80",
+      "Apple II"
+    ],
+    "genre": "Text adventure",
+    "headline": "No pictures, and a great many words",
+    "gameplay": "There are no **pictures**. It tells you where you are, and what you can see. Then it waits. You **type** what you want to do, and it tells you what happened, and it is often not what you wanted. You are in the **Great Underground Empire**. There are hundreds of places in it, and nobody lives there now, and it is full of **treasure**. There is a thief going about, and he takes things off you. Most of them only understand two words. This one lets you write a proper **sentence**. If you go about in the dark, you are likely to be eaten by a **grue**.",
+    "reception": "It sold seven and a half **thousand** in the first nine months, and that was only the start.",
+    "impact": "It started at a university in **Massachusetts**, on a computer as big as a wardrobe. By 1986 they had sold **380,000** of the first one, and nobody has ever seen a grue.",
+    "wiki": "Zork",
+    "youtube": "Zork I 1980 Infocom gameplay",
+    "source": "https://en.wikipedia.org/wiki/Zork",
+    "also": [
+      "1980 in video games"
+    ]
+  }
+};
 window.ALL_DATA['1981-01'] = {
   "month": "1981-01",
   "region": "UK",
