@@ -25,8 +25,9 @@
   - **2007:** all 12 months complete, added 24/12/2026
   - **2008:** all 12 months complete, added 24/12/2026
   - **2009:** all 12 months complete, added 24/12/2026
-- **Total Archive Size:** 271 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
-- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 271 months.
+  - **2010:** all 12 months complete, added 24/12/2026
+- **Total Archive Size:** 283 fully validated monthly datasets complete with **World News, Full Triple Charts (Music, Games & Cinema Box Office), and Gaming Spotlight** tabs.
+- **Offline Bundle:** Root `bundle.js` compiled and up to date with all 283 months.
 - **Validators:** `scripts/validate.ps1` passing with 0 errors and 0 warnings.
 - **UI Features:**
   - Persistent Reading Position Memory & App Info: Automatically saves and restores your current Year, Month, Tab (`News`, `Gaming`, `Charts`, `★ Saved`), Page number, Wrestling filter state, and Scroll position in `localStorage` (`world_news_state`) so reopening the app resumes right where you left off. Settings now displays the live App Version, your current saved place, and a `Check for Updates & Reload` button.
@@ -42,10 +43,10 @@
   - Cleaned Settings: Removed obsolete "Edition" dropdown and dummy "Export EPUB" placeholder.
   - Editorial Topic Badges: Replaced generic "RESEARCHED" tag with actual newspaper section slugs (`POLITICS`, `FILM & TV`, `MUSIC`, `GAMES`, `WRESTLING`, etc.).
   - Topic Controls: Simple On / Off toggles in Settings for each topic with `localStorage` persistence.
-  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
+  - Dynamic Date Dropdowns: Year dropdown dynamically populates from available data (`1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010`). Selecting a year dynamically filters the Month dropdown to only populated months (e.g. 1987 shows June–December; 1988, 1989, 1990, 1991, and 1998 show all 12 months). Month-to-month arrow buttons (`←` / `→`) retain normal calendar stepping.
   - Link Deduplication: Automatically suppresses redundant "Source" links when the source is Wikipedia (linking directly to the Wikipedia article instead), while displaying "Source ↗" for external citations (e.g. BBC, Official Charts, archives).
 
-## Completed Months (271 total)
+## Completed Months (283 total)
 | Month | Status | Stories | Charts | Spotlight Game | Notes |
 |-------|--------|---------|--------|----------------|-------|
 | 1987-06 | Done | 7 | 3 | *Barbarian: The Ultimate Warrior* | thatcher third election, reagan tear down this wall, honky tonk man title, predator release, barbarian c64 top |
@@ -319,6 +320,18 @@
 | 2009-10 | Done | 13 | 3 | *Uncharted 2: Among Thieves* | hell in a cell 2009, obama nobel, lou albano, balloon boy, beach ball goal, button champion |
 | 2009-11 | Done | 8 | 3 | *Call of Duty: Modern Warfare 2* | haye valuev, edward woodward, hand of henry, cumbria floods, survivor series 2009, jedward |
 | 2009-12 | Done | 12 | 3 | *The Legend of Zelda: Spirit Tracks* | richard todd, teletext ends, avatar, wogan last breakfast, rage christmas number one, end of time |
+| 2010-01 | Done | 13 | 3 | *Bayonetta* | burj khalifa, big freeze 2010, chris evans breakfast, bill mclaren, ipad announced, royal rumble 2010 |
+| 2010-02 | Done | 13 | 3 | *Heavy Rain* | cadbury kraft, john terry captain, helping haiti, lionel jeffries, eastenders live, amy williams gold |
+| 2010-03 | Done | 10 | 3 | *God of War III* | save 6 music, michael foot, alice in wonderland, hurt locker oscars, harry carpenter, wrestlemania 26 |
+| 2010-04 | Done | 12 | 3 | *Tom Clancy's Splinter Cell: Conviction* | eleventh hour, malcolm mclaren, dont push it, frome hoard, ash cloud, leaders debate |
+| 2010-05 | Done | 11 | 3 | *Red Dead Redemption* | coalition, ronnie james dio, ashes to ashes ends, gary coleman, lena eurovision, dennis hopper |
+| 2010-06 | Done | 9 | 3 | *Super Mario Galaxy 2* | the nexus, vuvuzelas, frank sidebottom, isner mahut, iphone 4, lampard ghost goal |
+| 2010-07 | Done | 11 | 3 | *Limbo* | world cup final 2010, paul the octopus, inception, toy story 3, alex higgins, sherlock begins |
+| 2010-08 | Done | 10 | 3 | *Mafia II* | chile miners trapped, jimmy reid, summerslam 2010, the expendables, big brother ends channel 4, spot fixing |
+| 2010-09 | Done | 9 | 3 | *Halo: Reach* | blair memoir, george michael jailed, night of champions 2010, ed miliband leader, downton abbey begins, tony curtis |
+| 2010-10 | Done | 14 | 3 | *Fallout: New Vegas* | hell in a cell 2010, norman wisdom, ryder cup 2010, graphene nobel, chile miners rescued, the social network |
+| 2010-11 | Done | 10 | 3 | *Gran Turismo 5* | kinect, take that progress, william kate engaged, deathly hallows part 1, survivor series 2010, leslie nielsen |
+| 2010-12 | Done | 13 | 3 | *World of Warcraft: Cataclysm* | coronation street live, matt cardle, coldest december, elisabeth beresford, ashes retained, bobby farrell |
 
 ## 1992 sourcing note
 From 1992 onward, games and cinema chart sections list only sourced No. 1s (games by format from the Wikipedia *1992 in video games* table, which cites CVG, Mean Machines and Amiga Power; cinema by week from *List of 1992 box office number-one films in the United Kingdom*). Music keeps the Official Charts top 5.
@@ -474,3 +487,11 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s match Wikipedia's weekly list.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 15 wrestling stories: Royal Rumble (2009), No Way Out (2009), Test (wrestler), WrestleMania 25, WWE Judgment Day (2009), Extreme Rules (2009), Mitsuharu Misawa, Night of Champions (2009), SummerSlam (2009), Breaking Point (2009), Hell in a Cell (2009), Lou Albano, Survivor Series (2009), Umaga (wrestler), TLC: Tables, Ladders & Chairs (2009).
+
+## v3.21: 2010 added (24/12/2026)
+- **2010:** 135 stories, 12 spotlights and 36 charts. The older 271 months are unchanged.
+- **Music:** Official Charts top 5 for a mid-month week.
+- **Games:** ELSPA / Chart-Track all-formats top 5: VideoGamer for January, February, May, June and December, Gamasutra for March, April and July to November. VideoGamer does not list the formats, so its games are shown as "All formats".
+- **Cinema:** 25thframe top 5 for the first full weekend. All 12 No. 1s match Wikipedia's weekly list.
+- **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
+- **For human review:** no low-confidence items. 15 wrestling stories: Royal Rumble (2010), Jack Brisco, Elimination Chamber (2010), WrestleMania XXVI, Chris Kanyon, Extreme Rules (2010), Over the Limit (2010), The Nexus (professional wrestling), Money in the Bank (2010), Lance Cade, SummerSlam (2010), Night of Champions (2010), Hell in a Cell (2010), Survivor Series (2010), TLC: Tables, Ladders & Chairs (2010).
