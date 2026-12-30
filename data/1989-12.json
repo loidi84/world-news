@@ -3,6 +3,21 @@
   "region": "UK",
   "news": [
     {
+      "id": "1989-12-05-meyer-challenges-thatcher",
+      "date": "1989-12-05",
+      "topic": "politics",
+      "text": "5 December saw **Margaret Thatcher** beat **Sir Anthony Meyer** by 314 votes to 33 in the first contest for the Conservative leadership since she won it in 1975. Meyer was 69, keen on Europe and little known. The *Sun* called him Sir Anthony **Whats'isname**. Nobody thought he would win, but if you counted the spoilt papers and the abstentions, **60** Conservative MPs had not supported her, and that was noticed. His constituency party in **Wales** got rid of him in January. She lasted until **November**.",
+      "wiki": "1989 Conservative Party leadership election",
+      "youtube": "Sir Anthony Meyer Thatcher leadership challenge 1989",
+      "source": "https://en.wikipedia.org/wiki/1989_Conservative_Party_leadership_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sir Anthony Meyer, 3rd Baronet"
+      ]
+    },
+    {
       "id": "1989-12-13-starrcade-1989-future-shock",
       "date": "1989-12-13",
       "topic": "wrestling",

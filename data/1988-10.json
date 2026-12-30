@@ -3,6 +3,21 @@
   "region": "UK",
   "news": [
     {
+      "id": "1988-10-03-this-morning",
+      "date": "1988-10-03",
+      "topic": "film",
+      "text": "3 October saw ITV begin ***This Morning***, live from the **Albert Dock** in Liverpool. It was presented by a married couple, **Richard Madeley** and **Judy Finnigan**, and offered cookery, fashion, health and an agony aunt to anybody who was at home on a weekday. **Fred Talbot** gave the weather forecast from a map of Britain floating in the dock. The programme moved to London in 1996, and Richard and Judy stayed until **2001**. It is still going.",
+      "wiki": "This Morning (TV programme)",
+      "youtube": "This Morning first episode 1988 Richard and Judy",
+      "source": "https://en.wikipedia.org/wiki/This_Morning_(TV_programme)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1988 in British television"
+      ]
+    },
+    {
       "id": "1988-10-05-chile-plebiscite-no",
       "date": "1988-10-05",
       "topic": "politics",

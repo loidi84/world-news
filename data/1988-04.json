@@ -3,6 +3,22 @@
   "region": "UK",
   "news": [
     {
+      "id": "1988-04-10-sandy-lyle-masters",
+      "date": "1988-04-10",
+      "topic": "sport",
+      "text": "10 April saw **Sandy Lyle** become the first British golfer to win the **Masters**, in Augusta, Georgia. He had led, thrown it away with a ball in the water at the 12th, and come to the last hole level with **Mark Calcavecchia**. Then he drove into a **bunker**. His next shot, from the sand, finished near enough for a birdie, and he holed the putt and did a little dance. Lyle is a Scot. British players won the next three Masters as well, two of them through **Nick Faldo**.",
+      "wiki": "1988 Masters Tournament",
+      "youtube": "Sandy Lyle 1988 Masters bunker shot",
+      "source": "https://en.wikipedia.org/wiki/1988_Masters_Tournament",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sandy Lyle",
+        "1988 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1988-04-14-geneva-accords-signed",
       "date": "1988-04-14",
       "topic": "politics",
@@ -16,6 +32,18 @@
       "also": [
         "Soviet–Afghan War"
       ]
+    },
+    {
+      "id": "1988-04-15-kenneth-williams",
+      "date": "1988-04-15",
+      "topic": "deaths",
+      "text": "15 April saw the death of **Kenneth Williams**, at his flat in London, at the age of 62. He made 26 ***Carry On*** films, more than anybody else, and wrote in his diary that one **St Ivel** advertisement had paid better than any of them. On the radio he had been in ***Round the Horne***, and he was on *Just a Minute* for 20 years. The cause was an overdose of **barbiturates**, which his authorised biography argues was an accident. His **diaries**, published afterwards, were much admired.",
+      "wiki": "Kenneth Williams",
+      "youtube": "Kenneth Williams Carry On best moments",
+      "source": "https://en.wikipedia.org/wiki/Kenneth_Williams",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1988-04-16-totoro-fireflies-ghibli",

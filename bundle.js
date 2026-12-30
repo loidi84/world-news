@@ -49273,6 +49273,36 @@ window.ALL_DATA['1987-07'] = {
       "importance": 4
     },
     {
+      "id": "1987-07-24-archer-wins-libel",
+      "date": "1987-07-24",
+      "topic": "politics",
+      "text": "24 July saw the novelist **Jeffrey Archer** win his libel case against the ***Daily Star***, and £500,000 in damages. The paper had said that he paid for sex with **Monica Coghlan**. He had resigned as deputy chairman of the Conservative Party in October 1986, after another newspaper reported that he had sent her £2,000 through an intermediary at **Victoria Station** to go abroad. The money, he explained, was the act of a philanthropist. It later emerged that he had lied during the case, and in **2001** he went to prison.",
+      "wiki": "Jeffrey Archer",
+      "youtube": "Jeffrey Archer Daily Star libel trial 1987",
+      "source": "https://en.wikipedia.org/wiki/Jeffrey_Archer",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1987-07-30-docklands-light-railway",
+      "date": "1987-07-30",
+      "topic": "business",
+      "text": "30 July saw the **Queen** open the **Docklands Light Railway**, the first driverless railway in Britain. It served the part of east London that was being rebuilt where the docks had been, and existed largely because the Thatcher government would not pay to extend the **Jubilee line** there and asked for something cheaper. The trains have no driving cabs, so anybody who gets there first can sit at the front. Passengers had to wait another month, until **31 August**, to try it. It has been extended many times since.",
+      "wiki": "Docklands Light Railway",
+      "youtube": "Docklands Light Railway opening 1987 Queen",
+      "source": "https://en.wikipedia.org/wiki/Docklands_Light_Railway",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1987-07-31-mecca-incident-clashes",
       "date": "1987-07-31",
       "topic": "politics",
@@ -49632,6 +49662,21 @@ window.ALL_DATA['1987-09'] = {
       "importance": 4
     },
     {
+      "id": "1987-09-07-knightmare",
+      "date": "1987-09-07",
+      "topic": "film",
+      "text": "7 September saw ITV begin ***Knightmare***, a children's adventure game that showed no mercy. One child, blinded by the **Helmet of Justice**, was talked through a computer-generated dungeon by three friends watching on a screen. The dungeon was really a large blue room at **Anglia Television**. **Tim Child** had got the idea from two ZX Spectrum games, *Atic Atac* and *Dragontorc*. **Hugo Myatt** was the dungeon master, Treguard, who liked to say \"Ooh, nasty!\" when somebody died. Only eight teams won in eight series.",
+      "wiki": "Knightmare (TV series)",
+      "youtube": "Knightmare 1987 CITV Treguard",
+      "source": "https://en.wikipedia.org/wiki/Knightmare_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in British television"
+      ]
+    },
+    {
       "id": "1987-09-13-goiania-accident",
       "date": "1987-09-13",
       "topic": "science",
@@ -49654,6 +49699,21 @@ window.ALL_DATA['1987-09'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1987-09-26-going-live",
+      "date": "1987-09-26",
+      "topic": "film",
+      "text": "26 September saw BBC1 launch ***Going Live!***, its new Saturday morning programme for children, with **Phillip Schofield** and **Sarah Greene**. There were cartoons, pop videos for viewers to vote on by telephone, and a game called **Double Dare**, whose presenter, Peter Simon, regularly fell in the gunge. An agony uncle, **Phillip Hodson**, took calls on teenage worries that were a good deal more serious than was usual at that hour. **Trevor and Simon** were in it too. It ran until April **1993**.",
+      "wiki": "Going Live!",
+      "youtube": "Going Live 1987 Phillip Schofield Sarah Greene",
+      "source": "https://en.wikipedia.org/wiki/Going_Live!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in British television"
+      ]
     },
     {
       "id": "1987-09-28-star-trek-tng-premiere",
@@ -49854,6 +49914,21 @@ window.ALL_DATA['1987-10'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1987-10-23-piggott-jailed",
+      "date": "1987-10-23",
+      "topic": "sport",
+      "text": "23 October saw **Lester Piggott** sent to prison for three years for **tax fraud**. He had won the Derby nine times, more than anybody else, and had begun a new career as a trainer, which this ended. He was also stripped of the **OBE** that he had been given in 1975. A story went round that he had been caught after settling his tax bill from a bank account that he had not declared. Piggott said that it was a **myth**. He served just over a year, and was later a jockey again.",
+      "wiki": "Lester Piggott",
+      "youtube": "Lester Piggott jailed tax 1987",
+      "source": "https://en.wikipedia.org/wiki/Lester_Piggott",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in the United Kingdom"
+      ]
     },
     {
       "id": "1987-10-30-pc-engine-launch",
@@ -50216,6 +50291,22 @@ window.ALL_DATA['1987-12'] = {
       ]
     },
     {
+      "id": "1987-12-08-gatting-shakoor-rana",
+      "date": "1987-12-08",
+      "topic": "sport",
+      "text": "8 December saw **Mike Gatting**, the England captain, have a furious row with an umpire, **Shakoor Rana**, in the Test match at **Faisalabad**. Rana accused him of cheating, by moving a fielder as the bowler ran in. Gatting said that he had only told the man to stop walking. Rana would not go on without an apology, and the whole of the third day's play was lost while they waited. In the end Gatting wrote one out by hand, **under protest**. The match was drawn. Pakistan won the series 1–0.",
+      "wiki": "Shakoor Rana",
+      "youtube": "Mike Gatting Shakoor Rana Faisalabad 1987",
+      "source": "https://en.wikipedia.org/wiki/Shakoor_Rana",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Mike Gatting",
+        "English cricket team in Pakistan in 1987–88"
+      ]
+    },
+    {
       "id": "1987-12-09-first-intifada-begins",
       "date": "1987-12-09",
       "topic": "politics",
@@ -50424,6 +50515,21 @@ window.ALL_DATA['1988-01'] = {
       ]
     },
     {
+      "id": "1988-01-07-trevor-howard",
+      "date": "1988-01-07",
+      "topic": "deaths",
+      "text": "7 January saw the death of the actor **Trevor Howard**, at home in Arkley, Barnet, at the age of 74. He made his name in ***Brief Encounter*** in 1945, as the married doctor who falls in love with **Celia Johnson** at a railway station, and nothing much happens, very movingly. He followed it with ***The Third Man***, and in 1962 was Captain Bligh to Marlon Brando's Fletcher Christian. His contracts always contained a clause that excused him from work whenever a cricket **Test match** was being played.",
+      "wiki": "Trevor Howard",
+      "youtube": "Trevor Howard Brief Encounter",
+      "source": "https://en.wikipedia.org/wiki/Trevor_Howard",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1988 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1988-01-13-chiang-ching-kuo-death",
       "date": "1988-01-13",
       "topic": "deaths",
@@ -50474,6 +50580,18 @@ window.ALL_DATA['1988-01'] = {
       "wiki": "Australian Bicentenary",
       "youtube": "Australian Bicentenary Sydney Harbour 1988 news report",
       "source": "https://en.wikipedia.org/wiki/Australian_Bicentenary",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1988-01-26-phantom-on-broadway",
+      "date": "1988-01-26",
+      "topic": "music",
+      "text": "26 January saw **Andrew Lloyd Webber's** ***The Phantom of the Opera*** open on Broadway, at the **Majestic Theatre**, after more than a year in the West End. It is about a disfigured musical genius who lives beneath the **Paris Opera House** and is obsessed with a young soprano, Christine Daaé. New York took to him. In 2012 it became the first Broadway musical to pass 10,000 performances, and it did not close until April **2023**, having been in the same theatre for the whole 35 years.",
+      "wiki": "The Phantom of the Opera (1986 musical)",
+      "youtube": "Phantom of the Opera Broadway 1988 Michael Crawford",
+      "source": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -51016,6 +51134,22 @@ window.ALL_DATA['1988-04'] = {
   "region": "UK",
   "news": [
     {
+      "id": "1988-04-10-sandy-lyle-masters",
+      "date": "1988-04-10",
+      "topic": "sport",
+      "text": "10 April saw **Sandy Lyle** become the first British golfer to win the **Masters**, in Augusta, Georgia. He had led, thrown it away with a ball in the water at the 12th, and come to the last hole level with **Mark Calcavecchia**. Then he drove into a **bunker**. His next shot, from the sand, finished near enough for a birdie, and he holed the putt and did a little dance. Lyle is a Scot. British players won the next three Masters as well, two of them through **Nick Faldo**.",
+      "wiki": "1988 Masters Tournament",
+      "youtube": "Sandy Lyle 1988 Masters bunker shot",
+      "source": "https://en.wikipedia.org/wiki/1988_Masters_Tournament",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sandy Lyle",
+        "1988 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1988-04-14-geneva-accords-signed",
       "date": "1988-04-14",
       "topic": "politics",
@@ -51029,6 +51163,18 @@ window.ALL_DATA['1988-04'] = {
       "also": [
         "Soviet–Afghan War"
       ]
+    },
+    {
+      "id": "1988-04-15-kenneth-williams",
+      "date": "1988-04-15",
+      "topic": "deaths",
+      "text": "15 April saw the death of **Kenneth Williams**, at his flat in London, at the age of 62. He made 26 ***Carry On*** films, more than anybody else, and wrote in his diary that one **St Ivel** advertisement had paid better than any of them. On the radio he had been in ***Round the Horne***, and he was on *Just a Minute* for 20 years. The cause was an overdose of **barbiturates**, which his authorised biography argues was an accident. His **diaries**, published afterwards, were much admired.",
+      "wiki": "Kenneth Williams",
+      "youtube": "Kenneth Williams Carry On best moments",
+      "source": "https://en.wikipedia.org/wiki/Kenneth_Williams",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1988-04-16-totoro-fireflies-ghibli",
@@ -51390,6 +51536,21 @@ window.ALL_DATA['1988-06'] = {
   "region": "UK",
   "news": [
     {
+      "id": "1988-06-08-russell-harty",
+      "date": "1988-06-08",
+      "topic": "deaths",
+      "text": "8 June saw the death of **Russell Harty**, the chat show host, from liver failure caused by hepatitis, at 53. He was a greengrocer's son from **Blackburn**, and had been a schoolmaster before he went into television. In 1980 the seating on his set left him with his back to one of his guests, the singer **Grace Jones**, and she slapped him repeatedly. He used to joke that his obituary would be headed \"Grace Jones Man Dead\". The tabloids pursued him while he was seriously ill. His old friend **Alan Bennett** wrote about him afterwards.",
+      "wiki": "Russell Harty",
+      "youtube": "Russell Harty Grace Jones interview 1980",
+      "source": "https://en.wikipedia.org/wiki/Russell_Harty",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1988 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1988-06-11-mandela-tribute-concert",
       "date": "1988-06-11",
       "topic": "music",
@@ -51624,6 +51785,21 @@ window.ALL_DATA['1988-07'] = {
       "also": [
         "List of UK singles chart number ones of the 1980s"
       ]
+    },
+    {
+      "id": "1988-07-28-ashdown-elected",
+      "date": "1988-07-28",
+      "topic": "politics",
+      "text": "28 July saw **Paddy Ashdown** elected as the first leader of the **Social and Liberal Democrats**, the party made that year when the Liberals merged with the Social Democrats. He was 47 and the MP for **Yeovil**, and had been a Royal Marine, an officer in the Special Boat Service, and a member of the Secret Intelligence Service, which is an unusual preparation for a party conference. The name was shortened to **Liberal Democrats** in 1989. Ashdown led them until **1999**.",
+      "wiki": "Paddy Ashdown",
+      "youtube": "Paddy Ashdown elected leader 1988",
+      "source": "https://en.wikipedia.org/wiki/Paddy_Ashdown",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1988 in the United Kingdom"
+      ]
     }
   ],
   "charts": [
@@ -51800,6 +51976,22 @@ window.ALL_DATA['1988-08'] = {
       ]
     },
     {
+      "id": "1988-08-22-all-day-pubs",
+      "date": "1988-08-22",
+      "topic": "politics",
+      "text": "22 August saw pubs in England and Wales allowed to stay open **all day**, for the first time in almost 75 years. Until then they had generally had to shut between 3.00 and **5.30 pm**, under rules that went back to the First World War. The new hours were from 11 in the morning until 11 at night. **Sunday** was still another matter, with one extra hour at lunchtime and then a long afternoon with the doors closed. Magistrates could make a troublesome pub go on shutting after lunch.",
+      "wiki": "Licensing Act 1988",
+      "youtube": "pubs open all day 1988 licensing laws England",
+      "source": "https://en.wikipedia.org/wiki/Licensing_Act_1988",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Alcohol licensing laws of the United Kingdom",
+        "1988 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1988-08-26-rambo-three-release",
       "date": "1988-08-26",
       "topic": "film",
@@ -51971,6 +52163,21 @@ window.ALL_DATA['1988-09'] = {
       "importance": 4
     },
     {
+      "id": "1988-09-20-roy-kinnear",
+      "date": "1988-09-20",
+      "topic": "deaths",
+      "text": "20 September saw the death of the actor **Roy Kinnear**, at 54. The day before, he had fallen from a horse in **Toledo**, in Spain, while filming *The Return of the Musketeers*, and broken his pelvis. He played the father of the spoilt **Veruca Salt** in ***Willy Wonka & the Chocolate Factory***, and turned up in several television comedies of the 1970s. The director was his close friend **Richard Lester**, who had also put him in *Help!* with the Beatles. The family sued, and received **£650,000**.",
+      "wiki": "Roy Kinnear",
+      "youtube": "Roy Kinnear Willy Wonka Henry Salt",
+      "source": "https://en.wikipedia.org/wiki/Roy_Kinnear",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1988 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1988-09-24-ben-johnson-100m-doping",
       "date": "1988-09-24",
       "topic": "sport",
@@ -52117,6 +52324,21 @@ window.ALL_DATA['1988-10'] = {
   "month": "1988-10",
   "region": "UK",
   "news": [
+    {
+      "id": "1988-10-03-this-morning",
+      "date": "1988-10-03",
+      "topic": "film",
+      "text": "3 October saw ITV begin ***This Morning***, live from the **Albert Dock** in Liverpool. It was presented by a married couple, **Richard Madeley** and **Judy Finnigan**, and offered cookery, fashion, health and an agony aunt to anybody who was at home on a weekday. **Fred Talbot** gave the weather forecast from a map of Britain floating in the dock. The programme moved to London in 1996, and Richard and Judy stayed until **2001**. It is still going.",
+      "wiki": "This Morning (TV programme)",
+      "youtube": "This Morning first episode 1988 Richard and Judy",
+      "source": "https://en.wikipedia.org/wiki/This_Morning_(TV_programme)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1988 in British television"
+      ]
+    },
     {
       "id": "1988-10-05-chile-plebiscite-no",
       "date": "1988-10-05",
@@ -52338,6 +52560,36 @@ window.ALL_DATA['1988-11'] = {
       "importance": 5,
       "also": [
         "George H. W. Bush"
+      ]
+    },
+    {
+      "id": "1988-11-08-scott-and-charlene",
+      "date": "1988-11-08",
+      "topic": "film",
+      "text": "8 November saw BBC1 show the wedding of **Scott** and **Charlene** in ***Neighbours***, and 20 million people watched. It was an Australian soap opera, and the bride and groom were **Kylie Minogue** and **Jason Donovan**. Since January it had been repeated each day at **5.35 pm**, an idea that the head of BBC1, **Michael Grade**, took from his daughter. This was episode 523. It had already been the most watched one of all in Australia. The programme lasted until **2025**.",
+      "wiki": "Neighbours",
+      "youtube": "Neighbours Scott and Charlene wedding",
+      "source": "https://en.wikipedia.org/wiki/Neighbours",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1988 in British television"
+      ]
+    },
+    {
+      "id": "1988-11-10-govan-by-election",
+      "date": "1988-11-10",
+      "topic": "politics",
+      "text": "10 November saw the **Scottish National Party** take **Glasgow Govan** from Labour in a by-election. It was the more embarrassing because the winner, **Jim Sillars**, had once been a Labour MP himself. The seat was vacant because **Bruce Millan** had gone to be a European commissioner. He had won it the year before with almost 65 per cent of the vote, while the SNP came **fourth**. Sillars had a majority of 3,554. It was the first big by-election upset of that Parliament.",
+      "wiki": "1988 Glasgow Govan by-election",
+      "youtube": "Jim Sillars Govan by-election 1988",
+      "source": "https://en.wikipedia.org/wiki/1988_Glasgow_Govan_by-election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1988 in the United Kingdom"
       ]
     },
     {
@@ -52717,6 +52969,33 @@ window.ALL_DATA['1989-01'] = {
       "importance": 4
     },
     {
+      "id": "1989-01-08-poirot",
+      "date": "1989-01-08",
+      "topic": "film",
+      "text": "8 January saw ITV begin ***Agatha Christie's Poirot***, with **David Suchet** as the Belgian detective. The first case was *The Adventure of the Clapham Cook*. **Hugh Fraser** was the loyal Captain Hastings, **Philip Jackson** was Inspector Japp, and **Pauline Moran** was Miss Lemon. Christie's family had suggested Suchet, after seeing him in *Blott on the Landscape*. He went on doing it for almost 25 years, until every major story in which Poirot appears had been filmed. He finished in November **2013**.",
+      "wiki": "Agatha Christie's Poirot",
+      "youtube": "Agatha Christie's Poirot 1989 David Suchet Clapham Cook",
+      "source": "https://en.wikipedia.org/wiki/Agatha_Christie's_Poirot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1989 in British television"
+      ]
+    },
+    {
+      "id": "1989-01-13-fry-and-laurie",
+      "date": "1989-01-13",
+      "topic": "film",
+      "text": "13 January saw BBC2 start a full series of ***A Bit of Fry & Laurie***, more than a year after a single pilot on Boxing Day 1987. **Stephen Fry** and **Hugh Laurie** had met in the Cambridge Footlights, and wrote it all themselves. It had a lot of wordplay, passers-by saying things of no relevance, and Laurie singing at the **piano**. Two businessmen, John and Peter, ran small businesses in **Uttoxeter** as if it were an American corporation, and shouted \"Damn!\" at each other. There were four series.",
+      "wiki": "A Bit of Fry & Laurie",
+      "youtube": "A Bit of Fry and Laurie series 1 1989",
+      "source": "https://en.wikipedia.org/wiki/A_Bit_of_Fry_&_Laurie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
       "id": "1989-01-15-royal-rumble-studd",
       "date": "1989-01-15",
       "topic": "wrestling",
@@ -52901,6 +53180,21 @@ window.ALL_DATA['1989-02'] = {
       "importance": 3
     },
     {
+      "id": "1989-02-05-sky-television",
+      "date": "1989-02-05",
+      "topic": "film",
+      "text": "5 February saw **Rupert Murdoch's** **Sky Television** go on the air, at six in the evening, with four channels: Sky Channel, Sky News, Sky Movies and Eurosport. You needed a dish on the wall. The pictures came by way of **Astra**, a satellite company based in Luxembourg, which got round the British rules on who could own what. The official British rival, **BSB**, was still not ready. Sky lost £95 million in its first year. In November 1990 the two of them merged, before they could ruin each other.",
+      "wiki": "Sky Television (1984–1990)",
+      "youtube": "Sky Television launch 1989 Rupert Murdoch",
+      "source": "https://en.wikipedia.org/wiki/Sky_Television_(1984–1990)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1989 in British television"
+      ]
+    },
+    {
       "id": "1989-02-14-salman-rushdie-fatwa",
       "date": "1989-02-14",
       "topic": "politics",
@@ -52935,6 +53229,18 @@ window.ALL_DATA['1989-02'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1989-02-25-tyson-bruno",
+      "date": "1989-02-25",
+      "topic": "sport",
+      "text": "25 February saw **Frank Bruno** fight **Mike Tyson** in Las Vegas for the heavyweight championship of the world. It had been meant for **Wembley**, but Tyson broke his hand in a street fight and the date kept slipping. Bruno was knocked down almost at once. He got up, and late in the first round caught Tyson with a left hook and a right that **staggered** him, which nobody had done before in his professional career. It did not last. The referee stopped it near the end of the fifth.",
+      "wiki": "Mike Tyson vs. Frank Bruno",
+      "youtube": "Mike Tyson vs Frank Bruno 1989",
+      "source": "https://en.wikipedia.org/wiki/Mike_Tyson_vs._Frank_Bruno",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     }
   ],
   "charts": [
@@ -53070,6 +53376,21 @@ window.ALL_DATA['1989-03'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1989-03-10-red-nose-day-2",
+      "date": "1989-03-10",
+      "topic": "film",
+      "text": "10 March saw the second **Red Nose Day**, and eight hours of ***A Night of Comic Relief 2*** on BBC1. **Richard Curtis** and **Lenny Henry** had founded the charity in 1985, because of the famine in Ethiopia, and the idea was that comedians would make people laugh and people would then send money. It worked rather well. The first, in February 1988, had raised £15 million, and this one made **£27 million**. You could also buy a red **nose**, and wear it.",
+      "wiki": "Red Nose Day",
+      "youtube": "Red Nose Day 1989 Comic Relief Lenny Henry",
+      "source": "https://en.wikipedia.org/wiki/Red_Nose_Day",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1989 in British television"
+      ]
     },
     {
       "id": "1989-03-11-jason-donovan-too-many-broken-hearts",
@@ -53296,6 +53617,18 @@ window.ALL_DATA['1989-04'] = {
       "importance": 5
     },
     {
+      "id": "1989-04-19-daphne-du-maurier",
+      "date": "1989-04-19",
+      "topic": "deaths",
+      "text": "19 April saw the death of **Daphne du Maurier**, in her sleep, at home in Par, in **Cornwall**, at the age of 81. She wrote *Jamaica Inn*, *My Cousin Rachel* and, in 1938, ***Rebecca***, her greatest success. **Alfred Hitchcock** filmed three of her stories, including ***The Birds***, and Nicolas Roeg made *Don't Look Now* from another. She was often described as a recluse, but her visitors found her very funny. At her own request there was no memorial service, and her ashes were scattered from the cliffs.",
+      "wiki": "Daphne du Maurier",
+      "youtube": "Daphne du Maurier Rebecca Hitchcock",
+      "source": "https://en.wikipedia.org/wiki/Daphne_du_Maurier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
       "id": "1989-04-21-game-boy-launch-japan",
       "date": "1989-04-21",
       "topic": "tech",
@@ -53439,6 +53772,18 @@ window.ALL_DATA['1989-05'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1989-05-02-the-stone-roses",
+      "date": "1989-05-02",
+      "topic": "music",
+      "text": "2 May saw the release of ***The Stone Roses***, the first album by a band from **Manchester**. **John Leckie** produced it. The reviews were calm. The *NME* gave it seven out of ten, and *Q* found the production strangely monotone. In November the band appeared on *Top of the Pops*, and more people began to listen. It has since come high in a good many lists of the greatest British albums. It has now sold over **four million**. The lemons on the cover are there because they were said to help against tear gas.",
+      "wiki": "The Stone Roses (album)",
+      "youtube": "The Stone Roses 1989 album I Wanna Be Adored",
+      "source": "https://en.wikipedia.org/wiki/The_Stone_Roses_(album)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     },
     {
       "id": "1989-05-07-ric-flair-steamboat-wrestlewar",
@@ -53636,6 +53981,18 @@ window.ALL_DATA['1989-06'] = {
       "importance": 5
     },
     {
+      "id": "1989-06-07-shilton-109-caps",
+      "date": "1989-06-07",
+      "topic": "sport",
+      "text": "7 June saw **Peter Shilton** play for England for the 109th time, against Denmark in **Copenhagen**, and pass the record of **Bobby Moore**. It was a friendly, for the centenary of the Danish football association. He was presented beforehand with a framed goalkeeper's jersey with **109** on it. **Gary Lineker** scored, and so did Lars Elstrup for Denmark. Shilton was 39. Almost half of his caps came after he turned 35, and he carried on until the World Cup of **1990**, by which time he had 125.",
+      "wiki": "Peter Shilton",
+      "youtube": "Peter Shilton 109th cap Denmark England 1989",
+      "source": "https://www.11v11.com/matches/denmark-v-england-07-june-1989-241855/",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
       "id": "1989-06-10-jason-donovan-sealed-with-a-kiss",
       "date": "1989-06-10",
       "topic": "music",
@@ -53824,6 +54181,21 @@ window.ALL_DATA['1989-07'] = {
       "importance": 3
     },
     {
+      "id": "1989-07-11-laurence-olivier",
+      "date": "1989-07-11",
+      "topic": "deaths",
+      "text": "11 July saw the death of **Laurence Olivier**, at his home in West Sussex, at the age of 82. With **John Gielgud** and **Ralph Richardson** he had dominated the English stage for decades, and he was the founding director of the **National Theatre**, whose largest auditorium is named after him. In films he was everything from Heathcliff to a Nazi torturer, in ***Marathon Man***. He was married three times, for 20 years to **Vivien Leigh**. His ashes are in Poets' Corner, in **Westminster Abbey**.",
+      "wiki": "Laurence Olivier",
+      "youtube": "Laurence Olivier Henry V Hamlet Richard III",
+      "source": "https://en.wikipedia.org/wiki/Laurence_Olivier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1989 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1989-07-14-french-revolution-bicentenary",
       "date": "1989-07-14",
       "topic": "politics",
@@ -53866,6 +54238,21 @@ window.ALL_DATA['1989-07'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1989-07-24-howe-moved",
+      "date": "1989-07-24",
+      "topic": "politics",
+      "text": "24 July saw **Margaret Thatcher** move **Sir Geoffrey Howe** out of the Foreign Office, after six years, and give the job to **John Major**, whom few people had heard of. In June, Howe and the Chancellor, **Nigel Lawson**, had privately threatened to resign over her attitude to the European exchange rate mechanism. He was made Deputy Prime Minister instead, and had to give up **Chevening**, the country house that went with his old post. He minded about that. In November 1990 he **resigned**, and made a speech.",
+      "wiki": "Geoffrey Howe",
+      "youtube": "Geoffrey Howe John Major Foreign Secretary 1989 reshuffle",
+      "source": "https://en.wikipedia.org/wiki/Geoffrey_Howe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Third Thatcher ministry"
+      ]
     }
   ],
   "charts": [
@@ -53999,6 +54386,21 @@ window.ALL_DATA['1989-08'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
+    },
+    {
+      "id": "1989-08-18-knighton-man-utd",
+      "date": "1989-08-18",
+      "topic": "sport",
+      "text": "18 August saw **Martin Edwards**, the chairman of **Manchester United**, agree to sell the club to **Michael Knighton**, a businessman whom hardly anybody knew. Edwards was to get £10 million for his half, and Knighton promised another £10 million for the ground. Before the first match of the season, against Arsenal, the new man ran out at **Old Trafford** in full United kit to show the supporters that he was one of them. By October the deal was off, and he had settled for a seat on the board.",
+      "wiki": "Michael Knighton",
+      "youtube": "Michael Knighton juggling Old Trafford 1989",
+      "source": "https://en.wikipedia.org/wiki/Michael_Knighton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1989 in the United Kingdom"
+      ]
     },
     {
       "id": "1989-08-19-pan-european-picnic-hungary",
@@ -54359,6 +54761,18 @@ window.ALL_DATA['1989-10'] = {
   "region": "UK",
   "news": [
     {
+      "id": "1989-10-04-graham-chapman",
+      "date": "1989-10-04",
+      "topic": "deaths",
+      "text": "4 October saw the death of **Graham Chapman**, of ***Monty Python***, in hospital in Maidstone, at 48. He had qualified in medicine, but went into comedy instead, and wrote a great deal of it with **John Cleese**. The others often gave him the figures of authority, such as the Colonel who stopped sketches for being too silly. He was King Arthur in *Monty Python and the Holy Grail*, and the lead in ***Life of Brian***, for which he gave up **drinking**. The next day was Python's twentieth birthday.",
+      "wiki": "Graham Chapman",
+      "youtube": "Graham Chapman Monty Python Life of Brian",
+      "source": "https://en.wikipedia.org/wiki/Graham_Chapman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1989-10-09-leipzig-monday-demonstration",
       "date": "1989-10-09",
       "topic": "politics",
@@ -54408,6 +54822,21 @@ window.ALL_DATA['1989-10'] = {
       "also": [
         "Jive Bunny and the Mastermixers",
         "Ride on Time"
+      ]
+    },
+    {
+      "id": "1989-10-26-lawson-resigns",
+      "date": "1989-10-26",
+      "topic": "politics",
+      "text": "26 October saw **Nigel Lawson** resign after six years as Chancellor of the Exchequer. He wanted Britain to join the European **exchange rate mechanism**, and Margaret Thatcher did not. What finished it was her personal adviser, **Sir Alan Walters**, who disagreed with Lawson in public, and whom she would not give up. **John Major** became Chancellor, having been Foreign Secretary for three months, and **Douglas Hurd** went to the Foreign Office. Britain joined the mechanism a year later.",
+      "wiki": "Nigel Lawson",
+      "youtube": "Nigel Lawson resigns 1989 Alan Walters",
+      "source": "https://en.wikipedia.org/wiki/Nigel_Lawson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1989 in the United Kingdom"
       ]
     },
     {
@@ -54547,6 +54976,18 @@ window.ALL_DATA['1989-11'] = {
   "region": "UK",
   "news": [
     {
+      "id": "1989-11-04-a-grand-day-out",
+      "date": "1989-11-04",
+      "topic": "film",
+      "text": "4 November saw the first showing of ***A Grand Day Out***, at an animation festival in **Bristol**. **Nick Park** had started it in 1982 as a student. **Wallace** and his dog, **Gromit**, run out of cheese on a bank holiday, and build a rocket to go to the Moon, which is made of it. **Peter Sallis** had done the voice in return for £50 to charity, and heard nothing more for years. When Park rang to say that it was finished, he **swore**. It was nominated for an Oscar.",
+      "wiki": "A Grand Day Out",
+      "youtube": "Wallace and Gromit A Grand Day Out 1989",
+      "source": "https://en.wikipedia.org/wiki/A_Grand_Day_Out",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1989-11-09-fall-of-the-berlin-wall",
       "date": "1989-11-09",
       "topic": "politics",
@@ -54593,6 +55034,21 @@ window.ALL_DATA['1989-11'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1989-11-21-commons-on-television",
+      "date": "1989-11-21",
+      "topic": "politics",
+      "text": "21 November saw the **House of Commons** televised for the first time. MPs had been voting on the idea since 1966, when it was defeated by **one**, and they turned it down again in 1972, 1974 and 1975. The House of **Lords** had let the cameras in during January 1985 and had come to no harm. Until now, viewers who wanted to follow a debate had mostly had to make do with the sound. BBC2 started a **breakfast** programme the next day to show what they had missed.",
+      "wiki": "BBC Parliament",
+      "youtube": "House of Commons first televised 21 November 1989",
+      "source": "https://en.wikipedia.org/wiki/BBC_Parliament",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1989 in the United Kingdom"
+      ]
     },
     {
       "id": "1989-11-23-survivor-series-1989",
@@ -54742,6 +55198,21 @@ window.ALL_DATA['1989-12'] = {
   "month": "1989-12",
   "region": "UK",
   "news": [
+    {
+      "id": "1989-12-05-meyer-challenges-thatcher",
+      "date": "1989-12-05",
+      "topic": "politics",
+      "text": "5 December saw **Margaret Thatcher** beat **Sir Anthony Meyer** by 314 votes to 33 in the first contest for the Conservative leadership since she won it in 1975. Meyer was 69, keen on Europe and little known. The *Sun* called him Sir Anthony **Whats'isname**. Nobody thought he would win, but if you counted the spoilt papers and the abstentions, **60** Conservative MPs had not supported her, and that was noticed. His constituency party in **Wales** got rid of him in January. She lasted until **November**.",
+      "wiki": "1989 Conservative Party leadership election",
+      "youtube": "Sir Anthony Meyer Thatcher leadership challenge 1989",
+      "source": "https://en.wikipedia.org/wiki/1989_Conservative_Party_leadership_election",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Sir Anthony Meyer, 3rd Baronet"
+      ]
+    },
     {
       "id": "1989-12-13-starrcade-1989-future-shock",
       "date": "1989-12-13",
@@ -54934,6 +55405,21 @@ window.ALL_DATA['1990-01'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1990-01-04-one-foot-in-the-grave",
+      "date": "1990-01-04",
+      "topic": "film",
+      "text": "4 January saw BBC1 introduce ***One Foot in the Grave***. **Victor Meldrew** is 60, and has lost his job as a security guard, and finds himself at war with the rest of the world, and with everything in it. **Richard Wilson** played him, having first said no, and **Annette Crosbie** was his patient wife, **Margaret**. **David Renwick**, who wrote it, mixed the farce with moments that were really very sad. Wilson does not care to say \"I don't believe it!\" any more, except for charity.",
+      "wiki": "One Foot in the Grave",
+      "youtube": "One Foot in the Grave Victor Meldrew first series 1990",
+      "source": "https://en.wikipedia.org/wiki/One_Foot_in_the_Grave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in British television"
+      ]
     },
     {
       "id": "1990-01-11-lithuania-independence-rally",
@@ -55161,6 +55647,21 @@ window.ALL_DATA['1990-02'] = {
       "importance": 5
     },
     {
+      "id": "1990-02-18-brit-awards-1990",
+      "date": "1990-02-18",
+      "topic": "music",
+      "text": "18 February saw **Freddie Mercury** make his last appearance on a stage, at the **Brit Awards**, at the Dominion Theatre in London. **Queen** had won the prize for an outstanding contribution to British music. **Brian May** made the speech, and Mercury did not. He looked gaunt, and people remarked on it. He had been ill with **AIDS** since 1987, but had not told the public, and he did not do so until the day before he died, in November **1991**. It was the tenth time that the awards had been held.",
+      "wiki": "Brit Awards 1990",
+      "youtube": "Queen Brit Awards 1990 Freddie Mercury last appearance",
+      "source": "https://en.wikipedia.org/wiki/Brit_Awards_1990",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Freddie Mercury"
+      ]
+    },
+    {
       "id": "1990-02-25-wrestlewar-1990-horsemen-turn-on-sting",
       "date": "1990-02-25",
       "topic": "wrestling",
@@ -55171,6 +55672,21 @@ window.ALL_DATA['1990-02'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1990-02-26-towyn-floods",
+      "date": "1990-02-26",
+      "topic": "science",
+      "text": "26 February saw the sea break through its defences at **Towyn**, on the coast of **North Wales**, at about 11 in the morning. There had been a high tide, a rough sea and a gale, and the waves knocked a hole 200 yards long in the wall. Four square miles were flooded, with 2,800 properties, and some **2,000 people** had to leave their homes. The storms killed 14 people across Britain that day. **Prince Charles** and **Princess Diana** came to visit, and shortly afterwards it flooded again.",
+      "wiki": "Towyn",
+      "youtube": "Towyn floods 1990 North Wales",
+      "source": "https://en.wikipedia.org/wiki/Towyn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
     }
   ],
   "charts": [
@@ -55316,6 +55832,21 @@ window.ALL_DATA['1990-03'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1990-03-15-farzad-bazoft",
+      "date": "1990-03-15",
+      "topic": "politics",
+      "text": "15 March saw Iraq hang **Farzad Bazoft**, a reporter for ***The Observer***, as a spy. He was 31, was born in Iran and had lived in Britain since the 1970s. He had gone to look into reports of an explosion at a secret rocket factory, and a British nurse, **Daphne Parish**, had driven him there. She was given 15 years. **Saddam Hussein** had promised Margaret Thatcher that they would get a fair trial. There was no appeal. Britain called its **ambassador** home. His editor always said that he was not a spy.",
+      "wiki": "Farzad Bazoft",
+      "youtube": "Farzad Bazoft Observer journalist executed Iraq 1990",
+      "source": "https://en.wikipedia.org/wiki/Farzad_Bazoft",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
     },
     {
       "id": "1990-03-21-namibia-independence",
@@ -55504,6 +56035,21 @@ window.ALL_DATA['1990-04'] = {
       "importance": 5
     },
     {
+      "id": "1990-04-01-strangeways-riot",
+      "date": "1990-04-01",
+      "topic": "politics",
+      "text": "1 April saw prisoners take over the chapel at **Strangeways**, in Manchester, and then most of the rest of the jail. It lasted **25 days**, much of it on the roof, and there was trouble in other prisons across the country. Remand prisoners had been getting out of their cells for only 18 hours in a week. The last five men came down on 25 April. The repairs cost **£55 million**. **Lord Woolf**, who held the inquiry, said that conditions had been intolerable, and that slopping out ought to stop.",
+      "wiki": "1990 Strangeways Prison riot",
+      "youtube": "Strangeways prison riot 1990 rooftop protest",
+      "source": "https://en.wikipedia.org/wiki/1990_Strangeways_Prison_riot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1990-04-08-twin-peaks-premiere",
       "date": "1990-04-08",
       "topic": "film",
@@ -55514,6 +56060,21 @@ window.ALL_DATA['1990-04'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1990-04-11-iraqi-supergun",
+      "date": "1990-04-11",
+      "topic": "politics",
+      "text": "11 April saw customs officers on **Teesside** seize some very large steel tubes that were on their way to Iraq. The paperwork said that they were for the petrochemical industry. They were pieces of a **gun**, and it was going to have a barrel 156 metres long. **Gerald Bull**, a Canadian, had designed it for **Saddam Hussein**, and had been assassinated that spring. The tubes had been ordered from respectable firms, including **Sheffield Forgemasters**. Some of them are now in a museum near **Portsmouth**.",
+      "wiki": "Project Babylon",
+      "youtube": "Iraqi supergun Teesport 1990 Gerald Bull",
+      "source": "https://en.wikipedia.org/wiki/Project_Babylon",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
     },
     {
       "id": "1990-04-14-madonna-vogue-number-one",
@@ -55697,6 +56258,18 @@ window.ALL_DATA['1990-05'] = {
       "wiki": "Capital Combat",
       "youtube": "RoboCop saves Sting Capital Combat 1990",
       "source": "https://en.wikipedia.org/wiki/Capital_Combat",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
+      "id": "1990-05-21-max-wall",
+      "date": "1990-05-21",
+      "topic": "deaths",
+      "text": "21 May saw the death of **Max Wall**, at the age of 82, the day after he had fallen at **Simpson's-in-the-Strand**, the London restaurant, and fractured his skull. He came out of the music halls, and was best known as **Professor Wallofski**, who was ridiculously dressed and strutted about in a way of his own. Later the serious theatre discovered him. He was in **Samuel Beckett's** *Waiting for Godot* and *Krapp's Last Tape*. In 1978 he appeared with **Ian Dury** at the Hammersmith Odeon, and it went badly. They only wanted the walk, he said.",
+      "wiki": "Max Wall",
+      "youtube": "Max Wall Professor Wallofski",
+      "source": "https://en.wikipedia.org/wiki/Max_Wall",
       "edition": "Researched",
       "confidence": "high",
       "importance": 3
@@ -56132,6 +56705,21 @@ window.ALL_DATA['1990-07'] = {
         "Teenage Mutant Ninja Turtles (1987 TV series)",
         "Teenage Mutant Ninja Turtles (1990 film)"
       ]
+    },
+    {
+      "id": "1990-07-30-ian-gow",
+      "date": "1990-07-30",
+      "topic": "politics",
+      "text": "30 July saw the **IRA** murder **Ian Gow**, the Conservative MP for **Eastbourne**, with a bomb under his car, outside his house in Sussex. He was 53, and a close friend of **Margaret Thatcher**. He had known that he was a likely target, but still kept his address and telephone number in the local directory, unlike most MPs at that time. In 1985 he had resigned as a minister over the **Anglo-Irish Agreement**. **Sir Geoffrey Howe** gave the main tribute at his memorial service.",
+      "wiki": "Ian Gow",
+      "youtube": "Ian Gow MP killed IRA car bomb 1990",
+      "source": "https://en.wikipedia.org/wiki/Ian_Gow",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
     }
   ],
   "charts": [
@@ -56267,6 +56855,21 @@ window.ALL_DATA['1990-08'] = {
       "importance": 5
     },
     {
+      "id": "1990-08-03-hottest-day",
+      "date": "1990-08-03",
+      "topic": "science",
+      "text": "3 August saw the temperature reach **37.1°C** at **Cheltenham**, in Gloucestershire, at the height of a heat wave. The moors caught fire in North Yorkshire and in the **Peak District**, where 100 square miles were closed to the public so that nobody could start any more. The reservoirs were going down. The **Water Services Association** said that most people were still getting their full supply without any restrictions at all, which did not entirely comfort the others.",
+      "wiki": "1990 United Kingdom heat wave",
+      "youtube": "1990 heatwave Britain Cheltenham hottest day",
+      "source": "https://en.wikipedia.org/wiki/1990_United_Kingdom_heat_wave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1990-08-06-un-resolution-661-sanctions",
       "date": "1990-08-06",
       "topic": "politics",
@@ -56323,6 +56926,21 @@ window.ALL_DATA['1990-08'] = {
       "importance": 4,
       "also": [
         "Kerry Von Erich"
+      ]
+    },
+    {
+      "id": "1990-08-27-guinness-verdicts",
+      "date": "1990-08-27",
+      "topic": "business",
+      "text": "27 August saw four businessmen found guilty in the **Guinness** trial. The company had wanted to buy Distillers, the Scottish drinks firm, for **£4 billion**, and its own share price had been secretly pushed up to help. **Ernest Saunders**, who ran Guinness, got five years. It was halved on appeal, and he was let out after the court accepted that he had the beginnings of **Alzheimer's disease**, which is incurable. He then recovered. **Gerald Ronson** got a year, and a fine of **£5 million**.",
+      "wiki": "Guinness share-trading fraud",
+      "youtube": "Guinness trial 1990 Ernest Saunders",
+      "source": "https://en.wikipedia.org/wiki/Guinness_share-trading_fraud",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in the United Kingdom"
       ]
     }
   ],
@@ -56446,6 +57064,36 @@ window.ALL_DATA['1990-09'] = {
   "month": "1990-09",
   "region": "UK",
   "news": [
+    {
+      "id": "1990-09-06-len-hutton",
+      "date": "1990-09-06",
+      "topic": "deaths",
+      "text": "6 September saw the death of **Sir Len Hutton**, the Yorkshire and England batsman, at 74. In 1938, in only his sixth Test match, he made **364** against Australia. It was a world record for almost 20 years, and nobody has made more for England since. In 1952 he became the first professional of the century to captain England, a job that had been kept for **amateurs**, and the next year he won back the **Ashes**, after 19 years. He had just been made president of Yorkshire.",
+      "wiki": "Len Hutton",
+      "youtube": "Len Hutton 364 The Oval 1938",
+      "source": "https://en.wikipedia.org/wiki/Len_Hutton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1990-09-07-ajp-taylor",
+      "date": "1990-09-07",
+      "topic": "deaths",
+      "text": "7 September saw the death of the historian **A. J. P. Taylor**, in a nursing home in Barnet, at 84. He was one of the first to give lectures on **television**, and millions of people watched him. He also wrote for the newspapers, and enjoyed being rude about the BBC, the anti-smoking lobby and the motor car, which he wanted to ban. ***The Origins of the Second World War***, in 1961, caused a great row. His last series, in 1985, was called *How Wars End*.",
+      "wiki": "A. J. P. Taylor",
+      "youtube": "A. J. P. Taylor lecture television history",
+      "source": "https://en.wikipedia.org/wiki/A._J._P._Taylor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
+    },
     {
       "id": "1990-09-10-fresh-prince-of-bel-air-premiere",
       "date": "1990-09-10",
@@ -56662,6 +57310,22 @@ window.ALL_DATA['1990-10'] = {
       "importance": 4
     },
     {
+      "id": "1990-10-08-pound-joins-erm",
+      "date": "1990-10-08",
+      "topic": "business",
+      "text": "8 October saw the pound join the European **Exchange Rate Mechanism**, at 2.95 German marks. **Margaret Thatcher** had resisted for years, and had lost a Chancellor over it. His successor, **John Major**, and the Foreign Secretary, **Douglas Hurd**, talked her round. From now on the government had to keep the pound close to that level, whatever it cost. Some economists thought from the start that it was **too high**. It lasted until 16 September 1992, which is now called **Black Wednesday**.",
+      "wiki": "European Exchange Rate Mechanism",
+      "youtube": "John Major ERM pound joins October 1990",
+      "source": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Black Wednesday",
+        "1990 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1990-10-15-mikhail-gorbachev-nobel-peace-prize",
       "date": "1990-10-15",
       "topic": "politics",
@@ -56699,6 +57363,21 @@ window.ALL_DATA['1990-10'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1990-10-29-keeping-up-appearances",
+      "date": "1990-10-29",
+      "topic": "film",
+      "text": "29 October saw BBC1 begin ***Keeping Up Appearances***. **Patricia Routledge** played **Hyacinth Bucket**, who says that it is pronounced Bouquet, and wants it known that she is a person of some refinement. Her sisters Daisy and Rose, and her brother-in-law **Onslow**, usually turn up in time to prevent it. The vicar tries to avoid her. Her husband, Richard, cannot. **Roy Clarke** wrote it, and it ran until Christmas Day **1995**.",
+      "wiki": "Keeping Up Appearances",
+      "youtube": "Keeping Up Appearances Hyacinth Bucket first episode",
+      "source": "https://en.wikipedia.org/wiki/Keeping_Up_Appearances",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in British television"
+      ]
     }
   ],
   "charts": [
@@ -57081,6 +57760,21 @@ window.ALL_DATA['1990-12'] = {
       "importance": 4
     },
     {
+      "id": "1990-12-19-tony-adams-jailed",
+      "date": "1990-12-19",
+      "topic": "sport",
+      "text": "19 December saw **Tony Adams**, the captain of **Arsenal**, sent to prison for four months for drink-driving. In May he had crashed his car into a wall in **Rayleigh**, in Essex, with more than four times the legal amount of alcohol in his blood. He was 24. He came out in February, and Arsenal won the **league** that season, but he went on drinking for years. In 1996 he stopped, and he later founded the **Sporting Chance Clinic**, to help other people in sport who had the same trouble.",
+      "wiki": "Tony Adams",
+      "youtube": "Tony Adams Arsenal jailed 1990",
+      "source": "https://en.wikipedia.org/wiki/Tony_Adams",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1990-12-20-first-world-wide-web-site-cern",
       "date": "1990-12-20",
       "topic": "tech",
@@ -57241,6 +57935,21 @@ window.ALL_DATA['1991-01'] = {
       "importance": 4
     },
     {
+      "id": "1991-01-08-cannon-street-crash",
+      "date": "1991-01-08",
+      "topic": "business",
+      "text": "8 January saw a packed commuter train fail to stop at **Cannon Street** station, in the City of London, and run into the buffers. Two people died and **542** were hurt, many of them because they were already on their feet and ready to get off. The carriages were elderly, with slam doors, and the fifth and sixth were crushed together. The driver was blamed. He was not tested for drugs until three days later, and then traces of **cannabis** were found.",
+      "wiki": "Cannon Street station rail crash",
+      "youtube": "Cannon Street rail crash 1991",
+      "source": "https://en.wikipedia.org/wiki/Cannon_Street_station_rail_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1991-01-13-vilnius-tv-tower-crackdown",
       "date": "1991-01-13",
       "topic": "politics",
@@ -57263,6 +57972,21 @@ window.ALL_DATA['1991-01'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1991-01-17-peters-and-nichol",
+      "date": "1991-01-17",
+      "topic": "politics",
+      "text": "17 January saw an RAF **Tornado** shot down over Iraq on the first day of the **Gulf War**. The pilot, **John Peters**, and the navigator, **John Nichol**, had been flying very low to attack an airfield, and it was Nichol's first mission. They were captured. Four days later they were shown, bruised, on Iraqi **television**, and Peters's battered face was in newspapers all over the world. They were held for seven weeks, and released in March. Afterwards they wrote a book together, called ***Tornado Down***.",
+      "wiki": "John Peters (RAF officer)",
+      "youtube": "John Peters John Nichol Tornado Down 1991 Gulf War",
+      "source": "https://en.wikipedia.org/wiki/John_Peters_(RAF_officer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "John Nichol (RAF officer)"
+      ]
     },
     {
       "id": "1991-01-19-royal-rumble-1991-slaughter",
@@ -57873,6 +58597,18 @@ window.ALL_DATA['1991-04'] = {
       ]
     },
     {
+      "id": "1991-04-16-david-lean",
+      "date": "1991-04-16",
+      "topic": "deaths",
+      "text": "16 April saw the death of the film director **David Lean**, in London, at the age of 83. He began as an editor, and made *Brief Encounter* and *Great Expectations* before he moved on to deserts, jungles and snow. ***The Bridge on the River Kwai*** and ***Lawrence of Arabia*** both won him the Oscar for best director, and he also made *Doctor Zhivago*. His parents were **Quakers**. At the end of his life he was preparing a film of **Joseph Conrad's** *Nostromo*, and it was never made.",
+      "wiki": "David Lean",
+      "youtube": "David Lean Lawrence of Arabia",
+      "source": "https://en.wikipedia.org/wiki/David_Lean",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1991-04-27-chesney-fifth-week",
       "date": "1991-04-27",
       "topic": "music",
@@ -58048,6 +58784,21 @@ window.ALL_DATA['1991-05'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1991-05-18-helen-sharman",
+      "date": "1991-05-18",
+      "topic": "science",
+      "text": "18 May saw **Helen Sharman**, a chemist from **Sheffield**, become the first British person in space. She was 27. Driving home from work, she had heard an advertisement on the radio for an astronaut, and was chosen from almost **13,000** people. She had been working for **Mars**, on the flavour of chocolate, so the newspapers called her the Girl from Mars. She went up with two Soviet cosmonauts and spent most of eight days on the space station **Mir**. She was the first woman to visit it.",
+      "wiki": "Helen Sharman",
+      "youtube": "Helen Sharman first Briton in space 1991 Mir",
+      "source": "https://en.wikipedia.org/wiki/Helen_Sharman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
     },
     {
       "id": "1991-05-19-wcw-superbrawl-flair-fujinami",
@@ -58230,6 +58981,18 @@ window.ALL_DATA['1991-06'] = {
         "Boris Yeltsin",
         "Vladimir Zhirinovsky"
       ]
+    },
+    {
+      "id": "1991-06-14-peggy-ashcroft",
+      "date": "1991-06-14",
+      "topic": "deaths",
+      "text": "14 June saw the death of **Dame Peggy Ashcroft**, at 83, after more than 60 years as an actress. She came from **Croydon**, and her parents had not wanted her to do it. In the 1930s she was a famous **Juliet** for John Gielgud. For most people, though, she arrived in 1984, with ***The Jewel in the Crown*** on television and **David Lean's** *A Passage to India* at the cinema. She won an Oscar for the second, at 77. Nobody older had won it for best supporting actress.",
+      "wiki": "Peggy Ashcroft",
+      "youtube": "Peggy Ashcroft A Passage to India Jewel in the Crown",
+      "source": "https://en.wikipedia.org/wiki/Peggy_Ashcroft",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
     },
     {
       "id": "1991-06-15-mount-pinatubo-eruption",
@@ -58427,6 +59190,21 @@ window.ALL_DATA['1991-07'] = {
       ]
     },
     {
+      "id": "1991-07-05-bcci-closed",
+      "date": "1991-07-05",
+      "topic": "business",
+      "text": "5 July saw the **Bank of England** close down the **Bank of Credit and Commerce International**, as regulators in several countries seized its branches on the same day. It had been founded in 1972 by a Pakistani financier, **Agha Hasan Abedi**, and had grown to 400 branches in 78 countries. It was also hopelessly insolvent, and there were allegations of **fraud**. About a million depositors were caught. They included several British **councils**, which between them lost millions of pounds.",
+      "wiki": "Bank of Credit and Commerce International",
+      "youtube": "BCCI bank collapse 1991",
+      "source": "https://en.wikipedia.org/wiki/Bank_of_Credit_and_Commerce_International",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1991-07-07-michael-stich-wins-wimbledon",
       "date": "1991-07-07",
       "topic": "sport",
@@ -58466,6 +59244,18 @@ window.ALL_DATA['1991-07'] = {
       "wiki": "The Great American Bash (1991)",
       "youtube": "Lex Luger vs Barry Windham Great American Bash 1991 steel cage match",
       "source": "https://en.wikipedia.org/wiki/The_Great_American_Bash_(1991)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1991-07-14-mansell-silverstone",
+      "date": "1991-07-14",
+      "topic": "sport",
+      "text": "14 July saw **Nigel Mansell** win the British Grand Prix at **Silverstone**. He started from the front in his Williams, led every one of the 59 laps, and set the fastest. His rival for the championship, **Ayrton Senna**, ran out of petrol on the last lap and was left standing beside the track. Mansell stopped on his way round, and Senna climbed on to the side of the car, with one leg in the **cockpit**, and was driven back to the pits. He was still classified fourth.",
+      "wiki": "1991 British Grand Prix",
+      "youtube": "Nigel Mansell gives Senna a lift Silverstone 1991",
+      "source": "https://en.wikipedia.org/wiki/1991_British_Grand_Prix",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -58621,6 +59411,21 @@ window.ALL_DATA['1991-08'] = {
       ]
     },
     {
+      "id": "1991-08-08-john-mccarthy-freed",
+      "date": "1991-08-08",
+      "topic": "politics",
+      "text": "8 August saw **John McCarthy**, a television journalist, set free in **Lebanon** after more than five years as a hostage. **Islamic Jihad** had kidnapped him in April 1986, and for much of the time he had shared a cell with an Irishman, **Brian Keenan**, who was let out a year before him. At home his girlfriend, **Jill Morrell**, had started a campaign to make sure that he was not forgotten. They wrote a book about it together, ***Some Other Rainbow***. No British hostage in Lebanon was held for longer.",
+      "wiki": "John McCarthy (journalist)",
+      "youtube": "John McCarthy released Lebanon hostage 1991",
+      "source": "https://en.wikipedia.org/wiki/John_McCarthy_(journalist)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1991-08-19-soviet-coup-attempt-august",
       "date": "1991-08-19",
       "topic": "politics",
@@ -58670,6 +59475,21 @@ window.ALL_DATA['1991-08'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1991-08-30-liz-mccolgan",
+      "date": "1991-08-30",
+      "topic": "sport",
+      "text": "30 August saw **Liz McColgan**, from **Dundee**, win the 10,000 metres at the World Championships in **Tokyo**. It was the first British gold of the championships. She finished in 31 minutes 14.31 seconds, more than 20 seconds ahead of anybody else, and two Chinese runners came second and third. She had given birth to a daughter, **Eilish**, only the November before. The daughter grew up to be a runner as well, and in 2022 she took her mother's Scottish record.",
+      "wiki": "Liz McColgan",
+      "youtube": "Liz McColgan 10000m Tokyo 1991 world champion",
+      "source": "https://en.wikipedia.org/wiki/Liz_McColgan",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
     }
   ],
   "charts": [
@@ -58793,6 +59613,21 @@ window.ALL_DATA['1991-09'] = {
   "region": "UK",
   "news": [
     {
+      "id": "1991-09-01-relay-gold-tokyo",
+      "date": "1991-09-01",
+      "topic": "sport",
+      "text": "1 September saw Britain beat the Americans in the 4 × 400 metres relay at the World Championships in **Tokyo**. The United States had not lost at a major championship for seven years. Britain put its fastest man, **Roger Black**, on first instead of last, and he was followed by **Derek Redmond** and **John Regis**. **Kriss Akabusi** ran the final lap behind the individual world champion, **Antonio Pettigrew**, and passed him in the last few strides. The margin was **0.04 seconds**.",
+      "wiki": "1991 World Championships in Athletics – Men's 4 × 400 metres relay",
+      "youtube": "Kriss Akabusi 4x400m relay Tokyo 1991",
+      "source": "https://en.wikipedia.org/wiki/1991_World_Championships_in_Athletics_–_Men's_4_×_400_metres_relay",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Kriss Akabusi"
+      ]
+    },
+    {
       "id": "1991-09-06-baltic-states-independence-saint-petersburg",
       "date": "1991-09-06",
       "topic": "politics",
@@ -58805,6 +59640,21 @@ window.ALL_DATA['1991-09'] = {
       "importance": 5,
       "also": [
         "Occupation of the Baltic states"
+      ]
+    },
+    {
+      "id": "1991-09-09-meadow-well-riots",
+      "date": "1991-09-09",
+      "topic": "politics",
+      "text": "9 September saw rioting break out on the **Meadow Well** estate in **North Shields**. Two local youths, Dale Robson and Colin Atkins, had been killed when their stolen car crashed during a police chase. Shops were looted and buildings set on fire, and Asian shopkeepers were driven from their homes. Over the next few days it spread to **Newcastle**, to Benwell, Scotswood and Elswick. Unemployment and crime had been rising in the area since the 1970s, and many outsiders had long avoided the estate.",
+      "wiki": "Meadow Well riots",
+      "youtube": "Meadow Well riots 1991 North Shields",
+      "source": "https://en.wikipedia.org/wiki/Meadow_Well_riots",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1991 in the United Kingdom"
       ]
     },
     {
@@ -59007,6 +59857,33 @@ window.ALL_DATA['1991-10'] = {
       "wiki": "Luby's shooting",
       "youtube": "Lubys cafeteria shooting massacre Killeen Texas October 1991 news",
       "source": "https://en.wikipedia.org/wiki/Luby%27s_shooting",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1991-10-16-itv-franchises",
+      "date": "1991-10-16",
+      "topic": "film",
+      "text": "16 October saw the results of the great **ITV auction**, in which companies had to make sealed bids to keep their licences. Four lost them, including **Thames**, the largest, and **TV-am**, the most profitable station in the world. One bidder with no rivals had offered **£2,000**. **Margaret Thatcher**, whose government thought of the system, wrote to TV-am's chief, **Bruce Gyngell**, to say that she was heartbroken, and he read her letter out in public that afternoon.",
+      "wiki": "1991 ITV franchise auction",
+      "youtube": "TV-am loses franchise 1991 Thames Television",
+      "source": "https://en.wikipedia.org/wiki/1991_ITV_franchise_auction",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1991-10-26-england-beat-scotland",
+      "date": "1991-10-26",
+      "topic": "sport",
+      "text": "26 October saw England beat Scotland 9–6 in the semi-final of the **Rugby World Cup**, at **Murrayfield**, in pouring rain. Nobody scored a try. It was settled by a late **drop goal**. The tournament was being held in the northern hemisphere for the first time, and shared between five countries. Wales had already gone out, having lost to **Western Samoa**, who had never played in it before. In the other semi-final Australia beat New Zealand, the holders, and England met the **Australians** at Twickenham.",
+      "wiki": "1991 Rugby World Cup",
+      "youtube": "Scotland v England 1991 Rugby World Cup semi-final Murrayfield",
+      "source": "https://en.wikipedia.org/wiki/1991_Rugby_World_Cup",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -59361,6 +60238,21 @@ window.ALL_DATA['1991-12'] = {
   "month": "1991-12",
   "region": "UK",
   "news": [
+    {
+      "id": "1991-12-05-maxwell-pensions",
+      "date": "1991-12-05",
+      "topic": "business",
+      "text": "5 December saw **Robert Maxwell's** business empire go into receivership, exactly a month after he was lost from his yacht. It owed more than **£1 billion**. The *Daily Mirror*, which he owned, reported that he had taken **£350 million** from its pension fund shortly before he died. His sons had tried to keep the business together, and could not. The sum taken from the pension funds of all his companies turned out to be hundreds of millions. His pensioners had not been asked.",
+      "wiki": "Robert Maxwell",
+      "youtube": "Robert Maxwell Mirror pension fund scandal 1991",
+      "source": "https://en.wikipedia.org/wiki/Robert_Maxwell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
+    },
     {
       "id": "1991-12-08-belovezha-accords-signed",
       "date": "1991-12-08",
@@ -61964,6 +62856,21 @@ window.ALL_DATA['1992-10'] = {
       "importance": 5,
       "also": [
         "Mortal Kombat"
+      ]
+    },
+    {
+      "id": "1992-10-10-gladiators",
+      "date": "1992-10-10",
+      "topic": "film",
+      "text": "10 October saw ITV unleash ***Gladiators***, which was based on an American programme. Members of the public in good condition were sent to an arena in **Birmingham**, to be knocked off things by people called **Wolf**, Warrior and **Jet**. **Ulrika Jonsson** presented it with the footballer **John Fashanu**, who had never done anything of the kind. John Sachs did the commentary and **John Anderson** was the referee. It lasted until New Year's Day **2000**, and has been revived twice.",
+      "wiki": "Gladiators (1992 British TV series)",
+      "youtube": "Gladiators ITV 1992 first series Wolf Jet",
+      "source": "https://en.wikipedia.org/wiki/Gladiators_(1992_British_TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1992 in British television"
       ]
     },
     {
@@ -76628,6 +77535,21 @@ window.ALL_DATA['1998-01'] = {
       "importance": 4
     },
     {
+      "id": "1998-01-12-goodness-gracious-me",
+      "date": "1998-01-12",
+      "topic": "film",
+      "text": "12 January saw ***Goodness Gracious Me*** move from Radio 4 to BBC2. **Sanjeev Bhaskar**, **Meera Syal**, **Kulvinder Ghir** and **Nina Wadia** made sketches about being Asian in Britain, and about the British. In the most famous, a party of friends has a few lassis and goes out for an **English**. On the radio the cast had played all the white people themselves. On television **Dave Lamb** and Fiona Allen were hired to do most of it. It ran until **2001**.",
+      "wiki": "Goodness Gracious Me (TV series)",
+      "youtube": "Goodness Gracious Me Going for an English sketch",
+      "source": "https://en.wikipedia.org/wiki/Goodness_Gracious_Me_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1998 in British television"
+      ]
+    },
+    {
       "id": "1998-01-18-royal-rumble-austin",
       "date": "1998-01-18",
       "topic": "wrestling",
@@ -77043,6 +77965,21 @@ window.ALL_DATA['1998-03'] = {
       "importance": 4
     },
     {
+      "id": "1998-03-06-south-crofty",
+      "date": "1998-03-06",
+      "topic": "business",
+      "text": "6 March saw the closure of **South Crofty**, near Camborne, the last working **tin mine** in Cornwall. There had been mining there for some 400 years, first for copper and later for tin, and the workings went down 3,000 feet. The price of **tin** had fallen in 1985 and never properly recovered. Attempts to save the mine had gone on since the owners said the previous August that it could not last. There have been plans to **reopen** it more or less ever since.",
+      "wiki": "South Crofty",
+      "youtube": "South Crofty tin mine closure 1998 Cornwall",
+      "source": "https://en.wikipedia.org/wiki/South_Crofty",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1998 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1998-03-15-run-dmc-number-one",
       "date": "1998-03-15",
       "topic": "music",
@@ -77263,6 +78200,21 @@ window.ALL_DATA['1998-04'] = {
       "importance": 5,
       "also": [
         "Khmer Rouge"
+      ]
+    },
+    {
+      "id": "1998-04-17-linda-mccartney",
+      "date": "1998-04-17",
+      "topic": "deaths",
+      "text": "17 April saw the death of **Linda McCartney**, from breast cancer, at the family's ranch in **Arizona**. She was 56. She was American, and had made her name photographing rock musicians, starting with the **Rolling Stones** on a yacht, before she married **Paul McCartney** in 1969. He put her in his next group, **Wings**, on keyboards. She was also a great campaigner for vegetarian food, and in 1991 started a company that sold it **frozen**. There is a memorial garden to her in Campbeltown, near the farm in **Kintyre**.",
+      "wiki": "Linda McCartney",
+      "youtube": "Linda McCartney photographer Wings",
+      "source": "https://en.wikipedia.org/wiki/Linda_McCartney",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1998 in the United Kingdom"
       ]
     },
     {
@@ -77631,6 +78583,21 @@ window.ALL_DATA['1998-06'] = {
       "importance": 4
     },
     {
+      "id": "1998-06-11-catherine-cookson",
+      "date": "1998-06-11",
+      "topic": "deaths",
+      "text": "11 June saw the death of **Catherine Cookson**, nine days before her 92nd birthday. She was born in **South Shields**, left school at 14, went into service, and then worked in the laundry of a workhouse. She wrote almost 100 books, many about hard lives like that, and sold more than **100 million** copies. For 17 years nobody's books were borrowed more often from British **libraries**. Her husband, **Tom**, died 17 days after her. It took **Jacqueline Wilson** to overtake her, in 2002.",
+      "wiki": "Catherine Cookson",
+      "youtube": "Catherine Cookson South Shields novelist",
+      "source": "https://en.wikipedia.org/wiki/Catherine_Cookson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1998 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1998-06-25-windows-98-launch",
       "date": "1998-06-25",
       "topic": "tech",
@@ -77879,6 +78846,18 @@ window.ALL_DATA['1998-07'] = {
       "wiki": "Fully Loaded: In Your House",
       "youtube": "Austin and Undertaker win Tag Titles Fully Loaded 1998",
       "source": "https://en.wikipedia.org/wiki/Fully_Loaded:_In_Your_House",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
+      "id": "1998-07-30-bentley-conviction-quashed",
+      "date": "1998-07-30",
+      "topic": "politics",
+      "text": "30 July saw the **Court of Appeal** quash the conviction of **Derek Bentley**, who had been hanged for murder in January **1953**, at 19. A policeman was shot during a burglary in Croydon. The gun was fired by **Christopher Craig**, who was 16 and too young to hang. Bentley, who had a mental age of about ten, was said to have shouted \"**Let him have it**\", and nobody could agree on what that meant. His sister, **Iris**, campaigned for him for decades. She had died the year before.",
+      "wiki": "Derek Bentley case",
+      "youtube": "Derek Bentley conviction quashed 1998 Let Him Have It",
+      "source": "https://en.wikipedia.org/wiki/Derek_Bentley_case",
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
@@ -78442,6 +79421,21 @@ window.ALL_DATA['1998-10'] = {
       "importance": 4
     },
     {
+      "id": "1998-10-27-ron-davies-resigns",
+      "date": "1998-10-27",
+      "topic": "politics",
+      "text": "27 October saw **Ron Davies**, the Secretary of State for **Wales**, become the first minister to resign from **Tony Blair's** cabinet. He had met a stranger while walking on **Clapham Common**, agreed to go with him for a meal, and been robbed at knifepoint. He called it an error of judgement, and then a **moment of madness**. The rest was never fully explained. That July he had seen through the law that created the **National Assembly for Wales**, and he was later elected to it.",
+      "wiki": "Ron Davies (Welsh politician)",
+      "youtube": "Ron Davies resigns 1998 Clapham Common moment of madness",
+      "source": "https://en.wikipedia.org/wiki/Ron_Davies_(Welsh_politician)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1998 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1998-10-28-ted-hughes-death",
       "date": "1998-10-28",
       "topic": "deaths",
@@ -78602,6 +79596,21 @@ window.ALL_DATA['1998-11'] = {
   "region": "UK",
   "news": [
     {
+      "id": "1998-11-12-dinnerladies",
+      "date": "1998-11-12",
+      "topic": "film",
+      "text": "12 November saw BBC One begin ***dinnerladies***, a sitcom by **Victoria Wood**. She wrote every word of it, helped to produce it, and played **Bren**, who more or less runs the canteen of a factory in **Manchester**. Almost all of it happens in that one room, where a group of mostly middle-aged women make toast and conversation. **Celia Imrie** was the woman from human resources, who was from the South and could not help it. There were only 16 episodes.",
+      "wiki": "Dinnerladies (TV series)",
+      "youtube": "dinnerladies Victoria Wood 1998 first episode",
+      "source": "https://en.wikipedia.org/wiki/Dinnerladies_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1998 in British television"
+      ]
+    },
+    {
       "id": "1998-11-15-survivor-series-deadly-game",
       "date": "1998-11-15",
       "topic": "wrestling",
@@ -78614,6 +79623,21 @@ window.ALL_DATA['1998-11'] = {
       "importance": 5,
       "also": [
         "Dwayne Johnson"
+      ]
+    },
+    {
+      "id": "1998-11-15-ondigital",
+      "date": "1998-11-15",
+      "topic": "tech",
+      "text": "15 November saw the start of **digital television** through an ordinary aerial, with a company called **ONdigital**. It was the first such network in the world. **Ulrika Jonsson** launched it, and there were fireworks round the transmitter at **Crystal Palace**. It belonged to two of the ITV companies, Carlton and Granada. **Sky** had been a partner, until the regulator made it leave, and was now a competitor instead, and charged them the full price for its channels. It was all over by **2002**.",
+      "wiki": "ITV Digital",
+      "youtube": "ONdigital launch 1998 Ulrika Jonsson",
+      "source": "https://en.wikipedia.org/wiki/ITV_Digital",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1998 in British television"
       ]
     },
     {
@@ -78849,6 +79873,18 @@ window.ALL_DATA['1998-12'] = {
       "wiki": "Impeachment of Bill Clinton",
       "youtube": "House impeaches President Bill Clinton December 1998",
       "source": "https://en.wikipedia.org/wiki/Impeachment_of_Bill_Clinton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5
+    },
+    {
+      "id": "1998-12-23-mandelson-resigns",
+      "date": "1998-12-23",
+      "topic": "politics",
+      "text": "23 December saw **Peter Mandelson** resign as Trade Secretary, after five months. He had borrowed **£373,000** from another minister, **Geoffrey Robinson**, to help to buy a house in **Notting Hill**, and had not declared it. His own department was meanwhile looking into Robinson's businesses. He had also been responsible for the **Millennium Dome**. He was back in the cabinet within a year, and in **2001** he had to resign from it all over again.",
+      "wiki": "Peter Mandelson",
+      "youtube": "Peter Mandelson resigns 1998 home loan Geoffrey Robinson",
+      "source": "https://en.wikipedia.org/wiki/Peter_Mandelson",
       "edition": "Researched",
       "confidence": "high",
       "importance": 5

@@ -3,6 +3,21 @@
   "region": "UK",
   "news": [
     {
+      "id": "1998-11-12-dinnerladies",
+      "date": "1998-11-12",
+      "topic": "film",
+      "text": "12 November saw BBC One begin ***dinnerladies***, a sitcom by **Victoria Wood**. She wrote every word of it, helped to produce it, and played **Bren**, who more or less runs the canteen of a factory in **Manchester**. Almost all of it happens in that one room, where a group of mostly middle-aged women make toast and conversation. **Celia Imrie** was the woman from human resources, who was from the South and could not help it. There were only 16 episodes.",
+      "wiki": "Dinnerladies (TV series)",
+      "youtube": "dinnerladies Victoria Wood 1998 first episode",
+      "source": "https://en.wikipedia.org/wiki/Dinnerladies_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1998 in British television"
+      ]
+    },
+    {
       "id": "1998-11-15-survivor-series-deadly-game",
       "date": "1998-11-15",
       "topic": "wrestling",
@@ -15,6 +30,21 @@
       "importance": 5,
       "also": [
         "Dwayne Johnson"
+      ]
+    },
+    {
+      "id": "1998-11-15-ondigital",
+      "date": "1998-11-15",
+      "topic": "tech",
+      "text": "15 November saw the start of **digital television** through an ordinary aerial, with a company called **ONdigital**. It was the first such network in the world. **Ulrika Jonsson** launched it, and there were fireworks round the transmitter at **Crystal Palace**. It belonged to two of the ITV companies, Carlton and Granada. **Sky** had been a partner, until the regulator made it leave, and was now a competitor instead, and charged them the full price for its channels. It was all over by **2002**.",
+      "wiki": "ITV Digital",
+      "youtube": "ONdigital launch 1998 Ulrika Jonsson",
+      "source": "https://en.wikipedia.org/wiki/ITV_Digital",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1998 in British television"
       ]
     },
     {

@@ -15,6 +15,21 @@
       "importance": 4
     },
     {
+      "id": "1989-03-10-red-nose-day-2",
+      "date": "1989-03-10",
+      "topic": "film",
+      "text": "10 March saw the second **Red Nose Day**, and eight hours of ***A Night of Comic Relief 2*** on BBC1. **Richard Curtis** and **Lenny Henry** had founded the charity in 1985, because of the famine in Ethiopia, and the idea was that comedians would make people laugh and people would then send money. It worked rather well. The first, in February 1988, had raised £15 million, and this one made **£27 million**. You could also buy a red **nose**, and wear it.",
+      "wiki": "Red Nose Day",
+      "youtube": "Red Nose Day 1989 Comic Relief Lenny Henry",
+      "source": "https://en.wikipedia.org/wiki/Red_Nose_Day",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1989 in British television"
+      ]
+    },
+    {
       "id": "1989-03-11-jason-donovan-too-many-broken-hearts",
       "date": "1989-03-11",
       "topic": "music",

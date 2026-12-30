@@ -51,6 +51,18 @@
       "importance": 5
     },
     {
+      "id": "1989-04-19-daphne-du-maurier",
+      "date": "1989-04-19",
+      "topic": "deaths",
+      "text": "19 April saw the death of **Daphne du Maurier**, in her sleep, at home in Par, in **Cornwall**, at the age of 81. She wrote *Jamaica Inn*, *My Cousin Rachel* and, in 1938, ***Rebecca***, her greatest success. **Alfred Hitchcock** filmed three of her stories, including ***The Birds***, and Nicolas Roeg made *Don't Look Now* from another. She was often described as a recluse, but her visitors found her very funny. At her own request there was no memorial service, and her ashes were scattered from the cliffs.",
+      "wiki": "Daphne du Maurier",
+      "youtube": "Daphne du Maurier Rebecca Hitchcock",
+      "source": "https://en.wikipedia.org/wiki/Daphne_du_Maurier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
       "id": "1989-04-21-game-boy-launch-japan",
       "date": "1989-04-21",
       "topic": "tech",

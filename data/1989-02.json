@@ -27,6 +27,21 @@
       "importance": 3
     },
     {
+      "id": "1989-02-05-sky-television",
+      "date": "1989-02-05",
+      "topic": "film",
+      "text": "5 February saw **Rupert Murdoch's** **Sky Television** go on the air, at six in the evening, with four channels: Sky Channel, Sky News, Sky Movies and Eurosport. You needed a dish on the wall. The pictures came by way of **Astra**, a satellite company based in Luxembourg, which got round the British rules on who could own what. The official British rival, **BSB**, was still not ready. Sky lost £95 million in its first year. In November 1990 the two of them merged, before they could ruin each other.",
+      "wiki": "Sky Television (1984–1990)",
+      "youtube": "Sky Television launch 1989 Rupert Murdoch",
+      "source": "https://en.wikipedia.org/wiki/Sky_Television_(1984–1990)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1989 in British television"
+      ]
+    },
+    {
       "id": "1989-02-14-salman-rushdie-fatwa",
       "date": "1989-02-14",
       "topic": "politics",
@@ -61,6 +76,18 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1989-02-25-tyson-bruno",
+      "date": "1989-02-25",
+      "topic": "sport",
+      "text": "25 February saw **Frank Bruno** fight **Mike Tyson** in Las Vegas for the heavyweight championship of the world. It had been meant for **Wembley**, but Tyson broke his hand in a street fight and the date kept slipping. Bruno was knocked down almost at once. He got up, and late in the first round caught Tyson with a left hook and a right that **staggered** him, which nobody had done before in his professional career. It did not last. The referee stopped it near the end of the fifth.",
+      "wiki": "Mike Tyson vs. Frank Bruno",
+      "youtube": "Mike Tyson vs Frank Bruno 1989",
+      "source": "https://en.wikipedia.org/wiki/Mike_Tyson_vs._Frank_Bruno",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
     }
   ],
   "charts": [

@@ -39,6 +39,33 @@
       "importance": 4
     },
     {
+      "id": "1989-01-08-poirot",
+      "date": "1989-01-08",
+      "topic": "film",
+      "text": "8 January saw ITV begin ***Agatha Christie's Poirot***, with **David Suchet** as the Belgian detective. The first case was *The Adventure of the Clapham Cook*. **Hugh Fraser** was the loyal Captain Hastings, **Philip Jackson** was Inspector Japp, and **Pauline Moran** was Miss Lemon. Christie's family had suggested Suchet, after seeing him in *Blott on the Landscape*. He went on doing it for almost 25 years, until every major story in which Poirot appears had been filmed. He finished in November **2013**.",
+      "wiki": "Agatha Christie's Poirot",
+      "youtube": "Agatha Christie's Poirot 1989 David Suchet Clapham Cook",
+      "source": "https://en.wikipedia.org/wiki/Agatha_Christie's_Poirot",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1989 in British television"
+      ]
+    },
+    {
+      "id": "1989-01-13-fry-and-laurie",
+      "date": "1989-01-13",
+      "topic": "film",
+      "text": "13 January saw BBC2 start a full series of ***A Bit of Fry & Laurie***, more than a year after a single pilot on Boxing Day 1987. **Stephen Fry** and **Hugh Laurie** had met in the Cambridge Footlights, and wrote it all themselves. It had a lot of wordplay, passers-by saying things of no relevance, and Laurie singing at the **piano**. Two businessmen, John and Peter, ran small businesses in **Uttoxeter** as if it were an American corporation, and shouted \"Damn!\" at each other. There were four series.",
+      "wiki": "A Bit of Fry & Laurie",
+      "youtube": "A Bit of Fry and Laurie series 1 1989",
+      "source": "https://en.wikipedia.org/wiki/A_Bit_of_Fry_&_Laurie",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3
+    },
+    {
       "id": "1989-01-15-royal-rumble-studd",
       "date": "1989-01-15",
       "topic": "wrestling",

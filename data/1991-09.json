@@ -3,6 +3,21 @@
   "region": "UK",
   "news": [
     {
+      "id": "1991-09-01-relay-gold-tokyo",
+      "date": "1991-09-01",
+      "topic": "sport",
+      "text": "1 September saw Britain beat the Americans in the 4 × 400 metres relay at the World Championships in **Tokyo**. The United States had not lost at a major championship for seven years. Britain put its fastest man, **Roger Black**, on first instead of last, and he was followed by **Derek Redmond** and **John Regis**. **Kriss Akabusi** ran the final lap behind the individual world champion, **Antonio Pettigrew**, and passed him in the last few strides. The margin was **0.04 seconds**.",
+      "wiki": "1991 World Championships in Athletics – Men's 4 × 400 metres relay",
+      "youtube": "Kriss Akabusi 4x400m relay Tokyo 1991",
+      "source": "https://en.wikipedia.org/wiki/1991_World_Championships_in_Athletics_–_Men's_4_×_400_metres_relay",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "Kriss Akabusi"
+      ]
+    },
+    {
       "id": "1991-09-06-baltic-states-independence-saint-petersburg",
       "date": "1991-09-06",
       "topic": "politics",
@@ -15,6 +30,21 @@
       "importance": 5,
       "also": [
         "Occupation of the Baltic states"
+      ]
+    },
+    {
+      "id": "1991-09-09-meadow-well-riots",
+      "date": "1991-09-09",
+      "topic": "politics",
+      "text": "9 September saw rioting break out on the **Meadow Well** estate in **North Shields**. Two local youths, Dale Robson and Colin Atkins, had been killed when their stolen car crashed during a police chase. Shops were looted and buildings set on fire, and Asian shopkeepers were driven from their homes. Over the next few days it spread to **Newcastle**, to Benwell, Scotswood and Elswick. Unemployment and crime had been rising in the area since the 1970s, and many outsiders had long avoided the estate.",
+      "wiki": "Meadow Well riots",
+      "youtube": "Meadow Well riots 1991 North Shields",
+      "source": "https://en.wikipedia.org/wiki/Meadow_Well_riots",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1991 in the United Kingdom"
       ]
     },
     {

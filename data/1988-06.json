@@ -3,6 +3,21 @@
   "region": "UK",
   "news": [
     {
+      "id": "1988-06-08-russell-harty",
+      "date": "1988-06-08",
+      "topic": "deaths",
+      "text": "8 June saw the death of **Russell Harty**, the chat show host, from liver failure caused by hepatitis, at 53. He was a greengrocer's son from **Blackburn**, and had been a schoolmaster before he went into television. In 1980 the seating on his set left him with his back to one of his guests, the singer **Grace Jones**, and she slapped him repeatedly. He used to joke that his obituary would be headed \"Grace Jones Man Dead\". The tabloids pursued him while he was seriously ill. His old friend **Alan Bennett** wrote about him afterwards.",
+      "wiki": "Russell Harty",
+      "youtube": "Russell Harty Grace Jones interview 1980",
+      "source": "https://en.wikipedia.org/wiki/Russell_Harty",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1988 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1988-06-11-mandela-tribute-concert",
       "date": "1988-06-11",
       "topic": "music",

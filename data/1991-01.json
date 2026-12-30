@@ -15,6 +15,21 @@
       "importance": 4
     },
     {
+      "id": "1991-01-08-cannon-street-crash",
+      "date": "1991-01-08",
+      "topic": "business",
+      "text": "8 January saw a packed commuter train fail to stop at **Cannon Street** station, in the City of London, and run into the buffers. Two people died and **542** were hurt, many of them because they were already on their feet and ready to get off. The carriages were elderly, with slam doors, and the fifth and sixth were crushed together. The driver was blamed. He was not tested for drugs until three days later, and then traces of **cannabis** were found.",
+      "wiki": "Cannon Street station rail crash",
+      "youtube": "Cannon Street rail crash 1991",
+      "source": "https://en.wikipedia.org/wiki/Cannon_Street_station_rail_crash",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1991-01-13-vilnius-tv-tower-crackdown",
       "date": "1991-01-13",
       "topic": "politics",
@@ -37,6 +52,21 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1991-01-17-peters-and-nichol",
+      "date": "1991-01-17",
+      "topic": "politics",
+      "text": "17 January saw an RAF **Tornado** shot down over Iraq on the first day of the **Gulf War**. The pilot, **John Peters**, and the navigator, **John Nichol**, had been flying very low to attack an airfield, and it was Nichol's first mission. They were captured. Four days later they were shown, bruised, on Iraqi **television**, and Peters's battered face was in newspapers all over the world. They were held for seven weeks, and released in March. Afterwards they wrote a book together, called ***Tornado Down***.",
+      "wiki": "John Peters (RAF officer)",
+      "youtube": "John Peters John Nichol Tornado Down 1991 Gulf War",
+      "source": "https://en.wikipedia.org/wiki/John_Peters_(RAF_officer)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "John Nichol (RAF officer)"
+      ]
     },
     {
       "id": "1991-01-19-royal-rumble-1991-slaughter",
