@@ -15,6 +15,21 @@
       "importance": 4
     },
     {
+      "id": "1987-09-07-knightmare",
+      "date": "1987-09-07",
+      "topic": "film",
+      "text": "7 September saw ITV begin ***Knightmare***, a children's adventure game that showed no mercy. One child, blinded by the **Helmet of Justice**, was talked through a computer-generated dungeon by three friends watching on a screen. The dungeon was really a large blue room at **Anglia Television**. **Tim Child** had got the idea from two ZX Spectrum games, *Atic Atac* and *Dragontorc*. **Hugo Myatt** was the dungeon master, Treguard, who liked to say \"Ooh, nasty!\" when somebody died. Only eight teams won in eight series.",
+      "wiki": "Knightmare (TV series)",
+      "youtube": "Knightmare 1987 CITV Treguard",
+      "source": "https://en.wikipedia.org/wiki/Knightmare_(TV_series)",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1987 in British television"
+      ]
+    },
+    {
       "id": "1987-09-13-goiania-accident",
       "date": "1987-09-13",
       "topic": "science",
@@ -37,6 +52,21 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 5
+    },
+    {
+      "id": "1987-09-26-going-live",
+      "date": "1987-09-26",
+      "topic": "film",
+      "text": "26 September saw BBC1 launch ***Going Live!***, its new Saturday morning programme for children, with **Phillip Schofield** and **Sarah Greene**. There were cartoons, pop videos for viewers to vote on by telephone, and a game called **Double Dare**, whose presenter, Peter Simon, regularly fell in the gunge. An agony uncle, **Phillip Hodson**, took calls on teenage worries that were a good deal more serious than was usual at that hour. **Trevor and Simon** were in it too. It ran until April **1993**.",
+      "wiki": "Going Live!",
+      "youtube": "Going Live 1987 Phillip Schofield Sarah Greene",
+      "source": "https://en.wikipedia.org/wiki/Going_Live!",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1987 in British television"
+      ]
     },
     {
       "id": "1987-09-28-star-trek-tng-premiere",

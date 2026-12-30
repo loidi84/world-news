@@ -30,6 +30,21 @@
       "importance": 4
     },
     {
+      "id": "1991-05-18-helen-sharman",
+      "date": "1991-05-18",
+      "topic": "science",
+      "text": "18 May saw **Helen Sharman**, a chemist from **Sheffield**, become the first British person in space. She was 27. Driving home from work, she had heard an advertisement on the radio for an astronaut, and was chosen from almost **13,000** people. She had been working for **Mars**, on the flavour of chocolate, so the newspapers called her the Girl from Mars. She went up with two Soviet cosmonauts and spent most of eight days on the space station **Mir**. She was the first woman to visit it.",
+      "wiki": "Helen Sharman",
+      "youtube": "Helen Sharman first Briton in space 1991 Mir",
+      "source": "https://en.wikipedia.org/wiki/Helen_Sharman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1991-05-19-wcw-superbrawl-flair-fujinami",
       "date": "1991-05-19",
       "topic": "wrestling",

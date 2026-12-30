@@ -27,6 +27,22 @@
       "importance": 4
     },
     {
+      "id": "1990-10-08-pound-joins-erm",
+      "date": "1990-10-08",
+      "topic": "business",
+      "text": "8 October saw the pound join the European **Exchange Rate Mechanism**, at 2.95 German marks. **Margaret Thatcher** had resisted for years, and had lost a Chancellor over it. His successor, **John Major**, and the Foreign Secretary, **Douglas Hurd**, talked her round. From now on the government had to keep the pound close to that level, whatever it cost. Some economists thought from the start that it was **too high**. It lasted until 16 September 1992, which is now called **Black Wednesday**.",
+      "wiki": "European Exchange Rate Mechanism",
+      "youtube": "John Major ERM pound joins October 1990",
+      "source": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Black Wednesday",
+        "1990 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1990-10-15-mikhail-gorbachev-nobel-peace-prize",
       "date": "1990-10-15",
       "topic": "politics",
@@ -64,6 +80,21 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1990-10-29-keeping-up-appearances",
+      "date": "1990-10-29",
+      "topic": "film",
+      "text": "29 October saw BBC1 begin ***Keeping Up Appearances***. **Patricia Routledge** played **Hyacinth Bucket**, who says that it is pronounced Bouquet, and wants it known that she is a person of some refinement. Her sisters Daisy and Rose, and her brother-in-law **Onslow**, usually turn up in time to prevent it. The vicar tries to avoid her. Her husband, Richard, cannot. **Roy Clarke** wrote it, and it ran until Christmas Day **1995**.",
+      "wiki": "Keeping Up Appearances",
+      "youtube": "Keeping Up Appearances Hyacinth Bucket first episode",
+      "source": "https://en.wikipedia.org/wiki/Keeping_Up_Appearances",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in British television"
+      ]
     }
   ],
   "charts": [

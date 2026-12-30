@@ -3,6 +3,18 @@
   "region": "UK",
   "news": [
     {
+      "id": "1989-11-04-a-grand-day-out",
+      "date": "1989-11-04",
+      "topic": "film",
+      "text": "4 November saw the first showing of ***A Grand Day Out***, at an animation festival in **Bristol**. **Nick Park** had started it in 1982 as a student. **Wallace** and his dog, **Gromit**, run out of cheese on a bank holiday, and build a rocket to go to the Moon, which is made of it. **Peter Sallis** had done the voice in return for £50 to charity, and heard nothing more for years. When Park rang to say that it was finished, he **swore**. It was nominated for an Oscar.",
+      "wiki": "A Grand Day Out",
+      "youtube": "Wallace and Gromit A Grand Day Out 1989",
+      "source": "https://en.wikipedia.org/wiki/A_Grand_Day_Out",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1989-11-09-fall-of-the-berlin-wall",
       "date": "1989-11-09",
       "topic": "politics",
@@ -49,6 +61,21 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1989-11-21-commons-on-television",
+      "date": "1989-11-21",
+      "topic": "politics",
+      "text": "21 November saw the **House of Commons** televised for the first time. MPs had been voting on the idea since 1966, when it was defeated by **one**, and they turned it down again in 1972, 1974 and 1975. The House of **Lords** had let the cameras in during January 1985 and had come to no harm. Until now, viewers who wanted to follow a debate had mostly had to make do with the sound. BBC2 started a **breakfast** programme the next day to show what they had missed.",
+      "wiki": "BBC Parliament",
+      "youtube": "House of Commons first televised 21 November 1989",
+      "source": "https://en.wikipedia.org/wiki/BBC_Parliament",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1989 in the United Kingdom"
+      ]
     },
     {
       "id": "1989-11-23-survivor-series-1989",

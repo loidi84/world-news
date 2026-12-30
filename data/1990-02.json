@@ -51,6 +51,21 @@
       "importance": 5
     },
     {
+      "id": "1990-02-18-brit-awards-1990",
+      "date": "1990-02-18",
+      "topic": "music",
+      "text": "18 February saw **Freddie Mercury** make his last appearance on a stage, at the **Brit Awards**, at the Dominion Theatre in London. **Queen** had won the prize for an outstanding contribution to British music. **Brian May** made the speech, and Mercury did not. He looked gaunt, and people remarked on it. He had been ill with **AIDS** since 1987, but had not told the public, and he did not do so until the day before he died, in November **1991**. It was the tenth time that the awards had been held.",
+      "wiki": "Brit Awards 1990",
+      "youtube": "Queen Brit Awards 1990 Freddie Mercury last appearance",
+      "source": "https://en.wikipedia.org/wiki/Brit_Awards_1990",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Freddie Mercury"
+      ]
+    },
+    {
       "id": "1990-02-25-wrestlewar-1990-horsemen-turn-on-sting",
       "date": "1990-02-25",
       "topic": "wrestling",
@@ -61,6 +76,21 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1990-02-26-towyn-floods",
+      "date": "1990-02-26",
+      "topic": "science",
+      "text": "26 February saw the sea break through its defences at **Towyn**, on the coast of **North Wales**, at about 11 in the morning. There had been a high tide, a rough sea and a gale, and the waves knocked a hole 200 yards long in the wall. Four square miles were flooded, with 2,800 properties, and some **2,000 people** had to leave their homes. The storms killed 14 people across Britain that day. **Prince Charles** and **Princess Diana** came to visit, and shortly afterwards it flooded again.",
+      "wiki": "Towyn",
+      "youtube": "Towyn floods 1990 North Wales",
+      "source": "https://en.wikipedia.org/wiki/Towyn",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
     }
   ],
   "charts": [

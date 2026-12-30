@@ -900,3 +900,8 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **January 1997:** added Channel 4's last closedown and *Brass Eye*.
 - Existing stories, charts and spotlights are unchanged, and so are the other 490 months.
 - **Sources:** Wikipedia pages opened on 30/12/2026, linked under each story.
+
+## v3.44: British stories for the thin months (30/12/2026)
+- **72 stories added to 51 months** between July 1987 and December 1998 that had two British stories or fewer. Existing stories, charts and spotlights are unchanged.
+- **Sources:** mostly Wikipedia read from the Wikimedia dump; names and numbers were compared with those pages by script. Further source pages are linked under each story.
+- The months from 2004 to 2010 that the first count flagged already had three or more British stories, so they were left alone.

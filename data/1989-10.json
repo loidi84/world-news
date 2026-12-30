@@ -3,6 +3,18 @@
   "region": "UK",
   "news": [
     {
+      "id": "1989-10-04-graham-chapman",
+      "date": "1989-10-04",
+      "topic": "deaths",
+      "text": "4 October saw the death of **Graham Chapman**, of ***Monty Python***, in hospital in Maidstone, at 48. He had qualified in medicine, but went into comedy instead, and wrote a great deal of it with **John Cleese**. The others often gave him the figures of authority, such as the Colonel who stopped sketches for being too silly. He was King Arthur in *Monty Python and the Holy Grail*, and the lead in ***Life of Brian***, for which he gave up **drinking**. The next day was Python's twentieth birthday.",
+      "wiki": "Graham Chapman",
+      "youtube": "Graham Chapman Monty Python Life of Brian",
+      "source": "https://en.wikipedia.org/wiki/Graham_Chapman",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4
+    },
+    {
       "id": "1989-10-09-leipzig-monday-demonstration",
       "date": "1989-10-09",
       "topic": "politics",
@@ -52,6 +64,21 @@
       "also": [
         "Jive Bunny and the Mastermixers",
         "Ride on Time"
+      ]
+    },
+    {
+      "id": "1989-10-26-lawson-resigns",
+      "date": "1989-10-26",
+      "topic": "politics",
+      "text": "26 October saw **Nigel Lawson** resign after six years as Chancellor of the Exchequer. He wanted Britain to join the European **exchange rate mechanism**, and Margaret Thatcher did not. What finished it was her personal adviser, **Sir Alan Walters**, who disagreed with Lawson in public, and whom she would not give up. **John Major** became Chancellor, having been Foreign Secretary for three months, and **Douglas Hurd** went to the Foreign Office. Britain joined the mechanism a year later.",
+      "wiki": "Nigel Lawson",
+      "youtube": "Nigel Lawson resigns 1989 Alan Walters",
+      "source": "https://en.wikipedia.org/wiki/Nigel_Lawson",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1989 in the United Kingdom"
       ]
     },
     {

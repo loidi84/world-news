@@ -15,6 +15,21 @@
       "importance": 5
     },
     {
+      "id": "1990-08-03-hottest-day",
+      "date": "1990-08-03",
+      "topic": "science",
+      "text": "3 August saw the temperature reach **37.1°C** at **Cheltenham**, in Gloucestershire, at the height of a heat wave. The moors caught fire in North Yorkshire and in the **Peak District**, where 100 square miles were closed to the public so that nobody could start any more. The reservoirs were going down. The **Water Services Association** said that most people were still getting their full supply without any restrictions at all, which did not entirely comfort the others.",
+      "wiki": "1990 United Kingdom heat wave",
+      "youtube": "1990 heatwave Britain Cheltenham hottest day",
+      "source": "https://en.wikipedia.org/wiki/1990_United_Kingdom_heat_wave",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1990-08-06-un-resolution-661-sanctions",
       "date": "1990-08-06",
       "topic": "politics",
@@ -71,6 +86,21 @@
       "importance": 4,
       "also": [
         "Kerry Von Erich"
+      ]
+    },
+    {
+      "id": "1990-08-27-guinness-verdicts",
+      "date": "1990-08-27",
+      "topic": "business",
+      "text": "27 August saw four businessmen found guilty in the **Guinness** trial. The company had wanted to buy Distillers, the Scottish drinks firm, for **£4 billion**, and its own share price had been secretly pushed up to help. **Ernest Saunders**, who ran Guinness, got five years. It was halved on appeal, and he was let out after the court accepted that he had the beginnings of **Alzheimer's disease**, which is incurable. He then recovered. **Gerald Ronson** got a year, and a fine of **£5 million**.",
+      "wiki": "Guinness share-trading fraud",
+      "youtube": "Guinness trial 1990 Ernest Saunders",
+      "source": "https://en.wikipedia.org/wiki/Guinness_share-trading_fraud",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in the United Kingdom"
       ]
     }
   ],

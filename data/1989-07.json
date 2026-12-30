@@ -27,6 +27,21 @@
       "importance": 3
     },
     {
+      "id": "1989-07-11-laurence-olivier",
+      "date": "1989-07-11",
+      "topic": "deaths",
+      "text": "11 July saw the death of **Laurence Olivier**, at his home in West Sussex, at the age of 82. With **John Gielgud** and **Ralph Richardson** he had dominated the English stage for decades, and he was the founding director of the **National Theatre**, whose largest auditorium is named after him. In films he was everything from Heathcliff to a Nazi torturer, in ***Marathon Man***. He was married three times, for 20 years to **Vivien Leigh**. His ashes are in Poets' Corner, in **Westminster Abbey**.",
+      "wiki": "Laurence Olivier",
+      "youtube": "Laurence Olivier Henry V Hamlet Richard III",
+      "source": "https://en.wikipedia.org/wiki/Laurence_Olivier",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1989 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1989-07-14-french-revolution-bicentenary",
       "date": "1989-07-14",
       "topic": "politics",
@@ -69,6 +84,21 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 4
+    },
+    {
+      "id": "1989-07-24-howe-moved",
+      "date": "1989-07-24",
+      "topic": "politics",
+      "text": "24 July saw **Margaret Thatcher** move **Sir Geoffrey Howe** out of the Foreign Office, after six years, and give the job to **John Major**, whom few people had heard of. In June, Howe and the Chancellor, **Nigel Lawson**, had privately threatened to resign over her attitude to the European exchange rate mechanism. He was made Deputy Prime Minister instead, and had to give up **Chevening**, the country house that went with his old post. He minded about that. In November 1990 he **resigned**, and made a speech.",
+      "wiki": "Geoffrey Howe",
+      "youtube": "Geoffrey Howe John Major Foreign Secretary 1989 reshuffle",
+      "source": "https://en.wikipedia.org/wiki/Geoffrey_Howe",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "Third Thatcher ministry"
+      ]
     }
   ],
   "charts": [

@@ -3,6 +3,21 @@
   "region": "UK",
   "news": [
     {
+      "id": "1991-12-05-maxwell-pensions",
+      "date": "1991-12-05",
+      "topic": "business",
+      "text": "5 December saw **Robert Maxwell's** business empire go into receivership, exactly a month after he was lost from his yacht. It owed more than **£1 billion**. The *Daily Mirror*, which he owned, reported that he had taken **£350 million** from its pension fund shortly before he died. His sons had tried to keep the business together, and could not. The sum taken from the pension funds of all his companies turned out to be hundreds of millions. His pensioners had not been asked.",
+      "wiki": "Robert Maxwell",
+      "youtube": "Robert Maxwell Mirror pension fund scandal 1991",
+      "source": "https://en.wikipedia.org/wiki/Robert_Maxwell",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 5,
+      "also": [
+        "1991 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1991-12-08-belovezha-accords-signed",
       "date": "1991-12-08",
       "topic": "politics",

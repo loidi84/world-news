@@ -3,6 +3,36 @@
   "region": "UK",
   "news": [
     {
+      "id": "1990-09-06-len-hutton",
+      "date": "1990-09-06",
+      "topic": "deaths",
+      "text": "6 September saw the death of **Sir Len Hutton**, the Yorkshire and England batsman, at 74. In 1938, in only his sixth Test match, he made **364** against Australia. It was a world record for almost 20 years, and nobody has made more for England since. In 1952 he became the first professional of the century to captain England, a job that had been kept for **amateurs**, and the next year he won back the **Ashes**, after 19 years. He had just been made president of Yorkshire.",
+      "wiki": "Len Hutton",
+      "youtube": "Len Hutton 364 The Oval 1938",
+      "source": "https://en.wikipedia.org/wiki/Len_Hutton",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
+    },
+    {
+      "id": "1990-09-07-ajp-taylor",
+      "date": "1990-09-07",
+      "topic": "deaths",
+      "text": "7 September saw the death of the historian **A. J. P. Taylor**, in a nursing home in Barnet, at 84. He was one of the first to give lectures on **television**, and millions of people watched him. He also wrote for the newspapers, and enjoyed being rude about the BBC, the anti-smoking lobby and the motor car, which he wanted to ban. ***The Origins of the Second World War***, in 1961, caused a great row. His last series, in 1985, was called *How Wars End*.",
+      "wiki": "A. J. P. Taylor",
+      "youtube": "A. J. P. Taylor lecture television history",
+      "source": "https://en.wikipedia.org/wiki/A._J._P._Taylor",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "1990 in the United Kingdom"
+      ]
+    },
+    {
       "id": "1990-09-10-fresh-prince-of-bel-air-premiere",
       "date": "1990-09-10",
       "topic": "film",
