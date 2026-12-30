@@ -894,3 +894,9 @@ From 1992 onward, games and cinema chart sections list only sourced No. 1s (game
 - **Cinema:** none. The source used for later years, 25thframe, has nothing before December 1973, and Wikipedia's old list of 1970s UK number-one films was withdrawn there as unreliable.
 - **News:** written from opened source pages, mostly Wikipedia read from the Wikimedia dump. Names, numbers and claims were compared with those pages by script and read by eye, and details found on no page were cut or reworded. Further source pages are linked under the story.
 - **For human review:** no low-confidence items. 12 wrestling stories: Strong Kobayashi, Jack Brisco, Ray Mendoza, Tony Parisi (wrestler), Geeto Mongol, Johnny Barend, Pedro Morales, EMLL 37th Anniversary Show, Rusher Kimura, Bobo Brazil, Pedro Morales, Juicio Final (1970).
+
+## v3.43: British touch, trial on two months (30/12/2026)
+- **October 1980:** added Hattie Jacques and *The Amazing Adventures of Morph*.
+- **January 1997:** added Channel 4's last closedown and *Brass Eye*.
+- Existing stories, charts and spotlights are unchanged, and so are the other 490 months.
+- **Sources:** Wikipedia pages opened on 30/12/2026, linked under each story.
