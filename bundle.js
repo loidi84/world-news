@@ -27909,6 +27909,19 @@ window.ALL_DATA['1980-10'] = {
       "importance": 5
     },
     {
+      "id": "1980-10-06-hattie-jacques",
+      "date": "1980-10-06",
+      "topic": "deaths",
+      "text": "6 October saw the death of **Hattie Jacques**, of a heart attack, at the age of 58. She made 14 ***Carry On*** films and played a no-nonsense **matron** in five of them, which is how most people picture her. Radio had made her name, in *It's That Man Again* and *Hancock's Half Hour*, and on television she was, on and off for the best part of 20 years, the sister of **Eric Sykes**. She had been married to **John Le Mesurier**. In 1974 she was offered an OBE, and quietly turned it down.",
+      "wiki": "Hattie Jacques",
+      "youtube": "Hattie Jacques Carry On matron clips",
+      "source": "https://en.wikipedia.org/wiki/Hattie_Jacques",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": []
+    },
+    {
       "id": "1980-10-08-the-austin-metro",
       "date": "1980-10-08",
       "topic": "business",
@@ -27949,6 +27962,21 @@ window.ALL_DATA['1980-10'] = {
       "edition": "Researched",
       "confidence": "high",
       "importance": 2
+    },
+    {
+      "id": "1980-10-13-morph",
+      "date": "1980-10-13",
+      "topic": "film",
+      "text": "13 October saw BBC1 give **Morph** a series of his own. The small terracotta-coloured plasticine man had been interrupting **Tony Hart** on the art programme *Take Hart* since 1977, and ***The Amazing Adventures of Morph*** ran to 26 episodes of about five minutes each. Hart was the narrator, which was useful, as Morph himself spoke only **gibberish**. His cream-coloured friend **Chas** was there mainly to play tricks on him. **Peter Lord** and **David Sproxton** directed it for their company, Aardman Animations.",
+      "wiki": "The Amazing Adventures of Morph",
+      "youtube": "The Amazing Adventures of Morph 1980 Aardman Tony Hart",
+      "source": "https://en.wikipedia.org/wiki/The_Amazing_Adventures_of_Morph",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Morph (TV series)"
+      ]
     },
     {
       "id": "1980-10-17-the-queen-at-the-vatican",
@@ -73797,6 +73825,23 @@ window.ALL_DATA['1997-01'] = {
       "importance": 2
     },
     {
+      "id": "1997-01-06-channel-4-all-night",
+      "date": "1997-01-06",
+      "topic": "film",
+      "text": "6 January saw **Channel 4** close down for the last time, before going over to **24-hour broadcasting** at six the next morning. It had been on the air since November 1982, and had stayed up all night before only for special occasions, such as the 1988 Olympics. The change also finished off ***4-Tel on View***, the pages of teletext that had filled its empty hours for nearly 15 years. ITV had gone round the clock by the end of 1988. **BBC1** held out until that November, when it handed its nights to the new BBC News 24.",
+      "wiki": "Channel 4",
+      "youtube": "Channel 4 closedown 1997 4-Tel on View",
+      "source": "https://en.wikipedia.org/wiki/Channel_4",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 2,
+      "also": [
+        "1997 in British television",
+        "Timeline of overnight broadcasting in the UK",
+        "Timeline of Channel 4"
+      ]
+    },
+    {
       "id": "1997-01-07-monarchy-phone-vote",
       "date": "1997-01-07",
       "topic": "politics",
@@ -73884,6 +73929,22 @@ window.ALL_DATA['1997-01'] = {
       "importance": 3,
       "also": [
         "Professional Widow"
+      ]
+    },
+    {
+      "id": "1997-01-29-brass-eye",
+      "date": "1997-01-29",
+      "topic": "film",
+      "text": "29 January saw Channel 4 begin ***Brass Eye***, **Chris Morris's** spoof of current affairs television and its taste for panic. It had been due in November, but was held back amid worries that its pranks might break the rules on hoaxes. Celebrities were persuaded to warn the nation about causes that did not exist, among them **\"Cake\"**, a made-up drug. The Conservative MP **David Amess** had gone as far as asking a question about it in **Parliament**, and got a solemn answer. He complained after the programme was shown.",
+      "wiki": "Brass Eye",
+      "youtube": "Brass Eye 1997 Chris Morris Cake",
+      "source": "https://en.wikipedia.org/wiki/Brass_Eye",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": [
+        "1997 in British television",
+        "David Amess"
       ]
     },
     {

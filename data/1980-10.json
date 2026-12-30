@@ -30,6 +30,19 @@
       "importance": 5
     },
     {
+      "id": "1980-10-06-hattie-jacques",
+      "date": "1980-10-06",
+      "topic": "deaths",
+      "text": "6 October saw the death of **Hattie Jacques**, of a heart attack, at the age of 58. She made 14 ***Carry On*** films and played a no-nonsense **matron** in five of them, which is how most people picture her. Radio had made her name, in *It's That Man Again* and *Hancock's Half Hour*, and on television she was, on and off for the best part of 20 years, the sister of **Eric Sykes**. She had been married to **John Le Mesurier**. In 1974 she was offered an OBE, and quietly turned it down.",
+      "wiki": "Hattie Jacques",
+      "youtube": "Hattie Jacques Carry On matron clips",
+      "source": "https://en.wikipedia.org/wiki/Hattie_Jacques",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 4,
+      "also": []
+    },
+    {
       "id": "1980-10-08-the-austin-metro",
       "date": "1980-10-08",
       "topic": "business",
@@ -70,6 +83,21 @@
       "edition": "Researched",
       "confidence": "high",
       "importance": 2
+    },
+    {
+      "id": "1980-10-13-morph",
+      "date": "1980-10-13",
+      "topic": "film",
+      "text": "13 October saw BBC1 give **Morph** a series of his own. The small terracotta-coloured plasticine man had been interrupting **Tony Hart** on the art programme *Take Hart* since 1977, and ***The Amazing Adventures of Morph*** ran to 26 episodes of about five minutes each. Hart was the narrator, which was useful, as Morph himself spoke only **gibberish**. His cream-coloured friend **Chas** was there mainly to play tricks on him. **Peter Lord** and **David Sproxton** directed it for their company, Aardman Animations.",
+      "wiki": "The Amazing Adventures of Morph",
+      "youtube": "The Amazing Adventures of Morph 1980 Aardman Tony Hart",
+      "source": "https://en.wikipedia.org/wiki/The_Amazing_Adventures_of_Morph",
+      "edition": "Researched",
+      "confidence": "high",
+      "importance": 3,
+      "also": [
+        "Morph (TV series)"
+      ]
     },
     {
       "id": "1980-10-17-the-queen-at-the-vatican",
